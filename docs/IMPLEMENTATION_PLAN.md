@@ -227,6 +227,7 @@ scripts/
 1. 소스별 `fetchList()` — 각자 try/catch, 실패 소스는 "이번 실행 미수신 아님"으로 처리 (missCount 증가 안 함)
 2. `toDraft` → 정규화 → `sourceHash` 계산
 3. 기존 저장분과 비교: 신규 / 변경(hash 다름) / 동일 / 미수신(성공한 소스에서만 missCount+1, 3 이상 → `removed`)
+3-1. **마감 정리**: fixed 기간이 마감 후 `CLOSED_RETENTION_DAYS`(기본 30)일을 초과한 공고는 신규 수집·AI 대상에서 제외하고 기존 파일은 삭제 (`counts.prunedClosed`). 드롭 가드의 before/after 에서도 제외
 4. **드롭 가드**: 활성 건수가 이전 대비 30% 넘게 줄면 exit 1 (커밋 안 됨)
 5. AI 대상 = `enrichedHash !== sourceHash`, 우선순위 정렬 후 `MAX_AI_ITEMS_PER_RUN`까지만
 6. AI 출력 zod 검증 + grounding 검사 → 실패 시 원문 기반 최소 요약으로 대체 + `indexable:false`

@@ -40,6 +40,7 @@ npm run dev         # http://localhost:4321
 | `BIZINFO_KEY` | Secret | 기업마당 API 인증키(crtfcKey) |
 | `GEMINI_API_KEY` | Secret | Gemini API 키 (없으면 AI 가공 생략, 원문 기반 최소 요약 + noindex) |
 | `MAX_AI_ITEMS_PER_RUN` | Variable | 1회 AI 가공 상한 (기본 50) |
+| `CLOSED_RETENTION_DAYS` | Variable | 마감 후 보관 일수 (기본 30). 초과분은 수집하지 않고 기존 파일도 삭제 |
 | `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID` | Secret | Workers 배포 (토큰: Workers 편집 권한) |
 | `SITE_ENV` | 빌드 | `production` 이면 샘플 포함 시 빌드 실패, noindex 해제 |
 | `PUBLIC_SITE_URL` | Variable | canonical·sitemap·OG 의 기준 URL |

@@ -13,6 +13,7 @@ import { buildSourceText, toAiInput, type AiProvider } from './ai/provider';
 import { groupKey, seriesKey } from './lib/dedup';
 import { checkDropGuard, fallbackSourceUrl, sanitizeUrl, type DropGuardResult } from './lib/guards';
 import { sourceHash } from './lib/hash';
+import { isStaleClosed, parseRetentionDays } from './lib/retention';
 import { parseAmount, splitLines } from './lib/normalize';
 import { deleteGrant, markMissed, readGrants, stableStringify, writeGrant } from './lib/store';
 import { bizinfoAdapter } from './sources/bizinfo';
@@ -31,6 +32,8 @@ export interface SyncOptions {
   grantsDir: string;
   stateDir: string;
   maxAi: number;
+  /** 마감 후 이 일수를 초과해 지난 공고는 수집·보관하지 않는다 (기본 30) */
+  closedRetentionDays: number;
   env: Record<string, string | undefined>;
   /** undefined → 기본 선택, null → AI 사용 안 함 */
   ai?: AiProvider | null;
@@ -49,10 +52,11 @@ interface SourceReport {
 export interface SyncReport {
   runAt: string;
   today: string;
+  retentionDays: number;
   mode: 'mock' | 'real';
   dryRun: boolean;
   sources: Record<string, SourceReport>;
-  counts: { new: number; changed: number; unchanged: number; missed: number; removed: number; reactivated: number; purgedSamples: number };
+  counts: { new: number; changed: number; unchanged: number; missed: number; removed: number; reactivated: number; purgedSamples: number; prunedClosed: number };
   ai: { provider: string | null; candidates: number; processed: number; deferred: number; failed: number; ungrounded: number; detailCalls: number };
   active: { before: number; after: number };
   guard: DropGuardResult;
@@ -124,6 +128,7 @@ export async function runSync(partial: Partial<SyncOptions> & { source: 'mock' |
     grantsDir: join(ROOT, 'src/content/grants'),
     stateDir: join(ROOT, 'data/state'),
     maxAi: Number(partial.env?.MAX_AI_ITEMS_PER_RUN ?? process.env.MAX_AI_ITEMS_PER_RUN) || 50,
+    closedRetentionDays: parseRetentionDays(partial.env?.CLOSED_RETENTION_DAYS ?? process.env.CLOSED_RETENTION_DAYS),
     env: process.env,
     log: console.log,
     ...partial,
@@ -136,10 +141,11 @@ export async function runSync(partial: Partial<SyncOptions> & { source: 'mock' |
   const report: SyncReport = {
     runAt: new Date().toISOString(),
     today,
+    retentionDays: opts.closedRetentionDays,
     mode: opts.source,
     dryRun: opts.dryRun,
     sources: {},
-    counts: { new: 0, changed: 0, unchanged: 0, missed: 0, removed: 0, reactivated: 0, purgedSamples: 0 },
+    counts: { new: 0, changed: 0, unchanged: 0, missed: 0, removed: 0, reactivated: 0, purgedSamples: 0, prunedClosed: 0 },
     ai: { provider: null, candidates: 0, processed: 0, deferred: 0, failed: 0, ungrounded: 0, detailCalls: 0 },
     active: { before: 0, after: 0 },
     guard: checkDropGuard(0, 0),
@@ -152,6 +158,8 @@ export async function runSync(partial: Partial<SyncOptions> & { source: 'mock' |
   const okSources = new Set<string>();
   const freshs: Fresh[] = [];
   const seen = new Set<string>();
+  const prunedIds = new Set<string>();
+  const stale = (p: { kind: string; endDate: string | null }) => isStaleClosed(p, today, opts.closedRetentionDays);
 
   for (const adapter of adapters) {
     const gate = adapter.gate(opts.env);
@@ -175,6 +183,10 @@ export async function runSync(partial: Partial<SyncOptions> & { source: 'mock' |
         const id = `${draft.source}-${slugPart(draft.sourceId)}`;
         if (seen.has(id)) continue;
         seen.add(id);
+        if (stale(draft.period)) {
+          prunedIds.add(id); // 마감 후 보관 기간 초과: 저장·AI 대상 모두 제외 (기존 파일이 있으면 삭제)
+          continue;
+        }
         mapped++;
         freshs.push(finalizeDraft(draft, adapter, id, existingById.get(id)));
       }
@@ -205,9 +217,16 @@ export async function runSync(partial: Partial<SyncOptions> & { source: 'mock' |
   const purge = opts.source === 'real' && realArrived ? existingList.filter((g) => g.isSample) : [];
   report.counts.purgedSamples = purge.length;
   const purgeIds = new Set(purge.map((g) => g.id));
+  // 저장된 마감일 기준으로 보관 기간을 넘긴 기존 공고 (이번에 정상 수신된 건은 제외 — 재공고로 되살아난 경우)
+  const freshIds = new Set(freshs.map((f) => f.id));
+  for (const g of existingList) {
+    if (stale(g.period) && !freshIds.has(g.id) && !purgeIds.has(g.id)) prunedIds.add(g.id);
+  }
+  report.counts.prunedClosed = prunedIds.size;
+  if (prunedIds.size > 0) log(`[prune] 마감 후 ${opts.closedRetentionDays}일 경과 공고 ${prunedIds.size}건 정리`);
   const missedGrants: Grant[] = [];
   for (const g of existingList) {
-    if (seen.has(g.id) || purgeIds.has(g.id)) continue;
+    if (seen.has(g.id) || purgeIds.has(g.id) || prunedIds.has(g.id)) continue;
     if (!okSources.has(g.source) || g.lifecycle === 'removed') continue;
     const next = markMissed(g);
     missedGrants.push(next);
@@ -308,11 +327,12 @@ export async function runSync(partial: Partial<SyncOptions> & { source: 'mock' |
 
   // ---------- 7. 드롭 가드 ----------
   const inScope = (g: Grant) => okSources.has(g.source) && (opts.source === 'mock' || !g.isSample);
-  const before = existingList.filter((g) => inScope(g) && g.lifecycle === 'active').length;
+  // 정리 대상은 의도적 감소이므로 before/after 양쪽에서 제외
+  const before = existingList.filter((g) => inScope(g) && g.lifecycle === 'active' && !prunedIds.has(g.id)).length;
   const missedById = new Map(missedGrants.map((g) => [g.id, g]));
   const finalById = new Map<string, Grant>(finals.map((g) => [g.id, g]));
   const afterAll = existingList
-    .filter((g) => !purgeIds.has(g.id) && !finalById.has(g.id))
+    .filter((g) => !purgeIds.has(g.id) && !prunedIds.has(g.id) && !finalById.has(g.id))
     .map((g) => missedById.get(g.id) ?? g);
   const after = [...finals, ...afterAll].filter((g) => inScope(g) && g.lifecycle === 'active').length;
   report.active = { before, after };
@@ -329,7 +349,8 @@ export async function runSync(partial: Partial<SyncOptions> & { source: 'mock' |
       let written = 0;
       for (const g of [...finals, ...missedGrants]) if (writeGrant(opts.grantsDir, g)) written++;
       for (const g of purge) deleteGrant(opts.grantsDir, g.id);
-      log(`[store] 파일 ${written}건 갱신, 샘플 ${purge.length}건 정리`);
+      for (const id of prunedIds) deleteGrant(opts.grantsDir, id);
+      log(`[store] 파일 ${written}건 갱신, 샘플 ${purge.length}건 정리, 마감 경과 ${prunedIds.size}건 삭제`);
     }
     mkdirSync(opts.stateDir, { recursive: true });
     writeFileSync(join(opts.stateDir, 'last-run.json'), stableStringify(report), 'utf8');

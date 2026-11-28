@@ -5,6 +5,10 @@ import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 import { getStatus } from '../src/lib/status';
 import { readGrants } from '../scripts/lib/store';
 import { runSync } from '../scripts/sync';
+import { MockAiProvider } from '../scripts/ai/mock';
+import type { AiProvider } from '../scripts/ai/provider';
+import { addDays } from '../src/lib/date';
+import { isStaleClosed, parseRetentionDays } from '../scripts/lib/retention';
 import type { GrantDraft, SourceAdapter } from '../scripts/sources/types';
 
 const TODAY = '2026-11-28';
@@ -80,7 +84,8 @@ describe('mock 파이프라인 (샘플 20건)', () => {
   });
 });
 
-function fakeAdapter(ids: string[], opts: { fail?: boolean } = {}): SourceAdapter<string> {
+type FakePeriod = GrantDraft['period'];
+function fakeAdapter(ids: string[], opts: { fail?: boolean; periods?: Record<string, FakePeriod>; onDetail?: (id: string) => void } = {}): SourceAdapter<string> {
   return {
     id: 'fake',
     sources: ['gov24'],
@@ -89,6 +94,14 @@ function fakeAdapter(ids: string[], opts: { fail?: boolean } = {}): SourceAdapte
       if (opts.fail) throw new Error('HTTP 500');
       return { items: ids, apiCalls: 1 };
     },
+    ...(opts.onDetail
+      ? {
+          async fetchDetail(d: GrantDraft) {
+            opts.onDetail!(d.sourceId);
+            return null;
+          },
+        }
+      : {}),
     toDraft(id): GrantDraft {
       return {
         source: 'gov24',
@@ -102,7 +115,7 @@ function fakeAdapter(ids: string[], opts: { fail?: boolean } = {}): SourceAdapte
         regionDetail: null,
         benefitTypes: ['cash'],
         benefit: { headline: '지원합니다', amountText: null },
-        period: { kind: 'always', startDate: null, endDate: null, rawText: '상시' },
+        period: opts.periods?.[id] ?? { kind: 'always', startDate: null, endDate: null, rawText: '상시' },
         sections: { target: '', support: '', exclusions: '', documents: '', howTo: '' },
         isSample: false,
       };
@@ -169,5 +182,118 @@ describe('라이프사이클·가드', () => {
       expect(r.report.counts.purgedSamples).toBe(0);
       expect(readGrants(join(dir, 'grants'))).toHaveLength(20);
     }
+  });
+});
+
+const fixed = (end: string): FakePeriod => ({ kind: 'fixed', startDate: addDays(end, -10), endDate: end, rawText: `~${end}` });
+const ago = (n: number) => addDays(TODAY, -n);
+
+describe('isStaleClosed 경계', () => {
+  it('보관 일수 "초과"일 때만 true', () => {
+    expect(isStaleClosed(fixed(ago(30)), TODAY, 30)).toBe(false);
+    expect(isStaleClosed(fixed(ago(31)), TODAY, 30)).toBe(true);
+    expect(isStaleClosed(fixed(ago(1)), TODAY, 0)).toBe(true);
+    expect(isStaleClosed(fixed(TODAY), TODAY, 0)).toBe(false);
+    expect(isStaleClosed(fixed(addDays(TODAY, 5)), TODAY, 0)).toBe(false);
+  });
+  it('fixed 외 종류·endDate 없음·접수예정은 절대 정리하지 않는다', () => {
+    for (const kind of ['always', 'budget', 'unknown']) {
+      expect(isStaleClosed({ kind, endDate: ago(999) }, TODAY, 30)).toBe(false);
+    }
+    expect(isStaleClosed({ kind: 'fixed', endDate: null }, TODAY, 30)).toBe(false);
+    expect(isStaleClosed({ kind: 'fixed', endDate: addDays(TODAY, 40) }, TODAY, 30)).toBe(false);
+  });
+  it('환경변수 파싱: 비숫자·음수는 30, 0 허용', () => {
+    expect(parseRetentionDays(undefined)).toBe(30);
+    expect(parseRetentionDays('abc')).toBe(30);
+    expect(parseRetentionDays('-5')).toBe(30);
+    expect(parseRetentionDays('0')).toBe(0);
+    expect(parseRetentionDays('90')).toBe(90);
+  });
+});
+
+describe('마감 경과 공고 정리', () => {
+  const countingAi = () => {
+    const seenTitles: string[] = [];
+    const inner = new MockAiProvider();
+    const provider: AiProvider = { id: 'mock', enrich: async (i) => (seenTitles.push(i.title), inner.enrich(i)) };
+    return { provider, seenTitles };
+  };
+
+  it('신규 stale 항목은 저장·AI·상세조회 모두 건너뛴다', async () => {
+    const { provider, seenTitles } = countingAi();
+    const details: string[] = [];
+    const periods = { '100': fixed(ago(31)), '101': fixed(ago(30)), '102': fixed(addDays(TODAY, 3)) };
+    const r = await runSync({
+      source: 'real',
+      ...base(),
+      ai: provider,
+      adapters: [fakeAdapter(['100', '101', '102'], { periods, onDetail: (id) => details.push(id) })],
+    });
+    expect(r.exitCode).toBe(0);
+    expect(readGrants(join(dir, 'grants')).map((g) => g.sourceId).sort()).toEqual(['101', '102']);
+    expect(seenTitles.some((t) => t.includes('100'))).toBe(false);
+    expect(details).not.toContain('100');
+    expect(r.report.counts).toMatchObject({ new: 2, changed: 0, unchanged: 0, prunedClosed: 1 });
+    expect(r.report.retentionDays).toBe(30);
+    expect(r.report.ai.candidates).toBe(2);
+  });
+
+  it('기존 stale 파일은 소스 수집이 실패해도 삭제되고 missed 로 세지 않는다', async () => {
+    const periods = { '100': fixed(ago(5)), '101': fixed(ago(5)) };
+    await runSync({ source: 'real', ...base(), ai: null, adapters: [fakeAdapter(ids(12), { periods })] });
+    const r = await runSync({ source: 'real', ...base(), today: addDays(TODAY, 30), ai: null, adapters: [fakeAdapter([], { fail: true })] });
+    expect(r.exitCode).toBe(0);
+    expect(r.report.counts).toMatchObject({ prunedClosed: 2, missed: 0 });
+    const left = readGrants(join(dir, 'grants'));
+    expect(left).toHaveLength(10);
+    expect(left.every((g) => g.missCount === 0)).toBe(true);
+  });
+
+  it('보관 일수 옵션/환경변수 반영 (0 = 마감 다음 날부터 정리, 음수는 30)', async () => {
+    const periods = { '100': fixed(ago(1)), '101': fixed(TODAY) };
+    const r = await runSync({ source: 'real', ...base(), ai: null, closedRetentionDays: 0, adapters: [fakeAdapter(['100', '101'], { periods })] });
+    expect(r.report.retentionDays).toBe(0);
+    expect(readGrants(join(dir, 'grants')).map((g) => g.sourceId)).toEqual(['101']);
+    const viaEnv = await runSync({ source: 'real', ...base(), env: { CLOSED_RETENTION_DAYS: '-3' }, ai: null, adapters: [fakeAdapter([])] });
+    expect(viaEnv.report.retentionDays).toBe(30);
+  });
+
+  it('전체의 30% 넘게 정리해도 드롭 가드가 걸리지 않는다', async () => {
+    const periods = Object.fromEntries(ids(20).slice(0, 14).map((id) => [id, fixed(ago(5))]));
+    await runSync({ source: 'real', ...base(), ai: null, adapters: [fakeAdapter(ids(20), { periods })] });
+    expect(readGrants(join(dir, 'grants'))).toHaveLength(20);
+    const r = await runSync({ source: 'real', ...base(), today: addDays(TODAY, 40), ai: null, adapters: [fakeAdapter(ids(20), { periods })] });
+    expect(r.exitCode).toBe(0);
+    expect(r.report.guard.ok).toBe(true);
+    expect(r.report.counts.prunedClosed).toBe(14);
+    expect(r.report.active).toEqual({ before: 6, after: 6 });
+    expect(readGrants(join(dir, 'grants'))).toHaveLength(6);
+  });
+
+  it('dry-run 은 아무것도 삭제하지 않는다', async () => {
+    const periods = { '100': fixed(ago(5)) };
+    await runSync({ source: 'real', ...base(), ai: null, adapters: [fakeAdapter(ids(12), { periods })] });
+    const r = await runSync({ source: 'real', ...base(), today: addDays(TODAY, 40), dryRun: true, ai: null, adapters: [fakeAdapter(ids(12), { periods })] });
+    expect(r.report.counts.prunedClosed).toBe(1);
+    expect(readGrants(join(dir, 'grants'))).toHaveLength(12);
+  });
+
+  it('새 마감일로 다시 공고되면 되살아난다', async () => {
+    const old = { '100': fixed(ago(5)) };
+    await runSync({ source: 'real', ...base(), ai: null, adapters: [fakeAdapter(ids(12), { periods: old })] });
+    const later = addDays(TODAY, 40);
+    await runSync({ source: 'real', ...base(), today: later, ai: null, adapters: [fakeAdapter(ids(12), { periods: old })] });
+    expect(readGrants(join(dir, 'grants')).find((g) => g.sourceId === '100')).toBeUndefined();
+    const relisted = { '100': fixed(addDays(later, 20)) };
+    const r = await runSync({ source: 'real', ...base(), today: later, ai: null, adapters: [fakeAdapter(ids(12), { periods: relisted })] });
+    expect(r.report.counts.new).toBe(1);
+    expect(readGrants(join(dir, 'grants')).find((g) => g.sourceId === '100')?.period.endDate).toBe(addDays(later, 20));
+  });
+
+  it('mock 실행은 여전히 20건 (샘플 13번은 30일 전 마감이라 유지)', async () => {
+    const r = await runSync({ source: 'mock', ...base() });
+    expect(r.report.counts.prunedClosed).toBe(0);
+    expect(readGrants(join(dir, 'grants'))).toHaveLength(20);
   });
 });

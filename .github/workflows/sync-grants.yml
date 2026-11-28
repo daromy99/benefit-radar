@@ -44,9 +44,12 @@ jobs:
           DATA_GO_KR_KEY: ${{ secrets.DATA_GO_KR_KEY }}
           BIZINFO_KEY: ${{ secrets.BIZINFO_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          # 설정값은 Variables 우선, 없으면 같은 이름의 Secret 도 읽는다 (어느 탭에 등록해도 동작)
           # 비워 두면 scripts/ai/gemini.ts 의 기본값(gemini-3.5-flash-lite) 사용
-          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
-          MAX_AI_ITEMS_PER_RUN: ${{ vars.MAX_AI_ITEMS_PER_RUN || '50' }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || secrets.GEMINI_MODEL }}
+          MAX_AI_ITEMS_PER_RUN: ${{ vars.MAX_AI_ITEMS_PER_RUN || secrets.MAX_AI_ITEMS_PER_RUN || '50' }}
+          # 마감일이 이 일수보다 오래 지난 공고는 저장하지 않고 기존 파일도 정리
+          CLOSED_RETENTION_DAYS: ${{ vars.CLOSED_RETENTION_DAYS || secrets.CLOSED_RETENTION_DAYS || '30' }}
         run: |
           FLAGS=""
           if [ "${{ inputs.full }}" = "true" ]; then FLAGS="$FLAGS --full"; fi
@@ -71,11 +74,11 @@ jobs:
         if: ${{ steps.gate.outputs.ready == 'true' }}
         env:
           SITE_ENV: production
-          PUBLIC_SITE_URL: ${{ vars.PUBLIC_SITE_URL }}
-          PUBLIC_ADSENSE_CLIENT: ${{ vars.PUBLIC_ADSENSE_CLIENT }}
-          PUBLIC_ADSENSE_SLOT_DETAIL: ${{ vars.PUBLIC_ADSENSE_SLOT_DETAIL }}
-          PUBLIC_ADSENSE_SLOT_LIST: ${{ vars.PUBLIC_ADSENSE_SLOT_LIST }}
-          PUBLIC_CONTACT_EMAIL: ${{ vars.PUBLIC_CONTACT_EMAIL }}
+          PUBLIC_SITE_URL: ${{ vars.PUBLIC_SITE_URL || secrets.PUBLIC_SITE_URL }}
+          PUBLIC_ADSENSE_CLIENT: ${{ vars.PUBLIC_ADSENSE_CLIENT || secrets.PUBLIC_ADSENSE_CLIENT }}
+          PUBLIC_ADSENSE_SLOT_DETAIL: ${{ vars.PUBLIC_ADSENSE_SLOT_DETAIL || secrets.PUBLIC_ADSENSE_SLOT_DETAIL }}
+          PUBLIC_ADSENSE_SLOT_LIST: ${{ vars.PUBLIC_ADSENSE_SLOT_LIST || secrets.PUBLIC_ADSENSE_SLOT_LIST }}
+          PUBLIC_CONTACT_EMAIL: ${{ vars.PUBLIC_CONTACT_EMAIL || secrets.PUBLIC_CONTACT_EMAIL }}
         run: npm run build
 
       # 변경이 없어도 last-run.json(heartbeat)이 매일 바뀌므로 60일 비활성화 방지 (엣지케이스 #25)

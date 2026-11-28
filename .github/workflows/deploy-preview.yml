@@ -1,13 +1,10 @@
 name: deploy-preview
 
-# 샘플 데이터 상태 그대로 workers.dev 에 테스트 배포한다.
-# 샘플이 있으면 전 페이지 noindex + 상단 "샘플 데이터" 배너가 붙는다 (프로덕션 빌드 아님).
+# 샘플 데이터를 섞어 별도 Worker(benefit-radar-preview)에 테스트 배포한다.
+# 실서비스 Worker(benefit-radar)를 덮어쓰지 않는다. 전 페이지 noindex + "샘플 데이터" 배너.
+# 수동 실행만 허용 (Actions → deploy-preview → Run workflow).
 on:
   workflow_dispatch:
-  push:
-    branches: [master]
-    paths:
-      - .github/workflows/deploy-preview.yml
 
 concurrency:
   group: deploy-preview
@@ -57,7 +54,7 @@ jobs:
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          command: deploy
+          command: deploy --name benefit-radar-preview
 
       - name: Show URL
         run: |
