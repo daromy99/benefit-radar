@@ -1,10 +1,10 @@
 {
   "agency": "경상남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126839",
   "audiences": [
@@ -18,18 +18,19 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "도내 소재(본사 또는 공장) 중소기업",
+    "2026년 1~12월 내에 인증 획득을 완료한 기업(신청일 기준 획득 완료)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c9a51d3f9231614d",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "3차중소기업해외인증획득지원사업참가업체모집공고",
   "howToApply": [
-    "온라인 접수 (경상남도 해외마케팅 사업지원시스템)"
+    "경상남도 해외마케팅 사업지원시스템을 통한 온라인 접수"
   ],
   "id": "bizinfo-PBLN_000000000126839",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -50,9 +51,9 @@
   "sourceId": "PBLN_000000000126839",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126839",
   "summary3": [
-    "경상남도에서 안내하는 지원사업입니다.",
-    "지원 내용: 경상남도에 위치한 기술 경쟁력을 갖춘 중소기업의 원활한 수출을 지원하기 위한「2026 중소기업 해외인증 획득 지원사업」에 참가할 기업을 아래와 같이 모집하오니, 참가를 희망하는 기업의 많은 신청 바랍니다.",
-    "신청 기간: 예산 소진시까지"
+    "경상남도 내 중소기업의 원활한 수출을 위한 해외인증 획득 지원사업 참가 업체를 모집합니다.",
+    "2026년 1~12월 내에 인증 획득을 완료한 도내 소재 중소기업을 대상으로 해외인증 획득비용의 50%를 업체당 3백만 원 이내로 지원합니다.",
+    "신청은 경상남도 해외마케팅 사업지원시스템을 통한 온라인 접수로 진행되며, 예산 소진시까지 접수합니다."
   ],
   "title": "[경남] 2026년 3차 중소기업 해외인증 획득 지원사업 참가 업체 모집 공고",
   "verifiedAt": "2026-11-29"

@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126278",
   "audiences": [
@@ -18,21 +18,23 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
+    "국내ㆍ외 단체관광객 유치 여행사",
+    "관광진흥법 제3조, 제4조 및 동법 시행령 제2조 제1항 제1호의 일반여행업또는 국내여행업으로 등록된 여행사",
     "중소기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4ea5e767303a1e17",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전남광주보성군단체관광객유치인센티브지원계획변경공고",
   "howToApply": [
     "방문 또는 우편, 이메일 접수",
-    "접수처 : 전남 보성군 보성읍 송재로 165, 보성군청 문화관광과 관광진흥팀",
-    "이메일 : whwjddus@korea.kr",
-    "※ 우편은 방문 7일 전까지 도착해야하며, 이메일 제출 후 담당자 전화 확인 필수"
+    "접수처: 전남 보성군 보성읍 송재로 165, 보성군청 문화관광과 관광진흥팀",
+    "이메일: whwjddus@korea.kr",
+    "우편은 방문 7일 전까지 도착해야하며, 이메일 제출 후 담당자 전화 확인 필수"
   ],
   "id": "bizinfo-PBLN_000000000126278",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -45,17 +47,18 @@
   },
   "regionDetail": null,
   "regions": [
-    "전남"
+    "전남",
+    "광주"
   ],
   "seriesKey": "bizinfo:전남광주보성군단체관광객유치인센티브지원계획변경공고",
   "source": "bizinfo",
-  "sourceHash": "8467a69e272f8a7e",
+  "sourceHash": "4ea5e767303a1e17",
   "sourceId": "PBLN_000000000126278",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126278",
   "summary3": [
-    "전남광주통합특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: 우리 군에서는 지역경제 활성화를 도모하고 관광산업 경쟁력을 제고하기 위해 단체관광객을 유치한 여행사에 인센티브를 제공하고자 「2026년도 보성군 단체관광객 유치 인센티브 지원계획」을 아래와 같이 변경 공고합니다.",
-    "신청 기간: 예산 소진시까지"
+    "보성군은 단체관광객을 유치한 여행사에 인센티브를 제공합니다.",
+    "신청 기간은 예산 소진시까지입니다.",
+    "방문, 우편, 또는 이메일을 통해 접수할 수 있습니다."
   ],
   "title": "[전남광주] 보성군 2026년 단체관광객 유치 인센티브 지원계획 변경 공고",
   "verifiedAt": "2026-11-29"

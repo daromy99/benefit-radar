@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126734",
   "audiences": [
@@ -20,11 +20,21 @@
   ],
   "documents": [],
   "eligibility": [
-    "소상공인"
+    "영도구 관내 사업장을 둔 소상공인",
+    "신용보증기관을 통한 대출 이용 시 납부한 보증료 일부 지원 대상"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "cf8b55c6242290ba",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "신규 대출 시 최초 1년치 보증료의 50%를 지원하며, 최대 20만원 한도입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "예산 소진시까지 신청할 수 있습니다.",
+      "q": "신청은 언제까지 할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "영도구소상공인보증료지원사업공고",
   "howToApply": [
@@ -32,7 +42,7 @@
     "접수처 : 영도구청 4층 경제산업과"
   ],
   "id": "bizinfo-PBLN_000000000126734",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -53,9 +63,9 @@
   "sourceId": "PBLN_000000000126734",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126734",
   "summary3": [
-    "부산광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: 고금리ㆍ고물가 지속에 따른 관내 소상공인의 금융 비용 부담을 경감하고 경영 안정을 도모하고자 「2026년 영도구 소상공인 보증료 지원사업」을 다음과 같이 공고합니다.",
-    "신청 기간: 예산 소진시까지"
+    "영도구 관내 사업장을 둔 소상공인의 금융 비용 부담을 경감하고 경영 안정을 도모하기 위한 지원사업입니다.",
+    "신규 대출 시 최초 1년치 보증료의 50%(최대 20만원 한도)를 지원합니다.",
+    "신청기간은 예산 소진시까지이며 방문 접수로 진행됩니다."
   ],
   "title": "[부산] 영도구 2026년 소상공인 보증료 지원사업 공고",
   "verifiedAt": "2026-11-29"

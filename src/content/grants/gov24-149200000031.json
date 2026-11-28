@@ -1,10 +1,10 @@
 {
   "agency": "고용노동부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,39 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "장애인을 고용하거나 고용하려는 사업주, 장애인인 사업주(4인 이하 규모의 1인 장애인 사업주 제외), 장애인 근로자, 장애인 공무원"
+  "documents": [
+    "지원 신청서 및 구비서류"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "eligibility": [
+    "장애인을 고용하거나 고용하려는 사업주",
+    "장애인인 사업주 (4인 이하 규모의 1인 장애인 사업주 제외)",
+    "장애인 근로자",
+    "장애인 공무원"
+  ],
+  "enrichedHash": "6570cb46f38bb0ae",
+  "exclusions": [
+    "4인 이하 규모의 1인 장애인 사업주"
+  ],
+  "faq": [
+    {
+      "a": "상시신청(예산 소진시 까지)입니다.",
+      "q": "신청 기간은 언제까지인가요?"
+    },
+    {
+      "a": "장애인 1인당 1,500만원(중증 2,000만원) 지원됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "보조공학기기지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인 신청",
+    "한국장애인고용공단 관할 지역본부 및 지사에 방문 신청",
+    "팩스 신청",
+    "우편 신청"
   ],
   "id": "gov24-149200000031",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -52,9 +71,9 @@
   "sourceId": "149200000031",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "고용노동부에서 안내하는 지원사업입니다.",
-    "지원 내용: ㅇ 장애인 1인당 1,500만원(중증 2,000만원 지원)",
-    "신청 기간: 상시신청(예산 소진시 까지)"
+    "장애인을 고용하거나 고용하려는 사업주, 장애인 사업주, 장애인 근로자, 장애인 공무원을 대상으로 보조공학기기를 지원합니다.",
+    "장애인 1인당 1,500만원(중증 2,000만원)까지 지원되며, 예산 소진 시까지 상시 신청이 가능합니다.",
+    "신청은 온라인, 한국장애인고용공단 관할 지역본부 및 지사 방문, 팩스, 우편을 통해 할 수 있습니다."
   ],
   "title": "보조공학기기 지원",
   "verifiedAt": "2026-11-29"

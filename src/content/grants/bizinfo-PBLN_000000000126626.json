@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126626",
   "audiences": [
@@ -18,20 +18,31 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "신청접수일 현재 부산광역시 관내 본사 및 공장이 소재하는 제조기업",
+    "제조업(C24~29, 30, 31, 32, 58, 72)",
+    "매출액 300억 이하 기업(2025년도 기준)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "299683dc084ea73a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "예산 소진시까지 신청할 수 있습니다.",
+      "q": "신청 기간은 언제까지인가요?"
+    },
+    {
+      "a": "국제운임(INCOTERMS상 C조건 또는 D조건)을 기업당 최대 250만원 지원합니다.",
+      "q": "어떤 비용을 지원받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "2차기계부품산업수출활성화지원사업유가대응수출입물류비지원사업공고",
   "howToApply": [
-    "방문, 우편, 이메일 접수",
-    "접수처 : (46741) 부산시 강서구 화전산단6로 71(화전동) 부산시기계공업협동조합 1층 103호 뿌리산업팀",
-    "이메일 : wouni83@naver.com"
+    "방문, 우편, 이메일 중 선택하여 접수",
+    "접수처: (46741) 부산시 강서구 화전산단6로 71(화전동) 부산시기계공업협동조합 1층 103호 뿌리산업팀",
+    "이메일 접수처: wouni83@naver.com"
   ],
   "id": "bizinfo-PBLN_000000000126626",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -52,9 +63,9 @@
   "sourceId": "PBLN_000000000126626",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126626",
   "summary3": [
-    "부산광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: 부산광역시와 부산시기계공업협동조합에서는 중동전쟁 장기화 및 고유가로 수출입 물류비 증가 등에 따라 피해가 우려되는 기업의 부담을 완화하기 위하여 「高유대 대응 수출기업 물류비 지원사업」을 다음과 같이 공고 하오니 관심 있는 기업의 많은 참여를 바랍니…",
-    "신청 기간: 예산 소진시까지"
+    "부산시와 부산시기계공업협동조합은 고유가 등으로 피해가 우려되는 기업의 수출입 물류비 부담을 완화합니다.",
+    "신청 자격은 공고일 현재 부산광역시 관내 본사 및 공장이 소재하는 제조기업 중 일부 요건을 충족하는 중소기업입니다.",
+    "국제운임 등을 기업당 최대 250만 원까지 지원하며, 예산 소진 시까지 신청을 받습니다."
   ],
   "title": "[부산] 2026년 2차 기계-부품산업 수출활성화 지원사업 高유가 대응 수출입 물류비 지원사업 공고",
   "verifiedAt": "2026-11-29"

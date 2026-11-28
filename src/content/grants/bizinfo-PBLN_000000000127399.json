@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127399",
   "audiences": [
@@ -20,19 +20,29 @@
   ],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "신청일 현재 서초구에 주사무소(본점)를 둔 중소기업",
+    "서초구에 공장등록 된 제조업체"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "301fc8153e8322ae",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "업체당 5천만원 이내 융자 지원입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "예산 소진시까지입니다.",
+      "q": "신청 기간은 언제까지인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "서초구하반기중소기업육성기금융자지원공고",
   "howToApply": [
     "방문 접수",
-    "접수처 : 서초구 남부순환로 2584 서초구청 1층 신한은행 서초구청지점 (양재역 12번 출구)"
+    "접수처: 서초구 남부순환로 2584 서초구청 1층 신한은행 서초구청지점 (양재역 12번 출구)"
   ],
   "id": "bizinfo-PBLN_000000000127399",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -53,9 +63,9 @@
   "sourceId": "PBLN_000000000127399",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127399",
   "summary3": [
-    "서울특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: 고물가, 고금리로 인해 자금난에 처한 관내 중소기업의 경영안정을 도모하고 지역경제를 활성화하고자 「2026년 하반기 서초구 중소기업육성기금 융자지원 계획」을 다음과 같이 공고합니다.",
-    "신청 기간: 예산 소진시까지"
+    "서초구는 2026년 하반기 중소기업육성기금 융자지원 공고를 발표했습니다.",
+    "관내 중소기업을 대상으로 시설자금, 운전자금, 기술개발자금을 지원합니다.",
+    "신청기간은 예산 소진시까지이며 방문 접수로 진행됩니다."
   ],
   "title": "[서울] 서초구 2026년 하반기 중소기업육성기금 융자지원 공고",
   "verifiedAt": "2026-11-29"

@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126086",
   "audiences": [
@@ -18,18 +18,22 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "장수군 관내 기업체",
+    "2026. 1. 1 이후 장수군로컬JOB센터를 통한 신규채용기업",
+    "상시근로자 3인 이상인 관내 기업체 (고용보험 가입자 기준)",
+    "농식품 가공업, 제조업, 레저업 등 지역에 기반을 두고 사업을 영위하는 기업",
+    "접수 마감일 기준 국세 및 지방세, 4대사회보험료 체납이 없는 기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5c270b811d235ea2",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장수군3차기업상생일자리창출지원사업고용환경개선사업모집공고지역산업맞춤형일자리사업자율계정",
   "howToApply": [
-    "이메일 접수 (awp5tkoa@jiuc.or.kr )"
+    "이메일 접수 (awp5tkoa@jiuc.or.kr)"
   ],
   "id": "bizinfo-PBLN_000000000126086",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -50,9 +54,9 @@
   "sourceId": "PBLN_000000000126086",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126086",
   "summary3": [
-    "전북특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: 지역 산업 기반 기업의 경쟁력 강화와 지속 가능한 일자리 창출을 위해 고용환경 개선을 연계한 기업지원형 일자리 모델을 추진하기 위하여 「고용환경 개선사업」에 참여할 기업을 아래와 같이 모집하고자 합니다.",
-    "신청 기간: 예산 소진시까지"
+    "장수군과 전북특별자치도가 고용환경 개선을 연계한 기업지원형 일자리 모델 참여 기업을 모집합니다.",
+    "장수군 관내 중소기업을 대상으로 근로환경 및 복지편익 개선 사업비를 지원합니다.",
+    "신청은 예산 소진시까지 이메일로 접수할 수 있습니다."
   ],
   "title": "[전북] 장수군 2026년 3차 기업상생 일자리 창출 지원사업(고용환경 개선사업) 모집 공고(지역ㆍ산업맞춤형 일자리사업(자율계정))",
   "verifiedAt": "2026-11-29"

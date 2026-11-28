@@ -1,10 +1,10 @@
 {
   "agency": "중소벤처기업부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128114",
   "audiences": [
@@ -20,18 +20,29 @@
   ],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "중소기업기본법 제2조에 따른 중소기업",
+    "사업별 정책자금 신청대상에 해당하는 기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "0c91b13cc5def68f",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "예산 소진시까지입니다.",
+      "q": "신청 기간은 언제까지인가요?"
+    },
+    {
+      "a": "중소벤처기업진흥공단 누리집을 통해 온라인으로 접수합니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "중소기업정책자금융자계획변경공고",
   "howToApply": [
-    "온라인 접수 (중소벤처기업진흥공단 누리집)"
+    "중소벤처기업진흥공단 누리집 접속",
+    "온라인 접수"
   ],
   "id": "bizinfo-PBLN_000000000128114",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -52,9 +63,9 @@
   "sourceId": "PBLN_000000000128114",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128114",
   "summary3": [
-    "중소벤처기업부에서 안내하는 지원사업입니다.",
-    "지원 내용: 「중소기업진흥에 관한 법률」 제66조 및 제67조에 따른 “2026년도 중소기업 정책자금 융자계획”을 다음과 같이 변경공고합니다.",
-    "신청 기간: 예산 소진시까지"
+    "2026년도 중소기업 정책자금 융자계획 변경 공고가 안내되었습니다.",
+    "기술 및 사업성이 우수한 중소기업을 대상으로 융자 및 이차보전 등을 지원합니다.",
+    "신청은 중소벤처기업진흥공단 누리집을 통해 온라인으로 접수합니다."
   ],
   "title": "2026년 중소기업 정책자금 융자계획 변경 공고",
   "verifiedAt": "2026-11-29"

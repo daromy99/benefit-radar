@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,21 +19,37 @@
     "cash",
     "loan"
   ],
-  "documents": [],
-  "eligibility": [
-    "지원대상 : 도내 소상공인",
-    "도소매 및 서비스업(5인 미만), 제조.건설.운수.광업(10인 미만)"
+  "documents": [
+    "신분증",
+    "사업자등록증",
+    "임대차계약서사본(자가일 경우 생략)",
+    "매출액확인서(부가가치세 과세표준증명원, 면세사업자 수입금액증명원 등)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "도내 소상공인",
+    "도소매 및 서비스업(5인 미만)",
+    "제조·건설·운수·광업(10인 미만)"
+  ],
+  "enrichedHash": "19b6ad9cbde022a9",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매년 2월부터 자금 소진 시까지입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "업체당 최대 5천만원, 5년 조건이며 이차보전 2%, 2년간 지원됩니다.",
+      "q": "지원 조건은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "소상공인경영안정자금이차보전지원",
   "howToApply": [
-    "방문신청"
+    "대출 취급은행(NH농협은행, 신한은행, 국민은행, 우리은행, 하나은행)에 직접 신청",
+    "보증서 신청은 강원신용보증재단(춘천, 원주, 강릉, 속초, 태백, 동해, 홍천) 이용"
   ],
   "id": "gov24-642000000724",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -54,9 +70,9 @@
   "sourceId": "642000000724",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 소상공인 경영안정자금 ",
-    "신청 기간: 매년 2월~자금 소진시까지"
+    "강원특별자치도는 도내 소상공인을 대상으로 경영안정자금 이차보전을 지원합니다.",
+    "신청 기간은 매년 2월부터 자금 소진 시까지입니다.",
+    "대출 취급은행 또는 강원신용보증재단을 통해 신청할 수 있습니다."
   ],
   "title": "소상공인 경영안정자금 이차보전 지원",
   "verifiedAt": "2026-11-29"

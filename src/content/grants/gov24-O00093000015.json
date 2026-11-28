@@ -1,10 +1,10 @@
 {
   "agency": "전남신용보증재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -21,19 +21,26 @@
   ],
   "documents": [],
   "eligibility": [
-    "경영애로를 겪고 있는 전남 소재 소상공인",
-    "(지원제외 대상) 국세 및 지방세 체납 중인 기업, 휴폐업중인 기업, 유흥주점업 등, 전남광주통합특별시 소상공인 육성자금 대출중인 업체, 당해연도 추천 후 대출하지 않은 기업, 당해연도 정부·지자체 및 공공기관으로부터 운영자금 수혜기업, 기타 자금지원관련 규정에서 제외하도록 정한 업체"
+    "경영애로를 겪고 있는 전남 소재 소상공인"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "enrichedHash": "6b538b2272fc698b",
+  "exclusions": [
+    "국세 및 지방세 체납 중인 기업",
+    "휴폐업중인 기업",
+    "유흥주점업 등",
+    "전남광주통합특별시 소상공인 육성자금 대출중인 업체",
+    "당해연도 추천 후 대출하지 않은 기업",
+    "당해연도 정부·지자체 및 공공기관으로부터 운영자금 수혜기업",
+    "기타 자금지원관련 규정에서 제외하도록 정한 업체"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "소상공인경영안정자금일반이차보전지원",
   "howToApply": [
-    "방문신청"
+    "금융기관 상담 후 전남신용보증재단의 사업장 지역별 관할 지점 방문 상담 및 접수"
   ],
   "id": "gov24-O00093000015",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -54,9 +61,9 @@
   "sourceId": "O00093000015",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남신용보증재단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 소상공인 경영안정자금(일반)",
-    "신청 기간: 예산 소진 시 까지"
+    "경영애로를 겪고 있는 전남 소재 소상공인을 대상으로 합니다.",
+    "업체당 2억원 이내의 대출 이자 중 일부를 이차보전 연3.0%로 지원합니다.",
+    "예산 소진 시까지 전남신용보증재단 관할 지점에 방문하여 신청할 수 있습니다."
   ],
   "title": "소상공인 경영안정자금(일반) 이차보전 지원",
   "verifiedAt": "2026-11-29"

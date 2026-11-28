@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -21,18 +21,19 @@
   ],
   "documents": [],
   "eligibility": [
-    "옛 광주지역 소재 소기업, 소상공인, 자영업자"
+    "전남광주통합특별시 옛 광주지역 내에서 사업을 영위 중인 소기업 및 소상공인",
+    "NICE평가정보(주)의 개인신용평점 350점 이상인 대표자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f2d14b02fe597e24",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "소상공인특례보증",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "보증드림(지역신용보증재단 통합플랫폼)에서 온라인 신청"
   ],
   "id": "gov24-629000000110",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -45,17 +46,18 @@
   },
   "regionDetail": null,
   "regions": [
-    "전남"
+    "전남",
+    "광주"
   ],
   "seriesKey": null,
   "source": "gov24",
-  "sourceHash": "c7ac42a90b506a5a",
+  "sourceHash": "f2d14b02fe597e24",
   "sourceId": "629000000110",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상 : 전남광주통합특별시 옛 광주지역 내에서 사업을 영위 중인 소기업 및 소상공인 중 개인신용평점 350점 이상인 대표자 * NICE평가정보(주)의 개인신용평점 적용",
-    "신청 기간: 2026. 1. 26. ~ 보증규모 소진 시"
+    "전남광주통합특별시 옛 광주지역 내 소기업 및 소상공인을 대상으로 특례보증 융자 및 이자 지원을 제공합니다.",
+    "신청 기간은 2026. 1. 26.부터 보증규모 소진 시까지입니다.",
+    "보증드림(지역신용보증재단 통합플랫폼)을 통해 온라인으로 신청할 수 있습니다."
   ],
   "title": "소상공인 특례보증",
   "verifiedAt": "2026-11-29"

@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125866",
   "audiences": [
@@ -18,22 +18,22 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "중소기업",
+    "관광진흥법 제4조에 따른 여행업 등록을 필한 여행업체"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5c4498c2c45cb38a",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "여수시단체관광객유치인센티브지원계획변경공고",
   "howToApply": [
-    "이메일, 우편 접수",
-    "접수처 : (59761) 전남 여수시 신월로 648 여수시청 관광과 관광마케팅(인센티브 담당)",
-    "이메일 : sun71@korea.kr",
-    "※ 사전 신청 여행 3일 전까지 담당자 E-mail 제출, 지급 신청 서류 원본 제출(여행 종료 후 15일 이내)",
-    "※ 자세한 신청방법 공고문 참조"
+    "사전 신청 여행 3일 전까지 담당자 E-mail 제출",
+    "지급 신청 서류 원본 제출(여행 종료 후 15일 이내)",
+    "접수처: (59761) 전남 여수시 신월로 648 여수시청 관광과 관광마케팅(인센티브 담당)",
+    "이메일: sun71@korea.kr"
   ],
   "id": "bizinfo-PBLN_000000000125866",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -46,17 +46,18 @@
   },
   "regionDetail": null,
   "regions": [
-    "서울"
+    "전남",
+    "광주"
   ],
   "seriesKey": "bizinfo:여수시단체관광객유치인센티브지원계획변경공고",
   "source": "bizinfo",
-  "sourceHash": "4e4114b799ebd7e4",
+  "sourceHash": "5c4498c2c45cb38a",
   "sourceId": "PBLN_000000000125866",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125866",
   "summary3": [
-    "전남광주통합특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: 여수시에서는 단체관광객 유치를 통한 관광산업 발전과 지역경제 활성화를 위해 “2026년 단체관광객 유치 인센티브 지원 계획”을 다음과 같이 변경 공고합니다.",
-    "신청 기간: 예산 소진시까지"
+    "여수시는 단체관광객 유치 인센티브 지원 계획을 변경 공고하였습니다.",
+    "신청 기간은 예산 소진시까지입니다.",
+    "자세한 사항은 공고문을 참조해야 합니다."
   ],
   "title": "2026년 여수시 단체관광객 유치 인센티브 지원 계획 변경 공고",
   "verifiedAt": "2026-11-29"

@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126184",
   "audiences": [
@@ -20,19 +20,28 @@
   ],
   "documents": [],
   "eligibility": [
-    "소상공인"
+    "동구에 3개월 이상 영업 중인 소상공인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "bfab6d8dc4e199b5",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "예산 소진시까지 신청할 수 있습니다.",
+      "q": "신청 기간은 언제까지인가요?"
+    },
+    {
+      "a": "기업당 대출한도 3천만원 이내 및 2년간 대출이자 2% 이차보전을 지원합니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "동구하반기소상공인경영안정자금지원사업공고",
   "howToApply": [
     "방문 접수",
-    "접수처 : 대구신용보증재단 동지점"
+    "접수처: 대구신용보증재단 동지점"
   ],
   "id": "bizinfo-PBLN_000000000126184",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -53,9 +62,9 @@
   "sourceId": "PBLN_000000000126184",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126184",
   "summary3": [
-    "대구광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: 동구 소재 소상공인의 경영 안정을 돕고자「2026년 하반기 대구광역시 동구 소상공인 경영안정자금 지원사업」을 다음과 같이 공고합니다.",
-    "신청 기간: 예산 소진시까지"
+    "대구광역시 동구에서 2026년 하반기 소상공인 경영안정자금 지원사업 공고를 진행합니다.",
+    "동구에 3개월 이상 영업 중인 소상공인을 대상으로 합니다.",
+    "예산 소진시까지 방문 접수를 통해 신청할 수 있습니다."
   ],
   "title": "[대구] 동구 2026년 하반기 소상공인 경영안정자금 지원사업 공고",
   "verifiedAt": "2026-11-29"

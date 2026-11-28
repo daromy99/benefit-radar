@@ -1,10 +1,10 @@
 {
   "agency": "경기도 의왕시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,44 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "기준중위소득 150% 이하의 의왕시 거주 미취업 청년 (19~39세)"
+  "documents": [
+    "신청서 (시스템입력)",
+    "개인정보 동의서",
+    "주민등록 등본",
+    "주민등록 초본(마이데이터 사용 시 미제출)",
+    "가족관계증명서",
+    "사실증명 (사업자등록사실여부)",
+    "취업활동 지출 영수증 및 증빙자료",
+    "통장사본",
+    "(필요시) 근로계약서 및 급여명세서(직전 3개월)",
+    "건강보험자격확인서, 건강보험납부확인서, 고용보험 자격이력내역서(상용,전체이력)(개인정보 동의서 내 행정정보공동이용 항목 미동의시 추가제출)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "기준중위소득 150% 이하",
+    "의왕시 거주",
+    "미취업 청년",
+    "19~39세"
+  ],
+  "enrichedHash": "dc53ecb4b3f4d8ec",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "수시 신청 가능하며, 예산 조기 소진 시 마감됩니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "취업활동 비용 실비(현금)로 1인 생애 최대 100만원을 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청년구직활동지원금지급",
   "howToApply": [
-    "기타 온라인신청"
+    "온라인 신청 (잡아바 어플라이)",
+    "https://apply.jobaba.net/bsns/bsnsListView.do"
   ],
   "id": "gov24-403000000156",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -52,9 +76,9 @@
   "sourceId": "403000000156",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 의왕시에서 안내하는 지원사업입니다.",
-    "지원 내용: 취업활동 비용 실비(현금) 지원 (1인 생애 최대 100만원)",
-    "신청 기간: 수시 신청 (예산 조기소진시 마감)"
+    "기준중위소득 150% 이하의 의왕시 거주 미취업 청년에게 취업활동 비용을 지원합니다.",
+    "1인 생애 최대 100만원까지 현금으로 실비 지원합니다.",
+    "잡아바 어플라이를 통해 수시로 신청할 수 있습니다."
   ],
   "title": "청년 구직활동지원금 지급",
   "verifiedAt": "2026-11-29"

@@ -1,10 +1,10 @@
 {
   "agency": "경상남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125928",
   "audiences": [
@@ -18,18 +18,29 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "중소기업",
+    "1순위: 강소특구 내 기업",
+    "2순위: 강소특구 소재 기초지자체 기업 중 특화 분야 기업, 강소특구 육성사업 수혜기업, 공공기술을 이전 받은 기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b7c0161afdfb9035",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "예산 소진시까지입니다.",
+      "q": "신청 기간은 언제까지인가요?"
+    },
+    {
+      "a": "기업이 개발한 CNC 및 제조분야 제품·부품과 로봇 핵심부품에 대한 실증·성능 검증, 신뢰성 시험·평가, 제품 개선, 시험·인증 대응 및 국가 R&D·사업화 연계를 지원합니다.",
+      "q": "지원 내용에는 어떤 것들이 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "창원시강소특구이노테크기업육성aicnc기반제품실증및성능검증지원사업공고",
   "howToApply": [
     "이메일 접수 (hyuk08@keri.re.kr)"
   ],
   "id": "bizinfo-PBLN_000000000125928",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -50,9 +61,9 @@
   "sourceId": "PBLN_000000000125928",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125928",
   "summary3": [
-    "경상남도에서 안내하는 지원사업입니다.",
-    "지원 내용: 창원시 소재 기업의 기술적 애로해소 및 사업화 지원을 통해 창원 강소특구 특화분야산업을 육성하기 위하여 2026년 강소특구 이노테크 기업육성(AI-CNC 기반 제품 실증 및 성능 검증 지원)을 아래와 같이공고하오니 동 사업에 참여를 희망하는 기업은 …",
-    "신청 기간: 예산 소진시까지"
+    "창원시 소재 기업의 기술적 애로 해소 및 사업화 지원을 위한 2026년 강소특구 이노테크 기업육성 지원 사업 공고입니다.",
+    "AI-CNC 기반 제품 실증 및 성능 검증, 신뢰성 시험·평가 등을 지원합니다.",
+    "신청은 예산 소진 시까지 이메일(hyuk08@keri.re.kr)로 접수할 수 있습니다."
   ],
   "title": "[경남] 창원시 2026년 강소특구 이노테크 기업육성 AI-CNC 기반 제품 실증 및 성능 검증 지원 사업 공고",
   "verifiedAt": "2026-11-29"

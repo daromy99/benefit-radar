@@ -1,10 +1,10 @@
 {
   "agency": "고용노동부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127200",
   "audiences": [
@@ -21,18 +21,19 @@
   ],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "참여신청 직전 1년간 평균 고용보험 피보험자 수 5인 이상 우선지원 대상 기업",
+    "서울특별시 용산구, 은평구, 서대문구, 마포구 소재 기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "9ebd0654c4c37ca8",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청년일자리도약장려금참여기업모집공고",
   "howToApply": [
-    "온라인 접수 (고용24)"
+    "고용24 홈페이지를 통해 온라인 접수"
   ],
   "id": "bizinfo-PBLN_000000000127200",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -53,9 +54,9 @@
   "sourceId": "PBLN_000000000127200",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127200",
   "summary3": [
-    "고용노동부에서 안내하는 지원사업입니다.",
-    "지원 내용: 고용노동부에서 진행하는 '청년일자리도약장려금' 사업은 연 평균 고용보험 피보험자 수 5인 이상 기업이 “취업애로청년”을 정규직 채용시, 청년 1인당 월 60만원 × 12개월(연 최대 720만원) 지원해드리는 사업입니다.",
-    "신청 기간: 예산 소진시까지"
+    "연 평균 고용보험 피보험자 수 5인 이상 기업이 취업애로청년을 정규직으로 채용할 때 지원합니다.",
+    "청년 1인당 월 60만원씩 12개월 동안 연 최대 720만원을 지원하는 사업입니다.",
+    "신청은 예산 소진시까지 고용24를 통해 온라인으로 접수합니다."
   ],
   "title": "[서울] 2026년 청년일자리도약장려금 참여기업 모집 공고",
   "verifiedAt": "2026-11-29"

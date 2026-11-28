@@ -1,10 +1,10 @@
 {
   "agency": "대전광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신청서",
+    "가족관계증명서",
+    "학교장 추천서"
+  ],
   "eligibility": [
     "새마을 봉사경력 2년 이상 지도자의 대학생 자녀"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "941a828c970ffb56",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "1~2월에 신청을 접수하며, 예산 범위 내에서 7~8월에 추가 접수를 받습니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "예산의 범위 내에서 최대 200만 원의 새마을장학금이 지급됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "새마을지도자자녀장학금",
   "howToApply": [
-    "방문신청"
+    "5개구 새마을회 방문 신청",
+    "접수(구새마을회)",
+    "심사 및 추천(구청 및 구새마을회)",
+    "선정(시청 및 시새마을회)"
   ],
   "id": "gov24-630000000120",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -52,9 +68,9 @@
   "sourceId": "630000000120",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대전광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: 예산의 범위내 최대 200만원의 새마을장학금 지급",
-    "신청 기간: 1~2월 신청 접수(예산 범위 내 7~8월 추가 접수)"
+    "대전광역시에서 새마을지도자 자녀를 대상으로 장학금을 지원합니다.",
+    "새마을 봉사경력 2년 이상 지도자의 대학생 자녀가 신청할 수 있습니다.",
+    "예산의 범위 내에서 최대 200만 원의 장학금이 지급됩니다."
   ],
   "title": "새마을지도자 자녀 장학금",
   "verifiedAt": "2026-11-29"

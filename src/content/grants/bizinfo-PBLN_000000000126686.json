@@ -1,10 +1,10 @@
 {
   "agency": "중소벤처기업부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126686",
   "audiences": [
@@ -20,18 +20,27 @@
   ],
   "documents": [],
   "eligibility": [
-    "창업벤처"
+    "기술창업기반 예비창업자 및 창업기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b42ff7b0462f3115",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "기업당 연 최대 300만 원 (건당 최대 100만 원 지원)입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "법률, 세무ㆍ회계, 특허ㆍ지재권, 투자유치, 경영, 마케팅, 해외진출, 지원사업 등 상담을 지원합니다.",
+      "q": "어떤 분야의 상담을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "스타트업원스톱온라인심화상담지원모집공고",
   "howToApply": [
     "온라인 접수(K-Startup)"
   ],
   "id": "bizinfo-PBLN_000000000126686",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -52,9 +61,9 @@
   "sourceId": "PBLN_000000000126686",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126686",
   "summary3": [
-    "중소벤처기업부에서 안내하는 지원사업입니다.",
-    "지원 내용: 창업 과정에서 발생하는 애로사항에 대해 전문적인 상담과 정보를 제공하기 위하여 「스타트업 원스톱 서비스」를 아래와 같이 제공합니다. (예비)창업기업의 많은 관심과 참여를 바랍니다.",
-    "신청 기간: 예산 소진시까지"
+    "2026년 스타트업 원스톱 온라인 심화상담 지원 사업 공고입니다.",
+    "기술창업기반 예비창업자 및 창업기업을 대상으로 전문 상담과 정보를 제공합니다.",
+    "신청은 예산 소진시까지 온라인(K-Startup)으로 접수합니다."
   ],
   "title": "2026년 스타트업 원스톱 온라인 심화상담 지원 모집 공고",
   "verifiedAt": "2026-11-29"

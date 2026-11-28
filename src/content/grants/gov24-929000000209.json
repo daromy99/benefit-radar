@@ -1,10 +1,10 @@
 {
   "agency": "제주특별자치도교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,33 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "난독: 지원 신청서, 담임교사 의견서, 1년 이내의 검사결과서(언어검사결과서, 지능검사결과서, 읽기쓰기평가보고서)",
+    "난산: 지원 신청서, 의사진단서, 1년 이내의 지능검사가 포함된 난산 검사 결과서"
+  ],
   "eligibility": [
     "난독·난산 지원 대상자로 선정된 제주도내 초1 ~ 중3 재학생"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "40b1c5d8dc977492",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매달 15일까지 초등교육과로 공문 제출(2026년 기준)하며 예산소진시 까지 진행됩니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "1학기는 학생 1인당 최대 150만원 지원, 2학기는 학생 1인당 최대 100만원 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "난독난산학생치료비지원초1중3",
   "howToApply": [
-    "직접입력"
+    "소속학교 및 담임교사를 통해 신청합니다.",
+    "신청서류를 받은 소속학교는 초등교육과로 공문 제출하여 신청합니다."
   ],
   "id": "gov24-929000000209",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -42,17 +55,17 @@
   },
   "regionDetail": null,
   "regions": [
-    "전국"
+    "제주"
   ],
   "seriesKey": null,
   "source": "gov24",
-  "sourceHash": "2c3072d1baf605b7",
+  "sourceHash": "40b1c5d8dc977492",
   "sourceId": "929000000209",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "제주특별자치도교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 난독·난산 학생 판정을 위한 병·의원, 치료기관 검사비 및 전문가 치료비 지원(2026년 기준)",
-    "신청 기간: 매달 15일까지 초등교육과로 공문 제출(2026년 기준) (예산소진시 까지)"
+    "제주특별자치도교육청은 난독·난산 학생의 검사비 및 전문가 치료비를 지원합니다.",
+    "지원 대상은 난독·난산 지원 대상자로 선정된 제주도내 초1 ~ 중3 재학생입니다.",
+    "매달 15일까지 소속학교와 담임교사를 통해 초등교육과로 공문 제출하여 신청할 수 있습니다."
   ],
   "title": "난독·난산 학생 치료비 지원(초1 ~ 중3)",
   "verifiedAt": "2026-11-29"

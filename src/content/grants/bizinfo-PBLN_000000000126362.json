@@ -1,10 +1,10 @@
 {
   "agency": "충청북도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126362",
   "audiences": [
@@ -19,20 +19,29 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "충북 도내 소재지를 둔 고용보험 피보험자 5인 이상 (소상공인, 중소ㆍ중견기업, 의료기관)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "ec54030f3ab61d3d",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "예산 소진시까지입니다.",
+      "q": "신청 기간은 언제까지인가요?"
+    },
+    {
+      "a": "일경험 청년 인건비 월 최대 180만원을 3개월간 지원합니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "2차미취업청년취업연계일경험지원사업참여기업모집연장공고",
   "howToApply": [
     "방문 또는 우편, 이메일 접수",
-    "접수처 : (28542) 충북 청주시 상당구 사북로 164(우민타워), 5층 충북청년희망센터 일경험 지원 담당자 앞",
-    "이메일 : cba9783@naver.com"
+    "접수처: (28542) 충북 청주시 상당구 사북로 164(우민타워), 5층 충북청년희망센터 일경험 지원 담당자 앞",
+    "이메일: cba9783@naver.com"
   ],
   "id": "bizinfo-PBLN_000000000126362",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -53,9 +62,9 @@
   "sourceId": "PBLN_000000000126362",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126362",
   "summary3": [
-    "충청북도에서 안내하는 지원사업입니다.",
-    "지원 내용: 충청북도와 충북기업진흥원은 미취업 청년에게 전공과 적성을 고려한 ",
-    "신청 기간: 예산 소진시까지"
+    "충청북도와 충북기업진흥원은 미취업 청년에게 전공과 적성을 고려한 일경험 기회를 제공합니다.",
+    "충북 도내 소재지를 둔 고용보험 피보험자 5인 이상인 중소기업 등을 대상으로 합니다.",
+    "일경험 청년 인건비를 월 최대 180만 원씩 3개월 동안 지원합니다."
   ],
   "title": "[충북] 2026년 2차 미취업청년 취업연계 일경험 지원사업 참여기업 모집 연장 공고",
   "verifiedAt": "2026-11-29"

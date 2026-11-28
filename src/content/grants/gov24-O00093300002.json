@@ -1,10 +1,10 @@
 {
   "agency": "재단법인전남광주통합특별시중소기업일자리경제진흥원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "전남 소재 5인이상 300인미만 중소기업의 면접자 면접비 1회 5만원 최대 2회지원"
+  "documents": [
+    "참여신청서",
+    "개인정보 이용에 대한 동의서",
+    "신청자 본인 통장 사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "전남 소재 5인이상 300인미만 중소기업의 면접자"
+  ],
+  "enrichedHash": "edbe7085cce78428",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "면접비는 1인당 1회 5만원, 최대 2회까지 지원됩니다.",
+      "q": "면접비는 얼마를 지원받을 수 있나요?"
+    },
+    {
+      "a": "전남 소재 5인이상 300인미만 중소기업의 면접자입니다.",
+      "q": "어떤 기업의 면접자가 대상인가요?"
+    },
+    {
+      "a": "사업 공고일부터 예산 소진 시까지 신청 가능합니다.",
+      "q": "신청은 언제까지 할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "중소기업면접비지원",
   "howToApply": [
-    "방문신청||직접입력"
+    "전남일자리플랫폼 (동부, 서부) 직접 방문",
+    "이메일 (jnjob@naver.com) 신청"
   ],
   "id": "gov24-O00093300002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -52,9 +70,9 @@
   "sourceId": "O00093300002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "재단법인전남광주통합특별시중소기업일자리경제진흥원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 구) 전남소재 중소기업에 면접 시, 면접비 1인당 5만원(최대2회) 지급",
-    "신청 기간: 사업 공고일 ~ 예산소진시까지"
+    "전남 소재 중소기업 면접자에게 1인당 5만원의 면접비를 지원합니다.",
+    "지원 횟수는 최대 2회까지 가능합니다.",
+    "신청 기간은 사업 공고일부터 예산 소진 시까지입니다."
   ],
   "title": "전남 중소기업 면접비 지원",
   "verifiedAt": "2026-11-29"

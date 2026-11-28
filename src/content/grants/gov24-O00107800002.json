@@ -1,10 +1,10 @@
 {
   "agency": "충남신용보증재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,20 +19,34 @@
   "benefitTypes": [
     "startup"
   ],
-  "documents": [],
-  "eligibility": [
-    "충청남도 소재 중소기업, 소상공인 및 충청남도에 사업을 준비 중인 예비창업자"
+  "documents": [
+    "사업자등록증(기존 사업자)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "충청남도 소재 중소기업",
+    "충청남도 소재 소상공인",
+    "충청남도에 사업을 준비 중인 예비창업자"
+  ],
+  "enrichedHash": "8df08439ba1a94c6",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "예산 소진 시까지 신청할 수 있습니다.",
+      "q": "신청 기간은 언제까지인가요?"
+    },
+    {
+      "a": "경영 컨설팅(마케팅, 세무/재무, 프랜차이즈, 노무 등) 및 멘토 노하우 컨설팅(음식업, 카페, 전자상거래, 학원, 체육도장)을 지원합니다.",
+      "q": "어떤 분야의 컨설팅을 지원받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "찾아가는11맞춤형경영컨설팅",
   "howToApply": [
-    "기타 온라인신청"
+    "충남신용보증재단 홈페이지(www.cnsinbo.co.kr) 내 경영지도 탭 접속",
+    "온라인 신청"
   ],
   "id": "gov24-O00107800002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -53,9 +67,9 @@
   "sourceId": "O00107800002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충남신용보증재단에서 안내하는 지원사업입니다.",
-    "지원 내용: 충청남도 소재 사업을 영위 중인 중소기업과 소상공인 및 예비창업자를 대상으로 맞춤형 컨설팅 지원",
-    "신청 기간: 예산 소진 시까지"
+    "충청남도 소재 중소기업, 소상공인 및 예비창업자를 대상으로 맞춤형 경영컨설팅을 지원합니다.",
+    "경영 컨설팅 및 멘토 노하우 컨설팅 분야를 지원하며 예산 소진 시까지 신청할 수 있습니다.",
+    "충남신용보증재단 홈페이지를 통해 온라인으로 신청할 수 있습니다."
   ],
   "title": "찾아가는 1:1 맞춤형 경영컨설팅",
   "verifiedAt": "2026-11-29"

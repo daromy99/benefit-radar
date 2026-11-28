@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126494",
   "audiences": [
@@ -20,23 +20,20 @@
   ],
   "documents": [],
   "eligibility": [
-    "소상공인"
+    "인천 소재 소상공인 (홈플러스 폐점 피해기업 등 포함)",
+    "소상공인기본법 제2조에 따른 소상공인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a3e99e0a86a92361",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "민생경제회복성장을위한3단계희망인천소상공인경영안정자금지원사업공고",
   "howToApply": [
-    "온라인 접수 또는 방문 접수",
-    "온라인 접수 : 보증드림 App",
-    "방문 접수 : 지점 방문하여 현장 예약",
-    "※ 방문 접수는 디지털 소외계층에 한함",
-    "※ 디지털 소외계층 : 65세 이상 고령자(1962. 1. 1. 이전 출생), 장애인, 임산부 등",
-    "※ 자세한 신청방법 공고문 참조"
+    "온라인 접수: 보증드림 App",
+    "방문 접수: 지점 방문하여 현장 예약 (단, 65세 이상 고령자, 장애인, 임산부 등 디지털 소외계층에 한함)"
   ],
   "id": "bizinfo-PBLN_000000000126494",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -57,9 +54,9 @@
   "sourceId": "PBLN_000000000126494",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126494",
   "summary3": [
-    "인천광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: 소상공인기본법 제3조에 따라「2026년 3단계 희망인천 소상공인 경영안정자금」지원 사업을 다음과 같이 공고합니다.",
-    "신청 기간: 예산 소진시까지"
+    "인천 소재 소상공인을 대상으로 2026년 3단계 희망인천 소상공인 경영안정자금 지원 사업이 공고되었습니다.",
+    "업체당 최대 5천만 원 이내의 융자와 이자 지원(이차보전), 보증료율 경감 혜택이 제공됩니다.",
+    "신청은 예산 소진 시까지 온라인(보증드림 App) 또는 방문 접수를 통해 가능합니다."
   ],
   "title": "[인천] 2026년 민생경제 회복ㆍ성장을 위한 3단계 희망인천 소상공인 경영안정자금 지원 사업 공고",
   "verifiedAt": "2026-11-29"

@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 포항시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,29 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "포항시에 주소를 둔 세자녀 이상 가정으로 막내가 만 12세(13세) 이하인 가정",
-    "가족 중 한명이라도 경북 내 주소지가 아닌 경우 지원 불가",
-    "※선착순 지원"
+  "documents": [
+    "민간병·의원 진료비 영수증 및 약제비 영수증 원본(당해년도에 한함, 본인부담금 5만원 확인 후 신청)",
+    "진료비 상세내역서(필요시 진료 항목 확인을 위해 제출)",
+    "부 또는 모 통장사본 1부",
+    "주민등록등본"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "eligibility": [
+    "포항시에 주소를 둔 세자녀 이상 가정",
+    "막내가 만 12세(13세) 이하인 가정"
+  ],
+  "enrichedHash": "1eb007161df6fdf4",
+  "exclusions": [
+    "가족 중 한명이라도 경북 내 주소지가 아닌 경우 지원 불가"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "세자녀이상가족진료비지원",
   "howToApply": [
-    "정부24온라인신청||방문신청||직접입력"
+    "정부24 온라인 신청",
+    "구비서류 지참 후 관할 보건소 방문 신청"
   ],
   "id": "gov24-502000000249",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -54,9 +61,9 @@
   "sourceId": "502000000249",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 포항시에서 안내하는 지원사업입니다.",
-    "지원 내용: 해당년도 세자녀이상 가족의 치료목적 의료비, 약제비 본인부담금 합산하여 5만원 한도지원(가족진료비 합한 금액)",
-    "신청 기간: ※선착순 지원으로 예산 소진시 마감될 수 있음(12월 신청시 전화 요망)"
+    "포항시에 주소를 둔 세자녀 이상 가정을 대상으로 치료목적 의료비 및 약제비 본인부담금을 지원합니다.",
+    "막내가 만 12세(13세) 이하인 가정에 한하며, 선착순으로 예산 소진 시 마감됩니다.",
+    "해당 연도 가족진료비 합산 금액을 5만원 한도 내에서 지원합니다."
   ],
   "title": "포항시 세자녀 이상 가족진료비 지원",
   "verifiedAt": "2026-11-29"

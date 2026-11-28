@@ -1,10 +1,10 @@
 {
   "agency": "경상남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126815",
   "audiences": [
@@ -21,20 +21,21 @@
   ],
   "documents": [],
   "eligibility": [
-    "소상공인"
+    "양산시에 사업장을 두고 사업자등록을 마친 후 영업행위를 하는 소상공인",
+    "광업ㆍ제조업ㆍ건설업ㆍ운수업 : 상시종업원 10인 미만 업체",
+    "도ㆍ소매업 등 각종 서비스업 : 상시종업원 5인 미만 업체"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "471547184367f5d2",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "양산시4분기소상공인육성자금지원계획공고",
   "howToApply": [
     "금융기관 자체 담보ㆍ신용대출 : 방문 또는 우편 접수 (양산시 민생경제과)",
-    "경남신용보증재단 보증대출 : 보증드림 앱 접수",
-    "※ 지원내용 별 신청방법 상이하므로 자세한 신청방법 공고문 참조"
+    "경남신용보증재단 보증대출 : 보증드림 앱 접수"
   ],
   "id": "bizinfo-PBLN_000000000126815",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -55,9 +56,9 @@
   "sourceId": "PBLN_000000000126815",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126815",
   "summary3": [
-    "경상남도에서 안내하는 지원사업입니다.",
-    "지원 내용: 관내 소상공인에게 육성자금 융자로 안정적인 경영환경을 조성하고자 2026년도 4분기 양산시 소상공인 육성자금 지원 계획을 다음과 같이 공고합니다.",
-    "신청 기간: 예산 소진시까지"
+    "양산시는 관내 소상공인의 안정적인 경영환경 조성을 위해 2026년 4분기 소상공인 육성자금 지원 계획을 공고했습니다.",
+    "일반자금(경영안정자금, 창업자금) 및 청년창업특별자금 등의 융자 지원이 이루어집니다.",
+    "신청 기간은 예산 소진시까지이며 자세한 내용은 공고문을 참조해야 합니다."
   ],
   "title": "[경남] 양산시 2026년 4분기 소상공인 육성자금 지원 계획 공고",
   "verifiedAt": "2026-11-29"

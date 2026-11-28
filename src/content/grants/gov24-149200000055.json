@@ -1,10 +1,10 @@
 {
   "agency": "고용노동부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "지원신청서",
+    "투자계획서 등"
+  ],
   "eligibility": [
     "장애인을 고용하여 사업을 운영하고 있거나 사업을 운영하고자 하는 사업주"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b2d41d73a20e90d7",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "수시신청(예산소진시까지)입니다.",
+      "q": "신청 기간은 언제까지인가요?"
+    },
+    {
+      "a": "사업주 당 3억원 이내에서 무상지원하며, 재택근무 작업장비 설치, 구입, 수리비의 경우 사업주당 3천만원 이내, 장애인 1인당 3백만원 이내 지원합니다.",
+      "q": "지원 금액의 한도는 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인고용시설장비지원",
   "howToApply": [
-    "방문신청"
+    "소재지 관할 공단 지사 방문",
+    "우편 신청",
+    "웹사이트 신청",
+    "FAX 신청"
   ],
   "id": "gov24-149200000055",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -50,9 +65,9 @@
   "sourceId": "149200000055",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "고용노동부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 장애인용 편의시설, 통근용 승합차 구입 비용을 사업주 당 3억원 이내에서 무상지원",
-    "신청 기간: 수시신청(예산소진시까지)"
+    "장애인을 고용하거나 고용하려는 사업주에게 장애인용 편의시설 및 통근용 승합차 구입 비용을 무상으로 지원합니다.",
+    "지원 금액은 사업주 당 3억원 이내이며, 재택근무 작업장비의 경우 사업주당 3천만원 이내, 장애인 1인당 3백만원 이내로 지원합니다.",
+    "신청 기간은 수시신청(예산소진시까지)이며, 소재지 관할 공단 지사 방문, 우편, 웹사이트, FAX를 통해 신청할 수 있습니다."
   ],
   "title": "장애인고용시설장비지원",
   "verifiedAt": "2026-11-29"

@@ -1,10 +1,10 @@
 {
   "agency": "재단법인진주시복지재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,21 +18,29 @@
     "loan",
     "housing"
   ],
-  "documents": [],
+  "documents": [
+    "수급자증명서",
+    "인감증명서 3부",
+    "인감도장",
+    "임대차계약서"
+  ],
   "eligibility": [
     "국민기초생활수급자 중 자립의욕이 강한 무주택자",
     "상환계획이 구체적이고 상환의지 및 능력이 높은 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "2efc98385e63226c",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득주민생활안정자금지원사업전세자금",
   "howToApply": [
-    "방문신청"
+    "재단 방문하여 상담 및 신청서 작성 (진주시복지재단 동진로189. 4층)",
+    "심의위원회 심의",
+    "선정결정 후 채권양도양수계약서 또는 부동산임대차계약서 작성하여 공증",
+    "집주인 계좌로 융자금 지급"
   ],
   "id": "gov24-O00063100001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -53,9 +61,9 @@
   "sourceId": "O00063100001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "재단법인진주시복지재단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 사업내용",
-    "신청 기간: 예산 소진 시 신청 불가"
+    "진주시복지재단에서 저소득주민을 위한 생활안정자금(전세자금) 지원사업을 진행합니다.",
+    "국민기초생활수급자 중 자립의욕이 강한 무주택자를 대상으로 저리 융자를 지원합니다.",
+    "예산이 소진되면 신청이 불가할 수 있으니 공식 공고에서 최종 확인이 필요합니다."
   ],
   "title": "저소득주민 생활안정자금 지원사업(전세자금)",
   "verifiedAt": "2026-11-29"

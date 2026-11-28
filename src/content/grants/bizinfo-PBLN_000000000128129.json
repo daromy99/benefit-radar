@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128129",
   "audiences": [
@@ -20,20 +20,20 @@
   ],
   "documents": [],
   "eligibility": [
-    "소상공인"
+    "인천광역시 영종구 소재 사업장을 운영하는 소상공인",
+    "소상공인기본법 제2조 규정에 의한 소상공인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "0576b6e5372d63c6",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "영종구소상공인특례보증지원사업공고",
   "howToApply": [
-    "방문 또는 온라인 접수",
-    "① 인천신용보증재단 영종출장소(032-746-8068) 사전 상담 후",
-    "② 구비서류 지참하여 본인이 직접 출장소 방문 또는 ‘보증드림’ 앱에서 신청"
+    "인천신용보증재단 영종출장소(032-746-8068) 사전 상담",
+    "구비서류 지참하여 본인이 직접 출장소 방문 또는 ‘보증드림’ 앱에서 신청"
   ],
   "id": "bizinfo-PBLN_000000000128129",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -54,9 +54,9 @@
   "sourceId": "PBLN_000000000128129",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128129",
   "summary3": [
-    "인천광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: 「2026년도 인천광역시 영종구 소상공인 특례보증 지원사업」을 다음과 같이 공고합니다.",
-    "신청 기간: 예산 소진시까지"
+    "인천광역시 영종구 소재 사업장을 운영하는 소상공인을 대상으로 특례보증을 지원합니다.",
+    "시설개선자금은 3천만 원 이내, 경영자금은 2천만 원 이내로 융자한도가 지원됩니다.",
+    "신청기간은 예산 소진시까지이며, 방문 또는 온라인으로 접수할 수 있습니다."
   ],
   "title": "[인천] 영종구 2026년 소상공인 특례보증 지원사업 공고",
   "verifiedAt": "2026-11-29"

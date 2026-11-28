@@ -1,10 +1,10 @@
 {
   "agency": "제주특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,21 +14,38 @@
     "headline": "○ 아동건강체험활동비 지원"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "9세 이상(아동수당 중지 대상자) 12세 이하(초등학생) 중 중위소득 120% 이하 가구의 아동",
-    "타시도 전출·사망할 경우 해당 월까지 지원 → 대상자 확인 후 중지"
+  "documents": [
+    "아동건강체험활동비 지원 신청서",
+    "건강보험료납입증명서",
+    "건강보험자격확인서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "9세 이상(아동수당 중지 대상자) 12세 이하(초등학생) 중 중위소득 120% 이하 가구의 아동"
+  ],
+  "enrichedHash": "39977075d78237ed",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매월 15일(토·일요일, 공휴일인 경우 그 전일)에 지급됩니다.",
+      "q": "지원금은 언제 지급되나요?"
+    },
+    {
+      "a": "지역화폐 탐나는전에 매월 충전되는 방식으로 지급됩니다.",
+      "q": "지원금은 어떤 방식으로 지급되나요?"
+    },
+    {
+      "a": "아동 1인당 월 5만원이 지원됩니다.",
+      "q": "얼마가 지원되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "아동건강체험활동비지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "방문신청: 아동의 주민등록상 거주지 읍/면/동 주민센터로 아동건강체험활동비 지원 신청",
+    "온라인신청: 정부24(www.gov.kr) 접속(공동인증서 본인인증)"
   ],
   "id": "gov24-650000001101",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -49,9 +66,9 @@
   "sourceId": "650000001101",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "제주특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 아동건강체험활동비 지원",
-    "신청 기간: 2026.01.02~2026.12.31"
+    "제주특별자치도에서 아동건강체험활동비를 지원합니다.",
+    "아동 1인당 월 5만원을 지역화폐 탐나는전으로 매월 15일에 충전하여 지급합니다.",
+    "신청 기간은 2026.01.02부터 2026.12.31까지입니다."
   ],
   "title": "아동건강체험활동비 지원",
   "verifiedAt": "2026-11-29"

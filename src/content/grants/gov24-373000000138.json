@@ -1,10 +1,10 @@
 {
   "agency": "울산광역시 울주군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "지원대상 : 울주군 관내에서 유해야생동물로 인해 농작물 피해를 입은자 및 일정한 지역에서 반복적·지속적으로 재산상의 피해를 입은 자*",
-    "야생생물 보호 및 관리에 관한 법률 제12조제3항 및 같은법 시행령 제7조를 따름",
-    "지원용품 : 기피제, 독수리모형, 버드스파이크 등 유해야생동물 퇴치에 필요 하다고 인정되는 물품"
+  "documents": [
+    "유해야생동물 퇴치용품보급사업 신청서",
+    "퇴치용품 구입 견적서",
+    "농경지 토지대장 등"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "eligibility": [
+    "울주군 관내에서 유해야생동물로 인해 농작물 피해를 입은자",
+    "일정한 지역에서 반복적·지속적으로 재산상의 피해를 입은 자"
+  ],
+  "enrichedHash": "173f90563e01e357",
+  "exclusions": [
+    "포획용 도구는 지원 제외"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "유해야생동물퇴치용품기피제등보급",
   "howToApply": [
-    "방문신청"
+    "방문 신청"
   ],
   "id": "gov24-373000000138",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -52,9 +57,9 @@
   "sourceId": "373000000138",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "울산광역시 울주군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상 : 울주군 관내에서 유해야생동물로 인해 농작물 피해를 입은자 및 일정한 지역에서 반복적·지속적으로 재산상의 피해를 입은 자*",
-    "신청 기간: 2026.4월~12월(예산소진시까지) (일정 변경 가능)"
+    "울산광역시 울주군에서 유해야생동물 퇴치용품 보급사업을 진행합니다.",
+    "신청기간은 2026.4월~12월(예산소진시까지)이며 일정은 변경될 수 있습니다.",
+    "총 사업비의 90%, 가구당 최대 20만원까지 지원합니다."
   ],
   "title": "유해야생동물 퇴치용품(기피제 등) 보급",
   "verifiedAt": "2026-11-29"

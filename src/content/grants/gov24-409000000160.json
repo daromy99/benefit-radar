@@ -1,10 +1,10 @@
 {
   "agency": "경기도 김포시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,21 +16,32 @@
     "headline": "백일해 포함 백신(Tdap) 접종비 지원"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "주민등록등본 및 가족관계증명서는 신청일 기준 3개월 이내 서류, 주민등록번호 전체 표시",
+    "임신확인서 또는 출생증명서 1부 (임산부, 배우자, 조부모 공통)",
+    "주민등록등(초)본 1부 (임산부 및 배우자)",
+    "사실혼 확인보증서 및 보증인 2인 신분증 사본 (사실혼일 경우)",
+    "외국인등록사실증명서 (외국인 신청 시)",
+    "자녀 및 조부모 기준 주민등록등(초)본 각 1부 (조부모)",
+    "자녀기준 가족관계증명서 1부 (조부모)",
+    "위임장 (대리 신청 시)"
+  ],
   "eligibility": [
     "김포시 거주 임신 27주 이상이거나 출산 후 60일 이내의 임산부와 배우자 및 (외)조부모",
-    "임산부는 임신 시마다 1회 지원, 그 외 가족은 10년 이내 접종력이 없을 경우 1회 지원"
+    "임산부는 임신 시마다 1회 지원",
+    "그 외 가족은 10년 이내 접종력이 없을 경우 1회 지원"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "1a8aa45b2c2eb532",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "백일해예방접종지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "온라인 신청: 정부24 접속 신청(구비서류 업로드)",
+    "방문 신청: 신분증 및 구비서류 지참하여 보건소 예방접종실 방문"
   ],
   "id": "gov24-409000000160",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -51,9 +62,9 @@
   "sourceId": "409000000160",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 김포시에서 안내하는 지원사업입니다.",
-    "지원 내용: 백일해 포함 백신(Tdap) 접종비 지원",
-    "신청 기간: 2026.10.12~2027.12.31"
+    "김포시는 백일해 포함 백신 접종비를 지원합니다.",
+    "신청기간은 2026.10.12부터 2027.12.31까지입니다.",
+    "온라인 또는 방문을 통해 신청할 수 있습니다."
   ],
   "title": "김포시 백일해 예방접종 지원",
   "verifiedAt": "2026-11-29"

@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 보은군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,20 +17,29 @@
     "cash",
     "housing"
   ],
-  "documents": [],
+  "documents": [
+    "신청서",
+    "개인정보제공동의서",
+    "건축물대장 또는 건축물등기부 등본",
+    "가족관계증명서",
+    "주민등록등본",
+    "주민등록초본",
+    "임대차계약서 (임차인 경우)",
+    "주택수리승낙서 (임차인 경우)"
+  ],
   "eligibility": [
     "타 시·군·구에 1년 이상 주민등록을 두고 있다가 1년 이내에 군내로 전입하여 빈집을 개량하고자 하는 세대"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4e67aea5843f1e16",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "빈집개량지원사업",
   "howToApply": [
-    "방문신청"
+    "보은군청 지역개발과 및 읍·면 행정복지센터 방문신청"
   ],
   "id": "gov24-442000000642",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -51,9 +60,9 @@
   "sourceId": "442000000642",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 보은군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 타 시·군·구에 1년 이상 주민등록을 두고 있다가 1년 이내에 보은군으로 전입하여 빈집을 개량하면 보조금을 지원",
-    "신청 기간: 예산소진시까지 상시신청"
+    "타 시·군·구에 1년 이상 주민등록을 두고 있다가 1년 이내에 보은군으로 전입하여 빈집을 개량하는 세대에 보조금을 지원합니다.",
+    "신청 기간은 예산소진 시까지 상시 신청할 수 있습니다.",
+    "보은군청 지역개발과 및 읍·면 행정복지센터를 방문하여 신청할 수 있습니다."
   ],
   "title": "빈집개량 지원사업",
   "verifiedAt": "2026-11-29"

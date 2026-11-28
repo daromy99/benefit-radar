@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시 미추홀구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,21 +18,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "채용공고문",
+    "면접확인서 또는 대체확인서",
+    "건강보험자격득실확인서",
+    "사업자등록여부사실증명",
+    "통장사본"
+  ],
   "eligibility": [
     "인천광역시 미추홀구에 주민등록되어있는 18~39세 미취업 청년",
     "서울, 경기, 인천 소재 기업 및 공공기관 취업면접 또는 서울, 인천지역 공무원 면접 응시자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "89bb7b412e5e135b",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청년면접수당지원",
   "howToApply": [
-    "기타 온라인신청"
+    "인천청년포털을 통한 인터넷 접수"
   ],
   "id": "gov24-351050000123",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -53,9 +59,9 @@
   "sourceId": "351050000123",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시 미추홀구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 수도권(서울, 경기, 인천) 소재 기업, 공공기관 및 서울, 인천 공무원 면접 응시한 미취업 청년에게 면접수당 지원",
-    "신청 기간: 매년 1월중~예산소진시까지"
+    "미추홀구는 수도권 기업 및 공공기관 면접에 응시한 미취업 청년에게 면접수당을 지원합니다.",
+    "인천광역시 미추홀구에 주민등록이 되어 있는 18세에서 39세 사이의 미취업 청년이 대상입니다.",
+    "신청은 인천청년포털을 통해 인터넷으로 접수할 수 있습니다."
   ],
   "title": "미추홀구 청년 면접수당 지원",
   "verifiedAt": "2026-11-29"

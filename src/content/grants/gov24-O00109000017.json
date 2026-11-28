@@ -1,10 +1,10 @@
 {
   "agency": "재단법인충남경제진흥원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,21 +16,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "(기업) 충남 소재 기업 및 기관",
-    "(면접자) 선정된 기업 및 기관의 면접 참여 구직자"
+  "documents": [
+    "참가신청서",
+    "개인정보동의서",
+    "사업자등록증",
+    "지급신청서",
+    "지급신청 내역서",
+    "이력서 사본(앞장)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "충남 소재 기업 및 기관",
+    "선정된 기업 및 기관의 면접 참여 구직자"
+  ],
+  "enrichedHash": "ccd56292e591a7b6",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "구직자 면접수당 지원금 1인당 50,000원 지급",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "2026. 3. 3. ~ 11. 30.(상시신청) ※ 예산 소진 시 마감",
+      "q": "신청 기간은 언제까지인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "구직자면접수당지원",
   "howToApply": [
-    "직접입력"
+    "도내 구직자가 직접 이메일 신청",
+    "구인 기업 및 기관에서 면접수당 지급 신청(메일)"
   ],
   "id": "gov24-O00109000017",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -51,9 +68,9 @@
   "sourceId": "O00109000017",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "재단법인충남경제진흥원에서 안내하는 지원사업입니다.",
-    "지원 내용: 구직자 면접수당 지원금 1인당 50,000원 지급",
-    "신청 기간: 2026. 3. 3. ~ 11. 30.(상시신청) ※ 예산 소진 시 마감"
+    "충청남도 내 기업의 면접에 참여한 구직자에게 면접수당을 지원합니다.",
+    "지원금은 1인당 50,000원이 지급됩니다.",
+    "신청은 2026년 3월 3일부터 11월 30일까지 이메일을 통해 상시로 가능합니다."
   ],
   "title": "구직자 면접수당 지원",
   "verifiedAt": "2026-11-29"

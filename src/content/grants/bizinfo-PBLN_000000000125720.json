@@ -1,10 +1,10 @@
 {
   "agency": "경기도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125720",
   "audiences": [
@@ -18,18 +18,29 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "경기도에서 신선 농산물을 생산하는 농업인 및 생산자단체(농업법인 포함)",
+    "본사나 공장(지점 등은 불가)이 경기도에 소재한 농ㆍ식품 (예비) 수출 중소기업",
+    "컨설팅 받고자 하는 제품(라벨 원재료명 및 함량) 기준, 주원료의 원산지가 국내(경기도 포함)산인 제품"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "32f3f78467d23cad",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "예산 소진시까지입니다.",
+      "q": "신청 기간은 언제까지인가요?"
+    },
+    {
+      "a": "경기테크노파크를 통한 온라인 접수 방식으로 신청합니다.",
+      "q": "어디에서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "농식품기업수출통관검역지원컨설팅수요기업모집공고무역위기대응kfood비관세장벽해소지원사업",
   "howToApply": [
     "온라인 접수 (경기테크노파크)"
   ],
   "id": "bizinfo-PBLN_000000000125720",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -50,9 +61,9 @@
   "sourceId": "PBLN_000000000125720",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125720",
   "summary3": [
-    "경기도에서 안내하는 지원사업입니다.",
-    "지원 내용: 경기도와 (재)경기테크노파크는 한미 관세 협상 타결, 글로벌 공급망 불안 등 급변하는 무역환경에서 경기도내 농식품 수출기업의 피해 최소화 및 경쟁력 강화를 위해 「경기도 무역위기대응 K-Food 비관세장벽 해소지원」사업을 시행하고 있습니다. 이에 따…",
-    "신청 기간: 예산 소진시까지"
+    "경기도와 경기테크노파크가 농식품 수출기업을 위한 수출 통관 및 검역 지원 컨설팅 수요기업을 모집합니다.",
+    "주요 수출국별 위생 및 검역 기준 대응, 통관 절차, 라벨링 컨설팅 등을 지원합니다.",
+    "신청은 예산 소진시까지 온라인으로 접수할 수 있습니다."
   ],
   "title": "[경기] 2026년 농식품기업 수출 통관ㆍ검역 지원 컨설팅 수요기업 모집 공고(경기도 무역위기대응 K-Food 비관세장벽 해소지원사업)",
   "verifiedAt": "2026-11-29"

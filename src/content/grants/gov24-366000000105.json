@@ -1,10 +1,10 @@
 {
   "agency": "대전광역시 서구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,33 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "대전 서구에 주소를 둔 「장애인복지법」제32조에 따른 장애인으로 「국민기초생활보장법」에 따른 수급자(차상위계층) 및 일반인으로 전동휠체어(수동 휠체어 포함) 및 전동스쿠터 소지 장애인"
+  "documents": [
+    "신청서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "대전 서구에 주소를 둔 「장애인복지법」제32조에 따른 장애인",
+    "「국민기초생활보장법」에 따른 수급자(차상위계층) 및 일반인",
+    "전동휠체어(수동 휠체어 포함) 및 전동스쿠터 소지 장애인"
+  ],
+  "enrichedHash": "cfa4af4b38dd197e",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "수급자 및 차상위계층은 연간 20만 원 이내, 일반인은 연간 10만 원 이내로 지원됩니다.",
+      "q": "지원 금액은 얼마나 되나요?"
+    },
+    {
+      "a": "사업기관인 행복전동휠체어협동조합(042-282-0079)으로 문의하실 수 있습니다.",
+      "q": "어디로 문의하면 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인휠체어등수리지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 행정복지센터에 방문 신청"
   ],
   "id": "gov24-366000000105",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -50,9 +63,9 @@
   "sourceId": "366000000105",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대전광역시 서구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 대상 : 서구 주소의 등록장애인으로 수급자(차상위) 및 일반인",
-    "신청 기간: 상시 신청/ 예산 소진시까지"
+    "대전광역시 서구에 거주하는 등록장애인을 대상으로 전동 및 수동 휠체어, 스쿠터 등의 수리비를 지원합니다.",
+    "수급자 및 차상위계층은 연간 20만 원 이내, 일반인은 연간 10만 원 이내로 지원받을 수 있습니다.",
+    "상시 신청 가능하며 예산 소진 시까지 거주지 관할 행정복지센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "장애인 휠체어 등 수리 지원",
   "verifiedAt": "2026-11-29"

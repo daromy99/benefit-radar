@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 고성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "3년 이상 고성군 주소를 둔 만50세 이상 의료급여 및 차상위경감대상자"
+  "documents": [
+    "의료급여증명서",
+    "차상위경감대상증명서",
+    "주민등록초본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "3년 이상 고성군 주소를 둔 만 50세 이상 의료급여 대상자",
+    "3년 이상 고성군 주소를 둔 만 50세 이상 차상위경감대상자"
+  ],
+  "enrichedHash": "616830693274f48a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "1인 지원한도는 3백만원이며, 틀니는 7년에 1회, 임플란트는 1인 평생 2개까지 지원됩니다. 부분틀니 지대치 보철금액은 1악당 최대 3개 90만원입니다.",
+      "q": "지원 한도와 횟수가 어떻게 되나요?"
+    },
+    {
+      "a": "연초부터 예산이 소진될 때까지 신청할 수 있습니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득층의치보철시술비지원서비스",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "관할 보건소 방문 신청",
+    "관할 보건지소 및 보건진료소 방문 신청",
+    "관할 읍면 사무소 방문 신청"
   ],
   "id": "gov24-542000000122",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -50,9 +66,9 @@
   "sourceId": "542000000122",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 고성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 의치보철 및 임플란트 지원",
-    "신청 기간: 연초~예산소진시"
+    "경상남도 고성군에서 저소득층을 대상으로 의치보철 및 임플란트 시술비를 지원합니다.",
+    "3년 이상 고성군 주소를 둔 만 50세 이상 의료급여 및 차상위경감대상자가 신청할 수 있습니다.",
+    "관할 보건소, 보건지소, 보건진료소 또는 읍면 사무소를 방문하여 신청하면 됩니다."
   ],
   "title": "저소득층 의치보철 시술비 지원 서비스",
   "verifiedAt": "2026-11-29"

@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,21 +18,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "1인 자영업자 고용·산재보험료 지원신청서",
+    "개인정보수집이용 및 제3자제공동의서",
+    "사업자등록증 또는 사업자등록증명원 사본",
+    "사업주 명의 통장 사본(스마트폰 캡처본도 인정)",
+    "건강보험자격득실확인서 사본"
+  ],
   "eligibility": [
     "고용보험 또는 산재보험에 기(신규) 가입한 광주 소재 1인 자영업자",
-    "(공동사업자의 경우 대표 1인만 지원)"
+    "공동사업자의 경우 대표 1인만 지원"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "cdc0c7247ed0d1d8",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "2026. 2. ~ (예산소진시 마감)입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "고용보험료 납부액의 20%, 산재보험료 납부액의 50%를 지원합니다.",
+      "q": "지원 금액은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "1인자영업자사회보험료지원",
   "howToApply": [
-    "기타 온라인신청"
+    "고용·산재보험료 납입",
+    "광주기업지원시스템(https://www.gjbizinfo.or.kr/)을 통해 지원신청(1회)"
   ],
   "id": "gov24-629000000193",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -45,17 +61,18 @@
   },
   "regionDetail": null,
   "regions": [
-    "전남"
+    "전남",
+    "광주"
   ],
   "seriesKey": null,
   "source": "gov24",
-  "sourceHash": "3ae342ef6e6ed45c",
+  "sourceHash": "cdc0c7247ed0d1d8",
   "sourceId": "629000000193",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: ❍ 지원대상 : 1인자영업자 (고용∙산재보험 旣 가입자 및 신규가입자) ",
-    "신청 기간: 2026. 2. ~ (예산소진시 마감)"
+    "고용보험 또는 산재보험에 가입한 광주 소재 1인 자영업자를 지원합니다.",
+    "고용보험료 납부액의 20%와 산재보험료 납부액의 50%를 지원합니다.",
+    "광주기업지원시스템을 통해 2026년 2월부터 예산 소진 시까지 신청할 수 있습니다."
   ],
   "title": "1인 자영업자 사회보험료 지원",
   "verifiedAt": "2026-11-29"

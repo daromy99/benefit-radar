@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 강서구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "보험금청구서 (강서구청 홈페이지에서 다운로드 가능 https://www.gangseo.seoul.kr/gs031202)",
+    "개인정보처리동의서 (강서구청 홈페이지에서 다운로드 가능 https://www.gangseo.seoul.kr/gs031202)",
+    "강서구 생활안전보험 상담센터 유선 확인 후 필요서류 확인 (1522-3556)"
+  ],
   "eligibility": [
     "강서구에 주민등록이 되어있는 모든구민(등록 외국인, 거소등록동포 포함)",
-    "사고 당시 강서구로 주소지가 등록된 모든 구민",
-    "※ 전·출입에 따른 자동가입 및 해지"
+    "사고 당시 강서구로 주소지가 등록된 모든 구민"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "932d5ad071cf74b8",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "강서구 전액부담으로 무료입니다.",
+      "q": "보험료는 얼마인가요?"
+    },
+    {
+      "a": "2024. 2. 1. 이후 발생한 사고에 대하여 사고일로부터 3년 이내 청구 가능합니다.",
+      "q": "청구 기간은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "구민생활안전보험",
   "howToApply": [
-    "직접입력"
+    "보험사 콜센터(1522-3556) 상담원 안내 후 필요서류 확인",
+    "팩스(0507-774-0662) 또는 이메일(simin@siminins.co.kr)로 서류 직접 제출"
   ],
   "id": "gov24-315000000277",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -52,9 +65,9 @@
   "sourceId": "315000000277",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 강서구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 정 의 : 일상생활 속 예상치 못한 사고로 피해를 입은 구민에게 보상금을 지원하는 보험제도",
-    "신청 기간: 사고발생일(2024. 2. 1. 이후 발생한 사고부터 접수가능)로부터 3년이내 신청 가능"
+    "강서구에 주민등록이 되어 있는 모든 구민은 일상생활 속 예상치 못한 사고로 피해를 입었을 때 보상금을 지원받을 수 있습니다.",
+    "사고 발생 지역은 전국(국내)이며 보장기간은 2026. 2. 1.(00시) ~ 2027. 1. 31.(24시)입니다.",
+    "사고발생일(2024. 2. 1. 이후 발생한 사고부터 접수가능)로부터 3년 이내에 보험사에 직접 신청할 수 있습니다."
   ],
   "title": "서울특별시 강서구 구민 생활안전보험",
   "verifiedAt": "2026-11-29"

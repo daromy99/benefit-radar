@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 단양군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,24 +16,24 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "공고문 구비서류"
+  ],
   "eligibility": [
-    "대 상 자",
     "관내 고등학교 졸업(재수생, 검정고시 포함)",
     "대학교 2년제 이상 입학",
-    "지급기준일: 학교별 3학년(1년) 동안 단양에 주민등록 된 사람",
-    "모두 충족시 선발/ 예외 사항은 이사회를 거쳐 선발"
+    "학교별 3학년(1년) 동안 단양에 주민등록 된 사람"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b6983807985c527e",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "대학신입생입학축하금지원",
   "howToApply": [
-    "직접입력"
+    "직접 또는 등기우편 제출"
   ],
   "id": "gov24-448000000658",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -54,9 +54,9 @@
   "sourceId": "448000000658",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 단양군에서 안내하는 지원사업입니다.",
-    "지원 내용: 지역의 우수한 인재를 양성하고 대학교 진학을 함께 축하하고자 대학생 입학축하금을 지원",
-    "신청 기간: 매년 3월 초~ 12월 말(예산 소진시 조기종료)"
+    "충청북도 단양군에서 대학 신입생을 위한 입학축하금을 지원합니다.",
+    "관내 고등학교를 졸업하고 2년제 이상 대학교에 입학한 학생이 대상입니다.",
+    "매년 3월 초부터 12월 말까지 직접 또는 등기우편으로 신청할 수 있습니다."
   ],
   "title": "대학 신입생 입학축하금 지원",
   "verifiedAt": "2026-11-29"

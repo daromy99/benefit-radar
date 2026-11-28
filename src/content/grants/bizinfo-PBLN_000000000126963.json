@@ -1,10 +1,10 @@
 {
   "agency": "산업통상부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126963",
   "audiences": [
@@ -18,9 +18,10 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "공고일 기준 사업자등록증상 본사, 지사, 공장 또는 기업부설연구소 중 1개 이상이 경상남도 창원특례시에 소재하고 관내 의료ㆍ바이오 산업을 영위하고 있거나 의료ㆍ바이오산업으로 전환 예정인 전ㆍ후방 기업 등",
+    "공고일 기준 창원특례시 외 지역에 소재하나, 협약체결일로부터 사업 종료일 전까지 본사ㆍ공장ㆍ연구소 중 1개 이상을 창원특례시로 이전할 예정인 의료ㆍ바이오 관련 기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7ee2d6b2484d0cc9",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
@@ -29,7 +30,7 @@
     "이메일 접수 (yjjung@kothea.or.kr)"
   ],
   "id": "bizinfo-PBLN_000000000126963",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -50,9 +51,9 @@
   "sourceId": "PBLN_000000000126963",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126963",
   "summary3": [
-    "산업통상부에서 안내하는 지원사업입니다.",
-    "지원 내용: 산업통상부가 지원하고 한국전기연구원이 주관하는 「AIㆍ빅데이터 기반 의료ㆍ바이오 첨단기기 연구제조센터 구축」사업의 일환으로, 창원 관내 의료기기ㆍ업종전환 기업의 제품 및 개발 부품ㆍ모듈의 인증ㆍ인허가 획득을 위해, 개발단계부터 해외진출까지 고려한 국…",
-    "신청 기간: 예산 소진시까지"
+    "산업통상부와 한국전기연구원은 창원 관내 의료기기 및 업종전환 기업을 대상으로 인증시험 기술지원을 제공합니다.",
+    "개발단계부터 해외진출을 고려한 국제기준 및 국제표준을 적용한 맞춤형 인증시험 기술지원을 지원합니다.",
+    "신청 기간은 예산 소진 시까지이며 이메일을 통해 접수할 수 있습니다."
   ],
   "title": "의료기기ㆍ바이오 부품ㆍ모듈 인증시험 기술지원 참여기업 모집 수정 공고(AIㆍ빅데이터 기반 의료ㆍ바이오 첨단기기 연구제조센터 구축)",
   "verifiedAt": "2026-11-29"

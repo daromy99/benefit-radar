@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 서산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,32 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "신분증"
+  ],
   "eligibility": [
     "만 19세 이상"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b6723a90216ac409",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시 및 명절 모두 10%입니다.",
+      "q": "상품권 할인율은 얼마인가요?"
+    },
+    {
+      "a": "상시 40만원, 명절 50만원입니다.",
+      "q": "1인 월 구입한도액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역사랑상품권서산사랑상품권",
   "howToApply": [
-    "방문신청||직접입력"
+    "지류상품권: 관내 농협, 새마을금고, 신협, 하나은행, 산림조합, 서산우체국, 수협 방문 구입",
+    "모바일상품권: 지역상품권 chak 어플에서 구입"
   ],
   "id": "gov24-453000000196",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -50,9 +62,9 @@
   "sourceId": "453000000196",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 서산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 상품권 할인율: 상시, 명절 10%",
-    "신청 기간: 매월 선착순 판매"
+    "충청남도 서산시에서 지역사랑상품권(서산사랑상품권)을 매월 선착순 판매합니다.",
+    "상품권 할인율은 상시와 명절 모두 10%입니다.",
+    "만 19세 이상이면 신청할 수 있습니다."
   ],
   "title": "지역사랑상품권(서산사랑상품권)",
   "verifiedAt": "2026-11-29"

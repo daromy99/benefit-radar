@@ -1,10 +1,10 @@
 {
   "agency": "울산광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126712",
   "audiences": [
@@ -18,18 +18,23 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "상시근로자 5인 이상 500인 이하인 울산 소재 자동차 부품 업종"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4b006d14c645a704",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "예산 소진시까지 신청할 수 있습니다.",
+      "q": "신청 기간은 언제까지인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "자동차부품업종안전관리인력고용지원사업참여기업모집수정공고지역산업맞춤형일자리지원사업자율계정",
   "howToApply": [
     "이메일 접수 (car@ubpi.or.kr)"
   ],
   "id": "bizinfo-PBLN_000000000126712",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -50,9 +55,9 @@
   "sourceId": "PBLN_000000000126712",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126712",
   "summary3": [
-    "울산광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: 울산지역 자동차 부품업종 안전관리 인력의 지역정착ㆍ장기근속 유도 및 안정적 고용 구조 강화를 위한「자동차 부품업종 안전관리 인력 고용지원 사업」참여기업을 다음과 같이 모집하오니 많은 신청 바랍니다.",
-    "신청 기간: 예산 소진시까지"
+    "울산 소재 자동차 부품업종 중소기업을 대상으로 안전관리 인력 고용지원사업 참여기업을 모집합니다.",
+    "안전관리 인력 채용장려금, 업무 추가 수행지원, 장기근속 지원금 등을 지원합니다.",
+    "신청은 예산 소진시까지 이메일(car@ubpi.or.kr)로 접수할 수 있습니다."
   ],
   "title": "[울산] 2026년 자동차 부품업종 안전관리 인력 고용지원사업 참여기업 모집 수정 공고(지역ㆍ산업맞춤형 일자리지원 사업(자율계정))",
   "verifiedAt": "2026-11-29"

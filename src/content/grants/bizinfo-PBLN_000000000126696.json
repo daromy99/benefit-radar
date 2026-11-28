@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126696",
   "audiences": [
@@ -20,20 +20,20 @@
   ],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "도내 소재(본사 또는 공장) 중소기업",
+    "은행 여신규정에 의한 담보능력 보유 기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4e04a1cf34a4606e",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "5차중소기업육성자금지원변경계획공고",
   "howToApply": [
-    "온라인 또는 방문 접수",
-    "온라인 : 융자관리시스템",
-    "방문 : 각 시군 중소기업육성자금 관련 부서"
+    "온라인: 융자관리시스템 접수",
+    "방문: 각 시군 중소기업육성자금 관련 부서 접수"
   ],
   "id": "bizinfo-PBLN_000000000126696",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -54,9 +54,9 @@
   "sourceId": "PBLN_000000000126696",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126696",
   "summary3": [
-    "강원특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: 「강원특별자치도 중소기업육성기금 설치 및 운용 조례」 제10조의 규정에 따라「2026년 강원특별자치도 중소기업육성자금 지원 변경계획」을 다음과 같이 변경하여 공고합니다.",
-    "신청 기간: 예산 소진시까지"
+    "강원특별자치도가 2026년 5차 중소기업육성자금 지원 변경계획을 공고했습니다.",
+    "도내에 본사 또는 공장을 둔 중소기업 중 은행 여신규정에 따른 담보능력을 보유한 기업을 대상으로 합니다.",
+    "신청은 예산 소진 시까지 온라인 융자관리시스템 또는 시·군 관련 부서 방문을 통해 가능합니다."
   ],
   "title": "[강원] 2026년 5차 중소기업육성자금 지원 변경계획 공고",
   "verifiedAt": "2026-11-29"

@@ -1,9 +1,9 @@
 {
   "agency": "부산광역시 서구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
     "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
@@ -19,20 +19,33 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "서구에 1년 이상 주민등록을 둔 연나이 19세 ~ 39세 미취업, 사업자 등록 사실이 없는 청년"
+  "documents": [
+    "공고문 및 신청 사이트 내 안내 참조"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "서구에 1년 이상 주민등록을 둔 청년",
+    "연나이 19세 ~ 39세 청년",
+    "미취업자 및 사업자 등록 사실이 없는 자"
+  ],
+  "enrichedHash": "87d6605ed100b417",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "1인당 연 1회 20만원 한도로 지원됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "네, 여러 시험 합산이 가능합니다.",
+      "q": "여러 시험의 응시료를 합산할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청년자격증응시료지원",
   "howToApply": [
-    "기타 온라인신청"
+    "사이트 내 온라인 신청 (https://www.bsseogu.go.kr/index.bsseogu?menuCd=DOM_000000102001005000)"
   ],
   "id": "gov24-326000000247",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -53,9 +66,9 @@
   "sourceId": "326000000247",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시 서구에서 안내하는 지원사업입니다.",
-    "지원 내용: 1인당 연 1회 20만원 한도 응시료 지원 (여러 시험 합산 가능)",
-    "신청 기간: 20260201~20261215"
+    "부산광역시 서구는 청년을 대상으로 자격증 응시료를 지원합니다.",
+    "1인당 연 1회 20만원 한도로 여러 시험 응시료를 합산하여 지원합니다.",
+    "신청 기간은 20260201부터 20261215까지입니다."
   ],
   "title": "서구 청년 자격증 응시료 지원",
   "verifiedAt": "2026-11-29"

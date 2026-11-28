@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 고흥군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신청서",
+    "개인정보제공동의서",
+    "시설공사 계약서 및 견적서",
+    "주민등록초본",
+    "가족관계증명서"
+  ],
   "eligibility": [
     "타 시군에서 1년 이상 거주하다 고흥군으로 전입한 지 5년 이내인 69세 이하인 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "1e32bc3bfe69254e",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능하나 예산소진 시 조기마감됩니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "전기, 통신, 상수도 등 생활기반시설 조성 지원(5백만원)을 받을 수 있습니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "귀농귀촌인삶터기반지원",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 읍면사무소 방문 신청"
   ],
   "id": "gov24-488000000109",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -50,9 +65,9 @@
   "sourceId": "488000000109",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 고흥군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 생활기반시설 조성 지원",
-    "신청 기간: 상시신청 가능하나 예산소진 시 조기마감"
+    "전남광주통합특별시 고흥군에서 귀농·귀촌인의 삶터기반 지원사업을 진행합니다.",
+    "타 시군에서 1년 이상 거주하다 고흥군으로 전입한 지 5년 이내인 69세 이하인 자가 신청할 수 있습니다.",
+    "상시신청 가능하나 예산소진 시 조기마감됩니다."
   ],
   "title": "귀농·귀촌인 삶터기반 지원",
   "verifiedAt": "2026-11-29"

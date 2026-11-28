@@ -1,10 +1,10 @@
 {
   "agency": "경상남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,29 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "자영업자 고용보험 및 중소기업사업주 산재보험에 가입한 경남도내 소상공인"
+  "documents": [
+    "신청서",
+    "개인정보동의서",
+    "사업자등록증",
+    "본인 통장사본",
+    "고용·산업재해보상보험가입증명원",
+    "중소기업확인서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "자영업자 고용보험에 가입한 경남도내 소상공인",
+    "중소기업사업주 산재보험에 가입한 경남도내 소상공인"
+  ],
+  "enrichedHash": "a5b20fff39316f68",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "소상공인고용및산재보험료지원",
   "howToApply": [
-    "기타 온라인신청"
+    "인터넷 검색창에 경남바로서비스 입력",
+    "회원가입 후 신청"
   ],
   "id": "gov24-648000001087",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -52,9 +61,9 @@
   "sourceId": "648000001087",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도에서 안내하는 지원사업입니다.",
-    "지원 내용: - 고용보험료 지원 : 납부한 월 고용보험료의 전 등급 20%, 3년간(분기별 환급)",
-    "신청 기간: 2026. 2.~예산소진 시까지"
+    "자영업자 고용보험 및 중소기업사업주 산재보험에 가입한 경남도내 소상공인을 지원합니다.",
+    "고용보험료는 납부한 월 고용보험료의 전 등급 20%를 3년간 분기별 환급합니다.",
+    "산재보험료는 등급별로 30%에서 50%를 3년간 분기별 환급합니다."
   ],
   "title": "경상남도 소상공인 고용 및 산재보험료 지원",
   "verifiedAt": "2026-11-29"

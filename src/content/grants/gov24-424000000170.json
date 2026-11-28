@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 삼척시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "농업용 대형 농기계(트랙터,이앙기,콤바인,스키드로더)를 소유하고 있는 관내 농업인"
+  "documents": [
+    "보상금청구서",
+    "정비확인서",
+    "통장사본",
+    "수리사진",
+    "세금계산서, 카드영수증, 현금영수증 중 택일 제출",
+    "면세유확인서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "농업용 대형 농기계(트랙터, 이앙기, 콤바인, 스키드로더)를 소유하고 있는 관내 농업인"
+  ],
+  "enrichedHash": "d7f402448b36ee74",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매년 1월부터 당해 확보한 예산 소진 시까지입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "최대 40만원 부품비가 농가에 지원되며, 기종별 연 20만원 이하입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "대형농기계수리비지원",
   "howToApply": [
-    "방문신청"
+    "읍면동 산업부서 방문 신청"
   ],
   "id": "gov24-424000000170",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -50,9 +66,9 @@
   "sourceId": "424000000170",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 삼척시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 최대 40만원 부품비 농가 지원",
-    "신청 기간: 매년 1월부터 당해 확보한 예산소진시까지"
+    "농업용 대형 농기계를 소유한 관내 농업인을 대상으로 부품비를 지원합니다.",
+    "트랙터, 이앙기, 콤바인, 스키드로더 등 4개 기종이 지원 대상입니다.",
+    "매년 1월부터 예산 소진 시까지 읍면동 산업부서에서 방문 신청을 받습니다."
   ],
   "title": "대형농기계 수리비 지원",
   "verifiedAt": "2026-11-29"

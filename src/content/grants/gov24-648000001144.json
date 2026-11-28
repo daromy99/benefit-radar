@@ -1,10 +1,10 @@
 {
   "agency": "경상남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,29 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "도내 시군 동물보호센터에서 유기유실동물*을 반려목적으로 입양하려는 도민으로 동물등록*(내장형)을 완료한 입양자",
-    "동물보호법 제20조에 따라 지자체장이 소유권을 취득한 동물",
-    "동물보호법 시행령 제6조에 따른 비영리법인 단체가 동물보호센터로부터 기증받은 동물을 개인에게 분양한 경우, 입양자가 동물등록 후 신청가능(동물보호 법인·단체는 지원대상 아님"
+  "documents": [
+    "분양확인서 사본",
+    "입금통장사본",
+    "신분증(주민등록증, 운전면허증 등)",
+    "동물등록증 사본"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "eligibility": [
+    "도내 시군 동물보호센터에서 유기유실동물을 반려목적으로 입양하려는 도민",
+    "동물등록(내장형)을 완료한 입양자",
+    "동물보호 법인·단체로부터 기증받은 동물을 개인에게 분양받아 동물등록을 완료한 입양자"
+  ],
+  "enrichedHash": "db612029802511e0",
+  "exclusions": [
+    "동물보호 법인·단체는 지원대상 아님"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "유기동물입양장려금지원",
   "howToApply": [
-    "방문신청"
+    "입양 후 6개월 이내 동물보호센터 또는 해당 시군 담당자 방문신청"
   ],
   "id": "gov24-648000001144",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -52,9 +59,9 @@
   "sourceId": "648000001144",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도에서 안내하는 지원사업입니다.",
-    "지원 내용: 도내 시군 동물보호센터의 보호동물(유기·유실동물)을 반려의 목적으로 입양하려는 자로서",
-    "신청 기간: 입양 후 6개월 이내(시군별 사업량 소진 시까지)"
+    "경상남도 내 시군 동물보호센터의 유기·유실동물을 반려 목적으로 입양하려는 도민을 대상으로 합니다.",
+    "동물등록(내장형)을 완료한 입양자에게 입양장려금을 제공합니다.",
+    "입양 후 6개월 이내에 동물보호센터 또는 해당 시군 담당자를 방문하여 신청할 수 있습니다."
   ],
   "title": "유기동물 입양장려금 지원",
   "verifiedAt": "2026-11-29"

@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126835",
   "audiences": [
@@ -18,22 +18,21 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "중소기업",
+    "주 사업장이 도내에 위치한 즉석판매제조가공업, 식품제조가공업, 건강기능식품 제조가공업 등록을 마친 식품기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "acb4b61e803fbb85",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전남광주제작장비사용수수료지원사업농식품업체모집공고",
   "howToApply": [
     "우편, 방문, 이메일 접수",
-    "접수처 : (58275) 전라남도 순천시 승주읍 승주로 538-4, 2층 전략기획팀 시제품 제작 장비사용 수수료 담당자 앞",
-    "이메일 : db1533@ffic.kr",
-    "※ 반드시 메일 제목을 준수하시기를 바랍니다.",
-    "ㆍ제목 : (시제품제작장비사용수수료신청서)"
+    "접수처: (58275) 전라남도 순천시 승주읍 승주로 538-4, 2층 전략기획팀 시제품 제작 장비사용 수수료 담당자 앞",
+    "이메일: db1533@ffic.kr (메일 제목: (시제품제작장비사용수수료신청서))"
   ],
   "id": "bizinfo-PBLN_000000000126835",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -46,17 +45,18 @@
   },
   "regionDetail": null,
   "regions": [
-    "전남"
+    "전남",
+    "광주"
   ],
   "seriesKey": "bizinfo:전남광주제작장비사용수수료지원사업농식품업체모집공고",
   "source": "bizinfo",
-  "sourceHash": "f2176e02b6d65667",
+  "sourceHash": "acb4b61e803fbb85",
   "sourceId": "PBLN_000000000126835",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126835",
   "summary3": [
-    "전남광주통합특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: 2026년도 전라남도가 지원하는 시제품 제작 장비사용 수수료 지원사업 수행기관으로 지정된 (재)남해안권발효식품산업지원센터에서 농식품업체를 대상으로 모집을 안내하오니, 해당 참여를 희망하는 전남지역 농식품업체의 많은 신청 바랍니다.",
-    "신청 기간: 예산 소진시까지"
+    "전라남도가 지원하는 2026년 제작 장비사용 수수료 지원사업의 농식품업체 모집 공고입니다.",
+    "주 사업장이 도내에 위치한 즉석판매제조가공업, 식품제조가공업, 건강기능식품 제조가공업 등록을 마친 식품기업인 중소기업이 지원 대상입니다.",
+    "신청기간은 예산 소진시까지이며 우편, 방문, 이메일로 접수할 수 있습니다."
   ],
   "title": "[전남광주] 2026년 제작 장비사용 수수료 지원사업 농식품업체 모집 공고",
   "verifiedAt": "2026-11-29"

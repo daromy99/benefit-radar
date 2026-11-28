@@ -1,10 +1,10 @@
 {
   "agency": "산업통상부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126715",
   "audiences": [
@@ -18,18 +18,20 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "기업, 대학, 연구기관, 의료기관 (산업기술혁신사업 공통 운영요령 제2조)",
+    "주관연구개발기관 및 공동연구개발기관 중 국내기업은 접수마감일 현재 사업자등록증 및 법인등기부등본 기준으로 창업 1년 이상 경과",
+    "한국산업기술진흥협회가 발급한 기업부설연구소 인정서 보유 국내사업자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "0179630f68611325",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "산업기술국제협력양자스페인접수공고",
   "howToApply": [
-    "온라인 접수 (한국산업기술진흥원)"
+    "한국산업기술진흥원 온라인 접수"
   ],
   "id": "bizinfo-PBLN_000000000126715",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -50,9 +52,9 @@
   "sourceId": "PBLN_000000000126715",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126715",
   "summary3": [
-    "산업통상부에서 안내하는 지원사업입니다.",
-    "지원 내용: 산업통상부 공고 제 2026-165호(2026년 3월 9일)과 관련하여 「2026년 산업기술국제협력사업(양자-스페인)」 접수 일정을 다음과 같이 안내하오니 관심있는 기관은 관련 규정 및 절차에 따라 기한내 신청하여 주시기 바랍니다.",
-    "신청 기간: 2026-09-21 ~ 2027-01-28"
+    "2026년 산업기술국제협력사업(양자-스페인) 접수 공고입니다.",
+    "신청 기간은 2026-09-21부터 2027-01-28까지입니다.",
+    "한국산업기술진흥원을 통해 온라인으로 신청할 수 있습니다."
   ],
   "title": "2026년 산업기술국제협력(양자-스페인) 접수 공고",
   "verifiedAt": "2026-11-29"

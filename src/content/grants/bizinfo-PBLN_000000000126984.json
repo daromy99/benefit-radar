@@ -1,10 +1,10 @@
 {
   "agency": "충청남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126984",
   "audiences": [
@@ -18,20 +18,26 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "중소기업",
+    "당진시 소재 철강산업 및 전ㆍ후방 기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "136934705f2f8f68",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "예산 소진시까지입니다.",
+      "q": "신청 기간은 언제까지인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "당진시3차철강산업및전후방연관기업통합모집공고지역산업위기대응맞춤형지원사업",
   "howToApply": [
     "이메일 및 방문 접수",
-    "※ 지원분야별 접수처 상이하므로 자세한 신청방법 공고문 참조",
-    "※ 봉투 겉면에 “2026년 당진시 지역산업위기대응 맞춤형 지원사업” 반드시 표기"
+    "지원분야별 접수처 상이하므로 자세한 신청방법 공고문 참조",
+    "봉투 겉면에 2026년 당진시 지역산업위기대응 맞춤형 지원사업 반드시 표기"
   ],
   "id": "bizinfo-PBLN_000000000126984",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -52,9 +58,9 @@
   "sourceId": "PBLN_000000000126984",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126984",
   "summary3": [
-    "충청남도에서 안내하는 지원사업입니다.",
-    "지원 내용: 「지역산업위기 대응 및 지역경제 회복을 위한 특별법」에 따라 당진 철강산업의 위기 극복과 지속가능한 산업생태계 조성을 위해 맞춤형 기업지원 및 인력양성 사업을 추진하오니, 역량 있는 기업의 많은 참여를 바랍니다.",
-    "신청 기간: 예산 소진시까지"
+    "당진시 소재 철강산업 및 전ㆍ후방 기업을 대상으로 맞춤형 기업지원 및 인력양성 사업을 추진합니다.",
+    "맞춤형 기업지원은 시제품 제작, 첨단기술 지도, 시험ㆍ분석ㆍ평가ㆍ인증, 특허 획득, 경영ㆍ이차보전 컨설팅을 지원합니다.",
+    "맞춤형 인력양성은 산업 맞춤형 교육, 실습형 프로그램, 자유제안 교육을 지원합니다."
   ],
   "title": "[충남] 당진시 2026년 3차 철강산업 및 전ㆍ후방 연관기업 통합모집 공고(지역산업위기대응 맞춤형 지원사업)",
   "verifiedAt": "2026-11-29"

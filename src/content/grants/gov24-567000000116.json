@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 창원시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,24 +20,26 @@
     "loan",
     "housing"
   ],
-  "documents": [],
-  "eligibility": [
-    "(주소) 주민등록상 창원시 거주 무주택 임차인",
-    "(보험) 신청일 기준 보증 효력이 유효한 전세보증금반환보증 가입자(보증료 납부 완료자)",
-    "(주택) 창원시 소재 임차보증금 3억 원 이하 주거용 주택",
-    "(소득) 연소득 (청년)5천만원, (청년 외)6천만원, (신혼부부)7.5천만원 이하",
-    "※ 지원 제외 대상 공고문 등 확인"
+  "documents": [
+    "모든 제출 서류는 반드시 발급용으로 제출"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "주민등록상 창원시 거주 무주택 임차인",
+    "신청일 기준 보증 효력이 유효한 전세보증금반환보증 가입자(보증료 납부 완료자)",
+    "창원시 소재 임차보증금 3억 원 이하 주거용 주택",
+    "연소득 청년 5천만 원, 청년 외 6천만 원, 신혼부부 7.5천만 원 이하"
+  ],
+  "enrichedHash": "55d5a1132fd8b5c4",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전세보증금반환보증보증료지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "방문 접수 : 주택소재지 구청 건축허가과",
+    "온라인 접수 : 정부24, 안심전세포털, 경남바로서비스"
   ],
   "id": "gov24-567000000116",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -58,9 +60,9 @@
   "sourceId": "567000000116",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 창원시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 전세보증금반환보증 보증료 지원(최대 40만원)",
-    "신청 기간: 2026.02.02.(월) ~ 예산 소진 시까지"
+    "경상남도 창원시에서 전세보증금반환보증 보증료 지원 사업을 진행합니다.",
+    "주민등록상 창원시 거주 무주택 임차인을 대상으로 최대 40만 원까지 보증료를 지원합니다.",
+    "신청 기간은 2026.02.02.(월)부터 예산 소진 시까지입니다."
   ],
   "title": "전세보증금반환보증 보증료 지원",
   "verifiedAt": "2026-11-29"

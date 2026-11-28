@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125865",
   "audiences": [
@@ -18,18 +18,27 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "도내 중소 수출(예정) 제조기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d1ac11809d4130e4",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "예산 소진시까지 신청할 수 있습니다.",
+      "q": "신청 기간은 언제까지인가요?"
+    },
+    {
+      "a": "무역실무, 통관, 해외 인증·규격, 해외전자상거래 분야의 수출 전문가 컨설팅을 무상으로 지원합니다.",
+      "q": "어떤 분야의 컨설팅을 지원받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "수출통합지원센터수출애로해소전문가컨설팅지원사업참여기업모집공고",
   "howToApply": [
-    "온라인 접수(전북특별자치도 수출통합지원시스템)"
+    "전북특별자치도 수출통합지원시스템을 통한 온라인 접수"
   ],
   "id": "bizinfo-PBLN_000000000125865",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -50,9 +59,9 @@
   "sourceId": "PBLN_000000000125865",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125865",
   "summary3": [
-    "전북특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: (재)전북특별자치도경제통상진흥원에서는 도내 중소제조기업의 수출 고충 해소를 위한 컨설팅 지원사업의 참여기업을 아래와 같이 모집하오니 많은 관심과 참여 바랍니다.",
-    "신청 기간: 예산 소진시까지"
+    "전북특별자치도 내 중소 수출(예정) 제조기업을 대상으로 수출애로 해소 전문가 컨설팅을 무상으로 지원합니다.",
+    "관세사, 변리사 등 수출 전문가가 무역실무, 통관, 해외 인증·규격, 해외전자상거래 분야를 컨설팅합니다.",
+    "신청은 전북특별자치도 수출통합지원시스템을 통해 온라인으로 접수하며 예산 소진 시까지 진행됩니다."
   ],
   "title": "[전북] 수출통합지원센터 수출애로 해소 전문가 컨설팅 지원사업 참여기업 모집 공고",
   "verifiedAt": "2026-11-29"

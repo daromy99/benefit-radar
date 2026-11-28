@@ -1,10 +1,10 @@
 {
   "agency": "경기도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127492",
   "audiences": [
@@ -18,18 +18,23 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "화성시 관내 상시근로자 수 50인 미만 제조업 중소사업장"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4d8a1bc813537787",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "일반개선형(기업당 최대 100만원), 화재예방형(기업당 최대500만원), 시설개선형(기업당 최대 1000만원)이 있습니다.",
+      "q": "지원 유형은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "화성시안전up현장개선지원사업모집연장공고",
   "howToApply": [
-    "온라인 접수 (화성시 기업지원플랫폼)"
+    "화성시 기업지원플랫폼을 통한 온라인 접수"
   ],
   "id": "bizinfo-PBLN_000000000127492",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -50,9 +55,9 @@
   "sourceId": "PBLN_000000000127492",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127492",
   "summary3": [
-    "경기도에서 안내하는 지원사업입니다.",
-    "지원 내용: 화성산업진흥원(HIPA)에서는 화성산업안전지킴의 현장진단을 통해 도출된 위험요인을 분석하고 기업특성에 맞는 맞춤형 현장개선 추진을 수행하여 실효성 있는 산업재해 예방효과 도모를 위한 “2026년 안전-Up 현장개선 지원사업”을 시행합니다. 관내 50…",
-    "신청 기간: 2026-10-26 ~ 2027-11-30"
+    "화성시 관내 상시근로자 수 50인 미만 제조업 중소사업장을 대상으로 한 안전-Up 현장개선 지원사업 모집 연장 공고입니다.",
+    "화성산업안전지킴의 현장진단 위험요인 분석을 바탕으로 맞춤형 현장개선을 추진하여 산업재해 예방을 도모합니다.",
+    "일반개선형, 화재예방형, 시설개선형으로 나누어 지원하며, 화성시 기업지원플랫폼을 통해 온라인으로 신청할 수 있습니다."
   ],
   "title": "[경기] 화성시 2026년 안전-Up 현장개선 지원사업 모집 연장 공고",
   "verifiedAt": "2026-11-29"

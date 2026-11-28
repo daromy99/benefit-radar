@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 북구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,20 +19,33 @@
     "cash",
     "loan"
   ],
-  "documents": [],
-  "eligibility": [
-    "북구 저신용 소상공인"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "북구 저신용 소상공인(5등급 이하)"
+  ],
+  "enrichedHash": "6ce1eee3976331ea",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "햇살론일반, 햇살론특례, 포용금융특별대출, KJ새희망홀씨Ⅱ 상품이 대상입니다.",
+      "q": "어떤 대출 상품이 지원 대상인가요?"
+    },
+    {
+      "a": "광주은행입니다.",
+      "q": "취급기관은 어디인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저신용소상공인포용금융이차보전지원",
   "howToApply": [
-    "방문신청"
+    "취급은행 방문 상담",
+    "(필요시) 서민금융진흥원 추천서 발급",
+    "대출실행"
   ],
   "id": "gov24-582000000002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -45,17 +58,17 @@
   },
   "regionDetail": "북구",
   "regions": [
-    "전남"
+    "광주"
   ],
   "seriesKey": null,
   "source": "gov24",
-  "sourceHash": "75a48fe6d1230727",
+  "sourceHash": "6ce1eee3976331ea",
   "sourceId": "582000000002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 북구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상 : 북구 저신용 소상공인(5등급 이하)",
-    "신청 기간: 2026.3.3.~ 자금 소진 시"
+    "북구 저신용 소상공인을 대상으로 이차보전을 지원합니다.",
+    "금융기관 취급 서민금융형 상품의 신규 대출 이자를 1년간 5% 지원합니다.",
+    "신청은 2026.3.3.부터 자금 소진 시까지 취급은행 방문을 통해 진행합니다."
   ],
   "title": "북구 저신용 소상공인 포용금융 이차보전 지원",
   "verifiedAt": "2026-11-29"

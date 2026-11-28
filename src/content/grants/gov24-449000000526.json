@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 천안시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,21 +18,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "[저소득층 노인 의치, 임플란트 의료비 지원]",
-    "(대상) 65세 이상 노인 중 의료급여수급자(1,2종), 차상위본인부담경감자(천안시 1년 이상 거주자)"
+  "documents": [
+    "행정정보이용공동동의서",
+    "신청서 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "65세 이상 노인 중 의료급여수급자(1,2종)",
+    "차상위본인부담경감자(천안시 1년 이상 거주자)"
+  ],
+  "enrichedHash": "a11c5433e5842147",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청, 선착순 마감입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "완전의치, 부분의치 및 지대치(최대 6개) 본인부담금(1인 300만원 한도)과 임플란트 급여에 대한 본인부담금(평생 2개)을 지원합니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "동남구저소득층노인치과의료비지원",
   "howToApply": [
-    "방문신청"
+    "보건소 전화예약",
+    "방문접수(검진 및 서류작성 등)",
+    "협약 치과 치료",
+    "보건소에서 협약 치과에 의료비 지급"
   ],
   "id": "gov24-449000000526",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -53,9 +68,9 @@
   "sourceId": "449000000526",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 천안시에서 안내하는 지원사업입니다.",
-    "지원 내용: [저소득층 노인 의치, 임플란트 의료비 지원]",
-    "신청 기간: 상시신청, 선착순 마감"
+    "충청남도 천안시에서 저소득층 노인을 위한 치과의료비 지원 사업을 상시 신청 및 선착순 마감으로 진행합니다.",
+    "65세 이상 노인 중 의료급여수급자와 천안시 1년 이상 거주 차상위본인부담경감자를 대상으로 합니다.",
+    "의치 및 임플란트 의료비 본인부담금을 지원합니다."
   ],
   "title": "(동남구) 저소득층 노인 치과의료비 지원",
   "verifiedAt": "2026-11-29"

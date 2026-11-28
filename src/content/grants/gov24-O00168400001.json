@@ -1,10 +1,10 @@
 {
   "agency": "재단법인전남광주통합특별시중소기업일자리경제진흥원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,28 +18,34 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "[서식1] 참여 신청서 및 개인정보 이용 동의서",
+    "응시 확인서(자격시험명, 자격시험 응시료, 응시일자 표기 필수)",
+    "결제 영수증(자격증 응시료 증빙용)",
+    "신청자 본인 통장 사본"
+  ],
   "eligibility": [
-    "필수요건",
     "신청일 기준 전라남도 거주자",
     "공고일 기준 만 18세 이상 미취업자",
     "워크넷 유효 구직신청자",
-    "제외대상",
+    "국가기술자격 및 국가전문자격 시험 응시자"
+  ],
+  "enrichedHash": "a57f1dbb225e16aa",
+  "exclusions": [
     "재직 중인 자",
     "시험 접수 후 미응시자",
     "국민취업지원제도, 실업급여, 기타 구직활동수당 등 타 사업 참여자",
     "제출서류 미충족자, 사업의 운영목적에 부합되지 않는 자 등"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "구직자자격증취득지원",
   "howToApply": [
-    "방문신청||직접입력"
+    "방문신청: 전남일자리플랫폼 전남일자리종합센터 (동부) 또는 전남일자리종합센터 (서부)",
+    "이메일 신청: jnjob@naver.com"
   ],
   "id": "gov24-O00168400001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -60,9 +66,9 @@
   "sourceId": "O00168400001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "재단법인전남광주통합특별시중소기업일자리경제진흥원에서 안내하는 지원사업입니다.",
-    "지원 내용: 지원금액 : 1인 2회, 5만원 이내 실비 지원",
-    "신청 기간: 사업 공고일 ~ 예산소진시까지"
+    "전라남도 구직자의 자격증 취득 비용을 1인 2회, 5만원 이내로 실비 지원합니다.",
+    "신청 기간은 사업 공고일부터 예산 소진 시까지입니다.",
+    "방문 신청 또는 이메일로 접수할 수 있습니다."
   ],
   "title": "전남 구직자 자격증 취득지원",
   "verifiedAt": "2026-11-29"

@@ -1,10 +1,10 @@
 {
   "agency": "충청남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126422",
   "audiences": [
@@ -20,19 +20,20 @@
   ],
   "documents": [],
   "eligibility": [
-    "소상공인"
+    "천안시에서 사업장을 운영하는 소상공인",
+    "단기간이라도 정상 매출 발생 시 지원 가능"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "2fa6e94f07864d3c",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "천안시소상공인특례보증지원사업공고",
   "howToApply": [
-    "온라인 접수 (보증드림 App)",
-    "※ 자세한 신청방법 공고문 참조"
+    "보증드림 App을 통한 온라인 접수",
+    "자세한 신청방법은 공고문 참조"
   ],
   "id": "bizinfo-PBLN_000000000126422",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -53,9 +54,9 @@
   "sourceId": "PBLN_000000000126422",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126422",
   "summary3": [
-    "충청남도에서 안내하는 지원사업입니다.",
-    "지원 내용: 충남신용보증재단 천안서북지점, 천안동남지점에서 아래와 같이 천안시 소상공인 특례보증을 시행합니다.",
-    "신청 기간: 예산 소진시까지"
+    "천안시 소상공인 특례보증 지원사업이 공고되었습니다.",
+    "천안시에서 사업장을 운영하는 소상공인을 대상으로 특례보증을 지원합니다.",
+    "신청은 예산 소진시까지 보증드림 App을 통한 온라인 접수로 진행됩니다."
   ],
   "title": "[충남] 천안시 2026년 소상공인 특례보증 지원사업 공고",
   "verifiedAt": "2026-11-29"

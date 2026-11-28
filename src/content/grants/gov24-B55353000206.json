@@ -1,10 +1,10 @@
 {
   "agency": "한국에너지공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "신재생설비 KS인증 취득 국내 중소기업(수입사를 제외한 제조사)"
+  "documents": [
+    "신청공문",
+    "신재생설비 KS인증 제품 확인 신청서",
+    "인증제품 리스트",
+    "출고관련 서류",
+    "구매증빙 서류",
+    "KS라벨 사진"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "신재생설비 KS인증 취득 국내 중소기업(수입사를 제외한 제조사)",
+    "사업연도에 KS인증 신규, 추가, 부품 변경 등 인증서를 발급받은 모델"
+  ],
+  "enrichedHash": "fc753a78774c71bf",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "신재생에너지설비ks인증제품시험수수료지원",
   "howToApply": [
-    "기타 온라인신청"
+    "한국에너지공단 홈페이지(www.energy.or.kr) 또는 신재생에너지센터 홈페이지(www.knrec.or.kr)를 통한 온라인 신청"
   ],
   "id": "gov24-B55353000206",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -52,9 +60,9 @@
   "sourceId": "B55353000206",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국에너지공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ KS 인증모델의 시험수수료 지원(최대 80%)",
-    "신청 기간: 해당연도 공고 후부터 예산 소진시까지"
+    "한국에너지공단에서 신재생에너지설비 KS인증 제품시험 수수료를 지원합니다.",
+    "신청 자격은 신재생설비 KS인증을 취득한 국내 중소기업(수입사 제외 제조사)입니다.",
+    "KS 인증모델의 시험수수료를 최대 80%까지 지원합니다."
   ],
   "title": "신재생에너지설비 KS인증 제품시험 수수료지원",
   "verifiedAt": "2026-11-29"

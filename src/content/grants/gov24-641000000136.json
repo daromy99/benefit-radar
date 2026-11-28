@@ -1,10 +1,10 @@
 {
   "agency": "경기도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,39 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "경기도 마음건강케어 지원 신청서",
+    "경기도 마음건강케어 지원 개인정보 수집 및 이용 동의서(신규)",
+    "진료비 계산서 및 영수증 원본(신청시마다 제출)",
+    "지원 신청서 및 개인정보 수집 이용 동의서",
+    "질병코드 확인서류(진단서, 처방전, 진료기록 사본 , 진료비 계산서 등)",
+    "경기도민 확인서류(주민등록표 등본)",
+    "정신건강복지센터 등록 확인서(환자 본인인경우: 통장사본, 신분증 사본/ 보호자(가족)인 경우: 통장사본, 보호자 신분증 사본, 보호자(가족)관계확인서류)",
+    "수령 방법 관련 서류 및 소득 기준 확인 서류 등 필요시 추가 서류"
+  ],
   "eligibility": [
     "도내 정신질환자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "82b1a332abfdecaf",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "예산 소진시까지 신청할 수 있습니다.",
+      "q": "신청 기간은 언제까지인가요?"
+    },
+    {
+      "a": "주민등록표 상 환자 주소지 관할 정신건강복지센터에 청구하면 됩니다.",
+      "q": "어디로 신청해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "마음건강케어",
   "howToApply": [
-    "방문신청||직접입력"
+    "2026년 연내 발생금액 신청",
+    "주민등록표 상 환자 주소지 관할 정신건강복지센터에 청구"
   ],
   "id": "gov24-641000000136",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -50,9 +69,9 @@
   "sourceId": "641000000136",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 정신질환자 치료비 지원 : 외래진료치료비",
-    "신청 기간: ※예산 소진시까지"
+    "경기도는 정신질환자를 대상으로 외래진료치료비를 지원합니다.",
+    "신청 기간은 예산 소진 시까지입니다.",
+    "자세한 사항은 주소지 기준 관할 정신건강복지센터에서 확인할 수 있습니다."
   ],
   "title": "경기도 마음건강케어",
   "verifiedAt": "2026-11-29"

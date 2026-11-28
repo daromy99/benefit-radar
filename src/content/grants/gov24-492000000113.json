@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 강진군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,41 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "1가구당 3백만원 지원 / 총 4명"
+  "documents": [
+    "신청서 및 청구서",
+    "가족관계증명서",
+    "혼인관계증명서(상세)",
+    "외국등록증사본",
+    "통장사본",
+    "개인정보 수집이용동의서",
+    "주민등록등초본",
+    "신분증"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "1년 전부터 강진군에 주민등록을 두고 실제로 거주한 사람",
+    "30세 이상의 사람",
+    "국제결혼 혼인신고를 하고 배우자가 입국하여 출입국관리국에 신고한 후 혼인상태로 6개월 이상 거주한 사람",
+    "정착지원금 지원대상자가 된 날부터 1년 이내에 신청하는 사람 (해외출타 2년)"
+  ],
+  "enrichedHash": "7c70e0bd80b8bbf3",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "연내신청으로 예산소진시까지 진행됩니다.",
+      "q": "신청 기간은 언제까지인가요?"
+    },
+    {
+      "a": "1가구당 3백만원을 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "결혼이민자가정정착금지원",
   "howToApply": [
-    "방문신청"
+    "관할 읍면사무소 주민센터 방문 신청"
   ],
   "id": "gov24-492000000113",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -50,9 +71,9 @@
   "sourceId": "492000000113",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 강진군에서 안내하는 지원사업입니다.",
-    "지원 내용: 1년 전부터 강진군에 주민등록을 두고 실제로 거주한 30세이상의 혼인신고 사실이 없는 사람 없고,",
-    "신청 기간: 연내신청(예산소진시까지)"
+    "강진군은 결혼이민자가정 정착금 지원 사업의 신청을 연내 상시 받고 있으며 예산 소진 시까지 진행됩니다.",
+    "1가구당 3백만원을 지원하며 총 4명을 대상으로 합니다.",
+    "관할 읍면사무소에 방문하여 신청할 수 있습니다."
   ],
   "title": "결혼이민자가정 정착금 지원",
   "verifiedAt": "2026-11-29"

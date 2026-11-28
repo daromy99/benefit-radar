@@ -1,10 +1,10 @@
 {
   "agency": "중소벤처기업부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,20 +19,31 @@
     "cash",
     "loan"
   ],
-  "documents": [],
-  "eligibility": [
-    "『중소기업기본법 』상의 중소기업"
+  "documents": [
+    "중소기업 확인서 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "중소기업기본법 상의 중소기업"
+  ],
+  "enrichedHash": "67ccd84ab2532274",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "연중(예산 소진 시) 신청할 수 있습니다.",
+      "q": "신청은 언제 할 수 있나요?"
+    },
+    {
+      "a": "팩토링 기간은 30일~90일(15일 단위)이며, 할인율은 연 4% 내외입니다.",
+      "q": "팩토링 기간과 할인율은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "중소기업매출채권팩토링지원",
   "howToApply": [
-    "기타 온라인신청"
+    "중소벤처기업진흥공단 홈페이지(www.kosmes.or.kr)에서 온라인 신청"
   ],
   "id": "gov24-142100000031",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -53,9 +64,9 @@
   "sourceId": "142100000031",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "중소벤처기업부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 중소벤처기업진흥공단이 판매기업의 매출채권을 ‘상환청구권 없이’ 인수하여 자금을 공급하고 구매기업으로부터 매출채권 대금회수",
-    "신청 기간: 연중(예산 소진 시)"
+    "중소벤처기업진흥공단이 판매기업의 매출채권을 상환청구권 없이 인수하여 자금을 공급합니다.",
+    "판매기업은 연 10억원, 구매기업은 연 30억원 이내로 팩토링 한도가 지원됩니다.",
+    "신청기간은 연중 상시이며 예산이 소진될 때까지 진행됩니다."
   ],
   "title": "중소기업 매출채권팩토링 지원",
   "verifiedAt": "2026-11-29"

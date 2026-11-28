@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126576",
   "audiences": [
@@ -18,10 +18,13 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "소상공인"
+    "대구지식재산센터에서 올해 상표출원 또는 IP창출종합패키지를 지원받은 소상공인",
+    "소상공인기본법 제2조에 따른 소상공인(사업자등록 보유)"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "enrichedHash": "4629a9f3e9ac7a41",
+  "exclusions": [
+    "휴폐업자 지원불가"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "소상공인ip창출지원후속지원사업레시피특허모집공고",
@@ -29,7 +32,7 @@
     "온라인 접수(RIPC사업관리시스템)"
   ],
   "id": "bizinfo-PBLN_000000000126576",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -50,9 +53,9 @@
   "sourceId": "PBLN_000000000126576",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126576",
   "summary3": [
-    "대구광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: 대구지식재산센터의 올해 상표출원 또는 IP창출종합패키지 지원사업의 수혜를 받은 소상공인을 대상으로, 보유한 독창적인 레시피에 대한 지식재산 권리화를 후속지원하기 위하여, “소상공인 IP창출지원 후속지원사업(레시피 특허)”을 진행하오니, 해당하는 소상…",
-    "신청 기간: 예산 소진시까지"
+    "대구지식재산센터의 상표출원 또는 IP창출종합패키지 수혜 소상공인을 대상으로 레시피 특허 권리화를 후속 지원합니다.",
+    "신청 기간은 예산 소진시까지입니다.",
+    "신청 방법은 RIPC사업관리시스템을 통한 온라인 접수입니다."
   ],
   "title": "[대구] 2026년 소상공인 IP창출지원 후속지원 사업(레시피특허) 모집공고",
   "verifiedAt": "2026-11-29"

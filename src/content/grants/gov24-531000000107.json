@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 진주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,21 +16,25 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "검사쿠폰"
+  ],
   "eligibility": [
     "고혈압 또는 당뇨병 진단 환자 중 의사 판단하에 합병증 검사가 필요한 자",
     "건강보험 가입자 및 피부양자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "6e8c0e1c51a7a1b5",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "고혈압당뇨병환자합병증검사비지원",
   "howToApply": [
-    "신청불필요"
+    "협약의원(21개소) 또는 보건소에서 검사 쿠폰 수령",
+    "협약 의료기관 방문하여 검사",
+    "본인부담금에서 지원금액만큼 차감 후 수납"
   ],
   "id": "gov24-531000000107",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -51,9 +55,9 @@
   "sourceId": "531000000107",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 진주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 고혈압, 당뇨병 진단 환자 합병증 검사비 지원",
-    "신청 기간: 당해연도 예산 소진 시까지"
+    "경상남도 진주시는 고혈압 및 당뇨병 진단 환자의 합병증 검사비를 지원합니다.",
+    "내과와 안과 합병증 검사비를 연 2회까지 지원하며, 당해연도 예산 소진 시까지 신청할 수 있습니다.",
+    "협약의원 또는 보건소에서 검사 쿠폰을 수령한 뒤 협약 의료기관에 방문하여 검사받을 수 있습니다."
   ],
   "title": "고혈압·당뇨병 환자 합병증 검사비 지원",
   "verifiedAt": "2026-11-29"

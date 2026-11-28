@@ -1,10 +1,10 @@
 {
   "agency": "울산광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126995",
   "audiences": [
@@ -18,20 +18,29 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "울산광역시 소재 석유화학업(전후방 포함)",
+    "우선지원대상기업 해당 기업 및 근로자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "bc809b94894f2a11",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "예산 소진시까지입니다.",
+      "q": "신청 기간은 언제까지인가요?"
+    },
+    {
+      "a": "구내식당 특식 지원 또는 푸드트럭 및 간식패키지 지원을 받을 수 있습니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "석유화학업버팀이음프로젝트석유화학업현장활력충전지원참여기업모집공고",
   "howToApply": [
-    "이메일 또는 온라인 접수",
-    "이메일 : goodjob3210@daum.net",
-    "온라인 : 구글폼(QR을 통한 구글폼 접수)"
+    "이메일 접수 (goodjob3210@daum.net)",
+    "온라인 접수 (구글폼 QR을 통한 접수)"
   ],
   "id": "bizinfo-PBLN_000000000126995",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -52,9 +61,9 @@
   "sourceId": "PBLN_000000000126995",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126995",
   "summary3": [
-    "울산광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: 울산 남구가 석유화학업 고용위기 선제대응지역으로 지정('26. 1. 9.)됨에 따라, 울산광역시는 고용노동부 지원을 받아「울산 석유화학업 버팀이음프로젝트」를 추진하고 있습니다. 이에, 석유화학업 재직 근로자 대상 구내식당 특식 또는 푸드트럭ㆍ간식패키…",
-    "신청 기간: 예산 소진시까지"
+    "울산광역시는 석유화학업 재직 근로자를 위한 현장 활력충전 지원 사업 참여 기업을 모집합니다.",
+    "울산광역시 소재 석유화학업 전후방 포함 우선지원대상기업 해당 기업 및 근로자가 지원 대상입니다.",
+    "구내식당 특식 지원, 푸드트럭 또는 간식패키지를 지원하며 예산 소진시까지 신청할 수 있습니다."
   ],
   "title": "[울산] 2026년 석유화학업 버팀이음프로젝트(석유화학업 현장 활력충전 지원) 참여 기업 모집 공고",
   "verifiedAt": "2026-11-29"

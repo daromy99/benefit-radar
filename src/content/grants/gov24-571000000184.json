@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 청주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "① 19세~39세",
-    "② 공고일 기준 주민등록등본 상 주소지 청주시인 청년",
-    "③ 2026. 1. 1. 이후 실시된 기업체 면접에 참여한 후 신청(면접일 포함 50일 이내 신청, 휴일 포함)"
+  "documents": [
+    "사업신청서 및 개인정보 수집·이용·제공 동의 및 지원 제외 조건 서약서 1부",
+    "면접 참여 증빙서류 2건 혹은 면접 확인서 1부",
+    "주민등록등본 1부"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "19세~39세 청년",
+    "공고일 기준 주민등록등본 상 주소지가 청수인 청년",
+    "2026. 1. 1. 이후 실시된 기업체 면접에 참여한 후 신청(면접일 포함 50일 이내 신청, 휴일 포함)"
+  ],
+  "enrichedHash": "96c1c132d4f49623",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청년구직활동지원사업면접비지원",
   "howToApply": [
-    "기타 온라인신청"
+    "청년뜨락5959(https://www.youthspace5959.com/index.do)를 통해 신청"
   ],
   "id": "gov24-571000000184",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -54,9 +58,9 @@
   "sourceId": "571000000184",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 청주시에서 안내하는 지원사업입니다.",
-    "지원 내용: 1인 1회 5만원 지원(최대 1회/연)",
-    "신청 기간: 2026년 2월 ~ 예산 소진 시까지"
+    "청주시가 청년구직활동지원사업(면접비지원)의 신청을 2026년 2월부터 예산 소진 시까지 받습니다.",
+    "2026년 1월 1일 이후 실시된 기업체 면접에 참여한 19세~39세 청주시 청년을 대상으로 합니다.",
+    "1인당 1회 5만 원을 지원하며, 연 최대 1회 신청할 수 있습니다."
   ],
   "title": "청년구직활동지원사업(면접비지원)",
   "verifiedAt": "2026-11-29"

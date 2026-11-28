@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 거제시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,36 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "❍ 거제시민누구나"
+  "documents": [
+    "이름",
+    "연락가능한 전화번호",
+    "개인정보수집 관련 동의"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "거제시민 누구나",
+    "청춘반(만 60세) 이상"
+  ],
+  "enrichedHash": "6bf17eb8c559a73b",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "네, 청춘반(만 60세) 이상의 경우 전화접수가 가능합니다.",
+      "q": "청춘반의 경우 전화접수가 가능한가요?"
+    },
+    {
+      "a": "이름, 연락가능한 전화번호, 개인정보수집 관련 동의 외에는 없습니다.",
+      "q": "어떤 서류가 필요한가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "시민정보화교육",
   "howToApply": [
-    "직접입력"
+    "거제시청 홈페이지(www.geoje.go.kr) 접속 후 생활정보 > 평생교육 > 정보화 교육 선택",
+    "거제시 통합예약시스템(https://www.geoje.go.kr/reser)에서 정보화교육 선택",
+    "정해진 접수기간 내 선착순 온라인 신청 (단, 청춘반(만 60세) 이상의 경우 전화접수 가능)"
   ],
   "id": "gov24-537000001437",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -50,9 +66,9 @@
   "sourceId": "537000001437",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 거제시에서 안내하는 지원사업입니다.",
-    "지원 내용: ❍ 고현, 장승포 시민정보화교육장 운영",
-    "신청 기간: 정해진 접수기간 내 선착순 온라인 신청 ※ 단, 청춘반(만 60세)이상의 경우 전화접수 가능"
+    "거제시민 누구나 참여할 수 있는 시민정보화교육을 고현과 장승포 교육장에서 운영합니다.",
+    "청춘반, 오전반, 오후반과 장애인을 위한 방문정보화교육 등이 마련되어 있습니다.",
+    "정해진 접수기간 내에 선착순으로 온라인 신청이 가능하며, 청춘반은 전화 접수도 할 수 있습니다."
   ],
   "title": "시민정보화교육",
   "verifiedAt": "2026-11-29"

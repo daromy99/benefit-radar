@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126560",
   "audiences": [
@@ -22,9 +22,11 @@
   ],
   "documents": [],
   "eligibility": [
-    "소상공인"
+    "신청일 현재 남원시에서 사업장을 운영중이며 「소상공인기본법」 제2조에 따른 소상공인 (광업ㆍ제조업ㆍ건설업 및 운수업 : 상시근로자 10인 미만, 그 외의 업종 : 상시근로자 5인 미만)",
+    "신용보증재단 컨설팅을 이수한 청년 예비창업자 또는 청년 소상공인",
+    "3개월 이내 신용정보관리 대상자로 등록된 사실이 없고 연체금 보유사실이 없을 것"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "59616a5bfee900e6",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
@@ -34,7 +36,7 @@
     "접수처 : 남원시 광한북로 63, 농협중앙회 남원시지부 건물 2층 전북신용보증재단 남원지점"
   ],
   "id": "bizinfo-PBLN_000000000126560",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -55,9 +57,9 @@
   "sourceId": "PBLN_000000000126560",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126560",
   "summary3": [
-    "전북특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: 남원시 소재 소상공인의 건전한 육성발전과 지역경제 활성화를 위하여 남원시 희망더드림 특례보증 지원사업을 다음과 같이 재공고 합니다.",
-    "신청 기간: 예산 소진시까지"
+    "남원시 소재 소상공인의 건전한 육성발전과 지역경제 활성화를 위한 특례보증 지원사업 재공고입니다.",
+    "신청일 현재 남원시에서 사업장을 운영 중이며 요건을 충족하는 소상공인을 대상으로 합니다.",
+    "신청은 예산 소진시까지 방문접수로 진행됩니다."
   ],
   "title": "[전북] 남원시 2026년 소상공인 희망더드림 특례보증 지원사업 재공고",
   "verifiedAt": "2026-11-29"

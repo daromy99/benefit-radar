@@ -1,10 +1,10 @@
 {
   "agency": "고용노동부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "사업주(장애인 표준사업장을 설립, 운영하고자 하는 사업주, 단, 장애인복지법 제58조 제1항 제3호에 따른 장애인 직업재활시설은 제외)"
+  "documents": [
+    "지원신청서",
+    "투자계획서",
+    "청렴서약서",
+    "장애인용 편의시설 설치 동의서 등"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "eligibility": [
+    "장애인 표준사업장을 설립, 운영하고자 하는 사업주",
+    "최소 장애인 10명 이상 근무",
+    "상시근로자의 30% 이상 장애인으로 고용",
+    "상시근로자의 일정 비율 이상 중증 장애인으로 고용",
+    "편의시설을 설치",
+    "장애인 근로자에게 최저임금법 제5조에 따른 최저임금액 이상 지급",
+    "지원금 신청 접수 후 외부평가기관의 종합평가 결과 합격점 이상인 경우"
+  ],
+  "enrichedHash": "fc6457e846b23355",
+  "exclusions": [
+    "장애인복지법 제58조 제1항 제3호에 따른 장애인 직업재활시설"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "표준사업장설립지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "방문",
+    "우편",
+    "웹사이트"
   ],
   "id": "gov24-149200000079",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -50,9 +65,9 @@
   "sourceId": "149200000079",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "고용노동부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원 대상자로 선정된 사업주에게 실제 투자액의 최대 75%를 지원",
-    "신청 기간: 수시신청(예산소진시까지)"
+    "고용노동부에서 장애인 표준사업장을 설립 및 운영하고자 하는 사업주를 지원합니다.",
+    "실제 투자액의 최대 75%를 지원하며, 지원한도는 10억 원 이내입니다.",
+    "신청은 수시로 가능하며 예산 소진 시까지 접수합니다."
   ],
   "title": "표준사업장 설립 지원",
   "verifiedAt": "2026-11-29"

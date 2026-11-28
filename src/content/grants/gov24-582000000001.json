@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 북구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,20 +19,29 @@
     "cash",
     "loan"
   ],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "사업자등록증"
+  ],
   "eligibility": [
     "북구 소상공인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "857114e531e75750",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "광주신용보증재단(☏ 062-950-0011)으로 문의하실 수 있습니다.",
+      "q": "문의는 어디로 해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "소상공인디딤돌3무특례보증지원",
   "howToApply": [
-    "방문신청"
+    "광주신용보증재단 상담 예약(보증서 발급)",
+    "취급은행 방문 및 대출 신청"
   ],
   "id": "gov24-582000000001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -45,17 +54,17 @@
   },
   "regionDetail": "북구",
   "regions": [
-    "전남"
+    "광주"
   ],
   "seriesKey": null,
   "source": "gov24",
-  "sourceHash": "495bccfbbc40489b",
+  "sourceHash": "857114e531e75750",
   "sourceId": "582000000001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 북구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상 : 북구 소상공인",
-    "신청 기간: 2026. 3. 3. ~ 자금 소진 시"
+    "북구 소상공인을 대상으로 3무 특례보증 대출을 지원합니다.",
+    "무담보, 무이자, 무보증료 혜택을 제공합니다.",
+    "2026년 3월 3일부터 자금 소진 시까지 신청할 수 있습니다."
   ],
   "title": "북구 소상공인 디딤돌 3무 특례보증 지원",
   "verifiedAt": "2026-11-29"

@@ -1,10 +1,10 @@
 {
   "agency": "지식재산처",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,20 +19,28 @@
     "cash",
     "loan"
   ],
-  "documents": [],
-  "eligibility": [
-    "신청일 현재 출원 중인 특허(보증 및 투자) 또는 등록된 특허권, 등록된 상표권을 보유 및 사업화하여 활용하고 있는 중소기업 및 초기 중견기업"
+  "documents": [
+    "지원신청서",
+    "기업신용-개인정보의 제공 및 활용 동의서 등 첨부서류"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "신청일 현재 출원 중인 특허(보증 및 투자) 또는 등록된 특허권, 등록된 상표권을 보유 및 사업화하여 활용하고 있는 중소기업 및 초기 중견기업",
+    "IP보증연계: 보증기관의 예비평가를 통과한 기업으로서, 지원대상 조건을 만족하는 기업",
+    "IP담보대출연계: 금융기관의 예비평가를 통과한 기업으로서, 지원대상 조건을 만족하는 기업",
+    "IP투자연계: 투자기관이 투자를 검토하는 기업으로서, 지원대상 조건을 만족하는 기업"
+  ],
+  "enrichedHash": "23aa71f9303006f7",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "금융연계지식재산평가지원",
   "howToApply": [
-    "방문신청"
+    "IP보증연계: 보증기관에서 접수후 신청",
+    "IP담보대출연계: 금융기관에서 접수후 신청",
+    "IP투자연계: IP금융관리시스템(iphub.or.kr)에 제출"
   ],
   "id": "gov24-143000000001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -53,9 +61,9 @@
   "sourceId": "143000000001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "지식재산처에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ IP보증연계 : 발명 등의 평가기관이 수행하는 지식재산 가치평가에 대한 평가비용을 지원하고, 보증기관은 가치평가금액 이내에서 기업당 최대 10억원 한도 보증지원",
-    "신청 기간: ○ 보증연계 : 예산규모내에서 선착순 지원○ IP담보대출연계 : 예산규모내에서 선착순 지원○ 투자연계 : 예산규모내에서 선착순 지원"
+    "지식재산처는 중소기업 및 초기 중견기업을 대상으로 금융 연계 지식재산평가 지원사업을 진행합니다.",
+    "보증연계, IP담보대출연계, IP투자연계 방식으로 나누어 예산규모 내에서 선착순으로 지원합니다.",
+    "신청은 보증기관, 금융기관 또는 IP금융관리시스템(iphub.or.kr)을 통해 가능합니다."
   ],
   "title": "금융 연계 지식재산평가 지원",
   "verifiedAt": "2026-11-29"

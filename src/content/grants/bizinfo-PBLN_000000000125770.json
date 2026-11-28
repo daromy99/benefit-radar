@@ -1,10 +1,10 @@
 {
   "agency": "경상남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125770",
   "audiences": [
@@ -21,19 +21,21 @@
   ],
   "documents": [],
   "eligibility": [
-    "창업벤처"
+    "공고일 현재 함양군에 주민등록상 주소를 둔 예비창업자 또는 초기창업자",
+    "예비창업자: 사업자등록 기준 공고일 이후 새로운 사업장을 개업하여 운영 예정인 자",
+    "초기창업자: 사업자등록 기준 2026. 1. 1. 이후 공고일 이전 새로운 사업장을 개업하여 운영하는 자 (함양군 개업 사업장)",
+    "창업교육 30시간 이상 이수자 및 이수 예정자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a31ff37e6903661e",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "함양군3차소규모창업자초기창업자금지원사업모집공고",
   "howToApply": [
-    "방문 접수",
-    "접수처 : 함양군청 4층 일자리경제과 일자리창출담당"
+    "함양군청 4층 일자리경제과 일자리창출담당 방문 접수"
   ],
   "id": "bizinfo-PBLN_000000000125770",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -54,9 +56,9 @@
   "sourceId": "PBLN_000000000125770",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125770",
   "summary3": [
-    "경상남도에서 안내하는 지원사업입니다.",
-    "지원 내용: 창업 교육이수자의 초기 투자부담 완화로 창업 기회 제공 및 지역경제 활성화와 일자리창출 도모를 위한 「2026년 함양군 소규모 창업자 초기 창업자금 지원 사업」 창업자 모집을 다음과 같이 공고합니다.",
-    "신청 기간: 예산 소진시까지"
+    "경상남도 함양군은 창업 교육 이수자의 초기 투자 부담을 완화하기 위해 소규모 창업자 초기 창업자금 지원 사업을 진행합니다.",
+    "공고일 현재 함양군에 주민등록상 주소를 둔 예비창업자 또는 초기창업자를 대상으로 합니다.",
+    "신청은 예산 소진 시까지 방문 접수로 진행됩니다."
   ],
   "title": "[경남] 함양군 2026년 3차 소규모 창업자 초기 창업자금 지원 사업 모집 공고",
   "verifiedAt": "2026-11-29"

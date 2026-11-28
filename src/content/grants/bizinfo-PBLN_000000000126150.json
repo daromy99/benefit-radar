@@ -1,10 +1,10 @@
 {
   "agency": "고용노동부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126150",
   "audiences": [
@@ -18,18 +18,27 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "경기도에 소재지를 둔 상시근로자 10인 이상 중소기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a4986acfae822a1d",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "선착순 접수입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "기업 진단 및 사전 협의를 통해 선정된 주요 분야(최대 2개)에 대한 노무 자문 및 컨설팅을 지원합니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "일생활균형제도도입지원컨설팅참여기업모집수정공고",
   "howToApply": [
     "이메일 접수 (eogurrkd@gyef.or.kr)"
   ],
   "id": "bizinfo-PBLN_000000000126150",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -50,9 +59,9 @@
   "sourceId": "PBLN_000000000126150",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126150",
   "summary3": [
-    "고용노동부에서 안내하는 지원사업입니다.",
-    "지원 내용: 경기도 노사민정협의회에서는 도내 중소ㆍ영세기업의 일ㆍ생활 균형, 노동환경 개선을 위해 일ㆍ생활 균형 제도 도입, 정부ㆍ지자체 지원사업 및 지원금 안내, 인사ㆍ노무관리 등 기업 수요에 기반한 맞춤형 노무 자문 및 컨설팅을 지원하오니 많은 참여 바랍니다.",
-    "신청 기간: 선착순 접수"
+    "경기도 내 중소ㆍ영세기업을 대상으로 일ㆍ생활 균형 제도 도입과 노무 자문을 지원합니다.",
+    "경기도에 소재지를 둔 상시근로자 10인 이상 중소기업이 신청할 수 있습니다.",
+    "신청은 선착순 접수로 이메일을 통해 진행됩니다."
   ],
   "title": "[경기] 2026년 일ㆍ생활 균형 제도 도입 지원 컨설팅 참여기업 모집 수정 공고",
   "verifiedAt": "2026-11-29"

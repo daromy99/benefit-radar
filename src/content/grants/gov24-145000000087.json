@@ -1,10 +1,10 @@
 {
   "agency": "기후에너지환경부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "산업, 발전 부문의 에너지다소비사업장 중 중견, 중소기업"
+  "documents": [
+    "지원신청서",
+    "사업계획서",
+    "에너지사용량신고서",
+    "사업자등록증"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "산업, 발전 부문의 에너지다소비사업장 중 중견기업 및 중소기업",
+    "선정평가위원회의 평가를 거쳐 선정된 사업자"
+  ],
+  "enrichedHash": "61877e480c07b947",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "중소중견기업온실가스감축인프라구축지원",
   "howToApply": [
-    "방문신청"
+    "방문장소 및 신청방법은 해당년도 사업부분 사업공고에 따름"
   ],
   "id": "gov24-145000000087",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -52,9 +58,9 @@
   "sourceId": "145000000087",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "기후에너지환경부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 기업규모에 따라 차등지원",
-    "신청 기간: 해당 사업 예산 소진 시"
+    "중소 및 중견기업을 대상으로 온실가스 감축 인프라 구축을 지원합니다.",
+    "기업규모에 따라 총 투자금의 40%에서 70%까지 차등 지원합니다.",
+    "신청기간은 해당 사업 예산 소진 시까지입니다."
   ],
   "title": "중소ㆍ중견기업 온실가스 감축 인프라 구축 지원",
   "verifiedAt": "2026-11-29"

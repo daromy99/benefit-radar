@@ -1,10 +1,10 @@
 {
   "agency": "경기도 광주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,38 @@
   "benefitTypes": [
     "housing"
   ],
-  "documents": [],
-  "eligibility": [
-    "광주시 청년 무주택 1인 가구 (19세~39세), 중위소득 150%이하 가구, 전.월세 2억원 이하"
+  "documents": [
+    "주민등록등본",
+    "가족관계증명서",
+    "임대차 계약서 사본",
+    "지출증빙서류",
+    "지방세 세목별 과세 증명서(주택분)",
+    "건강보험료 납부확인서 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "광주시 청년 무주택 1인 가구 (19세~39세)",
+    "중위소득 150% 이하 가구",
+    "전·월세 2억원 이하"
+  ],
+  "enrichedHash": "ebfb84e8d7ab4422",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "생애 1회, 1인당 최대 40만원 한도로 이사비용 관련 지역화폐가 지급됩니다.",
+      "q": "지원 금액과 방식이 어떻게 되나요?"
+    },
+    {
+      "a": "2026년 1월부터 예산 소진 시까지 신청하실 수 있습니다.",
+      "q": "신청 기간은 언제까지인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "독립응원패키지청년1인가구이사비지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인 신청(https://apply.jobaba.net/)을 통해 접수합니다."
   ],
   "id": "gov24-554000000185",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -52,9 +70,9 @@
   "sourceId": "554000000185",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 광주시에서 안내하는 지원사업입니다.",
-    "지원 내용: 1인 가구 또는 독립하는 청년을 위한 독립 응원 패키지 ",
-    "신청 기간: 2026. 1월~예산소진시까지"
+    "경기도 광주시에서 청년 1인가구를 위한 독립응원패키지 이사비 지원 사업을 진행합니다.",
+    "생애 1회, 1인당 최대 40만원 한도의 이사비용 관련 지역화폐 및 집수리 등을 지원합니다.",
+    "2026년 1월부터 예산 소진 시까지 온라인으로 신청할 수 있습니다."
   ],
   "title": "독립응원패키지(청년 1인가구 이사비 지원)",
   "verifiedAt": "2026-11-29"

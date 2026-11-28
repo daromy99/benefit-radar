@@ -1,10 +1,10 @@
 {
   "agency": "울산광역시 남구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,33 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "장애인, 의료급여수급자, 국가유공자"
+  "documents": [
+    "질병보건통합관리시스템으로 지원대상 확인이 불가능할 시 주민등록거주지 및 장애인, 의료급여수급권자, 국가유공자 증빙 서류 제출 필요"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "관내 장애인",
+    "의료급여수급자",
+    "국가유공자"
+  ],
+  "enrichedHash": "19a3871b48332375",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "2026.10.12. ~ 2027.2.26. (백신 소진 시 사업 종료)입니다.",
+      "q": "신청 기간은 언제부터 언제까지인가요?"
+    },
+    {
+      "a": "위탁의료기관 또는 보건소 방문 접수할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "취약계층인플루엔자예방접종지원",
   "howToApply": [
-    "방문신청"
+    "위탁의료기관 또는 보건소 방문 접수"
   ],
   "id": "gov24-370000000107",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -50,9 +63,9 @@
   "sourceId": "370000000107",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "울산광역시 남구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 관내 장애인, 의료급여수급자, 국가유공자 대상 인플루엔자 백신 무료접종 지원",
-    "신청 기간: 2026.10.12. ~ 2027.2.26. (백신 소진 시 사업 종료)"
+    "울산광역시 남구에서 취약계층을 대상으로 인플루엔자 예방접종을 무료로 지원합니다.",
+    "지원 대상은 관내 장애인, 의료급여수급자, 국가유공자입니다.",
+    "신청 기간은 2026.10.12.부터 2027.2.26.까지이며 백신 소진 시 사업이 종료됩니다."
   ],
   "title": "취약계층 인플루엔자 예방접종 지원",
   "verifiedAt": "2026-11-29"

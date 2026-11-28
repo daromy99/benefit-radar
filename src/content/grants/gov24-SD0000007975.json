@@ -1,10 +1,10 @@
 {
   "agency": "식품의약품안전처",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,21 +19,42 @@
     "cash",
     "loan"
   ],
-  "documents": [],
-  "eligibility": [
-    "(축산물) HACCP인증 의무적용 대상(식육가공업, 식육포장처리업) 소규모 작업장",
-    "전년도 전체 매출액 100억원 이상인 업소 제외"
+  "documents": [
+    "지원신청서",
+    "인증서 사본",
+    "납세증명서",
+    "사업자등록증",
+    "영업등록증",
+    "생산실적 보고서",
+    "시설개보수 현황",
+    "시설 개보수 공사대금 지불 관련 서류",
+    "통장사본"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "eligibility": [
+    "축산물 HACCP인증 의무적용 대상(식육가공업, 식육포장처리업) 소규모 작업장",
+    "당해연도에 HACCP 인증을 받은 의무적용 소규모 업소 (연 매출액 5억원 미만이거나 종업원수가 21인 미만인 식육가공업소, 연 매출액 5억원 미만이거나 종업원 수가 10명 미만인 식육포장처리업소)"
+  ],
+  "enrichedHash": "16db0b358d976eab",
+  "exclusions": [
+    "전년도 전체 매출액 100억원 이상인 업소"
+  ],
+  "faq": [
+    {
+      "a": "HACCP 적용에 소요되는 위생안전 시설 및 설비 등 설치자금의 50%(최대 천만원)를 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "사업신청 접수일부터 보조금 소진시까지입니다.",
+      "q": "신청 기간은 언제까지인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "haccp위생안전시설개선자금지원",
   "howToApply": [
-    "방문신청"
+    "신청서 제출(한국식품안전관리인증원 6개 지원)"
   ],
   "id": "gov24-SD0000007975",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -54,9 +75,9 @@
   "sourceId": "SD0000007975",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "식품의약품안전처에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ HACCP 적용에 소요되는 위생안전 시설 및 설비 등 설치자금의 50% 지원(최대 천만원)",
-    "신청 기간: 사업신청 접수일부터 보조금 소진시까지"
+    "식품의약품안전처에서 HACCP 위생안전시설 개선 자금을 지원합니다.",
+    "위생안전 시설 및 설비 설치자금의 50%(최대 천만원)를 지원합니다.",
+    "신청은 사업신청 접수일부터 보조금 소진시까지 한국식품안전관리인증원 6개 지원에서 접수합니다."
   ],
   "title": "HACCP 위생안전시설 개선 자금 지원",
   "verifiedAt": "2026-11-29"

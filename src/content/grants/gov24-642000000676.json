@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,18 +18,28 @@
   ],
   "documents": [],
   "eligibility": [
-    "친환경인증을 받고, 의무자조금 단체에 가입한 농업인 및 단체"
+    "친환경인증을 받은 농업인 및 단체",
+    "의무자조금 단체에 가입한 농업인 및 단체"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "35c9ff0862047a3d",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "건당 70만 원, 1 농가당 1건 한도로 지원됩니다.",
+      "q": "얼마나 지원받을 수 있나요?"
+    },
+    {
+      "a": "친환경인증 후 거주지 관할 읍·면·동 주민센터에 방문하여 신청합니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "친환경농산물인증촉진비지원",
   "howToApply": [
-    "방문신청"
+    "친환경인증 후 거주지 관할 읍·면·동 주민센터에 방문 신청"
   ],
   "id": "gov24-642000000676",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -50,9 +60,9 @@
   "sourceId": "642000000676",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 친환경인증을 받은 농업인 및 단체에 친환경농산물 인증검사비용 지원",
-    "신청 기간: 친환경인증 후 시·군(읍·면·동)에 사업신청, 예산범위 내 지원"
+    "강원특별자치도에서 친환경 농산물 인증을 받은 농업인 및 단체에 인증검사비용을 지원합니다.",
+    "지원기준은 건당 70만 원이며, 1농가당 1건 한도로 예산 범위 내에서 지원됩니다.",
+    "친환경인증 후 거주지 관할 읍·면·동 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "친환경 농산물 인증 촉진비 지원",
   "verifiedAt": "2026-11-29"

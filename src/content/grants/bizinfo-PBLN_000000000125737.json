@@ -1,10 +1,10 @@
 {
   "agency": "제주특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125737",
   "audiences": [
@@ -20,18 +20,18 @@
   ],
   "documents": [],
   "eligibility": [
-    "소상공인"
+    "고금리(7%) 기업대출(신용대출에 한함)을 이용 중인 중·저신용 도내 소상공인(법인 제외)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "70884162d4bada4e",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "소상공인저금리대환대출특별보증한시적이차보전금지원공고",
   "howToApply": [
-    "온라인 접수(제주신용보증재단)"
+    "제주신용보증재단 온라인 접수"
   ],
   "id": "bizinfo-PBLN_000000000125737",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -52,9 +52,9 @@
   "sourceId": "PBLN_000000000125737",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125737",
   "summary3": [
-    "제주특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: 최근 고금리와 경기침체 등으로 금융비용 부담이 커진 도내 중ㆍ저신용 소상공인의 이자부담을 완화하고 경영안정 지원을 위해「소상공인 저금리 대환대출 특별보증」한시적 이차보전금 지원 계획을 다음과 같이 공고합니다.",
-    "신청 기간: 예산 소진시까지"
+    "제주특별자치도에서 도내 소상공인을 대상으로 저금리 대환대출 특별보증 한시적 이차보전금을 지원합니다.",
+    "고금리 기업대출을 이용 중인 중·저신용 도내 소상공인이 지원 대상입니다.",
+    "예산 소진시까지 제주신용보증재단을 통해 온라인으로 접수할 수 있습니다."
   ],
   "title": "[제주] 소상공인 저금리 대환대출 특별보증 한시적 이차보전금 지원 공고",
   "verifiedAt": "2026-11-29"

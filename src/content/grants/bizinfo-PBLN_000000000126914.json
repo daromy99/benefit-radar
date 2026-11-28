@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126914",
   "audiences": [
@@ -18,21 +18,31 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "중소기업",
+    "'식품위생법 시행령'에 따른 일반음식점",
+    "2025. 12. 31. 기준으로 국산김치 자율표시위원회로부터 '국산김치자율표시제' 지정을 받은 업소"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "396194efe62301f1",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "예산 소진시까지입니다.",
+      "q": "신청 기간은 언제까지인가요?"
+    },
+    {
+      "a": "남도장터에서 구입한 국산김치 제조용 식자재 또는 김치 완제품 구입비를 업소당 300천원 이내(연 1회)로 지원합니다.",
+      "q": "어떤 내용을 지원하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전남광주목포시국산김치사용업소식자재구입비지원사업공고",
   "howToApply": [
     "방문 또는 이메일 접수",
-    "접수처 : 목포시청 3층 농업정책과 친환경농정팀",
-    "이메일 : ehdgml955@korea.kr",
-    "※ 이메일 제출 후 전화(061-270-3421)로 접수 여부 확인"
+    "접수처: 목포시청 3층 농업정책과 친환경농정팀",
+    "이메일: ehdgml955@korea.kr (이메일 제출 후 전화 061-270-3421로 접수 여부 확인)"
   ],
   "id": "bizinfo-PBLN_000000000126914",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -45,17 +55,18 @@
   },
   "regionDetail": null,
   "regions": [
-    "전남"
+    "전남",
+    "광주"
   ],
   "seriesKey": "bizinfo:전남광주목포시국산김치사용업소식자재구입비지원사업공고",
   "source": "bizinfo",
-  "sourceHash": "f18a821820b9aaeb",
+  "sourceHash": "396194efe62301f1",
   "sourceId": "PBLN_000000000126914",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126914",
   "summary3": [
-    "전남광주통합특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: 국산김치를 사용하는 외식업소의 부담을 완화하기 위해 「2026년 국산김치 사용업소 식자재 구입비 지원사업」 참여업소를 다음과 같이 모집합니다.",
-    "신청 기간: 예산 소진시까지"
+    "목포시는 국산김치를 사용하는 외식업소를 대상으로 식자재 구입비 지원사업 참여업소를 모집합니다.",
+    "신청 기간은 예산 소진시까지이며, 방문 또는 이메일로 접수할 수 있습니다.",
+    "지원 대상은 '식품위생법 시행령'에 따른 일반음식점 중 2025. 12. 31. 기준 국산김치자율표시제 지정을 받은 업소입니다."
   ],
   "title": "[전남광주] 목포시 2026년 국산김치 사용업소 식자재 구입비 지원사업 공고",
   "verifiedAt": "2026-11-29"

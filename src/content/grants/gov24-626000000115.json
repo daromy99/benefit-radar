@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,22 @@
   "benefitTypes": [
     "housing"
   ],
-  "documents": [],
+  "documents": [
+    "미니태양광 발전설비 보급사업 지원신청서 1부"
+  ],
   "eligibility": [
     "공동주택(아파트, 빌라, 연립) 소유자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "6d5b54dddae6810d",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "미니태양광발전설비보급지원",
   "howToApply": [
-    "직접입력"
+    "문서24 온라인 신청 (참여업체 신청자 직접 신청)"
   ],
   "id": "gov24-626000000115",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -50,9 +52,9 @@
   "sourceId": "626000000115",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 공동주택(아파트, 빌라, 연립) 가구당 1대 지원(설치비의 85%)",
-    "신청 기간: 신청 공고 후 선착순"
+    "부산광역시에서 미니태양광 발전설비 보급 지원 사업을 시행합니다.",
+    "공동주택(아파트, 빌라, 연립) 소유자를 대상으로 가구당 1대, 설치비의 85%를 지원합니다.",
+    "신청은 신청 공고 후 선착순으로 문서24 온라인을 통해 진행됩니다."
   ],
   "title": "미니태양광 발전설비 보급 지원",
   "verifiedAt": "2026-11-29"

@@ -1,10 +1,10 @@
 {
   "agency": "경상남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126698",
   "audiences": [
@@ -20,9 +20,12 @@
   ],
   "documents": [],
   "eligibility": [
-    "소상공인"
+    "경상남도 지역 내 주민등록상 주소지 및 사업장을 둔 소상공인",
+    "경남신용보증재단 보증을 통한 1,000만원 이상의 대출 채무자",
+    "만 40세 이상~59세 이하에 해당하는 소상공인",
+    "지원 자격에 해당하고, 보험사의 가입 심사를 통해 상품 가입 요건을 충족한 소상공인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e22fa2486d289bf7",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
@@ -31,7 +34,7 @@
     "온라인 접수(modusign)"
   ],
   "id": "bizinfo-PBLN_000000000126698",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -52,9 +55,9 @@
   "sourceId": "PBLN_000000000126698",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126698",
   "summary3": [
-    "경상남도에서 안내하는 지원사업입니다.",
-    "지원 내용: 경상남도와 경남투자경제진흥원은 도내 소재 소상공인 대상 사회 안전망을 구축하고, 민생회복 및 가계 안정을 위해 다음과 같이「2026년 경상남도 소상공인 상생보험 지원사업(경남 민생회복대출 안심보험)」을 추진하오니 도내 소상공인의 많은 참여 바랍니다.",
-    "신청 기간: 예산 소진시까지"
+    "경상남도와 경남투자경제진흥원은 도내 소상공인을 위한 '2026년 소상공인 상생보험 지원사업' 가입 희망자 모집을 연장합니다.",
+    "지원 자격을 갖추고 보험사 가입 심사를 충족한 소상공인에게 1년간 무료 보험상품 가입을 지원합니다.",
+    "신청 기간은 예산 소진시까지이며 온라인(modusign)을 통해 접수할 수 있습니다."
   ],
   "title": "[경남] 2026년 소상공인 상생보험 지원사업 (경남 민생회복대출 안심보험) 가입 희망자 모집 연장 공고",
   "verifiedAt": "2026-11-29"

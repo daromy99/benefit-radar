@@ -1,10 +1,10 @@
 {
   "agency": "경상북도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126532",
   "audiences": [
@@ -18,11 +18,18 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "공고일 기준 포항시 소재 사업장",
+    "중소기업기본법 시행령 제3조제1항에 따른 중ㆍ소기업",
+    "대기환경보전법 시행령 제13조에 따른 4ㆍ5종 사업장"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "887802cdee81357a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "예산 소진시까지 신청할 수 있습니다.",
+      "q": "신청 기간은 언제까지인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "포항시우리동네맑은공기패키지지원사업공고",
   "howToApply": [
@@ -30,7 +37,7 @@
     "접수처 : 포항시 기후대기과 악취대응팀(남구 상공로 10, 5층)"
   ],
   "id": "bizinfo-PBLN_000000000126532",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -51,9 +58,9 @@
   "sourceId": "PBLN_000000000126532",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126532",
   "summary3": [
-    "경상북도에서 안내하는 지원사업입니다.",
-    "지원 내용: 소규모 사업장의 노후 방지시설 개선비용을 지원하여 방지시설 설치비 부담 완화 및 미세먼지 저감 등 대기질 개선을 위하여「우리동네 맑은공기 패키지 지원사업」을 다음과 같이 시행하오니 본 사업에 참여하고자 하는 사업장에서는 적극 신청하여 주시기 바랍니다.",
-    "신청 기간: 예산 소진시까지"
+    "포항시는 소규모 사업장의 노후 방지시설 개선비용을 지원하여 대기질을 개선하는 사업을 시행합니다.",
+    "공고일 기준 포항시 소재의 중소기업 및 대기환경보전법 시행령에 따른 4·5종 사업장을 대상으로 합니다.",
+    "신청은 예산 소진시까지 방문 접수로 진행됩니다."
   ],
   "title": "[경북] 포항시 2026년 우리동네 맑은공기 패키지 지원사업 공고",
   "verifiedAt": "2026-11-29"

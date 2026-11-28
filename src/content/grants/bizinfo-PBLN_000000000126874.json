@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126874",
   "audiences": [
@@ -18,18 +18,18 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "전남광주통합특별시 소재 식품 및 화장품 중소기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f7b5586517e0c097",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전남광주식품화장품중국안심수출지원사업모집공고",
   "howToApply": [
-    "이메일 접수(2975488725@qq.com)"
+    "이메일 접수 (2975488725@qq.com)"
   ],
   "id": "bizinfo-PBLN_000000000126874",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -42,17 +42,18 @@
   },
   "regionDetail": null,
   "regions": [
-    "전남"
+    "전남",
+    "광주"
   ],
   "seriesKey": "bizinfo:전남광주식품화장품중국안심수출지원사업모집공고",
   "source": "bizinfo",
-  "sourceHash": "7c296d7900873d97",
+  "sourceHash": "f7b5586517e0c097",
   "sourceId": "PBLN_000000000126874",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126874",
   "summary3": [
-    "전남광주통합특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: 전남광주통합특별시중국사무소에서는 관내 식품 및 화장품 기업을 대상으로 중국 수출 시 필수적으로 요구되는 제품 성분 및 표기사항 변경, 해외공장 사전 신고 등을 기업이 부담 없이 준비할 수 있도록 아래와 같이 '중국 안심수출 지원사업'을 추진하오니 관…",
-    "신청 기간: 예산 소진시까지"
+    "전남광주통합특별시에서 관내 식품 및 화장품 기업을 대상으로 중국 안심수출 지원사업을 모집합니다.",
+    "식품 기업은 성분 사전검토, 중국어 라벨 작성, 수입식품 해외생산기업 등록, 상표등록 사전조사 등을 지원합니다.",
+    "화장품 기업은 성분 사전검토를 지원하며, 신청은 예산 소진시까지 이메일로 접수할 수 있습니다."
   ],
   "title": "[전남광주] 2026년 식품ㆍ화장품 중국 안심수출 지원사업 모집 공고",
   "verifiedAt": "2026-11-29"

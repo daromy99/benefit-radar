@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 중랑구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "중랑구 거주 19~39세 미취업 청년(1986년∼2006년생)"
+  "documents": [
+    "응시료 지원 신청서",
+    "주민등록초본",
+    "고용보험 피보험 자격이력내역서",
+    "응시확인서",
+    "응시료 결제 영수증"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "신청일 기준 중랑구 거주 19~39세(1986년∼2006년생) 미취업 청년",
+    "응시일부터 신청일까지 미취업 및 사업자 미등록 청년",
+    "2025년 1월 1일 이후 실시한 국가기술(전문)자격시험, 국가공인자격시험, 어학시험(토익 등), 한국사능력검정시험 등 각종 자격시험에 응시한 자"
+  ],
+  "enrichedHash": "1a5724755bf24fc6",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매월 20일까지 신청 접수를 받으며, 예산 소진 시 조기 마감됩니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "1인당 연 최대 10만원(당해 연도 응시한 시험 통합 1회 신청)을 지원합니다.",
+      "q": "얼마나 지원받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "중랑미취업청년자격증응시료지원",
   "howToApply": [
-    "직접입력"
+    "고시 공고 후 담당자 메일 접수(매월 20일까지)"
   ],
   "id": "gov24-306000000224",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -52,9 +69,9 @@
   "sourceId": "306000000224",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 중랑구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 사업기간: 2025년 2월 ~ 11월 (예산소진시까지) ",
-    "신청 기간: 매월 20일까지(예산소진시 조기 마감)"
+    "서울특별시 중랑구에서 미취업 청년을 대상으로 자격증 응시료를 지원합니다.",
+    "신청기간은 매월 20일까지이며 예산 소진 시 조기 마감될 수 있습니다.",
+    "1인당 연 최대 10만원까지 서류심사 후 실비로 입금됩니다."
   ],
   "title": "중랑 미취업 청년 자격증 응시료 지원",
   "verifiedAt": "2026-11-29"

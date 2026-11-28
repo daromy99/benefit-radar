@@ -1,10 +1,10 @@
 {
   "agency": "중소벤처기업부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128098",
   "audiences": [
@@ -22,20 +22,30 @@
   ],
   "documents": [],
   "eligibility": [
-    "소상공인"
+    "소상공인",
+    "「소상공인기본법」 제2조 및 같은 법 시행령 제3조의 소상공인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a86c1c86b70415fb",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "예산 소진시까지입니다.",
+      "q": "신청 기간은 언제까지인가요?"
+    },
+    {
+      "a": "기존 금리 우대(기준금리-0.5%p)에서 고정금리 2.5%로 추가 인하되었습니다.",
+      "q": "홈플러스 피해 소상공인 일시적 경영애로자금의 금리는 어떻게 변경되었나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "중소벤처기업부소상공인정책자금융자사업변경공고",
   "howToApply": [
     "방문 및 온라인 접수",
-    "접수처 : 소상공인시장진흥공단 지역센터(전국 80곳, 별표2(25p))",
-    "온라인 : 소상공인정책자금"
+    "방문 접수처: 소상공인시장진흥공단 지역센터 (전국 80곳)",
+    "온라인 접수: 소상공인정책자금"
   ],
   "id": "bizinfo-PBLN_000000000128098",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -56,9 +66,9 @@
   "sourceId": "PBLN_000000000128098",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128098",
   "summary3": [
-    "중소벤처기업부에서 안내하는 지원사업입니다.",
-    "지원 내용: 「소상공인 보호 및 지원에 관한 법률」제9조에 의한 “2026년 중소벤처기업부 소상공인 정책자금 융자사업”을 다음과 같이 공고합니다.",
-    "신청 기간: 예산 소진시까지"
+    "2026년 중소벤처기업부 소상공인 정책자금 융자사업 변경 공고가 안내되었습니다.",
+    "소상공인을 대상으로 일반경영안정자금, 특별경영안정자금, 성장기반자금 등이 지원됩니다.",
+    "홈플러스 피해 소상공인 대상 일시적 경영애로자금 우대가 확대되어 고정금리 2.5%가 적용됩니다."
   ],
   "title": "2026년 중소벤처기업부 소상공인 정책자금 융자사업 변경 공고",
   "verifiedAt": "2026-11-29"

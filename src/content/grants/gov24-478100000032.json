@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 고창군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "통장사본",
+    "신청서식"
+  ],
   "eligibility": [
-    "대 상 : 신청일 기준 고창군에 3년 이상 주민등록상 주소를 둔 실제 거주자",
+    "신청일 기준 고창군에 3년 이상 주민등록상 주소를 두고 실제 거주하는 자",
     "65세 이상 의료급여수급권자(1, 2종) 및 차상위본인부담경감대상자",
     "65세 이상 건강보험료 하위50% 이하자",
     "고창군 뿌리고창인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "be09fd1ce09cd3f8",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "어르신임플란트및틀니지원사업",
   "howToApply": [
-    "방문신청"
+    "고창군 보건소 치과실에 방문하여 신청합니다.",
+    "방문 시 신분증과 통장사본을 지참합니다."
   ],
   "id": "gov24-478100000032",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -55,9 +60,9 @@
   "sourceId": "478100000032",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 고창군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 내 용",
-    "신청 기간: 상시신청(예산소진시까지)"
+    "고창군 거주 어르신을 대상으로 임플란트 및 틀니 시술 비용을 지원하는 사업입니다.",
+    "상시 신청이 가능하며 예산이 소진될 때까지 진행됩니다.",
+    "방문 신청 시 신분증과 통장사본을 지참해야 합니다."
   ],
   "title": "어르신 임플란트 및 틀니 지원사업",
   "verifiedAt": "2026-11-29"

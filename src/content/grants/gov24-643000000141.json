@@ -1,10 +1,10 @@
 {
   "agency": "충청북도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "지원대상 : 시각장애인이 함께 거주하는 세대로서 기초생활수급자 또는 차상위계층(120%)"
+  "documents": [
+    "신청서 및 장애인등록증(장애인복지카드)사본 1부",
+    "부부장애인인 경우 장애인등록증(장애인복지카드) 각1부 제출",
+    "기초생활수급자 또는 차상위계층증명서 1부",
+    "혼인관계증명서 또는 가족관계증명서 1부(부부장애인인 경우에 해당)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "시각장애인이 함께 거주하는 세대",
+    "기초생활수급자 또는 차상위계층(120%)"
+  ],
+  "enrichedHash": "9a0ae83b3ddb315b",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "가스누출자동차단기 구입비용 및 설치 지원을 1가구당 200천원 지원합니다.",
+      "q": "지원 내용은 무엇인가요?"
+    },
+    {
+      "a": "2026. 1.~2026. 12.(예산 소진 시까지)입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "시각장애인가정가스자동화차단기지원",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 읍·면·동행정복지센터 방문하여 신청"
   ],
   "id": "gov24-643000000141",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -50,9 +65,9 @@
   "sourceId": "643000000141",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도에서 안내하는 지원사업입니다.",
-    "지원 내용: 2026년 기준",
-    "신청 기간: 사업기간 : 2026. 1.~2026. 12.(예산 소진 시까지)"
+    "충청북도에서 시각장애인이 함께 거주하는 세대를 대상으로 가스자동화 차단기 설치를 지원합니다.",
+    "지원 대상은 기초생활수급자 또는 차상위계층(120%)이며 1가구당 200천원이 지원됩니다.",
+    "신청은 주소지 관할 읍·면·동행정복지센터를 방문하여 할 수 있습니다."
   ],
   "title": "시각장애인가정 가스자동화 차단기 지원",
   "verifiedAt": "2026-11-29"

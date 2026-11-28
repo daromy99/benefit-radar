@@ -1,10 +1,10 @@
 {
   "agency": "고용노동부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,20 +19,27 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "직업훈련 신청일 현재 산재 장해등급 제1급~12급 어느 하나에 해당한 자로, 취업(자영업 포함)하고 있지 않으며, 고용노동부 등 다른 직업훈련을 받고 있지 아니할 것"
+  "documents": [
+    "직업복귀 계획서",
+    "워크넷 구직등록"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "직업훈련 신청일 현재 산재 장해등급 제1급~12급 어느 하나에 해당하는 자",
+    "취업(자영업 포함)하고 있지 않은 자",
+    "고용노동부 등 다른 직업훈련을 받고 있지 아니한 자",
+    "자격 확인자 중 재취업을 위해 직업훈련이 필요한 자",
+    "장해판정일로부터 3년 이내인 자"
+  ],
+  "enrichedHash": "903c64cea4dd6b64",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "산재근로자직업훈련",
   "howToApply": [
-    "방문신청"
+    "방문 또는 우편 신청"
   ],
   "id": "gov24-149200000016",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -53,9 +60,9 @@
   "sourceId": "149200000016",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "고용노동부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 재취업을 위한 직업훈련 신청 시 훈련비용 및 훈련수당 지원 ",
-    "신청 기간: ○ (급여)장해판정일로부터 3년 이내(2021.2.1. 1년이내에서 3년이내로 확대)"
+    "산재근로자를 대상으로 재취업을 위한 직업훈련 비용과 훈련수당을 지원합니다.",
+    "장해판정일로부터 3년 이내인 산재 장해등급 제1급~12급 해당자가 신청할 수 있습니다.",
+    "방문 또는 우편을 통해 신청할 수 있으며 직업복귀 계획서와 워크넷 구직등록이 필요합니다."
   ],
   "title": "산재근로자 직업훈련",
   "verifiedAt": "2026-11-29"

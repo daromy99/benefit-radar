@@ -1,10 +1,10 @@
 {
   "agency": "재단법인경기도시장상권진흥원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "사업신청서",
+    "개인정보 수집 이용 및 제3자 제공동의서",
+    "사업자등록증(폐업예정자) 또는 폐업사실증명원(폐업자)",
+    "위임장(해당시)"
+  ],
   "eligibility": [
     "경기도 내 폐업 및 폐업 예정인 소상공인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "ba14ac45397767d8",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "소상공인사업정리지원사업",
   "howToApply": [
-    "기타 온라인신청"
+    "경기바로 홈페이지(https://ggbaro.kr/)를 통한 온라인(간편접수 포함) 접수",
+    "사업지원금(재기장려금·점포철거비)은 사업신청 접수 후 컨설턴트 안내에 따라 별도 서류 제출"
   ],
   "id": "gov24-O00045700008",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -52,9 +58,9 @@
   "sourceId": "O00045700008",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "재단법인경기도시장상권진흥원에서 안내하는 지원사업입니다.",
-    "지원 내용: 도내 폐업 및 폐업 예정 소상공인 대상 사업정리 컨설팅(창업,경영,심리,직업,금융 전문분야 컨설팅), 사업정리 지원금(재기장려금, 점포철거비) 지원",
-    "신청 기간: '26년 3월 ~ 예산 소진시까지"
+    "경기도 내 폐업 및 폐업 예정인 소상공인을 대상으로 사업정리 컨설팅과 사업정리 지원금을 지원합니다.",
+    "신청 기간은 '26년 3월부터 예산 소진 시까지입니다.",
+    "경기바로 홈페이지를 통해 온라인으로 접수할 수 있습니다."
   ],
   "title": "경기도 소상공인 사업정리 지원사업",
   "verifiedAt": "2026-11-29"

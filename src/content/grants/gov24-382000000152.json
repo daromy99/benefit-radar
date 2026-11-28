@@ -1,10 +1,10 @@
 {
   "agency": "경기도 의정부시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,39 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "서비스 신청서",
+    "개인정보 수집∙이용 및 제3자 제공에 관한 동의서",
+    "면접증빙서류",
+    "(해당자의 경우) 재학증명서, 졸업증명서, 학생증 중 택1"
+  ],
   "eligibility": [
     "주민등록상 의정부시 거주 청년(18세~39세)",
     "의정부시 소재 대학교 재학생 또는 졸업생",
     "의정부시 소재 고등학교 졸업 예정자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "2fefe38045a06fb3",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "연중 상시 신청 가능하며 예산 소진 시 조기 마감될 수 있습니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "면접 정장 대여비는 1인당 연 2회까지, 이력서 사진 촬영비는 1인당 연 1회 지원됩니다.",
+      "q": "지원 횟수에 제한이 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청년취업비용지원면접정장대여비이력서사진촬영비",
   "howToApply": [
-    "방문신청"
+    "의정부 청년 슈트잡(job)아 플러스 네이버 카페 가입(https://cafe.naver.com/ujbjob)",
+    "가입 승인 후 면접 정장 대여 또는 이력서 사진 촬영 신청",
+    "일자리종합지원센터에 방문하여 쿠폰 수령",
+    "제휴 업체 방문 후 무료 면접 정장 대여 또는 이력서 사진 촬영"
   ],
   "id": "gov24-382000000152",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -54,9 +71,9 @@
   "sourceId": "382000000152",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 의정부시에서 안내하는 지원사업입니다.",
-    "지원 내용: 1. 면접 정장 대여비 지원",
-    "신청 기간: 연중 상시 신청(예산 소진 시 조기 마감될 수 있음)"
+    "의정부시 거주 및 소재 청년을 대상으로 면접 정장 대여비와 이력서 사진 촬영비를 지원합니다.",
+    "면접 정장은 연 2회, 이력서 사진 촬영은 연 1회까지 무료로 이용할 수 있습니다.",
+    "네이버 카페 가입 및 일자리종합지원센터 방문을 통해 신청할 수 있습니다."
   ],
   "title": "의정부시 청년 취업비용 지원(면접정장 대여비, 이력서 사진 촬영비)",
   "verifiedAt": "2026-11-29"

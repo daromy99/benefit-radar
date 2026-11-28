@@ -1,10 +1,10 @@
 {
   "agency": "울산광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126716",
   "audiences": [
@@ -18,9 +18,11 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "중소기업",
+    "지역청년 인턴사원을 채용한 관내 자동차 부품업종 기업",
+    "상시근로자 5인 이상 500인 이하인 울산 소재 자동차 부품 업종"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b203b791b48f81b1",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
@@ -29,7 +31,7 @@
     "이메일 접수 (car@ubpi.or.kr)"
   ],
   "id": "bizinfo-PBLN_000000000126716",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -50,9 +52,9 @@
   "sourceId": "PBLN_000000000126716",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126716",
   "summary3": [
-    "울산광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: 울산지역 자동차 부품업종 산업 분야 일경험ㆍ직무교육 연계를 통한 청년의 산업 적응 촉진 및 인력 확보 기반 강화 위한「자동차 부품업종 미래인재 일경험 지원사업」의 참여기업을 다음과 같이 모집하오니 많은 신청 바랍니다.",
-    "신청 기간: 예산 소진시까지"
+    "울산 소재 자동차 부품업종 중소기업을 대상으로 미래인재 일경험 지원사업 참여기업을 모집합니다.",
+    "지역청년 인턴사원을 채용한 관내 자동차 부품업종 기업에게 인턴실습비와 직무교육을 지원합니다.",
+    "신청은 예산 소진시까지 이메일 접수를 통해 가능합니다."
   ],
   "title": "[울산] 2026년 자동차 부품업종 미래인재 일경험 지원사업 참여기업 모집 수정 공고(지역ㆍ산업맞춤형 일자리지원 사업(자율계정))",
   "verifiedAt": "2026-11-29"

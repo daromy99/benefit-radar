@@ -1,10 +1,10 @@
 {
   "agency": "충청남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126349",
   "audiences": [
@@ -20,19 +20,22 @@
   ],
   "documents": [],
   "eligibility": [
-    "창업벤처"
+    "당진시 소재 7년 이내 청년 창업 기업",
+    "공고일 기준 대표자가 만 39세 이하 청년인 기업",
+    "자체 생산 또는 판매 가능한 제품을 보유한 기업",
+    "쇼피(Shpoee) 입점 및 해외 온라인 판매가 가능한 제품을 보유한 기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "45b4b06246430bab",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "당진시청년취창업지원사업디자인개선지원사업참여기업모집공고",
   "howToApply": [
     "이메일 접수 (startup@ciuc.or.kr)",
-    "※ 접수 후 유선으로 접수 여부를 반드시 확인하여야 함"
+    "접수 후 유선으로 접수 여부를 반드시 확인"
   ],
   "id": "bizinfo-PBLN_000000000126349",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -53,9 +56,9 @@
   "sourceId": "PBLN_000000000126349",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126349",
   "summary3": [
-    "충청남도에서 안내하는 지원사업입니다.",
-    "지원 내용: 당진시와 (사)충남산학융합원에서는 당진시 청년 창업기업의 제품 및 홍보 콘텐츠 경쟁력 강화와 해외 온라인 판매채널 진출 기반 마련을 위하여 「디자인 개선 지원 프로그램」을 운영하오니, 제품 홍보 콘텐츠 및 온라인 판매페이지 디자인 개선과 해외 온라인…",
-    "신청 기간: 예산 소진시까지"
+    "당진시 청년 창업기업의 디자인 개선 및 해외 온라인 판매채널 진출을 지원합니다.",
+    "당진시 소재 7년 이내 청년 창업 기업을 대상으로 합니다.",
+    "예산 소진시까지 이메일로 신청할 수 있습니다."
   ],
   "title": "[충남] 당진시 2026년 청년 취ㆍ창업 지원사업 디자인 개선 지원 사업 참여 기업 모집 공고",
   "verifiedAt": "2026-11-29"

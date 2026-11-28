@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 고성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,35 @@
     "loan",
     "housing"
   ],
-  "documents": [],
+  "documents": [
+    "신혼부부 주거자금 대출이자 지원신청서",
+    "신혼부부 서약서 및 개인정보 제공 이용 동의서 각 1부",
+    "혼인관계증명서, 가족관계증명서 각 1부",
+    "(주택 소유) 재산세 과세증명서(전국 주택분대상) 1부",
+    "(무주택) 미과세증명서(전국 주택분대상) 1부",
+    "(소득이 있는 경우) 국세청 소득금액 증명원 1부",
+    "(소득이 없는 경우) 소득없음 사실증명원 1부",
+    "(전세자금) 임대차계약서 사본 또는 전세권설정등기 등 1부",
+    "(주택구입자금) 부동산 등기부 등본 1부",
+    "금융권 발행 주거자금 대출 확인서류 1부",
+    "건강보험료 납부확인서 1부",
+    "통장사본 및 신분증 각 1부",
+    "초본(이력 포함) 각 1부",
+    "등본 1부"
+  ],
   "eligibility": [
     "고성군에 거주 목적으로 금융권에서 주거자금을 대출 받은 신혼부부"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "1ed2fc07e0a4a47e",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "신혼부부주거자금대출이자지원",
   "howToApply": [
-    "방문신청"
+    "부부 중 1인이 고성군청 건축개발과에 방문하여 신청"
   ],
   "id": "gov24-542000000126",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -52,9 +67,9 @@
   "sourceId": "542000000126",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 고성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 주거자금 대출잔액의 3.0% 이내에서 최대 300만원(12개월) ",
-    "신청 기간: 2026.5.1. ~예산 소진시까지"
+    "경상남도 고성군에서 신혼부부 주거자금 대출이자 지원 사업을 공고합니다.",
+    "신청 기간은 2026.5.1.부터 예산 소진시까지입니다.",
+    "주거자금 대출잔액의 3.0% 이내에서 최대 300만원(12개월)을 지원합니다."
   ],
   "title": "신혼부부 주거자금 대출이자 지원",
   "verifiedAt": "2026-11-29"

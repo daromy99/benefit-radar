@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 청도군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,21 +16,34 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "판매대행점(청도군 금융기관) 방문시 : 신분증 지참, 신청서 작성"
+  ],
   "eligibility": [
-    "만 14세 이상이면 누구든지 발급 가능",
+    "만 14세 이상이면 누구든지 발급 가능"
+  ],
+  "enrichedHash": "99c4beb32c84c4ad",
+  "exclusions": [
     "가맹점주 : 종이형 할인구매불가"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "예산 확보 시부터 예산 소진 시까지입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "구입 충전 시 5~10% 할인 및 연말정산 시 소득공제 30%를 받을 수 있습니다.",
+      "q": "어떤 혜택이 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역화폐청도사랑상품권",
   "howToApply": [
-    "방문신청||직접입력"
+    "온라인 신청 : 스마트폰(본인명의, 만14세이상)에서 고향사랑페이앱을 다운로드 한 후, 신청 및 충전",
+    "방문 신청 : 청도군 소재의 판매대행점(금융기관)을 방문하여 신청"
   ],
   "id": "gov24-519000000115",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -51,9 +64,9 @@
   "sourceId": "519000000115",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 청도군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 소비자",
-    "신청 기간: 예산확보시~예산소진시"
+    "청도사랑상품권은 만 14세 이상이면 누구나 발급받을 수 있는 지역화폐입니다.",
+    "구입 및 충전 시 5에서 10퍼센트 할인 혜택과 연말정산 소득공제 30퍼센트를 받을 수 있습니다.",
+    "신청 기간은 예산 확보 시부터 예산 소진 시까지입니다."
   ],
   "title": "지역화폐(청도사랑상품권)",
   "verifiedAt": "2026-11-29"

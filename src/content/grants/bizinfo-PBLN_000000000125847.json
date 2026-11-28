@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125847",
   "audiences": [
@@ -20,19 +20,29 @@
   ],
   "documents": [],
   "eligibility": [
+    "2026년 식품기업 창업프로그램 지원사업 수혜기업",
     "중소기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "9b6d49c384d11599",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "예산 소진시까지 신청 가능합니다.",
+      "q": "신청 기간은 언제까지인가요?"
+    },
+    {
+      "a": "기업당 최대 3회 지원합니다.",
+      "q": "지원 한도는 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "식품기업창업프로그램지원사업스마트푸드테크lab현장애로해결자문프로그램참여기업모집공고",
   "howToApply": [
-    "이메일 접수(jin1968@jif.re.kr)",
-    "※ 이메일 접수 후 담당자 유선 확인 필수"
+    "이메일 접수 (jin1968@jif.re.kr)",
+    "이메일 접수 후 담당자 유선 확인 필수"
   ],
   "id": "bizinfo-PBLN_000000000125847",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -53,9 +63,9 @@
   "sourceId": "PBLN_000000000125847",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125847",
   "summary3": [
-    "전북특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: 전북바이오융합산업진흥원에서는「식품기업 창업프로그램 지원사업」의 일환으로, 수혜기업의 역량강화 및 현장애로 해결을 위해 아래와 같이 자문 프로그램을 지원하오니 관심 있는 기업 많은 참여 바랍니다.",
-    "신청 기간: 예산 소진시까지"
+    "전북바이오융합산업진흥원에서 식품기업 창업프로그램 지원사업 수혜기업을 대상으로 현장애로 해결 자문 프로그램을 지원합니다.",
+    "기업 희망 및 애로 분야의 전문가 매칭, 투자유치 및 경쟁력 강화 해법 제시, 모의심사·평가를 통한 진단 및 개선방안을 지원합니다.",
+    "신청은 예산 소진시까지 이메일 접수(jin1968@jif.re.kr)로 진행하며 접수 후 담당자 유선 확인이 필수입니다."
   ],
   "title": "[전북] 2026년 식품기업 창업프로그램 지원사업 스마트 푸드테크 LAB 현장애로 해결 자문 프로그램 참여기업 모집 공고",
   "verifiedAt": "2026-11-29"

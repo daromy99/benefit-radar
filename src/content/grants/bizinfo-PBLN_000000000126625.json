@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126625",
   "audiences": [
@@ -18,20 +18,31 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "신청접수일 현재 부산광역시 관내 본사 및 공장이 소재하는 제조기업",
+    "제조업(C24~29, 30, 31, 32, 58, 72)",
+    "매출액 300억 이하 기업(2025년도 기준)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "df13b11ca039fc88",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "예산 소진시까지입니다.",
+      "q": "신청 기간은 언제까지인가요?"
+    },
+    {
+      "a": "필수 원자재, 부자재 구입비용 중 상승분에 대해 최대 50% 지원합니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "2차기계부품산업수출활성화지원사업유가대응원부자재구매지원사업공고",
   "howToApply": [
-    "방문, 우편, 이메일 접수",
-    "접수처 : (46741) 부산시 강서구 화전산단6로 71(화전동) 부산시기계공업협동조합 1층 103호 뿌리산업팀",
-    "이메일 : wouni83@naver.com"
+    "방문, 우편, 이메일 중 선택하여 접수",
+    "접수처: (46741) 부산시 강서구 화전산단6로 71(화전동) 부산시기계공업협동조합 1층 103호 뿌리산업팀",
+    "이메일: wouni83@naver.com"
   ],
   "id": "bizinfo-PBLN_000000000126625",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -52,9 +63,9 @@
   "sourceId": "PBLN_000000000126625",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126625",
   "summary3": [
-    "부산광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: 부산광역시와 부산시기계공업협동조합에서는 중동전쟁 장기화 및 고유가로 원부자재 가격 상승 등에 따라 경영악화가 우려되는 기업의 부담을 완화하기 위하여 「高유가 대응 원부자재 구매 지원사업」을 다음과 같이 공고 하오니 관심 있는 기업의 많은 참여를 바랍…",
-    "신청 기간: 예산 소진시까지"
+    "부산시와 부산시기계공업협동조합은 고유가 대응 원부자재 구매 지원사업 공고를 진행합니다.",
+    "신청접수일 현재 부산시 관내 본사 및 공장이 소재하는 제조기업이 대상입니다.",
+    "필수 원자재 및 부자재 구입비용 중 상승분에 대해 최대 50%를 지원합니다."
   ],
   "title": "[부산] 2026년 2차 기계-부품산업 수출활성화 지원사업 高유가 대응 원부자재 구매 지원사업 공고",
   "verifiedAt": "2026-11-29"

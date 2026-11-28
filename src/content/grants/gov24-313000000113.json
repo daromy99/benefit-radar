@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 마포구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,16 +20,27 @@
   "eligibility": [
     "만 14세 이상이면 누구든지 가능"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "38ecc4317df5e204",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "구입 시 5% 할인과 연말정산 시 소득공제 30%를 받을 수 있습니다.",
+      "q": "구입 시 어떤 혜택이 있나요?"
+    },
+    {
+      "a": "스마트폰에서 서울페이플러스 앱을 다운로드한 후 이용동의, 본인인증, 비밀번호와 결제계좌를 등록하여 온라인으로 신청할 수 있습니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역화폐마포사랑상품권",
   "howToApply": [
-    "직접입력"
+    "스마트폰에서 '서울페이플러스' 앱 다운로드",
+    "이용동의 및 본인인증",
+    "비밀번호와 결제계좌 등록"
   ],
   "id": "gov24-313000000113",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -50,9 +61,9 @@
   "sourceId": "313000000113",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 마포구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 소비자 : 구입 시 5%할인, 연말정산 시 소득공제 30%",
-    "신청 기간: 발행일부터 선착순 구매"
+    "마포사랑상품권은 발행일부터 선착순으로 구매할 수 있습니다.",
+    "소비자는 구입 시 5% 할인과 연말정산 소득공제 30% 혜택을 받을 수 있습니다.",
+    "만 14세 이상이면 서울페이플러스 앱을 통해 온라인으로 신청할 수 있습니다."
   ],
   "title": "지역화폐(마포사랑상품권)",
   "verifiedAt": "2026-11-29"

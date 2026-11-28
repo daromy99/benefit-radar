@@ -1,10 +1,10 @@
 {
   "agency": "중소벤처기업부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126617",
   "audiences": [
@@ -18,9 +18,10 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "수요기업: 공고일 현재 정상적으로 사업을 영위하고 있는 국내 패션브랜드, 디자이너 브랜드, 패션 스타트업, 크리에이터 및 의류ㆍ패션제품 기획ㆍ유통ㆍ판매기업 등으로서 사업기간 내 대구지역 제조기업을 활용하여 샘플 제작 또는 양산을 추진할 수 있는 기업",
+    "제조기업: 공고일 현재 대구광역시에 사업장을 두고 의류·패션 제조업을 영위하는 기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "92ee0798be97da9a",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
@@ -29,7 +30,7 @@
     "이메일 접수(serakim@textile.or.kr)"
   ],
   "id": "bizinfo-PBLN_000000000126617",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -50,9 +51,9 @@
   "sourceId": "PBLN_000000000126617",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126617",
   "summary3": [
-    "중소벤처기업부에서 안내하는 지원사업입니다.",
-    "지원 내용: 한국섬유개발연구원에서는 「2026 디지털봉제클러스터맵 구축 및 활용지원」 사업의 일환으로 국내 패션브랜드 등 수요기업과 대구지역 패션제조기업 간 신규 거래를 촉진하고, 샘플 제작부터 양산까지 이어지는 실질적인 생산 연계를 지원하기 위하여 디지털봉제맵…",
-    "신청 기간: 예산 소진시까지"
+    "대구지역 패션제조기업을 활용한 샘플 제작 비용을 지원합니다.",
+    "국내 패션브랜드 등 수요기업과 대구지역 패션제조기업 간 신규 거래 촉진을 위한 사업입니다.",
+    "신청기간은 예산 소진시까지입니다."
   ],
   "title": "2026년 디지털봉제클러스터맵 구축 및 활용지원사업 일감연계 샘플개발 지원 공고",
   "verifiedAt": "2026-11-29"

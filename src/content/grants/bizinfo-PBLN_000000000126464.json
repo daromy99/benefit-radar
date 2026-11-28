@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126464",
   "audiences": [
@@ -18,21 +18,21 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "소상공인"
+    "「소상공인기본법」제2조에 따른 전남 소재 소상공인(사업자등록증 보유)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "1b3bb6c95f16508a",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전남광주소상공인ip출원상표출원지원사업소상공인수혜자모집공고",
   "howToApply": [
-    "온라인, 방문, 우편, 이메일 접수",
-    "접수처 : 소재지(사업자등록증상 주소) 상 관할구역인 전남지식재산센터",
-    "이메일 : kst0920@jntp.or.kr",
-    "온라인 : 전남지식재산센터"
+    "온라인, 방문, 우편, 이메일 접수 중 선택",
+    "접수처: 소재지(사업자등록증상 주소) 상 관할구역인 전남지식재산센터",
+    "이메일: kst0920@jntp.or.kr",
+    "온라인: 전남지식재산센터"
   ],
   "id": "bizinfo-PBLN_000000000126464",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -45,17 +45,18 @@
   },
   "regionDetail": null,
   "regions": [
-    "전남"
+    "전남",
+    "광주"
   ],
   "seriesKey": "bizinfo:전남광주소상공인ip출원상표출원지원사업소상공인수혜자모집공고",
   "source": "bizinfo",
-  "sourceHash": "b9e0d83225aadcdc",
+  "sourceHash": "1b3bb6c95f16508a",
   "sourceId": "PBLN_000000000126464",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126464",
   "summary3": [
-    "전남광주통합특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: 전남 소재 소상공인의 지식재산 피해를 예방하고 안정적인 성장을 위하여, 소상공인의 상호ㆍ브랜드 권리화를 지원하는 IP출원(상표출원) 지원 사업을 진행하오니 희망하는 소상공인은 아래에 따라 신청하여 주시기를 바랍니다.",
-    "신청 기간: 예산 소진시까지"
+    "전남 소재 소상공인의 지식재산 피해 예방과 상호·브랜드 권리화를 지원합니다.",
+    "소상공인을 대상으로 상표출원 지원 사업을 진행합니다.",
+    "신청은 예산 소진시까지 가능합니다."
   ],
   "title": "[전남광주] 2026년 소상공인 IP출원(상표출원) 지원사업 소상공인 수혜자 모집 공고",
   "verifiedAt": "2026-11-29"

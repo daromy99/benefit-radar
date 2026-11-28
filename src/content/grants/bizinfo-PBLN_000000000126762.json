@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126762",
   "audiences": [
@@ -18,20 +18,20 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "장애인기업"
+    "대구광역시에 소재한 장애인기업",
+    "사업자등록증이 있는 업체"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "0b8cb99870735bc4",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인기업경영개선지원사업공고",
   "howToApply": [
-    "이메일 또는 팩스 접수",
-    "이메일 : newswe@naver.com",
-    "팩스 : 053-289-4999"
+    "이메일 접수 (newswe@naver.com)",
+    "팩스 접수 (053-289-4999)"
   ],
   "id": "bizinfo-PBLN_000000000126762",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -52,9 +52,9 @@
   "sourceId": "PBLN_000000000126762",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126762",
   "summary3": [
-    "대구광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: 대구광역시와 한국장애경제인협회 대구ㆍ경북지회에서는 대구지역 장애인기업의 경영 애로사항을 해소하고 안정적인 경영과 지속적인 성장을 지원하기 위하여 「2026년 대구광역시 장애인기업 경영개선 지원사업」을 다음과 같이 시행하오니 많은 관심과 신청 바랍니다.",
-    "신청 기간: 예산 소진시까지"
+    "대구지역 장애인기업의 경영 애로사항 해소와 안정적인 경영 및 성장을 지원합니다.",
+    "지원대상은 대구광역시에 소재한 사업자등록증이 있는 장애인기업입니다.",
+    "신청기간은 예산 소진시까지이며, 이메일 또는 팩스로 접수할 수 있습니다."
   ],
   "title": "[대구] 2026년 장애인기업 경영개선 지원사업 공고",
   "verifiedAt": "2026-11-29"

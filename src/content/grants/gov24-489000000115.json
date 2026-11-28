@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 보성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,34 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "구매: 신분증",
+    "환전: 신분증, 사업자등록증",
+    "가맹신청: 신분증, 사업자등록증, 사업자 명의 통장"
+  ],
   "eligibility": [
     "만19세 이상 보성군 관내외 주민 모두"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "ca12a5ad56d55457",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "할인예산 소진시까지입니다.",
+      "q": "신청 기간은 언제까지인가요?"
+    },
+    {
+      "a": "지류 구입 시 10% 할인 및 카드 충전 시 10% 할인 혜택이 있습니다.",
+      "q": "어떤 혜택을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역화폐",
   "howToApply": [
-    "방문신청||직접입력"
+    "구매 신청: 관내 농협, 축협, 새마을금고, 신협, 수협, 산림조합, 광주은행 방문(신분증 지참) 또는 카드는 chak 어플로 온라인 신청",
+    "가맹점 등록 신청: 사업장 소재지 읍면사무소 산업계 방문(사업주 신분증, 사업자 등록증, 사업자 명의 통장 지참)"
   ],
   "id": "gov24-489000000115",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -50,9 +64,9 @@
   "sourceId": "489000000115",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 보성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 소비자 혜택",
-    "신청 기간: 할인예산 소진시까지"
+    "보성군은 지역화폐 지류형 구입 시 10% 할인, 카드형 충전 시 10% 할인 혜택을 제공합니다.",
+    "만 19세 이상 보성군 관내외 주민이라면 누구나 참여할 수 있습니다.",
+    "신청 기간은 할인예산 소진 시까지입니다."
   ],
   "title": "지역화폐(보성군)",
   "verifiedAt": "2026-11-29"
