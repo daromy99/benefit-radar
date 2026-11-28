@@ -159,4 +159,15 @@ describe('라이프사이클·가드', () => {
     expect(r.report.counts.purgedSamples).toBe(20);
     expect(readGrants(join(dir, 'grants')).every((g) => !g.isSample)).toBe(true);
   });
+
+  it('real 모드라도 실데이터가 0건이면 샘플을 지우지 않는다 (키 미등록·장애·빈 응답)', async () => {
+    await runSync({ source: 'mock', ...base() });
+    const gated: SourceAdapter<string> = { ...fakeAdapter([]), gate: () => ({ enabled: false, reason: '키 없음' }) };
+    for (const adapters of [[gated], [fakeAdapter([], { fail: true })], [fakeAdapter([])]]) {
+      const r = await runSync({ source: 'real', ...base(), ai: null, adapters });
+      expect(r.exitCode).toBe(0);
+      expect(r.report.counts.purgedSamples).toBe(0);
+      expect(readGrants(join(dir, 'grants'))).toHaveLength(20);
+    }
+  });
 });

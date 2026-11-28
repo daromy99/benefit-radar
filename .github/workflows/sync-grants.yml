@@ -26,6 +26,9 @@ jobs:
   sync:
     runs-on: ubuntu-latest
     timeout-minutes: 30
+    env:
+      # secrets 는 if: 에서 직접 못 쓰므로 존재 여부만 노출
+      HAS_CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN != '' && secrets.CLOUDFLARE_ACCOUNT_ID != '' }}
     steps:
       - uses: actions/checkout@v4
 
@@ -51,7 +54,19 @@ jobs:
       - name: Test
         run: npm test
 
+      # 실데이터가 아직 없으면(샘플만 남아 있으면) 빌드·커밋·배포를 건너뛴다
+      - name: Check real data readiness
+        id: gate
+        run: |
+          if grep -lq '"isSample": true' src/content/grants/*.json 2>/dev/null; then
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+            echo "::notice::실데이터가 아직 없습니다(샘플만 존재). API 키를 GitHub Secrets 에 등록하면 다음 실행부터 반영됩니다. 빌드·커밋·배포를 건너뜁니다."
+          else
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Production build (샘플 데이터가 있으면 실패)
+        if: ${{ steps.gate.outputs.ready == 'true' }}
         env:
           SITE_ENV: production
           PUBLIC_SITE_URL: ${{ vars.PUBLIC_SITE_URL }}
@@ -63,7 +78,7 @@ jobs:
 
       # 변경이 없어도 last-run.json(heartbeat)이 매일 바뀌므로 60일 비활성화 방지 (엣지케이스 #25)
       - name: Commit data if changed
-        if: ${{ !inputs.dry_run }}
+        if: ${{ !inputs.dry_run && steps.gate.outputs.ready == 'true' }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -76,8 +91,12 @@ jobs:
             git push
           fi
 
+      - name: Skip deploy notice
+        if: ${{ !inputs.dry_run && steps.gate.outputs.ready == 'true' && env.HAS_CF_TOKEN != 'true' }}
+        run: echo "::notice::CLOUDFLARE_API_TOKEN / CLOUDFLARE_ACCOUNT_ID 미등록 → 배포를 건너뜁니다."
+
       - name: Deploy to Cloudflare Workers (Static Assets)
-        if: ${{ !inputs.dry_run }}
+        if: ${{ !inputs.dry_run && steps.gate.outputs.ready == 'true' && env.HAS_CF_TOKEN == 'true' }}
         uses: cloudflare/wrangler-action@v3
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}

@@ -196,7 +196,13 @@ export async function runSync(partial: Partial<SyncOptions> & { source: 'mock' |
   }
 
   // ---------- 4. 미수신 (성공한 소스에서만) ----------
-  const purge = opts.source === 'real' ? existingList.filter((g) => g.isSample) : [];
+  // 샘플 정리는 실데이터가 1건 이상 실제로 들어왔을 때만. 키 미등록·전 소스 장애·빈 응답일 때
+  // 샘플만 지워져 빈 사이트가 커밋·배포되는 것을 막는다.
+  const realArrived = freshs.some((f) => !f.draft.isSample);
+  if (opts.source === 'real' && okSources.size === 0) {
+    log('[sync] 실행된 소스가 없습니다(키 미등록 또는 전부 실패) → 기존 데이터를 그대로 둡니다.');
+  }
+  const purge = opts.source === 'real' && realArrived ? existingList.filter((g) => g.isSample) : [];
   report.counts.purgedSamples = purge.length;
   const purgeIds = new Set(purge.map((g) => g.id));
   const missedGrants: Grant[] = [];
