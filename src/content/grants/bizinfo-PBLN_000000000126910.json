@@ -1,10 +1,10 @@
 {
   "agency": "산업통상부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126910",
   "audiences": [
@@ -18,18 +18,27 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "AI기반 슬립테크 산업 제품 분야 제조 및 연구개발 중소ㆍ중견기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b2774137b55b9ab7",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "국제 공인 시험 지원(건당 14백만원)으로 KOLAS, CB 등 국제 공인 시험 성적서 획득을 지원하며 IEC60601-1, 사이버보안, 소프트웨어, 개별 성능에 관한 시험 등 성적서 획득을 지원합니다.",
+      "q": "지원 내용은 무엇인가요?"
+    },
+    {
+      "a": "2026-09-29 ~ 2026-12-31입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "ai기반슬립테크국제협력실증확산지원사업기업지원공고국제공인시험지원",
   "howToApply": [
-    "온라인 접수 (바이오사업관리시스템)"
+    "바이오사업관리시스템을 통한 온라인 접수"
   ],
   "id": "bizinfo-PBLN_000000000126910",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -50,9 +59,9 @@
   "sourceId": "PBLN_000000000126910",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126910",
   "summary3": [
-    "산업통상부에서 안내하는 지원사업입니다.",
-    "지원 내용: 산업통상자원부와 한국기계전기전자시험연구원에서 지원하는 바이오산업 개방형 생태계 조성사업에 따른「AI 기반 슬립테크 국제협력 실증 확산 지원」과제의 기업지원사업을 다음과 같이 공고하오니 동 사업에 참여를 희망하는 AI기반 슬립테크 기업의 많은 참여 바…",
-    "신청 기간: 2026-09-29 ~ 2026-12-31"
+    "산업통상부와 한국기계전기전자시험연구원에서 AI기반 슬립테크 기업을 지원합니다.",
+    "KOLAS, CB 등 국제 공인 시험 성적서 획득을 지원합니다.",
+    "신청 기간은 2026-09-29부터 2026-12-31까지 바이오사업관리시스템에서 온라인으로 접수합니다."
   ],
   "title": "AI기반 슬립테크 국제협력 실증 확산 지원사업 기업지원 공고(국제공인시험 지원)",
   "verifiedAt": "2026-11-29"

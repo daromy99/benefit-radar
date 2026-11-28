@@ -1,10 +1,10 @@
 {
   "agency": "한국중부발전(주)",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,30 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "충남 서천군 서면 주민 또는 주민의 자녀 대상 취약계층 및 성적우수학생"
+  "documents": [
+    "장학금 지급 신청서",
+    "주민등록등본",
+    "가족관계증명서",
+    "개인정보 수집·이용·제공 동의서",
+    "서약서",
+    "재학증명서",
+    "입금통장사본 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "충남 서천군 서면 주민 또는 주민의 자녀",
+    "취약계층 및 성적우수학생"
+  ],
+  "enrichedHash": "fc852e7ae83b1976",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "발전소주변지역장학금지원신서천",
   "howToApply": [
-    "방문신청"
+    "신청기한 내에 장학금 신청서 등 신청서류를 작성합니다.",
+    "방문하여 신청서류를 제출합니다."
   ],
   "id": "gov24-B55252100002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -52,9 +62,9 @@
   "sourceId": "B55252100002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국중부발전(주)에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 발전소주변지역 지역주민 또는 지역주민 자녀 대상 장학금 지원",
-    "신청 기간: 2026-11-23 ~ 2026-12-11"
+    "한국중부발전(주)에서 발전소 주변지역 장학금 지원 사업을 진행합니다.",
+    "충남 서천군 서면 주민 또는 주민의 자녀 중 취약계층 및 성적우수학생을 대상으로 합니다.",
+    "신청 기간은 2026-11-23부터 2026-12-11까지이며 방문 신청하면 됩니다."
   ],
   "title": "발전소 주변지역 장학금 지원(신서천)",
   "verifiedAt": "2026-11-29"

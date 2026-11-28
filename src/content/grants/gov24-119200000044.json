@@ -1,10 +1,10 @@
 {
   "agency": "해양수산부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,20 +17,33 @@
     "cash",
     "loan"
   ],
-  "documents": [],
-  "eligibility": [
-    "어업경영체(어업인, 어업법인 등)"
+  "documents": [
+    "자구계획서",
+    "담보서류 등 대출취급기관(수협은행)에서 요청한 자료"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "어업경영체(어업인, 어업법인 등)",
+    "경영평가위원회의 정밀 경영평가 결과 자금 지원이 결정된 어업인"
+  ],
+  "enrichedHash": "ec7cb00c562af943",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "수산업경영회생자금이 지원되며, 5년 거치 7년 균분 상환 및 융자금리 1%가 적용됩니다.",
+      "q": "지원 내용과 융자 조건이 어떻게 되나요?"
+    },
+    {
+      "a": "상환기일이 도래하였거나 향후 도래할 수협은행 대출금의 원리금, 어업시설 개·보수 자금, 업종별 1회전 운영자금 등이 포함됩니다.",
+      "q": "지원 대상 자금에는 어떤 것이 포함되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "수산경영인회생자금",
   "howToApply": [
-    "방문신청"
+    "수협은행 및 단위수협 방문하여 신청"
   ],
   "id": "gov24-119200000044",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -51,9 +64,9 @@
   "sourceId": "119200000044",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "해양수산부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 수산업경영회생자금 지원(5년 거치, 7년 균분 상환/ 융자금리 1%)",
-    "신청 기간: 2026.1.1.~2026.12.10."
+    "수산경영인회생자금 지원 사업은 경영 위기를 겪는 어업경영체를 돕기 위한 융자 지원입니다.",
+    "융자 조건은 5년 거치 후 7년 균분 상환이며, 융자금리는 1%입니다.",
+    "신청 기간은 2026.1.1.부터 2026.12.10.까지입니다."
   ],
   "title": "수산경영인회생자금",
   "verifiedAt": "2026-11-29"

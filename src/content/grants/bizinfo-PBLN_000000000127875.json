@@ -1,10 +1,10 @@
 {
   "agency": "경상북도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127875",
   "audiences": [
@@ -18,9 +18,10 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "경상북도 소재 중소기업",
+    "소상공인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a89786aaf190cb03",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
@@ -29,7 +30,7 @@
     "온라인 접수 (라라랩)"
   ],
   "id": "bizinfo-PBLN_000000000127875",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -50,9 +51,9 @@
   "sourceId": "PBLN_000000000127875",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127875",
   "summary3": [
-    "경상북도에서 안내하는 지원사업입니다.",
-    "지원 내용: 경상북도경제진흥원에서 중소기업ㆍ소상공인을 대상으로 평소 미팅이 어려웠던 온라인 유통 MD를 1:1 전문가 상담을 지원하고자 「2026년 경북세일페스타 유통사 입점 마케팅 데이 참여기업 모집」을 실시합니다. 많은 관심과 참여 바랍니다.",
-    "신청 기간: 2026-11-11 ~ 2026-12-02"
+    "경상북도 소재 중소기업 및 소상공인을 대상으로 온라인 유통 MD 1대1 전문가 상담을 지원합니다.",
+    "신청 기간은 2026-11-11부터 2026-12-02까지입니다.",
+    "온라인 접수(라라랩)를 통해 신청할 수 있습니다."
   ],
   "title": "[경북] 2026년 2차 경북세일페스타 유통사 입점 마케팅 데이 참여기업 모집 공고",
   "verifiedAt": "2026-11-29"

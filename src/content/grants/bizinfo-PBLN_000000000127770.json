@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127770",
   "audiences": [
@@ -20,20 +20,21 @@
   ],
   "documents": [],
   "eligibility": [
-    "소상공인"
+    "'25년 또는 '26년 연 매출액 0원 초과 3억원 이하인 소상공인",
+    "개업연월일이 2026년 8월 31일 이전(당일 포함)인 사업자",
+    "신청 당시 휴ㆍ폐업 상태가 아닐 것(국세청 신고 기준)",
+    "사업자등록증상 사업장 소재지가 부산광역시인 경우"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "8f7755e21df206f0",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "소상공인에너지바우처지급시행수정공고",
   "howToApply": [
-    "온라인 접수 (동백전 앱)",
-    "※ 에너지바우처 전담 민원센터 : 시청 1층(동백전 앱 사용불가자에 한하여 운영)",
-    "※ 자세한 신청방법 공고문 참조"
+    "온라인 접수 (동백전 앱)"
   ],
   "id": "bizinfo-PBLN_000000000127770",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -54,9 +55,9 @@
   "sourceId": "PBLN_000000000127770",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127770",
   "summary3": [
-    "부산광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: 부산시 소재 소상공인의 공공요금 및 유류비 등 고정비 부담 완화를 위한「부산시 소상공인 에너지바우처 지급사업」시행계획을 다음과 같이 수정공고합니다.",
-    "신청 기간: 2026-09-28 ~ 2026-12-15"
+    "부산시는 소상공인의 고정비 부담을 덜어주기 위해 에너지바우처 지급사업을 시행합니다.",
+    "지원 대상은 '25년 또는 '26년 연 매출액 0원 초과 3억원 이하이며 조건을 모두 만족하는 소상공인입니다.",
+    "선정된 소상공인 1인당 부산지역화폐 동백전 정책지원금 20만원을 지원합니다."
   ],
   "title": "[부산] 소상공인 에너지바우처 지급 시행 수정 공고",
   "verifiedAt": "2026-11-29"

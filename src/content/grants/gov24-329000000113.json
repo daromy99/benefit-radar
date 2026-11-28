@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시 부산진구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "〇 입학일(2026. 3. 3.) 기준 부산진구에 주민등록이 되어 있고, 초등학교에 최초 입학하는 신입생"
+  "documents": [
+    "신청서",
+    "통장사본(학부모 또는 보호자)",
+    "재학증명서 ※필수"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "eligibility": [
+    "입학일(2026. 3. 3.) 기준 부산진구에 주민등록이 되어 있는 사람",
+    "초등학교에 최초 입학하는 신입생"
+  ],
+  "enrichedHash": "bd5f92b652061d88",
+  "exclusions": [
+    "전학 및 재입학 제외"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "초등학교입학지원금지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "방문 신청 : 주소지 관할 동주민센터 또는 부산진구청 평생교육과",
+    "온라인 신청 : 정부24"
   ],
   "id": "gov24-329000000113",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -50,9 +58,9 @@
   "sourceId": "329000000113",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시 부산진구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상 : 입학일(2026. 3. 3.) 기준 부산진구에 주민등록이 되어있고, 초등학교에 최초 입학하는 신입생",
-    "신청 기간: 2026.03.03~2026.12.04"
+    "부산진구는 초등학교에 최초 입학하는 신입생을 대상으로 입학지원금을 지원합니다.",
+    "지원 금액은 1회 300,000원이며 2026년도 신입생만 해당합니다.",
+    "방문 신청은 주소지 관할 동주민센터나 부산진구청 평생교육과에서 가능하며 온라인은 정부24에서 신청할 수 있습니다."
   ],
   "title": "부산진구 초등학교 입학지원금 지원",
   "verifiedAt": "2026-11-29"

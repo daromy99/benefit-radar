@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127934",
   "audiences": [
@@ -20,19 +20,23 @@
   ],
   "documents": [],
   "eligibility": [
-    "창업벤처"
+    "만 18세 이상 ~ 만 40세 미만(1987년 1월 1일 ~ 2009년 12월 31일 출생자) 청년어업인",
+    "수산업 경영기반 해당 시ㆍ군ㆍ구에 실제 거주(주민등록 포함)",
+    "어업 및 양식업 경력 3년 이하 독립경영(독립경영 예정자 포함)",
+    "수산물 가공·유통업 경력 3년 이하 독립경영(예정자 포함)",
+    "해양레저관광업 경력 3년 이하 독립경영"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "96def020e31ebf3e",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전남광주함평군청년어촌정착지원사업신청자모집공고",
   "howToApply": [
     "방문 접수",
-    "접수처 : 함평군 농어촌공동체과 해양수산팀"
+    "접수처: 함평군 농어촌공동체과 해양수산팀"
   ],
   "id": "bizinfo-PBLN_000000000127934",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -53,9 +57,9 @@
   "sourceId": "PBLN_000000000127934",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127934",
   "summary3": [
-    "전남광주통합특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: 2027년도 청년 어촌정착 지원사업에 대하여 다음과 같이 공고하오니, 정부지원을 받아 사업을 하고자 하는 귀어업인, 어업인 후계자 등은 2026년 12월 2일까지 신청하시기 바랍니다.",
-    "신청 기간: 2026-11-12 ~ 2026-12-02"
+    "함평군에서 2027년 청년 어촌정착 지원사업 신청자를 모집합니다.",
+    "신청 기간은 2026년 11월 12일부터 2026년 12월 2일까지입니다.",
+    "방문 접수로 신청할 수 있으며 함평군 농어촌공동체과 해양수산팀으로 접수하면 됩니다."
   ],
   "title": "[전남광주] 함평군 2027년 청년 어촌정착 지원사업 신청자 모집 공고",
   "verifiedAt": "2026-11-29"

@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128094",
   "audiences": [
@@ -18,18 +18,20 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "중소기업",
+    "도내 사업장(본사, 지점, 공장, 연구소 등)을 보유한 기업",
+    "사업화를 위한 기술수요 또는 기술적 애로사항을 보유한 기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a7104af60b6874c6",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "10차ilp서비스지원사업ilp서비스기술연결수요기업모집공고",
   "howToApply": [
-    "온라인 접수(전북특별자치도 ILP 서비스 시스템)"
+    "전북특별자치도 ILP 서비스 시스템을 통한 온라인 접수"
   ],
   "id": "bizinfo-PBLN_000000000128094",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -50,9 +52,9 @@
   "sourceId": "PBLN_000000000128094",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128094",
   "summary3": [
-    "전북특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: 전북특별자치도와 (재)전북테크노파크가 지원하는「전북특별자치도 ILP 서비스」는 공공연구기관ㆍ대학의 지식ㆍ연구성과ㆍ기술을 기업과 공유-연결하고 참여자간 협력을 통해 기술사업화를 촉진하기 위한 사업입니다. 전북특별자치도형 ILP 서비스에 참여하여 기술연…",
-    "신청 기간: 2026-11-23 ~ 2026-12-18"
+    "전북특별자치도와 전북테크노파크가 주관하는 2026년 10차 ILP 서비스 기술연결 수요기업 모집 공고입니다.",
+    "도내 사업장을 보유하고 기술수요나 애로사항이 있는 중소기업을 대상으로 기술연결 비용을 지원합니다.",
+    "신청 기간은 2026-11-23부터 2026-12-18까지이며, 전북특별자치도 ILP 서비스 시스템을 통해 온라인 접수할 수 있습니다."
   ],
   "title": "[전북] 2026년 10차 전북특별자치도 ILP 서비스 지원사업 ILP 서비스 기술연결 수요기업 모집 공고",
   "verifiedAt": "2026-11-29"

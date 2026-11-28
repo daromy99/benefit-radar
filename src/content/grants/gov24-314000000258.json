@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 양천구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,21 +20,22 @@
   ],
   "documents": [],
   "eligibility": [
-    "사업대상 : 기초생활수급자 또는 차상위계층 약 800가구",
-    "① 65세이상 독거 어르신, 부부노인 ② 중증장애인",
-    "③ 한부모·조손·소년소녀가정 ④ 기타 동주민센터에서 추천한 자",
-    "사업내용 : 침구류, 겨울의류 등 대형세탁물 수거·세탁·배달서비스 지원(1가구 당 최대 5만원 지원)"
+    "기초생활수급자 또는 차상위계층 약 800가구",
+    "65세 이상 독거 어르신, 부부노인",
+    "중증장애인",
+    "한부모·조손·소년소녀가정",
+    "기타 동주민센터에서 추천한 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "bd48f8804affc8fc",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "취약계층세탁서비스지원사업",
   "howToApply": [
-    "신청불필요"
+    "별도 신청 없이 동 주민센터에서 자체 조사 후 선정"
   ],
   "id": "gov24-314000000258",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -55,9 +56,9 @@
   "sourceId": "314000000258",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 양천구에서 안내하는 지원사업입니다.",
-    "지원 내용: □ 사업대상 : 기초생활수급자 또는 차상위계층 약 800가구",
-    "신청 기간: 2026.02.01~2026.12.31"
+    "서울특별시 양천구에서 취약계층 세탁서비스 지원사업을 시행합니다.",
+    "기초생활수급자 또는 차상위계층 약 800가구를 대상으로 대형세탁물 수거·세탁·배달서비스를 지원합니다.",
+    "신청기간은 2026.02.01부터 2026.12.31까지입니다."
   ],
   "title": "취약계층 세탁서비스 지원사업",
   "verifiedAt": "2026-11-29"

@@ -1,10 +1,10 @@
 {
   "agency": "경상남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127777",
   "audiences": [
@@ -18,11 +18,22 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "「농업경영체육성법」 제4조제1항제1호에 따라 농업경영정보를 등록한 농업인 및 농업법인",
+    "녹비작물종자: 농업경영체 등록을 필한 농업인ㆍ농업법인 중 녹비작물 종자를 재배하려는 농지",
+    "유기농업자재 및 자재원료: 농업경영체 등록을 필한 경영체 중 유기ㆍ무농약 인증 농지"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a19ad31006b6e36d",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "2026-11-03 ~ 2026-12-24입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "농지소재지 읍ㆍ면사무소로 방문 접수하시면 됩니다.",
+      "q": "어디로 방문하여 신청해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "산청군유기농업자재지원사업신청공고",
   "howToApply": [
@@ -30,7 +41,7 @@
     "접수처 : 농지소재지 읍ㆍ면사무소"
   ],
   "id": "bizinfo-PBLN_000000000127777",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -51,9 +62,9 @@
   "sourceId": "PBLN_000000000127777",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127777",
   "summary3": [
-    "경상남도에서 안내하는 지원사업입니다.",
-    "지원 내용: 유기농업자재를 친환경농업인에 지원하여 경영비 부담을 줄이고, 지력증진 및 농약ㆍ화학비료 사용감소를 유도함으로써 지속가능한 농업 구현을 위해 「2027년 유기농업자재 지원사업」 신청을 다음과 같이 공고합니다.",
-    "신청 기간: 2026-11-03 ~ 2026-12-24"
+    "경남 산청군에서 지속가능한 농업 구현을 위해 2027년 유기농업자재 지원사업 신청을 공고합니다.",
+    "신청기간은 2026-11-03부터 2026-12-24까지입니다.",
+    "친환경농업인을 대상으로 녹비작물종자, 유기농업자재 및 자재원료, 토양검정 및 시비처방 컨설팅 등을 지원합니다."
   ],
   "title": "[경남] 산청군 2027년 유기농업자재 지원사업 신청 공고",
   "verifiedAt": "2026-11-29"

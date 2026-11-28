@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128164",
   "audiences": [
@@ -18,19 +18,29 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "중소기업",
+    "수협",
+    "어업인 단체(어업법인, 어촌계 등)",
+    "어업경영체",
+    "어업인 등"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "91f445e16e4ba80e",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "생분해성 어구보급사업, 어선사고예방시스템 구축사업, 친환경에너지절감장비 보급사업, 수산식품 가공설비 지원사업, 수산가공분야 에너지절감시설 보급사업 등이 있습니다.",
+      "q": "어떤 사업들을 지원하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전남광주신안군1차해양수산사업공모변경공고",
   "howToApply": [
-    "방문 접수",
-    "접수처 : 신안군 해양수산과, 읍ㆍ면(수산팀, 농수산팀)"
+    "신청기간: 2026-11-23 ~ 2026-12-18",
+    "방법: 방문 접수",
+    "접수처: 신안군 해양수산과, 읍ㆍ면(수산팀, 농수산팀)"
   ],
   "id": "bizinfo-PBLN_000000000128164",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -51,9 +61,9 @@
   "sourceId": "PBLN_000000000128164",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128164",
   "summary3": [
-    "전남광주통합특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: 해양수산사업 실시규정에 의한 2027년 해양수산사업을 아래와 같이 공고합니다.",
-    "신청 기간: 2026-11-23 ~ 2026-12-18"
+    "신안군에서 2027년 1차 해양수산사업 공모를 변경하여 공고합니다.",
+    "중소기업, 수협, 어업인 단체, 어업경영체, 어업인 등이 지원 대상입니다.",
+    "방문 접수를 통해 신청할 수 있습니다."
   ],
   "title": "[전남광주] 신안군 2027년 1차 해양수산사업 공모 변경 공고",
   "verifiedAt": "2026-11-29"

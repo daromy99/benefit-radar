@@ -1,10 +1,10 @@
 {
   "agency": "경기도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127203",
   "audiences": [
@@ -18,21 +18,23 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "「중소기업기본법」시행령 제3조제1항에 따른 중ㆍ소기업",
+    "「대기환경보전법 시행규칙」제37조의3[별표9의2] 규정에 따른 사물인터넷(IoT) 측정기기 부착대상 시설",
+    "보조금을 받아 설치한 방지시설",
+    "방지시설 설치면제 및 자가측정 면제와 관련하여 사물인터넷(IoT) 측정기기 부착지원을 신청한 사업장의 습식 배출시설"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "50404a4b919e0c4d",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "4차사물인터넷iot설치지원사업모집공고",
   "howToApply": [
-    "온라인, 우편, 방문 접수",
-    "온라인 접수 : 네이버폼",
-    "접수처 : 경기도 김포시 돌문로43, 4층 경기환경에너지진흥원 (재)경기환경에너지진흥원 환경본부 환경사업팀",
-    "※ 네이버폼 서식 내에 파일제출 필요없으며, 원본서류 즉시 제출(우편, 방문)"
+    "온라인 접수: 네이버폼",
+    "우편 및 방문 접수처: 경기도 김포시 돌문로43, 4층 경기환경에너지진흥원 (재)경기환경에너지진흥원 환경본부 환경사업팀",
+    "네이버폼 서식 제출 후 원본서류 즉시 제출(우편, 방문)"
   ],
   "id": "bizinfo-PBLN_000000000127203",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -53,9 +55,9 @@
   "sourceId": "PBLN_000000000127203",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127203",
   "summary3": [
-    "경기도에서 안내하는 지원사업입니다.",
-    "지원 내용: 미세먼지 등 대기환경개선을 위해 사물인터넷 설치 지원으로 소규모 사업장의 시설 운영지원 및 관리 강화로 도민 청정대기 제공에 기여하기 위한 「사물인터넷(IoT) 설치 지원사업」을 다음과 같이 공고하오니 지원을 희망하는 기업은 경기환경에너지진흥원으로 …",
-    "신청 기간: 2026-10-08 ~ 2026-11-30"
+    "경기도가 소규모 사업장의 대기환경 개선을 위한 사물인터넷(IoT) 설치 지원사업을 공고했습니다.",
+    "중소기업기본법 시행령에 따른 중·소기업을 대상으로 사물인터넷 측정기기 설치 비용의 최대 60%를 지원합니다.",
+    "신청 기간은 2026년 10월 8일부터 2026년 11월 30일까지이며 온라인, 우편, 방문 접수가 가능합니다."
   ],
   "title": "[경기] 2026년 4차 사물인터넷(IoT) 설치 지원사업 모집 공고",
   "verifiedAt": "2026-11-29"

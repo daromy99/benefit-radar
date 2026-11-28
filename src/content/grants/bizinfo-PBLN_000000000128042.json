@@ -1,10 +1,10 @@
 {
   "agency": "대전광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128042",
   "audiences": [
@@ -18,10 +18,13 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "대전 관내 본사 또는 제조시설(공장)을 둔 중소제조기업",
+    "25년 12월 ~ 26년 11월 내 인증획득 완료한 기업 (신청일 기준 획득 완료)"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "enrichedHash": "322837b271c3d73a",
+  "exclusions": [
+    "24년 및 25년 지원받은 기업 제외"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "6차해외규격인증획득지원사업참여기업모집공고",
@@ -29,7 +32,7 @@
     "온라인 접수 (대전일자리경제진흥원)"
   ],
   "id": "bizinfo-PBLN_000000000128042",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -50,9 +53,9 @@
   "sourceId": "PBLN_000000000128042",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128042",
   "summary3": [
-    "대전광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: 대전광역시는 대전 관내에 본사 또는 공장이 소재한 기업을 대상으로 해외시장 진출 확대를 위해 「2026년 해외규격인증 획득지원사업」을 아래와 같이 공고하오니 많은 참여 바랍니다.",
-    "신청 기간: 2026-11-19 ~ 2026-12-03"
+    "대전광역시는 관내 중소제조기업의 해외시장 진출 확대를 위한 해외규격인증 획득지원사업 참여기업을 모집합니다.",
+    "신청 기간은 2026-11-19부터 2026-12-03까지이며 온라인으로 접수합니다.",
+    "자세한 사항은 공식 공고에서 최종 확인하시기 바랍니다."
   ],
   "title": "[대전] 2026년 6차 해외규격인증 획득지원사업 참여기업 모집 공고",
   "verifiedAt": "2026-11-29"

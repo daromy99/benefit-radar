@@ -1,10 +1,10 @@
 {
   "agency": "경상북도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127778",
   "audiences": [
@@ -18,19 +18,19 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "농업경영체 등록 농업인",
+    "농업법인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a0ba6eb53b8c195b",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "포항시유기농업자재지원사업신청공고",
   "howToApply": [
-    "방문 접수",
-    "접수처 : 농지 소재지 읍ㆍ면ㆍ동 행정복지센터 산업팀"
+    "농지 소재지 읍ㆍ면ㆍ동 행정복지센터 산업팀에 방문하여 접수"
   ],
   "id": "bizinfo-PBLN_000000000127778",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -51,9 +51,9 @@
   "sourceId": "PBLN_000000000127778",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127778",
   "summary3": [
-    "경상북도에서 안내하는 지원사업입니다.",
-    "지원 내용: 지방보조금 관리기준 제4조의 규정에 따라 2027년도 농업정책과 유기농업자재 지원사업 신청을 다음과 같이 공고합니다.",
-    "신청 기간: 2026-11-05 ~ 2026-12-31"
+    "포항시는 2027년 유기농업자재 지원사업 신청을 접수합니다.",
+    "농업경영체 등록 농업인 및 농업법인이 지원 대상입니다.",
+    "유기농업자재, 자재원료, 녹비작물 종자 등을 지원합니다."
   ],
   "title": "[경북] 포항시 2027년 유기농업자재 지원사업 신청 공고",
   "verifiedAt": "2026-11-29"

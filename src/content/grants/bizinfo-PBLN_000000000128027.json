@@ -1,10 +1,10 @@
 {
   "agency": "농촌진흥청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128027",
   "audiences": [
@@ -18,9 +18,11 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "중소기업",
+    "상법 제169조에 따른 회사",
+    "매칭과제와 관련이 있는 산업체"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f186e788d7e636c0",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
@@ -29,7 +31,7 @@
     "이메일 접수(jybin77@korea.kr)"
   ],
   "id": "bizinfo-PBLN_000000000128027",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -50,9 +52,9 @@
   "sourceId": "PBLN_000000000128027",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128027",
   "summary3": [
-    "농촌진흥청에서 안내하는 지원사업입니다.",
-    "지원 내용: 「농촌진흥청 산업체 협력연구 운영규정(농촌진흥청 훈령 제1525호, 2026. 5. 12.)」에 따라 농촌진흥청 국립원예특작과학원에서는 농업연구개발사업의 실용화 촉진 등을 위하여 농촌진흥청 소속 연구기관과 산업체가 공동으로 수행하는 협력연구에 참여할…",
-    "신청 기간: 2026-11-18 ~ 2026-12-16"
+    "농촌진흥청 국립원예특작과학원에서는 농업연구개발사업의 실용화 촉진 등을 위해 산업체 협력연구에 참여할 협력산업체를 선정합니다.",
+    "신청 기간은 2026-11-18부터 2026-12-16까지입니다.",
+    "매칭과제와 관련이 있는 중소기업 및 상법 제169조에 따른 회사가 신청할 수 있습니다."
   ],
   "title": "2027년 농촌진흥청 국립원예특작과학원 산업체 협력연구 참여기업 공고",
   "verifiedAt": "2026-11-29"

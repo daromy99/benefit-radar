@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127962",
   "audiences": [
@@ -18,10 +18,15 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "중소기업",
+    "대구광역시에 본사, 지사, 공장, 연구소 중 하나 이상 소재",
+    "경북대 소속 인력 및 기업지원기관과 공동으로 컨소시엄을 구성하여 신청 가능",
+    "지원분야: 디지털 제조 관련 전후방 분야(제조 디지털전환 全분야)"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "enrichedHash": "b6c95409a390a4cf",
+  "exclusions": [
+    "제조와 직접적으로 연계되지 않은 분야(예: 마케팅, 유통 등)"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "기업집적지현장캠퍼스운영디지털전환맞춤개발프로젝트기업추가모집공고지역성장인재양성체계앵커사업",
@@ -29,7 +34,7 @@
     "이메일 접수(help@iact.or.kr)"
   ],
   "id": "bizinfo-PBLN_000000000127962",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -50,9 +55,9 @@
   "sourceId": "PBLN_000000000127962",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127962",
   "summary3": [
-    "대구광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: 경북대학교 첨단정보통신융합산업기술원에서는 대구 앵커 사업 ‘3-2) 기업집적지 현장캠퍼스 운영’ 단위과제 수행과 관련하여 디지털전환을 통한 경쟁력 강화를 지원하고자 지원대상 기업을 모집합니다. ",
-    "신청 기간: 2026-11-16 ~ 2026-12-31"
+    "대구광역시는 디지털전환을 통한 기업 경쟁력 강화를 위해 맞춤개발 프로젝트 기업을 추가 모집합니다.",
+    "대구에 본사, 지사, 공장, 연구소 중 하나 이상을 둔 중소기업이 신청할 수 있습니다.",
+    "신청 기간은 2026-11-16부터 2026-12-31까지 이메일로 접수합니다."
   ],
   "title": "[대구] 2026년 기업집적지 현장캠퍼스 운영(디지털전환) 맞춤개발 프로젝트  기업 추가 모집 공고(지역성장 인재양성체계(앵커)사업)",
   "verifiedAt": "2026-11-29"

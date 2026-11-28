@@ -1,10 +1,10 @@
 {
   "agency": "경상남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128061",
   "audiences": [
@@ -18,20 +18,22 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "식품위생법에 따라 모범음식점으로 지정되고 운영중인 업소",
+    "식품위생법에 따라 위생등급업소로 지정되고 운영중인 업소",
+    "안심식당 업소로 지정되고 운영중인 업소"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c76e3ce265dfadc6",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "산청군일반음식점우수업소지정모집공고",
   "howToApply": [
-    "방문, 우편, 이메일 접수",
-    "접수처 : 산청군청 환경위생과 위생담당(산청군 산청읍 산엔청로 1, 산청군청 환경위생과)",
-    "이메일 : aizim003@korea.kr"
+    "방문, 우편, 이메일 중 선택하여 접수",
+    "접수처: 산청군청 환경위생과 위생담당 (산청군 산청읍 산엔청로 1, 산청군청 환경위생과)",
+    "이메일: aizim003@korea.kr"
   ],
   "id": "bizinfo-PBLN_000000000128061",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -52,9 +54,9 @@
   "sourceId": "PBLN_000000000128061",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128061",
   "summary3": [
-    "경상남도에서 안내하는 지원사업입니다.",
-    "지원 내용: 산청군에서는 음식문화개선과 외식서비스 수준향상을 도모하기 위하여 일반음식점 ‘우수업소’를 지정하여 운영하고자 일반음식점 우수업소 지정계획을 공고하오니 많은 참여 바랍니다.",
-    "신청 기간: 2026-11-16 ~ 2026-12-04"
+    "산청군에서 음식문화개선과 외식서비스 수준향상을 위해 일반음식점 우수업소를 지정하여 운영합니다.",
+    "신청 기간은 2026-11-16부터 2026-12-04까지입니다.",
+    "우수업소 지정 시 표지판 교부, 시설개선 사업 우선선정 및 지원금액 상향, 홍보 지원 혜택이 있습니다."
   ],
   "title": "[경남] 산청군 일반음식점 우수업소 지정 모집 공고",
   "verifiedAt": "2026-11-29"

@@ -1,10 +1,10 @@
 {
   "agency": "한국전력공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -21,20 +21,20 @@
   "documents": [],
   "eligibility": [
     "엘리베이터의 기존 저항제동장치를 회생제동장치 또는 회생제동 기능이 적용된 제어반으로 교체하는 고객",
-    "(지원기기)",
-    "회생제동장치 : 한전 승인기기 또는 한국에너지공단 고효율 인증제품",
-    "회생제동 기능 적용 제어반 : 한국승강기안전공단 승인 제품"
+    "지원기기 기준 충족 (회생제동장치는 한전 승인기기 또는 한국에너지공단 고효율 인증제품, 회생제동 기능 적용 제어반은 한국승강기안전공단 승인 제품)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "49e70d0f60883b40",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "회생제동장치지원",
   "howToApply": [
-    "기타 온라인신청||방문신청||직접입력"
+    "온라인 신청: 한전ON (https://online.kepco.co.kr/)",
+    "방문 신청: 지역별 관할지사 방문 서류제출",
+    "기타 신청: 팩스 또는 우편 서류제출"
   ],
   "id": "gov24-B41000200010",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -55,9 +55,9 @@
   "sourceId": "B41000200010",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국전력공사에서 안내하는 지원사업입니다.",
-    "지원 내용: 에너지 효율향상 및 온실가스 감축을 위해 고객이 엘리베이터의 기존 저항제동장치를 회생제동장치 또는 회생제동 기능이 적용된 제어반로 교체 시 지원금 지급",
-    "신청 기간: 2026.01.19~2026.12.18"
+    "한국전력공사에서 엘리베이터 저항제동장치를 회생제동장치 등으로 교체하는 고객에게 지원금을 지급합니다.",
+    "신청 기간은 2026.01.19부터 2026.12.18까지입니다.",
+    "온라인(한전ON), 방문, 팩스, 우편을 통해 신청할 수 있습니다."
   ],
   "title": "회생제동장치 지원",
   "verifiedAt": "2026-11-29"

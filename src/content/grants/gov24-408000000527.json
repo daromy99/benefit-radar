@@ -1,10 +1,10 @@
 {
   "agency": "경기도 안성시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,33 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "안성시 거주 만4세이상(2021.1.1.이전 출생)부터 초등학교 재학생까지의 북한이탈주민 자녀"
+  "documents": [
+    "학습지 지원 신청서 및 청구서 1부(홈페이지 참조)",
+    "주민등록등본, 수급자 및 한부모가족 증명서 1부(해당자만 제출)",
+    "신분증, 학부모 통장, 도장"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "안성시 거주 만 4세 이상(2021.1.1. 이전 출생)부터 초등학교 재학생까지의 북한이탈주민 자녀"
+  ],
+  "enrichedHash": "6162b390913740d5",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "국어, 영어, 수학, 한글 등입니다.",
+      "q": "지원 과목은 무엇인가요?"
+    },
+    {
+      "a": "70,000원(2과목)입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "북한이탈주민정착지원사업",
   "howToApply": [
-    "방문신청"
+    "시청 행정과 방문 신청"
   ],
   "id": "gov24-408000000527",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -52,9 +65,9 @@
   "sourceId": "408000000527",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 안성시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원 금액 : 70,000원(2과목)",
-    "신청 기간: 2026.01.01~2026.12.31"
+    "경기도 안성시는 북한이탈주민 정착 지원사업을 진행합니다.",
+    "안성시 거주 만 4세 이상부터 초등학교 재학생까지의 북한이탈주민 자녀를 대상으로 합니다.",
+    "지원 금액은 70,000원(2과목)이며 시청 행정과에 방문하여 신청할 수 있습니다."
   ],
   "title": "북한이탈주민 정착 지원사업",
   "verifiedAt": "2026-11-29"

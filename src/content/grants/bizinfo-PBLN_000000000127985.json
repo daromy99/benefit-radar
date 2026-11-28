@@ -1,10 +1,10 @@
 {
   "agency": "대전광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127985",
   "audiences": [
@@ -18,9 +18,13 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "중소기업",
+    "공고일 현재 대전 제1ㆍ2일반산업단지 내 사업장을 보유하고 가동 중인 중소ㆍ중견기업",
+    "2020. 12. 31. 이전에 제조된 노후설비를 보유한 스마트그린산업단지 내 중소ㆍ중견기업 사업장",
+    "에너지 사용현황 및 주요 설비에 대한 현장진단이 가능한 기업",
+    "전력사용량, 전기요금, 설비현황 등 컨설팅에 필요한 자료 제출과 현장 조사에 협조할 수 있는 기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "95fd24ff0034d4f1",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
@@ -29,7 +33,7 @@
     "온라인 접수(대전기업정보포털 DIPS)"
   ],
   "id": "bizinfo-PBLN_000000000127985",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -50,9 +54,9 @@
   "sourceId": "PBLN_000000000127985",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127985",
   "summary3": [
-    "대전광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: 대전테크노파크에서는 대전 산업단지 입주기업의 에너지 이용 효율 향상과전력사용량 절감을 위해「에너지효율 컨설팅 지원사업」참여기업을 다음과 같이 모집하오니, 관심 있는 기업의 많은 신청 바랍니다.",
-    "신청 기간: 2026-11-17 ~ 2026-11-30"
+    "대전테크노파크는 대전 산업단지 입주기업의 에너지 효율 향상과 전력사용량 절감을 위해 참여기업을 모집합니다.",
+    "에너지 사용현황 분석, 설비 현장진단, 절감방안 도출 및 결과보고서 등을 지원합니다.",
+    "신청 기간은 2026-11-17부터 2026-11-30까지입니다."
   ],
   "title": "[대전] 2026년 에너지 자급자족형 인프라 구축 및 운영사업 에너지효율 컨설팅 지원기업 모집 공고",
   "verifiedAt": "2026-11-29"

@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128153",
   "audiences": [
@@ -18,9 +18,13 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "담양군에 사업장과 주소를 두고 적법하게 운영 중인 관광 연관 사업체",
+    "숙박 : 일반·생활숙박업, 농어촌민박업, 관광숙박업, 야영장업 등",
+    "식음료 : 음식점, 카페 등 관광 소비가 가능한 일반ㆍ휴게 음식점 등",
+    "체험ㆍ쇼핑 : 관광사업자, 체험 프로그램 운영, 기념품 판매점 등",
+    "관람ㆍ기타 : 기타 관광ㆍ여행 관련 방문객이 찾을 수 있는 사업체, 장소 등"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "fed0e2d1b643df57",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
@@ -30,10 +34,10 @@
     "이메일 : lhn1334@korea.kr",
     "접수처 : 담양군 담양읍 추성로 1371(담양군청 참여소통실)",
     "팩스 : 061-380-3589",
-    "※ 우편 및 팩스 접수는 접수 확인 요망"
+    "우편 및 팩스 접수는 접수 확인 요망"
   ],
   "id": "bizinfo-PBLN_000000000128153",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -54,9 +58,9 @@
   "sourceId": "PBLN_000000000128153",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128153",
   "summary3": [
-    "전남광주통합특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: 생활인구 유입과 지역 관광 활성화를 위한 「담양군 디지털 관광주민증 사업」에 참여할 신규 가맹점을 다음과 같이 모집하오니, 관내 사업주 여러분의 많은 관심과 참여 바랍니다.",
-    "신청 기간: 2026-11-24 ~ 2026-12-03"
+    "담양군은 2026년 디지털 관광주민증 사업에 참여할 신규 가맹점을 모집합니다.",
+    "담양군에 사업장과 주소를 두고 적법하게 운영 중인 관광 연관 사업체가 지원할 수 있습니다.",
+    "선정된 업체에는 온·오프라인 홍보 및 할인 혜택업체 소개 등의 지원이 제공됩니다."
   ],
   "title": "[전남광주] 담양군 2026년 디지털 관광주민증 참여업체 모집 공고",
   "verifiedAt": "2026-11-29"

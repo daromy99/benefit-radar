@@ -1,10 +1,10 @@
 {
   "agency": "충청북도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128141",
   "audiences": [
@@ -19,9 +19,13 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "소상공인"
+    "사업신청일 기준 거주지가 청주시인 소상공인",
+    "거주지 및 사업장 주소지가 모두 충북일 것 (거주지: 청주시)",
+    "사업신청일 기준, 만 2세 미만의 자녀가 있을 것",
+    "사업신청일 기준, 사업자등록증명원 상 개업일로부터 6개월 이상 영업 중일 것",
+    "직전 연도 매출액이 1천2백만원 이상 6억원 이하일 것"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4ae827f4e8443ac2",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
@@ -30,7 +34,7 @@
     "온라인 접수(소상공인24)"
   ],
   "id": "bizinfo-PBLN_000000000128141",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -51,9 +55,9 @@
   "sourceId": "PBLN_000000000128141",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128141",
   "summary3": [
-    "충청북도에서 안내하는 지원사업입니다.",
-    "지원 내용: 충북도내 소상공인의 출산 및 육아로 인해 경영에서 일시적으로 이탈하는 경우 대체인력 인건비를 지원함으로써 사업 지속성을 보장하고 일자리 창출 및 지역경제 활성화를 목적으로「2026년 소상공인 출산 지원사업」의 참여자를 모집하오니 많은 참여 바랍니다.",
-    "신청 기간: 2026-11-25 ~ 2026-12-01"
+    "청주시는 소상공인의 출산 및 육아로 인한 경영 이탈 시 대체인력 인건비를 지원하는 사업 참여자를 추가 모집합니다.",
+    "신청 기간은 2026-11-25부터 2026-12-01까지입니다.",
+    "대체인력 인건비는 월 최대 2백만원, 최대 6개월간 총 최대 12백만원이 지원됩니다."
   ],
   "title": "[충북] 청주시 2026년 소상공인 출산 지원사업 참여자 추가 모집 공고",
   "verifiedAt": "2026-11-29"

@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 부안군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,20 +17,36 @@
     "cash",
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "신청자 신분증",
+    "신청서",
+    "대리인 신청시 대리인 신분증",
+    "지원대상자와의 관계 증빙서류"
+  ],
   "eligibility": [
     "부안군에 주소를 둔 11세~18세 이하 모든 여성청소년"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "enrichedHash": "ecdaea70cd74678b",
+  "exclusions": [
+    "성평등가족부 여성청소년생리용품 바우처 지원사업, 학교밖 여성청소년 생리용품 지원사업과 중복신청 불가"
+  ],
+  "faq": [
+    {
+      "a": "지역화폐카드로 지급되며 관내 편의점에서 사용할 수 있습니다.",
+      "q": "어떤 방식으로 지원되나요?"
+    },
+    {
+      "a": "확인시점 이후 지원이 중단 및 환급됩니다.",
+      "q": "중도에 부안군 외의 지역으로 전출하면 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "여성청소년생리용품지원",
   "howToApply": [
-    "방문신청"
+    "대상자 거주지 읍면 주민센터 방문 신청(신분증 지참)"
   ],
   "id": "gov24-479000000128",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -51,9 +67,9 @@
   "sourceId": "479000000128",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 부안군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 부안군 여성청소년 생리용품 지원",
-    "신청 기간: 2026년 1월 ~ 2026년 12월 11일"
+    "부안군에 주소를 둔 11세부터 18세 이하 모든 여성청소년을 대상으로 생리용품을 지원합니다.",
+    "월 13,000원이며 연 최대 156,000원이 신청월로부터 지급됩니다.",
+    "신청기간은 2026년 1월부터 2026년 12월 11일까지입니다."
   ],
   "title": "부안군 여성청소년 생리용품 지원",
   "verifiedAt": "2026-11-29"

@@ -1,10 +1,10 @@
 {
   "agency": "경상남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127653",
   "audiences": [
@@ -18,19 +18,20 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "중소기업",
+    "「농어업경영체육성 및 지원에 관한 법률」 제4조제1항제1호에 따라 등록(농업경영정보)된 토지 및 「농지법」 제2조제1호에 따른 토지(농지)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "daf2aeb871ac3f60",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "진주시유기농업자재지원사업신청공고",
   "howToApply": [
     "방문 접수",
-    "접수처 : 농지소재지 읍면동사무소"
+    "접수처: 농지소재지 읍면동사무소"
   ],
   "id": "bizinfo-PBLN_000000000127653",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -51,9 +52,9 @@
   "sourceId": "PBLN_000000000127653",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127653",
   "summary3": [
-    "경상남도에서 안내하는 지원사업입니다.",
-    "지원 내용: 친환경농업인 등에게 경영비 부담을 줄이고 지력 증진, 농약ㆍ화학비료 사용감소를 유도함으로써 지속 가능한 농업 구현을 위한 2027년 유기농업자재 지원사업 신청을 아래와 같이 공고합니다.",
-    "신청 기간: 2026-11-02 ~ 2026-12-17"
+    "진주시에서 지속 가능한 농업 구현을 위한 2027년 유기농업자재 지원사업 신청을 공고합니다.",
+    "녹비작물 종자, 유기농업자재 및 자재원료, 토양검정 및 시비처방 등의 컨설팅을 지원합니다.",
+    "신청 기간은 2026-11-02부터 2026-12-17까지이며 농지소재지 읍면동사무소에 방문하여 접수합니다."
   ],
   "title": "[경남] 진주시 2027년 유기농업자재 지원사업 신청 공고",
   "verifiedAt": "2026-11-29"

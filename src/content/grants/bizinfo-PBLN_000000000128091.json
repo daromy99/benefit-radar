@@ -1,10 +1,10 @@
 {
   "agency": "산업통상부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128091",
   "audiences": [
@@ -18,9 +18,13 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "중소기업",
+    "관내 의료ㆍ바이오 산업을 영위하고 있는 기업 혹은 전환 예정 전ㆍ후방 기업",
+    "창원시 관내 주사업장(본사, 공장, 연구소)을 보유한 법인기업",
+    "접수마감일 기준 창업 후 1년 이상 경과하고 6개월 이상 납세 등 창원에서 업력이 있는 기업",
+    "의료바이오 산업 유관 전ㆍ후방(예비) 기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f43ce0b2fcf46451",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
@@ -29,7 +33,7 @@
     "온라인 접수(창원산업진흥원)"
   ],
   "id": "bizinfo-PBLN_000000000128091",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -50,9 +54,9 @@
   "sourceId": "PBLN_000000000128091",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128091",
   "summary3": [
-    "산업통상부에서 안내하는 지원사업입니다.",
-    "지원 내용: 산업통상부「AI 빅데이터 기반 의료바이오 첨단기기 연구제조센터 구축사업」을 통해 창원시가 지원하는 2026년 의료기기 부품ㆍ모듈 국산화 및 기술개발 지원사업을 안내하오니 관심있는 기업들의 많은 참여 바랍니다.",
-    "신청 기간: 2026-11-23 ~ 2026-12-14"
+    "산업통상부와 창원시가 지원하는 의료기기 부품·모듈 국산화 및 기술개발 지원사업 연장 공고입니다.",
+    "신청 기간은 2026-11-23부터 2026-12-14까지입니다.",
+    "창원시 관내에 주사업장을 둔 중소기업 등을 대상으로 시작품 및 고도화 개발을 지원합니다."
   ],
   "title": "[경남] 창원시 2026년 3차 의료기기 부품ㆍ모듈 국산화 및 기술개발 지원사업 연장 공고(AI 빅데이터 기반 의료바이오 첨단기기 연구제조센터 구축사업)",
   "verifiedAt": "2026-11-29"

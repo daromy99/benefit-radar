@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 보령시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,24 +18,26 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "다자녀가정",
-    "둘째 이상 자녀를 출산 또는 입양하여 양육하는 가정 중 막내가 만 18세 이하인 가정(부 또는 모 한명 이상 보령시에 주소를 두고 있어야 함)",
-    "관내에 주소를 둔 만 18세 이하 자녀 1명당 연 10만원",
-    "임신부",
-    "관내 주소이면서 산부인과 또는 보건소에 등록된 임신부(임신기간 중 1회 10만원)"
+  "documents": [
+    "주민등록증",
+    "주민등록등본",
+    "가족관계증명서",
+    "산모수첩"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "둘째 이상 자녀를 출산 또는 입양하여 양육하는 가정 중 막내가 만 18세 이하인 가정 (부 또는 모 한명 이상 보령시에 주소를 두고 있어야 함)",
+    "관내 주소이면서 산부인과 또는 보건소에 등록된 임신부 (임신기간 중 1회 10만원)"
+  ],
+  "enrichedHash": "75293f1dc8f90548",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "다자녀가정임신부바우처카드발급",
   "howToApply": [
-    "방문신청"
+    "관할 읍면동 행정복지센터 방문 신청"
   ],
   "id": "gov24-451000000143",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -56,9 +58,9 @@
   "sourceId": "451000000143",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 보령시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 연 10만 원 상당 바우처카드 지원(다자녀가정의 경우 차등지원)",
-    "신청 기간: 2026-04-01 ~ 2026-12-31"
+    "충청남도 보령시에서 다자녀가정과 임신부를 대상으로 바우처카드를 발급합니다.",
+    "신청 기간은 2026-04-01부터 2026-12-31까지입니다.",
+    "연 10만 원 상당의 바우처카드가 지원되며 다자녀가정은 차등지원됩니다."
   ],
   "title": "다자녀가정·임신부 바우처카드 발급",
   "verifiedAt": "2026-11-29"

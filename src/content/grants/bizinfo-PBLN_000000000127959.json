@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127959",
   "audiences": [
@@ -18,19 +18,25 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "수산자원보호 의무를 이행하는 수산직불제법 제2조제4호에 따른 어업인등",
+    "수산업법 제7조ㆍ제40조 및 내수면어업법 제6조ㆍ제9조에 따라 면허 또는 허가를 받은 상법상 회사"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f43d74384b4ecfa8",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "2톤 이하 어선은 척당 150만원이며, 2톤 이상 어선은 톤수별 단가에 따라 차등 지급됩니다.",
+      "q": "직불금 지원 금액은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "사하구수산자원보호직불제신청안내공고",
   "howToApply": [
     "방문 접수",
-    "접수처 : 사하구청 해양수산과(본관 3층)"
+    "접수처: 사하구청 해양수산과(본관 3층)"
   ],
   "id": "bizinfo-PBLN_000000000127959",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -51,9 +57,9 @@
   "sourceId": "PBLN_000000000127959",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127959",
   "summary3": [
-    "부산광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: 수산업ㆍ어촌 공익기능 증진을 위한 직접지불제도 운영에 관한 법률(“이하 수산직불제법”) 제17조에 따른 2027년 수산자원보호 직접지불제도 신청을 아래와 같이 공고합니다.",
-    "신청 기간: 2026-11-16 ~ 2026-12-11"
+    "2027년 수산자원보호 직접지불제도 신청 안내 공고입니다.",
+    "수산자원보호 의무를 이행하는 어업인등과 상법상 회사를 대상으로 합니다.",
+    "신청 기간은 2026년 11월 16일부터 2026년 12월 11일까지 방문 접수합니다."
   ],
   "title": "[부산] 사하구 2027년 수산자원보호 직불제 신청안내 공고",
   "verifiedAt": "2026-11-29"

@@ -1,10 +1,10 @@
 {
   "agency": "경상남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,20 +14,34 @@
     "headline": "○ 경력보유여성 등의 취업지원을 위한 면접 정장 대여 지원"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "참가신청서",
+    "주민등록초본 또는 구직신청서(고용24 등록(워크넷))",
+    "면접참여 증빙자료"
+  ],
   "eligibility": [
     "경남도내 여성 구직자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7f6bf4a2bed99933",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "1인 최대 연 5회 지원합니다.",
+      "q": "지원 횟수에 제한이 있나요?"
+    },
+    {
+      "a": "지정 대여업체 방문 또는 택배를 통해 대여할 수 있습니다.",
+      "q": "어떻게 대여를 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "경력보유여성면접정장대여지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "방문 또는 이메일 신청",
+    "지정 대여업체 방문 또는 택배를 통한 대여"
   ],
   "id": "gov24-648000001141",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -48,9 +62,9 @@
   "sourceId": "648000001141",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 경력보유여성 등의 취업지원을 위한 면접 정장 대여 지원",
-    "신청 기간: 2025.02.01~2026.12.31"
+    "경상남도는 경력보유여성 등의 취업 지원을 위해 면접 정장 대여를 지원합니다.",
+    "지정 대여업체 방문 또는 택배를 통해 1인 최대 연 5회 이용할 수 있습니다.",
+    "신청 기간은 2025.02.01~2026.12.31이며, 방문 또는 이메일로 신청 가능합니다."
   ],
   "title": "경력보유여성 면접 정장 대여 지원",
   "verifiedAt": "2026-11-29"

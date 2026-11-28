@@ -1,10 +1,10 @@
 {
   "agency": "충청남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127823",
   "audiences": [
@@ -18,19 +18,20 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "농업경영정보를 등록한 농업경영체",
+    "녹비작물 종자를 재배하려는 농지, 유기ㆍ무농약 인증 및 일반 농산물을 재배하는 농지"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "07b9d2378d058ae1",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "부여군유기농업자재지원사업대상자모집공고",
   "howToApply": [
     "방문 접수",
-    "접수처 : 농지소재지 읍ㆍ면행정복지센터 농산업지원팀"
+    "접수처: 농지소재지 읍ㆍ면행정복지센터 농산업지원팀"
   ],
   "id": "bizinfo-PBLN_000000000127823",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -51,9 +52,9 @@
   "sourceId": "PBLN_000000000127823",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127823",
   "summary3": [
-    "충청남도에서 안내하는 지원사업입니다.",
-    "지원 내용: 친환경농업에 필요한 유기농업자재비 등을 지원, 친환경농가 경영비 부담 완화 및 친환경농업 확산 등 지속가능한 농업을 도모하기 위하여 「2027년 유기농업자재 지원사업」대상자를 다음과 같이 공고합니다.",
-    "신청 기간: 2026-11-03 ~ 2026-12-24"
+    "부여군에서 2027년 유기농업자재 지원사업 대상자를 모집합니다.",
+    "녹비작물 종자, 유기농업자재 및 원료, 천적, 컨설팅 등을 지원합니다.",
+    "신청은 2026년 11월 3일부터 2026년 12월 24일까지 방문 접수합니다."
   ],
   "title": "[충남] 부여군 2027년 유기농업자재 지원사업 대상자 모집 공고",
   "verifiedAt": "2026-11-29"

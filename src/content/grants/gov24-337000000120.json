@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시 연제구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "기준일(3. 1.현재) 연제구 주민등록자로, 교복을 입는 고등학교 및 타 시·도 소재 중학교에 입학하는 학생(대안교육기관 포함)"
+  "documents": [
+    "신청서",
+    "재학증명서(타 시,도 소재 학교 학생에 한함)",
+    "학칙사본(대안교육기관 등)",
+    "방문자 신분증"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "기준일(3. 1.현재) 연제구 주민등록자",
+    "교복을 입는 고등학교 및 타 시·도 소재 중학교에 입학하는 학생(대안교육기관 포함)"
+  ],
+  "enrichedHash": "274f740edac28b6d",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "2026. 03. 03. ~ 2026. 12. 11. 입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "1인 300,000원 정액 지원(동·하복 포함 1벌 기준)합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "중고등학교신입생교복구입비지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인 신청(연제구희망교육지원센터 : http://www.yeonje.go.kr/happyedu)",
+    "방문 신청(주민센터, 구청 평생교육과 또는 학교)"
   ],
   "id": "gov24-337000000120",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -50,9 +66,9 @@
   "sourceId": "337000000120",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시 연제구에서 안내하는 지원사업입니다.",
-    "지원 내용: 교복구입비 지원금 1인 300,000원 정액 지원(동·하복 포함 1벌 기준)",
-    "신청 기간: 2026. 03. 03. ~ 2026. 12. 11."
+    "부산광역시 연제구에서 중·고등학교 신입생 교복구입비 지원 사업을 진행합니다.",
+    "기준일(3. 1.) 현재 연제구 주민등록자로 교복을 입는 고등학교 및 타 시·도 소재 중학교에 입학하는 학생이 대상입니다.",
+    "1인당 300,000원의 교복구입비 지원금을 정액 지원합니다."
   ],
   "title": "중·고등학교 신입생 교복구입비 지원",
   "verifiedAt": "2026-11-29"

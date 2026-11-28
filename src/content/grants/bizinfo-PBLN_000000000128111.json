@@ -1,10 +1,10 @@
 {
   "agency": "충청남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128111",
   "audiences": [
@@ -21,11 +21,22 @@
   ],
   "documents": [],
   "eligibility": [
-    "소상공인"
+    "청양군에 사업장을 두고 소상공인시장진흥공단 공주센터를 통하여 정부(중소벤처기업부)의 소상공인 지원 자금을 융자 받은 소상공인",
+    "공고일 기준 6개월 이상 청양군에 사업장을 둔 자",
+    "현재 영업을 하고 있는 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "ff9451d849fef7b5",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "융자 받은 원금에 대한 2026년도 하반기(6개월분) 이자발생분에 대하여 약정금리의 3퍼센트 이내(소상공인당 최대 150만원 한도) 지원합니다.",
+      "q": "지원 내용은 무엇인가요?"
+    },
+    {
+      "a": "2026-11-23 ~ 2026-12-11 입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청양군하반기소상공인지원이자보조금지원신청공고",
   "howToApply": [
@@ -33,7 +44,7 @@
     "접수처 : 충청남도 청양군 청양읍 문화예술로 222, 청양군청 경제과 지역경제팀"
   ],
   "id": "bizinfo-PBLN_000000000128111",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -54,9 +65,9 @@
   "sourceId": "PBLN_000000000128111",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128111",
   "summary3": [
-    "충청남도에서 안내하는 지원사업입니다.",
-    "지원 내용: 「청양군 소상공인 지원에 관한 조례」 제6조에 의거 2026년도 하반기 소상공인지원 정부융자금 이자보조금을 지원하고자 아래와 같이 공고합니다.",
-    "신청 기간: 2026-11-23 ~ 2026-12-11"
+    "청양군은 2026년 하반기 소상공인지원 이자보조금 지원 신청을 안내합니다.",
+    "청양군에 사업장을 두고 정부융자금을 받은 소상공인을 대상으로 이자발생분을 지원합니다.",
+    "신청기간은 2026-11-23부터 2026-12-11까지 방문 접수로 진행됩니다."
   ],
   "title": "[충남] 청양군 2026년 하반기 소상공인지원 이자보조금 지원신청 공고",
   "verifiedAt": "2026-11-29"

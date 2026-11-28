@@ -1,10 +1,10 @@
 {
   "agency": "제주특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128029",
   "audiences": [
@@ -21,9 +21,12 @@
   ],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "대한민국 국적의 대표자가 운영하며 제주특별자치도 내에 사업장을 둔 사업체",
+    "사업자등록을 한 상시 근로자수 50인 미만의 사업체",
+    "해당 근로자에 대해 4대 사회보험에 가입된 사업체",
+    "근로계약 체결 후 2개월 이상 고용을 유지한 사업체"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "298f2ce0dd21a686",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
@@ -33,7 +36,7 @@
     "접수처 : 사업장 소재지 읍면사무소 또는 동주민센터"
   ],
   "id": "bizinfo-PBLN_000000000128029",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -54,9 +57,9 @@
   "sourceId": "PBLN_000000000128029",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128029",
   "summary3": [
-    "제주특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: 2026년 4분기(2026. 10월~11월) 노인고용촉진장려금 지원 신청을 받고 있으니 관심있는 관내 업체에서는필요서류를 확인하여 신청하여 주시기 바랍니다.",
-    "신청 기간: 2026-11-18 ~ 2026-12-07"
+    "제주특별자치도에서 2026년 4분기 노인고용촉진장려금 신청을 받습니다.",
+    "대한민국 국적 대표자가 운영하고 제주 내에 사업장을 둔 50인 미만 중소기업을 대상으로 합니다.",
+    "신청 기간은 2026년 11월 18일부터 2026년 12월 7일까지 사업장 소재지 읍면사무소 또는 동주민센터에 방문하여 접수합니다."
   ],
   "title": "[제주] 2026년 4분기 노인고용촉진장려금 신청 공고",
   "verifiedAt": "2026-11-29"

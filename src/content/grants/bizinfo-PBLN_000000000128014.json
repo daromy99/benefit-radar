@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128014",
   "audiences": [
@@ -18,19 +18,29 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "수산직불제법 제2조제4호에 따른 어업인 등과 수산업법 제7조·제40조 및 내수면어업법 제6조·제9조에 따라 면허 또는 허가를 받은 상법상 회사",
+    "법 시행령 제6조에 따라 해양수산부장관이 정하여 고시하는 준수의무 중에서 기본의무와 2개 이상의 선택의무 이행세부계획서를 제출한 어업인 등"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5c33a2191efe6850",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "2026-11-17 ~ 2026-12-11입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "제물포구청 도시재생혁신과(신포청사 월디관 2층)로 방문하여 접수할 수 있습니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "제물포구수산자원보호직접지불제직불제신청자모집공고",
   "howToApply": [
     "방문 접수",
-    "접수처 : 제물포구청 도시재생혁신과(신포청사 월디관 2층)"
+    "접수처: 제물포구청 도시재생혁신과(신포청사 월디관 2층)"
   ],
   "id": "bizinfo-PBLN_000000000128014",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -51,9 +61,9 @@
   "sourceId": "PBLN_000000000128014",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128014",
   "summary3": [
-    "인천광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: 수산업ㆍ어촌의 공익기능 증진과 수산자원의 지속가능한 이용을 위해 총허용어획량(TAC) 등 수산자원보호 의무를 이행하는 자에게 수산자원보호 직접지불금을 지급하기 위한 「2027년 수산자원보호 직접지불제」에 대하여 아래와 같이 신청자를 모집 공고하오니 …",
-    "신청 기간: 2026-11-17 ~ 2026-12-11"
+    "인천광역시는 2027년 수산자원보호 직접지불제 신청자를 모집합니다.",
+    "총허용어획량(TAC) 등 수산자원보호 의무를 이행하는 자에게 직접지불금을 지급합니다.",
+    "신청은 방문 접수로 진행되며 제물포구청 도시재생혁신과에서 접수할 수 있습니다."
   ],
   "title": "[인천] 제물포구 2027년 수산자원보호 직접지불제(직불제) 신청자 모집 공고",
   "verifiedAt": "2026-11-29"

@@ -1,10 +1,10 @@
 {
   "agency": "소방청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128055",
   "audiences": [
@@ -18,9 +18,10 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "중소기업",
+    "기술원 인증 및 제품검사 실적 보유 업체"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "22f94249b3b2a59a",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
@@ -29,7 +30,7 @@
     "온라인 접수 (한국소방산업기술원)"
   ],
   "id": "bizinfo-PBLN_000000000128055",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -50,9 +51,9 @@
   "sourceId": "PBLN_000000000128055",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128055",
   "summary3": [
-    "소방청에서 안내하는 지원사업입니다.",
-    "지원 내용: 국내 우수 소방산업체의 해외시장진출 활성화를 위한 「2026년 소방산업체 시제품 및 인증시료 운송비 지원사업」을 다음과 같이 공고합니다.",
-    "신청 기간: 2026-11-23 ~ 2026-12-11"
+    "소방청은 국내 우수 소방산업체의 해외시장 진출을 위한 시제품 및 인증시료 운송비 지원사업 참가업체를 모집합니다.",
+    "신청 기간은 2026-11-23부터 2026-12-11까지입니다.",
+    "한국소방산업기술원을 통해 온라인으로 신청할 수 있습니다."
   ],
   "title": "2026년 소방산업체 시제품 및 인증시료 운송비 지원사업 참가업체 모집 공고",
   "verifiedAt": "2026-11-29"

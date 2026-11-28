@@ -1,10 +1,10 @@
 {
   "agency": "울산광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128136",
   "audiences": [
@@ -20,9 +20,10 @@
   ],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "중소기업",
+    "비수도권 스타트업과 제조 소기업으로 구성된 협력 컨소시엄"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "fc039848af3c759e",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
@@ -31,7 +32,7 @@
     "온라인 접수(울산스타트업허브)"
   ],
   "id": "bizinfo-PBLN_000000000128136",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -52,9 +53,9 @@
   "sourceId": "PBLN_000000000128136",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128136",
   "summary3": [
-    "울산광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: (재)울산창조경제혁신센터에서 운영하는 2026 창업도시 조성 지원사업에서는 지역 제조 스타트업-지역 소공인 협업 생태계 조성과 지역 기반 제조 창업의 활성화를 위하여 맞춤형 컨설팅 및 R&D 로드맵 수립을 지원하고자 「제조스타트업-소공인 협업 프로젝…",
-    "신청 기간: 2026-11-25 ~ 2026-12-09"
+    "울산광역시와 (재)울산창조경제혁신센터가 제조 스타트업-소공인 협업 프로젝트 참여자를 모집합니다.",
+    "비수도권 스타트업과 제조 소기업으로 구성된 협력 컨소시엄을 지원합니다.",
+    "맞춤형 컨설팅과 R&D 로드맵 수립을 지원합니다."
   ],
   "title": "2026년 창업도시 조성 프로젝트 제조 스타트업-소공인 협업 프로젝트 참여자 모집 공고",
   "verifiedAt": "2026-11-29"

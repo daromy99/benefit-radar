@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128105",
   "audiences": [
@@ -20,19 +20,29 @@
   ],
   "documents": [],
   "eligibility": [
-    "창업벤처"
+    "만 40세 미만",
+    "수산업경영(어업, 양식업, 유통업, 가공업 등 포함) 3년 이하의 청년어업인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "2167e58d6b9f9306",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "수산업 경영비 및 어가 가계자금으로사용 가능합니다.",
+      "q": "지원금은 어떻게 사용할 수 있나요?"
+    },
+    {
+      "a": "1인당 최대 1백10만원 / 월 지원됩니다.",
+      "q": "지원금은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "군산시청년어촌정착지원사업지원대상자모집공고",
   "howToApply": [
     "방문 접수",
-    "접수처 : 군산시청 어업정책과 어업정책계 (7층)"
+    "접수처: 군산시청 어업정책과 어업정책계 (7층)"
   ],
   "id": "bizinfo-PBLN_000000000128105",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -53,9 +63,9 @@
   "sourceId": "PBLN_000000000128105",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128105",
   "summary3": [
-    "전북특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: 창업초기 청년어업인의 안정적인 어촌정착 지원을 통한 어촌이탈 방지와 우수한 청년인력의 어촌 유치로 어촌 활성화 도모 등을 목적으로 2027년도 「청년어촌정착지원 사업」 지원 대상자를 다음과 같이 모집 공고합니다.",
-    "신청 기간: 2026-11-18 ~ 2026-12-07"
+    "군산시에서 2027년 청년어촌정착지원 사업 지원대상자를 모집합니다.",
+    "만 40세 미만이며 수산업경영 3년 이하의 청년어업인을 대상으로 합니다.",
+    "선정 시 1인당 최대 월 1백10만원의 영어정착 지원금이 지급됩니다."
   ],
   "title": "[전북] 군산시 2027년 청년 어촌정착지원 사업 지원대상자 모집 공고",
   "verifiedAt": "2026-11-29"

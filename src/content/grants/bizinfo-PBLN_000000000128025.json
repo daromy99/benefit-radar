@@ -1,10 +1,10 @@
 {
   "agency": "경기도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128025",
   "audiences": [
@@ -18,9 +18,11 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "중소기업",
+    "친환경인증(유기ㆍ무농약) 및 일반 농산물을 재배하는 농지",
+    "농업경영정보를 등록한 농업경영체로서 녹비작물 종자를 재배하려는 농지"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "088e02da00b1cf72",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
@@ -30,7 +32,7 @@
     "접수처 : 하남시청 식품위생농업과"
   ],
   "id": "bizinfo-PBLN_000000000128025",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -51,9 +53,9 @@
   "sourceId": "PBLN_000000000128025",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128025",
   "summary3": [
-    "경기도에서 안내하는 지원사업입니다.",
-    "지원 내용: 친환경 농업인 등에게 유기농업자재, 녹비종자 등 구입비 일부지원, 토양검정 및 컨설팅 비용지원을 위한 「2027년 유기농업자재 지원사업」을 다음과 같이 공고합니다.",
-    "신청 기간: 2026-11-18 ~ 2026-12-31"
+    "하남시는 친환경 농업인 등을 대상으로 2027년 유기농업자재 지원사업을 공고합니다.",
+    "유기농업자재, 녹비종자 등 구입비 일부와 토양검정 및 컨설팅 비용을 지원합니다.",
+    "신청 기간은 2026년 11월 18일부터 2026년 12월 31일까지입니다."
   ],
   "title": "[경기] 하남시 2027년 유기농업자재 지원사업 신청 공고",
   "verifiedAt": "2026-11-29"

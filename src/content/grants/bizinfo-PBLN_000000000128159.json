@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128159",
   "audiences": [
@@ -21,11 +21,18 @@
   ],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "중소기업",
+    "만 40세 미만 수산업경영(어업, 양식업, 유통업, 가공업, 해양레저관광업 등) 3년 이하의 귀어인, 후계어업경영인, 현지거주 청년어업인 중 신규어업 창업(예정)자",
+    "연령 : 1987. 1. 1. ~ 2009. 12. 31 출생자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "16cd6a4186bd4fc6",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "1년차 월 110만원, 2년차 월 100만원, 3년차 월 90만원이 지원됩니다.",
+      "q": "지원금은 어떻게 지원되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전남광주신안군청년어촌정착지원사업대상자모집공고",
   "howToApply": [
@@ -33,7 +40,7 @@
     "접수처 : 주소지 읍ㆍ면사무소 수산팀(농수산팀)"
   ],
   "id": "bizinfo-PBLN_000000000128159",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -54,9 +61,9 @@
   "sourceId": "PBLN_000000000128159",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128159",
   "summary3": [
-    "전남광주통합특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: 「2027년 청년어촌정착지원사업」시행지침에 의한 2027년 청년어촌정착 지원사업 대상자 선정을 위하여 아래와 같이 공고합니다.",
-    "신청 기간: 2026-11-20 ~ 2026-12-09"
+    "신안군에서 2027년 청년어촌정착 지원사업 대상자를 모집합니다.",
+    "신청 기간은 2026-11-20부터 2026-12-09까지입니다.",
+    "주소지 읍·면사무소 수산팀(농수산팀)을 통해 방문 접수할 수 있습니다."
   ],
   "title": "[전남광주] 신안군 2027년 청년어촌정착 지원사업 대상자 모집 공고",
   "verifiedAt": "2026-11-29"

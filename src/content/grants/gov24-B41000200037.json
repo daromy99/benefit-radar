@@ -1,10 +1,10 @@
 {
   "agency": "한국전력공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,19 +20,21 @@
   ],
   "documents": [],
   "eligibility": [
-    "식품매장 내 기존 개방형 냉장고(쇼케이스)를 Door형으로 개조, 교체 또는 Door형 냉장고를 신규로 설치하는 고객(단, 기존 냉장고 형태에 따라 Door 설치가 어려울 수 있음)",
-    "미닫이(Sliding), 여닫이(Swing) 등 설치 형태 무관"
+    "식품매장 내 기존 개방형 냉장고(쇼케이스)를 Door형으로 개조, 교체하는 고객",
+    "식품매장 내 Door형 냉장고를 신규로 설치하는 고객"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "63973cab975b3ca7",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "식품매장냉장고문달기지원",
   "howToApply": [
-    "기타 온라인신청||방문신청||직접입력"
+    "온라인 신청: 한전ON (https://online.kepco.co.kr/)",
+    "방문 신청: 지역별 관할지사 방문 서류제출",
+    "기타 제출: 팩스, 우편 서류제출"
   ],
   "id": "gov24-B41000200037",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -53,9 +55,9 @@
   "sourceId": "B41000200037",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국전력공사에서 안내하는 지원사업입니다.",
-    "지원 내용: 식품매장 내 기존 개방형 냉장고(쇼케이스)를 Door형으로 개조, 교체 또는 Door형 냉장고를 신규로 설치 시 지원금 지급",
-    "신청 기간: (일반고객) 2026.01.19~2026.12.18 / (중소기업, 소상공인) 2026.02.09~2026.06.01"
+    "식품매장의 개방형 냉장고를 문달기 형태로 개조·교체하거나 신규 설치하는 고객에게 지원금을 지급합니다.",
+    "신청 기간은 일반고객의 경우 2026.01.19부터 2026.12.18까지이며, 중소기업 및 소상공인은 2026.02.09부터 2026.06.01까지입니다.",
+    "신청은 한전ON 온라인 홈페이지, 지역별 관할지사 방문, 팩스 및 우편을 통해 가능합니다."
   ],
   "title": "식품매장 냉장고 문달기 지원",
   "verifiedAt": "2026-11-29"

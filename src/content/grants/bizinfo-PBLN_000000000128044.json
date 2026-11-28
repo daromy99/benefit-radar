@@ -1,10 +1,10 @@
 {
   "agency": "경상북도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128044",
   "audiences": [
@@ -18,18 +18,32 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "공고일 기준 사업자등록증상 경상북도 내 사업 참여 9개 시군(안동, 영주, 영천, 상주, 의성, 칠곡, 예천, 봉화, 울진)에 사업장 소재지를 둔 중소기업 또는 소상공인",
+    "사업자등록증 및 세금계산서상 공급받는 자(신청기업)의 주소지가 모두 경북(해당 9개 시·군)인 기업",
+    "전년도(2025년) 기준 연 매출액 50억 원 미만인 기업",
+    "중소기업 확인서 또는 소상공인 확인서 발급이 가능한 기업"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "enrichedHash": "536199f6feca0f50",
+  "exclusions": [
+    "사업자등록증 및 세금계산서상 공급받는 자의 주소지가 타 지역일 경우 지원제외 대상"
+  ],
+  "faq": [
+    {
+      "a": "2026-11-19 ~ 2026-12-11입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "물류·유통형 및 제조·가공형 포장재 구입비 일부를 기업당 최대 180만 원까지 지원합니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "중소기업소상공인포장재지원사업모집공고k통합마케팅생태계조성사업",
   "howToApply": [
     "이메일 접수(bc100@gepa.kr)"
   ],
   "id": "bizinfo-PBLN_000000000128044",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -50,9 +64,9 @@
   "sourceId": "PBLN_000000000128044",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128044",
   "summary3": [
-    "경상북도에서 안내하는 지원사업입니다.",
-    "지원 내용: 경상북도와 (재)경상북도경제진흥원은 도내 9개 시ㆍ군과 협력하여 중소기업 및 소상공인의 포장재 구입비 부담을 완화하고 기업의 경영 안정과 시장 경쟁력 강화를 지원하고자 「2026년 경북 중소기업ㆍ소상공인 포장재 지원사업」을 다음과 같이 공고하오니, …",
-    "신청 기간: 2026-11-19 ~ 2026-12-11"
+    "도내 중소기업과 소상공인의 포장재 구입비 부담을 완화해 경영 안정을 지원하는 사업입니다.",
+    "안동, 영주, 영천, 상주, 의성, 칠곡, 예천, 봉화, 울진의 9개 시·군 소재 기업을 대상으로 합니다.",
+    "이메일(bc100@gepa.kr)을 통해 신청할 수 있습니다."
   ],
   "title": "[경북] 2026년 중소기업ㆍ소상공인 포장재 지원사업 모집 공고(K-통합 마케팅 생태계 조성 사업)",
   "verifiedAt": "2026-11-29"

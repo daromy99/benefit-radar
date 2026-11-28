@@ -1,10 +1,10 @@
 {
   "agency": "경기도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127686",
   "audiences": [
@@ -18,21 +18,21 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "중소기업",
+    "농업경영정보를 등록하고, 토양검정 결과(2025~2026년 발급)를 제출한 농업인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "1df360f1493ef4d4",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "남양주시유기농업자재지원사업신청공고",
   "howToApply": [
-    "방문 접수",
-    "접수처 : 농지소재지 읍ㆍ면ㆍ동사무소 산업팀",
-    "가. 농지가 같은 시ㆍ군ㆍ구 내의 2개 이상 읍ㆍ면ㆍ동에 있는 경우 가장 넓은 농지소재지 읍ㆍ면ㆍ동에 신청",
-    "나. 농지가 여러 시ㆍ군ㆍ구에 있는 경우 각각의 시ㆍ군ㆍ구에 신청"
+    "농지소재지 읍ㆍ면ㆍ동사무소 산업팀에 방문 접수",
+    "농지가 같은 시ㆍ군ㆍ구 내의 2개 이상 읍ㆍ면ㆍ동에 있는 경우 가장 넓은 농지소재지 읍ㆍ면ㆍ동에 신청",
+    "농지가 여러 시ㆍ군ㆍ구에 있는 경우 각각의 시ㆍ군ㆍ구에 신청"
   ],
   "id": "bizinfo-PBLN_000000000127686",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -53,9 +53,9 @@
   "sourceId": "PBLN_000000000127686",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127686",
   "summary3": [
-    "경기도에서 안내하는 지원사업입니다.",
-    "지원 내용: 지속가능한 농업 구현을 위한「2027년 유기농업자재 지원사업」신청에 대하여 다음과 같이 공고합니다.",
-    "신청 기간: 2026-11-02 ~ 2026-12-31"
+    "남양주시에서 지속가능한 농업 구현을 위한 2027년 유기농업자재 지원사업 신청을 공고합니다.",
+    "신청기간은 2026-11-02부터 2026-12-31까지입니다.",
+    "녹비작물 종자, 유기농업자재 및 자재원료, 토양검정 및 시비처방 등 컨설팅을 지원합니다."
   ],
   "title": "[경기] 남양주시 2027년 유기농업자재 지원사업 신청 공고",
   "verifiedAt": "2026-11-29"

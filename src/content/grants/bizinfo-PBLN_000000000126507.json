@@ -1,10 +1,10 @@
 {
   "agency": "중소벤처기업부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126507",
   "audiences": [
@@ -18,21 +18,31 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "중소기업",
+    "특성화고 고등학생 졸업자를 채용 연계하고 싶은 기업",
+    "제조업ㆍ경영사무ㆍ디자인ㆍIT, SWㆍSNS컨텐츠 등 유능한 졸업(예정)자를 추천받고 싶은 기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "67d97a1410f07a25",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "2026-09-15 ~ 2026-11-30입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "채용조건에 맞는 학교 및 학생 후보 우선 추천 및 매칭 지원, 지역ㆍ직무ㆍ학과 기반의 맞춤형 협약 지원, 통합 고용 세액공제, 청년일자리도약장려금(1년 최대 720만원), 일자리 창출 기업 보증 비율 상향 및 보증료 감면 등이 지원됩니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "중소기업특성화고인력양성사업참여기업모집공고",
   "howToApply": [
-    "온라인 접수",
-    "① 수요조사 : https://forms.gle/svgaUcH2FCCFfAww7",
-    "② 중소기업 종합관리 시스템 : https://www.smes.go.kr/sanhakin/",
-    "※ 고졸 채용 관련 수요조사 응답 후 중소기업 종합관리시스템 내 참여신청 가입"
+    "수요조사 온라인 접수 (https://forms.gle/svgaUcH2FCCFfAww7)",
+    "중소기업 종합관리 시스템 가입 및 참여신청 (https://www.smes.go.kr/sanhakin/)",
+    "고졸 채용 관련 수요조사 응답 후 중소기업 종합관리시스템 내 참여신청 가입"
   ],
   "id": "bizinfo-PBLN_000000000126507",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -53,9 +63,9 @@
   "sourceId": "PBLN_000000000126507",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126507",
   "summary3": [
-    "중소벤처기업부에서 안내하는 지원사업입니다.",
-    "지원 내용: 협회는 중소기업의 인력난 해소와 기업의 인력지원을 위해 「2026년 중소기업 특성화고 인력양성사업」 참여기업을 모집하오니 아래 수요조사에 많은 참여 부탁드립니다. ",
-    "신청 기간: 2026-09-15 ~ 2026-11-30"
+    "중소벤처기업부는 2026년 중소기업 특성화고 인력양성사업 참여기업을 모집합니다.",
+    "특성화고 졸업(예정)자의 채용 연계를 희망하는 중소기업을 지원합니다.",
+    "신청 기간은 2026-09-15부터 2026-11-30까지입니다."
   ],
   "title": "2026년 중소기업 특성화고 인력양성사업 참여기업 모집 공고",
   "verifiedAt": "2026-11-29"

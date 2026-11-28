@@ -1,10 +1,10 @@
 {
   "agency": "충청남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,20 +20,25 @@
     "loan",
     "housing"
   ],
-  "documents": [],
+  "documents": [
+    "주민등록초본(전체)",
+    "대출사실확인서(대출내용에 변동이 있는 경우에만 제출)",
+    "이자납입확인서(은행 발급 및 확인)",
+    "가족관계증명서(지원기간 중 출산한 경우에만 제출)"
+  ],
   "eligibility": [
     "충청남도 청년 주택임차보증금 이자 지원 2025년 선정자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5edaef36d7a60856",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "하반기청년주택임차보증금이자지원선정자대상",
   "howToApply": [
-    "정부24온라인신청||직접입력"
+    "온라인 신청"
   ],
   "id": "gov24-644000000864",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -54,9 +59,9 @@
   "sourceId": "644000000864",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도에서 안내하는 지원사업입니다.",
-    "지원 내용: 충청남도 청년 주택임차보증금 이자 지원사업 2025년 선정자를 대상으로 2026년 하반기분 이자 지원",
-    "신청 기간: 2026.11.01~2026.12.03"
+    "2026년 하반기 충청남도 청년 주택임차보증금 이자 지원(2025년 선정자 대상) 공고입니다.",
+    "신청 기간은 2026.11.01부터 2026.12.03까지입니다.",
+    "신청 방법은 온라인입니다."
   ],
   "title": "2026년 하반기 충청남도 청년 주택임차보증금 이자 지원(2025년 선정자 대상)",
   "verifiedAt": "2026-11-29"

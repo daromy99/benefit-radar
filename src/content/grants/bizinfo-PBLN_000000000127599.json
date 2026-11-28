@@ -1,10 +1,10 @@
 {
   "agency": "경기도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127599",
   "audiences": [
@@ -18,18 +18,19 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "공고 마감일 기준 평택시 사업자등록 기업이며, 업태가 제조업인 기업",
+    "중소기업 기본법 제2조에 의한 중소기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "8557f64480d60eec",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "평택시장비활용지원사업기업모집연장공고",
   "howToApply": [
-    "온라인 접수 (기업지원사업신청)"
+    "기업지원사업신청을 통한 온라인 접수"
   ],
   "id": "bizinfo-PBLN_000000000127599",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -50,9 +51,9 @@
   "sourceId": "PBLN_000000000127599",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127599",
   "summary3": [
-    "경기도에서 안내하는 지원사업입니다.",
-    "지원 내용: 평택산업진흥원은 관내 중소 제조기업의 기술개발 및 품질 향상을 지원하기 위하여 대학ㆍ연구기관ㆍ민간 등이 보유한 연구장비 사용에 소요되는 비용을 지원 하고자「장비 활용 지원사업」을 시행하오니 많은 관심과 참여 바랍니다.",
-    "신청 기간: 2026-03-06 ~ 2026-12-04"
+    "평택시 관내 중소 제조기업의 기술개발 및 품질 향상을 위한 장비 활용 비용을 지원합니다.",
+    "대학, 연구기관, 민간이 보유한 연구장비 사용료를 기업당 4,000천원 이내로 지원합니다.",
+    "신청 기간은 2026-03-06부터 2026-12-04까지이며 온라인으로 접수할 수 있습니다."
   ],
   "title": "[경기] 평택시 2026년 장비 활용 지원사업 기업 모집 연장 공고",
   "verifiedAt": "2026-11-29"

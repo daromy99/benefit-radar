@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 광양시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,20 +14,23 @@
     "headline": "❍ 지원대상: 광양시에 거주하는 어린이(13개월~초등1학년)"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "광양시 거주 어린이(생후 13개월 ~ 초등 1학년)"
+  "documents": [
+    "북스타트 참여 신청서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "광양시에 거주하는 어린이(생후 13개월 ~ 초등 1학년)"
+  ],
+  "enrichedHash": "20d6f39065da08e3",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "북스타트사업",
   "howToApply": [
-    "방문신청||직접입력"
+    "방문신청: 광양시립도서관 4개관(희망, 용강, 꿈빛, 금호)",
+    "온라인신청: MY광양앱"
   ],
   "id": "gov24-484000000408",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -48,9 +51,9 @@
   "sourceId": "484000000408",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 광양시에서 안내하는 지원사업입니다.",
-    "지원 내용: ❍ 지원대상: 광양시에 거주하는 어린이(13개월~초등1학년)",
-    "신청 기간: 2026.03.25~2026.12.01"
+    "광양시는 거주 어린이를 대상으로 발달단계별 책꾸러미를 지원하는 북스타트 사업을 운영합니다.",
+    "지원 대상은 생후 13개월부터 초등학교 1학년까지의 어린이이며, 각 단계별 1회 수령이 가능합니다.",
+    "신청 기간은 2026년 3월 25일부터 2026년 12월 01일까지입니다."
   ],
   "title": "광양시 북스타트 사업",
   "verifiedAt": "2026-11-29"

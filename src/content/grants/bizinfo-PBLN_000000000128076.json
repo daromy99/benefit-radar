@@ -1,10 +1,10 @@
 {
   "agency": "금융위원회",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128076",
   "audiences": [
@@ -20,18 +20,28 @@
   ],
   "documents": [],
   "eligibility": [
-    "창업벤처"
+    "혁신성장산업을 영위하는 창업 7년 이내 유망 스타트업",
+    "공고 마감일 기준 설립등기일 7년 이내인 법인 기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "1f7974353c095b7b",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "2026-11-16 ~ 2026-12-18 입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "혁신성장산업을 영위하는 공고 마감일 기준 설립등기일 7년 이내인 법인 기업이 지원할 수 있습니다.",
+      "q": "어떤 기업이 지원할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "kdbnextonenextone6기모집공고",
   "howToApply": [
-    "온라인 접수(넥스트원 온라인플랫폼)"
+    "넥스트원 온라인플랫폼을 통해 온라인 접수"
   ],
   "id": "bizinfo-PBLN_000000000128076",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -52,9 +62,9 @@
   "sourceId": "PBLN_000000000128076",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128076",
   "summary3": [
-    "금융위원회에서 안내하는 지원사업입니다.",
-    "지원 내용: 한국산업은행이 대한민국의 경제 양대축의 하나인 동남권 지역 內 스타트업발굴 및 육성을 위해 2027년 상반기「KDB NextONE 부산 6기」모집을 다음과 같이 공고합니다.",
-    "신청 기간: 2026-11-16 ~ 2026-12-18"
+    "한국산업은행이 동남권 지역 內 스타트업 발굴 및 육성을 위한 KDB NextONE 부산 6기 모집을 공고합니다.",
+    "혁신성장산업을 영위하는 공고 마감일 기준 설립등기일 7년 이내인 법인 기업을 지원합니다.",
+    "선정된 기업에는 직접투자, 투자유치, 사업연계, 해외진출 및 맞춤형 멘토링 등 금융·비금융 지원을 제공합니다."
   ],
   "title": "KDB NextONE NextONE 부산 6기 모집 공고",
   "verifiedAt": "2026-11-29"

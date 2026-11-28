@@ -1,10 +1,10 @@
 {
   "agency": "개인정보보호위원회",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127749",
   "audiences": [
@@ -18,18 +18,19 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "중소기업",
+    "중소ㆍ영세기업 및 개인연구자(대학생 등)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "02aad06700ab0df2",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "가명정보전문가활용지원모집공고",
   "howToApply": [
-    "온라인 접수 (가명정보 지원 플랫폼)"
+    "가명정보 지원 플랫폼을 통한 온라인 접수"
   ],
   "id": "bizinfo-PBLN_000000000127749",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -50,9 +51,9 @@
   "sourceId": "PBLN_000000000127749",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127749",
   "summary3": [
-    "개인정보보호위원회에서 안내하는 지원사업입니다.",
-    "지원 내용: 한국인터넷진흥원은 가명정보의 안전한 활용 및 활성화를 위해 법ㆍ제도 및 기술 분야 전문가로 구성된 가명정보 전문가 풀을 운영하고 있습니다. 가명정보 활용에 전문적인 도움이 필요한 중소ㆍ영세기업 및 개인연구자(대학생 등)를 대상으로 필요한 분야의 전문…",
-    "신청 기간: 2026-06-01 ~ 2026-12-31"
+    "중소ㆍ영세기업과 개인연구자를 대상으로 가명정보 전문가를 연결하고 활동을 지원합니다.",
+    "법ㆍ제도 및 기술 분야의 전문가가 컨설팅, 교육ㆍ강의, 적정성 검토, 반출심사 등을 돕습니다.",
+    "신청기간은 2026-06-01부터 2026-12-31까지 가명정보 지원 플랫폼에서 온라인으로 접수합니다."
   ],
   "title": "가명정보 전문가 활용 지원 모집 공고",
   "verifiedAt": "2026-11-29"

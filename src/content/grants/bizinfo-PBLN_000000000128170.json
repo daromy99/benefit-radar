@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128170",
   "audiences": [
@@ -20,9 +20,11 @@
   ],
   "documents": [],
   "eligibility": [
-    "창업벤처"
+    "해당 지역에 사업장을 둔 창업 7년 미만 기업 (개인·법인)",
+    "지역문제 해결 또는 지역자원 활용을 기반으로 K-MEDI 분야 제품·서비스의 신규 개발 및 기존 제품·서비스 개선을 추진하고자 하는 자",
+    "사업기간 내 제품·서비스 개발 및 현장 적용 등 사업 수행이 가능한 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "2f8d7ccf2006a6e5",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
@@ -31,7 +33,7 @@
     "온라인 접수 (대구한의대학교 산학협력단)"
   ],
   "id": "bizinfo-PBLN_000000000128170",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -52,9 +54,9 @@
   "sourceId": "PBLN_000000000128170",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128170",
   "summary3": [
-    "대구광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: 대구한의대학교에서는 창업혁신파크와 로컬캠퍼스를 연계하여 지역문제 해결 및 지역자원 활용을 기반으로 한 K-MEDI 분야 창업기업을 발굴ㆍ육성하고자 합니다. 이에 지역 특화 자원을 활용한 제품ㆍ서비스 개발부터 시제품 제작, 디자인 개발 및 현장 적용까…",
-    "신청 기간: 2026-11-26 ~ 2026-12-02"
+    "대구한의대학교는 지역 특화 자원을 활용한 K-MEDI 분야 창업기업을 발굴·육성합니다.",
+    "창업 7년 미만의 기업을 대상으로 제품 및 서비스 개발부터 시제품 제작, 디자인 개발 등을 지원합니다.",
+    "신청 기간은 2026-11-26부터 2026-12-02까지입니다."
   ],
   "title": "[대구] 2026년 3차년도 대구한의대학교 글로컬대학 Start-up with local 프로젝트 모집 공고",
   "verifiedAt": "2026-11-29"

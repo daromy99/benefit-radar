@@ -1,10 +1,10 @@
 {
   "agency": "행정안전부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127762",
   "audiences": [
@@ -18,9 +18,13 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "사회적기업"
+    "마을기업 육성 및 지원에 관한 법률에 따른 마을기업",
+    "협동조합 기본법에 따른 협동조합",
+    "고용 10인 미만 사회연대경제 관련 비영리법인ㆍ단체 등",
+    "사업을 정상적으로 영위하고 있을 것",
+    "최근 6개월 내 실질적인 경영활동이 확인될 것"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "6e66d20ee82ba773",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
@@ -29,7 +33,7 @@
     "이메일 접수 (bik@djbea.or.kr)"
   ],
   "id": "bizinfo-PBLN_000000000127762",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -50,9 +54,9 @@
   "sourceId": "PBLN_000000000127762",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127762",
   "summary3": [
-    "행정안전부에서 안내하는 지원사업입니다.",
-    "지원 내용: 대전일자리경제진흥원은 행정안전부와 대전광역시가 함께 추진하는「사회연대경제 청년 일경험 시범사업」의 운영기관으로서, 미취업 청년에게 사회연대경제 분야의 양질의 일경험 기회를 제공하기 위한 참여기업을 모집합니다.",
-    "신청 기간: 2026-11-05 ~ 2026-12-31"
+    "대전일자리경제진흥원은 행정안전부와 대전광역시가 함께 추진하는 사회연대경제 청년 일경험 시범사업 참여기업을 모집합니다.",
+    "신청기간은 2026-11-05부터 2026-12-31까지입니다.",
+    "참여청년 인건비, 운영비, 멘토수당, 4대보험료 기업부담분을 지원합니다."
   ],
   "title": "[대전] 사회연대경제 청년 일경험사업 시범사업 4차 참여기업 추가 모집 공고",
   "verifiedAt": "2026-11-29"

@@ -1,10 +1,10 @@
 {
   "agency": "한국전력공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,25 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "고효율 가전제품의 효율등급라벨",
+    "기기 명판",
+    "거래내역서",
+    "영수증 등"
+  ],
   "eligibility": [
     "한전 전기요금 복지할인 대상자 본인 또는 가구원"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "dbacb9a25062e77c",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "복지할인고효율가전구매비용지원사업",
   "howToApply": [
-    "기타 온라인신청"
+    "온라인 신청(https://en-ter.co.kr/support/main/main.do)"
   ],
   "id": "gov24-B41000200041",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -50,9 +55,9 @@
   "sourceId": "B41000200041",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국전력공사에서 안내하는 지원사업입니다.",
-    "지원 내용: 한전 전기요금 복지할인가구가 고효율 가전제품 구매 시 지원금 지급",
-    "신청 기간: 2026.02.09~2026.12.31"
+    "한전 전기요금 복지할인가구가 고효율 가전제품을 구매할 때 지원금을 지급합니다.",
+    "신청 기간은 2026.02.09부터 2026.12.31까지입니다.",
+    "온라인 사이트(https://en-ter.co.kr/support/main/main.do)를 통해 신청할 수 있습니다."
   ],
   "title": "복지할인 고효율가전 구매비용 지원사업",
   "verifiedAt": "2026-11-29"

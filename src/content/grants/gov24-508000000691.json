@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 구미시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,29 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "신청일 기준 구미시에 주소를 두고 있는 북한이탈주민 가정"
+  "documents": [
+    "지원 신청서",
+    "통장사본(본인명의)",
+    "신분증 사본",
+    "납입영수증(신용카드, 현금영수증 등)",
+    "취득 자격증 사본(6개월 이내 취득분)",
+    "신청인을 증명하는 서류(북한이탈주민확인서, 초본)",
+    "기타 증빙서류(수강증, 수료확인서 등)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "신청일 기준 구미시에 주소를 두고 있는 북한이탈주민 및 배우자, 자녀"
+  ],
+  "enrichedHash": "3a965a070994b685",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "북한이탈주민자격증취득수강료지원",
   "howToApply": [
-    "직접입력"
+    "방문 접수: 구미시청 총무과 자치행정팀(본관 2층)",
+    "우편 접수: 구미시 송정대로 55, 구미시청 총무과 북한이탈주민정착지원 담당 (등기우편, 접수소인일자 기준, 유선확인 必)"
   ],
   "id": "gov24-508000000691",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -50,9 +59,9 @@
   "sourceId": "508000000691",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 구미시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원사항",
-    "신청 기간: 2026.01.01~2026.12.31"
+    "구미시는 북한이탈주민과 배우자, 자녀를 대상으로 자격증 취득 수강료를 지원합니다.",
+    "선착순 10명을 지원하며 1인당 최대 50만 원까지 2개 과정까지 신청할 수 있습니다.",
+    "신청 기간은 2026년 1월 1일부터 2026년 12월 31일까지입니다."
   ],
   "title": "북한이탈주민 자격증 취득 수강료 지원",
   "verifiedAt": "2026-11-29"

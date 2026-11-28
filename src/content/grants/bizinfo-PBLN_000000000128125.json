@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128125",
   "audiences": [
@@ -20,11 +20,24 @@
   ],
   "documents": [],
   "eligibility": [
-    "창업벤처"
+    "사업 시행연도 기준 만 18세 이상 ~ 만 40세 미만 (1987. 1. 1. ~ 2009. 12. 31. 출생자)",
+    "수산업 경영기반 삼척시에 실제 거주(주민등록 포함)",
+    "어업 및 양식업 경력 3년 이하 독립경영(예정자 포함)",
+    "수산물 가공ㆍ유통업 경력 3년 이하 독립경영(예정자 포함)",
+    "해양레저관광업 경력 3년 이하 독립경영"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "8cea805578a72b34",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "2026-11-24 ~ 2026-12-14 입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "1년차는 월 110만원, 2년차는 월 100만원, 3년차는 월 90만원으로 차등 지원됩니다.",
+      "q": "지원금은 경력에 따라 어떻게 지급되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "삼척시청년어촌정착지원사업대상자모집공고",
   "howToApply": [
@@ -32,7 +45,7 @@
     "접수처 : 삼척시 해양수산과(별관 1층)"
   ],
   "id": "bizinfo-PBLN_000000000128125",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -53,9 +66,9 @@
   "sourceId": "PBLN_000000000128125",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128125",
   "summary3": [
-    "강원특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: 창업 초기 청년 어업인들의 안정적인 어촌 정착을 지원하여 우수한 청년인력의 어촌 유치로 어촌 활성화를 도모하기 위한 2027년 청년어촌정착지원사업 대상자를 모집 공고합니다.",
-    "신청 기간: 2026-11-24 ~ 2026-12-14"
+    "창업 초기 청년 어업인들의 안정적인 어촌 정착을 지원하여 어촌 활성화를 도모하기 위한 2027년 청년어촌정착지원사업 대상자 모집 공고입니다.",
+    "만 18세 이상 만 40세 미만이며 삼척시에 실제 거주하고 수산업 경영 경력 3년 이하인 독립경영(예정자 포함) 청년어업인을 대상으로 합니다.",
+    "수산업경영 경력에 따라 1년차 월 110만원, 2년차 월 100만원, 3년차 월 90만원의 청년어촌정착지원금이 차등 지원됩니다."
   ],
   "title": "[강원] 삼척시 2027년 청년어촌정착지원 사업 대상자 모집 공고",
   "verifiedAt": "2026-11-29"

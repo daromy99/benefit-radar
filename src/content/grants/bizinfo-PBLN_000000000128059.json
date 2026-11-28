@@ -1,10 +1,10 @@
 {
   "agency": "경상남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128059",
   "audiences": [
@@ -21,19 +21,34 @@
   ],
   "documents": [],
   "eligibility": [
-    "창업벤처"
+    "창녕군 거주 귀어인",
+    "어업경력 3년 이하의 신규 어업창업(예정)자 (면허, 허가, 신고어업(맨손어업 제외))",
+    "만 18세 이상 ~ 만 40세 미만 (1987. 1. 1. ~ 2009. 12. 31. 출생자)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c9444718eec95372",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "2026-11-20 ~ 2026-12-11입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "만 18세 이상 ~ 만 40세 미만 (1987. 1. 1. ~ 2009. 12. 31. 출생자)입니다.",
+      "q": "지원 대상 연령 기준은 어떻게 되나요?"
+    },
+    {
+      "a": "창녕군 농업정책과(농업기술센터 2층)로 방문 접수하시면 됩니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "창녕군청년어업인영어정착지원신청공고",
   "howToApply": [
     "방문 접수",
-    "접수처 : 창녕군 농업정책과(농업기술센터 2층)"
+    "접수처: 창녕군 농업정책과 (농업기술센터 2층)"
   ],
   "id": "bizinfo-PBLN_000000000128059",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -54,9 +69,9 @@
   "sourceId": "PBLN_000000000128059",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128059",
   "summary3": [
-    "경상남도에서 안내하는 지원사업입니다.",
-    "지원 내용: 창업 초기 청년어업인의 안정적인 어촌 정착을 지원하여 어촌 이탈을 방지하고 우수한 청년인력의 어촌 유치로 어촌 활성화 도모하기 위한 사업입니다.",
-    "신청 기간: 2026-11-20 ~ 2026-12-11"
+    "창녕군 청년어업인의 안정적인 어촌 정착을 지원합니다.",
+    "신청 기간은 2026-11-20부터 2026-12-11까지입니다.",
+    "창녕군 농업정책과로 방문 접수하면 됩니다."
   ],
   "title": "[경남] 창녕군 2027년 청년어업인 영어 정착지원 신청 공고",
   "verifiedAt": "2026-11-29"

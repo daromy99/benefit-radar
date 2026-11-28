@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127895",
   "audiences": [
@@ -19,19 +19,23 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
+    "만 18세 이상 ~ 만 40세 미만 (1987.1.1.~2009.12.31. 출생자)",
+    "양양군 실제 거주자 (주민등록 포함)",
+    "병역필 또는 병역면제자",
+    "어업면허, 허가어업 등 3년 이하의 어업경영인 (예정자 포함)",
     "창업벤처"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "aa478450bd75ba2f",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "양양군청년어촌정착지원사업자모집공고",
   "howToApply": [
     "방문 접수",
-    "접수처 : 양양군청 3층 해양수산과 수산지원팀"
+    "접수처: 양양군청 3층 해양수산과 수산지원팀"
   ],
   "id": "bizinfo-PBLN_000000000127895",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -52,9 +56,9 @@
   "sourceId": "PBLN_000000000127895",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127895",
   "summary3": [
-    "강원특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: 「해양수산부 국고보조금 관리에 관한 규정」제12조, 「강원특별자치도 보조금 관리 조례」 제5조 및 「양양군 지방보조금 관리 조례」 제13조 규정에 따라 2027년도 청년어촌정착지원사업 사업자 모집을 다음과 같이 공고하오니 기한 내 신청하여 주시기 바…",
-    "신청 기간: 2026-11-09 ~ 2026-11-30"
+    "양양군에서 2027년 청년어촌정착지원 사업자를 모집합니다.",
+    "만 18세 이상 만 40세 미만의 청년어업인을 대상으로 정착지원금을 지원합니다.",
+    "신청 기간은 2026-11-09부터 2026-11-30까지이며 방문 접수합니다."
   ],
   "title": "[강원] 양양군 2027년 청년어촌정착지원 사업자 모집 공고",
   "verifiedAt": "2026-11-29"

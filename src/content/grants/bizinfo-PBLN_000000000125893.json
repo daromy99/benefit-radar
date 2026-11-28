@@ -1,10 +1,10 @@
 {
   "agency": "제주특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125893",
   "audiences": [
@@ -20,10 +20,19 @@
   ],
   "documents": [],
   "eligibility": [
-    "소상공인"
+    "가입일 기준 보험나이 만 20세 ~ 65세인 소상공인",
+    "사업자등록상 사업장 소재지가 제주특별자치도인 소상공인",
+    "신청일 현재 도내 제도권 금융기관 대출 잔액이 1,000만 원 이상인 소상공인"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "enrichedHash": "79acd8a54912b16f",
+  "exclusions": [
+    "사행성ㆍ불건전 오락기구 제조업",
+    "도박ㆍ담배ㆍ성인용품 관련업",
+    "주점업",
+    "금융 및 보험업",
+    "부동산업",
+    "법무ㆍ회계ㆍ세무 서비스업"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "소상공인민생회복대출안심보험지원사업공고",
@@ -31,7 +40,7 @@
     "온라인 접수 (QR코드)"
   ],
   "id": "bizinfo-PBLN_000000000125893",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -52,9 +61,9 @@
   "sourceId": "PBLN_000000000125893",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125893",
   "summary3": [
-    "제주특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: 제주특별자치도와 제주특별자치도 경제통상진흥원에서는 도내 소상공인의 경영 부담을 완화하고 안정적인 경영 환경을 조성하기 위해 「소상공인 민생회복 대출안심보험 지원사업」을 추진하오니, 도내 소상공인 여러분의 많은 관심과 신청 바랍니다. ",
-    "신청 기간: 2026-09-01 ~ 2026-12-31"
+    "제주특별자치도 소상공인의 경영 부담 완화와 안정적인 환경 조성을 위한 지원사업입니다.",
+    "가입일 기준 만 20세~65세의 제주도 내 사업장을 둔 소상공인을 대상으로 합니다.",
+    "신청일 현재 도내 제도권 금융기관 대출 잔액이 1,000만 원 이상이어야 합니다."
   ],
   "title": "[제주] 소상공인 민생회복 대출안심보험 지원사업 공고",
   "verifiedAt": "2026-11-29"

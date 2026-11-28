@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127963",
   "audiences": [
@@ -18,9 +18,10 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "중소기업",
+    "본사가 여수시에 소재된 수산물 및 수산가공식품의 생산ㆍ제조ㆍ유통 업체 및 수출(예정)업체"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5f4acfe23647a533",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
@@ -31,7 +32,7 @@
     "읍ㆍ면지역 접수처 : 사업장 소재지 읍ㆍ면사무소 수산업무 담당부서"
   ],
   "id": "bizinfo-PBLN_000000000127963",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -52,9 +53,9 @@
   "sourceId": "PBLN_000000000127963",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127963",
   "summary3": [
-    "전남광주통합특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: 2027년 수산식품 국제식품인증 취득 지원사업 신청자를 아래와 같이 모집 공고하오니, 본 사업을 추진코자 하는 수산물 및 수산가공식품의 생산ㆍ제조ㆍ유통업체에서는 2026년 12월 7일까지 신청하시기 바랍니다.",
-    "신청 기간: 2026-11-17 ~ 2026-12-07"
+    "여수시는 수산물 및 수산가공식품 업체를 대상으로 국제식품인증 취득 지원사업 신청자를 모집합니다.",
+    "신청 기간은 2026-11-17부터 2026-12-07까지입니다.",
+    "국제식품 규격 인증 및 수출전략 인증 등을 지원합니다."
   ],
   "title": "[전남광주] 여수시 2027년 수산식품 국제식품인증 취득 지원사업 신청자 모집 공고",
   "verifiedAt": "2026-11-29"

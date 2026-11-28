@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127803",
   "audiences": [
@@ -19,9 +19,12 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "전라남도 소재 상시근로자수 5인 이상 300인 미만 사업장",
+    "중소기업기본법 제2조에 따른 중소기업",
+    "전라남도 사회적경제기업 제품 구매촉진 및 판로지원에 관한 조례 제2조에 따른 사회적경제기업",
+    "고용보험법상 우선지원 대상기업인 비영리단체 및 비영리법인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7edfbd420f59f2e2",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
@@ -30,7 +33,7 @@
     "이메일 접수 (jnjob3800@naver.com)"
   ],
   "id": "bizinfo-PBLN_000000000127803",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -51,9 +54,9 @@
   "sourceId": "PBLN_000000000127803",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127803",
   "summary3": [
-    "전남광주통합특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: 우리지역 산업구조 및 고용여건을 반영한 일자리 창출 및 일경험 지원으로 청년의 지역정착 및 지역경제 활성화를 도모하고자 추진하는「전남 청년 희망 일자리 지원사업」참여기업 및 참여청년을 아래와 같이 모집합니다.",
-    "신청 기간: 2026-06-29 ~ 2026-11-30"
+    "전남광주통합특별시에서 전남 청년 희망 일자리 지원사업 참여기업과 참여청년을 모집합니다.",
+    "중소기업, 사회적경제기업, 비영리단체·법인 등을 대상으로 합니다.",
+    "이메일을 통해 신청할 수 있습니다."
   ],
   "title": "[전남광주] 청년 희망 일자리 지원사업 참여기업ㆍ참여청년 모집 재공고(변경 수정)",
   "verifiedAt": "2026-11-29"

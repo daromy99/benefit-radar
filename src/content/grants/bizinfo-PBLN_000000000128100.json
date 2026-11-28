@@ -1,10 +1,10 @@
 {
   "agency": "경상북도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128100",
   "audiences": [
@@ -18,19 +18,21 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "소상공인"
+    "상인조직이 결성되어 있는 성주군 소재 골목상권 공동체",
+    "소상공인기본법 제2조에 따른 소상공인이 운영하는 점포가 2,000㎡ 이내 면적에 15개 이상 밀집해 있는 구역",
+    "전통시장법 제2조제3호에 따른 상인조직이 결성되어있는 구역"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "56fbfbaf852601a4",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "성주군골목형상점가모집공고",
   "howToApply": [
     "방문 접수",
-    "접수처 : 성주군 성주읍 성주로 3200, 별관 2층 경제교통과 지역경제팀"
+    "접수처: 성주군 성주읍 성주로 3200, 별관 2층 경제교통과 지역경제팀"
   ],
   "id": "bizinfo-PBLN_000000000128100",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -51,9 +53,9 @@
   "sourceId": "PBLN_000000000128100",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128100",
   "summary3": [
-    "경상북도에서 안내하는 지원사업입니다.",
-    "지원 내용: 성주군에서는 경기불황으로 침체된 지역상권을 활성화하고 소상공인을 지원하기 위해「성주군 골목형상점가」를 다음과 같이 모집합니다.",
-    "신청 기간: 2026-11-12 ~ 2026-12-15"
+    "성주군에서 침체된 지역상권을 활성화하고 소상공인을 지원하기 위해 골목형상점가를 모집합니다.",
+    "신청 기간은 2026-11-12부터 2026-12-15까지입니다.",
+    "선정 시 온누리상품권 가맹점 등록이 가능하며 전통시장 및 상점가 지원 대상에 포함됩니다."
   ],
   "title": "[경북] 성주군 2026년 골목형상점가 모집 공고",
   "verifiedAt": "2026-11-29"

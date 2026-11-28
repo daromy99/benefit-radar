@@ -1,10 +1,10 @@
 {
   "agency": "충청남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128000",
   "audiences": [
@@ -18,19 +18,28 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "농어업경영체 육성 및 지원에 관한 법률 제4조에 따라 농어업 경영정보를 등록한 경영주인 농업인(농업법인)",
+    "예산군 내 주민등록법상 주소를 두고 실제 거주하는 농업인(농업법인)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5eec286fdae432f0",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "2026-11-10 ~ 2026-12-04입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "소형농기계 구입비의 50%를 지원하며, 동력살포기 외 10종이 지원됩니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "예산군소형농기계지원사업신청공고",
   "howToApply": [
-    "방문 접수",
-    "접수처 : 주민등록 소재 읍ㆍ면 행정복지센터"
+    "주민등록 소재 읍ㆍ면 행정복지센터 방문 접수"
   ],
   "id": "bizinfo-PBLN_000000000128000",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -51,9 +60,9 @@
   "sourceId": "PBLN_000000000128000",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128000",
   "summary3": [
-    "충청남도에서 안내하는 지원사업입니다.",
-    "지원 내용: 2027년도 소형농기계 지원사업 신청에 필요한 사항을 다음과 같이 공고합니다.",
-    "신청 기간: 2026-11-10 ~ 2026-12-04"
+    "충청남도 예산군에서 2027년 소형농기계 지원사업 신청을 접수합니다.",
+    "예산군에 주민등록 주소를 두고 실제 거주하는 농업인 및 농업법인을 대상으로 합니다.",
+    "소형농기계 구입비의 50%를 지원하며 방문 접수로 신청할 수 있습니다."
   ],
   "title": "[충남] 예산군 2027년 소형농기계 지원사업 신청 공고",
   "verifiedAt": "2026-11-29"

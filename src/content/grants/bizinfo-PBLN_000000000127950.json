@@ -1,10 +1,10 @@
 {
   "agency": "경상남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127950",
   "audiences": [
@@ -18,11 +18,23 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "수산자원의 지속가능한 이용을 위하여 휴어 등 강화된 자원 보호 의무를 이행하는 어업인 등으로 구성된 단체",
+    "「수산직불제법」 제2조제4호에 따른 어업인 등",
+    "「수산업법」 제7조ㆍ제40조 및 「내수면어업법」 제6조ㆍ제9조에 따라 면허 또는 허가를 받은「상법」상 회사",
+    "「수산직불제법」시행령 제6조에 따라 해양수산부장관이 정하여 고시하는 준수의무 중에서 기본의무와 2개 이상의 선택의무 이행계획서를 제출한 어업인 등"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "86078d722014ae3b",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "2026-11-16 ~ 2026-12-11입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "2톤 이하 어선은 척당 150만원, 2톤 이상 어선은 톤수별 단가에 따른 차등 지급입니다.",
+      "q": "직불금은 어떻게 지급되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "통영시수산자원보호직불제사업신청공고",
   "howToApply": [
@@ -30,7 +42,7 @@
     "접수처 : 통영시청 수산과 어선관리팀"
   ],
   "id": "bizinfo-PBLN_000000000127950",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -51,9 +63,9 @@
   "sourceId": "PBLN_000000000127950",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127950",
   "summary3": [
-    "경상남도에서 안내하는 지원사업입니다.",
-    "지원 내용: 수산업ㆍ어촌의 공익기능 증진 및 지속가능한 어업구조 전환 가속화를 도모하고자 추진하는 2027년 수산자원보호 직불제 사업을 아래와 같이 공고하오니 사업희망단체에서는 사업신청서 및 구비 서류를 신청기간 내에 제출하여 주시기 바랍니다.",
-    "신청 기간: 2026-11-16 ~ 2026-12-11"
+    "통영시는 수산업과 어촌의 공익기능 증진을 위해 2027년 수산자원보호 직불제 사업 신청을 받습니다.",
+    "신청 기간은 2026-11-16부터 2026-12-11까지입니다.",
+    "휴어 등 강화된 자원 보호 의무를 이행하는 어업인 등으로 구성된 단체가 대상입니다."
   ],
   "title": "[경남] 통영시 2027년 수산자원보호직불제 사업 신청 공고",
   "verifiedAt": "2026-11-29"

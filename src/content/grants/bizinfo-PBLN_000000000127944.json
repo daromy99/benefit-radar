@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127944",
   "audiences": [
@@ -18,9 +18,12 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "중소기업(소공인 포함)",
+    "국내 패션 브랜드 기업",
+    "국내 의류 및 액세서리(가방, 수제화 등) 브랜드 5개 이상 취급",
+    "해외 마케팅(세일즈) 전문 인력 근무"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5cf1cafde929cbf0",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
@@ -29,7 +32,7 @@
     "이메일 접수 (sfwinfo@seoul.go.kr)"
   ],
   "id": "bizinfo-PBLN_000000000127944",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -50,9 +53,9 @@
   "sourceId": "PBLN_000000000127944",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127944",
   "summary3": [
-    "서울특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: 글로벌 진출 역량을 갖춘 국내 패션브랜드를 발굴하고 세계적인 브랜드로 육성하여 고부가가치 패션산업의 활성화를 도모하고자 추진하는 2027년 춘계 서울패션위크 트레이드쇼(수주전시)에 참가를 희망하는 멀티쇼룸을 다음과 같이 공개 모집하오니 많은 관심과 …",
-    "신청 기간: 2026-11-25 ~ 2026-12-14"
+    "서울특별시가 2027년 춘계 서울패션위크 트레이드쇼 수주전시 단체관에참가할 멀티쇼룸을 공개 모집합니다.",
+    "글로벌 진출 역량을 갖춘 국내 패션브랜드를 발굴하고 세계적인 브랜드로 육성하기 위한 지원 사업입니다.",
+    "신청 기간은 2026-11-25부터 2026-12-14까지이며 이메일로 접수할 수 있습니다."
   ],
   "title": "2027년 춘계(27 F/W) 서울패션위크 트레이드쇼 수주전시 단체관(멀티쇼룸) 모집 공고",
   "verifiedAt": "2026-11-29"

@@ -1,10 +1,10 @@
 {
   "agency": "경상남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128176",
   "audiences": [
@@ -18,19 +18,20 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "소상공인"
+    "신청일 현재 정상적으로 영업 중인 관내 소상공인",
+    "소상공인기본법 제2조에 따른 소상공인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7fd3e2167c011dc8",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "의령군7차소상공인디지털인프라지원사업공고",
   "howToApply": [
     "방문 및 우편 접수",
-    "접수처 : 의령군 경제기업과(의령군 의령읍 충익로 63 별관)"
+    "접수처: 의령군 경제기업과 (의령군 의령읍 충익로 63 별관)"
   ],
   "id": "bizinfo-PBLN_000000000128176",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -51,9 +52,9 @@
   "sourceId": "PBLN_000000000128176",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128176",
   "summary3": [
-    "경상남도에서 안내하는 지원사업입니다.",
-    "지원 내용: 소상공인 경영비용 부담을 완화하고 지속적인 성장을 지원하고자 경상남도 「2026년도 소상공인 디지털 인프라 지원」 사업을 다음과 같이 공고합니다.",
-    "신청 기간: 2026-11-27 ~ 2026-12-03"
+    "의령군 소상공인의 경영비용 부담 완화와 성장을 위한 디지털 인프라 지원 사업입니다.",
+    "신청일 현재 정상 영업 중인 관내 소상공인을 대상으로 디지털기기 구입비를 지원합니다.",
+    "신청 기간은 2026-11-27부터 2026-12-03까지입니다."
   ],
   "title": "[경남] 의령군 2026년 7차 소상공인 디지털 인프라 지원 사업 공고",
   "verifiedAt": "2026-11-29"

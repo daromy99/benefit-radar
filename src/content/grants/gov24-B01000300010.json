@@ -1,10 +1,10 @@
 {
   "agency": "한국자산관리공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,29 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "사업자등록증(국세청장 발급)",
+    "통장사본(환급받을 계좌)",
+    "소상공인 또는 중소기업확인서(중소벤처기업부장관 발급)"
+  ],
   "eligibility": [
-    "ㅇ 국유재산을 경영에 사용하는 소상공인과 중소기업(유흥 및 사행 업종 제외)",
+    "국유재산을 경영에 사용하는 소상공인과 중소기업",
     "소상공인 기본법 제 2조에 따른 소상공인",
     "중소기업 기본법 제 2조에 따른 중소기업"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "enrichedHash": "d763d8e1b96aa1ce",
+  "exclusions": [
+    "유흥 및 사행 업종",
+    "대기업, 지자체, 공공기관"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국유재산사용부담완화를위한사용료경감지원20261231",
   "howToApply": [
-    "방문신청||직접입력"
+    "전화상담, 방문, 우편 제출"
   ],
   "id": "gov24-B01000300010",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -54,9 +61,9 @@
   "sourceId": "B01000300010",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국자산관리공사에서 안내하는 지원사업입니다.",
-    "지원 내용: ㅇ 연장신청 및 인하기간 : 2026.12.31 까지",
-    "신청 기간: 2025-01-01~2026-12-31"
+    "국유재산을 경영에 사용하는 소상공인과 중소기업의 사용부담 완화를 위해 지원합니다.",
+    "대부료율 경감, 납부기한 연장 및 연체료 경감 제도의 시행기간을 2026년 12월 31일까지 연장합니다.",
+    "신청기간은 2025-01-01부터 2026-12-31까지입니다."
   ],
   "title": "국유재산 사용부담 완화를 위한 사용료 경감 지원(2026.12.31 限)",
   "verifiedAt": "2026-11-29"

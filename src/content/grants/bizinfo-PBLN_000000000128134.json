@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128134",
   "audiences": [
@@ -20,19 +20,20 @@
   ],
   "documents": [],
   "eligibility": [
-    "창업벤처"
+    "2027년 기준 만 18세 이상 ~ 만 40세 미만(1987. 1. 1. ~ 2009. 12. 31. 출생자) 청년어업인",
+    "사하구에 수산업 경영기반을 마련하고 실제 거주(주민등록 포함)하는 자",
+    "만 40세 미만 수산업경력(어업, 양식업, 수산물 유통ㆍ가공업, 해양레저관광업) 3년 이하의 독립경영인(독립경영 예정자 포함)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5650a0c10e6d209e",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "사하구청년어촌정착지원신청공고",
   "howToApply": [
-    "방문 접수",
-    "접수처 : 부산 사하구청 해양수산과(본관 3층)"
+    "부산 사하구청 해양수산과(본관 3층) 방문 접수"
   ],
   "id": "bizinfo-PBLN_000000000128134",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -53,9 +54,9 @@
   "sourceId": "PBLN_000000000128134",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128134",
   "summary3": [
-    "부산광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: 2027년 청년어촌정착지원사업 모집을 위하여 다음과 같이 공고합니다.",
-    "신청 기간: 2026-11-19 ~ 2026-12-04"
+    "부산광역시 사하구에서 2027년 청년어촌정착지원사업 참여자를 모집합니다.",
+    "신청 기간은 2026-11-19부터 2026-12-04까지입니다.",
+    "신청방법은 부산 사하구청 해양수산과(본관 3층)로 방문 접수하면 됩니다."
   ],
   "title": "[부산] 사하구 2027년 청년어촌정착지원 신청 공고",
   "verifiedAt": "2026-11-29"

@@ -1,10 +1,10 @@
 {
   "agency": "경상남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127974",
   "audiences": [
@@ -18,9 +18,10 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "중소기업",
+    "농업경영정보를 등록한 농업인 및 농업법인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "da56fee449cd93a3",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
@@ -30,7 +31,7 @@
     "접수처 : 농지소재지 읍ㆍ면사무소 경제산업담당"
   ],
   "id": "bizinfo-PBLN_000000000127974",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -51,9 +52,9 @@
   "sourceId": "PBLN_000000000127974",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127974",
   "summary3": [
-    "경상남도에서 안내하는 지원사업입니다.",
-    "지원 내용: 지속가능한 농업 구현을 위한 2027년 유기농업자재 지원사업을 다음과 같이 신청 공고합니다.",
-    "신청 기간: 2026-11-16 ~ 2026-12-18"
+    "경상남도 거창군에서 2027년 유기농업자재 지원사업 신청을 공고합니다.",
+    "농업경영정보를 등록한 농업인 및 농업법인을 대상으로 합니다.",
+    "신청 기간은 2026-11-16부터 2026-12-18까지입니다."
   ],
   "title": "[경남] 거창군 2027년 유기농업자재 지원사업 신청 공고",
   "verifiedAt": "2026-11-29"

@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128135",
   "audiences": [
@@ -20,19 +20,30 @@
   ],
   "documents": [],
   "eligibility": [
-    "창업벤처"
+    "2027년 기준 만 18세 이상 ~ 만 40세 미만(1987. 1. 1. ~ 2009. 12. 31. 출생자)",
+    "강서구에 수산업 경영기반을 마련하고 실제 거주(주민등록 포함)하는 자",
+    "수산업경영 경력 3년 이하 독립경영(독립경영 예정자 포함)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "ebbec5c72c9de8c3",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "2026-11-25 ~ 2026-12-14 입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "1년차 월 110만 원, 2년차 월 100만 원, 3년차 월 90만 원을 차등 지급합니다.",
+      "q": "지원금은 얼마나 지급되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "강서구청년어촌정착지원신청공고",
   "howToApply": [
     "방문 접수",
-    "접수처 : 부산 강서구청 해양수산과(별관 4층)"
+    "접수처: 부산 강서구청 해양수산과(별관 4층)"
   ],
   "id": "bizinfo-PBLN_000000000128135",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -53,9 +64,9 @@
   "sourceId": "PBLN_000000000128135",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128135",
   "summary3": [
-    "부산광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: 「수산업ㆍ어촌 발전 기본법」제15조 및 「귀농어ㆍ귀촌 활성화 및 지원에 관한 법률」제7조 등에 따라 창업 초기 청년 수산업 경영인의 안정적인 어촌 정착을 지원을 위한 ‘2027년 청년어촌정착지원사업’사업대상자 모집을 위하여 아래와 같이 공고합니다.",
-    "신청 기간: 2026-11-25 ~ 2026-12-14"
+    "부산시 강서구에서 2027년 청년어촌정착지원사업 대상자를 모집합니다.",
+    "만 18세 이상 만 40세 미만의 수산업경영 3년 이하 강서구 청년어업인이 대상입니다.",
+    "어업 및 양식업 경영 경력에 따라 1년차 월 110만 원, 2년차 월 100만 원, 3년차 월 90만 원의 지원금이 차등 지급됩니다."
   ],
   "title": "[부산] 강서구 2027년 청년어촌정착지원 신청 공고",
   "verifiedAt": "2026-11-29"

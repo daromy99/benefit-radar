@@ -1,10 +1,10 @@
 {
   "agency": "충청남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127344",
   "audiences": [
@@ -18,19 +18,29 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "중소기업",
+    "밤 관련 상품 제조ㆍ생산ㆍ가공 경영체"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "31382d476789f4c2",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "2026-10-19 ~ 2026-11-30 입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "현직 근무 바이어 매칭 및 1:1 구매상담회 지원(사전지원: 해외바이어 발굴 및 섭외, 수출상담회 진행 일정 관리 / 행사지원: 해외바이어 수출상담회 및 바이어 상담 지원)을 받을 수 있습니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "공주시대한민국밤산업박람회해외바이어초청수출상담회참여기업모집공고",
   "howToApply": [
     "이메일 접수 (2027albam@gmail.com)",
-    "※ 접수 후 확인 연락 요망"
+    "접수 후 확인 연락 요망"
   ],
   "id": "bizinfo-PBLN_000000000127344",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -51,9 +61,9 @@
   "sourceId": "PBLN_000000000127344",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127344",
   "summary3": [
-    "충청남도에서 안내하는 지원사업입니다.",
-    "지원 내용: 공주시에서는 해외 바이어(구매담당자)와의 상담을 통한 밤 관련 산업 경영체의 현지 진출 기회를 제공하고자 다음과 같이「2027 대한민국 밤산업 박람회」해외바이어 초청 수출상담회를 개최합니다. 해외시장 진출에 좋은 기회가 될 수 있는 이번 상담회에 관…",
-    "신청 기간: 2026-10-19 ~ 2026-11-30"
+    "공주시가 주관하는 '2027 대한민국 밤산업 박람회 해외바이어 초청 수출상담회' 참여기업을 모집합니다.",
+    "밤 관련 상품 제조, 생산, 가공 경영체를 대상으로 현직 근무 바이어 매칭 및 1:1 구매상담회를 지원합니다.",
+    "신청기간은 2026년 10월 19일부터 2026년 11월 30일까지 이메일로 접수합니다."
   ],
   "title": "[충남] 공주시 2027년 대한민국 밤산업 박람회 해외바이어 초청 수출상담회 참여기업 모집 공고",
   "verifiedAt": "2026-11-29"

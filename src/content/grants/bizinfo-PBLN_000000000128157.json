@@ -1,10 +1,10 @@
 {
   "agency": "기후에너지환경부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128157",
   "audiences": [
@@ -18,18 +18,29 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "환경 분야 기술을 보유한 공급기업과 관련 설비를 설치하고자 하는 수요기관으로 구성된 컨소시엄(수행기관)",
+    "공급기업: 신청과제 관련 환경기술 권리를 보유한 중소ㆍ중견기업",
+    "수요기관: 실증장소를 제공하는 대기업, 중소ㆍ중견, 지자체, 공공기관 등"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "89e17a7474f81f4f",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "수요기관 내 설비를 제작ㆍ설치하는데 소요되는 자금 컨소시엄당 최대 15억원 이내 지원합니다.",
+      "q": "지원금은 최대 얼마까지 지원되나요?"
+    },
+    {
+      "a": "기후ㆍ에너지ㆍ환경 AI 기술, 기후위기 대응기술, 오염방지 및 보전ㆍ보건기술, 자원순환기술입니다.",
+      "q": "지원 분야는 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "상생협력실증프로그램사전공고",
   "howToApply": [
     "이메일 접수 (kecomicro@keco.or.kr)"
   ],
   "id": "bizinfo-PBLN_000000000128157",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -50,9 +61,9 @@
   "sourceId": "PBLN_000000000128157",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128157",
   "summary3": [
-    "기후에너지환경부에서 안내하는 지원사업입니다.",
-    "지원 내용: 「2027년 상생협력 실증 프로그램」사업의 본 공고에 앞서 희망기업 참여율 제고, 지원 준비기간 확보 등을 위해 다음과 같이 사업 내용을 사전 공고하오니 사전 신청을 희망하는 기업은 2026.12.10.(목) 18:00 까지 신청하여 주시기 바랍니다.",
-    "신청 기간: 2026-11-23 ~ 2026-12-10"
+    "2027년 상생협력 실증 프로그램의 본 공고에 앞서 참여 희망 기업을 위한 사전 공고가 진행됩니다.",
+    "환경 분야 기술을 보유한 공급기업과 수요기관으로 구성된 컨소시엄을 대상으로 합니다.",
+    "사전 신청 기간은 2026-11-23부터 2026-12-10 18:00까지이며 이메일로 접수합니다."
   ],
   "title": "2027년 상생협력 실증 프로그램 사전 공고",
   "verifiedAt": "2026-11-29"

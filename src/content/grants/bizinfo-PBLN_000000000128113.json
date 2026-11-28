@@ -1,10 +1,10 @@
 {
   "agency": "충청북도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128113",
   "audiences": [
@@ -18,20 +18,22 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "관내 중소기업(제조업)",
+    "제조업 전업률(제품매출/전체매출) 30% 이상",
+    "옥천군 공장등록 기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "aa95afd448a6464a",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "옥천군기업정주여건개선사업모집연장공고",
   "howToApply": [
     "방문 및 이메일 접수",
-    "접수처 : 옥천군청 경제과 기업지원팀",
-    "이메일 : kmy84610@korea.kr"
+    "접수처: 옥천군청 경제과 기업지원팀",
+    "이메일: kmy84610@korea.kr"
   ],
   "id": "bizinfo-PBLN_000000000128113",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -52,9 +54,9 @@
   "sourceId": "PBLN_000000000128113",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128113",
   "summary3": [
-    "충청북도에서 안내하는 지원사업입니다.",
-    "지원 내용: 기업 밀집지역 정주여건 개선을 통해 기업이 경영에만 전념할 수 있는 환경을 조성하고 기업과 근로자의 성공적인 관내 정착 유도하여 기업 경쟁력을 제고하기 위해 2026년 기업 정주여건 개선사업을 다음과 같이 모집 공고합니다.",
-    "신청 기간: 2026-11-19 ~ 2026-11-30"
+    "옥천군은 2026년 기업 정주여건 개선사업 모집을 연장 공고했습니다.",
+    "관내 중소기업(제조업)을 대상으로 근로자 전용 기숙사 신·증축 및 용도변경 설계비와 건축비를 지원합니다.",
+    "신청은 2026-11-19부터 2026-11-30까지 방문 및 이메일로 접수할 수 있습니다."
   ],
   "title": "[충북] 옥천군 2026년 기업 정주여건 개선사업 모집 연장 공고",
   "verifiedAt": "2026-11-29"

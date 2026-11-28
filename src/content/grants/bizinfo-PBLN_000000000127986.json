@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127986",
   "audiences": [
@@ -18,11 +18,21 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "중소기업",
+    "수산자원의 지속가능한 이용을 위하여 총허용어획량 할당, 휴어 등 강화된 자원보호 의무를 이행한 연근해어업인 단체"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7419ccdfed588040",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "2톤 이하는 150만원 정액 지급되며, 2톤 초과는 톤당 65~75만원(구간별 단가에 따라 차등 지급)됩니다. 지급상한은 개인 최대 90톤(6,000만원), 법인 최대 140톤(9,250만원)입니다.",
+      "q": "지원 금액은 어떻게 되나요?"
+    },
+    {
+      "a": "2026-11-16 ~ 2026-12-11입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "부안군수산자원보호직불제사업참여자모집공고",
   "howToApply": [
@@ -30,7 +40,7 @@
     "접수처 : 부안군청 해양수산과"
   ],
   "id": "bizinfo-PBLN_000000000127986",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -51,9 +61,9 @@
   "sourceId": "PBLN_000000000127986",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127986",
   "summary3": [
-    "전북특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: 수산자원보호 활동 지원과 수산업ㆍ어촌의 공익기능 증진 등을 목적으로 시행 계획인 「2027년도 수산자원보호 직불제 사업」에 대해 다음과 같이 참여자 모집을 공고하오니 지원을 받고자 하는 경우에는 지정기간 내 신청하여 주시기 바랍니다.",
-    "신청 기간: 2026-11-16 ~ 2026-12-11"
+    "부안군에서 2027년 수산자원보호 직불제 사업 참여자를 모집합니다.",
+    "총허용어획량 할당, 휴어 등 강화된 자원보호 의무를 이행한 연근해어업인 단체를 대상으로 합니다.",
+    "신청은 부안군청 해양수산과에 방문하여 접수할 수 있습니다."
   ],
   "title": "[전북] 부안군 2027년 수산자원보호 직불제 사업 참여자 모집 공고",
   "verifiedAt": "2026-11-29"

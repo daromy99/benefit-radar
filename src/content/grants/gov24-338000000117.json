@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시 수영구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "고등학교(부산시외 중학교·학교이외 교육기관) 입학생, 수영구 주민등록자"
+  "documents": [
+    "교복구입비 지원 신청서",
+    "신청인 명의 통장사본",
+    "재학증명서 (필요시)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "고등학교 입학생, 부산시외 중학교 입학생, 학교 이외 교육기관 입학생",
+    "매년 3월 1일 기준 수영구에 주민등록을 둔 자",
+    "교복을 입는 자"
+  ],
+  "enrichedHash": "600b56bfd762fbaf",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "2026.03.03부터 2026.12.13까지입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "1인당 교복구입비 344,000원을 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "교복구입비지원",
   "howToApply": [
-    "정부24온라인신청||기타 온라인신청||방문신청"
+    "온라인 신청: 수영구청 홈페이지(https://www.suyeong.go.kr) 접속 후 신청",
+    "방문 신청: 거주지 관할 읍면동 주민센터 방문 신청"
   ],
   "id": "gov24-338000000117",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -50,9 +66,9 @@
   "sourceId": "338000000117",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시 수영구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 매년 3월 1일 기준 수영구에 주민등록을 두고 교복을 입는 고등학교 입학생 및 부산시외 중학교·학교 이외 교육기관 입학생 1인당 교복구입비 344,000원 지원",
-    "신청 기간: 2026.03.03~2026.12.13"
+    "부산광역시 수영구에서 교복구입비 지원 사업을 진행합니다.",
+    "매년 3월 1일 기준 수영구 주민등록자 중 교복을 입는 고등학교 및 부산시외 중학교·학교 이외 교육기관 입학생이 대상입니다.",
+    "1인당 교복구입비 344,000원을 지원합니다."
   ],
   "title": "교복구입비 지원",
   "verifiedAt": "2026-11-29"

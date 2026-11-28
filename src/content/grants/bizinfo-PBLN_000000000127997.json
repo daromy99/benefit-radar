@@ -1,10 +1,10 @@
 {
   "agency": "충청남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127997",
   "audiences": [
@@ -20,19 +20,29 @@
   ],
   "documents": [],
   "eligibility": [
-    "소상공인"
+    "공고일 기준 6개월 이상 예산군에 사업장 및 주민등록을 둔 소상공인",
+    "중소벤처기업부 소상공인시장진흥공단, 충남신용보증재단을 통해 정책자금을 대출받은 소상공인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "899b2b79147f1397",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "2026년 7월분부터 2026년 11월분(5개월분)에 대한 이자발생분 일부를 지원하며, 이차보전금 지원기간은 대출일로부터 5년 이내입니다.",
+      "q": "지원 기간은 언제인가요?"
+    },
+    {
+      "a": "5천만원 이내의 융자받은 원금(월별 상환잔액 기준)을 대상으로 합니다.",
+      "q": "지원 대상이 되는 융자 원금의 한도가 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "예산군하반기소상공인이차보전금지원신청공고",
   "howToApply": [
-    "방문 접수",
-    "접수처 : 예산군청 6층 경제과 경제팀"
+    "방문 접수 진행",
+    "접수처: 예산군청 6층 경제과 경제팀"
   ],
   "id": "bizinfo-PBLN_000000000127997",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -53,9 +63,9 @@
   "sourceId": "PBLN_000000000127997",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127997",
   "summary3": [
-    "충청남도에서 안내하는 지원사업입니다.",
-    "지원 내용: 「예산군 소상공인 지원 조례」제3조, 제6조의 규정에 따라 소상공인이 소상공인시장진흥공단 및 충남신용보증재단을 통하여 융자를 받은 대출금의 이자 일부를 보전해주기 위하여 아래와 같이 이차보전금을 지원하고자 아래와 같이 공고합니다.",
-    "신청 기간: 2026-11-17 ~ 2026-12-01"
+    "예산군은 2026년 하반기 소상공인 이차보전금 지원 신청을 받습니다.",
+    "소상공인시장진흥공단 및 충남신용보증재단을 통해 융자를 받은 대출금의 이자 일부를 보전합니다.",
+    "신청 기간은 2026년 11월 17일부터 2026년 12월 1일까지입니다."
   ],
   "title": "[충남] 예산군 2026년 하반기 소상공인 이차보전금 지원신청 공고",
   "verifiedAt": "2026-11-29"

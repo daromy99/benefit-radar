@@ -1,10 +1,10 @@
 {
   "agency": "지식재산처",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128064",
   "audiences": [
@@ -18,9 +18,11 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "중소기업기본법 제2조 및 시행령 제3조, 중견기업 성장 촉진 및 경쟁력 강화에 관한 특별법 제2조 및 시행령 제2조에 해당하는 중소ㆍ중견기업",
+    "생산국 및 수출국(사용예정국)에 기업 자체상표(국가인증상표의 지정상품 범위에 해당)가 출원 또는 등록되어 있을 것",
+    "신청 상품이 국내 인증기준(별첨3)을 충족할 것"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "bac19392db9c095a",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
@@ -29,7 +31,7 @@
     "온라인 접수 (K-브랜드 정부인증제도 참여신청 시스템)"
   ],
   "id": "bizinfo-PBLN_000000000128064",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -50,9 +52,9 @@
   "sourceId": "PBLN_000000000128064",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128064",
   "summary3": [
-    "지식재산처에서 안내하는 지원사업입니다.",
-    "지원 내용: 해외 K-브랜드 위조상품 유통에 따른 우리기업의 피해를 예방하고 피해 발생 시, 정부가 기업과 함께 대응하기 위한「2026년 K-브랜드 정부인증제도」의 참여기업 모집을 다음과 같이 공고합니다.",
-    "신청 기간: 2026-11-19 ~ 2026-12-07"
+    "지식재산처는 2026년 K-브랜드 정부인증제도 참여기업 모집 추가 공고를 진행합니다.",
+    "신청 기간은 2026-11-19부터 2026-12-07까지입니다.",
+    "선정된 기업에는 비용 지원 및 모니터링 결과 제공·실태조사 지원 혜택이 제공됩니다."
   ],
   "title": "2026년 K-브랜드 정부인증제도 참여기업 모집 추가 공고",
   "verifiedAt": "2026-11-29"

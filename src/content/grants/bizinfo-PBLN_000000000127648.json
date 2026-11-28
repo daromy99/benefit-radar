@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127648",
   "audiences": [
@@ -18,18 +18,24 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "철원군 소재 중소 제조기업 (OEM포함)",
+    "철원군 소재(사업자등록증 주소) 유통·무역 수출 대행기업의 경우 철원군 소재 기업에서 생산한 품목(OEM포함) 취급 업체"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "ddd2b023efbbf477",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "해상·항공 복합 물류운송(포워딩)업체를 통한 물류 비용건, EMS, FedEx, DHL 등 국제 특송, 국내 및 해외 통관 부대비용 등을 지원합니다.",
+      "q": "어떤 물류비용이 지원되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "철원군수출기업해외물류비지원참여기업모집공고",
   "howToApply": [
     "이메일 접수 (jsyoon@gwep.or.kr)"
   ],
   "id": "bizinfo-PBLN_000000000127648",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -50,9 +56,9 @@
   "sourceId": "PBLN_000000000127648",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127648",
   "summary3": [
-    "강원특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: 철원군 소재 관내 기업의 수출비용 부담 완화 및 해외 판로 다변화를 위해 「2026년 철원군 수출기업 해외물류비 지원」기업을 아래와 같이 모집 하오니 많은 지원 부탁드립니다. ",
-    "신청 기간: 2026-11-02 ~ 2026-11-30"
+    "철원군 소재 중소기업을 대상으로 수출기업 해외물류비를 지원합니다.",
+    "해상·항공 복합 물류운송비 및 국제 특송, 국내외 부대비용 등을 지원합니다.",
+    "신청 기간은 2026-11-02부터 2026-11-30까지 이며 이메일로 접수합니다."
   ],
   "title": "[강원] 철원군 2026년 수출기업 해외물류비 지원 참여기업 모집 공고",
   "verifiedAt": "2026-11-29"

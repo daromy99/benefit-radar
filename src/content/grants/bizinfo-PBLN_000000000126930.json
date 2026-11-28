@@ -1,10 +1,10 @@
 {
   "agency": "과학기술정보통신부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126930",
   "audiences": [
@@ -18,18 +18,27 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "중소기업 (제조중소기업, 단 업태 중 전문, 과학 및 기술서비스업 포함)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b6ae4b9d47abc443",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "2026-10-01 ~ 2026-12-25 입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "기업 현장 방문 및 담당자 초청을 통한 애로기술 상담, 교육 및 세미나를 통한 기술자문, KRISS 장비를 활용한 간단한 시험 지원, 비대면 기술 상담, 정부 사업 및 각종 정보 제공을 무상으로 지원합니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "한국표준과학연구원kriss기술홈닥터지원사업참여기업모집공고",
   "howToApply": [
     "이메일 접수 (mingyu.park@kriss.re.kr)"
   ],
   "id": "bizinfo-PBLN_000000000126930",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -50,9 +59,9 @@
   "sourceId": "PBLN_000000000126930",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126930",
   "summary3": [
-    "과학기술정보통신부에서 안내하는 지원사업입니다.",
-    "지원 내용: 한국표준과학연구원(KRISS)에서 전문가 부족 및 애로기술로 어려움을 겪는 중소기업을 무상으로 지원하여 기업의 부담을 줄이고 기업의 성장을 지원하고자 2027년 「KRISS 기술홈닥터 지원사업」의 참여기업을 다음과 같이 모집하오니, 관심 있는 기업의…",
-    "신청 기간: 2026-10-01 ~ 2026-12-25"
+    "전문가 부족과 애로기술로 어려움을 겪는 중소기업을 무상으로 지원합니다.",
+    "기업 현장 방문, 초청 상담, 교육 및 세미나 등을 통한 기술자문을 제공합니다.",
+    "이메일(mingyu.park@kriss.re.kr)을 통해 신청할 수 있습니다."
   ],
   "title": "2027년 한국표준과학연구원(KRISS) 기술홈닥터 지원사업 참여기업 모집 공고",
   "verifiedAt": "2026-11-29"

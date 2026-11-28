@@ -1,10 +1,10 @@
 {
   "agency": "농림축산식품부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128024",
   "audiences": [
@@ -18,20 +18,22 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "중소기업",
+    "농축수산물 농식품을 직접 생산 가공하는 농업인, 작목반, 농업법인 등",
+    "농업인은 '농어업경영체 육성 및 지원에 관한 법률'에 따른 농업경영체로 참여품목을 실제 생산하는 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c8f453e0dade155c",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "과천바로마켓참여자모집공고",
   "howToApply": [
     "우편 및 이메일 접수",
-    "접수처 : (03997) 서울특별시 마포구 성미산로 32, 3층 (임팩트마켓)",
-    "이메일 : impact-market@naver.com"
+    "접수처: (03997) 서울특별시 마포구 성미산로 32, 3층 (임팩트마켓)",
+    "이메일: impact-market@naver.com"
   ],
   "id": "bizinfo-PBLN_000000000128024",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -52,9 +54,9 @@
   "sourceId": "PBLN_000000000128024",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128024",
   "summary3": [
-    "농림축산식품부에서 안내하는 지원사업입니다.",
-    "지원 내용: 과천 경마공원(렛츠런파크 서울)내 농축수산물 직거래장터인 '바로마켓'에 입점하는 2027년도 참여자를 아래와 같이 모집합니다.",
-    "신청 기간: 2026-11-10 ~ 2026-12-02"
+    "농림축산식품부에서 2027년 과천 바로마켓 참여자를 모집합니다.",
+    "과천 경마공원(렛츠런파크 서울) 내 농축수산물 직거래장터에 입점할 수 있도록 지원합니다.",
+    "신청기간은 2026-11-10부터 2026-12-02까지입니다."
   ],
   "title": "2027년 과천 바로마켓 참여자 모집 공고",
   "verifiedAt": "2026-11-29"

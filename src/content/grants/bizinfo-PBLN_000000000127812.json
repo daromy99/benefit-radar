@@ -1,10 +1,10 @@
 {
   "agency": "산업통상부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127812",
   "audiences": [
@@ -18,9 +18,13 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "중소기업",
+    "신청일이 속하는 분기의 직전 4개 분기 총매출액 중 미래자동차 부품 매출액 비율이 50% 이상 또는 미래자동차 기술 관련 연구개발비 비율이 3% 이상인 기업",
+    "독점규제 및 공정거래에 관한 법률 제31조제1항에 따른 상호출자제한기업집단에 속하지 아니하는 기업",
+    "미래자동차 부품산업의 전환촉진 및 생태계 육성에 관한 규정 별표 4에 따른 기술수준 및 경영역량 평가 결과 100점 만점 중 80점 이상인 기업",
+    "관계 법령에 따른 입찰참가자격 제한, 국가연구개발사업 참여제한, 보조사업 수행배제 또는 보조금 수급제한 등 공공재정의 건전성을 저해하는 행위로 인한 제재처분의 대상이 아닌 기업(신청시점 기준)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "bcc98c865744e0e3",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
@@ -29,7 +33,7 @@
     "온라인 접수(미래차 전환 종합정보시스템)"
   ],
   "id": "bizinfo-PBLN_000000000127812",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -50,9 +54,9 @@
   "sourceId": "PBLN_000000000127812",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127812",
   "summary3": [
-    "산업통상부에서 안내하는 지원사업입니다.",
-    "지원 내용: 「미래자동차 부품산업의 전환촉진 및 생태계 육성에 관한 특별법」 제13조 및 같은 법 시행령 제12조에 따라 미래자동차 산업 생태계를 견인할 전문기업을 발굴ㆍ지원하기 위해 「미래자동차 부품 전문기업」 지정 신청을 다음과 같이 공고합니다.",
-    "신청 기간: 2026-11-19 ~ 2026-12-21"
+    "산업통상부에서 미래자동차 산업 생태계를 견인할 전문기업을 발굴·지원하기 위한 신청을 공고합니다.",
+    "신청 기간은 2026-11-19부터 2026-12-21까지입니다.",
+    "선정된 기업에는 미래자동차 부품 전문기업 지정과 함께 시험·인증, 시제품 제작, 컨설팅 등의 비용 일부가 지원됩니다."
   ],
   "title": "미래자동차 부품 전문기업 지정 신청 공고",
   "verifiedAt": "2026-11-29"

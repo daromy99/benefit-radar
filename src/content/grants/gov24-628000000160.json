@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,32 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "만65세 이상"
+  "documents": [
+    "고령자 운전면허 자진반납 통합처리 신청서 및 운전면허증",
+    "추가 제출(예시 중 1개): 자동차보험 관련 서류, 경력증명서, 재직증명서, 자동차등록증, 교통위반 단속내역, 렌터카 이용내역 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "만 65세 이상"
+  ],
+  "enrichedHash": "cd3fe05a1e53b3ff",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "최초 1회에 한해 10만 원이 충전된 인천e음카드를 제공하며, 실제운전 증빙 시 추가 10만 원을 더해 총 20만 원이 충전됩니다.",
+      "q": "지원금은 얼마인가요?"
+    },
+    {
+      "a": "2026.01.01부터 2026.12.31까지입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "고령운전자운전면허자진반납지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 행정복지센터에 방문하여 신청"
   ],
   "id": "gov24-628000000160",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -52,9 +64,9 @@
   "sourceId": "628000000160",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 운전면허증 자진반납 고령운전자(만 65세 이상)에게 최초 1회에 한해 10만원이 충전된 인천e음카드 제공",
-    "신청 기간: 2026.01.01~2026.12.31"
+    "인천광역시는 운전면허를 자진반납하는 고령운전자를 지원합니다.",
+    "만 65세 이상 고령운전자에게 최초 1회에 한해 10만 원이 충전된 인천e음카드를 제공합니다.",
+    "실제 운전을 증빙할 경우 추가 10만 원을 충전하여 총 20만 원을 지원받을 수 있습니다."
   ],
   "title": "고령운전자 운전면허 자진반납 지원",
   "verifiedAt": "2026-11-29"

@@ -1,10 +1,10 @@
 {
   "agency": "경상남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128058",
   "audiences": [
@@ -18,9 +18,10 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "국립농산물품질관리원에 농업경영정보 등록한 농업인",
+    "농업법인은 설립 후 1년 경과, 총 출자금 1억 원 이상"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f589ff9e4b7877a0",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
@@ -30,7 +31,7 @@
     "접수처 : 읍ㆍ면 산업담당"
   ],
   "id": "bizinfo-PBLN_000000000128058",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -51,9 +52,9 @@
   "sourceId": "PBLN_000000000128058",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128058",
   "summary3": [
-    "경상남도에서 안내하는 지원사업입니다.",
-    "지원 내용: 함안군에서 국립농산물품질관리원에 농업경영정보 등록한 농업인을 대상으로 과수 고품질 시설현대화를 지원해드리는 사업입니다.",
-    "신청 기간: 2026-11-17 ~ 2026-12-18"
+    "함안군에서 국립농산물품질관리원에 농업경영정보 등록한 농업인을 대상으로 과수 고품질 시설현대화를 지원합니다.",
+    "고품질 생산시설 및 재해예방시설을 지원합니다.",
+    "신청 기간은 2026-11-17부터 2026-12-18까지입니다."
   ],
   "title": "[경남] 함안군 2027년 과수 고품질 시설현대화사업 신청 공고",
   "verifiedAt": "2026-11-29"

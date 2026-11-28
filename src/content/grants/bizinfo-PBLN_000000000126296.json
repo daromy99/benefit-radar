@@ -1,10 +1,10 @@
 {
   "agency": "제주특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126296",
   "audiences": [
@@ -21,19 +21,21 @@
   ],
   "documents": [],
   "eligibility": [
-    "여성기업"
+    "당해 연도 출산하고, 고용보험법상 출산 관련 고용보험을 적용받지 않는 소상공인",
+    "제주에 사업장을 두고, 출산일 기준 6개월 이상 사업을 운영한 소상공인",
+    "출생 자녀를 제주에 출생 등록한 소상공인",
+    "전년도 매출액 연 1,200만원 이상 또는 최근 3개월 매출 발생 소상공인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "3731d6236a7ae28c",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "서귀포시소상공인출산급여지원사업공고",
   "howToApply": [
-    "방문 접수",
-    "접수처: 주소지 읍면동주민센터"
+    "주소지 읍면동주민센터에 방문하여 접수"
   ],
   "id": "bizinfo-PBLN_000000000126296",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -54,9 +56,9 @@
   "sourceId": "PBLN_000000000126296",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126296",
   "summary3": [
-    "제주특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: 서귀포시에서는 출산으로 인한 1인 여성 소상공인의 경제적 부담을 완화하고 안정적인 사업 환경을 조성하고자「2026년 소상공인 출산급여 지원사업」을 추진하고 있습니다. 대상자 분들의 많은 신청바랍니다.",
-    "신청 기간: 2026-01-01 ~ 2026-12-20"
+    "서귀포시가 2026년 소상공인 출산급여 지원사업을 추진합니다.",
+    "당해 연도 출산한 1인 여성 소상공인을 대상으로 합니다.",
+    "월 30만원씩 3개월간 총 90만원 한도로 지원합니다."
   ],
   "title": "[제주] 서귀포시 2026년 소상공인 출산급여 지원사업 공고",
   "verifiedAt": "2026-11-29"

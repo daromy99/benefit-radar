@@ -1,10 +1,10 @@
 {
   "agency": "한국전력공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,19 +20,21 @@
   ],
   "documents": [],
   "eligibility": [
-    "유압,하이브리드식 사출성형기를 전동식 사출성형기로 교체하는 고객, 사업자 등",
-    "(지원기기) KCs 인증을 취득한 용량 30 ~ 850Ton 범위 사출성형기"
+    "유압, 하이브리드식 사출성형기를 전동식 사출성형기로 교체하는 고객 및 사업자 등",
+    "KCs 인증을 취득한 용량 30 ~ 850Ton 범위 사출성형기를 교체하는 대상"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "afd7afd4ebc0a656",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전동식사출성형기지원",
   "howToApply": [
-    "기타 온라인신청||방문신청||직접입력"
+    "온라인 신청: 한전 사이버지점 (https://online.kepco.co.kr/)",
+    "방문 신청: 지역별 관할지사 방문 서류제출",
+    "기타 신청: 팩스, 우편 서류제출"
   ],
   "id": "gov24-B41000200018",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -53,9 +55,9 @@
   "sourceId": "B41000200018",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국전력공사에서 안내하는 지원사업입니다.",
-    "지원 내용: 에너지 효율향상 및 온실가스 감축을 위해 고객이 고효율 기기 교체 시 지원금 지급",
-    "신청 기간: 2026.01.19~2026.12.18"
+    "한국전력공사에서 전동식 사출성형기 지원 사업을 진행합니다.",
+    "고효율 기기 교체를 통해 에너지 효율을 높이고 온실가스를 감축하려는 목적입니다.",
+    "신청 기간은 2026.01.19부터 2026.12.18까지입니다."
   ],
   "title": "전동식 사출성형기 지원",
   "verifiedAt": "2026-11-29"

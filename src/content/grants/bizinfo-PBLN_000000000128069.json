@@ -1,10 +1,10 @@
 {
   "agency": "산업통상부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128069",
   "audiences": [
@@ -18,9 +18,11 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "해외 시장 진출을 목표로 하며, 지원이 필요한 경쟁력 있는 바이오 의료기기 제조 기업(HW/SW)",
+    "해외 인증(FDA, MDR 등)을 준비 중인 의료기기 제조기업",
+    "신제품 출시 및 수출 확대를 계획 중인 기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "ca707b77abbf9590",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
@@ -29,7 +31,7 @@
     "이메일 접수 (dearbonnie_@konyang.ac.kr)"
   ],
   "id": "bizinfo-PBLN_000000000128069",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -50,9 +52,9 @@
   "sourceId": "PBLN_000000000128069",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128069",
   "summary3": [
-    "산업통상부에서 안내하는 지원사업입니다.",
-    "지원 내용: 산업통상부가 시행하는 바이오산업기반구축사업 내「바이오의료기기 해외진출지원 제로트러스트 기반구축」과제를 수행하고 있는 건양대학교 산학협력단입니다. 본 과제는 제품의 잠재적 사용오류 및 유용성 개선 등을 통해 국내 의료기기 제품의 글로벌 인허가 대응력 …",
-    "신청 기간: 2026-11-12 ~ 2026-12-13"
+    "산업통상부 바이오산업기반구축사업의 일환으로 바이오 의료기기 해외 진출 지원 참여기업을 모집합니다.",
+    "해외 시장 진출을 목표로 하는 경쟁력 있는 바이오 의료기기 제조 기업(HW/SW)이 대상입니다.",
+    "신청 기간은 2026-11-12부터 2026-12-13까지 이메일로 접수합니다."
   ],
   "title": "2027년 1차 바이오 의료기기 해외 진출 지원 제로트러스트 기반구축사업 참여기업 모집 공고",
   "verifiedAt": "2026-11-29"

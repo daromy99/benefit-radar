@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시 수영구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,24 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "수영구정에 참여하는 *18세 ~ 39세의 전국 청년 누구나"
+  "documents": [
+    "마일리지 적립 신청 시 : 마일리지 항목별 증빙자료 (수영구 청년포털 홈페이지 확인)",
+    "포인트 전환 신청 시 : 주민등록초본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "수영구정에 참여하는 18세 ~ 39세의 전국 청년 누구나"
+  ],
+  "enrichedHash": "b6c0a5ed2284e79e",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청년구정참여마일리지및인센티브제공",
   "howToApply": [
-    "기타 온라인신청"
+    "수영구 청년포털 홈페이지 접속",
+    "청년참여 마일리지제도 메뉴를 통해 온라인 신청"
   ],
   "id": "gov24-338000000417",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -52,9 +56,9 @@
   "sourceId": "338000000417",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시 수영구에서 안내하는 지원사업입니다.",
-    "지원 내용: ❍ 사업기간 : 2026. 1. ~ 12.",
-    "신청 기간: 2026.01.01~2026.12.18"
+    "부산광역시 수영구에서 청년 구정참여 마일리지 및 인센티브 제공 사업을 진행합니다.",
+    "수영구정에 참여하는 18세부터 39세까지의 전국 청년 누구나 신청할 수 있습니다.",
+    "활동에 따라 적립된 마일리지는 1인 연 최대 10만 포인트까지 동백전 포인트로 전환 지급됩니다."
   ],
   "title": "청년 구정참여 마일리지 및 인센티브 제공",
   "verifiedAt": "2026-11-29"

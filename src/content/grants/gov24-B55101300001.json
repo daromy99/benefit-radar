@@ -1,10 +1,10 @@
 {
   "agency": "대한체육회",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,24 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "국가대표선수촌 견학 온라인 접수를 위한 개인정보(성명, 전화번호 등)"
+  ],
   "eligibility": [
     "전국민"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "450629cb22ac087c",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국가대표선수촌개방프로그램견학제공",
   "howToApply": [
-    "기타 온라인신청||직접입력"
+    "대한체육회 공식 홈페이지(www.sports.or.kr) 접속",
+    "[대한체육회] → [국가대표선수촌] → [진천국가대표선수촌] → [선수촌 견학신청] 메뉴 이용",
+    "온라인 신청 링크(https://www.sports.or.kr/sports/main/contents.do?menuNo=200148)를 통한 접수"
   ],
   "id": "gov24-B55101300001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -50,9 +54,9 @@
   "sourceId": "B55101300001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대한체육회에서 안내하는 지원사업입니다.",
-    "지원 내용: 전국민에게 국가대표 훈련 시설 견학 및 훈련 참관 기회 제공",
-    "신청 기간: 2026.01.01~2026.12.31"
+    "대한체육회에서 전국민을 대상으로 국가대표선수촌 개방 프로그램(견학)을 제공합니다.",
+    "신청 기간은 2026.01.01부터 2026.12.31까지입니다.",
+    "국가대표 훈련 시설 견학 및 훈련 참관 기회를 제공합니다."
   ],
   "title": "국가대표선수촌 개방 프로그램(견학) 제공",
   "verifiedAt": "2026-11-29"

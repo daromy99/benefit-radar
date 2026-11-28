@@ -1,10 +1,10 @@
 {
   "agency": "경상남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128060",
   "audiences": [
@@ -20,19 +20,21 @@
   ],
   "documents": [],
   "eligibility": [
-    "창업벤처"
+    "만 18세 이상 ~ 만 40세 미만 청년어업인 (예정자 포함, 1987. 1. 1. ~ 2009. 12. 31. 출생자)",
+    "남해군에 수산업 경영기반 및 실제 거주 (주민등록 포함)",
+    "어업경영 및 양식업, 수산물 가공·유통업, 해양레저관광업 등"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "caecb97ef45d9f2e",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "남해군청년어촌정착지원사업신청공고",
   "howToApply": [
     "방문 접수",
-    "접수처 : 남해군청 수산자원과"
+    "접수처: 남해군청 수산자원과"
   ],
   "id": "bizinfo-PBLN_000000000128060",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -53,9 +55,9 @@
   "sourceId": "PBLN_000000000128060",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128060",
   "summary3": [
-    "경상남도에서 안내하는 지원사업입니다.",
-    "지원 내용: 창업 초기 청년 수산업 경영인의 안정적인 어촌 정착을 지원하여 어촌 이탈을 방지하고 우수한 청년인력의 어촌 유치로 어촌 활성화 도모하기 위한 2027년 청년 어촌정착 지원사업 신청자 모집을 아래와 같이 공고합니다.",
-    "신청 기간: 2026-11-19 ~ 2026-12-10"
+    "남해군이 2027년 청년 어촌정착 지원사업 신청자를 모집합니다.",
+    "창업 초기 청년 수산업 경영인의 안정적인 어촌 정착과 활성화를 도모합니다.",
+    "방문 접수를 통해 신청할 수 있습니다."
   ],
   "title": "[경남] 남해군 2027년 청년 어촌정착 지원사업 신청 공고",
   "verifiedAt": "2026-11-29"

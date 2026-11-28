@@ -1,10 +1,10 @@
 {
   "agency": "경상남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127954",
   "audiences": [
@@ -20,19 +20,29 @@
   ],
   "documents": [],
   "eligibility": [
-    "창업벤처"
+    "사업 시행연도 기준 18세 이상 ~ 40세 미만",
+    "어업경영 3년 이하",
+    "사천시 어업경영기반 및 실제 거주자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "02c003ba8d44f70c",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "수산업 경영 1년차(예정자 포함)는 월 110만원, 2년차는 월 100만원, 3년차는 월 90만원이 지원됩니다.",
+      "q": "지원금은 얼마인가요?"
+    },
+    {
+      "a": "2026-11-16 ~ 2026-12-04 입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "사천시청년어촌정착지원사업신청공고",
   "howToApply": [
-    "방문 접수",
-    "접수처 : 사천시청 해양수산과"
+    "방문 접수 (접수처: 사천시청 해양수산과)"
   ],
   "id": "bizinfo-PBLN_000000000127954",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -53,9 +63,9 @@
   "sourceId": "PBLN_000000000127954",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127954",
   "summary3": [
-    "경상남도에서 안내하는 지원사업입니다.",
-    "지원 내용: 창업 초기 청년어업인의 안정적인 어촌 정착을 지원하여 어촌 이탈을 방지하고 우수한 청년인력의 어촌 유치로 어촌활성화를 도모코자 추진하는「2027년도 청년어촌정착 지원 사업」을 다음과 같이 신청 공고합니다. ",
-    "신청 기간: 2026-11-16 ~ 2026-12-04"
+    "창업 초기 청년어업인의 안정적인 어촌 정착을 돕는 사업입니다.",
+    "수산업 경영 연차에 따라 1인당 월 90만원에서 110만원의 정착지원금이 지원됩니다.",
+    "사천시청 해양수산과를 방문하여 신청할 수 있습니다."
   ],
   "title": "[경남] 사천시 2027년 청년 어촌정착지원사업 신청 공고",
   "verifiedAt": "2026-11-29"

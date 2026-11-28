@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128004",
   "audiences": [
@@ -18,9 +18,11 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "춘천시 소재지에 사업자 등록한 외식업소",
+    "식품위생법 시행령 제21조의 제8호의 가목(휴게음식점영업), 나목(일반음식점영업)에 해당하는 업소",
+    "주재료 및 부재료의 로컬푸드 사용량이 50% 이상인 외식업소"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b040ba8e328035aa",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
@@ -30,7 +32,7 @@
     "접수처 : 춘천시농업기술센터 푸드테크산업과 농식품산업팀(춘천시 신북읍 신북로 270, 상생교육관)"
   ],
   "id": "bizinfo-PBLN_000000000128004",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -51,9 +53,9 @@
   "sourceId": "PBLN_000000000128004",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128004",
   "summary3": [
-    "강원특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: 외식업 로컬푸드 사용 확산 유도 및 지역농산물 소비시장 확대를 위하여, 로컬푸드를 사용하고 있는 춘천시 외식업소를「봄愛취愛(봄애취애, 춘천시 외식업 로컬푸드 사용 인증)」업소로 신규 지정하고자 다음과 같이 공고합니다.",
-    "신청 기간: 2026-11-17 ~ 2026-11-30"
+    "춘천시 소재지에 사업자 등록을 한 외식업소를 대상으로 로컬푸드 사용 인증업소를 신규 지정합니다.",
+    "신청 기간은 2026-11-17부터 2026-11-30까지입니다.",
+    "선정된 업소에는 봄愛취愛 지정 현판 제공 등을 지원합니다."
   ],
   "title": "[강원] 춘천시 2026년 외식업 로컬푸드 사용 인증(봄애취애(봄愛취愛)) 신청 공고",
   "verifiedAt": "2026-11-29"

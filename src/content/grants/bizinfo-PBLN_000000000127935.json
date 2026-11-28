@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127935",
   "audiences": [
@@ -20,11 +20,24 @@
   ],
   "documents": [],
   "eligibility": [
-    "창업벤처"
+    "사업 시행연도 기준 만 18세 이상 ~ 만 40세 미만('27년 사업 신청 가능 연령 : 1987. 1. 1. ～ 2009. 12. 31. 출생자)",
+    "수산업 경영기반 해당 시ㆍ군ㆍ구에 실제 거주(주민등록 포함)",
+    "어업 및 양식업 경력 3년 이하 독립경영(독립경영 예정자 포함)",
+    "수산물 가공·유통업 경력 3년 이하 독립경영(예정자 포함)",
+    "해양레저관광업 경력 3년 이하 독립경영"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4c534ec0548fb074",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "2026-11-13 ~ 2026-12-02입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "수산업 경영비 및 어가 가계자금을 어업경력에 따라 월 110만원 ~ 90만원 지원합니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전남광주영광군청년어촌정착지원사업신청자모집공고",
   "howToApply": [
@@ -32,7 +45,7 @@
     "접수처 : 영광군청 굴비해양수산과"
   ],
   "id": "bizinfo-PBLN_000000000127935",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -53,9 +66,9 @@
   "sourceId": "PBLN_000000000127935",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127935",
   "summary3": [
-    "전남광주통합특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: 창업 초기 청년어업인의 안정적인 어촌정착을 지원하여 어촌 이탈을 방지하고 우수한 청년인력의 어촌 유치로 어촌활성화에 기여하기 위한 ‘2027년 청년 어촌 정착지원 사업’에 대하여 사업시행지침 등 관련 규정에 의거 아래와 같이 사업신청자를 추가 모집 …",
-    "신청 기간: 2026-11-13 ~ 2026-12-02"
+    "영광군에서 2027년 청년 어촌정착 지원사업 신청자를 추가 모집합니다.",
+    "창업 초기 청년어업인의 안정적인 어촌정착과 어촌활성화를 지원합니다.",
+    "어업경력에 따라 월 110만원에서 90만원의 수산업 경영비 및 어가 가계자금을 지원합니다."
   ],
   "title": "[전남광주] 영광군 2027년 청년 어촌정착 지원사업 신청자 모집 공고",
   "verifiedAt": "2026-11-29"

@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 마포구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,20 +16,25 @@
     "headline": "면접정장 무상 대여(2박3일)"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신청서",
+    "행정정보공동이용사전동의서",
+    "관내 고등학교/대학교 재학증명서 또는 휴학증명서",
+    "면접 증빙 자료(면접통지서, 문자, 이메일 등)"
+  ],
   "eligibility": [
     "마포구 구직청년"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "676df99ad4fcbbd0",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청년면접정장대여사업",
   "howToApply": [
-    "정부24온라인신청"
+    "정부24 홈페이지에 신청서 및 증빙서류 업로드"
   ],
   "id": "gov24-313000000155",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -50,9 +55,9 @@
   "sourceId": "313000000155",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 마포구에서 안내하는 지원사업입니다.",
-    "지원 내용: 면접정장 무상 대여(2박3일)",
-    "신청 기간: 2026.01.26~2026.12.18"
+    "마포구 구직청년을 대상으로 면접정장을 무상으로 대여해 주는 사업입니다.",
+    "대여 기간은 2박 3일입니다.",
+    "신청은 정부24 홈페이지를 통해 가능합니다."
   ],
   "title": "(마포구)청년 면접정장 대여사업",
   "verifiedAt": "2026-11-29"

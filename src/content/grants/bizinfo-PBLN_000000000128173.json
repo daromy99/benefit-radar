@@ -1,10 +1,10 @@
 {
   "agency": "경상남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128173",
   "audiences": [
@@ -20,19 +20,28 @@
   ],
   "documents": [],
   "eligibility": [
-    "창업벤처"
+    "사업 시행연도 기준 만 18세 이상 ~ 만 40세 미만 (1987. 1. 1. ~ 2009. 12. 31. 출생자)",
+    "거제시에 수산업 경영기반이 있고 실거주(주민등록 포함)",
+    "수산물 가공ㆍ유통업 경력 3년 이하 독립경영(예정자 포함)",
+    "해양레저관광업 경력 3년 이하 독립경영",
+    "병역필 또는 병역면제자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "49d8377106422a63",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "수산업 경영비 및 어가 가계자금으로 사업지침에 정한 업종 내에서 사용할 수 있습니다.",
+      "q": "지원금은 어디에 사용할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "거제시청년어촌정착지원사업신청공고",
   "howToApply": [
     "방문 접수",
-    "접수처 : 거제시청 어촌발전과 어촌활력팀"
+    "접수처: 거제시청 어촌발전과 어촌활력팀"
   ],
   "id": "bizinfo-PBLN_000000000128173",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -53,9 +62,9 @@
   "sourceId": "PBLN_000000000128173",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128173",
   "summary3": [
-    "경상남도에서 안내하는 지원사업입니다.",
-    "지원 내용: 창업 초기 청년 수산업 경영인의 안정적인 어촌정착을 지원하여 어촌 이탈을 방지하고 우수한 청년인력의 어촌 유치를 위한 2027년 청년어촌정착 지원사업 신청을 붙임과 같이 공고합니다.",
-    "신청 기간: 2026-11-27 ~ 2026-12-10"
+    "창업 초기 청년 수산업 경영인의 안정적인 어촌 정착을 지원합니다.",
+    "만 18세 이상 만 40세 미만의 청년어업인을 대상으로 합니다.",
+    "거제시청 어촌발전과 어촌활력팀에 방문하여 신청할 수 있습니다."
   ],
   "title": "[경남] 거제시 2027년 청년어촌 정착지원사업 신청 공고",
   "verifiedAt": "2026-11-29"

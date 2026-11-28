@@ -1,10 +1,10 @@
 {
   "agency": "해양수산부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127141",
   "audiences": [
@@ -18,19 +18,29 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
+    "국가인증기관(KOMSA)의 친환경 인증등급 및 선박검사 대행기관(KR)의 내빙등급을 부여받은 친환경 쇄빙ㆍ내빙선을 당해연도 신조하는 「해운법」상 외항화물운송사업자",
     "중소기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c5725206b36a441c",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "2026-10-12 ~ 2026-12-09입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "26년 예산 110억 원의 범위 내에서 1척 이상을 지원합니다.",
+      "q": "지원 규모는 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "친환경쇄빙내빙선신조지원사업시행변경공고",
   "howToApply": [
     "방문 또는 우편 접수",
-    "접수처 : (48120) 부산광역시 해운대구 마린시티2로 38, C1동 7층(우동, 해운대아이파크) 한국해양진흥공사 북극항로팀"
+    "접수처: (48120) 부산광역시 해운대구 마린시티2로 38, C1동 7층(우동, 해운대아이파크) 한국해양진흥공사 북극항로팀"
   ],
   "id": "bizinfo-PBLN_000000000127141",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -51,9 +61,9 @@
   "sourceId": "PBLN_000000000127141",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127141",
   "summary3": [
-    "해양수산부에서 안내하는 지원사업입니다.",
-    "지원 내용: 2026년 친환경 쇄빙ㆍ내빙선 신조 지원사업의 의무사항, 보조율 상한 등을 변경하여 다음과 같이 공고합니다.",
-    "신청 기간: 2026-10-12 ~ 2026-12-09"
+    "해양수산부는 2026년 친환경 쇄빙ㆍ내빙선 신조 지원사업 시행 변경 공고를 발표했습니다.",
+    "국가인증기관의 친환경 인증등급 및 선박검사 대행기관의 내빙등급을 부여받은 친환경 쇄빙ㆍ내빙선을 당해연도 신조하는 해운법상 외항화물운송사업자를 대상으로 합니다.",
+    "북극항로 개척 및 활성화 효과 등 실수요를 고려하여 26년 예산 110억 원 범위 내에서 1척 이상을 지원합니다."
   ],
   "title": "2026년 친환경 쇄빙ㆍ내빙선 신조 지원사업 시행 변경 공고",
   "verifiedAt": "2026-11-29"

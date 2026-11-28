@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128133",
   "audiences": [
@@ -20,19 +20,21 @@
   ],
   "documents": [],
   "eligibility": [
-    "창업벤처"
+    "연령: 만 18세 이상 ~ 만 40세 미만 (1987.1.1. ~ 2009.12.31. 출생자)",
+    "거주지: 수산업 경영기반 해당 구에 실제 거주 (주민등록 포함)",
+    "수산업경력: 어업(양식업) 또는 수산물 가공·유통업 또는 해양레저관광업 등 수산업경영 3년 이하(예정자 포함)의 독립경영인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "8dd59707494d7168",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "남구청년어촌정착지원신청수정공고",
   "howToApply": [
     "방문 접수",
-    "접수처 : 부산 남구청 일자리경제과(5층)"
+    "접수처: 부산 남구청 일자리경제과(5층)"
   ],
   "id": "bizinfo-PBLN_000000000128133",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -53,9 +55,9 @@
   "sourceId": "PBLN_000000000128133",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128133",
   "summary3": [
-    "부산광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: 「해양수산부 국고보조금 관리에 관한 규정」 (해양수산부 훈령 제805호, 2025. 9. 18.) 제14조 및 [2027년도 청년어촌정착지원사업 시행지침]에 따라 아래와 같이 공고합니다.",
-    "신청 기간: 2026-11-19 ~ 2026-12-08"
+    "부산 남구에서 창업 초기 청년어업인을 대상으로 2027년 청년어촌정착지원 신청을 받습니다.",
+    "지원대상은 만 18세 이상 만 40세 미만이며, 수산업경영 3년 이하의 독립경영인입니다.",
+    "신청기간은 2026-11-19부터 2026-12-08까지이며 방문 접수하면 됩니다."
   ],
   "title": "[부산] 남구 2027년 청년어촌정착지원 신청 수정 공고",
   "verifiedAt": "2026-11-29"

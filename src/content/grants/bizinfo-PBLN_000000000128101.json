@@ -1,10 +1,10 @@
 {
   "agency": "경상북도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128101",
   "audiences": [
@@ -18,9 +18,11 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "검진을 신청한 시군구에 거주하고 검진을 신청한 51세 이상 (1975년 12월 31일 이전 출생) 여성어업인",
+    "어업경영체에 등록된 여성어업인, 어업인 확인서 발급규정에 따른 어업인 확인서를 발급받은 자",
+    "신고어업인 맨손ㆍ나잠어업에 종사하는 자로서 해당 시ㆍ군ㆍ구에서 어업활동을 확인받은 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "951b3d61619b1092",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
@@ -30,7 +32,7 @@
     "접수처 : 울진군청 해양수산과(수산정책팀), 남울진민원센터"
   ],
   "id": "bizinfo-PBLN_000000000128101",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -51,9 +53,9 @@
   "sourceId": "PBLN_000000000128101",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128101",
   "summary3": [
-    "경상북도에서 안내하는 지원사업입니다.",
-    "지원 내용: 2026년 여성어업인 특화건강검진 신청에 대하여 다음과 같이 공고하오니 사업 희망자께서는 아래 공고 내용을 신중히 검토하시어 사업을 신청하여 주시기 바랍니다.",
-    "신청 기간: 2026-11-20 ~ 2026-12-04"
+    "경상북도 울진군에서 2026년 여성어업인 특화건강검진 신청을 공고합니다.",
+    "신청기간은 2026-11-20부터 2026-12-04까지입니다.",
+    "방문 접수를 통해 신청할 수 있습니다."
   ],
   "title": "[경북] 울진군 2026년 6차 여성어업인 특화건강검진 신청 공고",
   "verifiedAt": "2026-11-29"

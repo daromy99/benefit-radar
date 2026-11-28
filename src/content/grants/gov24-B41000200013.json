@@ -1,10 +1,10 @@
 {
   "agency": "한국전력공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -21,18 +21,20 @@
   "documents": [],
   "eligibility": [
     "부하기기(팬, 펌프, 콤프레샤, 유압식 사출기)에 제어판넬, 리액터, 노이즈필터가 포함된 고효율 인버터(용량 3.7~220kW)를 신설하는 한국전력공사(한전) 고객",
-    "지원기기 : 한국에너지공단의 등록된 고효율 인버터(용량 3.7~220kW)"
+    "한국에너지공단의 등록된 고효율 인버터(용량 3.7~220kW)를 지원기기로 함"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d6b87f327fb35301",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "고효율인버터지원",
   "howToApply": [
-    "기타 온라인신청||방문신청||직접입력"
+    "온라인 신청: 한전 사이버지점(https://online.kepco.co.kr/) 이용",
+    "방문 신청: 지역별 관할지사 방문 서류제출",
+    "기타: 팩스, 우편 서류제출"
   ],
   "id": "gov24-B41000200013",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -53,9 +55,9 @@
   "sourceId": "B41000200013",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국전력공사에서 안내하는 지원사업입니다.",
-    "지원 내용: 에너지 효율향상 및 온실가스 감축을 위해 고객이 고효율 기기 교체 시 지원금 지급",
-    "신청 기간: 2026.01.19~2026.12.18"
+    "한국전력공사는 고효율 기기 교체 시 지원금을 지급하는 고효율 인버터 지원 사업을 진행합니다.",
+    "신청 기간은 2026.01.19부터 2026.12.18까지입니다.",
+    "온라인, 방문, 팩스, 우편을 통해 신청할 수 있습니다."
   ],
   "title": "고효율 인버터 지원",
   "verifiedAt": "2026-11-29"

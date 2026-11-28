@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127715",
   "audiences": [
@@ -18,22 +18,30 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "수출용 농수산 수출 특화품목 생산자(생산자단체) 및 수출업체"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "29d20627d2109328",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "수출물량(수출신고필증상의 순중량) ㎏당 190원~ 2,100원 생산자, 수출업체 각각 정액 지원합니다.",
+      "q": "지원 금액은 어떻게 되나요?"
+    },
+    {
+      "a": "구례군 수출 특화품목으로 선정한 농수산식품입니다.",
+      "q": "지원 품목은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전남광주구례군농수산수출특화품목직불금지원사업공고",
   "howToApply": [
-    "방문, 우편, 이메일 접수",
-    "접수처",
-    "① 수출업체 : 구례군청 경제활력과",
-    "② 생산농가 : 구례군청 농정과",
-    "이메일 : zhaoxi@korea.kr"
+    "방문, 우편, 이메일 중 선택하여 접수",
+    "접수처 - 수출업체: 구례군청 경제활력과",
+    "접수처 - 생산농가: 구례군청 농정과",
+    "이메일 접수처: zhaoxi@korea.kr"
   ],
   "id": "bizinfo-PBLN_000000000127715",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -54,9 +62,9 @@
   "sourceId": "PBLN_000000000127715",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127715",
   "summary3": [
-    "전남광주통합특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: 지역 특성에 맞는 수출 유망품목 발굴 및 육성으로 안정적인 농수산식품의 수출기반을 구축하고 생산자와 수출업체간 동반성장 유도 및 군민 소득증대에 기여하고자 추진하는 2026년 농수산 수출 특화품목 직불금 지원사업을 다음과 같이 공고합니다.",
-    "신청 기간: 2026-11-02 ~ 2026-12-04"
+    "구례군 농수산 수출 특화품목 직불금 지원사업은 지역의 안정적인 수출기반 구축과 소득증대를 목적으로 합니다.",
+    "수출용 농수산 수출 특화품목 생산자(생산자단체) 및 수출업체를 대상으로 합니다.",
+    "신청 기간은 2026-11-02부터 2026-12-04까지이며, 방문, 우편, 이메일로 접수할 수 있습니다."
   ],
   "title": "[전남광주] 구례군 2026년 농수산 수출 특화품목 직불금 지원사업 공고",
   "verifiedAt": "2026-11-29"

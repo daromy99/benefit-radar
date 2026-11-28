@@ -1,10 +1,10 @@
 {
   "agency": "경기도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127972",
   "audiences": [
@@ -18,9 +18,12 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
+    "공고일 기준 경기도에 본사(또는 공장)가 소재한 물기업",
+    "물산업 관련 제품, 기술 홍보를 위해 26년 물관련 전시회/박람회에 참여한 기업",
+    "「물관리기술 발전 및 물산업 진흥에 관한 법률」 제2조 제2호 및 「경기도 물관리기술 발전 및 물산업 진흥에 관한 조례」 제2조 제2호에 따른 물산업을 영위하는 기업",
     "중소기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "bccc554755f71fdc",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
@@ -29,7 +32,7 @@
     "온라인 접수 (경기도 물산업지원센터 누리집)"
   ],
   "id": "bizinfo-PBLN_000000000127972",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -50,9 +53,9 @@
   "sourceId": "PBLN_000000000127972",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127972",
   "summary3": [
-    "경기도에서 안내하는 지원사업입니다.",
-    "지원 내용: 경기환경에너지진흥원에서는 경기도 물산업 활성화 및 육성을 위해 국내ㆍ외 물산업 박람회 전시지원 참여기업을 다음과 같이 모집합니다.",
-    "신청 기간: 2026-11-16 ~ 2026-11-30"
+    "경기도와 경기환경에너지진흥원이 국내·외 물산업 박람회 전시지원 참여기업을 추가 모집합니다.",
+    "공고일 기준 경기도 내에 본사나 공장이 있는 물산업 영위 중소기업이 지원할 수 있습니다.",
+    "신청 기간은 2026-11-16부터 2026-11-30까지이며 온라인으로 접수합니다."
   ],
   "title": "[경기] 2026년 국내ㆍ외 물산업 박람회 전시지원 참여기업 추가모집 공고",
   "verifiedAt": "2026-11-29"

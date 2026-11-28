@@ -1,10 +1,10 @@
 {
   "agency": "경기도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127899",
   "audiences": [
@@ -18,19 +18,21 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "「농업경영체 육성 및 지원에 관한 법률」제4조제1항제1호에 따라 농업경영정보를 등록한 농업경영체로서 본인의 농업경영체에 정보에 등록된 농지 대상",
+    "농업경영정보를 등록한 농업경영체로서 녹비작물 종자를 재배하려는 농지",
+    "유기ㆍ무농약인증 및 일반 농산물을 재배하는 농지"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "046a3a7abef9e34e",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "양주시유기농업자재지원사업신청공고",
   "howToApply": [
     "방문 접수",
-    "접수처 : 농업기술센터 농업정책과 친환경농업팀"
+    "접수처: 농업기술센터 농업정책과 친환경농업팀"
   ],
   "id": "bizinfo-PBLN_000000000127899",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -51,9 +53,9 @@
   "sourceId": "PBLN_000000000127899",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127899",
   "summary3": [
-    "경기도에서 안내하는 지원사업입니다.",
-    "지원 내용: 유기농업자재, 녹비작물 종자 등 구입비와 토양검정컨설팅 비용을 친환경농업인 등에게 지원하여 경영비 부담을 줄이고, 지력증진, 농약ㆍ화학비료 사용감소를 유도함으로써 지속가능한 농업 구현을 위해 실시하는 「2027년 유기농업자재 지원사업」 신청을 다음과…",
-    "신청 기간: 2026-11-09 ~ 2026-12-31"
+    "양주시에서 지속가능한 농업 구현을 위해 '2027년 유기농업자재 지원사업' 신청을 받습니다.",
+    "유기농업자재와 녹비작물 종자 등의 구입비 및 토양검정컨설팅 비용을 지원합니다.",
+    "신청 기간은 2026년 11월 9일부터 2026년 12월 31일까지입니다."
   ],
   "title": "[경기] 양주시 2027년 유기농업자재 지원사업 신청 공고",
   "verifiedAt": "2026-11-29"

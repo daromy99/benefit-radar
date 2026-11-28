@@ -1,10 +1,10 @@
 {
   "agency": "경상남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128056",
   "audiences": [
@@ -20,11 +20,22 @@
   ],
   "documents": [],
   "eligibility": [
-    "창업벤처"
+    "26년도 1~2년차 사업대상 선정자(선정 제외대상 및 사업취소 대상자 제외)",
+    "귀어인",
+    "후계어업경영인",
+    "현지거주 어업인",
+    "어업ㆍ양식업ㆍ수산물 유통ㆍ가공업사업자 및 해양레저관광업자",
+    "연령 : 만 18세 이상 ~ 만 40세 미만 (1987. 1. 1. ~ 2009. 12. 31. 출생자)",
+    "거주지 : 통영시에 수산업 경영기반 및 실제 거주(주민등록 포함)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "79791e6f03ff244a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "수산업 경영비 및 어가 가계자금으로 사용 가능합니다.",
+      "q": "지원금은 어디에 사용할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "통영시청년어촌정착지원사업신청공고",
   "howToApply": [
@@ -32,7 +43,7 @@
     "접수처 : 통영시청 수산과(1청사 4층)"
   ],
   "id": "bizinfo-PBLN_000000000128056",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -53,9 +64,9 @@
   "sourceId": "PBLN_000000000128056",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128056",
   "summary3": [
-    "경상남도에서 안내하는 지원사업입니다.",
-    "지원 내용: 창업 초기 청년 수산업 경영인의 안정적인 어촌 정착을 지원하여 어촌 이탈을 방지하고 우수한 청년인력의 어촌 유치로 어촌 활성화 도모해드리는 사업입니다.",
-    "신청 기간: 2026-11-17 ~ 2026-12-07"
+    "통영시는 창업 초기 청년 수산업 경영인의 안정적인 어촌 정착을 지원합니다.",
+    "신청 기간은 2026-11-17부터 2026-12-07까지입니다.",
+    "통영시청 수산과(1청사 4층)로 방문 접수하면 됩니다."
   ],
   "title": "[경남] 통영시 2027년 청년어촌정착지원사업 신청 공고",
   "verifiedAt": "2026-11-29"

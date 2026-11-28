@@ -1,10 +1,10 @@
 {
   "agency": "충청북도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126978",
   "audiences": [
@@ -21,23 +21,30 @@
   ],
   "documents": [],
   "eligibility": [
-    "소상공인"
+    "주민등록증 거주지가 충북도민인 청년(19~39세) 소상공인 중 7년 이내 창업한 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "155f75ceb85fd84d",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "도내 사업장 운영 중인 청년 소상공인에게 30만원을 선착순 지급하며 생애 1회 지원됩니다.",
+      "q": "응원금은 얼마를 지원받을 수 있나요?"
+    },
+    {
+      "a": "2026-10-01 ~ 2026-12-18까지입니다.",
+      "q": "신청 기간은 언제부터 언제까지인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "4분기청년소상공인창업응원금지원참여자모집공고",
   "howToApply": [
-    "이메일 및 방문 접수",
-    "접수처 : 충북 청주시 흥덕구 풍산로 50, 2층 충북소상공인지원센터",
-    "이메일 : cbsb976@naver.com",
-    "※ 이메일 원칙, 방문 접수 가능",
-    "※ 선착순 마감은 접수 도달 일시를 기준으로 하며, 우편접수는 접수불가함",
-    "※ 자세한 신청방법 공고문 참조"
+    "이메일 원칙 또는 방문 접수 가능",
+    "접수처: 충북 청주시 흥덕구 풍산로 50, 2층 충북소상공인지원센터",
+    "이메일: cbsb976@naver.com",
+    "선착순 마감은 접수 도달 일시를 기준으로 하며, 우편접수는 접수 불가"
   ],
   "id": "bizinfo-PBLN_000000000126978",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -58,9 +65,9 @@
   "sourceId": "PBLN_000000000126978",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126978",
   "summary3": [
-    "충청북도에서 안내하는 지원사업입니다.",
-    "지원 내용: 충북도내 청년 창업자의 경영의욕을 고취시키고 청년 일자리 창출 및 청년의 지역정착을 유도하고자 「청년 소상공인 창업응원금 지원」사업의 참여자를 모집하오니 도내 청년 소상공인의 많은 참여 바랍니다.",
-    "신청 기간: 2026-10-01 ~ 2026-12-18"
+    "충북도내 7년 이내 창업한 청년 소상공인을 대상으로 창업응원금과 교육을 지원합니다.",
+    "응원금은 도내 사업장을 운영 중인 청년 소상공인에게 30만원을 선착순으로 지급합니다.",
+    "신청 기간은 2026-10-01부터 2026-12-18까지이며, 이메일 또는 방문 접수가 가능합니다."
   ],
   "title": "[충북] 2026년 4분기 청년 소상공인 창업응원금 지원 참여자 모집 공고",
   "verifiedAt": "2026-11-29"

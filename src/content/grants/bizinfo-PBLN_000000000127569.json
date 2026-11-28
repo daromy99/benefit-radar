@@ -1,10 +1,10 @@
 {
   "agency": "경기도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127569",
   "audiences": [
@@ -18,18 +18,20 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "경기경제자유구역 내 중소·중견 입주기업 및 입주예정자",
+    "구역범위: 평택 포승/현덕지구, 시흥 배곧지구, 안산 사이언스밸리",
+    "경제구역 내 본사, 공장, 부설연구소, 지사 중 하나가 소재하며 경제구역 내 사업자등록증을 보유한 중소기업기본법 제2조에 따른 중소기업 및 중견기업 성장촉진 및 경쟁력 강화에 관한 특별법 제2조에 따른 중견기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "560f09671a9823e7",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "경기경제자유구역혁신생태계조성사업인력채용홍보지원사업모집공고",
   "howToApply": [
-    "이메일 접수(kkchoi@gtp.or.kr)"
+    "이메일 접수 (kkchoi@gtp.or.kr)"
   ],
   "id": "bizinfo-PBLN_000000000127569",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -50,9 +52,9 @@
   "sourceId": "PBLN_000000000127569",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127569",
   "summary3": [
-    "경기도에서 안내하는 지원사업입니다.",
-    "지원 내용: 경기도(경기경제자유구역청)와 (재)경기테크노파크에서는 경기경제자유구역 혁신생태계 조성을 위해 경제구역 입주기업의 구인 홍보 및 우수 인재 유치를 지원하고자 「인력채용 홍보 지원사업」 참여기업 모집을 아래와 같이 공고하오니, 많은 참여와 신청 바랍니다.",
-    "신청 기간: 2026-10-29 ~ 2026-11-30"
+    "경기도와 경기테크노파크가 경기경제자유구역 혁신생태계를 조성하기 위해 인력채용 홍보 지원사업 참여기업을 모집합니다.",
+    "경기경제자유구역 내에 소재한 중소·중견 입주기업 및 입주예정자가 신청할 수 있습니다.",
+    "일자리박람회 부스 설치비용을 제외한 부대시설 임차료 및 온오프라인 홍보물 제작 등을 지원합니다."
   ],
   "title": "[경기] 2026년 경기경제자유구역 혁신생태계 조성사업 인력채용 홍보 지원사업 모집 공고",
   "verifiedAt": "2026-11-29"

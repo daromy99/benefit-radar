@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126273",
   "audiences": [
@@ -20,19 +20,28 @@
   ],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "참가신청일 현재 관내 소재 중소기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b6c8a060dabd7d23",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "참가신청일 현재 관내 소재 중소기업입니다.",
+      "q": "지원 대상은 어떻게 되나요?"
+    },
+    {
+      "a": "2026-09-04 ~ 2026-12-31입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전남광주곡성군4차신중년희망일자리장려금지원사업참여기업모집공고",
   "howToApply": [
     "방문 또는 우편접수",
-    "접수처 : (57536) 전남 곡성군 곡성읍 군청로 50(곡성군청 인구정책과 일자리정책팀)"
+    "접수처: (57536) 전남 곡성군 곡성읍 군청로 50(곡성군청 인구정책과 일자리정책팀)"
   ],
   "id": "bizinfo-PBLN_000000000126273",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -53,9 +62,9 @@
   "sourceId": "PBLN_000000000126273",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126273",
   "summary3": [
-    "전남광주통합특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: 곡성군 중소기업 인력난 해소와 중장년의 취업을 장려하기 위한 2026년「신중년 희망일자리 장려금 지원」사업 참여기업을 다음과 같이 모집 공고합니다.",
-    "신청 기간: 2026-09-04 ~ 2026-12-31"
+    "곡성군은 중소기업 인력난 해소와 중장년 취업을 위해 2026년 4차 신중년 희망일자리 장려금 지원사업 참여기업을 모집합니다.",
+    "참가신청일 현재 곡성군 관내에 소재한 중소기업이 지원 대상입니다.",
+    "신청기간은 2026-09-04부터 2026-12-31까지입니다."
   ],
   "title": "[전남광주] 곡성군 2026년 4차 신중년 희망일자리 장려금 지원사업 참여기업 모집 공고",
   "verifiedAt": "2026-11-29"

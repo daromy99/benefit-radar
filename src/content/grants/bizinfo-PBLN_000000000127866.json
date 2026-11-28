@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127866",
   "audiences": [
@@ -21,20 +21,23 @@
   ],
   "documents": [],
   "eligibility": [
-    "창업벤처"
+    "공고일 기준 삼척시에 주민등록이 되어있는 자",
+    "신청일 기준 만 18세 이상 49세 이하 (예비)창업자",
+    "(일반형) 예비창업자 : 공고일 기준 신청자 명의의 사업자등록이 없는 자",
+    "(일반형) 기존창업자 : 공고일 기준 창업 1년 미만 (2025. 11. 11. 이후 창업)",
+    "(청년몰전형) 위의 자격기준 하나에 해당하면서, 2026. 8. 31. 공고된 삼척중앙시장 청년몰 청년상인 수시모집을 통해 신규 입점자로 선정된 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b2064ac71f8a0248",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "삼척시삼척형청년스타트업창업지원사업참여자모집공고",
   "howToApply": [
-    "이메일 또는 방문, 우편 접수",
-    "이메일 : kos1874@korea.kr",
+    "이메일 (kos1874@korea.kr) 또는 방문, 우편 접수",
     "접수처 : 강원 삼척시 중앙로 296, 삼척시청 경제과(본관 3층)"
   ],
   "id": "bizinfo-PBLN_000000000127866",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -55,9 +58,9 @@
   "sourceId": "PBLN_000000000127866",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127866",
   "summary3": [
-    "강원특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: 혁신적인 창업 아이디어를 보유한 우리 시 청년창업가의 창업 도전을 지원하기 위한 「2027년 삼척형 청년 스타트업 창업 지원사업」에 참여할 청년 (예비)창업자를 모집하오니 많은 관심과 신청 바랍니다.",
-    "신청 기간: 2026-11-16 ~ 2026-12-11"
+    "혁신적인 아이디어를 가진 청년 (예비)창업가를 위한 지원사업입니다.",
+    "선정 시 1인당 창업 간접비 1,000만원이 지원됩니다.",
+    "신청 기간은 2026-11-16부터 2026-12-11까지입니다."
   ],
   "title": "[강원] 삼척시 2027년 삼척형 청년 스타트업 창업 지원사업 참여자 모집 공고",
   "verifiedAt": "2026-11-29"

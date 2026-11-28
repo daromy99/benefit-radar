@@ -1,10 +1,10 @@
 {
   "agency": "제주특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128066",
   "audiences": [
@@ -18,9 +18,11 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "중소기업",
+    "국내 영화/드라마 제작업 등 신고를 한 제작사 대표 또는 프로듀서",
+    "2026.01.01 ~ 2026. 12. 2까지 도내에서 촬영한 영상물(예능, 장편극영화, 다큐멘터리 등) 중 물류비가 발생된 작품"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5ddcc6ef5b8b6406",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
@@ -29,7 +31,7 @@
     "이메일 접수 (chae2836@ofjeju.kr)"
   ],
   "id": "bizinfo-PBLN_000000000128066",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -50,9 +52,9 @@
   "sourceId": "PBLN_000000000128066",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128066",
   "summary3": [
-    "제주특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: 제주특별자치도와 (재)제주콘텐츠진흥원에서는「2026년 제주 물류비 지원사업」사업추진에 따른 영상물 제작비 지원 사업을 다음과 같이 추가 공고하오니 많은 참여 바랍니다.",
-    "신청 기간: 2026-11-20 ~ 2026-12-02"
+    "2026년 제주 콘텐츠 물류비 지원 사업의 추가 공고가 진행됩니다.",
+    "2026년 1월 1일부터 2026년 12월 2일까지 도내에서 촬영한 영상물 중 물류비가 발생한 작품을 대상으로 합니다.",
+    "신청 기간은 2026년 11월 20일부터 2026년 12월 2일까지이며 이메일로 접수합니다."
   ],
   "title": "2026년 제주 콘텐츠 물류비 지원 사업 모집 공고",
   "verifiedAt": "2026-11-29"

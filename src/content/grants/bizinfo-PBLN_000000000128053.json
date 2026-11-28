@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128053",
   "audiences": [
@@ -18,11 +18,20 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "중소기업",
+    "어업인",
+    "수산물가공업자",
+    "어업경영체",
+    "식품사업자 등"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "fec8f78a6698aacd",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "10평이하(9.9㎡~33㎡) 규모의 컨테이너ㆍ판넬식 저온저장시설을 지원하며 최대 15,000천원/개소입니다.",
+      "q": "지원되는 시설의 규모와 금액은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전남광주여수시수산물소형저온저장시설사업사업신청자모집공고",
   "howToApply": [
@@ -30,7 +39,7 @@
     "접수처 : 여수시 수산경영과 수산유통팀 또는 관할 읍ㆍ면ㆍ동 사무소"
   ],
   "id": "bizinfo-PBLN_000000000128053",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -51,9 +60,9 @@
   "sourceId": "PBLN_000000000128053",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128053",
   "summary3": [
-    "전남광주통합특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: 수산물 저온저장시설 확충으로 안정된 유통망 구축 및 가격안정성 확보를 위해 「2027년 수산물 소형저온저장시설사업」을 다음과 같이 사업신청자를 모집공고 합니다.",
-    "신청 기간: 2026-11-19 ~ 2026-12-07"
+    "전남광주통합특별시 여수시에서 2027년 수산물 소형저온저장시설사업 사업신청자를 모집합니다.",
+    "수산물 저온저장시설 확충을 통해 안정된 유통망 구축 및 가격안정성을 확보하기 위한 사업입니다.",
+    "신청기간은 2026-11-19부터 2026-12-07까지입니다."
   ],
   "title": "[전남광주] 여수시 2027년 수산물 소형저온저장시설사업 사업신청자 모집 공고",
   "verifiedAt": "2026-11-29"

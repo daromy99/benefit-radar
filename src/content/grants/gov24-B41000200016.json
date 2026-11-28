@@ -1,10 +1,10 @@
 {
   "agency": "한국전력공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,20 +20,22 @@
   ],
   "documents": [],
   "eligibility": [
-    "(설치지원금) 농사용전력을 사용하며 어류, 치패류 등을 양식하는 양식장 어가로서, 기존 전기난방기기(전기보일러 등)을 육상수조 EHP로 교체하는 고객 또는 사업자",
-    "(지원기기) 난방효율(COP)이 2.8이상인 육상수조 EHP",
-    "공인시험기관의 '수산분야 히트펌프 시험방법 및 성능기준' 인증 또는 농기계공업협동조합으로부터 품질보증을 받은 제품"
+    "농사용전력을 사용하며 어류, 치패류 등을 양식하는 양식장 어가",
+    "기존 전기난방기기를 육상수조 EHP로 교체하는 고객 또는 사업자",
+    "난방효율(COP)이 2.8이상인 육상수조 EHP를 설치하는 경우"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "dce49e0782c52da4",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "육상수조ehp지원",
   "howToApply": [
-    "기타 온라인신청||방문신청||직접입력"
+    "온라인 신청 (한전ON : https://online.kepco.co.kr/)",
+    "지역별 관할지사 방문 서류제출",
+    "팩스 또는 우편 서류제출"
   ],
   "id": "gov24-B41000200016",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -54,9 +56,9 @@
   "sourceId": "B41000200016",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국전력공사에서 안내하는 지원사업입니다.",
-    "지원 내용: 에너지 효율향상 및 온실가스 감축을 위해 고객이 고효율 기기 교체 시 지원금 지급",
-    "신청 기간: 2026.01.19~2026.12.18"
+    "한국전력공사에서 육상수조 EHP 지원 사업을 진행합니다.",
+    "신청 기간은 2026.01.19부터 2026.12.18까지입니다.",
+    "농사용전력을 사용하는 양식장 어가가 고효율 기기로 교체 시 지원금을 지급합니다."
   ],
   "title": "육상수조 EHP 지원",
   "verifiedAt": "2026-11-29"

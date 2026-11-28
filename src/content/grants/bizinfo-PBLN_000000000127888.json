@@ -1,10 +1,10 @@
 {
   "agency": "해양수산부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127888",
   "audiences": [
@@ -18,21 +18,20 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "중소기업기본법 제2조에서 정한 중소기업",
+    "접수마감일 기준 5년 이내 해양수산 연구개발사업(R&D) 완료기술을 사업화한 제품 보유기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "93a88c6dc4147413",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "4차해양수산부혁신제품지정시행공고",
   "howToApply": [
-    "온라인 접수(나라장터, 해양수산 R&D 바다봄 지식정보시스템)",
-    "나라장터 : 나라장터(www.g2b.go.kr)에서 물품식별번호 발급 완료 확인",
-    "R&D 바다봄 지식정보시스템 전산접수",
-    "※ 자세한 신청방법 공고문 참조"
+    "나라장터(www.g2b.go.kr)에서 물품식별번호 발급 완료 확인",
+    "R&D 바다봄 지식정보시스템 전산접수"
   ],
   "id": "bizinfo-PBLN_000000000127888",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -53,9 +52,9 @@
   "sourceId": "PBLN_000000000127888",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127888",
   "summary3": [
-    "해양수산부에서 안내하는 지원사업입니다.",
-    "지원 내용: 「조달사업에 관한 법률」 제27조제1항 및 해양수산부 「혁신제품 지정 지침」에 따라 “2026년도 4차 혁신제품 지정제도” 시행을 다음과 같이 공고하오니, 관심이 있는 기업은 안내에 따라 신청하여 주시기 바랍니다.",
-    "신청 기간: 2026-11-10 ~ 2026-12-11"
+    "해양수산부에서 2026년 4차 혁신제품 지정 사업을 공고하였습니다.",
+    "신청 기간은 2026-11-10부터 2026-12-11까지입니다.",
+    "지원 대상은 중소기업이며 자세한 신청방법은 공고문을 참조해야 합니다."
   ],
   "title": "2026년 4차 해양수산부 혁신제품 지정 시행 공고",
   "verifiedAt": "2026-11-29"

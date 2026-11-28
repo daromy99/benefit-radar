@@ -1,10 +1,10 @@
 {
   "agency": "충청남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128110",
   "audiences": [
@@ -18,19 +18,23 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "중소기업",
+    "시ㆍ군 원예산업발전계획 사업시행주체 또는 참여조직",
+    "도내 시설을 갖추고 산지유통을 추진하는 연매출 실적 3억원 이상 조직",
+    "시설채소 또는 원예발전계획 전략품목",
+    "부지매입 또는 계약완료 조직"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "563e42a45d0ad25b",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "공주시농산물유통시설현대화지원사업공고",
   "howToApply": [
     "방문 접수",
-    "접수처 : 공주시 농식품유통과 유통정책팀"
+    "접수처: 공주시 농식품유통과 유통정책팀"
   ],
   "id": "bizinfo-PBLN_000000000128110",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -51,9 +55,9 @@
   "sourceId": "PBLN_000000000128110",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128110",
   "summary3": [
-    "충청남도에서 안내하는 지원사업입니다.",
-    "지원 내용: 「지방자치단체 보조금 관리에 관한 법률」 제7조에 따라 2027년 농산물 유통시설 현대화 지원사업을 공고하고 사업대상자를 다음과 같이 공모합니다.",
-    "신청 기간: 2026-11-23 ~ 2026-12-07"
+    "공주시는 2027년 농산물 유통시설 현대화 지원사업의 사업대상자를 공모합니다.",
+    "시·군 원예산업발전계획 사업시행주체 또는 참여조직 중 중소기업을 대상으로 합니다.",
+    "신청은 방문 접수로 진행되며, 접수처는 공주시 농식품유통과 유통정책팀입니다."
   ],
   "title": "[충남] 공주시 2027년 농산물 유통시설 현대화 지원사업 공고",
   "verifiedAt": "2026-11-29"

@@ -1,10 +1,10 @@
 {
   "agency": "경상남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128130",
   "audiences": [
@@ -20,9 +20,13 @@
   ],
   "documents": [],
   "eligibility": [
-    "창업벤처"
+    "남해군에 거주하는 18세 ~ 49세 (1977∼2009 출생자) 청년농업인",
+    "청년농업인 : 「경상남도 후계농어업인 및 청년농어업인 육성ㆍ지원에 관한 조례」제 2조",
+    "농업법인 : 「농어업경영체 육성 및 지원에 관한 법률」제2조 제2호",
+    "「농림축산식품분야 재정사업관리 기본규정」제35조 충족 영농조합법인",
+    "영농조합법인의 경우 조합원 구성원 모두 18세 이상 50세 미만이어야 함"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "bb7469fc6f7def18",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
@@ -32,7 +36,7 @@
     "접수처 : 남해군농업기술센터 농축산과 인력육성팀"
   ],
   "id": "bizinfo-PBLN_000000000128130",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -53,9 +57,9 @@
   "sourceId": "PBLN_000000000128130",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128130",
   "summary3": [
-    "경상남도에서 안내하는 지원사업입니다.",
-    "지원 내용: 2027년도 청년 창업농 맞춤형 지원사업을 다음과 같이 안내하오니 관심있는 청년농업인께서는 기한 내 신청하여 주시기 바랍니다.",
-    "신청 기간: 2026-11-25 ~ 2026-12-22"
+    "남해군에서 2027년 청년 창업농 맞춤형 지원사업 신청을 안내합니다.",
+    "남해군에 거주하는 18세 이상 49세 이하 청년농업인을 대상으로 합니다.",
+    "신청 기간은 2026년 11월 25일부터 2026년 12월 22일까지 방문 접수합니다."
   ],
   "title": "[경남] 남해군 2027년 청년 창업농 맞춤형 지원사업 신청 공고",
   "verifiedAt": "2026-11-29"

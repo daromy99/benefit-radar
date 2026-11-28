@@ -1,10 +1,10 @@
 {
   "agency": "경상북도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128117",
   "audiences": [
@@ -18,18 +18,28 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "CTA 승인 및 CES 전시회(베네시안 엑스포 등) 內 부스를 배정받은 기업",
+    "경상북도 내 사업장을 보유한 중소ㆍ창업기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5bd12c3bfdd3e4cd",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "2026-11-24 ~ 2026-11-30 입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "AI, VR/AR, 드론, 자동차, IoT, 스마트홈, SW, 스마트 시티 등 ICT 융합 분야입니다.",
+      "q": "어떤 전시 분야의 기업이 대상인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "ces2027글로벌비즈니스지원사업모집공고",
   "howToApply": [
     "이메일 접수 (hjjeong@gepa.kr)"
   ],
   "id": "bizinfo-PBLN_000000000128117",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -50,9 +60,9 @@
   "sourceId": "PBLN_000000000128117",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128117",
   "summary3": [
-    "경상북도에서 안내하는 지원사업입니다.",
-    "지원 내용: 경상북도와 (재)경상북도경제진흥원에서는 ICT 융합 분야 중소ㆍ창업기업의 글로벌 비즈니스 환경조성 및 시장진출을 위하여「CES 2027 경상북도 글로벌 비즈니스 지원사업」참가를 희망하는 도내 기업을 다음과 같이 모집하오니 관심 있는 기업의 많은 참여…",
-    "신청 기간: 2026-11-24 ~ 2026-11-30"
+    "경상북도와 경상북도경제진흥원은 ICT 융합 분야 중소ㆍ창업기업의 글로벌 시장 진출을 지원합니다.",
+    "CTA 승인 및 CES 전시회 내 부스를 배정받은 도내 기업을 대상으로 합니다.",
+    "바이어 발굴, 비즈 매칭, CES 2027 바우처 등이 지원됩니다."
   ],
   "title": "[경북] CES 2027 경상북도 글로벌 비즈니스 지원사업 모집 공고",
   "verifiedAt": "2026-11-29"

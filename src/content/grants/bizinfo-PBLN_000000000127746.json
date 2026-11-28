@@ -1,10 +1,10 @@
 {
   "agency": "세종특별자치시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127746",
   "audiences": [
@@ -18,20 +18,21 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "농업경영정보를 등록한 농업경영체로서 녹비작물 종자를 재배하려는 농지, 유기·무농약 인증 및 일반 농산물을 재배하는 농지",
+    "(녹비작물) 친환경(유기, 무농약) 및 관행농가",
+    "(유기농업자재 및 자재원료) 유기·무농약 인증받는 농업인(법인)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a488a794e9096515",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "유기농업자재지원사업신청공고",
   "howToApply": [
-    "방문 접수",
-    "접수처 : 농지소재지 관할 읍ㆍ면․동사무소",
-    "※ 농지소재지 관할 행정구역이 다른 경우 : 동일 시․군․구내에서는 경지면적이 가장 넓은 읍ㆍ면ㆍ동에 신청, 시ㆍ군ㆍ구가 다른 경우 각각 신청"
+    "방문 접수 (접수처 : 농지소재지 관할 읍·면·동사무소)",
+    "농지소재지 관할 행정구역이 다른 경우 : 동일 시·군·구내에서는 경지면적이 가장 넓은 읍·면·동에 신청, 시·군·구가 다른 경우 각각 신청"
   ],
   "id": "bizinfo-PBLN_000000000127746",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -52,9 +53,9 @@
   "sourceId": "PBLN_000000000127746",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127746",
   "summary3": [
-    "세종특별자치시에서 안내하는 지원사업입니다.",
-    "지원 내용: 친환경농어업법 제10조, 제13조제3항, 제16조에 따라 친환경농업인 등에게 유기농업자재, 녹비작물 종자 등을 지원하여 지력증진, 농약ㆍ화학비료 사용감소를 유도함으로써 지속가능한 농업구현을 위해 추진하는 2027년 유기농업자재 지원사업 신청을 다음과…",
-    "신청 기간: 2026-11-04 ~ 2026-12-31"
+    "세종특별자치시는 지속가능한 농업 구현을 위해 2027년 유기농업자재 지원사업 신청을 공고합니다.",
+    "농업경영정보를 등록한 농업경영체로서 녹비작물 종자 재배 농지나 유기·무농약 인증 및 일반 농산물 재배 농지가 지원 대상입니다.",
+    "신청 기간은 2026-11-04부터 2026-12-31까지이며, 농지소재지 관할 읍·면·동사무소에 방문 접수합니다."
   ],
   "title": "[세종] 2027년 유기농업자재 지원사업 신청 공고",
   "verifiedAt": "2026-11-29"

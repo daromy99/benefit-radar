@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128073",
   "audiences": [
@@ -18,20 +18,21 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "중소기업",
+    "「양식산업발전법」제10조 및 제43조에 따라 양식업의 면허ㆍ허가를 받은 자",
+    "「수산종자산업육성법」제21조에 따라 수산종자생산업의 허가를 받은 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b90f388d9b6577da",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "안전한양식장인증참여어가모집공고",
   "howToApply": [
     "방문 접수",
-    "접수처 : 전북 군산시 대학로 255, 수산기술연구소 수산물안전센터",
-    "※ 마감일 18:00까지 접수분에 한함"
+    "접수처 : 전북 군산시 대학로 255, 수산기술연구소 수산물안전센터"
   ],
   "id": "bizinfo-PBLN_000000000128073",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
@@ -52,9 +53,9 @@
   "sourceId": "PBLN_000000000128073",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128073",
   "summary3": [
-    "전북특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: 전북특별자치도에서 생산되는 양식수산물의 안전성조사를 통해 수산물의 안전성을 확보하고 안전한 수산물의 생산ㆍ공급으로 소비자 보호 및 어업인 소득증대를 위하여 「안전한 양식장」 인증 참여어가를 다음과 같이 모집 공고합니다.",
-    "신청 기간: 2026-11-20 ~ 2026-12-18"
+    "전북특별자치도에서 안전한 양식장 인증 참여어가를 모집합니다.",
+    "양식수산물의 안전성조사를 통해 수산물의 안전성을 확보하고 어업인 소득증대를 도모합니다.",
+    "신청 기간은 2026-11-20부터 2026-12-18까지입니다."
   ],
   "title": "[전북] 2027년 안전한 양식장 인증 참여어가 모집 공고",
   "verifiedAt": "2026-11-29"
