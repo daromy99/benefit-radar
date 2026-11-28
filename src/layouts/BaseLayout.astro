@@ -33,6 +33,13 @@ const grants = await loadAllGrants();
 const hasSample = grants.some((g) => g.isSample);
 // noindex: 개별 요청 / 샘플 데이터 존재 / 프로덕션이 아닌 빌드
 const robotsNoindex = noindex || hasSample || !IS_PRODUCTION;
+// 사이트 전체가 비공개 상태(샘플·비프로덕션)면 링크도 따라가지 않게 nofollow.
+// 개별 페이지 noindex(AI 미요약 공고 등)는 follow 를 유지해 크롤러가 요약 완료 공고로 이동할 수 있게 한다.
+const robotsContent = !robotsNoindex
+  ? 'index, follow, max-image-preview:large'
+  : hasSample || !IS_PRODUCTION
+    ? 'noindex, nofollow'
+    : 'noindex, follow';
 
 const fullTitle = isHome ? `${SITE_NAME} — ${SITE_TAGLINE}` : `${title} | ${SITE_NAME}`;
 const canonical = absoluteUrl(path === '/' ? '/' : path.replace(/\/$/, ''));
@@ -48,7 +55,7 @@ const ldItems = [websiteLd(), ...jsonLd].filter(Boolean);
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
-    <meta name="robots" content={robotsNoindex ? 'noindex, nofollow' : 'index, follow, max-image-preview:large'} />
+    <meta name="robots" content={robotsContent} />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <meta name="theme-color" content="#1c5bc4" />
 
