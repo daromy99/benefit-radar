@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { groupKey, normalizeTitle, seriesKey } from '../scripts/lib/dedup';
-import { mapAudiences, mapBenefitTypes, mapRegions, parseAmount, parsePeriod, splitLines } from '../scripts/lib/normalize';
+import { mapAudiences, mapBenefitTypes, mapRegions, parseAmount, parsePeriod, splitLines, stripHtml } from '../scripts/lib/normalize';
 
 describe('parsePeriod', () => {
   it('날짜 범위 (여러 표기)', () => {
@@ -51,6 +51,24 @@ describe('매핑', () => {
     expect(mapAudiences('소상공인')).toEqual(['business']);
     expect(mapBenefitTypes('현금 지급')).toEqual(['cash']);
     expect(mapBenefitTypes('융자(대출)')).toEqual(['loan']);
+  });
+  it('주거·보육 공고를 창업·사업화로 오분류하지 않는다', () => {
+    // 실데이터 회귀: gov24-O00027400004 (본문의 '입주'가 창업으로 잡혔던 건)
+    expect(mapBenefitTypes('진도 청년드림 만원주택 공급(공공임대주택) ○ 월 임대료 1만원 임대주택 공급, 입주자 모집')).not.toContain('startup');
+    expect(mapBenefitTypes('강원형 공공임대주택 입주자 모집')).not.toContain('startup');
+    expect(mapBenefitTypes('주거안정자금 융자(입주보증금 지원)')).toEqual(['loan']);
+    expect(mapBenefitTypes('청년 주거비 지원')).toEqual(['cash']);
+    expect(mapBenefitTypes('시간제보육 지원')).toEqual([]);
+    expect(mapBenefitTypes('영유아보육료 지원')).toEqual(['voucher']);
+  });
+  it('기업 맥락의 입주·창업은 창업·사업화로 분류', () => {
+    expect(mapBenefitTypes('창업보육센터 입주기업 모집')).toContain('startup');
+    expect(mapBenefitTypes('지식산업센터 입주 지원')).toContain('startup');
+    expect(mapBenefitTypes('청년 창업가 임대주택 입주 지원')).toContain('startup');
+    expect(mapBenefitTypes('예비창업 패키지 사업화 지원')).toContain('startup');
+  });
+  it('stripHtml 은 CR 을 남기지 않는다', () => {
+    expect(stripHtml('○ 월 임대료 1만원\r\n○ 둘째 줄\r')).toBe('○ 월 임대료 1만원\n○ 둘째 줄');
   });
   it('splitLines', () => expect(splitLines('○ 신분증\n- 통장 사본\n\n')).toEqual(['신분증', '통장 사본']));
 });
