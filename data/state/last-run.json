@@ -1,38 +1,38 @@
 {
   "active": {
     "after": 11391,
-    "before": 0
+    "before": 11391
   },
   "ai": {
-    "candidates": 11391,
-    "deferred": 11341,
-    "detailCalls": 32,
-    "failed": 11,
-    "processed": 39,
+    "candidates": 11384,
+    "deferred": 11334,
+    "detailCalls": 29,
+    "failed": 16,
+    "processed": 34,
     "provider": "gemini:gemini-3.5-flash-lite",
     "ungrounded": 0
   },
   "counts": {
-    "changed": 0,
+    "changed": 8509,
     "missed": 0,
-    "new": 11391,
-    "purgedSamples": 20,
+    "new": 0,
+    "purgedSamples": 0,
     "reactivated": 0,
     "removed": 0,
-    "unchanged": 0
+    "unchanged": 2882
   },
   "dryRun": false,
   "failureReason": null,
   "guard": {
     "after": 11391,
-    "before": 0,
+    "before": 11391,
     "dropRatio": 0,
     "ok": true,
     "threshold": 0.3
   },
   "mode": "real",
   "ok": true,
-  "runAt": "2026-11-28T13:58:33.835Z",
+  "runAt": "2026-11-28T15:11:55.768Z",
   "sources": {
     "bizinfo": {
       "apiCalls": 1,
@@ -51,5 +51,5 @@
       "status": "failed"
     }
   },
-  "today": "2026-11-28"
+  "today": "2026-11-29"
 }

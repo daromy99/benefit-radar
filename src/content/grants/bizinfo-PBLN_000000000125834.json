@@ -1,10 +1,10 @@
 {
   "agency": "경상북도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125834",
   "audiences": [
@@ -19,9 +19,13 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "공고일 현재 사업자등록증상 소재지가 구미시인 상시 근로자수 5인 이상 기업 또는 기관",
+    "인턴 근무지를 구미시 관내 사업장으로 운영할 수 있는 기업/기관",
+    "인턴의 안전, 보건, 위생을 보장할 수 있는 기업/기관",
+    "인턴 직무 지도 및 관리를 위한 기업 소속의 담당 멘토 배정 및 멘토링 활동이 가능한 기업/기관",
+    "인턴십 진행을 위한 서류 제출 가능한 기업/기관(협약서, 고용계약서, 4대보험 가입확인서, 출근부, 만족도 조사 등 제출사항 이행)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "fbca9b5d7c6dbbac",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
@@ -30,9 +34,9 @@
     "이메일 접수(jieun36@geri.re.kr)"
   ],
   "id": "bizinfo-PBLN_000000000125834",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-28",
+  "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +55,10 @@
   "sourceId": "PBLN_000000000125834",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125834",
   "summary3": [
-    "경상북도에서 안내하는 지원사업입니다.",
-    "지원 내용: 지역 청년예비취업자를 대상으로 지역 기업에 실무 경험 및 취업 기회를 제공하고 직무 적응 지원을 통해 지역에 정착을 도모하는「2026년 구미 청년 정착 인턴십 지원사업」의 참여기업 및 인턴을 모집하오니 관심있는 기업과 지역 청년의 신청을 바랍니다.",
-    "신청 기간: 2026-08-25 ~ 2026-11-30"
+    "구미시는 지역 청년의 실무 경험과 정착을 돕는 2026년 청년 정착 인턴십 참여기업을 모집합니다.",
+    "신청기간은 2026-08-25부터 2026-11-30까지입니다.",
+    "지원대상은 구미시에 소재한 상시 근로자수 5인 이상 중소기업입니다."
   ],
   "title": "[경북] 구미시 2026년 청년 정착 인턴십 지원사업 청년예비취업자 인턴십 참여기업 모집 공고",
-  "verifiedAt": "2026-11-28"
+  "verifiedAt": "2026-11-29"
 }

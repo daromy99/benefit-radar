@@ -1,10 +1,10 @@
 {
   "agency": "경상북도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125920",
   "audiences": [
@@ -18,9 +18,12 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "도내 소재한 중소기업으로 제조 또는 수출 기업",
+    "경북도내 소재한 공장등록증 보유 중소기업",
+    "제조시설 면적 500㎡미만일 경우 건물건축물대장 용도가 경북도내 소재로 공장 또는 제조업소로 명시된 기업",
+    "수출신고필증 내 수출대행자 또는 수출화주 또는 제조자가 경북 소재로 표기된 기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d516600f8fa4ab4b",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
@@ -29,9 +32,9 @@
     "이메일 접수(jhrin5199@gepa.kr)"
   ],
   "id": "bizinfo-PBLN_000000000125920",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-28",
+  "lastSeenAt": "2026-11-29",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "PBLN_000000000125920",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125920",
   "summary3": [
-    "경상북도에서 안내하는 지원사업입니다.",
-    "지원 내용: 경상북도와 (재)경북경제진흥원은 도내 수출유망 중소기업의 해외 시장 판로개척 지원을 위해「2026 중소기업 글로벌 온라인몰 입점 지원」사업을 추진하오니 해외 온라인시장 진출 확대의 기회를 얻고자 하는 기업에서는 많은 신청을 바랍니다.",
-    "신청 기간: 2026-08-27 ~ 2026-11-30"
+    "경상북도와 경북경제진흥원은 도내 수출유망 중소기업의 해외 시장 판로개척을 위해 지원 사업을 추진합니다.",
+    "해외 유명 온라인 마켓 입점, 배송, 홍보 및 프로모션, C/S 등을 원스톱으로 지원합니다.",
+    "신청 기간은 2026년 8월 27일부터 2026년 11월 30일까지입니다."
   ],
   "title": "[경북] 2026년 중소기업 글로벌 온라인몰 입점 지원 참가기업 추가 모집 공고",
-  "verifiedAt": "2026-11-28"
+  "verifiedAt": "2026-11-29"
 }
