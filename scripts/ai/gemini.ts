@@ -14,7 +14,7 @@ export class GeminiProvider implements AiProvider {
 
   constructor(
     private readonly apiKey: string,
-    private readonly model = process.env.GEMINI_MODEL || 'gemini-2.5-flash',
+    private readonly model = process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite',
   ) {
     this.id = `gemini:${model}`;
   }

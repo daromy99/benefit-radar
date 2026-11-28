@@ -44,7 +44,7 @@ npm run dev         # http://localhost:4321
 | `SITE_ENV` | 빌드 | `production` 이면 샘플 포함 시 빌드 실패, noindex 해제 |
 | `PUBLIC_SITE_URL` | Variable | canonical·sitemap·OG 의 기준 URL |
 | `PUBLIC_ADSENSE_CLIENT` (+ `PUBLIC_ADSENSE_SLOT_DETAIL/LIST`) | Variable | 애드센스 승인 후 설정. 비면 광고 미렌더(자리만 예약) |
-| `PUBLIC_CONTACT_EMAIL`, `GEMINI_MODEL` | Variable | 문의 이메일, 사용 모델(기본 gemini-2.5-flash) |
+| `PUBLIC_CONTACT_EMAIL`, `GEMINI_MODEL` | Variable | 문의 이메일, 사용 모델(기본 gemini-3.5-flash-lite) |
 
 키가 없는 소스는 로그에 "건너뜀"만 남기고 실패로 처리하지 않습니다.
 

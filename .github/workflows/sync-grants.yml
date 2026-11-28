@@ -44,6 +44,8 @@ jobs:
           DATA_GO_KR_KEY: ${{ secrets.DATA_GO_KR_KEY }}
           BIZINFO_KEY: ${{ secrets.BIZINFO_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          # 비워 두면 scripts/ai/gemini.ts 의 기본값(gemini-3.5-flash-lite) 사용
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           MAX_AI_ITEMS_PER_RUN: ${{ vars.MAX_AI_ITEMS_PER_RUN || '50' }}
         run: |
           FLAGS=""
