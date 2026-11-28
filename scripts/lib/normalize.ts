@@ -87,6 +87,21 @@ const REGION_PREFIX: Array<[RegExp, Region]> = [
   [/^제주/, '제주'],
 ];
 
+/**
+ * 전남광주통합특별시(옛 전라남도 + 광주광역시). 필터 지역은 기존 '전남'/'광주'를 유지하고 아래처럼 나눈다.
+ * - 광주 자치구(동·서·남·북·광산구) → 광주
+ * - 그 밖의 시·군 → 전남
+ * - 시·군·구 정보가 없으면(통합시·교육청 전체 대상) → 전남 + 광주
+ */
+const GWANGJU_DISTRICT_RE = /(광산구|동구|서구|남구|북구)/;
+function mergedJeonnamGwangju(first: string, second: string | undefined): Region[] | null {
+  if (!/^(전남광주|광주전남)/.test(first)) return null;
+  const rest = first.replace(/^(전남광주|광주전남)(통합)?(특별시)?/, '');
+  if (GWANGJU_DISTRICT_RE.test(rest) || (second && /^(광산구|동구|서구|남구|북구)$/.test(second))) return ['광주'];
+  if (second && /^[가-힣]+(시|군)$/.test(second)) return ['전남'];
+  return ['전남', '광주'];
+}
+
 /** 각 구간의 첫 단어로 시·도를 판정 (경기 '광주시' 가 광주광역시로 오인되지 않도록). */
 export function mapRegions(text: string | null | undefined): { regions: Region[]; regionDetail: string | null } {
   const t = (text ?? '').trim();
@@ -96,6 +111,12 @@ export function mapRegions(text: string | null | undefined): { regions: Region[]
   const segments = t.split(/[,;/·|]+/).map((s) => s.trim()).filter(Boolean);
   segments.forEach((seg, i) => {
     const [first, second] = seg.split(/\s+/);
+    const merged = mergedJeonnamGwangju(first, second);
+    if (merged) {
+      for (const r of merged) if (!regions.includes(r)) regions.push(r);
+      if (i === 0 && second && /^[가-힣]+(시|군|구)$/.test(second)) detail = second;
+      return;
+    }
     const hit = REGION_PREFIX.find(([re]) => re.test(first));
     if (hit && !regions.includes(hit[1])) regions.push(hit[1]);
     if (i === 0 && second && /^[가-힣]+(시|군|구)$/.test(second)) detail = second;

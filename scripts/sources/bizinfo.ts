@@ -23,6 +23,16 @@ export interface BizinfoRow {
   hashtags?: string;
 }
 
+/** 소관·수행기관 이름이 지자체(시·도로 시작)면 그 지역, 아니면 해시태그의 첫 지역, 없으면 전국. */
+export function bizinfoRegions(raw: Pick<BizinfoRow, 'jrsdInsttNm' | 'excInsttNm' | 'hashtags'>) {
+  for (const name of [raw.jrsdInsttNm, raw.excInsttNm]) {
+    const r = mapRegions(name ?? '').regions;
+    if (r[0] !== '전국') return r;
+  }
+  const tag = `${raw.hashtags ?? ''}`.split(',').find((h) => mapRegions(h).regions[0] !== '전국');
+  return mapRegions(tag ?? '전국').regions;
+}
+
 const clip = (s: string, n: number) => (s.length > n ? `${s.slice(0, n - 1)}…` : s);
 
 function absolute(url: string | undefined): string | null {
@@ -64,7 +74,8 @@ export const bizinfoAdapter: SourceAdapter<BizinfoRow> = {
       title: raw.pblancNm.trim(),
       agency: (raw.jrsdInsttNm || raw.excInsttNm || '소관기관 확인 필요').trim(),
       audiences: audiences.length ? audiences : ['business'],
-      regions: mapRegions(`${raw.hashtags ?? ''}`.split(',').find((h) => mapRegions(h).regions[0] !== '전국') ?? '전국').regions,
+      // 소관기관이 지자체면 그 지역을 우선, 중앙부처 등이면 해시태그의 지역으로 판정
+      regions: bizinfoRegions(raw),
       regionDetail: null,
       benefitTypes: mapBenefitTypes(`${raw.pldirSportRealmLclasCodeNm ?? ''} ${raw.pblancNm}`),
       benefit: { headline: clip(summary.split('\n')[0] || raw.pblancNm, 140), amountText: null },

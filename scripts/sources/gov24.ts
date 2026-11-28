@@ -66,7 +66,9 @@ export const gov24Adapter: SourceAdapter<Gov24Row> = {
   toDraft(raw): GrantDraft | null {
     if (!raw.서비스ID || !raw.서비스명) return null;
     const agency = raw.소관기관명?.trim() || '소관기관 확인 필요';
-    const local = /지방|지자체|시|군|구/.test(raw.소관기관유형 ?? '') && !/중앙/.test(raw.소관기관유형 ?? '');
+    // 시·도 교육청은 소관기관유형이 지자체가 아니어도 지역 사업이다 (예: 서울특별시교육청 → 서울)
+    const local =
+      (/지방|지자체|시|군|구/.test(raw.소관기관유형 ?? '') && !/중앙/.test(raw.소관기관유형 ?? '')) || /교육청$/.test(agency);
     const { regions, regionDetail } = local ? mapRegions(agency) : { regions: ['전국' as const], regionDetail: null };
     const support = stripHtml(raw.지원내용 ?? raw.서비스목적요약 ?? '');
     const target = stripHtml(raw.지원대상 ?? '');

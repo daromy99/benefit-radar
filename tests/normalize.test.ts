@@ -46,6 +46,16 @@ describe('매핑', () => {
     expect(mapRegions('충청북도 청주시').regions).toEqual(['충북']);
     expect(mapRegions('').regions).toEqual(['전국']);
   });
+  it('전남광주통합특별시: 광주 자치구 → 광주, 시·군 → 전남, 전체 대상 → 전남+광주', () => {
+    expect(mapRegions('전남광주통합특별시교육청').regions).toEqual(['전남', '광주']);
+    expect(mapRegions('전남광주통합특별시').regions).toEqual(['전남', '광주']);
+    expect(mapRegions('전남광주통합특별시 광산구')).toEqual({ regions: ['광주'], regionDetail: '광산구' });
+    expect(mapRegions('전남광주통합특별시 순천시')).toEqual({ regions: ['전남'], regionDetail: '순천시' });
+    expect(mapRegions('전남광주통합특별시광산구시설관리공단').regions).toEqual(['광주']);
+    expect(mapRegions('서울특별시교육청').regions).toEqual(['서울']);
+    expect(mapRegions('광주광역시').regions).toEqual(['광주']);
+    expect(mapRegions('전라남도 여수시').regions).toEqual(['전남']);
+  });
   it('대상·유형', () => {
     expect(mapAudiences('예비창업자 및 청년')).toEqual(['founder', 'youth']);
     expect(mapAudiences('소상공인')).toEqual(['business']);
