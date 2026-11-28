@@ -1,0 +1,15 @@
+---
+interface Props {
+  verifiedAt?: string;
+}
+const { verifiedAt } = Astro.props;
+---
+
+<div class="notice notice--info" role="note">
+  <p>
+    <strong>꼭 확인하세요.</strong>
+    본 사이트는 정부·공공기관의 공식 사이트가 아닙니다. 지원 자격·금액·일정은 바뀔 수 있으며, 신청 전 반드시 해당 기관의 공식 공고에서
+    최종 확인해 주세요. 이 정보로 인한 손해에 대해 책임지지 않습니다.
+    {verifiedAt && <span> (기준일 {verifiedAt.replaceAll('-', '.')})</span>}
+  </p>
+</div>

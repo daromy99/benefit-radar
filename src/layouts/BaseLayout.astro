@@ -1,0 +1,94 @@
+---
+import '../styles/global.css';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import SampleBanner from '../components/SampleBanner.astro';
+import { loadAllGrants } from '../lib/grants';
+import { websiteLd } from '../lib/jsonld';
+import {
+  ADSENSE_CLIENT,
+  IS_PRODUCTION,
+  SITE_DESCRIPTION,
+  SITE_NAME,
+  SITE_TAGLINE,
+  absoluteUrl,
+} from '../lib/site';
+
+interface Props {
+  title: string;
+  description?: string;
+  /** 사이트 루트 기준 경로 (예: "/grants/gov24-1"). canonical 에 사용. */
+  path: string;
+  ogImage?: string;
+  /** true 면 noindex 강제 (그 외에도 샘플/비프로덕션 빌드면 자동 noindex) */
+  noindex?: boolean;
+  jsonLd?: Array<Record<string, unknown> | null>;
+  ogType?: 'website' | 'article';
+  isHome?: boolean;
+}
+
+const { title, description = SITE_DESCRIPTION, path, ogImage = '/og/default.png', noindex = false, jsonLd = [], ogType = 'website', isHome = false } = Astro.props;
+
+const grants = await loadAllGrants();
+const hasSample = grants.some((g) => g.isSample);
+// noindex: 개별 요청 / 샘플 데이터 존재 / 프로덕션이 아닌 빌드
+const robotsNoindex = noindex || hasSample || !IS_PRODUCTION;
+
+const fullTitle = isHome ? `${SITE_NAME} — ${SITE_TAGLINE}` : `${title} | ${SITE_NAME}`;
+const canonical = absoluteUrl(path === '/' ? '/' : path.replace(/\/$/, ''));
+const ogImageUrl = ogImage.startsWith('http') ? ogImage : absoluteUrl(ogImage);
+const ldItems = [websiteLd(), ...jsonLd].filter(Boolean);
+---
+
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <meta name="robots" content={robotsNoindex ? 'noindex, nofollow' : 'index, follow, max-image-preview:large'} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta name="theme-color" content="#1c5bc4" />
+
+    <meta property="og:type" content={ogType} />
+    <meta property="og:site_name" content={SITE_NAME} />
+    <meta property="og:locale" content="ko_KR" />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={fullTitle} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImageUrl} />
+
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"
+    />
+
+    {ldItems.map((ld) => <script type="application/ld+json" is:inline set:html={JSON.stringify(ld).replace(/</g, '\\u003c')} />)}
+
+    {
+      ADSENSE_CLIENT && (
+        <script is:inline async src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}`} crossorigin="anonymous" />
+      )
+    }
+  </head>
+  <body class="min-h-screen flex flex-col">
+    <a class="skip-link" href="#main">본문 바로가기</a>
+    {hasSample && <SampleBanner />}
+    <Header />
+    <div id="main" class="flex-1" tabindex="-1">
+      <slot />
+    </div>
+    <Footer />
+    <script>
+      import '../scripts/live-status';
+      import '../scripts/favorites';
+    </script>
+  </body>
+</html>

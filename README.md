@@ -1,0 +1,80 @@
+# 혜택레이더
+
+정부·지자체 지원사업과 숨은 환급금을 대상·지역·유형으로 걸러 보여 주고 공식 신청 페이지로 연결하는 정적 사이트(Astro + Tailwind v4)와, 공공 API 수집 → AI 요약 → 저장 파이프라인입니다. 기획·설계는 [`docs/PRD.md`](docs/PRD.md), [`docs/IMPLEMENTATION_PLAN.md`](docs/IMPLEMENTATION_PLAN.md) 참고.
+
+> 본 사이트는 정부·공공기관의 공식 사이트가 아닙니다.
+
+## 로컬 실행
+
+Node 22 이상 필요.
+
+```bash
+npm install
+npm run sync:mock   # 샘플 공고 20건 생성 (src/content/grants/sample-*.json, 모두 isSample: true)
+npm run dev         # http://localhost:4321
+```
+
+샘플이 있는 동안 전 페이지는 `noindex` 이며 상단에 "샘플 데이터" 배너가 표시됩니다.
+
+## 스크립트
+
+| 명령 | 설명 |
+|---|---|
+| `npm run dev` / `build` / `preview` | Astro 개발 서버 / 정적 빌드(`dist/`) / 빌드 미리보기 |
+| `npm test` | Vitest (날짜·상태·필터·정규화·그룹키·가드·파이프라인) |
+| `npm run check` | `astro check` (타입 검사) |
+| `npm run sync:mock` | mock 소스 + mock AI 로 샘플 20건 생성 |
+| `npm run sync -- --source=real` | 실 API 수집. 옵션: `--dry-run`, `--full`, `--ai=mock\|gemini\|none` |
+| `npm run og` | 카테고리 OG 이미지 재생성 (`public/og/`, 한글 폰트 필요) |
+| `npm run deploy` | `wrangler deploy` (Workers Static Assets) |
+
+`SITE_ENV=production npm run build` 는 샘플 데이터가 있으면 **의도적으로 실패**합니다. 실데이터 동기화(`--source=real`)는 기존 샘플 파일을 자동 정리합니다.
+
+## 환경변수 / 시크릿
+
+`.env.example` 참고. 로컬은 `.env`, CI 는 GitHub **Secrets**(키류)와 **Variables**(공개 값)에 등록합니다.
+
+| 이름 | 구분 | 설명 |
+|---|---|---|
+| `DATA_GO_KR_KEY` | Secret | 공공데이터포털 **Decoding** 키 (보조금24, K-Startup 공용) |
+| `BIZINFO_KEY` | Secret | 기업마당 API 인증키(crtfcKey) |
+| `GEMINI_API_KEY` | Secret | Gemini API 키 (없으면 AI 가공 생략, 원문 기반 최소 요약 + noindex) |
+| `MAX_AI_ITEMS_PER_RUN` | Variable | 1회 AI 가공 상한 (기본 50) |
+| `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID` | Secret | Workers 배포 (토큰: Workers 편집 권한) |
+| `SITE_ENV` | 빌드 | `production` 이면 샘플 포함 시 빌드 실패, noindex 해제 |
+| `PUBLIC_SITE_URL` | Variable | canonical·sitemap·OG 의 기준 URL |
+| `PUBLIC_ADSENSE_CLIENT` (+ `PUBLIC_ADSENSE_SLOT_DETAIL/LIST`) | Variable | 애드센스 승인 후 설정. 비면 광고 미렌더(자리만 예약) |
+| `PUBLIC_CONTACT_EMAIL`, `GEMINI_MODEL` | Variable | 문의 이메일, 사용 모델(기본 gemini-2.5-flash) |
+
+키가 없는 소스는 로그에 "건너뜀"만 남기고 실패로 처리하지 않습니다.
+
+## 배포
+
+1. GitHub 저장소 생성 후 push (아직 커밋/푸시는 하지 않은 상태입니다).
+2. 위 Secrets / Variables 등록.
+3. `.github/workflows/sync-grants.yml` 이 매일 06:00 KST 에 **수집 → 테스트 → 프로덕션 빌드 → (변경 시) 커밋 → wrangler 배포**를 한 워크플로로 수행합니다. 수동 실행은 Actions 탭의 *Run workflow* (`full`, `dry_run` 옵션).
+4. 처음 배포 전에 실데이터 동기화를 한 번 돌려 샘플을 제거해야 프로덕션 빌드가 통과합니다.
+5. 도메인은 Cloudflare Workers 의 Custom Domain 으로 연결하고 `PUBLIC_SITE_URL`, `public/robots.txt` 의 Sitemap 주소를 갱신합니다.
+
+## 운영자 TODO (Phase 1 이후)
+
+- [ ] 공공데이터포털: 「행정안전부_대한민국 공공서비스 정보」, 「창업진흥원_K-Startup 조회서비스」 활용신청 / 기업마당 API 인증키 신청
+- [ ] Gemini API 키 발급 → GitHub Secrets 등록
+- [ ] Cloudflare API 토큰(Workers 편집) + Account ID → GitHub Secrets
+- [ ] 환급금 허브 7건 사실 확인 후 `reviewStatus: verified` 전환 (특히 국제질병퇴치기금: `TODO: 공식 조회 URL 검증 필요`)
+- [ ] 도메인 구입·연결, `PUBLIC_SITE_URL` / `robots.txt` / `ads.txt` 갱신
+- [ ] 실 API 첫 호출 후 응답 필드가 어댑터(`scripts/sources/*.ts`)의 매핑과 맞는지 확인 (필드명은 공개 명세 기준으로 작성됨, 미검증)
+- [ ] 문의 이메일(`PUBLIC_CONTACT_EMAIL`), 방문 분석 도입 시 `/privacy` 갱신
+- [ ] 고품질 공고 30~50건 확인 후 Search Console 등록, 애드센스 신청
+- [ ] 카카오톡 공유 미리보기가 갱신되지 않으면 카카오 공유 디버거에서 캐시 초기화
+
+## 구조
+
+```
+scripts/        수집·가공 파이프라인 (sync.ts, sources/, lib/, ai/, fixtures/)
+src/lib/        schema(zod) · date(KST) · status · filter · similar · labels · site
+src/content/    grants/*.json (자동 생성), refunds/*.md (수동, draft → verified)
+src/pages/      /, /grants/[slug], /refunds, /saved, /about, /contact, /privacy, /terms, 404
+tests/          Vitest
+data/state/     last-run.json (실행 리포트·heartbeat)
+```

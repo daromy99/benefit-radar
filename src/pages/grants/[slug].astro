@@ -1,0 +1,208 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import StatusBadge from '../../components/StatusBadge.astro';
+import ShareButton from '../../components/ShareButton.astro';
+import AdSlot from '../../components/AdSlot.astro';
+import DocChecklist from '../../components/DocChecklist.astro';
+import SimilarGrants from '../../components/SimilarGrants.astro';
+import Disclaimer from '../../components/Disclaimer.astro';
+import { formatDotted, todayKST } from '../../lib/date';
+import { findNewerInSeries, findSimilar } from '../../lib/similar';
+import { getStatusView } from '../../lib/status';
+import { isBuildable, isListed, loadAllGrants, toIndexItem } from '../../lib/grants';
+import { breadcrumbLd, faqLd, grantLd } from '../../lib/jsonld';
+import { AUDIENCE_LABELS, BENEFIT_LABELS, SOURCE_ATTRIBUTION, ogImageFor } from '../../lib/labels';
+import { absoluteUrl } from '../../lib/site';
+import type { Grant } from '../../lib/schema';
+
+export async function getStaticPaths() {
+  const today = todayKST();
+  const all = await loadAllGrants();
+  return all.filter((g) => isBuildable(g, today)).map((g) => ({ params: { slug: g.id }, props: { grant: g } }));
+}
+
+const { grant } = Astro.props as { grant: Grant };
+const today = todayKST();
+const path = `/grants/${grant.id}`;
+const listed = (await loadAllGrants()).filter(isListed);
+
+const view = getStatusView(grant.period, today);
+const closedAtBuild = view.status === 'closed';
+const similar = findSimilar(toIndexItem(grant), listed.map(toIndexItem), today).items;
+const newer = findNewerInSeries(
+  { ...toIndexItem(grant), seriesKey: grant.seriesKey, firstSeenAt: grant.firstSeenAt },
+  listed.map((g) => ({ ...toIndexItem(g), seriesKey: g.seriesKey, firstSeenAt: g.firstSeenAt })),
+);
+
+const primaryAudience = grant.audiences[0];
+const audienceLabel = primaryAudience ? AUDIENCE_LABELS[primaryAudience] : '전체';
+const crumbs = [
+  { name: '홈', href: '/' },
+  { name: audienceLabel, href: primaryAudience ? `/?a=${primaryAudience}` : '/' },
+  { name: grant.title },
+];
+const fullUrl = absoluteUrl(path);
+const regionText = grant.regions.includes('전국') ? '전국' : [grant.regions.join('·'), grant.regionDetail].filter(Boolean).join(' ');
+const periodText =
+  grant.period.kind === 'fixed' && (grant.period.startDate || grant.period.endDate)
+    ? `${grant.period.startDate ? formatDotted(grant.period.startDate) : ''} ~ ${grant.period.endDate ? formatDotted(grant.period.endDate) : ''}`
+    : grant.period.rawText || '공식 공고에서 확인';
+const noindex = !grant.indexable || grant.lifecycle !== 'active';
+const description = `${grant.summary3[0]} ${grant.summary3[1]}`.slice(0, 150);
+const dash = '공식 공고문에서 확인하세요';
+---
+
+<BaseLayout
+  title={grant.title}
+  description={description}
+  path={path}
+  ogImage={ogImageFor(primaryAudience)}
+  ogType="article"
+  noindex={noindex}
+  jsonLd={[breadcrumbLd(crumbs.map((c) => ({ name: c.name, path: c.href ?? path }))), grantLd(grant, path), faqLd(grant.faq)]}
+>
+  <Breadcrumbs items={crumbs} />
+
+  {closedAtBuild && <SimilarGrants items={similar} today={today} heading="마감되었어요 — 지금 신청 가능한 비슷한 지원금" id="similar-top" />}
+
+  <main data-grant-page>
+    <article class="container-x pb-4">
+      <header class="pt-3">
+        <div data-closed-banner hidden={!closedAtBuild} class="notice notice--danger mb-3">
+          <strong>이 공고는 마감되었습니다.</strong> 신청 가능한 비슷한 지원금은 <a href={closedAtBuild ? "#similar-top" : "#similar"}>아래</a>에서 확인하세요.
+        </div>
+        {grant.lifecycle === 'removed' && (
+          <p class="notice mb-3">원천 사이트 목록에서 더 이상 확인되지 않는 공고입니다. 공식 사이트에서 진행 여부를 확인하세요.</p>
+        )}
+        {newer && (
+          <p class="notice notice--info mb-3">
+            더 최근 공고가 열렸습니다: <a href={`/grants/${newer.id}`}>{newer.title}</a>
+          </p>
+        )}
+        <h1 class="text-2xl sm:text-3xl font-extrabold leading-snug">{grant.title}</h1>
+        <p class="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1">
+          <StatusBadge period={grant.period} today={today} large />
+          <span class="text-sm text-muted">{grant.agency} · {regionText}</span>
+          <time datetime={grant.verifiedAt} class="text-sm text-muted">기준일 {formatDotted(grant.verifiedAt)}</time>
+        </p>
+        <div class="mt-4 flex flex-wrap items-center gap-2">
+          {
+            grant.applyUrl ? (
+              <a class="btn btn-primary" href={grant.applyUrl} target="_blank" rel="noopener noreferrer nofollow">공식 신청 페이지로 이동 ↗</a>
+            ) : (
+              <a class="btn btn-primary" href={grant.sourceUrl} target="_blank" rel="noopener noreferrer nofollow">공식 상세 페이지에서 확인 ↗</a>
+            )
+          }
+          <ShareButton title={grant.title} url={fullUrl} />
+          <button type="button" class="btn btn-secondary" data-fav-id={grant.id} aria-pressed="false">
+            <span class="fav-icon" aria-hidden="true">☆</span> <span class="fav-text">관심 공고 저장</span>
+          </button>
+        </div>
+      </header>
+
+      <section aria-labelledby="sum" class="mt-8">
+        <h2 id="sum" class="section-title">3줄 핵심 요약</h2>
+        <ul class="prose-kr">
+          {grant.summary3.map((s) => <li>{s}</li>)}
+        </ul>
+      </section>
+
+      <AdSlot variant="detail" slot="in-article-1" />
+
+      <section aria-labelledby="benefit" class="mt-6">
+        <h2 id="benefit" class="section-title">지원 내용 및 금액</h2>
+        <dl class="facts">
+          <dt>지원 내용</dt>
+          <dd>{grant.benefit.headline}</dd>
+          <dt>지원 금액</dt>
+          <dd>{grant.benefit.amountText ?? dash}</dd>
+          <dt>신청 기간</dt>
+          <dd>{periodText}</dd>
+          <dt>지원 유형</dt>
+          <dd>{grant.benefitTypes.length ? grant.benefitTypes.map((t) => BENEFIT_LABELS[t]).join(', ') : dash}</dd>
+          <dt>대상</dt>
+          <dd>{grant.audiences.length ? grant.audiences.map((a) => AUDIENCE_LABELS[a]).join(', ') : dash}</dd>
+          <dt>소관 기관</dt>
+          <dd>{grant.agency}</dd>
+        </dl>
+      </section>
+
+      <section aria-labelledby="elig" class="mt-6">
+        <h2 id="elig" class="section-title">신청 자격</h2>
+        {
+          grant.eligibility.length ? (
+            <ul class="prose-kr">{grant.eligibility.map((e) => <li>{e}</li>)}</ul>
+          ) : (
+            <p class="text-muted">원문에 신청 자격이 정리되어 있지 않습니다. 공식 공고문을 확인하세요.</p>
+          )
+        }
+        <h3 class="mt-4 font-bold">⚠ 반드시 확인할 제외 대상</h3>
+        {
+          grant.exclusions.length ? (
+            <ul class="prose-kr">{grant.exclusions.map((e) => <li>{e}</li>)}</ul>
+          ) : (
+            <p class="text-muted">원문에서 확인된 제외 대상이 없습니다. 세부 제외 조건은 공식 공고문을 확인하세요.</p>
+          )
+        }
+      </section>
+
+      <section aria-labelledby="how" class="mt-6">
+        <h2 id="how" class="section-title">신청 방법</h2>
+        {
+          grant.howToApply.length ? (
+            <ol class="prose-kr">{grant.howToApply.map((s) => <li>{s}</li>)}</ol>
+          ) : (
+            <p class="text-muted">원문에 신청 방법이 정리되어 있지 않습니다. 공식 신청 페이지에서 확인하세요.</p>
+          )
+        }
+      </section>
+
+      <section aria-labelledby="docs" class="mt-6">
+        <h2 id="docs" class="section-title">필요 서류 체크리스트</h2>
+        <DocChecklist slug={grant.id} items={grant.documents} />
+      </section>
+
+      <AdSlot variant="detail" slot="in-article-2" />
+
+      {
+        grant.faq.length > 0 && (
+          <section aria-labelledby="faq" class="mt-6">
+            <h2 id="faq" class="section-title">자주 묻는 질문</h2>
+            {grant.faq.map((f) => (
+              <details class="faq">
+                <summary>{f.q}</summary>
+                <p>{f.a}</p>
+              </details>
+            ))}
+          </section>
+        )
+      }
+
+      <footer class="mt-8 grid gap-3 text-sm text-muted">
+        <p>
+          출처: {SOURCE_ATTRIBUTION[grant.source]} ·
+          <a href={grant.sourceUrl} target="_blank" rel="noopener noreferrer nofollow">원문 확인 ↗</a>
+        </p>
+        {
+          grant.ai.generated ? (
+            <p class="notice notice--info">
+              <strong>AI 요약</strong> — 이 페이지의 요약·체크리스트·FAQ는 AI가 공개된 원문을 바탕으로 정리한 것이며 오류가 있을 수 있습니다.
+              금액·일정·신청 URL은 원문 데이터를 그대로 사용합니다.
+            </p>
+          ) : (
+            <p class="notice notice--info">원문 정보를 바탕으로 간략히 정리한 페이지입니다. 자세한 내용은 공식 공고문을 확인하세요.</p>
+          )
+        }
+        <Disclaimer verifiedAt={grant.verifiedAt} />
+      </footer>
+    </article>
+
+    {!closedAtBuild && <SimilarGrants items={similar} today={today} />}
+    <div class="container-x"><AdSlot variant="detail" slot="in-article-3" /></div>
+  </main>
+
+  <script>
+    import '../../scripts/grant-page';
+  </script>
+</BaseLayout>

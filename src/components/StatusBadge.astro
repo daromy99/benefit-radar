@@ -1,0 +1,13 @@
+---
+import { statusBadgeHtml } from '../lib/card-html';
+import type { PeriodLike } from '../lib/status';
+
+interface Props {
+  period: PeriodLike;
+  today: string;
+  large?: boolean;
+}
+const { period, today, large = false } = Astro.props;
+---
+
+<Fragment set:html={statusBadgeHtml(period, today, large ? 'status-badge--lg' : '')} />

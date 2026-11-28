@@ -1,0 +1,44 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import Disclaimer from '../../components/Disclaimer.astro';
+import { breadcrumbLd } from '../../lib/jsonld';
+
+const refunds = (await getCollection('refunds')).sort((a, b) => a.data.order - b.data.order);
+const crumbs = [{ name: '홈', href: '/' }, { name: '숨은 환급금' }];
+---
+
+<BaseLayout
+  title="숨은 환급금 모음"
+  description="통신비·카드포인트·국세·지방세·건강보험료·휴면예금 등 기간 제한 없이 조회할 수 있는 환급금과 공식 조회처를 모았습니다."
+  path="/refunds"
+  jsonLd={[breadcrumbLd([{ name: '홈', path: '/' }, { name: '숨은 환급금', path: '/refunds' }])]}
+>
+  <Breadcrumbs items={crumbs} />
+  <main class="container-x py-6">
+    <h1 class="text-2xl sm:text-3xl font-extrabold">숨은 환급금 모음</h1>
+    <p class="mt-2 text-muted">내가 모르고 지나친 환급금이 있는지 공식 조회처에서 직접 확인해 보세요.</p>
+    <p class="notice notice--danger mt-4">
+      <strong>환급금 사칭 문자 주의</strong> — 문자·메신저로 온 링크를 누르지 말고, 아래 공식 사이트 주소로 직접 접속하세요. 수수료나 비밀번호를 요구하면 사기입니다.
+    </p>
+
+    <ul class="mt-6 grid gap-3 sm:grid-cols-2">
+      {
+        refunds.map((r) => (
+          <li class="relative rounded-xl border border-line p-4">
+            <h2 class="text-lg font-extrabold">
+              <a href={`/refunds/${r.id}`} class="text-ink no-underline after:absolute after:inset-0 after:content-['']">{r.data.title}</a>
+            </h2>
+            <p class="mt-1 text-sm">{r.data.summary}</p>
+            <p class="mt-2 text-xs text-muted">
+              조회처: {r.data.agency}
+              {r.data.reviewStatus === 'draft' && <span class="ml-1 rounded bg-amber-100 px-1.5 py-0.5 font-bold text-amber-900">검수 중</span>}
+            </p>
+          </li>
+        ))
+      }
+    </ul>
+    <div class="mt-8"><Disclaimer /></div>
+  </main>
+</BaseLayout>

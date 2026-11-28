@@ -1,0 +1,152 @@
+// 원천 텍스트 → 구조화 필드 정규화 (순수 함수).
+import { isValidYmd } from '../../src/lib/date';
+import type { Audience, BenefitType, Period, Region } from '../../src/lib/schema';
+
+export function stripHtml(s: string): string {
+  return s
+    .replace(/<br\s*\/?>/gi, '\n')
+    .replace(/<\/(p|div|li|tr)>/gi, '\n')
+    .replace(/<[^>]+>/g, '')
+    .replaceAll('&nbsp;', ' ')
+    .replaceAll('&amp;', '&')
+    .replaceAll('&lt;', '<')
+    .replaceAll('&gt;', '>')
+    .replaceAll('&quot;', '"')
+    .replace(/[ \t]+/g, ' ')
+    .replace(/\n\s*\n+/g, '\n')
+    .trim();
+}
+
+/** 줄바꿈·글머리표 기준으로 항목 분리. */
+export function splitLines(text: string, limit = 12): string[] {
+  return text
+    .split(/\r?\n|[○●•▶▪■□◦]/)
+    .map((s) => s.replace(/^[\s\-·*]+/, '').trim())
+    .filter(Boolean)
+    .slice(0, limit);
+}
+
+// ---------- 기간 ----------
+
+const DATE_RE = /(20\d{2})\s*[.\-/년]\s*(\d{1,2})\s*[.\-/월]\s*(\d{1,2})|(?<!\d)(20\d{2})(\d{2})(\d{2})(?!\d)/g;
+
+export function extractDates(text: string): string[] {
+  const out: string[] = [];
+  for (const m of text.matchAll(DATE_RE)) {
+    const [y, mo, d] = m[1] ? [m[1], m[2], m[3]] : [m[4], m[5], m[6]];
+    const ymd = `${y}-${mo.padStart(2, '0')}-${d.padStart(2, '0')}`;
+    if (isValidYmd(ymd)) out.push(ymd);
+  }
+  return out;
+}
+
+/** 엣지케이스 #1: 날짜가 아닌 기간 표현(상시/예산소진/별도 공지)을 보존. */
+export function parsePeriod(text: string | null | undefined): Period {
+  const rawText = (text ?? '').trim();
+  const base = { startDate: null, endDate: null, rawText };
+  if (!rawText) return { kind: 'unknown', ...base };
+
+  const dates = extractDates(rawText);
+  if (dates.length >= 2) {
+    let [start, end] = [dates[0], dates[1]];
+    if (end < start) [start, end] = [end, start];
+    return { kind: 'fixed', startDate: start, endDate: end, rawText };
+  }
+  if (/예산\s*(범위|소진)|소진\s*시|선착순|자금\s*소진/.test(rawText)) return { kind: 'budget', ...base };
+  if (/상시|연중|수시|365/.test(rawText)) return { kind: 'always', ...base };
+  if (dates.length === 1) {
+    const startOnly = /부터|시작|오픈/.test(rawText) && !/까지|마감/.test(rawText);
+    return startOnly
+      ? { kind: 'fixed', startDate: dates[0], endDate: null, rawText }
+      : { kind: 'fixed', startDate: null, endDate: dates[0], rawText };
+  }
+  return { kind: 'unknown', ...base };
+}
+
+// ---------- 지역 ----------
+
+const REGION_PREFIX: Array<[RegExp, Region]> = [
+  [/^전국|^전\s?지역|^중앙/, '전국'],
+  [/^서울/, '서울'],
+  [/^부산/, '부산'],
+  [/^대구/, '대구'],
+  [/^인천/, '인천'],
+  [/^광주/, '광주'],
+  [/^대전/, '대전'],
+  [/^울산/, '울산'],
+  [/^세종/, '세종'],
+  [/^경기/, '경기'],
+  [/^강원/, '강원'],
+  [/^충청?북|^충북/, '충북'],
+  [/^충청?남|^충남/, '충남'],
+  [/^전라?북|^전북/, '전북'],
+  [/^전라?남|^전남/, '전남'],
+  [/^경상?북|^경북/, '경북'],
+  [/^경상?남|^경남/, '경남'],
+  [/^제주/, '제주'],
+];
+
+/** 각 구간의 첫 단어로 시·도를 판정 (경기 '광주시' 가 광주광역시로 오인되지 않도록). */
+export function mapRegions(text: string | null | undefined): { regions: Region[]; regionDetail: string | null } {
+  const t = (text ?? '').trim();
+  if (!t) return { regions: ['전국'], regionDetail: null };
+  const regions: Region[] = [];
+  let detail: string | null = null;
+  const segments = t.split(/[,;/·|]+/).map((s) => s.trim()).filter(Boolean);
+  segments.forEach((seg, i) => {
+    const [first, second] = seg.split(/\s+/);
+    const hit = REGION_PREFIX.find(([re]) => re.test(first));
+    if (hit && !regions.includes(hit[1])) regions.push(hit[1]);
+    if (i === 0 && second && /^[가-힣]+(시|군|구)$/.test(second)) detail = second;
+  });
+  return { regions: regions.length ? regions : ['전국'], regionDetail: detail };
+}
+
+// ---------- 대상 / 유형 ----------
+
+const AUDIENCE_RULES: Array<[RegExp, Audience]> = [
+  [/직장인|근로자|재직|근로소득/, 'worker'],
+  [/소상공인|자영업|사업자|중소기업/, 'business'],
+  [/예비\s?창업/, 'founder'],
+  [/영유아|양육|출산|육아|학부모|임산부|자녀/, 'parent'],
+  [/청년/, 'youth'],
+  [/어르신|노인|시니어|고령|노년/, 'senior'],
+];
+
+export function mapAudiences(text: string | null | undefined): Audience[] {
+  const t = text ?? '';
+  return AUDIENCE_RULES.filter(([re]) => re.test(t)).map(([, a]) => a);
+}
+
+const BENEFIT_RULES: Array<[RegExp, BenefitType]> = [
+  [/현금|수당|지원금|환급|장려금|축하금|보조금|급여/, 'cash'],
+  [/바우처|교육|훈련|쿠폰|포인트|이용권/, 'voucher'],
+  [/대출|융자|금융|보증|이차보전|자금/, 'loan'],
+  [/창업|사업화|보육|입주/, 'startup'],
+];
+
+export function mapBenefitTypes(text: string | null | undefined): BenefitType[] {
+  const t = text ?? '';
+  return BENEFIT_RULES.filter(([re]) => re.test(t)).map(([, b]) => b);
+}
+
+// ---------- 금액 ----------
+
+const UNIT: Record<string, number> = { 억: 1e8, 천만: 1e7, 백만: 1e6, 만: 1e4, 천: 1e3 };
+const MONEY_RE = /((?:\d[\d,]*(?:\.\d+)?\s*(?:억|천만|백만|만|천)?\s*)+)원/g;
+
+/** "최대 1억 5천만원" → 150000000. 여러 금액이 있으면 최댓값. 없으면 null. */
+export function parseAmount(text: string | null | undefined): number | null {
+  if (!text) return null;
+  let max: number | null = null;
+  for (const m of text.matchAll(MONEY_RE)) {
+    let sum = 0;
+    for (const g of m[1].matchAll(/(\d[\d,]*(?:\.\d+)?)\s*(억|천만|백만|만|천)?/g)) {
+      const n = Number(g[1].replaceAll(',', ''));
+      if (Number.isNaN(n)) continue;
+      sum += n * (g[2] ? UNIT[g[2]] : 1);
+    }
+    if (sum > 0 && (max === null || sum > max)) max = Math.round(sum);
+  }
+  return max;
+}

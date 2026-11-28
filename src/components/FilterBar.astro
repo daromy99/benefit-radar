@@ -1,0 +1,39 @@
+---
+import { AUDIENCES, BENEFIT_TYPES } from '../lib/schema';
+import {
+  AUDIENCE_LABELS,
+  BENEFIT_LABELS,
+  REGION_CHIPS,
+  REGION_CHIP_LABELS,
+  STATUS_CHIPS,
+  STATUS_CHIP_LABELS,
+} from '../lib/labels';
+
+const groups = [
+  {
+    key: 'audiences',
+    legend: '대상',
+    chips: [{ value: '전체', label: '전체' }, ...AUDIENCES.map((a) => ({ value: a, label: AUDIENCE_LABELS[a] }))],
+  },
+  { key: 'regions', legend: '지역', chips: REGION_CHIPS.map((r) => ({ value: r, label: REGION_CHIP_LABELS[r] })) },
+  { key: 'types', legend: '유형', chips: BENEFIT_TYPES.map((t) => ({ value: t, label: BENEFIT_LABELS[t] })) },
+  { key: 'statuses', legend: '상태', chips: STATUS_CHIPS.map((s) => ({ value: s, label: STATUS_CHIP_LABELS[s] })) },
+] as const;
+---
+
+<div class="grid gap-3">
+  {
+    groups.map((g) => (
+      <fieldset class="min-w-0">
+        <legend class="mb-1.5 text-sm font-bold text-muted">{g.legend}</legend>
+        <div class="flex flex-wrap gap-2">
+          {g.chips.map((c) => (
+            <button type="button" class="chip" data-chip data-group={g.key} data-value={c.value} aria-pressed="false">
+              {c.label}
+            </button>
+          ))}
+        </div>
+      </fieldset>
+    ))
+  }
+</div>

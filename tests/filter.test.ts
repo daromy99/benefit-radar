@@ -1,0 +1,72 @@
+import { describe, expect, it } from 'vitest';
+import {
+  EMPTY_FILTER, filterGrants, normalizeText, parseQuery, serializeQuery, sortGrants, toggleChip,
+} from '../src/lib/filter';
+import { item } from './helpers';
+
+const T = '2026-11-28';
+const list = [
+  item({ id: 'a', title: '청년 월세', audiences: ['youth'], regions: ['서울'], benefitTypes: ['cash'], period: { kind: 'fixed', startDate: '2026-11-01', endDate: '2026-12-20' } }),
+  item({ id: 'b', title: '직장인 교육 바우처', audiences: ['worker'], regions: ['전국'], benefitTypes: ['voucher'] }),
+  item({ id: 'c', title: '부산 소상공인 융자', agency: '부산시', audiences: ['business'], regions: ['부산'], benefitTypes: ['loan'], period: { kind: 'fixed', startDate: '2026-11-01', endDate: '2026-12-01' } }),
+  item({ id: 'd', title: '마감된 사업', audiences: ['youth', 'worker'], regions: ['경기'], benefitTypes: ['cash', 'voucher'], period: { kind: 'fixed', startDate: '2026-09-01', endDate: '2026-10-01' } }),
+];
+const ids = (s: Parameters<typeof filterGrants>[1]) => filterGrants(list, s, T).map((g) => g.id);
+
+describe('filter', () => {
+  it('빈 필터는 전부', () => expect(ids(EMPTY_FILTER)).toEqual(['a', 'b', 'c', 'd']));
+  it('그룹 내 OR', () => expect(ids({ ...EMPTY_FILTER, audiences: ['youth', 'business'] })).toEqual(['a', 'c', 'd']));
+  it('그룹 간 AND', () => expect(ids({ ...EMPTY_FILTER, audiences: ['youth'], types: ['voucher'] })).toEqual(['d']));
+  it('지역 선택 시 전국 공고도 포함', () => expect(ids({ ...EMPTY_FILTER, regions: ['서울'] })).toEqual(['a', 'b']));
+  it('전국만 선택하면 전국 공고만', () => expect(ids({ ...EMPTY_FILTER, regions: ['전국'] })).toEqual(['b']));
+  it('기타 시·도 = 서울·경기·인천 외', () => expect(ids({ ...EMPTY_FILTER, regions: ['기타'] })).toEqual(['b', 'c']));
+  it('신청 가능만: 마감 제외 / 마감 임박: closing 만', () => {
+    expect(ids({ ...EMPTY_FILTER, statuses: ['open'] })).toEqual(['a', 'b', 'c']);
+    expect(ids({ ...EMPTY_FILTER, statuses: ['closing'] })).toEqual(['c']);
+    expect(filterGrants(list, { ...EMPTY_FILTER, statuses: ['closing'] }, '2026-11-25').map((g) => g.id)).toEqual(['c']);
+  });
+  it('텍스트 검색: 공백·기호 무시, 토큰 AND, 기관명 포함', () => {
+    expect(ids({ ...EMPTY_FILTER, q: '청년월세' })).toEqual(['a']);
+    expect(ids({ ...EMPTY_FILTER, q: '부산시' })).toEqual(['c']);
+    expect(ids({ ...EMPTY_FILTER, q: '교육 바우처' })).toEqual(['b']);
+    expect(ids({ ...EMPTY_FILTER, q: '없는검색어' })).toEqual([]);
+  });
+  it('normalizeText', () => expect(normalizeText('「청년」·월세 (A)')).toBe('청년월세a'));
+});
+
+describe('toggleChip', () => {
+  it('전체 는 대상 선택을 비운다', () => {
+    const s = toggleChip(toggleChip(EMPTY_FILTER, 'audiences', 'youth'), 'audiences', 'worker');
+    expect(s.audiences).toEqual(['youth', 'worker']);
+    expect(toggleChip(s, 'audiences', '전체').audiences).toEqual([]);
+  });
+  it('전국 은 다른 지역과 배타적', () => {
+    let s = toggleChip(EMPTY_FILTER, 'regions', '서울');
+    s = toggleChip(s, 'regions', '경기');
+    expect(s.regions).toEqual(['서울', '경기']);
+    s = toggleChip(s, 'regions', '전국');
+    expect(s.regions).toEqual(['전국']);
+    s = toggleChip(s, 'regions', '서울');
+    expect(s.regions).toEqual(['서울']);
+    expect(toggleChip(toggleChip(EMPTY_FILTER, 'regions', '전국'), 'regions', '전국').regions).toEqual([]);
+  });
+});
+
+describe('URL query', () => {
+  it('왕복 변환', () => {
+    const s = { q: '월세', audiences: ['youth'], regions: ['서울', '경기'], types: ['cash'], statuses: ['open'] };
+    expect(parseQuery(serializeQuery(s))).toEqual(s);
+    expect(serializeQuery(EMPTY_FILTER)).toBe('');
+  });
+  it('알 수 없는 값은 무시, 전국과 다른 지역 동시 지정 시 전국만', () => {
+    expect(parseQuery('?a=hacker,youth&r=전국,서울&t=zzz').audiences).toEqual(['youth']);
+    expect(parseQuery('?r=전국,서울').regions).toEqual(['전국']);
+    expect(parseQuery('?t=zzz').types).toEqual([]);
+  });
+});
+
+describe('sortGrants', () => {
+  it('임박 → 접수중 → 상시 → 마감 순', () => {
+    expect(sortGrants(list, '2026-11-25').map((g) => g.id)).toEqual(['c', 'a', 'b', 'd']);
+  });
+});

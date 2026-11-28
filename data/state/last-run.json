@@ -1,0 +1,44 @@
+{
+  "active": {
+    "after": 20,
+    "before": 20
+  },
+  "ai": {
+    "candidates": 0,
+    "deferred": 0,
+    "detailCalls": 0,
+    "failed": 0,
+    "processed": 0,
+    "provider": "mock",
+    "ungrounded": 0
+  },
+  "counts": {
+    "changed": 0,
+    "missed": 0,
+    "new": 0,
+    "purgedSamples": 0,
+    "reactivated": 0,
+    "removed": 0,
+    "unchanged": 20
+  },
+  "dryRun": false,
+  "failureReason": null,
+  "guard": {
+    "after": 20,
+    "before": 20,
+    "dropRatio": 0,
+    "ok": true,
+    "threshold": 0.3
+  },
+  "mode": "mock",
+  "ok": true,
+  "runAt": "2026-11-28T12:08:20.056Z",
+  "sources": {
+    "mock": {
+      "apiCalls": 0,
+      "fetched": 20,
+      "status": "ok"
+    }
+  },
+  "today": "2026-11-28"
+}

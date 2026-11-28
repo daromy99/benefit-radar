@@ -1,0 +1,34 @@
+---
+import { ADSENSE_CLIENT, ADSENSE_SLOT_DETAIL, ADSENSE_SLOT_LIST, IS_PRODUCTION } from '../lib/site';
+
+interface Props {
+  variant?: 'detail' | 'list';
+  /** 위치 식별자 (예: in-article-1) */
+  slot?: string;
+}
+const { variant = 'detail', slot = 'default' } = Astro.props;
+const adSlotId = variant === 'list' ? ADSENSE_SLOT_LIST : ADSENSE_SLOT_DETAIL;
+---
+
+{/* 높이를 먼저 예약(.ad-slot: 모바일 280px / 데스크톱 250px)해 광고 로드 시 레이아웃이 밀리지 않게 한다. Auto ads 는 사용하지 않는다. */}
+<aside class="ad-slot" data-variant={variant} data-slot={slot} aria-label="광고">
+  {
+    ADSENSE_CLIENT ? (
+      <ins
+        class="adsbygoogle"
+        style="display:block;min-height:inherit"
+        data-ad-client={ADSENSE_CLIENT}
+        data-ad-slot={adSlotId ?? undefined}
+        data-ad-format="auto"
+        data-full-width-responsive="true"
+      />
+    ) : !IS_PRODUCTION ? (
+      <div class="ad-placeholder" aria-hidden="true">광고 영역 ({slot})</div>
+    ) : null
+  }
+</aside>
+{
+  ADSENSE_CLIENT && (
+    <script is:inline>{`(window.adsbygoogle = window.adsbygoogle || []).push({});`}</script>
+  )
+}

@@ -1,0 +1,27 @@
+---
+import GrantCard from './GrantCard.astro';
+import type { GrantIndexItem } from '../lib/filter';
+
+interface Props {
+  items: GrantIndexItem[];
+  today: string;
+  heading?: string;
+  id?: string;
+}
+const { items, today, heading = '지금 신청 가능한 비슷한 지원금', id = 'similar' } = Astro.props;
+---
+
+<aside aria-labelledby={`${id}-h`} id={id} class="container-x my-8">
+  <h2 id={`${id}-h`} class="section-title">{heading}</h2>
+  {
+    items.length ? (
+      <div class="grant-list">
+        {items.map((it) => <GrantCard item={it} today={today} />)}
+      </div>
+    ) : (
+      <p class="text-muted">
+        지금 바로 비교할 만한 공고를 찾지 못했습니다. <a href="/?s=open">신청 가능한 지원금 전체 보기</a>
+      </p>
+    )
+  }
+</aside>

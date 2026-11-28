@@ -1,0 +1,166 @@
+// 홈 필터·검색·URL 동기화. 첫 24건은 SSR 로 이미 들어 있고, 나머지는 경량 인덱스를 지연 로딩한다.
+import { renderCardHtml } from '../lib/card-html';
+import { todayKST } from '../lib/date';
+import {
+  EMPTY_FILTER,
+  filterGrants,
+  isEmptyFilter,
+  parseQuery,
+  serializeQuery,
+  sortGrants,
+  toggleChip,
+  type FilterGroup,
+  type FilterState,
+  type GrantIndexItem,
+} from '../lib/filter';
+
+const PAGE = 24;
+const AD_EVERY = 8;
+const AD_MAX = 3;
+
+function init() {
+  const root = document.querySelector<HTMLElement>('[data-home]');
+  if (!root) return;
+  const list = root.querySelector<HTMLElement>('[data-grant-list]')!;
+  const countEl = root.querySelector<HTMLElement>('[data-result-count]')!;
+  const emptyEl = root.querySelector<HTMLElement>('[data-empty]')!;
+  const moreBtn = root.querySelector<HTMLButtonElement>('[data-more]')!;
+  const resetBtns = root.querySelectorAll<HTMLButtonElement>('[data-reset]');
+  const input = root.querySelector<HTMLInputElement>('[data-search]')!;
+  const chips = root.querySelectorAll<HTMLButtonElement>('[data-chip]');
+  const adTpl = root.querySelector<HTMLTemplateElement>('#ad-tpl');
+  const total = Number(root.dataset.total ?? 0);
+
+  let state: FilterState = parseQuery(location.search);
+  let index: GrantIndexItem[] | null = null;
+  let loading: Promise<GrantIndexItem[]> | null = null;
+  let filtered: GrantIndexItem[] = [];
+  let shown = list.querySelectorAll('.grant-card').length;
+  let stale = false; // SSR 목록이 아닌 클라이언트 목록으로 교체했는가
+
+  function loadIndex(): Promise<GrantIndexItem[]> {
+    if (index) return Promise.resolve(index);
+    loading ??= fetch('/grants-index.json')
+      .then((r) => {
+        if (!r.ok) throw new Error(`HTTP ${r.status}`);
+        return r.json() as Promise<GrantIndexItem[]>;
+      })
+      .then((j) => (index = j));
+    return loading;
+  }
+
+  function syncUI() {
+    chips.forEach((chip) => {
+      const group = chip.dataset.group as FilterGroup;
+      const value = chip.dataset.value ?? '';
+      const pressed = value === '전체' ? state.audiences.length === 0 : state[group].includes(value);
+      chip.setAttribute('aria-pressed', String(pressed));
+    });
+    if (input.value !== state.q) input.value = state.q;
+    resetBtns.forEach((b) => (b.hidden = isEmptyFilter(state)));
+  }
+
+  function renderList() {
+    const today = todayKST();
+    const parts: string[] = [];
+    let ads = 0;
+    filtered.slice(0, shown).forEach((it, i) => {
+      parts.push(renderCardHtml(it, today));
+      if ((i + 1) % AD_EVERY === 0 && ads < AD_MAX && adTpl) {
+        ads++;
+        parts.push(adTpl.innerHTML);
+      }
+    });
+    list.innerHTML = parts.join('');
+    stale = true;
+    countEl.textContent = `${filtered.length}개의 지원사업`;
+    emptyEl.hidden = filtered.length > 0;
+    list.hidden = filtered.length === 0;
+    const remaining = filtered.length - shown;
+    moreBtn.hidden = remaining <= 0;
+    moreBtn.textContent = `더 보기 (${Math.max(remaining, 0)}개 남음)`;
+    document.dispatchEvent(new CustomEvent('br:rendered'));
+    list.querySelectorAll('ins.adsbygoogle:not([data-adsbygoogle-status])').forEach(() => {
+      try {
+        ((window as unknown as { adsbygoogle: unknown[] }).adsbygoogle ||= []).push({});
+      } catch {
+        /* 광고 로드 실패는 무시 */
+      }
+    });
+  }
+
+  async function apply(history: 'push' | 'replace' | 'none') {
+    syncUI();
+    if (history !== 'none') {
+      const url = location.pathname + serializeQuery(state);
+      if (url !== location.pathname + location.search) {
+        history === 'push' ? window.history.pushState(null, '', url) : window.history.replaceState(null, '', url);
+      }
+    }
+    if (isEmptyFilter(state) && !index) {
+      // 아무 필터도 없고 인덱스도 아직 없으면 SSR 목록을 그대로 둔다.
+      if (stale) location.reload();
+      return;
+    }
+    try {
+      const items = await loadIndex();
+      const today = todayKST();
+      filtered = sortGrants(filterGrants(items, state, today), today);
+      shown = PAGE;
+      renderList();
+    } catch {
+      countEl.textContent = '목록을 불러오지 못했습니다. 새로고침해 주세요.';
+    }
+  }
+
+  chips.forEach((chip) =>
+    chip.addEventListener('click', () => {
+      state = toggleChip(state, chip.dataset.group as FilterGroup, chip.dataset.value ?? '');
+      void apply('push');
+    }),
+  );
+  resetBtns.forEach((b) =>
+    b.addEventListener('click', () => {
+      state = { ...EMPTY_FILTER };
+      void apply('push');
+    }),
+  );
+
+  let timer: number | undefined;
+  input.addEventListener('input', () => {
+    window.clearTimeout(timer);
+    timer = window.setTimeout(() => {
+      state = { ...state, q: input.value };
+      void apply('replace');
+    }, 250);
+  });
+  input.closest('form')?.addEventListener('submit', (e) => e.preventDefault());
+
+  moreBtn.addEventListener('click', async () => {
+    try {
+      const items = await loadIndex();
+      const today = todayKST();
+      filtered = sortGrants(filterGrants(items, state, today), today);
+      shown = Math.max(shown, 0) + PAGE;
+      renderList();
+    } catch {
+      countEl.textContent = '목록을 불러오지 못했습니다. 새로고침해 주세요.';
+    }
+  });
+
+  window.addEventListener('popstate', () => {
+    state = parseQuery(location.search);
+    void apply('none');
+  });
+
+  syncUI();
+  if (!isEmptyFilter(state)) void apply('none');
+  else {
+    // 필터가 없으면 유휴 시간에 인덱스를 미리 받아 '더 보기'를 즉시 동작시킨다.
+    const idle = (window as unknown as { requestIdleCallback?: (cb: () => void) => void }).requestIdleCallback;
+    const prefetch = () => void loadIndex().catch(() => undefined);
+    total > PAGE ? (idle ? idle(prefetch) : window.setTimeout(prefetch, 2500)) : undefined;
+  }
+}
+
+init();

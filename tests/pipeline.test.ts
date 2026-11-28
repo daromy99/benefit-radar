@@ -1,0 +1,162 @@
+import { mkdtempSync, readdirSync, rmSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { afterEach, beforeEach, describe, expect, it } from 'vitest';
+import { getStatus } from '../src/lib/status';
+import { readGrants } from '../scripts/lib/store';
+import { runSync } from '../scripts/sync';
+import type { GrantDraft, SourceAdapter } from '../scripts/sources/types';
+
+const TODAY = '2026-11-28';
+let dir: string;
+beforeEach(() => {
+  dir = mkdtempSync(join(tmpdir(), 'br-test-'));
+});
+afterEach(() => rmSync(dir, { recursive: true, force: true }));
+
+const base = () => ({ grantsDir: join(dir, 'grants'), stateDir: join(dir, 'state'), today: TODAY, log: () => {}, env: {} });
+
+describe('mock 파이프라인 (샘플 20건)', () => {
+  it('정확히 20건을 만들고 표 D 와 일치', async () => {
+    const { exitCode } = await runSync({ source: 'mock', ...base() });
+    expect(exitCode).toBe(0);
+    expect(readdirSync(join(dir, 'grants')).filter((f) => f.endsWith('.json'))).toHaveLength(20);
+
+    const grants = readGrants(join(dir, 'grants'));
+    const by = (n: string) => grants.find((g) => g.sourceId === n)!;
+    const st = (n: string) => getStatus(by(n).period, TODAY);
+
+    expect(grants.every((g) => g.isSample && g.source === 'sample' && g.id === `sample-${g.sourceId}`)).toBe(true);
+    expect(grants.every((g) => g.sourceUrl.startsWith('https://www.example.com/sample/'))).toBe(true);
+
+    // 상태 경계
+    expect(st('001')).toBe('always');
+    expect(st('002')).toBe('open');
+    expect(st('003')).toBe('closing');
+    expect(st('005')).toBe('budget');
+    expect(by('006').period.endDate).toBe(TODAY);
+    expect(st('006')).toBe('closing');
+    expect(st('008')).toBe('closed');
+    expect(st('010')).toBe('upcoming');
+    expect(st('013')).toBe('closed');
+    expect(st('019')).toBe('unknown');
+    expect(by('019').benefit.amountText).toBeNull();
+    expect(by('019').documents).toEqual([]);
+
+    // 대상·지역·유형
+    expect(by('006').audiences.sort()).toEqual(['worker', 'youth']);
+    expect(by('012').audiences.sort()).toEqual(['founder', 'youth']);
+    expect(by('020').audiences.sort()).toEqual(['senior', 'worker']);
+    expect(by('015').regions).toEqual(['서울']);
+    expect(by('015').regionDetail).toBe('강남구');
+    expect(by('016').regions).toEqual(['부산']);
+    expect(by('010').benefitTypes).toEqual(['startup']);
+    expect(by('004').benefitTypes).toEqual(['cash']);
+    expect(by('005').benefitTypes).toEqual(['voucher']);
+    expect(by('007').benefitTypes).toEqual(['loan']);
+    expect(by('020').title).toMatch(/「.*」/);
+
+    // 중복 그룹화: 같은 groupKey 지만 별개 공고
+    expect(by('015').groupKey).toBe(by('016').groupKey);
+    expect(by('015').id).not.toBe(by('016').id);
+
+    // AI(mock) 결과: 3줄 요약, grounded
+    expect(grants.every((g) => g.summary3.length === 3 && g.ai.generated && g.ai.grounded && g.indexable)).toBe(true);
+    expect(by('011').seriesKey).not.toBeNull();
+  });
+
+  it('두 번째 실행은 파일 내용이 바뀌지 않는다 (idempotent) + MAX_AI 상한', async () => {
+    await runSync({ source: 'mock', ...base() });
+    const second = await runSync({ source: 'mock', ...base() });
+    expect(second.report.counts).toMatchObject({ new: 0, changed: 0, unchanged: 20 });
+    expect(second.report.ai.candidates).toBe(0);
+
+    const capped = await runSync({ source: 'mock', ...base(), grantsDir: join(dir, 'g2'), maxAi: 5 });
+    expect(capped.report.ai.processed).toBe(5);
+    expect(capped.report.ai.deferred).toBe(15);
+    const g = readGrants(join(dir, 'g2'));
+    expect(g.filter((x) => x.ai.generated)).toHaveLength(5);
+    expect(g.filter((x) => !x.indexable)).toHaveLength(15);
+  });
+});
+
+function fakeAdapter(ids: string[], opts: { fail?: boolean } = {}): SourceAdapter<string> {
+  return {
+    id: 'fake',
+    sources: ['gov24'],
+    gate: () => ({ enabled: true }),
+    async fetchList() {
+      if (opts.fail) throw new Error('HTTP 500');
+      return { items: ids, apiCalls: 1 };
+    },
+    toDraft(id): GrantDraft {
+      return {
+        source: 'gov24',
+        sourceId: id,
+        sourceUrl: 'https://www.gov.kr/portal/x',
+        applyUrl: 'http://insecure.example.net/apply',
+        title: `테스트 지원사업 ${id}`,
+        agency: '테스트기관',
+        audiences: ['youth'],
+        regions: ['전국'],
+        regionDetail: null,
+        benefitTypes: ['cash'],
+        benefit: { headline: '지원합니다', amountText: null },
+        period: { kind: 'always', startDate: null, endDate: null, rawText: '상시' },
+        sections: { target: '', support: '', exclusions: '', documents: '', howTo: '' },
+        isSample: false,
+      };
+    },
+  };
+}
+const ids = (n: number) => Array.from({ length: n }, (_, i) => String(100 + i));
+
+describe('라이프사이클·가드', () => {
+  it('미수신 3회 연속이어야 removed, 불량 applyUrl 은 제거', async () => {
+    const run = (list: string[]) => runSync({ source: 'real', ...base(), ai: null, adapters: [fakeAdapter(list)] });
+    await run(ids(20));
+    expect(readGrants(join(dir, 'grants'))[0].applyUrl).toBeNull();
+    const one = ids(20).slice(1); // 100 이 빠짐
+    await run(one);
+    await run(one);
+    let g = readGrants(join(dir, 'grants')).find((x) => x.sourceId === '100')!;
+    expect(g).toMatchObject({ missCount: 2, lifecycle: 'active' });
+    await run(one);
+    g = readGrants(join(dir, 'grants')).find((x) => x.sourceId === '100')!;
+    expect(g).toMatchObject({ missCount: 3, lifecycle: 'removed' });
+    await run(ids(20)); // 복귀
+    g = readGrants(join(dir, 'grants')).find((x) => x.sourceId === '100')!;
+    expect(g).toMatchObject({ missCount: 0, lifecycle: 'active' });
+  });
+
+  it('소스 수집 실패 시 missCount 를 올리지 않는다', async () => {
+    await runSync({ source: 'real', ...base(), ai: null, adapters: [fakeAdapter(ids(12))] });
+    const failed = await runSync({ source: 'real', ...base(), ai: null, adapters: [fakeAdapter([], { fail: true })] });
+    expect(failed.exitCode).toBe(0);
+    expect(failed.report.sources.fake.status).toBe('failed');
+    expect(readGrants(join(dir, 'grants')).every((g) => g.missCount === 0 && g.lifecycle === 'active')).toBe(true);
+  });
+
+  it('활성 건수가 30% 넘게 줄면 exit 1 이고 파일을 건드리지 않는다', async () => {
+    await runSync({ source: 'real', ...base(), ai: null, adapters: [fakeAdapter(ids(20))] });
+    const r = await runSync({ source: 'real', ...base(), ai: null, adapters: [fakeAdapter(ids(20))], dryRun: false });
+    expect(r.exitCode).toBe(0);
+    // 20 → 12 신규 목록(8건 미수신): 미수신은 missCount 만 오르므로 활성 감소 없음 → 가드는 removed 가 쌓일 때 작동.
+    // 직접 가드 시나리오: 3회 누적 후 한 번에 removed 가 30% 를 넘는 경우
+    const few = ids(20).slice(0, 12);
+    await runSync({ source: 'real', ...base(), ai: null, adapters: [fakeAdapter(few)] });
+    await runSync({ source: 'real', ...base(), ai: null, adapters: [fakeAdapter(few)] });
+    const guarded = await runSync({ source: 'real', ...base(), ai: null, adapters: [fakeAdapter(few)] });
+    expect(guarded.exitCode).toBe(1);
+    expect(guarded.report.guard.ok).toBe(false);
+    expect(readGrants(join(dir, 'grants')).filter((g) => g.lifecycle === 'removed')).toHaveLength(0);
+  });
+
+  it('real 모드는 샘플 파일을 정리한다', async () => {
+    await runSync({ source: 'mock', ...base() });
+    expect(readGrants(join(dir, 'grants'))).toHaveLength(20);
+    const r = await runSync({ source: 'real', ...base(), ai: null, adapters: [fakeAdapter(ids(3))] });
+    expect(r.report.counts.purgedSamples).toBe(20);
+    expect(readGrants(join(dir, 'grants')).every((g) => !g.isSample)).toBe(true);
+  });
+});

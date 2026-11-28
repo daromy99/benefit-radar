@@ -1,0 +1,12 @@
+---
+import { renderCardHtml } from '../lib/card-html';
+import type { GrantIndexItem } from '../lib/filter';
+
+interface Props {
+  item: GrantIndexItem;
+  today: string;
+}
+const { item, today } = Astro.props;
+---
+
+<Fragment set:html={renderCardHtml(item, today)} />

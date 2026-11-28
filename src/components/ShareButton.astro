@@ -1,0 +1,12 @@
+---
+interface Props {
+  title: string;
+  url: string;
+}
+const { title, url } = Astro.props;
+---
+
+<button type="button" class="btn btn-secondary" data-share data-title={title} data-url={url}>
+  <span aria-hidden="true">↗</span> 공유하기
+</button>
+<span data-share-msg role="status" aria-live="polite" class="text-sm text-muted"></span>

@@ -1,0 +1,87 @@
+---
+import { getCollection, render } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import Disclaimer from '../../components/Disclaimer.astro';
+import AdSlot from '../../components/AdSlot.astro';
+import ShareButton from '../../components/ShareButton.astro';
+import { breadcrumbLd } from '../../lib/jsonld';
+import { absoluteUrl } from '../../lib/site';
+
+export async function getStaticPaths() {
+  const refunds = await getCollection('refunds');
+  return refunds.map((entry) => ({ params: { slug: entry.id }, props: { entry } }));
+}
+
+const { entry } = Astro.props;
+const r = entry.data;
+const { Content } = await render(entry);
+const path = `/refunds/${entry.id}`;
+const crumbs = [{ name: '홈', href: '/' }, { name: '숨은 환급금', href: '/refunds' }, { name: r.title }];
+const ld = {
+  '@context': 'https://schema.org',
+  '@type': 'WebPage',
+  name: r.title,
+  url: absoluteUrl(path),
+  inLanguage: 'ko-KR',
+  dateModified: r.updatedAt,
+  description: r.summary,
+};
+---
+
+<BaseLayout
+  title={r.title}
+  description={r.summary}
+  path={path}
+  noindex={r.reviewStatus !== 'verified'}
+  jsonLd={[breadcrumbLd(crumbs.map((c) => ({ name: c.name, path: c.href ?? path }))), ld]}
+>
+  <Breadcrumbs items={crumbs} />
+  <main data-grant-page class="container-x py-6">
+    <article>
+      <header>
+        <h1 class="text-2xl sm:text-3xl font-extrabold">{r.title}</h1>
+        <p class="mt-2 text-sm text-muted">
+          조회처: {r.agency} · <time datetime={r.updatedAt}>기준일 {r.updatedAt.replaceAll('-', '.')}</time>
+        </p>
+        {r.reviewStatus === 'draft' && (
+          <p class="notice mt-3">이 안내는 운영자 검수 중인 초안입니다. 반드시 공식 사이트에서 최종 확인하세요.</p>
+        )}
+        <p class="mt-3">{r.summary}</p>
+        <div class="mt-4 flex flex-wrap items-center gap-2">
+          <a class="btn btn-primary" href={r.officialUrl} target="_blank" rel="noopener noreferrer nofollow">{r.officialName} 바로가기 ↗</a>
+          <ShareButton title={r.title} url={absoluteUrl(path)} />
+        </div>
+      </header>
+
+      <p class="notice notice--danger mt-6">
+        <strong>환급금 사칭 문자 주의</strong> — 문자 속 링크·앱 설치 요구, 수수료 선입금 요구는 사기입니다. 공식 주소를 직접 입력해 접속하세요.
+      </p>
+
+      <section aria-labelledby="how" class="mt-8">
+        <h2 id="how" class="section-title">조회·신청 방법</h2>
+        <ol class="prose-kr">{r.howTo.map((s) => <li>{s}</li>)}</ol>
+      </section>
+
+      <AdSlot variant="detail" slot="refund-1" />
+
+      <section aria-labelledby="elig" class="mt-6">
+        <h2 id="elig" class="section-title">대상</h2>
+        <p>{r.eligibility}</p>
+      </section>
+
+      <section aria-labelledby="caution" class="mt-6">
+        <h2 id="caution" class="section-title">주의할 점</h2>
+        <p>{r.cautions}</p>
+      </section>
+
+      <section class="prose-kr mt-6"><Content /></section>
+
+      <div class="mt-8"><Disclaimer verifiedAt={r.updatedAt} /></div>
+    </article>
+    <AdSlot variant="detail" slot="refund-2" />
+  </main>
+  <script>
+    import '../../scripts/grant-page';
+  </script>
+</BaseLayout>

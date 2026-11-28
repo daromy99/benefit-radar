@@ -1,0 +1,35 @@
+{
+  "name": "benefit-radar",
+  "type": "module",
+  "version": "0.1.0",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "test": "vitest run",
+    "sync": "tsx scripts/sync.ts",
+    "sync:mock": "tsx scripts/sync.ts --source=mock",
+    "check": "astro check",
+    "deploy": "wrangler deploy",
+    "og": "tsx scripts/make-og.ts"
+  },
+  "dependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@astrojs/sitemap": "^3.7.6",
+    "@tailwindcss/vite": "^4.3.5",
+    "astro": "^7.4.13",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^6.0.3"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "sharp": "^0.35.5",
+    "tsx": "^4.23.15",
+    "vitest": "^5.1.2",
+    "wrangler": "^4.169.0"
+  }
+}

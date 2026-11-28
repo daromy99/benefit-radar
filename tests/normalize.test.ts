@@ -1,0 +1,74 @@
+import { describe, expect, it } from 'vitest';
+import { groupKey, normalizeTitle, seriesKey } from '../scripts/lib/dedup';
+import { mapAudiences, mapBenefitTypes, mapRegions, parseAmount, parsePeriod, splitLines } from '../scripts/lib/normalize';
+
+describe('parsePeriod', () => {
+  it('날짜 범위 (여러 표기)', () => {
+    expect(parsePeriod('2026.12.01 ~ 2026.12.20')).toMatchObject({ kind: 'fixed', startDate: '2026-12-01', endDate: '2026-12-20' });
+    expect(parsePeriod('20261201 ~ 20261220')).toMatchObject({ kind: 'fixed', startDate: '2026-12-01', endDate: '2026-12-20' });
+    expect(parsePeriod('2026년 3월 5일 ~ 2026년 4월 1일')).toMatchObject({ startDate: '2026-03-05', endDate: '2026-04-01' });
+    expect(parsePeriod('2026-12-20 ~ 2026-12-01')).toMatchObject({ startDate: '2026-12-01', endDate: '2026-12-20' });
+  });
+  it('상시·예산소진·미정 + rawText 보존', () => {
+    expect(parsePeriod('상시 접수')).toMatchObject({ kind: 'always', rawText: '상시 접수' });
+    expect(parsePeriod('연중')).toMatchObject({ kind: 'always' });
+    expect(parsePeriod('예산 소진 시까지')).toMatchObject({ kind: 'budget' });
+    expect(parsePeriod('2026.03.01 ~ 예산 소진 시까지')).toMatchObject({ kind: 'budget' });
+    expect(parsePeriod('별도 공지')).toMatchObject({ kind: 'unknown', rawText: '별도 공지' });
+    expect(parsePeriod('')).toMatchObject({ kind: 'unknown' });
+    expect(parsePeriod(undefined)).toMatchObject({ kind: 'unknown' });
+  });
+  it('단일 날짜: 까지 → 마감일, 부터 → 시작일 / 존재하지 않는 날짜는 무시', () => {
+    expect(parsePeriod('2026.12.31까지')).toMatchObject({ kind: 'fixed', startDate: null, endDate: '2026-12-31' });
+    expect(parsePeriod('2026.12.01부터')).toMatchObject({ kind: 'fixed', startDate: '2026-12-01', endDate: null });
+    expect(parsePeriod('2026.02.30 ~ 2026.03.10')).toMatchObject({ kind: 'fixed', endDate: '2026-03-10' });
+  });
+});
+
+describe('parseAmount', () => {
+  it('한국어 금액 단위', () => {
+    expect(parseAmount('최대 300만원')).toBe(3_000_000);
+    expect(parseAmount('최대 2,000만원 (연 2%대 금리)')).toBe(20_000_000);
+    expect(parseAmount('월 최대 20만원 (최대 12개월)')).toBe(200_000);
+    expect(parseAmount('최대 1억 5천만원')).toBe(150_000_000);
+    expect(parseAmount('5,000원')).toBe(5000);
+    expect(parseAmount('무료')).toBeNull();
+    expect(parseAmount(null)).toBeNull();
+  });
+});
+
+describe('매핑', () => {
+  it('지역: 시·도 + 시군구, 경기 광주시 오인 방지', () => {
+    expect(mapRegions('서울특별시 강남구')).toEqual({ regions: ['서울'], regionDetail: '강남구' });
+    expect(mapRegions('경기도 광주시')).toEqual({ regions: ['경기'], regionDetail: '광주시' });
+    expect(mapRegions('전국').regions).toEqual(['전국']);
+    expect(mapRegions('서울, 경기').regions).toEqual(['서울', '경기']);
+    expect(mapRegions('충청북도 청주시').regions).toEqual(['충북']);
+    expect(mapRegions('').regions).toEqual(['전국']);
+  });
+  it('대상·유형', () => {
+    expect(mapAudiences('예비창업자 및 청년')).toEqual(['founder', 'youth']);
+    expect(mapAudiences('소상공인')).toEqual(['business']);
+    expect(mapBenefitTypes('현금 지급')).toEqual(['cash']);
+    expect(mapBenefitTypes('융자(대출)')).toEqual(['loan']);
+  });
+  it('splitLines', () => expect(splitLines('○ 신분증\n- 통장 사본\n\n')).toEqual(['신분증', '통장 사본']));
+});
+
+describe('dedup', () => {
+  it('지역만 다른 공고(#15/#16)는 같은 groupKey', () => {
+    const a = groupKey('강남구 아이맞이 출산축하금 지원', { regionDetail: '강남구' });
+    const b = groupKey('해운대구 아이맞이 출산축하금 지원', { regionDetail: '해운대구' });
+    expect(a).toBe(b);
+    expect(a).toBe('아이맞이출산축하금지원');
+  });
+  it('다른 사업은 다른 key, 시·도명·연도는 제거', () => {
+    expect(groupKey('청년 월세 지원')).not.toBe(groupKey('청년 교육 바우처'));
+    expect(groupKey('서울특별시 2026년 청년 월세 지원')).toBe(groupKey('2027년 부산 청년 월세 지원'));
+  });
+  it('seriesKey 는 연도가 있을 때만, 연도가 달라도 같은 키', () => {
+    expect(seriesKey('청년 월세 지원', 'gov24')).toBeNull();
+    expect(seriesKey('2026년 창업 패키지', 'kstartup')).toBe(seriesKey('2027년 창업 패키지', 'kstartup'));
+    expect(normalizeTitle('「A」·(b) 2026년 c')).toBe('abc');
+  });
+});
