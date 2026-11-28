@@ -4,9 +4,9 @@ import { mkdirSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { todayKST } from '../src/lib/date';
-import { getStatus } from '../src/lib/status';
+import { getStatus, type Status } from '../src/lib/status';
 import { AiOutputSchema, GrantSchema, type Grant } from '../src/lib/schema';
-import { GeminiProvider } from './ai/gemini';
+import { GeminiProvider, RateLimitError } from './ai/gemini';
 import { checkGrounding } from './ai/grounding';
 import { MockAiProvider } from './ai/mock';
 import { buildSourceText, toAiInput, type AiProvider } from './ai/provider';
@@ -32,6 +32,10 @@ export interface SyncOptions {
   grantsDir: string;
   stateDir: string;
   maxAi: number;
+  /** AI 가공 시간 예산(분). 초과하면 새 항목을 시작하지 않는다 (기본 40) */
+  aiTimeBudgetMin: number;
+  /** 시간 측정용 시계 (테스트 주입) */
+  now: () => number;
   /** 마감 후 이 일수를 초과해 지난 공고는 수집·보관하지 않는다 (기본 30) */
   closedRetentionDays: number;
   env: Record<string, string | undefined>;
@@ -57,7 +61,7 @@ export interface SyncReport {
   dryRun: boolean;
   sources: Record<string, SourceReport>;
   counts: { new: number; changed: number; unchanged: number; missed: number; removed: number; reactivated: number; purgedSamples: number; prunedClosed: number };
-  ai: { provider: string | null; candidates: number; processed: number; deferred: number; failed: number; ungrounded: number; detailCalls: number };
+  ai: { provider: string | null; candidates: number; processed: number; deferred: number; failed: number; ungrounded: number; detailCalls: number; rateLimited: number; stoppedReason: 'quota' | 'time' | null };
   active: { before: number; after: number };
   guard: DropGuardResult;
   ok: boolean;
@@ -93,17 +97,18 @@ export function minimalContent(d: GrantDraft): Content {
   };
 }
 
-/** AI 가공 우선순위: 마감 임박(신청 가능한 fixed) > 신규 > 인기 카테고리. 낮을수록 먼저. */
+const STATUS_RANK: Record<Status, number> = { closing: 0, open: 1, budget: 2, always: 3, upcoming: 4, unknown: 5, closed: 6 };
+
+/** AI 가공 우선순위 (낮을수록 먼저): 상태(마감임박>접수중>예산소진시>상시>접수예정>미정>마감) → 마감일 빠른 순 → 신규 → 인기 유형. */
 export function aiPriority(f: { draft: GrantDraft; existing?: Grant }, today: string): [number, string, number, number] {
   const status = getStatus(f.draft.period, today);
-  const urgency = status === 'closing' ? 0 : status === 'open' && f.draft.period.endDate ? 1 : status === 'closed' ? 4 : 2;
   const endKey = f.draft.period.endDate ?? '9999-99-99';
   const isNew = f.existing ? 1 : 0;
   const popular = ['cash', 'voucher', 'loan', 'housing', 'startup'].findIndex((t) => f.draft.benefitTypes.includes(t as never));
-  return [urgency, endKey, isNew, popular === -1 ? 9 : popular];
+  return [STATUS_RANK[status], endKey, isNew, popular === -1 ? 9 : popular];
 }
 
-function comparePriority(a: [number, string, number, number], b: [number, string, number, number]): number {
+export function comparePriority(a: [number, string, number, number], b: [number, string, number, number]): number {
   return a[0] - b[0] || a[1].localeCompare(b[1]) || a[2] - b[2] || a[3] - b[3];
 }
 
@@ -115,9 +120,15 @@ function defaultProvider(opts: SyncOptions, aiFlag?: string): AiProvider | null 
       opts.log('[ai] GEMINI_API_KEY 없음 → AI 가공 건너뜀 (원문 기반 최소 요약 사용)');
       return null;
     }
-    return new GeminiProvider(opts.env.GEMINI_API_KEY);
+    return new GeminiProvider(opts.env.GEMINI_API_KEY, { rpm: opts.env.GEMINI_RPM });
   }
   return null;
+}
+
+/** AI_TIME_BUDGET_MIN 파싱: 유효하지 않거나 ≤0 이면 40. */
+export function parseTimeBudget(raw: string | undefined): number {
+  const n = Number(raw);
+  return Number.isFinite(n) && n > 0 ? n : 40;
 }
 
 export async function runSync(partial: Partial<SyncOptions> & { source: 'mock' | 'real'; aiFlag?: string }): Promise<{ report: SyncReport; exitCode: number }> {
@@ -128,6 +139,8 @@ export async function runSync(partial: Partial<SyncOptions> & { source: 'mock' |
     grantsDir: join(ROOT, 'src/content/grants'),
     stateDir: join(ROOT, 'data/state'),
     maxAi: Number(partial.env?.MAX_AI_ITEMS_PER_RUN ?? process.env.MAX_AI_ITEMS_PER_RUN) || 50,
+    aiTimeBudgetMin: parseTimeBudget(partial.env?.AI_TIME_BUDGET_MIN ?? process.env.AI_TIME_BUDGET_MIN),
+    now: Date.now,
     closedRetentionDays: parseRetentionDays(partial.env?.CLOSED_RETENTION_DAYS ?? process.env.CLOSED_RETENTION_DAYS),
     env: process.env,
     log: console.log,
@@ -146,7 +159,7 @@ export async function runSync(partial: Partial<SyncOptions> & { source: 'mock' |
     dryRun: opts.dryRun,
     sources: {},
     counts: { new: 0, changed: 0, unchanged: 0, missed: 0, removed: 0, reactivated: 0, purgedSamples: 0, prunedClosed: 0 },
-    ai: { provider: null, candidates: 0, processed: 0, deferred: 0, failed: 0, ungrounded: 0, detailCalls: 0 },
+    ai: { provider: null, candidates: 0, processed: 0, deferred: 0, failed: 0, ungrounded: 0, detailCalls: 0, rateLimited: 0, stoppedReason: null },
     active: { before: 0, after: 0 },
     guard: checkDropGuard(0, 0),
     ok: true,
@@ -250,7 +263,19 @@ export async function runSync(partial: Partial<SyncOptions> & { source: 'mock' |
     | { kind: 'failed' };
   const outcomes = new Map<string, Outcome>();
 
-  for (const f of selected) {
+  const startedAt = opts.now();
+  const budgetMs = opts.aiTimeBudgetMin * 60_000;
+  let consecutiveRateLimited = 0;
+  let stopReason: 'quota' | 'time' | null = null;
+
+  for (let i = 0; i < selected.length; i++) {
+    const f = selected[i];
+    if (opts.now() - startedAt > budgetMs) {
+      stopReason = 'time';
+      report.ai.deferred += selected.length - i;
+      log(`[ai] 시간 예산(${opts.aiTimeBudgetMin}분)을 초과해 이번 실행의 AI 가공을 중단합니다 (남은 ${selected.length - i}건은 다음 실행으로 이월)`);
+      break;
+    }
     try {
       let sections = f.draft.sections;
       if (f.adapter.fetchDetail) {
@@ -278,12 +303,26 @@ export async function runSync(partial: Partial<SyncOptions> & { source: 'mock' |
         outcomes.set(f.id, { kind: 'ok', content: parsed.data });
       }
       report.ai.processed++;
+      consecutiveRateLimited = 0;
     } catch (e) {
       report.ai.failed++;
       log(`[${f.id}] AI 가공 실패: ${(e as Error).message}`);
       outcomes.set(f.id, { kind: 'failed' });
+      if (e instanceof RateLimitError) {
+        report.ai.rateLimited++;
+        if (++consecutiveRateLimited >= 3) {
+          stopReason = 'quota';
+          const rest = selected.length - i - 1;
+          report.ai.deferred += rest;
+          log(`[ai] 호출 한도 초과가 계속되어 이번 실행의 AI 가공을 중단합니다 (남은 ${rest}건은 다음 실행으로 이월)`);
+          break;
+        }
+      } else {
+        consecutiveRateLimited = 0;
+      }
     }
   }
+  report.ai.stoppedReason = stopReason;
 
   // ---------- 최종 Grant 조립 ----------
   const finals: Grant[] = freshs.map((f) => {
@@ -359,7 +398,7 @@ export async function runSync(partial: Partial<SyncOptions> & { source: 'mock' |
   }
 
   log(
-    `[done] 신규 ${report.counts.new} / 변경 ${report.counts.changed} / 동일 ${report.counts.unchanged} / 미수신 ${report.counts.missed} / removed ${report.counts.removed} · AI ${report.ai.processed}건(이월 ${report.ai.deferred}, 실패 ${report.ai.failed}, grounding 실패 ${report.ai.ungrounded})`,
+    `[done] 신규 ${report.counts.new} / 변경 ${report.counts.changed} / 동일 ${report.counts.unchanged} / 미수신 ${report.counts.missed} / removed ${report.counts.removed} · AI ${report.ai.processed}건(이월 ${report.ai.deferred}, 실패 ${report.ai.failed}, 한도초과 ${report.ai.rateLimited}, grounding 실패 ${report.ai.ungrounded})`,
   );
   return { report, exitCode: report.ok ? 0 : 1 };
 }

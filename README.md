@@ -40,12 +40,16 @@ npm run dev         # http://localhost:4321
 | `BIZINFO_KEY` | Secret | 기업마당 API 인증키(crtfcKey) |
 | `GEMINI_API_KEY` | Secret | Gemini API 키 (없으면 AI 가공 생략, 원문 기반 최소 요약 + noindex) |
 | `MAX_AI_ITEMS_PER_RUN` | Variable | 1회 AI 가공 상한 (기본 50) |
+| `GEMINI_RPM` | Variable | Gemini 분당 호출 수 (기본 15 → 호출 간 4초). 429 시 대기 후 최대 3회 재시도 |
+| `AI_TIME_BUDGET_MIN` | Variable | AI 가공 시간 예산(분, 기본 40). 초과 시 남은 건은 다음 실행으로 이월 |
 | `CLOSED_RETENTION_DAYS` | Variable | 마감 후 보관 일수 (기본 30). 초과분은 수집하지 않고 기존 파일도 삭제 |
 | `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID` | Secret | Workers 배포 (토큰: Workers 편집 권한) |
 | `SITE_ENV` | 빌드 | `production` 이면 샘플 포함 시 빌드 실패, noindex 해제 |
 | `PUBLIC_SITE_URL` | Variable | canonical·sitemap·OG 의 기준 URL |
 | `PUBLIC_ADSENSE_CLIENT` (+ `PUBLIC_ADSENSE_SLOT_DETAIL/LIST`) | Variable | 애드센스 승인 후 설정. 비면 광고 미렌더(자리만 예약) |
 | `PUBLIC_CONTACT_EMAIL`, `GEMINI_MODEL` | Variable | 문의 이메일, 사용 모델(기본 gemini-3.5-flash-lite) |
+
+**초기 AI 집중 가공**: 처음 2~3일은 Variable `MAX_AI_ITEMS_PER_RUN=350` 으로 올려 마감 임박·접수중 공고부터 가공하고, 끝나면 이 Variable 을 지워 기본값(50)으로 되돌립니다. 429 가 계속되면 Gemini 무료 등급 한도일 수 있으니 `GEMINI_RPM` 을 낮추거나 결제 등급을 확인하세요. 3건 연속 한도 초과 시 그날 AI 가공은 중단되고 남은 건은 다음 실행으로 이월됩니다.
 
 키가 없는 소스는 로그에 "건너뜀"만 남기고 실패로 처리하지 않습니다.
 

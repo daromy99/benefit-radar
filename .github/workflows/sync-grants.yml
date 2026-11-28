@@ -25,7 +25,7 @@ permissions:
 jobs:
   sync:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
     env:
       # secrets 는 if: 에서 직접 못 쓰므로 존재 여부만 노출
       HAS_CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN != '' && secrets.CLOUDFLARE_ACCOUNT_ID != '' }}
@@ -48,6 +48,9 @@ jobs:
           # 비워 두면 scripts/ai/gemini.ts 의 기본값(gemini-3.5-flash-lite) 사용
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL || secrets.GEMINI_MODEL }}
           MAX_AI_ITEMS_PER_RUN: ${{ vars.MAX_AI_ITEMS_PER_RUN || secrets.MAX_AI_ITEMS_PER_RUN || '50' }}
+          # Gemini 분당 호출 수(호출 간격 = 60/RPM 초)와 AI 가공 시간 예산(분)
+          GEMINI_RPM: ${{ vars.GEMINI_RPM || secrets.GEMINI_RPM || '15' }}
+          AI_TIME_BUDGET_MIN: ${{ vars.AI_TIME_BUDGET_MIN || secrets.AI_TIME_BUDGET_MIN || '40' }}
           # 마감일이 이 일수보다 오래 지난 공고는 저장하지 않고 기존 파일도 정리
           CLOSED_RETENTION_DAYS: ${{ vars.CLOSED_RETENTION_DAYS || secrets.CLOSED_RETENTION_DAYS || '30' }}
         run: |
