@@ -114,3 +114,45 @@ describe('dedup', () => {
     expect(normalizeTitle('「A」·(b) 2026년 c')).toBe('abc');
   });
 });
+
+describe('parsePeriod — 신청 불필요(자동 적용) 계열', () => {
+  it.each([
+    '신청불필요',
+    '신청 불필요',
+    '신청불요',
+    '별도의 신청절차가 없음',
+    '개인 신청절차 없음',
+    '별도의 신청절차가 필요없음',
+    '별도 신청 불필요',
+    '별도 신청 필요없음',
+    '별도신청없이 대상자 선정시 지급',
+    '해당 서비스는 신청없이 자격대상자에게 자동적으로 제공됩니다.',
+    '장수어르신의 생일이 속한 달에 자동지급',
+    '4월~11월(별도 신청 절차 없음)',
+    '설, 추석(신청불요)',
+  ])('%s → always + noApply, 원문 보존', (text) => {
+    expect(parsePeriod(text)).toMatchObject({ kind: 'always', noApply: true, rawText: text });
+  });
+
+  it('신청이 필요 없다는 뜻이 아닌 표현은 건드리지 않는다', () => {
+    for (const text of ['별도 신청기간 없음', '신청시기 없음', '해당없음', '2026년 신규모집 계획 없음', '별도 공지', '신청기간 없음']) {
+      expect(parsePeriod(text).noApply).toBeUndefined();
+    }
+    expect(parsePeriod('별도 신청기간 없음').kind).toBe('unknown');
+  });
+
+  it('예산 소진 표현이 함께 있으면 budget 을 유지하되 noApply 를 표시', () => {
+    expect(parsePeriod('별도의 신청절차가 없음(사업예산 범위 내 서비스 지원)')).toMatchObject({ kind: 'budget', noApply: true });
+  });
+
+  it('날짜가 있으면 fixed 를 유지하고 noApply 만 표시', () => {
+    expect(parsePeriod('신청불필요 (2026.01.01 ~ 2026.12.31)')).toMatchObject({
+      kind: 'fixed', startDate: '2026-01-01', endDate: '2026-12-31', noApply: true,
+    });
+  });
+
+  it('noApply 가 아닌 기간에는 noApply 키가 없다 (기존 sourceHash 유지)', () => {
+    expect('noApply' in parsePeriod('상시신청')).toBe(false);
+    expect('noApply' in parsePeriod('2026.12.01 ~ 2026.12.20')).toBe(false);
+  });
+});

@@ -48,7 +48,8 @@ const periodText =
   grant.period.kind === 'fixed' && (grant.period.startDate || grant.period.endDate)
     ? `${grant.period.startDate ? formatDotted(grant.period.startDate) : ''} ~ ${grant.period.endDate ? formatDotted(grant.period.endDate) : ''}`
     : grant.period.rawText || '공식 공고에서 확인';
-const noindex = !grant.indexable || grant.lifecycle !== 'active';
+const noApply = grant.period.noApply === true;
+const noindex =!grant.indexable || grant.lifecycle !== 'active';
 const description = `${grant.summary3[0]} ${grant.summary3[1]}`.slice(0, 150);
 const dash = '공식 공고문에서 확인하세요';
 ---
@@ -86,9 +87,20 @@ const dash = '공식 공고문에서 확인하세요';
           <span class="text-sm text-muted">{grant.agency} · {regionText}</span>
           <time datetime={grant.verifiedAt} class="text-sm text-muted">기준일 {formatDotted(grant.verifiedAt)}</time>
         </p>
+        {
+          noApply && (
+            <p class="notice notice--info mt-3" data-no-apply-notice>
+              <strong>별도 신청이 필요 없는 혜택이에요(자동 적용).</strong> 공고 원문 기한: “{grant.period.rawText}”
+              <br />
+              자격에 해당하면 지급·적용되는 방식이라 신청 버튼이 없습니다. 대상 여부와 지급 시기는 아래 안내와 공식 공고문에서 확인하세요.
+            </p>
+          )
+        }
         <div class="mt-4 flex flex-wrap items-center gap-2">
           {
-            grant.applyUrl ? (
+            noApply ? (
+              <a class="btn btn-primary" href={grant.applyUrl ?? grant.sourceUrl} target="_blank" rel="noopener noreferrer nofollow">공식 안내 페이지에서 대상 확인 ↗</a>
+            ) : grant.applyUrl ? (
               <a class="btn btn-primary" href={grant.applyUrl} target="_blank" rel="noopener noreferrer nofollow">공식 신청 페이지로 이동 ↗</a>
             ) : (
               <a class="btn btn-primary" href={grant.sourceUrl} target="_blank" rel="noopener noreferrer nofollow">공식 상세 페이지에서 확인 ↗</a>

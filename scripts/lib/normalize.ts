@@ -41,25 +41,46 @@ export function extractDates(text: string): string[] {
   return out;
 }
 
+// "신청 불필요 / 자동 적용" 계열 표현 (공백 제거 후 비교). 실데이터 전수 점검으로 고른 패턴이며,
+// '신청기간 없음'·'신청시기 없음'·'해당없음'·'모집 계획 없음'은 신청이 필요 없다는 뜻이 아니므로 넣지 않는다.
+const NO_APPLY_PATTERNS: RegExp[] = [
+  /신청(을|이)?(불필요|불요|필요없|없이|없음)/, // 신청불필요·신청불요·신청필요없음·신청없이·신청없음
+  /신청절차(가|는)?(필요)?없/, // 신청절차가 없음·별도의 신청절차가 필요없음
+  /(별도|개인)(의|이하는)?신청(이)?(필요)?(없|불필요|불요)/, // 별도신청없음·개인신청불필요
+  /자동(으로|적으로)?(지급|가입|적용|제공|선정)/, // 자동지급·자동가입·자동적으로 제공
+  /직권지급/,
+];
+
+/** 원문 기한 텍스트가 "별도 신청 불필요(자동 적용)"를 뜻하는지. */
+export function isNoApplyText(text: string | null | undefined): boolean {
+  const t = (text ?? '').replace(/\s+/g, '');
+  return t !== '' && NO_APPLY_PATTERNS.some((re) => re.test(t));
+}
+
 /** 엣지케이스 #1: 날짜가 아닌 기간 표현(상시/예산소진/별도 공지)을 보존. */
 export function parsePeriod(text: string | null | undefined): Period {
   const rawText = (text ?? '').trim();
   const base = { startDate: null, endDate: null, rawText };
   if (!rawText) return { kind: 'unknown', ...base };
 
+  const isNoApply = isNoApplyText(rawText);
+  const noApply = isNoApply ? { noApply: true } : {};
   const dates = extractDates(rawText);
   if (dates.length >= 2) {
     let [start, end] = [dates[0], dates[1]];
     if (end < start) [start, end] = [end, start];
-    return { kind: 'fixed', startDate: start, endDate: end, rawText };
+    return { kind: 'fixed', startDate: start, endDate: end, rawText, ...noApply };
   }
-  if (/예산\s*(범위|소진)|소진\s*시|선착순|자금\s*소진/.test(rawText)) return { kind: 'budget', ...base };
-  if (/상시|연중|수시|365/.test(rawText)) return { kind: 'always', ...base };
+  if (/예산\s*(범위|소진)|소진\s*시|선착순|자금\s*소진/.test(rawText)) return { kind: 'budget', ...base, ...noApply };
+  // 신청이 필요 없는 혜택은 사실상 상시 적용 → 날짜가 없으면 '상시'로 묶고 원문은 그대로 보존
+  if (/상시|연중|수시|365/.test(rawText) || (isNoApply && dates.length === 0)) {
+    return { kind: 'always', ...base, ...noApply };
+  }
   if (dates.length === 1) {
     const startOnly = /부터|시작|오픈/.test(rawText) && !/까지|마감/.test(rawText);
     return startOnly
-      ? { kind: 'fixed', startDate: dates[0], endDate: null, rawText }
-      : { kind: 'fixed', startDate: null, endDate: dates[0], rawText };
+      ? { kind: 'fixed', startDate: dates[0], endDate: null, rawText, ...noApply }
+      : { kind: 'fixed', startDate: null, endDate: dates[0], rawText, ...noApply };
   }
   return { kind: 'unknown', ...base };
 }

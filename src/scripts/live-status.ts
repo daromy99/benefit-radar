@@ -8,7 +8,7 @@ export function refreshStatuses(root: ParentNode = document): void {
     const kind = el.dataset.kind as 'fixed' | 'always' | 'budget' | 'unknown' | undefined;
     if (!kind) return;
     const view = getStatusView(
-      { kind, startDate: el.dataset.start || null, endDate: el.dataset.end || null },
+      { kind, startDate: el.dataset.start || null, endDate: el.dataset.end || null, noApply: el.dataset.noapply === '1' },
       today,
     );
     if (el.textContent !== view.text) el.textContent = view.text;

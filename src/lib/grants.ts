@@ -32,6 +32,12 @@ export function toIndexItem(g: Grant): GrantIndexItem {
     benefitTypes: g.benefitTypes,
     headline: g.benefit.headline,
     amountText: g.benefit.amountText,
-    period: { kind: g.period.kind, startDate: g.period.startDate, endDate: g.period.endDate },
+    period: {
+      kind: g.period.kind,
+      startDate: g.period.startDate,
+      endDate: g.period.endDate,
+      ...(g.period.noApply ? { noApply: true } : {}),
+    },
+    ...(g.period.noApply && g.period.rawText ? { periodNote: g.period.rawText.replace(/\s+/g, ' ').slice(0, 60) } : {}),
   };
 }

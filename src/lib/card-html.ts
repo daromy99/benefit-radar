@@ -16,7 +16,7 @@ export function statusBadgeHtml(period: GrantIndexItem['period'], today: string,
   const v = getStatusView(period, today);
   return (
     `<span class="status-badge ${extraClass}" data-status data-tone="${v.status}" data-kind="${period.kind}"` +
-    ` data-start="${period.startDate ?? ''}" data-end="${period.endDate ?? ''}">${escapeHtml(v.text)}</span>`
+    ` data-start="${period.startDate ?? ''}" data-end="${period.endDate ?? ''}"${period.noApply ? ' data-noapply="1"' : ''}>${escapeHtml(v.text)}</span>`
   );
 }
 
@@ -33,6 +33,11 @@ export function renderCardHtml(item: GrantIndexItem, today: string): string {
   const amount = item.amountText
     ? `<p class="grant-card__amount">${escapeHtml(item.amountText)}</p>`
     : '';
+  // 신청 버튼이 없는 이유를 원문 그대로 보여준다 (예: 공고 원문 기한: “신청불필요”)
+  const periodNote =
+    item.period.noApply && item.periodNote
+      ? `<p class="grant-card__period-note">공고 원문 기한: “${escapeHtml(item.periodNote)}”</p>`
+      : '';
   return (
     `<article class="grant-card" data-grant-id="${escapeHtml(item.id)}">` +
     `<div class="grant-card__top">${statusBadgeHtml(item.period, today)}` +
@@ -40,7 +45,7 @@ export function renderCardHtml(item: GrantIndexItem, today: string): string {
     `<span class="fav-icon" aria-hidden="true">☆</span></button></div>` +
     `<h3 class="grant-card__title"><a href="/grants/${encodeURIComponent(item.id)}">${escapeHtml(item.title)}</a></h3>` +
     `<p class="grant-card__meta">${escapeHtml(item.agency)} · ${escapeHtml(regionText)}</p>` +
-    `<p class="grant-card__headline">${escapeHtml(item.headline)}</p>${amount}` +
+    `<p class="grant-card__headline">${escapeHtml(item.headline)}</p>${amount}${periodNote}` +
     `<ul class="grant-card__tags" aria-label="대상 및 유형">${tags}</ul>` +
     `</article>`
   );

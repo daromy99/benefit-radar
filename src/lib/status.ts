@@ -6,6 +6,8 @@ export interface PeriodLike {
   kind: 'fixed' | 'always' | 'budget' | 'unknown';
   startDate: string | null;
   endDate: string | null;
+  /** 원문이 "별도 신청 불필요(자동 적용)"인 경우 */
+  noApply?: boolean;
 }
 
 /** 마감 임박 기준: 마감일까지 7일 이내(D-7 포함). */
@@ -52,7 +54,12 @@ export interface StatusView {
   dDay: string | null;
   /** 배지에 표시할 전체 문구 */
   text: string;
+  /** 별도 신청이 필요 없는 혜택인지 */
+  noApply: boolean;
 }
+
+/** 신청 불필요 혜택의 배지 보조 문구. */
+export const NO_APPLY_LABEL = '신청 불필요';
 
 const LABELS: Record<Status, string> = {
   upcoming: '접수예정',
@@ -83,7 +90,10 @@ export function getStatusView(period: PeriodLike, today: string): StatusView {
     dDay = dDayLabel(diffDays(today, period.startDate));
     text = `${label} ${formatDotted(period.startDate)}~`;
   }
-  return { status, label, dDay, text };
+  const noApply = period.noApply === true;
+  // 목록에서 '상시'로 묶여도 "신청 버튼이 없는 이유"가 배지에서 바로 보이게 한다.
+  if (noApply && (status === 'always' || status === 'budget')) text = `${label} · ${NO_APPLY_LABEL}`;
+  return { status, label, dDay, text, noApply };
 }
 
 /** 목록 정렬 우선순위 (낮을수록 위). */

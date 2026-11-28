@@ -52,3 +52,17 @@ describe('getStatus', () => {
     expect(getStatus(fixed(null, null), T)).toBe('unknown');
   });
 });
+
+describe('신청 불필요 배지', () => {
+  const always = { kind: 'always' as const, startDate: null, endDate: null };
+  it('상시 + noApply 는 배지에 "신청 불필요"가 함께 보인다', () => {
+    expect(getStatusView({ ...always, noApply: true }, T)).toMatchObject({ status: 'always', text: '상시 · 신청 불필요', noApply: true });
+    expect(getStatusView(always, T)).toMatchObject({ text: '상시', noApply: false });
+  });
+  it('상태(필터·정렬)는 일반 상시와 동일하다', () => {
+    expect(getStatus({ ...always, noApply: true }, T)).toBe('always');
+  });
+  it('접수중 D-Day 문구는 바꾸지 않는다', () => {
+    expect(getStatusView({ ...fixed('2026-11-01', '2026-12-10'), noApply: true }, T).text).toBe('접수중 D-12');
+  });
+});

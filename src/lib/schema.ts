@@ -23,6 +23,8 @@ export const PeriodSchema = z.object({
   startDate: ymd.nullable(),
   endDate: ymd.nullable(),
   rawText: z.string(),
+  /** 원문이 "신청 불필요/자동 적용"을 뜻할 때만 true 로 저장 (없으면 키 자체를 두지 않아 기존 해시 유지). */
+  noApply: z.boolean().optional(),
 });
 
 export const GrantSchema = z.object({
