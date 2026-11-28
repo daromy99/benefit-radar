@@ -1,43 +1,54 @@
 {
   "active": {
-    "after": 20,
-    "before": 20
+    "after": 11391,
+    "before": 0
   },
   "ai": {
-    "candidates": 0,
-    "deferred": 0,
-    "detailCalls": 0,
-    "failed": 0,
-    "processed": 0,
-    "provider": "mock",
+    "candidates": 11391,
+    "deferred": 11341,
+    "detailCalls": 32,
+    "failed": 11,
+    "processed": 39,
+    "provider": "gemini:gemini-3.5-flash-lite",
     "ungrounded": 0
   },
   "counts": {
     "changed": 0,
     "missed": 0,
-    "new": 0,
-    "purgedSamples": 0,
+    "new": 11391,
+    "purgedSamples": 20,
     "reactivated": 0,
     "removed": 0,
-    "unchanged": 20
+    "unchanged": 0
   },
   "dryRun": false,
   "failureReason": null,
   "guard": {
-    "after": 20,
-    "before": 20,
+    "after": 11391,
+    "before": 0,
     "dropRatio": 0,
     "ok": true,
     "threshold": 0.3
   },
-  "mode": "mock",
+  "mode": "real",
   "ok": true,
-  "runAt": "2026-11-28T12:08:20.056Z",
+  "runAt": "2026-11-28T13:58:33.835Z",
   "sources": {
-    "mock": {
-      "apiCalls": 0,
-      "fetched": 20,
+    "bizinfo": {
+      "apiCalls": 1,
+      "fetched": 500,
       "status": "ok"
+    },
+    "gov24": {
+      "apiCalls": 22,
+      "fetched": 10891,
+      "status": "ok"
+    },
+    "kstartup": {
+      "apiCalls": 0,
+      "error": "HTTP 403 https://apis.data.go.kr/B552735/kisedKstartupService01/getAnnouncementInformation01",
+      "fetched": 0,
+      "status": "failed"
     }
   },
   "today": "2026-11-28"
