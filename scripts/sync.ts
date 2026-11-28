@@ -95,7 +95,7 @@ export function aiPriority(f: { draft: GrantDraft; existing?: Grant }, today: st
   const urgency = status === 'closing' ? 0 : status === 'open' && f.draft.period.endDate ? 1 : status === 'closed' ? 4 : 2;
   const endKey = f.draft.period.endDate ?? '9999-99-99';
   const isNew = f.existing ? 1 : 0;
-  const popular = ['cash', 'voucher', 'loan', 'startup'].findIndex((t) => f.draft.benefitTypes.includes(t as never));
+  const popular = ['cash', 'voucher', 'loan', 'housing', 'startup'].findIndex((t) => f.draft.benefitTypes.includes(t as never));
   return [urgency, endKey, isNew, popular === -1 ? 9 : popular];
 }
 

@@ -6,7 +6,7 @@ export const REGIONS = [
   '전국', '서울', '부산', '대구', '인천', '광주', '대전', '울산', '세종',
   '경기', '강원', '충북', '충남', '전북', '전남', '경북', '경남', '제주',
 ] as const;
-export const BENEFIT_TYPES = ['cash', 'voucher', 'loan', 'startup'] as const;
+export const BENEFIT_TYPES = ['cash', 'voucher', 'loan', 'housing', 'startup'] as const;
 export const SOURCES = ['gov24', 'bizinfo', 'kstartup', 'sample'] as const;
 export const PERIOD_KINDS = ['fixed', 'always', 'budget', 'unknown'] as const;
 

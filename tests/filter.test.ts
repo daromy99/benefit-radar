@@ -16,6 +16,10 @@ const ids = (s: Parameters<typeof filterGrants>[1]) => filterGrants(list, s, T).
 describe('filter', () => {
   it('빈 필터는 전부', () => expect(ids(EMPTY_FILTER)).toEqual(['a', 'b', 'c', 'd']));
   it('그룹 내 OR', () => expect(ids({ ...EMPTY_FILTER, audiences: ['youth', 'business'] })).toEqual(['a', 'c', 'd']));
+  it('주거 유형 필터', () => {
+    const l = [...list, item({ id: 'h', title: '공공임대 입주자 모집', benefitTypes: ['housing'] })];
+    expect(filterGrants(l, { ...EMPTY_FILTER, types: parseQuery('?t=housing').types }, T).map((g) => g.id)).toEqual(['h']);
+  });
   it('그룹 간 AND', () => expect(ids({ ...EMPTY_FILTER, audiences: ['youth'], types: ['voucher'] })).toEqual(['d']));
   it('지역 선택 시 전국 공고도 포함', () => expect(ids({ ...EMPTY_FILTER, regions: ['서울'] })).toEqual(['a', 'b']));
   it('전국만 선택하면 전국 공고만', () => expect(ids({ ...EMPTY_FILTER, regions: ['전국'] })).toEqual(['b']));
@@ -62,6 +66,8 @@ describe('URL query', () => {
     expect(parseQuery('?a=hacker,youth&r=전국,서울&t=zzz').audiences).toEqual(['youth']);
     expect(parseQuery('?r=전국,서울').regions).toEqual(['전국']);
     expect(parseQuery('?t=zzz').types).toEqual([]);
+    expect(parseQuery('?t=housing').types).toEqual(['housing']);
+    expect(parseQuery('?t=cash,housing,zzz').types).toEqual(['cash', 'housing']);
   });
 });
 

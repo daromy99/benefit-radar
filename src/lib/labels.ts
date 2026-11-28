@@ -13,6 +13,7 @@ export const BENEFIT_LABELS: Record<BenefitType, string> = {
   cash: '현금·환급',
   voucher: '바우처·교육',
   loan: '금융·대출',
+  housing: '주거',
   startup: '창업·사업화',
 };
 

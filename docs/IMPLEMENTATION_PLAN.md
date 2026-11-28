@@ -87,7 +87,7 @@ Grant {
   audiences: ('worker'|'business'|'founder'|'parent'|'youth'|'senior')[]
   regions: ('전국'|'서울'|'부산'|'대구'|'인천'|'광주'|'대전'|'울산'|'세종'|'경기'|'강원'|'충북'|'충남'|'전북'|'전남'|'경북'|'경남'|'제주')[]
   regionDetail: string | null            // 시군구
-  benefitTypes: ('cash'|'voucher'|'loan'|'startup')[]
+  benefitTypes: ('cash'|'voucher'|'loan'|'housing'|'startup')[]
   benefit: { headline: string; amountText: string | null; amountMax: number | null }
   period: { kind: 'fixed'|'always'|'budget'|'unknown'; startDate: string|null; endDate: string|null; rawText: string }
   // ↓ AI 가공 필드 (원천 데이터가 우선, AI는 서술만)

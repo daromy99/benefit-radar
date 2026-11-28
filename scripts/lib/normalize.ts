@@ -119,16 +119,22 @@ export function mapAudiences(text: string | null | undefined): Audience[] {
   return AUDIENCE_RULES.filter(([re]) => re.test(t)).map(([, a]) => a);
 }
 
+/**
+ * 주거(임대주택·입주자 모집 등) 판정. 맨 '임대'·'임차료'는 농기계/장비/상가 임대와 겹치므로 쓰지 않는다.
+ * 창업 키워드가 명시되지 않으면 'startup' 으로 분류하지 않는 규칙에도 같은 정규식을 쓴다.
+ */
+const HOUSING_RE = /주택|주거|월세|전세|입주자\s?모집|기숙사|쉐어하우스|셰어하우스|행복주택|공공임대|국민임대|매입임대|전세임대|영구임대|집수리|빈집/;
+
+// 순서가 BENEFIT_TYPES(cash, voucher, loan, housing, startup) 와 같아야 출력 순서가 일정하다.
 const BENEFIT_RULES: Array<[RegExp, BenefitType]> = [
   [/현금|수당|지원금|환급|장려금|축하금|보조금|급여|주거비|월세|임차료/, 'cash'],
   [/바우처|교육|훈련|쿠폰|포인트|이용권|보육료/, 'voucher'],
   [/대출|융자|금융|보증|이차보전|자금/, 'loan'],
+  [HOUSING_RE, 'housing'],
   // 맨 '보육'·'입주'는 어린이집 보육, 임대주택 입주자 모집과 겹치므로 기업 맥락일 때만 창업으로 본다.
   [/창업|사업화|스타트업|벤처|입주\s?기업|(?:기업|센터|공간|사무실|오피스)\s?입주/, 'startup'],
 ];
 
-/** 주거(임대주택·입주자 모집) 공고. 창업 키워드가 명시되지 않으면 'startup' 으로 분류하지 않는다. */
-const HOUSING_RE = /주택|임대|주거|월세|전세|입주자|기숙사|쉐어하우스|셰어하우스/;
 const EXPLICIT_STARTUP_RE = /창업|사업화|스타트업|벤처/;
 
 export function mapBenefitTypes(text: string | null | undefined): BenefitType[] {
