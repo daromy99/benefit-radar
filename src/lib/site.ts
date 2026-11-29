@@ -15,6 +15,9 @@ export const IS_PRODUCTION = env('SITE_ENV') === 'production';
 export const ADSENSE_CLIENT = env('PUBLIC_ADSENSE_CLIENT') ?? null;
 export const ADSENSE_SLOT_DETAIL = env('PUBLIC_ADSENSE_SLOT_DETAIL') ?? null;
 export const ADSENSE_SLOT_LIST = env('PUBLIC_ADSENSE_SLOT_LIST') ?? null;
+// Cloudflare Web Analytics 토큰. 페이지 소스에 그대로 노출되는 공개값이다(비밀값 아님).
+// 사이트를 옮기거나 토큰을 교체할 때만 PUBLIC_CF_ANALYTICS_TOKEN 로 덮어쓴다.
+export const CF_ANALYTICS_TOKEN = env('PUBLIC_CF_ANALYTICS_TOKEN') ?? '91a566e1c9414221ae8de7d3f495e595';
 export const CONTACT_EMAIL = env('PUBLIC_CONTACT_EMAIL') ?? 'contact@example.com';
 export const NOT_OFFICIAL_NOTICE = '본 사이트는 정부·공공기관의 공식 사이트가 아닙니다';
 
