@@ -42,6 +42,8 @@
 - 기간 '판단 불가' 3,574건 중 "신청 불필요/별도 절차 없음" 258건은 사실상 상시 → `isNoApplyText` 규칙으로 `always`+`noApply` 로 묶되, 배지("상시 · 신청 불필요")·카드·상세에 원문 기한을 그대로 노출(신청 버튼이 없는 이유를 방문자가 알 수 있게). '신청기간/시기 없음'·'해당없음'은 신청 불필요가 아니므로 제외.
 - 파생 필드는 "해당할 때만 키를 저장"(`noApply`) → 해당 없는 1만여 건의 sourceHash 가 그대로라 AI 재가공이 폭증하지 않음.
 - K-Startup 등 공공데이터포털 API는 같은 키라도 데이터셋별 활용신청 승인 전엔 HTTP 403.
+- 승인된 데이터셋이 갑자기 403이면 경로 버전부터 의심: 포털이 서비스를 v2로 올리면(예: 2026-11-25 `kisedKstartupService01`→`…02`, `get…01`→`…02`) 구 경로는 `SERVICE_KEY_IS_NOT_REGISTERED_ERROR`(code 30)로 떨어지고 응답 형태(`data` 배열→`data.item`)도 바뀐다 → 상세페이지에 실린 swagger의 host/paths로 대조.
+- 오류 응답 본문의 `cmmMsgHeader.errMsg`·`returnReasonCode`를 로그에 남기면 403의 원인(키 미등록·서비스 폐기)을 바로 구분할 수 있다.
 - 공공데이터포털 키는 Decoding 키를 저장하고 URL 인코딩은 코드에서 (이중 인코딩 방지).
 
 ## 4. AI 가공 (Gemini)

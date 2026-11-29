@@ -1,13 +1,16 @@
-// 창업진흥원_K-Startup 조회서비스 (공공데이터포털) — 사업공고 정보.
-// 엔드포인트: https://apis.data.go.kr/B552735/kisedKstartupService01/getAnnouncementInformation01
-// 응답(공개 명세 기준): { currentCount, data: [ { pbanc_sn, biz_pbanc_nm, pbanc_ctnt, supt_biz_clsfc, aply_trgt,
+// 창업진흥원_K-Startup 조회서비스 (공공데이터포털, 데이터셋 15125364) — 사업공고 정보.
+// 엔드포인트: https://apis.data.go.kr/B552735/kisedKstartupService02/getAnnouncementInformation02
+//   ※ 2026-11-25 포털 개편으로 v1(…Service01/getAnnouncementInformation01)은 키 등록이 끊겨 HTTP 403
+//     (SERVICE_KEY_IS_NOT_REGISTERED_ERROR)이 떨어진다. 상세페이지에 실린 현행 스펙의 host/paths 가 v2 다.
+// 응답(v2 명세): { currentCount, data: { item: [ { pbanc_sn, biz_pbanc_nm, pbanc_ctnt, supt_biz_clsfc, aply_trgt,
 //   aply_trgt_ctnt, aply_excl_trgt_ctnt, pbanc_rcpt_bgng_dt(YYYYMMDD), pbanc_rcpt_end_dt, detl_pg_url,
-//   biz_aply_url, supt_regin, pbanc_ntrp_nm, biz_gdnc_url ... } ], matchCount, page, perPage, totalCount }
+//   biz_aply_url, supt_regin, pbanc_ntrp_nm, biz_gdnc_url ... } ] }, matchCount, page, perPage, totalCount }
+//   v1 은 data 가 배열이었지만 v2 는 data.item 배열이다 → unwrapRows 로 둘 다 받는다.
 // 키: DATA_GO_KR_KEY (Decoding 키). 필드명이 다르면 KStartupRow/toDraft 만 수정.
 import { extractDates, mapAudiences, mapBenefitTypes, mapRegions, parsePeriod, stripHtml } from '../lib/normalize';
 import { fetchJson, normalizeServiceKey, type GrantDraft, type SourceAdapter } from './types';
 
-const BASE = 'https://apis.data.go.kr/B552735/kisedKstartupService01/getAnnouncementInformation01';
+const BASE = 'https://apis.data.go.kr/B552735/kisedKstartupService02/getAnnouncementInformation02';
 const PER_PAGE = 200;
 const MAX_PAGES = 30;
 
@@ -30,7 +33,25 @@ export interface KStartupRow {
   prch_cnpl_no?: string;
 }
 
+/** 한 페이지 응답. v2 명세는 data 가 { item: [...] } 객체, v1 은 배열이었다. */
+export interface KStartupPage {
+  currentCount?: number;
+  data?: KStartupRow[] | { item?: KStartupRow[] };
+  matchCount?: number;
+  page?: number;
+  perPage?: number;
+  totalCount?: number;
+}
+
 const clip = (s: string, n: number) => (s.length > n ? `${s.slice(0, n - 1)}…` : s);
+
+/** v2 는 data.item, v1 은 data 배열이었다. 두 형태를 모두 받아 목록만 돌려준다. */
+export function unwrapRows(page: { data?: KStartupRow[] | { item?: KStartupRow[] } }): KStartupRow[] {
+  const data = page?.data;
+  if (Array.isArray(data)) return data;
+  if (data && Array.isArray(data.item)) return data.item;
+  return [];
+}
 
 export const kstartupAdapter: SourceAdapter<KStartupRow> = {
   id: 'kstartup',
@@ -46,9 +67,9 @@ export const kstartupAdapter: SourceAdapter<KStartupRow> = {
     let apiCalls = 0;
     for (let page = 1; page <= MAX_PAGES; page++) {
       const qs = new URLSearchParams({ serviceKey, page: String(page), perPage: String(PER_PAGE), returnType: 'json' });
-      const res = await fetchJson<{ data?: KStartupRow[]; totalCount?: number }>(`${BASE}?${qs}`);
+      const res = await fetchJson<KStartupPage>(`${BASE}?${qs}`);
       apiCalls++;
-      const rows = res.data ?? [];
+      const rows = unwrapRows(res);
       items.push(...rows);
       if (!rows.length || (res.totalCount !== undefined && items.length >= res.totalCount)) break;
     }

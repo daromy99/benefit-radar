@@ -59,6 +59,24 @@ export class HttpError extends Error {
   }
 }
 
+/**
+ * 오류 응답 본문에서 "왜 403인지"만 뽑아낸다 (키 값은 지운다).
+ * data.go.kr 은 {"OpenAPI_ServiceResponse":{"cmmMsgHeader":{"errMsg":"SERVICE_KEY_IS_NOT_REGISTERED_ERROR", …}}} 를 준다.
+ */
+export function describeErrorBody(text: string): string {
+  const redacted = text.replace(/serviceKey=[^&\s"']+/gi, 'serviceKey=***').replace(/\s+/g, ' ').trim();
+  try {
+    const j = JSON.parse(text) as {
+      OpenAPI_ServiceResponse?: { cmmMsgHeader?: { errMsg?: string; returnReasonCode?: string } };
+    };
+    const h = j.OpenAPI_ServiceResponse?.cmmMsgHeader;
+    if (h?.errMsg) return [h.errMsg, h.returnReasonCode && `code ${h.returnReasonCode}`].filter(Boolean).join(' ');
+  } catch {
+    // JSON 이 아니면 본문 앞부분을 그대로 남긴다
+  }
+  return redacted.slice(0, 160);
+}
+
 export async function fetchJson<T>(
   url: string,
   init: RequestInit & { timeoutMs?: number; retries?: number } = {},
@@ -69,9 +87,10 @@ export async function fetchJson<T>(
     try {
       const res = await fetch(url, { ...rest, signal: AbortSignal.timeout(timeoutMs) });
       if (!res.ok) {
-        // 쿼리스트링(키 포함)이 로그에 남지 않도록 경로만 기록
+        // 쿼리스트링(키 포함)이 로그에 남지 않도록 경로만 기록하고, 본문은 원인 코드만 남긴다
         const safe = url.split('?')[0];
-        const err = new HttpError(`HTTP ${res.status} ${safe}`, res.status);
+        const detail = describeErrorBody(await res.text().catch(() => ''));
+        const err = new HttpError(`HTTP ${res.status} ${safe}${detail ? ` (${detail})` : ''}`, res.status);
         if (res.status >= 500 || res.status === 429) throw err;
         throw Object.assign(err, { noRetry: true });
       }
