@@ -46,8 +46,6 @@ const fullTitle = isHome ? `${SITE_NAME} — ${SITE_TAGLINE}` : `${title} | ${SI
 const canonical = absoluteUrl(path === '/' ? '/' : path.replace(/\/$/, ''));
 const ogImageUrl = ogImage.startsWith('http') ? ogImage : absoluteUrl(ogImage);
 const ldItems = [websiteLd(), ...jsonLd].filter(Boolean);
-// Cloudflare Web Analytics beacon 설정(토큰만 넘긴다).
-const cfBeacon = JSON.stringify({ token: CF_ANALYTICS_TOKEN });
 ---
 
 <!doctype html>
@@ -100,7 +98,44 @@ const cfBeacon = JSON.stringify({ token: CF_ANALYTICS_TOKEN });
       import '../scripts/live-status';
       import '../scripts/favorites';
     </script>
-    {/* Cloudflare Web Analytics — 쿠키를 쓰지 않는 방문 통계. */}
-    <script is:inline type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon={cfBeacon}></script>
+    {/*
+      Cloudflare Web Analytics — 쿠키를 쓰지 않는 방문 통계.
+      내 접속·자동화 브라우저는 집계에서 뺀다.
+        · 주소에 ?analytics=off 를 한 번 붙이면 이 브라우저는 계속 빠지고, ?analytics=on 으로 되돌린다.
+        · navigator.webdriver 가 true 인 자동화 브라우저(Playwright·Selenium 등)는 항상 빠진다.
+      토큰이 없으면 beacon 을 아예 넣지 않는다.
+    */}
+    <script is:inline id="cf-analytics" data-cf-token={CF_ANALYTICS_TOKEN}>
+      (function () {
+        var el = document.currentScript || document.getElementById('cf-analytics');
+        var token = el ? el.getAttribute('data-cf-token') : '';
+        if (!token) return;
+
+        var KEY = 'skip_cf_analytics';
+        var store = null;
+        try { store = window.localStorage; } catch (err) { store = null; }
+
+        var mode = '';
+        try { mode = new URLSearchParams(window.location.search).get('analytics') || ''; } catch (err) { mode = ''; }
+
+        if (mode === 'off') {
+          try { if (store) store.setItem(KEY, '1'); } catch (err) {}
+          return;
+        }
+        if (mode === 'on') {
+          try { if (store) store.removeItem(KEY); } catch (err) {}
+        }
+
+        var skip = false;
+        try { skip = !!store && store.getItem(KEY) === '1'; } catch (err) { skip = false; }
+        if (skip || navigator.webdriver === true) return;
+
+        var beacon = document.createElement('script');
+        beacon.defer = true;
+        beacon.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+        beacon.setAttribute('data-cf-beacon', JSON.stringify({ token: token }));
+        (document.head || document.body).appendChild(beacon);
+      })();
+    </script>
   </body>
 </html>
