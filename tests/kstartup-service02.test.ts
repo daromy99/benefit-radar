@@ -14,7 +14,7 @@ describe('K-Startup 어댑터 응답 형태', () => {
   });
   it('결과가 비었거나 형태가 다르면 빈 배열 (수집 중단 없이 다음 페이지 판정)', () => {
     expect(unwrapRows({})).toEqual([]);
-    expect(unwrapRows({ data: { item: undefined } })).toEqual([]);
+    expect(unwrapRows({ data: {} })).toEqual([]);
   });
 });
 
