@@ -1,10 +1,10 @@
 {
   "agency": "제주특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127939",
   "audiences": [
@@ -18,20 +18,20 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "소상공인"
+    "제주신용보증재단에서 경영위기 상태라고 판단한 소상공인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "260f3918095b08ca",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "ai데이터기반위기징후알람모형지원사업시행공고",
   "howToApply": [
-    "온라인 접수(제주신용보증재단)"
+    "제주신용보증재단 온라인 접수"
   ],
   "id": "bizinfo-PBLN_000000000127939",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-29",
+  "lastSeenAt": "2026-11-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +50,10 @@
   "sourceId": "PBLN_000000000127939",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127939",
   "summary3": [
-    "제주특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: AI 데이터 기반 「위기징후 알람모형」 지원 사업 시행 공고를 아래 내용과 같이 공고합니다.",
-    "신청 기간: 예산 소진시까지"
+    "제주특별자치도는 AI 데이터 기반 위기징후 알람모형 지원 사업을 시행합니다.",
+    "제주신용보증재단에서 경영위기 상태라고 판단한 소상공인을 대상으로 합니다.",
+    "예비진단, 경영진단, 맞춤형 컨설팅 및 솔루션 이행 비용을 지원합니다."
   ],
   "title": "[제주] AI 데이터 기반 위기징후 알람모형 지원 사업 시행 공고",
-  "verifiedAt": "2026-11-29"
+  "verifiedAt": "2026-11-30"
 }

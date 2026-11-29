@@ -1,10 +1,10 @@
 {
   "agency": "울산광역시 남구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,28 @@
     "headline": "청년면접정장 무료대여사업 [행복드림수트]"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "울산 남구 거주확인 (행정정보공동이용으로 확인)",
+    "면접참여 증빙가능한 톡, 문자, 메일 등",
+    "면접정장대여 신청 접수증 (남구 청년일자리카페 방문신청시 발부)"
+  ],
   "eligibility": [
     "신청일 현재 울산 남구에 주민등록된 19~39세 청년 구직자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "9f367c58cda32b87",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청년면접정장무료대여사업행복드림수트",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "방문 신청: 울산 남구 청년일자리카페(울산 남구 대학로 130, 2층) 방문",
+    "온라인 신청: 정부24(www.gov.kr) 접속 (공동인증서 본인인증)",
+    "면접정장 대여: 면접정장 대여 신청 후 지정 대여업체 방문하여 대여"
   ],
   "id": "gov24-370000000130",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-29",
+  "lastSeenAt": "2026-11-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +56,10 @@
   "sourceId": "370000000130",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "울산광역시 남구에서 안내하는 지원사업입니다.",
-    "지원 내용: 청년면접정장 무료대여사업 [행복드림수트]",
-    "신청 기간: 2026. 1. 1. ~ 12. 31.(예산소진 시 종료)"
+    "울산 남구는 청년 구직자를 위한 면접정장 무료대여사업 [행복드림 수트]를 운영합니다.",
+    "신청 기간은 2026. 1. 1.부터 12. 31.까지이며 예산 소진 시 조기 종료될 수 있습니다.",
+    "1인당 연 3회, 1회 4일 이내로 정장과 구두를 대여할 수 있습니다."
   ],
   "title": "청년 면접정장 무료대여사업 [행복드림 수트]",
-  "verifiedAt": "2026-11-29"
+  "verifiedAt": "2026-11-30"
 }

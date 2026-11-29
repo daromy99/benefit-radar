@@ -1,10 +1,10 @@
 {
   "agency": "경상북도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127233",
   "audiences": [
@@ -19,21 +19,25 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "소상공인"
+    "2026.1.1.~12.31.내에 출산한 소상공인 및 배우자",
+    "소상공인 보호 및 지원에 관한 법률 제2조에 따른 소상공인 사업자",
+    "거주지 및 사업장 주소가 모두 경북에 있는 자",
+    "출산일 기준 1년 전에 사업장을 운영하고 있고 연 매출액이 12백만원 이상인 자",
+    "사업장 및 거주지 주소를 사업기간 내 유지하는 자",
+    "모집지역: 안동, 구미, 영천, 경산, 영양, 영덕, 성주, 예천, 울릉"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "9ec63c1d97cfedb9",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "소상공인출산장려아이보듬사업참여자추가모집공고",
   "howToApply": [
-    "모바일 접수(모이소 앱)",
-    "※ 자세한 신청방법 공고문 7p 참조"
+    "모바일 접수(모이소 앱)"
   ],
   "id": "bizinfo-PBLN_000000000127233",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-29",
+  "lastSeenAt": "2026-11-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +56,10 @@
   "sourceId": "PBLN_000000000127233",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127233",
   "summary3": [
-    "경상북도에서 안내하는 지원사업입니다.",
-    "지원 내용: 경상북도와 (재)경상북도경제진흥원에서는 경북 소상공인의 출산 및 육아환경 안정화 기여와 부담 완화를 위해 출산장려 대체인력 인건비 지원을 실시하고자 다음과 같이 공고하오니 출산 소상공인의 많은 참여를 바랍니다.",
-    "신청 기간: 예산 소진시까지"
+    "경상북도 소상공인의 출산 및 육아환경 안정화를 위해 출산장려 대체인력 인건비 지원 사업을 추가 모집합니다.",
+    "2026.1.1.~12.31. 내에 출산한 소상공인 및 배우자를 대상으로 연속 6개월 기간 동안 대체인력 인건비를 지원합니다.",
+    "신청은 예산 소진시까지 모바일(모이소 앱)로 접수할 수 있습니다."
   ],
   "title": "[경북] 2026년 소상공인 출산장려 아이보듬 사업 참여자 추가모집 공고",
-  "verifiedAt": "2026-11-29"
+  "verifiedAt": "2026-11-30"
 }

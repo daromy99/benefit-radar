@@ -1,10 +1,10 @@
 {
   "agency": "보건복지부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,18 @@
   "eligibility": [
     "15세 이하 아동"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "15fd10d6701b1394",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "아동입원진료비지원",
   "howToApply": [
-    "신청불필요"
+    "신청 없이 자격대상자에게 자동적으로 제공됩니다."
   ],
   "id": "gov24-135200005038",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-29",
+  "lastSeenAt": "2026-11-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +50,10 @@
   "sourceId": "135200005038",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "보건복지부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 입원진료비 본인부담금의 전부 또는 일부 지원(단, 식대는 50% 지원)",
-    "신청 기간: 상시신청"
+    "보건복지부에서 15세 이하 아동을 대상으로 입원진료비 본인부담금을 지원합니다.",
+    "2세 미만 영유아는 본인부담이 0%로 면제되며, 그 외 15세 이하 아동은 본인부담 5%가 적용됩니다.",
+    "해당 서비스는 별도의 신청 없이 자격대상자에게 자동으로 제공됩니다."
   ],
   "title": "아동 입원진료비 지원",
-  "verifiedAt": "2026-11-29"
+  "verifiedAt": "2026-11-30"
 }

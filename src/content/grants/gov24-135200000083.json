@@ -1,10 +1,10 @@
 {
   "agency": "질병관리청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "영수증",
+    "진료비내역서"
+  ],
   "eligibility": [
     "호흡기 결핵 환자의 진단일을 기준으로 3개월 이전부터 치료 시작 후 2주까지 같은 공간에서 생활하거나 주기적으로 접촉한 가족 및 동거인",
-    "(※ 단, 만 8세(96개월) 이하 소아 폐외결핵 환자의 접촉자도 포함)"
+    "만 8세(96개월) 이하 소아 폐외결핵 환자의 접촉자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4e5a06da3c088d93",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "결핵환자가족접촉자검진비지원",
   "howToApply": [
-    "기타 온라인신청"
+    "접촉자가 건강보험가입자인 경우 의료기관이 국민건강보험공단에 온라인 청구",
+    "접촉자가 그 외 자격자인 경우 의료기관이 접촉자 주소지 관할 보건소에 질병보건통합관리시스템을 통해 온라인 청구"
   ],
   "id": "gov24-135200000083",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-29",
+  "lastSeenAt": "2026-11-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +55,10 @@
   "sourceId": "135200000083",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "질병관리청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 호흡기결핵 환자의 가족접촉자는 '가족접촉자 검진수첩'을 제공받아 보건소 또는 의료기관(접촉자 검진 참여 의료기관)에서 전액 무료로 결핵 및 잠복결핵감염 검사를 받을 수 있음 (※ 단, 비급여 비용은 본인 부담)",
-    "신청 기간: 상시신청"
+    "호흡기결핵 환자의 가족접촉자는 보건소나 참여 의료기관에서 전액 무료로 결핵 및 잠복결핵감염 검사를 받을 수 있습니다.",
+    "지원 대상은 호흡기 결핵 환자의 진단일 기준 3개월 전부터 치료 시작 후 2주까지 같은 공간에서 생활한 가족 및 동거인입니다.",
+    "신청은 접촉자의 자격에 따라 의료기관이 국민건강보험공단 또는 주소지 관할 보건소에 온라인으로 청구합니다."
   ],
   "title": "결핵 환자 가족접촉자 검진비 지원",
-  "verifiedAt": "2026-11-29"
+  "verifiedAt": "2026-11-30"
 }

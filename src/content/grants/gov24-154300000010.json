@@ -1,10 +1,10 @@
 {
   "agency": "농림축산식품부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,25 +19,38 @@
     "cash",
     "loan"
   ],
-  "documents": [],
+  "documents": [
+    "사업신청서",
+    "사업계획서",
+    "지원평가서 증빙서류"
+  ],
   "eligibility": [
     "사료관리법 제8조에 따른 단미·보조 및 배합사료 제조업 등록업체",
-    "농가 및 회원조합에",
-    "EM 사료를 발주하여 공급하는 생산자 단체 등 업체별 평가 결과를 토대로 사업비 차등 배정",
-    "중소기업(매출액 1천억 원 이하)을 우선 지원, 중견기업-대기업 순으로 지원"
+    "농가 및 회원조합에 OEM 사료를 발주하여 공급하는 생산자 단체 등"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "65941ad15676f314",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "중소기업(매출액 1천억 원 이하)을 우선 지원하며, 중견기업-대기업 순으로 지원합니다.",
+      "q": "어떤 기업이 우선 지원되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "사료산업종합지원",
   "howToApply": [
-    "방문신청"
+    "방문, 우편, 팩스, 이메일 등을 통해 신청합니다.",
+    "사료원료구매자금은 각 시도로 문의합니다.",
+    "사료제조시설개보수자금은 농협경제지주, 한국사료협회, 한국단미사료협회로 문의 및 신청합니다."
   ],
   "id": "gov24-154300000010",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-29",
+  "lastSeenAt": "2026-11-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -56,10 +69,10 @@
   "sourceId": "154300000010",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "농림축산식품부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 사료원료구매자금지원",
-    "신청 기간: 상시신청"
+    "국제 곡물 가격 및 환율 변동에 대응하여 사료 제조업체의 안정적인 원료구매 기반을 지원합니다.",
+    "BSE 예방 등을 위해 사료 제조 라인 구분 등 시설을 개보수하려는 사료 제조업체에 시설자금을 지원합니다.",
+    "상시 신청이 가능하며, 중소기업을 우선으로 지원하고 업체별 평가 결과에 따라 사업비를 차등 배정합니다."
   ],
   "title": "사료산업종합지원",
-  "verifiedAt": "2026-11-29"
+  "verifiedAt": "2026-11-30"
 }

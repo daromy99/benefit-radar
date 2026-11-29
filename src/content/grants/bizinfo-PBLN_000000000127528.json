@@ -1,10 +1,10 @@
 {
   "agency": "제주특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127528",
   "audiences": [
@@ -18,21 +18,31 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
+    "공고일로부터 2026년 12월 11일까지 제주에서 개최하는 현장참가자 100명 이상의 국내ㆍ외 회의를 그린 MICE로 운영하는 기업 등",
     "중소기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e647544f118396f8",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "지원한도 최대 500만원 이내입니다.",
+      "q": "지원한도는 얼마인가요?"
+    },
+    {
+      "a": "예산 소진시까지입니다.",
+      "q": "신청 기간은 언제까지인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "그린mice인센티브지원추가공고",
   "howToApply": [
     "이메일 접수 (hwon@ijto.or.kr)",
-    "※ pdf 1개 파일로(파일명: 행사명) 묶어서 제출 요망"
+    "pdf 1개 파일로(파일명: 행사명) 묶어서 제출 요망"
   ],
   "id": "bizinfo-PBLN_000000000127528",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-29",
+  "lastSeenAt": "2026-11-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +61,10 @@
   "sourceId": "PBLN_000000000127528",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127528",
   "summary3": [
-    "제주특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: 제주관광공사에서 다음과 같이 < 2026 그린 MCIE 인센티브 지원 > 추가 모집을 진행합니다.",
-    "신청 기간: 예산 소진시까지"
+    "제주관광공사에서 2026년 그린 MICE 인센티브 지원 추가 모집을 진행합니다.",
+    "지원한도는 최대 500만원 이내입니다.",
+    "신청기간은 예산 소진시까지입니다."
   ],
   "title": "[제주] 2026년 그린 MICE 인센티브 지원 추가 공고",
-  "verifiedAt": "2026-11-29"
+  "verifiedAt": "2026-11-30"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128082",
   "audiences": [
@@ -18,20 +18,32 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "인제군 소재 중소 제조ㆍ유통기업",
+    "’26년 1월 1일 이후 해외 수출한 경우",
+    "직접 해당 기업 관계자가 출장을 가서 특판행사에 참여한 경우",
+    "현지 국가 체류기간 중 특판행사 참가 기간이 50% 이상인 경우"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "1912625bdad77e47",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "예산 소진시까지입니다.",
+      "q": "신청 기간은 언제까지인가요?"
+    },
+    {
+      "a": "해외 특판 참가 체제비(항공권 및 숙박)를 기업당 1명에 한하여 2,500천원 한도로 지원합니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "인제군개별기업해외특판행사참가지원사업참가기업모집공고",
   "howToApply": [
     "이메일 접수(dslee@gwep.or.kr)"
   ],
   "id": "bizinfo-PBLN_000000000128082",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-29",
+  "lastSeenAt": "2026-11-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +62,10 @@
   "sourceId": "PBLN_000000000128082",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128082",
   "summary3": [
-    "강원특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: 인제 관내 중소기업의 해외 판로 개척 및 수출활성화를 위하여 추진하는「2026년 인제군 개별기업 해외 특판행사 참가 지원사업」에 참가할 기업을 아래와 같이 모집하오니 참가를 희망하시는 기업의 많은 참여 바랍니다.",
-    "신청 기간: 예산 소진시까지"
+    "인제군은 관내 중소기업의 해외 판로 개척 및 수출활성화를 위해 해외 특판행사 참가 지원사업 참가기업을 모집합니다.",
+    "신청 기간은 예산 소진시까지이며, 이메일로 접수할 수 있습니다.",
+    "선정된 기업에는 해외 특판 참가 체제비(항공권 및 숙박)가 지원됩니다."
   ],
   "title": "[강원] 인제군 2026년 개별기업 해외 특판행사 참가 지원사업 참가기업 모집 공고",
-  "verifiedAt": "2026-11-29"
+  "verifiedAt": "2026-11-30"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경기도 김포시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,36 @@
     "headline": "1. 시민생활과 관련된 민사ㆍ형사ㆍ가사ㆍ행정사건에 관한 사항"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "김포시에 주소 및 거소를 둔 사람, 관내 기업체 및 공공기관의 종사자"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "김포시에 주소 및 거소를 둔 사람",
+    "관내 기업체 및 공공기관의 종사자"
+  ],
+  "enrichedHash": "07a86960e684ef73",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능하며, 매월 20일부터 다음달 상담을 선착순 예약합니다.",
+      "q": "언제 신청할 수 있나요?"
+    },
+    {
+      "a": "시민생활과 관련된 민사·형사·가사·행정사건 및 각종 법률해석 등에 관한 사항을 상담받을 수 있습니다.",
+      "q": "어떤 내용을 상담받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "무료법률상담",
   "howToApply": [
-    "직접입력"
+    "온라인 또는 전화로 예약",
+    "온라인: 김포시 홈페이지>민원안내>민원편의제도>무료법률상담>경기공유서비스 링크(https://share.gg.go.kr)",
+    "전화예약: 김포시 예산법무과(☎031-980-2313)"
   ],
   "id": "gov24-409000000154",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-29",
+  "lastSeenAt": "2026-11-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +62,10 @@
   "sourceId": "409000000154",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 김포시에서 안내하는 지원사업입니다.",
-    "지원 내용: 1. 시민생활과 관련된 민사ㆍ형사ㆍ가사ㆍ행정사건에 관한 사항",
-    "신청 기간: 상시신청(매월 20일부터 다음달 상담 선착순 예약)"
+    "김포시 무료법률상담 사업은 시민생활과 관련된 법률 문제를 상담해주는 지원입니다.",
+    "김포시 거주자나 관내 기업 및 공공기관 종사자라면 신청할 수 있습니다.",
+    "상시 신청이 가능하며 매월 20일부터 다음 달 상담을 선착순으로 예약합니다."
   ],
   "title": "김포시 무료법률상담",
-  "verifiedAt": "2026-11-29"
+  "verifiedAt": "2026-11-30"
 }

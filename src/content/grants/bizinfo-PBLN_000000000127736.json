@@ -1,10 +1,10 @@
 {
   "agency": "제주특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127736",
   "audiences": [
@@ -18,22 +18,23 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "소상공인"
+    "제주도내 소상공인",
+    "공고 시작일 기준 개업일로부터 3년 이상 사업을 영위중인 사업자",
+    "최근 2개년 평균 매출액 80백만 원 미만인 소상공인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "98e54a07bef56e4f",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "소상공인건강검진지원사업신청자추가모집공고",
   "howToApply": [
-    "방문 또는 온라인 접수",
-    "접수처 : 제주시 연삼로 473(제주특별자치도경제통상진흥원), 1층 소상공인경영지원센터",
-    "온라인 : 제주소상공인경영지원센터"
+    "방문 접수: 제주시 연삼로 473(제주특별자치도경제통상진흥원) 1층 소상공인경영지원센터",
+    "온라인 접수: 제주소상공인경영지원센터"
   ],
   "id": "bizinfo-PBLN_000000000127736",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-29",
+  "lastSeenAt": "2026-11-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +53,10 @@
   "sourceId": "PBLN_000000000127736",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127736",
   "summary3": [
-    "제주특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: 도내 소상공인의 건강한 복지 지원을 통한 삶의 질 증진을 위한 「소상공인 건강검진 지원」사업 신청을 희망하는 소상공인을 다음과 같이 모집합니다.",
-    "신청 기간: 예산 소진시까지"
+    "제주특별자치도는 도내 소상공인의 건강검진 지원을 위한 추가 신청자를 모집합니다.",
+    "지원 대상은 제주도내 소상공인 중 개업일로부터 3년 이상 사업을 영위하고 최근 2개년 평균 매출액 80백만 원 미만인 사업자입니다.",
+    "신청은 예산 소진시까지 방문 또는 온라인으로 접수할 수 있습니다."
   ],
   "title": "[제주] 2026년 소상공인 건강검진 지원사업 신청자 추가 모집 공고",
-  "verifiedAt": "2026-11-29"
+  "verifiedAt": "2026-11-30"
 }

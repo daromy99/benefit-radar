@@ -1,10 +1,10 @@
 {
   "agency": "고용노동부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,24 +20,28 @@
     "cash",
     "loan"
   ],
-  "documents": [],
+  "documents": [
+    "근로계약서(필요한 경우)",
+    "위수탁·도급·노무제공 등 계약서(필요한 경우)",
+    "임대차계약서(필요한 경우)",
+    "혼인관계증명서(융자 대상자가 자녀인 경우)"
+  ],
   "eligibility": [
-    "① 혼례비, ② 자녀양육비, ③ 노부모부양비, ④장례비",
     "3개월 이상 근속 중인 노동자, 특수형태근로종사자, 중소기업 사업주 산재보험 임의 가입한 1인 자영업자",
     "월평균 소득이 중위소득(3인 가구) 이하"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "2fb0ae518081aeaa",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "생활안정자금융자이차보전",
   "howToApply": [
-    "기타 온라인신청"
+    "온라인 신청"
   ],
   "id": "gov24-149200005027",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-29",
+  "lastSeenAt": "2026-11-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -56,10 +60,10 @@
   "sourceId": "149200005027",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "고용노동부에서 안내하는 지원사업입니다.",
-    "지원 내용: ㅇ 결혼, 자녀 양육 등 생활자금이 부족한 노동자 등에게 생활안정자금 융자(개인 신용 대출금리에서 3.0% 이내 보전)",
-    "신청 기간: 상시신청"
+    "결혼, 자녀 양육 등 생활자금이 부족한 노동자 등을 위한 생활안정자금 융자(이차보전) 사업입니다.",
+    "혼례비, 자녀양육비, 노부모부양비, 장례비 등을 지원하며 월평균 소득이 중위소득(3인 가구) 이하인 3개월 이상 근속 중인 노동자 등이 대상입니다.",
+    "상시로 온라인을 통해 신청할 수 있습니다."
   ],
   "title": "생활안정자금(융자)(이차보전)",
-  "verifiedAt": "2026-11-29"
+  "verifiedAt": "2026-11-30"
 }

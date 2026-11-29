@@ -1,10 +1,10 @@
 {
   "agency": "경상북도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127340",
   "audiences": [
@@ -18,22 +18,32 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "중소기업 및 중견기업",
+    "구미국가산업단지(1~4공단) 특별안전구역 내 입주업체"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "fe67e12ec05bc7cf",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "예산 소진시까지입니다.",
+      "q": "신청 기간은 언제까지인가요?"
+    },
+    {
+      "a": "솔루션 설치, 모니터링 시스템을 지원하며 2개 솔루션 중복 지원이 가능합니다.",
+      "q": "지원 범위와 중복 지원이 가능한가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "구미국가산업단지스마트안전솔루션서비스수혜기업모집공고산업단지특별안전구역스마트안전솔루션구축사업",
   "howToApply": [
-    "우편 또는 방문, 이메일 접수",
-    "접수처 : 경북 구미시 구미대로 350-27 모바일융합기술센터 209호",
-    "이메일 : sbbyun@geri.re.kr"
+    "우편, 방문 또는 이메일 접수",
+    "접수처: 경북 구미시 구미대로 350-27 모바일융합기술센터 209호",
+    "이메일: sbbyun@geri.re.kr"
   ],
   "id": "bizinfo-PBLN_000000000127340",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-29",
+  "lastSeenAt": "2026-11-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +62,10 @@
   "sourceId": "PBLN_000000000127340",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127340",
   "summary3": [
-    "경상북도에서 안내하는 지원사업입니다.",
-    "지원 내용: 구미국가산업단지 체계적인 산업단지 안전관리를 위해 입주기업체에 스마트 안전솔루션의 구축을 지원하고자 하오니, 해당 프로그램 참여를 희망하는 중소ㆍ중견기업의 많은 신청 바랍니다.",
-    "신청 기간: 예산 소진시까지"
+    "구미국가산업단지 입주기업체의 체계적인 안전관리를 위해 스마트 안전솔루션 구축을 지원합니다.",
+    "구미전자정보기술원이 지정된 안전솔루션을 직접 보급 지원합니다.",
+    "신청은 예산 소진시까지 우편, 방문 또는 이메일로 접수할 수 있습니다."
   ],
   "title": "[경북] 2026년 구미 국가산업단지 스마트 안전솔루션 서비스 수혜기업 모집 공고(산업단지 특별안전구역 스마트 안전솔루션 구축사업)",
-  "verifiedAt": "2026-11-29"
+  "verifiedAt": "2026-11-30"
 }

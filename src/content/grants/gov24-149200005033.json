@@ -1,10 +1,10 @@
 {
   "agency": "고용노동부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,23 +19,37 @@
     "cash",
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "(지원대상) 구직단념청년* , 자립준비청년, 청소년복지시설 입·퇴소 청년, 북한이탈청년, 가습기살균제피해청년, 지역특화청년",
-    "사업 신청일 이전 6개월간 취업 및 교육·직업훈련 참여 이력이 없고, 구직단념청년 문답표 확인 결과 21점(30점 만점) 이상인 청년(만 18세 이상~34세 이하)"
+  "documents": [
+    "온라인신청: 구비서류 없음",
+    "방문신청: 통장사본 (신청서 및 개인정보 동의서 등은 현장 작성)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "구직단념청년, 자립준비청년, 청소년복지시설 입·퇴소 청년, 북한이탈청년, 가습기살균제피해청년, 지역특화청년",
+    "사업 신청일 이전 6개월간 취업 및 교육·직업훈련 참여 이력이 없는 청년",
+    "구직단념청년 문답표 확인 결과 21점(30점 만점) 이상인 청년(만 18세 이상~34세 이하)"
+  ],
+  "enrichedHash": "9d12135f3769a089",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "고용24(www.work24.go.kr)를 통한 온라인 신청 또는 각 지자체별 운영기관 방문 신청이 가능합니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청년도전지원사업안내",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인 신청: 고용24(www.work24.go.kr)에서 취업지원 > 취업역량강화 > 청년도전지원사업 경로로 신청",
+    "방문 신청: 각 지자체별 운영기관 방문 (연락처 및 주소 https://youth-up.kr/challenge-agency 확인)"
   ],
   "id": "gov24-149200005033",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-29",
+  "lastSeenAt": "2026-11-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +68,10 @@
   "sourceId": "149200005033",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "고용노동부에서 안내하는 지원사업입니다.",
-    "지원 내용: 구직단념청년 등을 대상으로 밀착상담, 사례관리, 자신감회복, 진로탐색, 취업역량강화 등 맞춤형 프로그램 및 ",
-    "신청 기간: 상시신청"
+    "구직단념청년 등을 대상으로 밀착상담 및 맞춤형 프로그램을 제공합니다.",
+    "참여수당과 인센티브 등을 통해 청년의 구직의욕 고취와 취업을 촉진합니다.",
+    "신청 기간은 상시신청으로 진행됩니다."
   ],
   "title": "청년도전지원사업 안내",
-  "verifiedAt": "2026-11-29"
+  "verifiedAt": "2026-11-30"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "보건복지부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,30 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "위기 임산부, 보호 출산 산모, 보호 출산 아동 및 아동의 생부"
+  "documents": [
+    "지원 단계별 상이"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "위기 임산부",
+    "보호 출산 산모",
+    "보호 출산 아동 및 아동의 생부"
+  ],
+  "enrichedHash": "3eb02115eca6d70b",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "위기임신및보호출산지원",
   "howToApply": [
-    "기타 온라인신청"
+    "전화 상담 신청: 1308",
+    "카카오톡 채널 모바일 상담 신청: ‘위기임산부 상담 1308’> ‘1:1 채팅하기’",
+    "온라인 신청: ① 상담게시판 상담문의> 온라인 상담 ② 이메일 지역상담기관 안내> 센터 찾기> 이메일",
+    "지역상담기관 신청: 지역상담기관 안내> 센터 찾기> 전화번호",
+    "지역상담기관 방문신청: 지역상담기관 안내> 센터 찾기"
   ],
   "id": "gov24-135200005048",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-29",
+  "lastSeenAt": "2026-11-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +60,10 @@
   "sourceId": "135200005048",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "보건복지부에서 안내하는 지원사업입니다.",
-    "지원 내용: ① (상담) 위기 임산부는 언제든지, 누구든지 아동을 직접 양육하기 위해 위기 임산부 상담 기관에게 임신･출산･양육 전반에 대한 상담 가능",
-    "신청 기간: 상시신청"
+    "보건복지부에서 위기 임산부와 보호 출산 산모 등을 위한 지원사업을 상시 신청받습니다.",
+    "위기 임산부는 임신, 출산, 양육 전반에 대한 상담과 각종 민간 복지 자원 및 후원 연계를 지원받을 수 있습니다.",
+    "보호 출산을 선택한 경우 가명 산전 검진 및 출산 비용 지원, 아동 보호 조치 및 기록 관리 등의 지원이 이루어집니다."
   ],
   "title": "위기임신 및 보호출산 지원",
-  "verifiedAt": "2026-11-29"
+  "verifiedAt": "2026-11-30"
 }

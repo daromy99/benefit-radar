@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시 수영구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,44 @@
     "headline": "○ 자타해위험이 있는 상황에서의 위기 개입(치료비 지원)"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "신분증 사본",
+    "신청서",
+    "행정정보 공동이용 사전 동의서",
+    "개인정보 동의서",
+    "통장사본",
+    "치료비 영수증",
+    "진료비 세부내역서",
+    "가족관계증명서 등 관계를 확인할 수 있는 서류 (대리인 신청시)",
+    "입원 확인서 (응급·행정입원)",
+    "최초 진단일이 확인 가능한 서류(진료기록, 진단서, 소견서 등) (발병초기)",
+    "소득증빙서류(건강보험료 납입증명서-피부양자일 경우 부양자의 건강보험료 납입 증명서)"
+  ],
   "eligibility": [
     "자타해 위험이 있는 정신과적 응급위기상황에 놓인 대상자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "42af378968963a88",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청이며, 단 예산 조기 소진 시 신청 및 지급이 불가합니다.",
+      "q": "신청 기간은 어떻게 되나요?"
+    },
+    {
+      "a": "보건소에 방문하여 신청할 수 있습니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "위기상황개입비지원",
   "howToApply": [
-    "방문신청"
+    "보건소 방문 신청"
   ],
   "id": "gov24-338000000105",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-29",
+  "lastSeenAt": "2026-11-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +70,10 @@
   "sourceId": "338000000105",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시 수영구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 자타해위험이 있는 상황에서의 위기 개입(치료비 지원)",
-    "신청 기간: 상시신청(단, 예산 조기 소진 시 신청 및 지급 불가)"
+    "부산광역시 수영구에서 위기상황 개입비를 지원하는 사업을 안내합니다.",
+    "자타해 위험이 있는 정신과적 응급위기상황에 놓인 대상자를 지원합니다.",
+    "상시 신청할 수 있으나 예산이 조기에 소진되면 신청 및 지급이 불가할 수 있습니다."
   ],
   "title": "위기상황 개입비 지원",
-  "verifiedAt": "2026-11-29"
+  "verifiedAt": "2026-11-30"
 }

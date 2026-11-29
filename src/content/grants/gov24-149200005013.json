@@ -1,10 +1,10 @@
 {
   "agency": "고용노동부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,32 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "저탄소,디지털 전환 관련 사업주",
-    "최근 3년이내 사업재편, 사업전환 승인 기업, 노동전환 고용안정 컨설팅 참여기업, 산업전환 공동훈련센터 협약기업 등"
+  "documents": [
+    "노동전환 고용안정 지원금 사업 참여 신청서",
+    "직무심화‧전환‧재배치‧적응‧전직지원 계획서",
+    "근로자대표 선임서",
+    "노사협의 입증 서류(노사협의서 등)",
+    "훈련 대상 근로자 동의서(필요 시)",
+    "교육 훈련 등 견적서 및 계약서 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "저탄소, 디지털 전환 관련 사업주",
+    "최근 3년 이내 사업재편, 사업전환 승인 기업",
+    "노동전환 고용안정 컨설팅 참여기업",
+    "산업전환 공동훈련센터 협약기업"
+  ],
+  "enrichedHash": "a48e6a63ab69ff82",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "산업일자리전환지원금",
   "howToApply": [
-    "방문신청"
+    "사업장 소재지 관할 고용센터 기업지원(팀)과에 방문신청"
   ],
   "id": "gov24-149200005013",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-29",
+  "lastSeenAt": "2026-11-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +60,10 @@
   "sourceId": "149200005013",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "고용노동부에서 안내하는 지원사업입니다.",
-    "지원 내용: 탄소중립‧디지털 전환 관련 기업의 사업주가 재직 근로자에 대해 직무심화‧전환‧재배치‧적응 훈련 또는 전직지원서비스 제공 시 사업주에게 훈련비와 훈련장려금 등을 지원(1인당 최대 300만원)",
-    "신청 기간: 상시신청"
+    "탄소중립 및 디지털 전환 관련 기업의 사업주를 대상으로 지원합니다.",
+    "재직 근로자의 직무 훈련 및 전직지원서비스 제공 시 훈련비와 훈련장려금을 지원합니다.",
+    "상시 신청이 가능하며 사업장 소재지 관할 고용센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "산업‧일자리전환 지원금",
-  "verifiedAt": "2026-11-29"
+  "verifiedAt": "2026-11-30"
 }

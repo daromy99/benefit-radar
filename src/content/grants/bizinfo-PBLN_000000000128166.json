@@ -1,10 +1,10 @@
 {
   "agency": "제주특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128166",
   "audiences": [
@@ -18,21 +18,37 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "중소기업",
+    "2026. 1. 1. ~ 2026. 12. 7. 기간 중 제주에서 촬영을 진행한 작품",
+    "국내 영화/드라마 제작업 등 신고를 한 제작사 대표 또는 프로듀서",
+    "도내 5회 차 이상 도내소비액 1천만 원 이상(2026년 1월 1일 이후 기준)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "9984d1fb9a7d1436",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "2026-11-30 ~ 2026-12-09입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "도내 소비액의 30%(백원 단위 절사) 최대 100,000천원 지원(예능 최대 20,000천원)입니다.",
+      "q": "지원 금액은 어떻게 되나요?"
+    },
+    {
+      "a": "이메일(rhguswl1212@ofjeju.kr)로 접수하며, 제출 후 확인 전화(064-735-0662)가 필수입니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "3차로케이션영상물제작비지원사업공고",
   "howToApply": [
     "이메일 접수 (rhguswl1212@ofjeju.kr)",
-    "※ 제출 후 확인 전화 필수(064-735-0662)"
+    "제출 후 확인 전화 필수 (064-735-0662)"
   ],
   "id": "bizinfo-PBLN_000000000128166",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-29",
+  "lastSeenAt": "2026-11-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +67,10 @@
   "sourceId": "PBLN_000000000128166",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128166",
   "summary3": [
-    "제주특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: 제주특별자치도와 (재)제주콘텐츠진흥원에서는「2026년 제주 로케이션 유치지원」사업추진에 따른 영상물 제작비 지원사업을 다음과 같이 공고하오니 많은 ",
-    "신청 기간: 2026-11-30 ~ 2026-12-09"
+    "2026년 3차 제주 로케이션 영상물 제작비 지원사업 공고가 진행됩니다.",
+    "2026년 1월 1일부터 2026년 12월 7일 기간 중 제주에서 촬영을 진행한 중소기업이 지원 대상입니다.",
+    "신청 기간은 2026-11-30부터 2026-12-09까지입니다."
   ],
   "title": "2026년 3차 제주 로케이션 영상물 제작비 지원사업 공고",
-  "verifiedAt": "2026-11-29"
+  "verifiedAt": "2026-11-30"
 }

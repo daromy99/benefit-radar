@@ -1,10 +1,10 @@
 {
   "agency": "경기도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127494",
   "audiences": [
@@ -18,20 +18,34 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "수원시 소재 중소제조기업",
+    "수입조달 자재로 해외 수출 완료한 기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "93743e3205ee1bcc",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "예산 소진시까지입니다.",
+      "q": "신청 기간은 언제까지인가요?"
+    },
+    {
+      "a": "수출용 원·부자재 수입 운송비와 수출용 원·부자재 수입통관 중 창고보관료를 지원합니다.",
+      "q": "어떤 비용을 지원받을 수 있나요?"
+    },
+    {
+      "a": "기업당 300만원 한도입니다.",
+      "q": "지원 한도 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "수원시중소기업수출용자재조달비지원참가기업모집공고수출활성화시범추진시책",
   "howToApply": [
-    "이메일 접수 (u2vstty2@korea.kr )"
+    "이메일 접수 (u2vstty2@korea.kr)"
   ],
   "id": "bizinfo-PBLN_000000000127494",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-29",
+  "lastSeenAt": "2026-11-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "PBLN_000000000127494",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127494",
   "summary3": [
-    "경기도에서 안내하는 지원사업입니다.",
-    "지원 내용: 수원시는 관내 중소제조기업의 수출을 활성화하기 위한 시책으로 「2026 중소기업 수출용 자재 조달비 지원사업」을 추진합니다. 관내 해당 기업은 신청하시기 바랍니다.",
-    "신청 기간: 예산 소진시까지"
+    "수원시는 관내 중소제조기업의 수출 활성화를 위한 자재 조달비 지원사업 참가기업을 모집합니다.",
+    "수출용 원·부자재 수입 운송비 및 수입통관 중 창고보관료를 기업당 300만원 한도로 지원합니다.",
+    "신청은 예산 소진시까지 이메일(u2vstty2@korea.kr)로 접수할 수 있습니다."
   ],
   "title": "[경기] 수원시 2026년 중소기업 수출용 자재 조달비 지원 참가기업 모집 공고(수출활성화 시범 추진 시책)",
-  "verifiedAt": "2026-11-29"
+  "verifiedAt": "2026-11-30"
 }

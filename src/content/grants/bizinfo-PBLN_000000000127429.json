@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127429",
   "audiences": [
@@ -18,9 +18,12 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "신청서 접수일 기준 대구 지역(사업자등록증 기준) 내에 소재하는 중소·중견기업 중 대구 5대 신산업 분야 법인기업",
+    "본사, 공장, 연구소, 지사가 대구 지역 내 소재하고 있으며, 참여 인력은 4대 보험 가입증명서로 증빙할 수 있어야 함",
+    "사업 참여 기간 중 사업장의 역외 이전 불가",
+    "대구 지역에 상주인력 1명 이상이 있어야 하며, 지역에서 사업을 영위하고 있어야 함"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e51205200834da47",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
@@ -29,9 +32,9 @@
     "온라인 접수(경북대학교 지산학연협력기술연구소)"
   ],
   "id": "bizinfo-PBLN_000000000127429",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-29",
+  "lastSeenAt": "2026-11-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "PBLN_000000000127429",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127429",
   "summary3": [
-    "대구광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: 경북대학교 지산학연협력기술연구소에서 수행하는「대구형 R&D 전주기 지원체계 구축」사업의 「대학-기업 공동 기술/제품 기획 지원」 과제를 아래와 같이 공고하오니 대구 지역 기업의 많은 참여 바랍니다.",
-    "신청 기간: 예산 소진시까지"
+    "대구 지역 중소 및 중견기업을 대상으로 대학과 기업이 공동으로 기술 및 제품 기획을 지원합니다.",
+    "신청 기간은 예산이 소진될 때까지 진행됩니다.",
+    "자세한 지원 내용은 공고문을 참고하여 경북대학교 지산학연협력기술연구소를 통해 온라인으로 접수할 수 있습니다."
   ],
   "title": "[대구] 2026년 대학ㆍ기업 공동 기술ㆍ제품 기획지원 과제기업 모집 공고 (지산학연 협업기반 시장선도 제품화 지원)",
-  "verifiedAt": "2026-11-29"
+  "verifiedAt": "2026-11-30"
 }

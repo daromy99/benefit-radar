@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127434",
   "audiences": [
@@ -18,22 +18,22 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "본사 또는 공장이 대구 내 소재한 중소기업",
+    "‘2026년 해외지사화 사업’ 서비스 협약 체결 및 참가비 납부를 완료한 기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "442ba882c001b3f8",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "해외지사화지원사업신청공고",
   "howToApply": [
-    "온라인 접수",
-    "사업 참가신청 후 대구시 보조금 신청",
-    "※ 자세한 신청방법 공고문 참조"
+    "사업 참가신청 후 대구시 보조금 신청 (온라인 접수)",
+    "자세한 신청방법은 공고문 참조"
   ],
   "id": "bizinfo-PBLN_000000000127434",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-29",
+  "lastSeenAt": "2026-11-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +52,10 @@
   "sourceId": "PBLN_000000000127434",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127434",
   "summary3": [
-    "대구광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: 대구광역시에서 지역기업들의 수출 및 해외 진출 확대를 위해, 해외지사화 사업에 대한 참가비를 지원하는「2026년 대구광역시 해외지사화 지원사업」신청을 아래와 같이 안내하오니 관심 있는 기업의 많은 참여 바랍니다.",
-    "신청 기간: 예산 소진시까지"
+    "대구광역시가 지역기업들의 수출 및 해외 진출 확대를 위해 해외지사화 사업 참가비를 지원합니다.",
+    "본사 또는 공장이 대구에 소재하고 2026년 해외지사화 사업 서비스 협약 체결 및 참가비 납부를 완료한 중소기업이 대상입니다.",
+    "신청기간은 예산 소진시까지이며 온라인으로 접수합니다."
   ],
   "title": "[대구] 2026년 해외지사화 지원사업 신청 공고",
-  "verifiedAt": "2026-11-29"
+  "verifiedAt": "2026-11-30"
 }

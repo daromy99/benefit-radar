@@ -1,10 +1,10 @@
 {
   "agency": "성평등가족부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,25 +16,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "자립지원금 신청서",
+    "보호시설 퇴소 및 주거지원 퇴거 후 사후관리 동의 여부 등"
+  ],
   "eligibility": [
-    "o 요건",
     "피해자 및 동반아동의 입소기간이 4개월 이상(원칙)이고 자립을 위한 준비가 필요한 경우",
     "가정폭력 피해자가 보호시설 4개월 이상 입소 이후 주거지원시설로 연계된 주거지원 입주자가 퇴거 시 자립계획에 따른 자립지원금이 필요한 경우",
     "보호시설의 입소기간을 합쳐서 4개월이 되는 경우 (단, 직전 보호시설 퇴소일과 재입소일 간의 간격이 15일 미만)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f5f187681ac2ebb8",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "가정폭력피해자보호시설퇴소자자립지원금",
   "howToApply": [
-    "방문신청||직접입력"
+    "지원기관장(보호시설, 주거지원)에게 퇴소 자립지원금 신청서 작성 및 제출",
+    "자립지원금 대상자 선정 심사위원회 구성 및 심의 이후 지급 대상자 결정"
   ],
   "id": "gov24-138300000053",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-29",
+  "lastSeenAt": "2026-11-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +56,10 @@
   "sourceId": "138300000053",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "성평등가족부에서 안내하는 지원사업입니다.",
-    "지원 내용: 가정폭력 피해자 보호시설 퇴소 시 자립지원금 지급 (피해자 500만원, 동반아동 250만원)",
-    "신청 기간: 상시신청"
+    "가정폭력 피해자 보호시설 퇴소자 자립지원금 지원 사업입니다.",
+    "피해자 500만원, 동반아동 250만원의 자립지원금을 지급합니다.",
+    "상시 신청이 가능합니다."
   ],
   "title": "가정폭력 피해자 보호시설 퇴소자 자립지원금",
-  "verifiedAt": "2026-11-29"
+  "verifiedAt": "2026-11-30"
 }

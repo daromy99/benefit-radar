@@ -1,10 +1,10 @@
 {
   "agency": "중소벤처기업부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "전통시장, 상점가, 골목형상점가, 상권활성화구역, 자율상권구역 내에서 사업을 영위하고 있는 상인 또는 상인조직 및 백년소상공인"
+  "documents": [
+    "온누리상품권 가맹점 등록 신청서",
+    "점포의 내·외부 사진"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "전통시장, 상점가, 골목형상점가, 상권활성화구역, 자율상권구역 내에서 사업을 영위하고 있는 상인 또는 상인조직",
+    "백년소상공인"
+  ],
+  "enrichedHash": "3a3f05a1706a5689",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "온누리상품권가맹점등록지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인: 온누리상품권 가맹점 플랫폼(frc.sbiz.or.kr) 접속 후 온누리상품권 가맹등록 신청",
+    "오프라인: 온누리상품권 가맹점 등록 신청서 작성 후 지방중소벤처기업청에 제출(FAX 가능)"
   ],
   "id": "gov24-142000000089",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-29",
+  "lastSeenAt": "2026-11-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +57,10 @@
   "sourceId": "142000000089",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "중소벤처기업부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 온누리상품권 가맹점 등록 시 상품권 취급 가능",
-    "신청 기간: 상시신청"
+    "온누리상품권 가맹점 등록을 통해 상품권 취급이 가능하도록 지원합니다.",
+    "전통시장, 상점가, 골목형상점가 등에서 사업을 영위하는 상인 등이 신청할 수 있습니다.",
+    "상시신청으로 온라인 또는 오프라인을 통해 접수할 수 있습니다."
   ],
   "title": "온누리상품권 가맹점 등록 지원",
-  "verifiedAt": "2026-11-29"
+  "verifiedAt": "2026-11-30"
 }

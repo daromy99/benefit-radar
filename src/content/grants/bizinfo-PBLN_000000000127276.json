@@ -1,10 +1,10 @@
 {
   "agency": "경기도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127276",
   "audiences": [
@@ -18,20 +18,30 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "중소기업",
+    "바이오매스 친환경 소재 자동차 연관 산업 진입 혁신제품 예비 신청을 위한 관심 기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f4a1106d223fb148",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "기업당 2,000천원의 기술코칭이 지원됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "예산 소진시까지입니다.",
+      "q": "신청 기간은 언제까지인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "바이오매스관련혁신제품컨설팅참여기업모집공고산업혁신기반구축사업연구기반구축과제",
   "howToApply": [
     "온라인 접수(경기테크노파크 성과관리시스템)"
   ],
   "id": "bizinfo-PBLN_000000000127276",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-29",
+  "lastSeenAt": "2026-11-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +60,10 @@
   "sourceId": "PBLN_000000000127276",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127276",
   "summary3": [
-    "경기도에서 안내하는 지원사업입니다.",
-    "지원 내용: (재)경기테크노파크는 바이오매스 친환경 소재 자동차 산업과 관련된 중소기업의 애로기술을 해결하는 사업을 추진하고 있습니다. 바이오매스 친환경 소재 자동차 연관 산업과 관련된 혁신제품 신청을 위한 참여기업 모집을 하오니 신청하여 주시기 바랍니다.",
-    "신청 기간: 예산 소진시까지"
+    "경기도와 경기테크노파크에서 바이오매스 친환경 소재 자동차 연관 산업과 관련된 중소기업의 혁신제품 컨설팅 참여기업을 모집합니다.",
+    "바이오매스 관련 혁신제품 신청을 위한 기술코칭을 기업당 2,000천원 지원합니다.",
+    "신청 기간은 예산 소진시까지이며 경기테크노파크 성과관리시스템을 통해 온라인으로 접수할 수 있습니다."
   ],
   "title": "2026년 바이오매스 관련 혁신제품 컨설팅 참여기업 모집 공고 (산업혁신기반구축사업 연구기반 구축과제)",
-  "verifiedAt": "2026-11-29"
+  "verifiedAt": "2026-11-30"
 }

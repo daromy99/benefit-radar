@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127847",
   "audiences": [
@@ -18,20 +18,30 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "중소기업기본법 제2조에 따른 중소기업",
+    "지역 전략산업 영위기업 및 침해사고 피해기업 등"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a0adac5577b21982",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "예산 소진시까지입니다.",
+      "q": "신청 기간은 언제까지인가요?"
+    },
+    {
+      "a": "기업 정보보호 현황 진단, 정보보호 컨설팅-최초, IT 보안 패키지, SECaaS 패키지, 정보보호 컨설팅-이행점검, 월간리포트 제공 등을 지원합니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "ict중소기업정보보호지원사업전북지역기업모집공고",
   "howToApply": [
-    "온라인 접수(한국인터넷진흥원 지역정보보호지원센터)"
+    "한국인터넷진흥원 지역정보보호지원센터를 통한 온라인 접수"
   ],
   "id": "bizinfo-PBLN_000000000127847",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-29",
+  "lastSeenAt": "2026-11-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +60,10 @@
   "sourceId": "PBLN_000000000127847",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127847",
   "summary3": [
-    "전북특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: 과학기술정보통신부 공고 제2026-0725호에 따라 「2026년 ICT 중소기업 정보보호 지원사업」 수요기업을 아래와 같이 모집하오니, 전북 지역 중소기업의 많은 관심과 적극적인 참여 바랍니다.",
-    "신청 기간: 예산 소진시까지"
+    "2026년 ICT 중소기업 정보보호 지원 사업 전북지역 기업 모집 공고입니다.",
+    "전북 지역 중소기업을 대상으로 기업 정보보호 현황 진단 및 컨설팅 등을 지원합니다.",
+    "신청은 예산 소진시까지 한국인터넷진흥원 지역정보보호지원센터를 통해 온라인으로 접수합니다."
   ],
   "title": "[전북] 2026년 ICT 중소기업 정보보호 지원 사업 전북지역 기업 모집 공고",
-  "verifiedAt": "2026-11-29"
+  "verifiedAt": "2026-11-30"
 }

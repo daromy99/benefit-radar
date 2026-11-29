@@ -1,10 +1,10 @@
 {
   "agency": "기후에너지환경부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,39 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "구제 대상자 : 석면으로 인한 건강피해자 및 유족",
-    "대상 질병 : 원발성 악성중피종, 원발성 폐암, 석면폐증, 미만성 흉막비후"
+  "documents": [
+    "석면 피해 인정 신청서",
+    "석면 노출 정도 확인 질문서(신청인의 주민등록표 초본, 신청인의 근무경력증명서 또는 근무경력 확인서류)",
+    "개인정보보호법에 따른 개인 정보 수집 이용 및 제공동의서",
+    "신청인 확인서류(주민등록등본)",
+    "석면 질병별 증빙서류(진단서 및 조직 병리 검사 결과서 등)",
+    "대리인 확인서류(직계가족: 대리인 신분증, 가족 관계 증명 서류 / 직계가족이 아닌 경우: 대리인 신분증, 신청인 인감증명서, 위임장)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "석면으로 인한 건강피해자 및 유족",
+    "원발성 악성중피종, 원발성 폐암, 석면폐증, 미만성 흉막비후 질병 대상자"
+  ],
+  "enrichedHash": "91666cbef1899305",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "관할 시군구청(환경부서)에 신청합니다.",
+      "q": "어디로 신청해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "석면피해구제급여지급",
   "howToApply": [
-    "방문신청"
+    "관할 시군구청(환경부서)에 신청"
   ],
   "id": "gov24-148000000001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-29",
+  "lastSeenAt": "2026-11-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +67,10 @@
   "sourceId": "148000000001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "기후에너지환경부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 요양급여 :치료에 소요되는 비용중 급여항목의 일부본인부담금 지원(매월 지급)",
-    "신청 기간: 상시신청"
+    "석면으로 인한 건강피해자 및 유족을 대상으로 구제급여가 상시 지급됩니다.",
+    "요양급여, 요양 생활수당, 장례비, 특별유족 조의금 및 특별장례비 등이 지원됩니다.",
+    "관할 시군구청(환경부서)에 신청할 수 있습니다."
   ],
   "title": "석면피해 구제급여 지급",
-  "verifiedAt": "2026-11-29"
+  "verifiedAt": "2026-11-30"
 }

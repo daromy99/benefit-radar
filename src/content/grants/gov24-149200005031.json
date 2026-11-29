@@ -1,10 +1,10 @@
 {
   "agency": "고용노동부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "일‧생활균형을 위한 다양한 제도(유연근무, 근로시간 단축, 시간단위 연차, 육아휴직 및 육아기 근로시간 단축 등)의 도입･개선에 필요한 시스템 설치･사용하려는 우선지원 대상기업·중견기업의 사업주"
+  "documents": [
+    "사업계획서 및 인프라 구축과 관련된 견적서 등 일체 (사업승인 단계)",
+    "지급신청서 및 이행보증보험증권 (승인 이후 장려금 신청시)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "일·생활균형을 위한 다양한 제도의 도입·개선에 필요한 시스템 설치·사용하려는 우선지원 대상기업·중견기업의 사업주"
+  ],
+  "enrichedHash": "a449956ad783daa5",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "일생활균형인프라구축비지원",
   "howToApply": [
-    "방문신청||직접입력"
+    "고용24 홈페이지(www.work24.go.kr)을 통해 신청",
+    "사업참여신청서(사업계획서) 등을 작성하여 사업장 소재지를 관할하는 고용센터(기업지원부서)에 제출"
   ],
   "id": "gov24-149200005031",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-29",
+  "lastSeenAt": "2026-11-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +56,10 @@
   "sourceId": "149200005031",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "고용노동부에서 안내하는 지원사업입니다.",
-    "지원 내용: 사업주 투자비용(부가세 제외)의 80% 이내의 범위에서 최대 1천만원 지원",
-    "신청 기간: 상시신청"
+    "고용노동부에서 일생활 균형 인프라 구축비를 지원합니다.",
+    "사업주 투자비용의 80% 이내에서 최대 1천만원을 지원합니다.",
+    "신청기간은 상시신청입니다."
   ],
   "title": "일생활 균형 인프라 구축비 지원",
-  "verifiedAt": "2026-11-29"
+  "verifiedAt": "2026-11-30"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "해양수산부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,39 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "ㅇ 어 선 : 선령 및 톤수제한 없음(원양, 내수면 종사 어선 제외)",
-    "ㅇ 비어선 : 선령 및 톤수제한 없음(선박법에 따라 등록된 선박에 한함)"
+  "documents": [
+    "어선: 선박국적증서, 선적증서 또는 등록필증 중 하나와 어선검사증서",
+    "비어선: 선박국적증서와 선박검사증서"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "eligibility": [
+    "어선: 선령 및 톤수 제한 없음 (원양, 내수면 종사 어선 제외)",
+    "비어선: 선령 및 톤수 제한 없음 (선박법에 따라 등록된 선박에 한함)"
+  ],
+  "enrichedHash": "dda9bf051664722f",
+  "exclusions": [
+    "선박법 및 어선법 등 관계법령을 위반하여 과징금, 과태료 등을 납부하지 않은 자",
+    "선박법 및 어선법 등 관계법령을 위반하여 행정처분이 완료되지 않은 선박",
+    "선박(어선) 검사증서 유효기간이 지난 선박(어선) 또는 관계법령(선박안전법, 어선법 등)에 따라 계선한 선박"
+  ],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "지능형 해상교통정보서비스 단말기(e-Nav 선박 단말기) 구매비용 일부를 지원합니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "enav선박단말기구매비용지원",
   "howToApply": [
-    "방문신청"
+    "바다내비 통합안내창구(1877-4145), 한국해양교통안전공단(해양안전실, 각 지부), 단말기 제조사로 '바다내비 단말기 보급사업' 신청"
   ],
   "id": "gov24-119200000193",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-29",
+  "lastSeenAt": "2026-11-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +67,10 @@
   "sourceId": "119200000193",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "해양수산부에서 안내하는 지원사업입니다.",
-    "지원 내용: 지능형 해상교통정보서비스 단말기(e-Nav 선박 단말기) 구매비용 일부 지원",
-    "신청 기간: 상시신청"
+    "해양수산부에서 지능형 해상교통정보서비스 단말기(e-Nav 선박 단말기) 구매비용 일부를 지원합니다.",
+    "선령 및 톤수 제한이 없는 어선과 비어선이 신청할 수 있습니다.",
+    "상시 신청이 가능하며 바다내비 통합안내창구, 한국해양교통안전공단, 단말기 제조사로 신청할 수 있습니다."
   ],
   "title": "e-Nav 선박단말기 구매비용 지원",
-  "verifiedAt": "2026-11-29"
+  "verifiedAt": "2026-11-30"
 }

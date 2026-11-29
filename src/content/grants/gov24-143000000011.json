@@ -1,10 +1,10 @@
 {
   "agency": "지식재산처",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,30 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "한국에 사업자등록이 되어 있는 중소, 중견 기업(개인사업자포함)으로 해외지식재산센터(해외IP센터) 지원국가에 사업을 운영(예정) 중인 자"
+  "documents": [
+    "지원사업 신청서(필수)",
+    "지원희망국 수출 또는 수출계획 증빙자료(필수)",
+    "지재권 등록증 또는 출원증명원(해당자)",
+    "지재권 침해 증빙서류, 경고장, 계약서 등(해당자)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "한국에 사업자등록이 되어 있는 중소, 중견 기업(개인사업자포함)",
+    "해외지식재산센터(해외IP센터) 지원국가에 사업을 운영(예정) 중인 자"
+  ],
+  "enrichedHash": "b6858dbc60bdbb19",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "해외지식재산센터해외ip센터운영",
   "howToApply": [
-    "기타 온라인신청"
+    "ip-navi.or.kr/ipcenter 접속",
+    "회원가입 및 기업정보 입력",
+    "온라인으로 신청서류 제출"
   ],
   "id": "gov24-143000000011",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-29",
+  "lastSeenAt": "2026-11-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +60,10 @@
   "sourceId": "143000000011",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "지식재산처에서 안내하는 지원사업입니다.",
-    "지원 내용: 해외 진출(예정) 기업 대상 지재권 상담, 현지 초기대응 지원, 설명회 및 세미나 개최, 정보제공 등",
-    "신청 기간: 월별 정기 모집 및 수시 모집"
+    "해외 진출 또는 예정인 기업을 대상으로 지재권 상담과 현지 초기대응 등을 지원합니다.",
+    "한국에 사업자등록이 된 중소 및 중견 기업이 신청할 수 있습니다.",
+    "신청은 월별 정기 모집 및 수시 모집으로 진행됩니다."
   ],
   "title": "해외지식재산센터(해외IP센터) 운영",
-  "verifiedAt": "2026-11-29"
+  "verifiedAt": "2026-11-30"
 }

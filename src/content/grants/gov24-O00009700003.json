@@ -1,10 +1,10 @@
 {
   "agency": "의왕도시공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -21,20 +21,21 @@
     "장애인복지 카드 소지자 및 장애인을 동반한 가족(직계존비속)",
     "국가유공자증 소지자, 5·18유공자증 소지자, 특수임무유공자증 소지자, 보훈보상대상자, 의왕시 병역명문가 예우 대상자",
     "자녀가 2인 이상인 다자녀가정 중 가족등록부상 18세 이하 자녀가 1명 이상인 가정",
-    "의왕시민. 의왕시 소재 기업체 종사자 임직원"
+    "의왕시민 및 의왕시 소재 기업체 종사자 임직원"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "60f546af440d2a11",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "문화시설이용요금감면바라산자연휴양림",
   "howToApply": [
-    "기타 온라인신청"
+    "https://www.foresttrip.go.kr/indvz/main.do?hmpgId=ID02030065 사이트 접속",
+    "회원가입 후 예약"
   ],
   "id": "gov24-O00009700003",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-29",
+  "lastSeenAt": "2026-11-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +54,10 @@
   "sourceId": "O00009700003",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "의왕도시공사에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 사회적 배려 계층 바라산자연휴양림 시설사용료 감면(의왕시민 중 해당자(50%), 타지역시민 중 해당자(10%))",
-    "신청 기간: 의왕시민 전달1~2일 예약, 3일 추첨   / (의왕시+타지역)전지역 전달6~7일 예약, 8일 추첨 / 전달11일 이후 선착순"
+    "바라산 자연휴양림 시설사용료 감면 혜택을 제공합니다.",
+    "사회적 배려 계층 및 의왕시민 등을 대상으로 합니다.",
+    "공식 사이트를 통해 온라인으로 예약 및 신청할 수 있습니다."
   ],
   "title": "문화시설 이용요금 감면(바라산 자연휴양림)",
-  "verifiedAt": "2026-11-29"
+  "verifiedAt": "2026-11-30"
 }

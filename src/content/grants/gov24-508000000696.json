@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 구미시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,23 +16,32 @@
     "headline": "◦ 대 상 : 만 18세이하 아토피피부염(L20) 중 "
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "만 18세이하 아토피피부염(L20) 환아 중",
-    "1ㆍ2종 의료수급권자, 기준중위소득 100% 이하 가구, 세자녀 이상 가구, 다문화 가구"
+  "documents": [
+    "3개월 이내 발급한 주민등록등본(주민등록번호 13자리 모두 기재, 등본상에 자녀가 다 없을 경우 가족관계증명서(상세) 추가)",
+    "진료일자별 처방전(진료확인서, 진단서, 소견서로 갈음 가능)",
+    "아토피 상병코드 기재/당해년도 발급본",
+    "의료급여 수급권자 1,2종 가구의 경우 의료급여증",
+    "기준중위소득 100% 이하 가구의 경우 건강보험증(또는 건강보험 자격확인서) 및 건강보험료 납부확인서(신청일 전월달 건보료 기준, 맞벌이 부부는 각각 제출 필요)",
+    "다문화 가구의 경우 가족관계증명서 필수"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "만 18세 이하 아토피피부염(L20) 환아 중 1·2종 의료수급권자",
+    "기준중위소득 100% 이하 가구",
+    "세자녀 이상 가구",
+    "다문화 가구"
+  ],
+  "enrichedHash": "d4c5fa173d11df79",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "아토피피부염환아보습제지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "방문 또는 온라인으로 신청"
   ],
   "id": "gov24-508000000696",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-29",
+  "lastSeenAt": "2026-11-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +60,10 @@
   "sourceId": "508000000696",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 구미시에서 안내하는 지원사업입니다.",
-    "지원 내용: ◦ 대 상 : 만 18세이하 아토피피부염(L20) 중 ",
-    "신청 기간: 연초 부터 예산 소진 시까지"
+    "구미시는 아토피피부염 환아를 대상으로 보습제를 지원합니다.",
+    "신청 기간은 연초부터 예산 소진 시까지입니다.",
+    "방문 또는 온라인으로 신청할 수 있습니다."
   ],
   "title": "구미시 아토피피부염 환아 보습제 지원",
-  "verifiedAt": "2026-11-29"
+  "verifiedAt": "2026-11-30"
 }

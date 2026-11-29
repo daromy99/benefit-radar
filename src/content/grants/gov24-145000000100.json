@@ -1,10 +1,10 @@
 {
   "agency": "산업통상부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "국내 플랜트 기자재 제조업체"
+  "documents": [
+    "신청서 1부",
+    "사업자등록증 1부",
+    "정보제공동의서 1부"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "국내 플랜트 기자재 제조업체",
+    "시장성평가 고득점 업체"
+  ],
+  "enrichedHash": "070617326b51fc17",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "플랜트기자재수출지원",
   "howToApply": [
-    "방문신청"
+    "신청서류 준비",
+    "메일 또는 팩스로 접수"
   ],
   "id": "gov24-145000000100",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-29",
+  "lastSeenAt": "2026-11-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +56,10 @@
   "sourceId": "145000000100",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "산업통상부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 수출상담회 및 시장개척단",
-    "신청 기간: 2024.1~12월 연중"
+    "플랜트기자재 수출 지원 사업은 산업통상부에서 주관합니다.",
+    "2024년 1월부터 12월까지 연중으로 신청을 받습니다.",
+    "수출상담회, 시장개척단, 국제인증 획득, 벤더등록을 지원합니다."
   ],
   "title": "플랜트기자재 수출 지원",
-  "verifiedAt": "2026-11-29"
+  "verifiedAt": "2026-11-30"
 }

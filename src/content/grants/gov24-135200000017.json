@@ -1,10 +1,10 @@
 {
   "agency": "보건복지부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "보조기기 서비스가 필요한 장애인, 노인 등"
+  "documents": [
+    "없음 (단, 장애 여부 확인을 위한 장애인등록증, 노인 여부 확인을 위한 주민등록증, 필요시 장애 여부 확인을 위한 의사소견서 등의 제시를 요구할 수 있음)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "보조기기 서비스가 필요한 장애인, 노인 등",
+    "장애인복지법에 따른 장애인",
+    "노인장기요양보험법에 따른 노인 등",
+    "국가유공자 등 예우 및 지원에 관한 법률에 따른 국가유공자 등"
+  ],
+  "enrichedHash": "4b6af36dc515c925",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "본 서비스는 현금, 현물을 제공하지 않으며 상담 등의 서비스를 제공합니다.",
+      "q": "현금이나 현물이 지원되나요?"
+    },
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인노인보조기기맞춤형서비스지역보조기기센터",
   "howToApply": [
-    "방문신청||직접입력"
+    "전국보조기기센터에 방문하거나 온라인, 전화로 신청합니다.",
+    "대표번호(1670-5529) 또는 홈페이지(www.knat.go.kr)를 통해 이용할 수 있습니다."
   ],
   "id": "gov24-135200000017",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-29",
+  "lastSeenAt": "2026-11-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +67,10 @@
   "sourceId": "135200000017",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "보건복지부에서 안내하는 지원사업입니다.",
-    "지원 내용: * 본 서비스는 현금, 현물을 제공하지 않으며, 상담 등 서비스를 제공합니다.",
-    "신청 기간: 상시신청"
+    "장애인과 노인 등을 대상으로 보조기기 맞춤형 상담 및 정보 제공 서비스를 지원합니다.",
+    "현금이나 현물은 제공되지 않으며, 전화, 방문, 온라인을 통해 상시 신청할 수 있습니다.",
+    "구비 서류는 없으나 장애 여부나 노인 여부 확인을 위해 신분증 등의 제시를 요구할 수 있습니다."
   ],
   "title": "장애인·노인 보조기기 맞춤형 서비스 (지역 보조기기센터)",
-  "verifiedAt": "2026-11-29"
+  "verifiedAt": "2026-11-30"
 }

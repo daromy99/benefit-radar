@@ -1,10 +1,10 @@
 {
   "agency": "충청남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127421",
   "audiences": [
@@ -16,24 +16,28 @@
     "headline": "우수 공공기술을 보유(또는 이전 예정)한 유망 기업의 기술 완성도 제고 및 사업화를 지원하기 위해「2026년 공공기술 PoC 인프라 연계 지원사업」참여기업을 다음과 같이 모집하오니 많은 관심과 참여 바랍니다."
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "중소기업"
+  "documents": [
+    "신청서",
+    "개인(기업)정보 제공 및 신용정보 제공․조회 동의서 (서명 및 도장 날인 필수, 서명 누락 시 접수 불가)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "중소기업",
+    "공공기술 보유 기업: 대학, 정부출연연구기관, 전문생산기술연구소 등 공공기관으로부터 기술을 이전받아 보유 중인 기업 (특허 양도, 전용ㆍ통상실시권, 노하우 이전 등)",
+    "공공기술 이전 예정 기업: 2026년 12월 내 공공연구기관으로 공공기술 이전을 완료할 예정인 기업 (기술이전 협약 체결 예정 또는 협의 진행 중인 기업)"
+  ],
+  "enrichedHash": "958eaa6a4c8eb213",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "기술경영촉진컴퍼니빌더지원형공공기술poc인프라연계지원사업모집공고",
   "howToApply": [
-    "이메일 접수(startup@ciuc.or.kr)",
-    "※ 파일명 : PoC지원사업_홍길동",
-    "※ 신청서 및 개인(기업)정보 제공 및 신용정보 제공․조회 동의서에 서명 및 도장 날인 후 제출(서명 누락 시 접수 불가)"
+    "신청서 및 동의서에 서명 또는 도장 날인 후 작성",
+    "이메일(startup@ciuc.or.kr) 접수 (파일명: PoC지원사업_홍길동)"
   ],
   "id": "bizinfo-PBLN_000000000127421",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-29",
+  "lastSeenAt": "2026-11-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +56,10 @@
   "sourceId": "PBLN_000000000127421",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127421",
   "summary3": [
-    "충청남도에서 안내하는 지원사업입니다.",
-    "지원 내용: 우수 공공기술을 보유(또는 이전 예정)한 유망 기업의 기술 완성도 제고 및 사업화를 지원하기 위해「2026년 공공기술 PoC 인프라 연계 지원사업」참여기업을 다음과 같이 모집하오니 많은 관심과 참여 바랍니다.",
-    "신청 기간: 예산 소진시까지"
+    "충청남도가 2026년 기술경영촉진 컴퍼니빌더 지원형 공공기술 PoC 인프라 연계 지원사업 참여기업을 모집합니다.",
+    "우수 공공기술을 보유하거나 이전 예정인 중소기업을 대상으로 기술 완성도 제고 및 사업화를 지원합니다.",
+    "신청은 예산 소진시까지 이메일(startup@ciuc.or.kr)을 통해 접수할 수 있습니다."
   ],
   "title": "2026년 기술경영촉진 컴퍼니빌더 지원형 공공기술 PoC 인프라 연계 지원사업 모집 공고",
-  "verifiedAt": "2026-11-29"
+  "verifiedAt": "2026-11-30"
 }
