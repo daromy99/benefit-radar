@@ -66,7 +66,7 @@ npm run dev         # http://localhost:4321
 - [ ] 공공데이터포털: 「행정안전부_대한민국 공공서비스 정보」, 「창업진흥원_K-Startup 조회서비스」 활용신청 / 기업마당 API 인증키 신청
 - [ ] Gemini API 키 발급 → GitHub Secrets 등록
 - [ ] Cloudflare API 토큰(Workers 편집) + Account ID → GitHub Secrets
-- [ ] 환급금 허브 7건 사실 확인 후 `reviewStatus: verified` 전환 (특히 국제질병퇴치기금: `TODO: 공식 조회 URL 검증 필요`)
+- [x] 환급금 허브 7건 사실 확인 후 `reviewStatus: verified` 전환 (2026-11-29 확인 — 국제질병퇴치기금 환급은 외교부 `mofa.tour-refund.kr`, 2026-10-30 개시)
 - [ ] 도메인 구입·연결, `PUBLIC_SITE_URL` / `ads.txt` 갱신
 - [ ] 실 API 첫 호출 후 응답 필드가 어댑터(`scripts/sources/*.ts`)의 매핑과 맞는지 확인 (필드명은 공개 명세 기준으로 작성됨, 미검증)
 - [ ] 문의 이메일(`PUBLIC_CONTACT_EMAIL`), 방문 분석 도입 시 `/privacy` 갱신
