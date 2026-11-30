@@ -3,6 +3,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import FilterBar from '../components/FilterBar.astro';
 import GrantCard from '../components/GrantCard.astro';
 import AdSlot from '../components/AdSlot.astro';
+import AiHint from '../components/AiHint.astro';
 import { todayKST } from '../lib/date';
 import { sortGrants } from '../lib/filter';
 import { isListed, loadAllGrants, toIndexItem } from '../lib/grants';
@@ -85,6 +86,7 @@ const initial = sorted.slice(0, PAGE);
         <strong class="text-brand-900">숨은 환급금도 확인해 보세요 →</strong>
         <span class="mt-1 block text-sm text-muted">통신비·카드포인트·세금·건강보험료 등 기간 제한 없이 조회할 수 있는 환급금 모음</span>
       </a>
+      <AiHint />
     </section>
   </main>
 

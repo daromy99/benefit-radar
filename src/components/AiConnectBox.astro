@@ -1,0 +1,44 @@
+---
+import { absoluteUrl } from '../lib/site';
+
+const mcpUrl = absoluteUrl('/mcp');
+const examplePrompt = '서울에 사는 29세 청년이 지금 신청할 수 있는 지원금을 찾아줘. 혜택레이더 MCP를 사용해.';
+---
+
+<section id="ai" aria-labelledby="ai-h" class="mt-8 rounded-xl border border-brand-100 bg-brand-50 p-4 sm:p-5">
+  <h2 id="ai-h" class="!mt-0 text-lg font-extrabold text-brand-900">🤖 Claude / ChatGPT에 연결해 쓰기</h2>
+  <p class="mt-1 text-sm text-muted">
+    AI 어시스턴트에 아래 주소를 연결하면, 대화 중에 지원금·환급금을 바로 조회할 수 있습니다. 읽기 전용이며 로그인·개인정보 입력이 필요 없습니다.
+  </p>
+
+  <div data-copy-group class="mt-4">
+    <p class="text-sm font-bold">1. 연결 주소 (MCP)</p>
+    <div class="mt-1 flex flex-wrap items-center gap-2">
+      <code class="min-w-0 flex-1 break-all rounded-lg border border-line bg-white px-3 py-2 text-sm">{mcpUrl}</code>
+      <button type="button" class="btn btn-secondary !min-h-10 !py-1" data-copy={mcpUrl} hidden>주소 복사</button>
+    </div>
+    <p data-copy-msg role="status" aria-live="polite" class="sr-only"></p>
+  </div>
+
+  <ul class="mt-3 list-disc space-y-1 pl-5 text-sm">
+    <li><strong>Claude</strong>: 사용자 정의 → 커넥터 → + 추가 → '사용자 정의 커넥터 추가' → 위 주소 붙여넣기 (무료 플랜은 1개까지)</li>
+    <li><strong>ChatGPT</strong>: 웹에서 플러그인 → + → '맞춤형 MCP 서버 추가' → 위 주소 붙여넣기 (Business·Enterprise·Edu 워크스페이스에서 사용 가능, 개인 Pro는 읽기 전용)</li>
+  </ul>
+
+  <div data-copy-group class="mt-4">
+    <p class="text-sm font-bold">2. 이렇게 물어보세요</p>
+    <div class="mt-1 flex flex-wrap items-center gap-2">
+      <p class="min-w-0 flex-1 rounded-lg border border-line bg-white px-3 py-2 text-sm">{examplePrompt}</p>
+      <button type="button" class="btn btn-secondary !min-h-10 !py-1" data-copy={examplePrompt} hidden>질문 복사</button>
+    </div>
+    <p data-copy-msg role="status" aria-live="polite" class="sr-only"></p>
+  </div>
+
+  <p class="mt-3 text-xs text-muted">
+    AI가 알려 준 내용은 참고용입니다. 자격·금액·일정은 반드시 해당 기관의 공식 공고에서 확인하세요. 같은 내용을 텍스트로 정리한 <a href="/llms.txt">/llms.txt</a>도 제공합니다.
+  </p>
+
+  <script>
+    import '../scripts/ai-copy';
+  </script>
+</section>

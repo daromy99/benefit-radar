@@ -69,7 +69,9 @@ npm run dev         # http://localhost:4321
   - 데이터: 빌드 때 `src/pages/mcp-data/[...file].ts` 가 `dist/mcp-data/`(미리 정렬한 텍스트 줄 인덱스 + 지역별 분할 + 16건 단위 상세 버킷)를 만든다. Worker 는 요청마다 전체 JSON 을 파싱하지 않고 줄 스캔 후 결과가 속한 작은 버킷만 읽는다(무료 티어 CPU 10ms 대응). `npm run bench:mcp` 로 로컬 측정.
   - 개인정보: 인덱스는 허용 필드만 담고, 검색어가 주민등록번호·전화번호·이메일 형태면 거부, 요청 내용은 기록하지 않음(`observability` 꺼짐).
 - 로컬 확인: `npm run build` 후 `npx wrangler dev` → `npx @modelcontextprotocol/inspector` 에서 `http://localhost:8787/mcp` (Transport: Streamable HTTP).
-- Claude 연결: 설정 → 커넥터 → 커스텀 커넥터 추가 → URL `https://<도메인>/mcp`.
+- Claude 연결: 사용자 정의 → 커넥터 → + 추가 → '사용자 정의 커넥터 추가' → URL `https://<도메인>/mcp` (무료 플랜은 1개까지).
+- ChatGPT 연결: 웹에서 플러그인 → + → '맞춤형 MCP 서버 추가' → URL `https://<도메인>/mcp` (Business·Enterprise·Edu 워크스페이스에서 사용 가능, 개인 Pro는 읽기 전용).
+- 사람이 볼 수 있는 안내 UI: 푸터 `🤖 For AI` 링크, `/about#ai` 연결 안내 박스(주소·예시 질문 복사), 메인·환급금 목록 하단 1줄 안내. 모두 정적 HTML 이라 Worker 요청을 쓰지 않는다. 복사 주소는 `PUBLIC_SITE_URL` 기준.
 - 운영 점검:
   - [ ] Cloudflare 대시보드 → Workers → benefit-radar → Metrics 에서 CPU time P99 가 10ms 미만, 오류(exceededCpu) 0건인지 확인
   - [ ] 커스텀 도메인 연결 후 WAF → Rate limiting rules(무료 1개)로 `/mcp` 경로 IP당 요청 제한 (예: 10초 60회)
