@@ -2,8 +2,15 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "benefit-radar",
   "compatibility_date": "2026-11-01",
+  // /mcp (읽기 전용 MCP 서버) 전용 Worker. 코어 로직은 src/lib/mcp/ 에 있다.
+  "main": "worker/index.ts",
   "assets": {
     "directory": "./dist",
-    "not_found_handling": "404-page"
-  }
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    // /mcp 만 Worker 를 먼저 실행한다. 나머지 정적 페이지는 Worker 없이 무료·무제한으로 서빙.
+    "run_worker_first": ["/mcp"]
+  },
+  // 요청 로그를 남기지 않는다 (검색어 등 요청 내용 비저장 원칙).
+  "observability": { "enabled": false }
 }

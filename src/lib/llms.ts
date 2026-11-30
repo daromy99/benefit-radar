@@ -90,6 +90,23 @@ function header(input: LlmsInput): string[] {
   ];
 }
 
+/** AI 에이전트용 원격 MCP 서버 안내 (worker/index.ts → src/lib/mcp). */
+function mcpSection(input: LlmsInput): string[] {
+  const site = base(input);
+  const slugs = verifiedRefunds(input).map((r) => r.slug).join(', ');
+  return [
+    '## AI 에이전트용 API (MCP)',
+    `- 엔드포인트: ${site}/mcp — Model Context Protocol, Streamable HTTP(무상태·JSON 응답), 인증 없음, 읽기 전용`,
+    '- 도구:',
+    '  - `search_benefits(keyword?, category?, region?, deadline_before?, limit?)`: 마감되지 않은 지원사업 검색. category 는 worker·business·founder·parent·youth·senior·cash·voucher·loan·housing·startup 또는 한글 라벨(청년·소상공인·주거 등), region 은 17개 시·도 또는 전국(지역 지정 시 전국 공고 포함), deadline_before 는 YYYY-MM-DD, limit 최대 20',
+    `  - \`get_refund_detail(slug)\`: 숨은 환급금 상세 (slug: ${slugs})`,
+    '  - `list_urgent_deadlines(days?)`: N일(1–30, 기본 7) 이내 마감되는 접수 중 공고',
+    '- 금액·기간·신청 URL은 원문 데이터 그대로이며, 결과마다 공식 링크(officialUrl)와 AI 요약 완료 여부(summarized)가 포함됩니다.',
+    '- 주민등록번호·전화번호·이메일 등 개인정보는 입력하지 마세요. 요청 내용(검색어 등)은 저장·기록하지 않습니다.',
+    '',
+  ];
+}
+
 function principles(): string[] {
   return [
     '## 이용 원칙',
@@ -138,7 +155,7 @@ export function buildLlmsTxt(input: LlmsInput): string {
   }
   lines.push('');
 
-  lines.push(...principles(), '## 더 보기');
+  lines.push(...mcpSection(input), ...principles(), '## 더 보기');
   lines.push(`- ${link('전체 텍스트 버전', `${site}/llms-full.txt`)}`);
   lines.push(`- ${link('사이트맵', `${site}/sitemap-index.xml`)}`);
   return lines.join('\n') + '\n';
@@ -195,6 +212,6 @@ export function buildLlmsFullTxt(input: LlmsInput): string {
     if (g.benefit.amountText) parts.push(`금액: ${oneLine(g.benefit.amountText)}`);
     lines.push(`- ${parts.join(' · ')}`);
   }
-  lines.push('', ...principles());
+  lines.push('', ...mcpSection(input), ...principles());
   return lines.join('\n') + '\n';
 }

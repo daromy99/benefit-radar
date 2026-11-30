@@ -61,6 +61,19 @@ npm run dev         # http://localhost:4321
 4. 처음 배포 전에 실데이터 동기화를 한 번 돌려 샘플을 제거해야 프로덕션 빌드가 통과합니다.
 5. 도메인은 Cloudflare Workers 의 Custom Domain 으로 연결하고 GitHub Variable `PUBLIC_SITE_URL` 을 갱신합니다 (canonical·사이트맵·`robots.txt` 가 이 값으로 생성됨).
 
+## AI 에이전트 대응 (GEO · MCP)
+
+- `/robots.txt`: 주요 AI 크롤러(GPTBot·ClaudeBot·PerplexityBot·Google-Extended·Yeti 등) 명시 허용. `/llms.txt`, `/llms-full.txt`: verified 환급금 + AI 요약 완료 공고만 담은 마크다운 요약.
+- **원격 MCP 서버 `POST /mcp`** (인증 없음·읽기 전용, Streamable HTTP·무상태 JSON 응답). 도구: `search_benefits`, `get_refund_detail`, `list_urgent_deadlines`.
+  - 구조: `worker/index.ts`(얇은 엔트리) → `src/lib/mcp/`(프로토콜·도구·검색, 의존성 없음). `wrangler.jsonc` 의 `run_worker_first: ["/mcp"]` 로 **/mcp 만 Worker 를 거치고** 정적 페이지는 기존처럼 Worker 없이 서빙(무료 티어 요청 한도 미소모).
+  - 데이터: 빌드 때 `src/pages/mcp-data/[...file].ts` 가 `dist/mcp-data/`(미리 정렬한 텍스트 줄 인덱스 + 지역별 분할 + 16건 단위 상세 버킷)를 만든다. Worker 는 요청마다 전체 JSON 을 파싱하지 않고 줄 스캔 후 결과가 속한 작은 버킷만 읽는다(무료 티어 CPU 10ms 대응). `npm run bench:mcp` 로 로컬 측정.
+  - 개인정보: 인덱스는 허용 필드만 담고, 검색어가 주민등록번호·전화번호·이메일 형태면 거부, 요청 내용은 기록하지 않음(`observability` 꺼짐).
+- 로컬 확인: `npm run build` 후 `npx wrangler dev` → `npx @modelcontextprotocol/inspector` 에서 `http://localhost:8787/mcp` (Transport: Streamable HTTP).
+- Claude 연결: 설정 → 커넥터 → 커스텀 커넥터 추가 → URL `https://<도메인>/mcp`.
+- 운영 점검:
+  - [ ] Cloudflare 대시보드 → Workers → benefit-radar → Metrics 에서 CPU time P99 가 10ms 미만, 오류(exceededCpu) 0건인지 확인
+  - [ ] 커스텀 도메인 연결 후 WAF → Rate limiting rules(무료 1개)로 `/mcp` 경로 IP당 요청 제한 (예: 10초 60회)
+
 ## 운영자 TODO (Phase 1 이후)
 
 - [ ] 공공데이터포털: 「행정안전부_대한민국 공공서비스 정보」, 「창업진흥원_K-Startup 조회서비스」 활용신청 / 기업마당 API 인증키 신청
