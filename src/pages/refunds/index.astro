@@ -3,6 +3,7 @@ import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import Disclaimer from '../../components/Disclaimer.astro';
+import AiHint from '../../components/AiHint.astro';
 import { breadcrumbLd, refundsItemListLd } from '../../lib/jsonld';
 
 const refunds = (await getCollection('refunds')).sort((a, b) => a.data.order - b.data.order);
@@ -40,5 +41,6 @@ const crumbs = [{ name: '홈', href: '/' }, { name: '숨은 환급금' }];
       }
     </ul>
     <div class="mt-8"><Disclaimer /></div>
+    <AiHint />
   </main>
 </BaseLayout>

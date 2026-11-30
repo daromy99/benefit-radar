@@ -70,6 +70,7 @@ npm run dev         # http://localhost:4321
   - 개인정보: 인덱스는 허용 필드만 담고, 검색어가 주민등록번호·전화번호·이메일 형태면 거부, 요청 내용은 기록하지 않음(`observability` 꺼짐).
 - 로컬 확인: `npm run build` 후 `npx wrangler dev` → `npx @modelcontextprotocol/inspector` 에서 `http://localhost:8787/mcp` (Transport: Streamable HTTP).
 - Claude 연결: 설정 → 커넥터 → 커스텀 커넥터 추가 → URL `https://<도메인>/mcp`.
+- 사람이 볼 수 있는 안내 UI: 푸터 `🤖 For AI` 링크, `/about#ai` 연결 안내 박스(주소·예시 질문 복사), 메인·환급금 목록 하단 1줄 안내. 모두 정적 HTML 이라 Worker 요청을 쓰지 않는다. 복사 주소는 `PUBLIC_SITE_URL` 기준.
 - 운영 점검:
   - [ ] Cloudflare 대시보드 → Workers → benefit-radar → Metrics 에서 CPU time P99 가 10ms 미만, 오류(exceededCpu) 0건인지 확인
   - [ ] 커스텀 도메인 연결 후 WAF → Rate limiting rules(무료 1개)로 `/mcp` 경로 IP당 요청 제한 (예: 10초 60회)
