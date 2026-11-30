@@ -1,0 +1,168 @@
+// 빌드 타임 경량 검색 인덱스 (순수 함수). 워커는 이 파일들을 정적 에셋으로 읽는다.
+import { AUDIENCES, BENEFIT_TYPES, REGIONS } from '../constants';
+import type { Grant, Refund } from '../schema';
+import { normalizeText, sortGrants } from '../filter';
+import { isListed, toIndexItem } from '../grant-index';
+import { getStatus } from '../status';
+import { REGION_CODES } from './regions';
+import type { Detail, Meta, RefundDoc } from './types';
+
+export const BUCKET_SIZE = 64;
+const HAY_MAX = 200;
+const FILE_WARN_BYTES = 1.5 * 1024 * 1024;
+const BUCKET_WARN_BYTES = 64 * 1024;
+
+const KIND_CHAR = { fixed: 'f', always: 'a', budget: 'b', unknown: 'u' } as const;
+
+export interface McpIndexInput {
+  grants: Grant[];
+  refunds: Array<{ slug: string; data: Refund; body: string }>;
+  today: string;
+  isSample: boolean;
+  siteUrl: string;
+}
+
+function mask<T extends string>(all: readonly T[], present: readonly T[]): number {
+  let m = 0;
+  all.forEach((v, i) => {
+    if (present.includes(v)) m |= 1 << i;
+  });
+  return m;
+}
+
+function ymd8(v: string | null): string {
+  return v ? v.replaceAll('-', '') : '';
+}
+
+/** FNV-1a 32bit (UTF-16 코드 유닛 기준) → 8자리 hex. */
+export function fnv1a(s: string): string {
+  let h = 0x811c9dc5;
+  for (let i = 0; i < s.length; i++) {
+    h ^= s.charCodeAt(i);
+    h = Math.imul(h, 0x01000193);
+  }
+  return (h >>> 0).toString(16).padStart(8, '0');
+}
+
+interface Row {
+  rank: number;
+  line: string;
+  regions: readonly string[];
+  endDate: string | null;
+  fixedEnd: boolean;
+}
+
+export function buildMcpIndex(input: McpIndexInput): Map<string, string> {
+  const { grants, refunds, today, isSample } = input;
+  const siteUrl = input.siteUrl.replace(/\/+$/, '');
+  const out = new Map<string, string>();
+
+  const corpus = grants.filter((g) => isListed(g) && getStatus(toIndexItem(g).period, today) !== 'closed');
+  const byId = new Map(corpus.map((g) => [g.id, g]));
+  const sorted = sortGrants(corpus.map(toIndexItem), today);
+
+  const rows: Row[] = [];
+  const details: Detail[] = [];
+  sorted.forEach((it, rank) => {
+    const g = byId.get(it.id)!;
+    const hay = normalizeText(`${g.title} ${g.agency} ${g.benefit.headline}`).slice(0, HAY_MAX);
+    const kind = KIND_CHAR[g.period.kind];
+    const line =
+      [
+        rank.toString(36),
+        mask(REGIONS, g.regions).toString(36),
+        mask(AUDIENCES, g.audiences).toString(36),
+        mask(BENEFIT_TYPES, g.benefitTypes).toString(36),
+        kind,
+        ymd8(g.period.startDate),
+        ymd8(g.period.endDate),
+      ].join(',') + `\t${hay}`;
+    rows.push({
+      rank,
+      line,
+      regions: g.regions,
+      endDate: g.period.endDate,
+      fixedEnd: g.period.kind === 'fixed' && !!g.period.endDate,
+    });
+    // 허용 키 목록 — 새 필드를 추가할 때는 개인정보가 아닌지 먼저 확인할 것.
+    details.push({
+      id: g.id,
+      title: g.title,
+      agency: g.agency,
+      regions: g.regions,
+      regionDetail: g.regionDetail,
+      audiences: g.audiences,
+      benefitTypes: g.benefitTypes,
+      amountText: g.benefit.amountText,
+      headline: g.benefit.headline.slice(0, 120),
+      period: {
+        kind: g.period.kind,
+        startDate: g.period.startDate,
+        endDate: g.period.endDate,
+        ...(g.period.noApply ? { noApply: true as const } : {}),
+        rawText: g.period.rawText.slice(0, 80),
+      },
+      officialUrl: g.applyUrl ?? g.sourceUrl,
+      sourceUrl: g.sourceUrl,
+      source: g.source,
+      summarized: g.indexable,
+      verifiedAt: g.verifiedAt,
+    });
+  });
+
+  const join = (rs: Row[]) => rs.map((r) => r.line).join('\n');
+  const allTxt = join(rows);
+  out.set('idx/all.txt', allTxt);
+  for (const region of REGIONS) {
+    out.set(`idx/r/${REGION_CODES[region]}.txt`, join(rows.filter((r) => r.regions.includes(region))));
+  }
+  const deadline = rows
+    .filter((r) => r.fixedEnd)
+    .sort((a, b) => (a.endDate! < b.endDate! ? -1 : a.endDate! > b.endDate! ? 1 : a.rank - b.rank));
+  out.set('idx/deadline.txt', join(deadline));
+
+  const buckets = Math.ceil(details.length / BUCKET_SIZE);
+  for (let n = 0; n < buckets; n++) {
+    out.set(`d/${n}.json`, JSON.stringify(details.slice(n * BUCKET_SIZE, (n + 1) * BUCKET_SIZE)));
+  }
+
+  const refundDocs: RefundDoc[] = refunds
+    .filter((r) => r.data.reviewStatus === 'verified')
+    .sort((a, b) => a.data.order - b.data.order)
+    .map((r) => ({
+      slug: r.slug,
+      title: r.data.title,
+      summary: r.data.summary,
+      agency: r.data.agency,
+      officialName: r.data.officialName,
+      officialUrl: r.data.officialUrl,
+      howTo: r.data.howTo,
+      eligibility: r.data.eligibility,
+      cautions: r.data.cautions,
+      updatedAt: r.data.updatedAt,
+      body: r.body.trim(),
+    }));
+  out.set('refunds.json', JSON.stringify(refundDocs));
+
+  const meta: Meta = {
+    version: fnv1a(allTxt),
+    builtAt: today,
+    siteUrl,
+    isSample,
+    total: details.length,
+    bucketSize: BUCKET_SIZE,
+    buckets,
+    regionCodes: REGION_CODES,
+    dict: { regions: REGIONS, audiences: AUDIENCES, types: BENEFIT_TYPES },
+    refundSlugs: refundDocs.map((r) => r.slug),
+  };
+  out.set('meta.json', JSON.stringify(meta));
+
+  // 빌드를 멈추면 일일 배포가 중단되므로 경고만 남긴다.
+  for (const [path, content] of out) {
+    const bytes = new TextEncoder().encode(content).length;
+    const limit = path.startsWith('d/') ? BUCKET_WARN_BYTES : FILE_WARN_BYTES;
+    if (bytes > limit) console.warn(`[mcp-data] ${path} 크기 초과: ${bytes}B > ${limit}B`);
+  }
+  return out;
+}
