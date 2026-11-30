@@ -5,7 +5,7 @@ import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import Disclaimer from '../../components/Disclaimer.astro';
 import AdSlot from '../../components/AdSlot.astro';
 import ShareButton from '../../components/ShareButton.astro';
-import { breadcrumbLd } from '../../lib/jsonld';
+import { breadcrumbLd, faqLd, refundFaq, refundLd, REFUND_FAQ_QUESTIONS } from '../../lib/jsonld';
 import { absoluteUrl } from '../../lib/site';
 
 export async function getStaticPaths() {
@@ -18,15 +18,6 @@ const r = entry.data;
 const { Content } = await render(entry);
 const path = `/refunds/${entry.id}`;
 const crumbs = [{ name: '홈', href: '/' }, { name: '숨은 환급금', href: '/refunds' }, { name: r.title }];
-const ld = {
-  '@context': 'https://schema.org',
-  '@type': 'WebPage',
-  name: r.title,
-  url: absoluteUrl(path),
-  inLanguage: 'ko-KR',
-  dateModified: r.updatedAt,
-  description: r.summary,
-};
 ---
 
 <BaseLayout
@@ -34,7 +25,7 @@ const ld = {
   description={r.summary}
   path={path}
   noindex={r.reviewStatus !== 'verified'}
-  jsonLd={[breadcrumbLd(crumbs.map((c) => ({ name: c.name, path: c.href ?? path }))), ld]}
+  jsonLd={[breadcrumbLd(crumbs.map((c) => ({ name: c.name, path: c.href ?? path }))), refundLd(r, path), r.reviewStatus === 'verified' ? faqLd(refundFaq(r)) : null]}
 >
   <Breadcrumbs items={crumbs} />
   <main data-grant-page class="container-x py-6">
@@ -59,19 +50,19 @@ const ld = {
       </p>
 
       <section aria-labelledby="how" class="mt-8">
-        <h2 id="how" class="section-title">조회·신청 방법</h2>
+        <h2 id="how" class="section-title">{REFUND_FAQ_QUESTIONS.howTo}</h2>
         <ol class="prose-kr">{r.howTo.map((s) => <li>{s}</li>)}</ol>
       </section>
 
       <AdSlot variant="detail" slot="refund-1" />
 
       <section aria-labelledby="elig" class="mt-6">
-        <h2 id="elig" class="section-title">대상</h2>
+        <h2 id="elig" class="section-title">{REFUND_FAQ_QUESTIONS.eligibility}</h2>
         <p>{r.eligibility}</p>
       </section>
 
       <section aria-labelledby="caution" class="mt-6">
-        <h2 id="caution" class="section-title">주의할 점</h2>
+        <h2 id="caution" class="section-title">{REFUND_FAQ_QUESTIONS.cautions}</h2>
         <p>{r.cautions}</p>
       </section>
 
