@@ -1,20 +1,9 @@
 // 스크립트(scripts/)와 콘텐츠 컬렉션(src/content.config.ts)이 공유하는 단일 zod 스키마.
 import { z } from 'astro/zod';
 
-export const AUDIENCES = ['worker', 'business', 'founder', 'parent', 'youth', 'senior'] as const;
-export const REGIONS = [
-  '전국', '서울', '부산', '대구', '인천', '광주', '대전', '울산', '세종',
-  '경기', '강원', '충북', '충남', '전북', '전남', '경북', '경남', '제주',
-] as const;
-export const BENEFIT_TYPES = ['cash', 'voucher', 'loan', 'housing', 'startup'] as const;
-export const SOURCES = ['gov24', 'bizinfo', 'kstartup', 'sample'] as const;
-export const PERIOD_KINDS = ['fixed', 'always', 'budget', 'unknown'] as const;
-
-export type Audience = (typeof AUDIENCES)[number];
-export type Region = (typeof REGIONS)[number];
-export type BenefitType = (typeof BENEFIT_TYPES)[number];
-export type Source = (typeof SOURCES)[number];
-export type PeriodKind = (typeof PERIOD_KINDS)[number];
+export { AUDIENCES, REGIONS, BENEFIT_TYPES, SOURCES, PERIOD_KINDS } from './constants';
+export type { Audience, Region, BenefitType, Source, PeriodKind } from './constants';
+import { AUDIENCES, REGIONS, BENEFIT_TYPES, SOURCES, PERIOD_KINDS } from './constants';
 
 const ymd = z.string().regex(/^\d{4}-\d{2}-\d{2}$/, 'YYYY-MM-DD 형식이어야 합니다');
 

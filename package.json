@@ -15,7 +15,8 @@
     "sync:mock": "tsx scripts/sync.ts --source=mock",
     "check": "astro check",
     "deploy": "wrangler deploy",
-    "og": "tsx scripts/make-og.ts"
+    "og": "tsx scripts/make-og.ts",
+    "bench:mcp": "tsx scripts/bench-mcp.ts"
   },
   "dependencies": {
     "@astrojs/check": "^0.9.12",

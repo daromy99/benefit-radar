@@ -1,5 +1,5 @@
 import type { Audience, BenefitType, Region } from './schema';
-import { AUDIENCES, BENEFIT_TYPES } from './schema';
+import { AUDIENCES, BENEFIT_TYPES } from './constants';
 import { REGION_CHIPS, STATUS_CHIPS } from './labels';
 import { getStatus, statusRank, type PeriodLike, type Status } from './status';
 

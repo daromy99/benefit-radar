@@ -1,0 +1,71 @@
+// Streamable HTTP 전송 (stateless, JSON 응답만). 요청 본문·인자는 어디에도 기록하지 않는다.
+import { todayKST } from '../date';
+import { handleRpc, rpcError, SUPPORTED_PROTOCOL_VERSIONS } from './protocol';
+import type { Store } from './store';
+
+export const MAX_BODY_BYTES = 16384;
+
+export interface McpDeps {
+  store: Store;
+  now?: () => Date;
+}
+
+const BASE_HEADERS: Record<string, string> = {
+  'access-control-allow-origin': '*',
+  'cache-control': 'no-store',
+};
+
+function json(status: number, body: unknown, extra: Record<string, string> = {}): Response {
+  return new Response(JSON.stringify(body), {
+    status,
+    headers: { ...BASE_HEADERS, 'content-type': 'application/json; charset=utf-8', ...extra },
+  });
+}
+
+function plain(status: number, extra: Record<string, string> = {}): Response {
+  return new Response(null, { status, headers: { ...BASE_HEADERS, ...extra } });
+}
+
+export async function handleMcp(request: Request, deps: McpDeps): Promise<Response> {
+  if (request.method === 'OPTIONS') {
+    return plain(204, {
+      'access-control-allow-methods': 'POST, OPTIONS',
+      'access-control-allow-headers': 'content-type, accept, mcp-protocol-version, mcp-session-id',
+      'access-control-max-age': '86400',
+    });
+  }
+  if (request.method !== 'POST') return plain(405, { allow: 'POST, OPTIONS' });
+
+  const declared = Number(request.headers.get('content-length'));
+  if (Number.isFinite(declared) && declared > MAX_BODY_BYTES) return json(413, rpcError(null, -32600, 'Payload too large'));
+
+  const ctype = (request.headers.get('content-type') ?? '').toLowerCase();
+  if (!/^application\/(json|[\w.+-]+\+json)\b/.test(ctype)) {
+    return json(415, rpcError(null, -32600, 'Content-Type must be application/json'));
+  }
+
+  const version = request.headers.get('mcp-protocol-version');
+  if (version !== null && !(SUPPORTED_PROTOCOL_VERSIONS as readonly string[]).includes(version)) {
+    return json(400, rpcError(null, -32600, `Unsupported MCP-Protocol-Version. Supported: ${SUPPORTED_PROTOCOL_VERSIONS.join(', ')}`));
+  }
+
+  const text = await request.text();
+  if (text.length > MAX_BODY_BYTES || new TextEncoder().encode(text).length > MAX_BODY_BYTES) {
+    return json(413, rpcError(null, -32600, 'Payload too large'));
+  }
+
+  let msg: unknown;
+  try {
+    msg = JSON.parse(text);
+  } catch {
+    return json(400, rpcError(null, -32700, 'Parse error'));
+  }
+  if (Array.isArray(msg)) return json(400, rpcError(null, -32600, 'Batch requests are not supported'));
+  if (typeof msg !== 'object' || msg === null) return json(400, rpcError(null, -32600, 'Invalid Request'));
+
+  const today = todayKST(deps.now?.() ?? new Date());
+  const res = await handleRpc(msg, { store: deps.store, today });
+  if (res === null) return plain(202);
+  if (res.error?.code === -32600) return json(400, res);
+  return json(200, res);
+}
