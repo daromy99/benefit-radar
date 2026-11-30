@@ -1,4 +1,5 @@
-import type { Grant } from './schema';
+import type { Grant, Refund } from './schema';
+import { AUDIENCE_LABELS, BENEFIT_LABELS } from './labels';
 import { SITE_NAME, SITE_URL, absoluteUrl } from './site';
 
 type Json = Record<string, unknown>;
@@ -30,6 +31,34 @@ export function breadcrumbLd(items: Array<{ name: string; path: string }>): Json
   };
 }
 
+export function governmentServiceLd(opts: {
+  name: string;
+  description: string;
+  agency: string;
+  regions?: readonly string[];
+  serviceUrl: string;
+  audienceTypes?: string[];
+  serviceTypes?: string[];
+  url?: string;
+}): Json {
+  const regions = opts.regions ?? [];
+  const out: Json = {
+    '@type': 'GovernmentService',
+    name: opts.name,
+    description: opts.description,
+    provider: { '@type': 'GovernmentOrganization', name: opts.agency },
+    areaServed:
+      regions.length === 0 || regions.includes('전국')
+        ? { '@type': 'Country', name: '대한민국' }
+        : regions.map((r) => ({ '@type': 'AdministrativeArea', name: r })),
+    availableChannel: { '@type': 'ServiceChannel', serviceUrl: opts.serviceUrl },
+  };
+  if (opts.audienceTypes?.length) out.audience = { '@type': 'Audience', audienceType: opts.audienceTypes.join(', ') };
+  if (opts.serviceTypes?.length) out.serviceType = opts.serviceTypes.join(', ');
+  if (opts.url) out.url = opts.url;
+  return out;
+}
+
 export function grantLd(g: Grant, path: string): Json {
   return {
     '@context': 'https://schema.org',
@@ -39,15 +68,61 @@ export function grantLd(g: Grant, path: string): Json {
     inLanguage: 'ko-KR',
     datePublished: g.firstSeenAt,
     dateModified: g.verifiedAt,
-    about: {
-      '@type': 'GovernmentService',
+    isBasedOn: g.sourceUrl,
+    about: governmentServiceLd({
       name: g.title,
       description: g.benefit.headline,
-      provider: { '@type': 'GovernmentOrganization', name: g.agency },
-      areaServed: g.regions.includes('전국')
-        ? { '@type': 'Country', name: '대한민국' }
-        : g.regions.map((r) => ({ '@type': 'AdministrativeArea', name: r })),
-    },
+      agency: g.agency,
+      regions: g.regions,
+      serviceUrl: g.applyUrl ?? g.sourceUrl,
+      audienceTypes: g.audiences.map((a) => AUDIENCE_LABELS[a]),
+      serviceTypes: g.benefitTypes.map((t) => BENEFIT_LABELS[t]),
+    }),
+  };
+}
+
+export const REFUND_FAQ_QUESTIONS = {
+  eligibility: '누가 받을 수 있나요?',
+  howTo: '어떻게 조회·신청하나요?',
+  cautions: '주의할 점은 무엇인가요?',
+} as const;
+
+export function refundFaq(r: Refund): Array<{ q: string; a: string }> {
+  return [
+    { q: REFUND_FAQ_QUESTIONS.eligibility, a: r.eligibility },
+    { q: REFUND_FAQ_QUESTIONS.howTo, a: r.howTo.map((s, i) => `${i + 1}. ${s}`).join(' ') },
+    { q: REFUND_FAQ_QUESTIONS.cautions, a: r.cautions },
+  ];
+}
+
+export function refundLd(r: Refund, path: string): Json {
+  const ld: Json = {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    name: r.title,
+    url: absoluteUrl(path),
+    inLanguage: 'ko-KR',
+    dateModified: r.updatedAt,
+    description: r.summary,
+  };
+  if (r.reviewStatus === 'verified') {
+    ld.about = governmentServiceLd({ name: r.title, description: r.summary, agency: r.agency, serviceUrl: r.officialUrl });
+  }
+  return ld;
+}
+
+export function refundsItemListLd(items: Array<{ slug: string; data: Refund }>): Json | null {
+  const verified = items.filter((i) => i.data.reviewStatus === 'verified');
+  if (!verified.length) return null;
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    itemListElement: verified.map((i, idx) => ({
+      '@type': 'ListItem',
+      position: idx + 1,
+      name: i.data.title,
+      url: absoluteUrl(`/refunds/${i.slug}`),
+    })),
   };
 }
 

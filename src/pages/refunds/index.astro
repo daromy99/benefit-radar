@@ -3,7 +3,7 @@ import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import Disclaimer from '../../components/Disclaimer.astro';
-import { breadcrumbLd } from '../../lib/jsonld';
+import { breadcrumbLd, refundsItemListLd } from '../../lib/jsonld';
 
 const refunds = (await getCollection('refunds')).sort((a, b) => a.data.order - b.data.order);
 const crumbs = [{ name: '홈', href: '/' }, { name: '숨은 환급금' }];
@@ -13,7 +13,7 @@ const crumbs = [{ name: '홈', href: '/' }, { name: '숨은 환급금' }];
   title="숨은 환급금 모음"
   description="통신비·카드포인트·국세·지방세·건강보험료·휴면예금 등 기간 제한 없이 조회할 수 있는 환급금과 공식 조회처를 모았습니다."
   path="/refunds"
-  jsonLd={[breadcrumbLd([{ name: '홈', path: '/' }, { name: '숨은 환급금', path: '/refunds' }])]}
+  jsonLd={[breadcrumbLd([{ name: '홈', path: '/' }, { name: '숨은 환급금', path: '/refunds' }]), refundsItemListLd(refunds.map((e) => ({ slug: e.id, data: e.data })))]}
 >
   <Breadcrumbs items={crumbs} />
   <main class="container-x py-6">
