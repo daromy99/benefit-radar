@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시 부산진구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "관내 협약 5개소 의료기관 이용 부산진구 거주 임산부"
+  "documents": [
+    "신분증",
+    "산모수첩"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "부산진구 거주 임산부",
+    "관내 협약 5개소 의료기관 이용자"
+  ],
+  "enrichedHash": "86ec8176df8bf22c",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "매년 건강보험심사평가원 고시에 따라 수가, 종별가산율, 외래본인부담율, 진단검사 질가산율을 고려하여 의료기관별로 청구액이 상이합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "태아기형아쿼드검사비지원",
   "howToApply": [
-    "방문신청"
+    "관할 보건소 방문"
   ],
   "id": "gov24-329000000101",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-12-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +65,10 @@
   "sourceId": "329000000101",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시 부산진구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원내용 : 태아기형아검사(쿼드검사)비용의 본인부담금 지원",
-    "신청 기간: 상시신청"
+    "부산진구에 거주하는 임산부를 대상으로 태아기형아(쿼드) 검사비의본인부담금을 지원합니다.",
+    "관내 협약된 5개소 의료기관을 이용하는 경우에 지원을 받을 수 있습니다.",
+    "신청은 관할 보건소에 방문하여 신분증과 산모수첩을 지참하여 상시로 가능합니다."
   ],
   "title": "태아기형아(쿼드) 검사비 지원",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-01"
 }

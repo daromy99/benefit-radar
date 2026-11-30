@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 구로구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "지원신청서",
+    "건강 ·장기요양보험료 납부확인서(지역가입자용) 1부 또는 건강보험료 고지서 사본 1부"
+  ],
   "eligibility": [
+    "소득 인정액이 기준 중위소득의 50% 이하인 저소득가구",
     "지역가입자로서 만 65세 이상 노인세대, 한부모가정, 등록장애인, 만성질환자 중 최저보험료(22,340원) 부과 대상자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "0314adb7b411db66",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득주민국민건강보험료지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 주민센터에 방문 신청"
   ],
   "id": "gov24-316000000121",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-12-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +56,10 @@
   "sourceId": "316000000121",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 구로구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 소득 인정액이 기준 중위소득의 50% 이하인 저소득가구에 대하여 매달 최저보험료 지원",
-    "신청 기간: 상시신청"
+    "구로구는 소득 인정액이 기준 중위소득의 50% 이하인 저소득가구에 매달 최저보험료를 지원합니다.",
+    "지원대상은 지역가입자 중 만 65세 이상 노인세대, 한부모가정, 등록장애인, 만성질환자 중 최저보험료 부과 대상자입니다.",
+    "신청은 거주지 관할 주민센터를 방문하여 상시로 할 수 있습니다."
   ],
   "title": "저소득주민 국민건강보험료 지원",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-01"
 }

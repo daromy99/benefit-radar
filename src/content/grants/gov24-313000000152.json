@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 마포구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,25 +16,40 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "마포구 내 등록장애인 자동 보험 가입(별도신청절차 없음, 타지역 전출시 자동해지)",
-    "보장내용: 전동보장구 운행 중 발생한 제3자(대인·대물) 배상책임 보장",
-    "보장금액: 사고당 5천만 원 한도(자부담 없음), 변호사 선임비용 5백만 원 한도 ※ 총한도, 청구횟수 제한 없음",
-    "보험금 청구 방법: 피보험자 또는 법정 상속인이 보험사에 직접 신청 (청구시기: 청구사유 발생시점으로부터 3년 이내)"
+  "documents": [
+    "휠체어코리아 유선 문의(☎02-2038-0828)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "마포구 내 등록장애인"
+  ],
+  "enrichedHash": "943fdb92cfda5307",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "마포구 내 등록장애인은 자동 보험 가입되어 별도 신청절차가 없습니다.",
+      "q": "보험 가입을 위해 별도로 신청해야 하나요?"
+    },
+    {
+      "a": "타지역 전출시 자동해지됩니다.",
+      "q": "타지역으로 전출하면 어떻게 되나요?"
+    },
+    {
+      "a": "청구사유 발생시점으로부터 3년 이내에 청구할 수 있습니다.",
+      "q": "보험금은 언제까지 청구할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인전동보장구보험지원",
   "howToApply": [
-    "직접입력"
+    "사고발생",
+    "보험금청구",
+    "보험사 심사 결정",
+    "보험금 지급"
   ],
   "id": "gov24-313000000152",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-12-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +68,10 @@
   "sourceId": "313000000152",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 마포구에서 안내하는 지원사업입니다.",
-    "지원 내용: - 보장내용: 전동보장구 운행 중 발생한 제3자(대인·대물) 배상책임 ",
-    "신청 기간: 상시신청"
+    "마포구 내 등록장애인은 별도의 신청 절차 없이 전동보장구 자동 보험에 가입됩니다.",
+    "전동보장구 운행 중 발생한 제3자 대인 및 대물 배상책임을 보장합니다.",
+    "사고당 5천만 원 한도 및 변호사 선임비용 5백만 원 한도로 보장됩니다."
   ],
   "title": "장애인전동보장구 보험 지원",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-01"
 }

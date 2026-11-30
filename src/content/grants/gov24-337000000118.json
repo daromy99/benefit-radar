@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시 연제구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,24 +16,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신청자 본인 신분증(원본)",
+    "본인명의 통장(사본)",
+    "유공자 사망일자 확인 가능한 서류(사망확인서, 기본증명서 등)",
+    "선순위 유족 확인 가능한 서류(가족관계증명서 등)"
+  ],
   "eligibility": [
     "연제구 거주 65세 이상 사망한 참전유공자 유족(선순위 유족)",
     "연제구 참전명예수당 지원 대상자에 한함",
     "사망일로부터 1년 이내 신청자에 한함"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "67ae94d3137ffc91",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "유공자 사망 후 1년 이내 신청해야 합니다.",
+      "q": "신청 기한은 언제까지인가요?"
+    },
+    {
+      "a": "사망위로금 20만원이 지급됩니다.",
+      "q": "얼마의 금액이 지원되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "참전유공자사망위로금지급",
   "howToApply": [
-    "방문신청"
+    "사망자 주소지 동 행정복지센터 방문"
   ],
   "id": "gov24-337000000118",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-12-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +66,10 @@
   "sourceId": "337000000118",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시 연제구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 연제구 거주 65세 이상의 참전유공자가 사망시 유족에게 사망위로금 20만원 지급",
-    "신청 기간: 상시신청"
+    "연제구에 거주하던 65세 이상 참전유공자 사망 시 유족에게 사망위로금 20만 원을 지급합니다.",
+    "연제구 참전명예수당 수령자에 한해 유공자 사망일로부터 1년 이내 신청할 수 있습니다.",
+    "사망자 주소지의 동 행정복지센터를 방문하여 신청할 수 있습니다."
   ],
   "title": "참전유공자 사망위로금 지급",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-01"
 }

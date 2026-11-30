@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 구로구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,40 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "초등학교 입학자녀 학용품비 지원 : 저소득(수급자 및 차상위계층) 가구 중 초등학교 입학자녀가 있는 가구",
-    "중고등학교 입학자녀 학용품비 지원 : 저소득(수급자 및 차상위계층) 가구 중 중고등학교 입학자녀가 있는 가구"
+  "documents": [
+    "학용품비 지원 신청서",
+    "입학증빙서류(취학통지서, 입학확인서 등)",
+    "대상자 혹은 보호자 입금 계좌 사본",
+    "개인정보 수집이용 동의서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "차상위 장애인 가구 (명절위문 대상)",
+    "저소득(수급자 및 차상위계층) 가구 중 초등학교 입학자녀가 있는 가구",
+    "저소득(수급자 및 차상위계층) 가구 중 중고등학교 입학자녀가 있는 가구",
+    "저소득 장애인 가구 중 초등학교 입학자녀가 있는 가구",
+    "저소득 장애인 가구 중 중고교 입학자녀가 있는 가구"
+  ],
+  "enrichedHash": "faa2a5c59dd1af70",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "관할 동주민센터를 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득장애인생활안정지원",
   "howToApply": [
-    "방문신청"
+    "관할 동주민센터 방문 신청"
   ],
   "id": "gov24-316000000114",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-12-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +70,10 @@
   "sourceId": "316000000114",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 구로구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 명절(설,추석)위문 : 차상위 장애인 가구에 20,000원씩 개인별 계좌에 지급(연2회)",
-    "신청 기간: 상시신청"
+    "서울특별시 구로구에서 저소득 장애인을 위한 생활안정 지원사업을 상시 신청받습니다.",
+    "차상위 장애인 가구에는 명절(설, 추석)마다 20,000원씩 연 2회 지원합니다.",
+    "저소득 장애인 가구의 초·중·고등학교 입학 자녀에게 각각 100,000원의 학용품비를 지원합니다."
   ],
   "title": "저소득 장애인 생활안정 지원",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-01"
 }

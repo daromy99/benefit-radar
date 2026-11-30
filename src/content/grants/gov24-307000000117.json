@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 성북구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "기초 생계·의료급여 수급자 가구(시설수급자 제외)"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "eligibility": [
+    "기초 생계·의료급여 수급자 가구"
+  ],
+  "enrichedHash": "b92ca3f62a1a7bc7",
+  "exclusions": [
+    "시설수급자"
+  ],
+  "faq": [
+    {
+      "a": "해당 서비스는 신청 없이 자격대상자에게 자동적으로 제공됩니다.",
+      "q": "명절 위문금을 받기 위해 따로 신청해야 하나요?"
+    },
+    {
+      "a": "가구당 50,000원(시비 30,000원 + 구비 20,000원)이 지원됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득구민명절위문금지급기초생계의료급여수급자",
   "howToApply": [
-    "신청불필요"
+    "신청불필요",
+    "동별 명단 수합 후 수급자의 계좌에 현금 입금"
   ],
   "id": "gov24-307000000117",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-12-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +65,10 @@
   "sourceId": "307000000117",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 성북구에서 안내하는 지원사업입니다.",
-    "지원 내용: 지원 대상",
-    "신청 기간: 신청불필요"
+    "서울특별시 성북구에서 저소득구민을 대상으로 명절 위문금을 지급합니다.",
+    "기초 생계·의료급여 수급자 가구를 대상으로 가구당 50,000원을 지원합니다.",
+    "별도의 신청 없이 동별 명단 수합을 통해 수급자 계좌로 자동 입금됩니다."
   ],
   "title": "저소득구민 명절 위문금 지급 (기초 생계·의료급여 수급자)",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-01"
 }

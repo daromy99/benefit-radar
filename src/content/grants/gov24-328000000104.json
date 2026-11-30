@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시 영도구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,29 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "보건복지부장관이 정한 최저보험료 이하의 저소득 만 65세이상 노인세대"
+  "documents": [
+    "공무원 확인가능 서류(신청인 미제출 서류): 수급자 증명서"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "eligibility": [
+    "국민건강보험 부산광역시 영도구 지역 가입자",
+    "보험료 부과금액이 보건복지부장관이 정한 최저보험료 이하인 노인세대",
+    "만 65세 이상 노인세대"
+  ],
+  "enrichedHash": "532ca4558e3ab0ed",
+  "exclusions": [
+    "조사 결과 보험료를 스스로 납부할 능력이 있다고 판단되는 경우"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득노인세대국민건강보험료지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "국민건강보험공단에서 대상자 명단 통보"
   ],
   "id": "gov24-328000000104",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-12-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +59,10 @@
   "sourceId": "328000000104",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시 영도구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 저소득 노인세대 건강보험료 지원",
-    "신청 기간: 상시신청"
+    "부산광역시 영도구에서 저소득 노인세대를 대상으로 국민건강보험료를 지원합니다.",
+    "상시 신청이 가능하며, 개인 신청 절차 없이 국민건강보험공단에서 대상자 명단을 통보합니다.",
+    "보험료 부과금액이 보건복지부장관이 정한 최저보험료 이하인 만 65세 이상 노인세대가 대상입니다."
   ],
   "title": "저소득 노인세대 국민건강보험료 지원",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-01"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시 해운대구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "해운대구 거주 사망한 참전유공자의 유족(직계가족) , 사망일로 부터 2년이내 신청가능"
+  "documents": [
+    "사망위로금 지급 신청서",
+    "통장사본",
+    "사망 및 신청인의 관계를 확인할 수 있는 서류(사망확인서 등)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "해운대구 거주 사망한 참전유공자의 유족(직계가족)",
+    "사망일로부터 2년 이내 신청 가능",
+    "매월 구청에서 지급되는 참전명예수당 수령자에 한함"
+  ],
+  "enrichedHash": "e7c086831bc30ceb",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시 신청 가능하며, 사망일로부터 2년 이내에 신청할 수 있습니다.",
+      "q": "신청 기간은 언제까지인가요?"
+    },
+    {
+      "a": "20만원을 지급합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "참전유공자사망위로금지급",
   "howToApply": [
-    "방문신청"
+    "해운대구 관내 행정복지센터 방문 신청",
+    "신청자 본인의 신분증과 본인 명의의 통장 지참(유공자 사망 후 2년 이내)"
   ],
   "id": "gov24-333000000379",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-12-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +66,10 @@
   "sourceId": "333000000379",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시 해운대구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 해운대구 거주 65세 이상의 참전유공자가 사망시 유족에게 사망위로금 20만원 지급",
-    "신청 기간: 상시신청"
+    "해운대구 거주 65세 이상의 참전유공자 사망 시 유족에게 사망위로금을 지급합니다.",
+    "사망일로부터 2년 이내에 신청할 수 있습니다.",
+    "자세한 사항은 공식 공고를 통해 최종 확인하시기 바랍니다."
   ],
   "title": "해운대구 참전유공자 사망위로금 지급",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-01"
 }

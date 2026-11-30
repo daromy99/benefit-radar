@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 동대문구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,40 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "무료진료 : 만 65세 이상 서울시민 및 의료급여수급권자,장애인 1~3급, 국가유공자 본인 등.",
-    "무료상담 : 일반 내 · 외국인 누구나 가능"
+  "documents": [
+    "신분증",
+    "관련서류"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "무료진료: 만 65세 이상 서울시민 및 의료급여수급권자, 장애인 1~3급, 국가유공자 본인 등",
+    "무료상담: 일반 내·외국인 누구나 가능"
+  ],
+  "enrichedHash": "16cd4bf947cc51be",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매주 화요일부터 토요일까지 오전 9시부터 오후 6시까지입니다.",
+      "q": "진료시간은 어떻게 되나요?"
+    },
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "동대문구 약령중앙로 26 서울한방진흥센터 3층 보제원 한방이동진료실로 방문하시면 됩니다.",
+      "q": "어디로 방문해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "보제원한방이동진료실운영",
   "howToApply": [
-    "방문신청"
+    "방문 및 전화로 사전예약",
+    "신분증 및 관련서류 지참 후 진료"
   ],
   "id": "gov24-305000000292",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-12-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +68,10 @@
   "sourceId": "305000000292",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 동대문구에서 안내하는 지원사업입니다.",
-    "지원 내용: ㅇ진료내용 : 한방건강상담 및 한방보험약제 처방 침, 부항 등 한방요법 진료",
-    "신청 기간: 상시신청"
+    "서울특별시 동대문구에서 보제원 한방이동진료실을 운영합니다.",
+    "한방건강상담, 한방보험약제 처방, 침 및 부항 등 한방요법 진료를 제공합니다.",
+    "상시신청이 가능하며 방문 및 전화로 사전예약 후 이용할 수 있습니다."
   ],
   "title": "보제원 한방이동진료실 운영",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-01"
 }

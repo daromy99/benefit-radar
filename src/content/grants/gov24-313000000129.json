@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 마포구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "o 지원대상: 2세이상 7세 미만의 아동을 양육하는 장애인가정",
-    "o 거주기간: 신청일까지 마포구 1년이상 거주하고 있는 자"
+  "documents": [
+    "장애인가정 양육지원금 신청서",
+    "장애인 본인 명의 통장사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "마포구에 거주, 2세 이상 7세 미만의 아동을 양육하는 장애인가정",
+    "신청일까지 마포구에 1년 이상 거주하고 있는 자"
+  ],
+  "enrichedHash": "1526656fba30d9ed",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "아동 1명당 월 10만원입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인가정양육지원금지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "주소지 동주민센터 방문신청"
   ],
   "id": "gov24-313000000129",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-12-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +65,10 @@
   "sourceId": "313000000129",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 마포구에서 안내하는 지원사업입니다.",
-    "지원 내용: o 지원대상: 마포구에 거주, 2세이상 7세 미만의 아동을 양육하는 장애인가정",
-    "신청 기간: 상시신청"
+    "마포구에 거주하는 장애인가정을 대상으로 양육지원금을 지원합니다.",
+    "2세 이상 7세 미만의 아동을 양육하며, 신청일 기준으로 마포구에 1년 이상 거주해야 합니다.",
+    "아동 1명당 월 10만원의 지원금이 지급되며 주소지 동주민센터에서 상시 신청할 수 있습니다."
   ],
   "title": "장애인가정 양육지원금 지원",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-01"
 }

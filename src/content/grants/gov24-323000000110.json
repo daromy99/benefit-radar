@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 송파구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신청서(동주민센터 및 복지정책과 구비)",
+    "국가유공자(유족)증",
+    "통장사본"
+  ],
   "eligibility": [
+    "송파구에 거주중인 국가보훈대상자",
     "국가유공자 본인 또는 보훈부에 선순위로 등록된 유족"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5fc3beb1ab09eb50",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국가보훈대상자위문금지원",
   "howToApply": [
-    "방문신청"
+    "관할 주민센터 방문신청",
+    "구청(복지정책과) 방문 신청"
   ],
   "id": "gov24-323000000110",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-12-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +56,10 @@
   "sourceId": "323000000110",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 송파구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 송파구에 거주중인 국가보훈대상자 중 신청자에게 유형별 현금 지원",
-    "신청 기간: 상시신청"
+    "송파구에 거주하는 국가보훈대상자 중 신청자에게 유형별 현금 지원을 제공합니다.",
+    "설·추석명절에는 2만원, 호국보훈의 달인 6월에는 3만원을 신청인 계좌로 이체합니다.",
+    "국가유공자 본인 또는 보훈부에 선순위로 등록된 유족이 상시 신청할 수 있습니다."
   ],
   "title": "(송파구)국가보훈대상자 위문금 지원",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-01"
 }

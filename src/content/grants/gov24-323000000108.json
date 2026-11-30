@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 송파구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "장애인이동기기 수리 신청서",
+    "장애인증명서",
+    "수급자 및 차상위 증명서 (해당자에 한함)"
+  ],
   "eligibility": [
     "등록 일반/수급자/차상위 장애인중에서 이동기기(전동휠체어, 수동휠체어, 전동스쿠터) 사용하는 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "fec45d6198b1366d",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "일반 등록장애인은 연 20만원, 수급자/차상위 등록장애인은 연 30만원의 수리비가 지원됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "전동휠체어, 수동휠체어, 전동스쿠터를 사용하는 자가 대상입니다.",
+      "q": "어떤 이동기기가 대상에 포함되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인이동기기수리비지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청 (지정 수리업체)"
   ],
   "id": "gov24-323000000108",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-12-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "323000000108",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 송파구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 일반 등록장애인에게 이동기기 수리비 연 20만원 지원",
-    "신청 기간: 상시신청"
+    "서울특별시 송파구에서 장애인을 대상으로 이동기기 수리비를 지원합니다.",
+    "일반 등록장애인은 연 20만원, 수급자 및 차상위 등록장애인은 연 30만원까지 지원받을 수 있습니다.",
+    "신청 기간은 상시신청이며, 지정 수리업체를 통한 방문 신청으로 진행됩니다."
   ],
   "title": "(송파구)장애인 이동기기 수리비 지원",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-01"
 }

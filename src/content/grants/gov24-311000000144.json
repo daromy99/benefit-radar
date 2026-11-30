@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 은평구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,30 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "입양 확정증명원 사본(가정법원 발급) 1부",
+    "입양사실확인서(국가아동권리보장원 발급) 1부",
+    "가족관계증명서 1부",
+    "신청인 신분증 사본 1부",
+    "신청인 예금통장 사본 1부",
+    "입양아동이 장애아동일 경우 관련 서류 1부"
+  ],
   "eligibility": [
     "「국내입양에 관한 특별법」에 따라 보호대상아동을 국내입양한 가정 중에서 가정법원 입양 확정일이 2022년 1월 1일 이후인 가정",
     "입양신고일 기준 6개월 전부터 서울특별시 은평구에 주민등록을 두고 입양축하금 신청일까지 실제 거주하고 있는 입양부모"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e68eb1569229b2a9",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "입양아동입양축하금지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "입양축하금 지급신청인은 입양신고일로부터 90일 이내에 입양축하금 구비서류를 구청에 제출합니다."
   ],
   "id": "gov24-311000000144",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-12-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +58,10 @@
   "sourceId": "311000000144",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 은평구에서 안내하는 지원사업입니다.",
-    "지원 내용: 「국내입양에 관한 특별법」에 따른 입양축하금 지급",
-    "신청 기간: 상시신청"
+    "서울특별시 은평구는 국내입양가정을 대상으로 입양축하금을 지원합니다.",
+    "입양아동 1명당 200만원 또는 장애아동의 경우 200만원, 일반아동의 경우 1,000,000원이 지원됩니다.",
+    "상시신청이 가능하며, 입양신고일로부터 90일 이내에 구비서류를 구청에 제출해야 합니다."
   ],
   "title": "입양아동 입양축하금 지원",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-01"
 }

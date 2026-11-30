@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 중랑구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,24 @@
   "eligibility": [
     "관내 고등학교 2학년 학생"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "cfda2c19ee162328",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "개인 신청 절차는 없으며, 관내 고등학교 및 검진위탁기관의 검진일정 조율 후 시행됩니다.",
+      "q": "개인이 직접 신청해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "고등학생결핵이동검진지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청 절차 없음",
+    "관내 고등학교 및 검진위탁기관의 검진일정 조율 후 시행"
   ],
   "id": "gov24-306000000109",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-12-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +56,10 @@
   "sourceId": "306000000109",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 중랑구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 관내 고등학교 2학년 학생 대상 결핵이동검진 비용 지원",
-    "신청 기간: 상시신청"
+    "서울특별시 중랑구에서 관내 고등학교 2학년 학생을 대상으로 결핵이동검진 비용을 지원합니다.",
+    "상시신청이 가능하며, 검진위탁기관인 대한결핵협회 서울특별시지부를 통해 검진비가 지급됩니다.",
+    "개인 신청 절차 없이 관내 고등학교와 검진위탁기관의 검진일정 조율 후 시행됩니다."
   ],
   "title": "고등학생 결핵이동검진 지원",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-01"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 동작구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "혼인관계증명서",
+    "통장사본",
+    "교육비 증빙자료",
+    "고용노동부 내일배움카드 및 청소년한부모 검정고시학습비 한도 소진 증빙자료",
+    "한부모가족증명서(공용발급,해당시)",
+    "주민등록초본(주소변동내역 포함, 공용발급)",
+    "신청서",
+    "가족관계증명서(자녀,상세)",
+    "혼인증명서"
+  ],
   "eligibility": [
     "동작구에 6개월 이상 거주하는 법정한부모가족 중 미혼모부"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "enrichedHash": "18b93392b66c677d",
+  "exclusions": [
+    "고용노동부 내일배움카드 소진 시 지급",
+    "여성가족부 청소년 한부모 검정고시 학습지원사업과 중복지원 제외"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "미혼모부자립지원비지원",
   "howToApply": [
-    "방문신청"
+    "관할 동주민센터 방문 신청"
   ],
   "id": "gov24-319000000129",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-12-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "319000000129",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 동작구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 자립지원비 최대 1,200천원/년 지급(5년간 6천만원 한도 지원)",
-    "신청 기간: 상시신청"
+    "동작구에 거주하는 미혼모부를 대상으로 자립지원비를 지원합니다.",
+    "자립지원비는 최대 1,200천원/년 지급하며 5년간 6천만원 한도 내에서 지원합니다.",
+    "상시신청이 가능하며 관할 동주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "동작구 미혼모부 자립지원비 지원",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-01"
 }

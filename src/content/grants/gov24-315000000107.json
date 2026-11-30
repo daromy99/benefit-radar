@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 강서구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,31 @@
   ],
   "documents": [],
   "eligibility": [
-    "강서구 거주 등록장애인 중 이동보조기기 이용자 등(실버카 수리 지원대상: 등록장애인 중 65세 이상)"
+    "강서구 거주 등록장애인 중 이동보조기기 이용자 등",
+    "실버카 수리 지원대상은 등록장애인 중 65세 이상"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d54e09f2f8a08b5f",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "기초생활수급자 및 차상위는 1인당 연 250,000원 범위 내, 일반장애인은 1인당 연 150,000원 범위 내에서 지원하며, 실버카 수리비는 1인당 연 최대 100,000원 지원합니다.",
+      "q": "지원금액은 얼마나 되나요?"
+    },
+    {
+      "a": "상시신청 가능하며, 예산 소진 시 서비스가 종료됩니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인이동보조기기수리비지원",
   "howToApply": [
-    "방문신청"
+    "수리의뢰서 발급 후 지정된 수리업체(복수)에 신청",
+    "강서구 거주지 관할 동주민센터 방문 신청"
   ],
   "id": "gov24-315000000107",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-12-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +61,10 @@
   "sourceId": "315000000107",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 강서구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 장애인 이동보조기기(실버카 포함) 수리비 지원",
-    "신청 기간: 상시신청"
+    "서울특별시 강서구에서 장애인 이동보조기기 수리비를 지원합니다.",
+    "실버카를 포함한 배터리 교체 및 수리비를 대상별 한도 내에서 지원합니다.",
+    "거주지 관할 동주민센터를 통해 상시 방문 신청할 수 있습니다."
   ],
   "title": "장애인 이동보조기기 수리비 지원",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-01"
 }

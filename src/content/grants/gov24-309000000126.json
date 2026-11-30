@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 도봉구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,24 @@
   "eligibility": [
     "법정 한부모가정"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c130fbd3370124ab",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "신청인이 제출해야 하는 서류는 없으며, 공무원 확인가능 서류로 한부모가족 증명서가 있습니다.",
+      "q": "신청을 위해 제출해야 하는 서류가 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "한부모가정명절위문금지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청 절차 없음",
+    "사회보장정보시스템으로 명절 위문금 지급기준일 당시 책정되어 있는 법정 한부모가족 보장가구 추출 후 지급"
   ],
   "id": "gov24-309000000126",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-12-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +57,10 @@
   "sourceId": "309000000126",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 도봉구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 저소득 한부모가족 대상으로 명절(설, 추석)에 가구당 현금 3만원 지원",
-    "신청 기간: 신청불필요"
+    "서울특별시 도봉구에서 저소득 한부모가가정을 대상으로 명절 위문금을 지원합니다.",
+    "설과 추석 명절에 가구당 현금 3만원을 지원합니다.",
+    "법정 한부모가정은 별도의 개인 신청 절차가 없습니다."
   ],
   "title": "한부모가정 명절위문금 지원",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-01"
 }

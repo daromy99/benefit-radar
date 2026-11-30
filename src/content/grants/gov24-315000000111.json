@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 강서구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "진료비(약제비) 영수증 원본 또는 진료비 납입확인서(영수증 분실시)",
+    "진료비 세부내역서(진료비 납입확인서에 비급여 항목이 포함되어 있으면 진료비 세부내역서 필수 제출)"
+  ],
   "eligibility": [
     "관내 주민등록을 두고 거주 중인 5세 이하 셋째아 이상 양육가정"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e9b9fbd262a4e16b",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다. 단, 방문신청의 경우 의료비 발생일로부터 6개월 이내에 신청해야 합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "5세 이하인 셋째아 이상 자녀가 치료목적으로 요양기관 진료 시 납입한 진료비의 건강보험 본인부담금 및 약국에서 구입한 약제비의 본인부담금을 지원합니다.",
+      "q": "어떤 비용을 지원받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "다자녀가정의료비지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "정부24(www.gov.kr)를 통한 온라인 신청",
+    "의료비 발생일로부터 6개월 이내 건강보험 본인부담금이 기재된 진료비 및 약제비 영수증 원본 지참하여 관할 동 주민센터 방문 신청"
   ],
   "id": "gov24-315000000111",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-12-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +65,10 @@
   "sourceId": "315000000111",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 강서구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 5세 이하인 셋째아 이상 자녀가 치료목적으로 요양기관(병원, 의원, 보건소 등)에 진료시 납입한 진료비의 건강보험 본인부담금 및 약국에서 구입한 약제비의 본인부담금 지원",
-    "신청 기간: 상시신청"
+    "강서구 거주 5세 이하 셋째아 이상 자녀의 의료비 본인부담금을 지원합니다.",
+    "치료 목적의 병원 진료비와 약국 약제비의 건강보험 본인부담금을 지원합니다.",
+    "상시로 온라인 또는 관할 동 주민센터 방문을 통해 신청할 수 있습니다."
   ],
   "title": "강서구 다자녀가정 의료비 지원",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-01"
 }

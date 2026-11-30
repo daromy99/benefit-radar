@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 영등포구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,34 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신분증"
+  ],
   "eligibility": [
     "일반건강검진: 영등포구 관내 의료급여 수급권자 중 해당년도 대상자(20세~64세)",
     "의료급여생애전환기검진: 영등포구 관내 의료급여 수급권자 중 해당년도 대상자(66세 이상)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "12bc14aa982187ba",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "신분증이 필요합니다.",
+      "q": "어떤 서류가 필요한가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "의료급여수급권자일반검진비지원",
   "howToApply": [
-    "방문신청"
+    "건강검진 지정 의료기관에 방문신청"
   ],
   "id": "gov24-318000000107",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-12-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +62,10 @@
   "sourceId": "318000000107",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 영등포구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 의료급여수급권자 일반건강검진 : 20~64세 의료급여수급자를 대상으로 2년마다 출생연도에 따라 실시 ",
-    "신청 기간: 상시신청"
+    "영등포구 관내 의료급여 수급권자를 대상으로 일반건강검진 및 생애전환기 검진비를 지원합니다.",
+    "20세부터 64세까지는 일반건강검진, 66세 이상은 생애전환기 검진을 2년마다 출생연도에 따라 실시합니다.",
+    "상시 신청이 가능하며 건강검진 지정 의료기관에 방문하여 신청할 수 있습니다."
   ],
   "title": "의료급여 수급권자 일반검진비 지원",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-01"
 }

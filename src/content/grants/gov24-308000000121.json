@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 강북구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "순국선열, 애국지사, 전몰/전상/순직/공상군경, 무공/보국수훈자, 6.25참전 재일학도의용군인, 참전유공자(사망한 참전유공자의 배우자 포함), 4.19혁명사망자/부상자/공로자, 순직/공상공무원, 국가사회발전 특별공로 순직자/상이자, 국가사회발전 특별공로자, 특수임무유공자, 5.18민주유공자 및 선순위 유족 1명"
+  "documents": [
+    "국가유공자증 또는 유족증",
+    "통장사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "서울특별시 강북구 국가보훈대상자 예우 및 지원에 관한 조례에서 정한 국가보훈대상자",
+    "현재 강북구에 주민등록을 두고 거주하는 사람"
+  ],
+  "enrichedHash": "a7d2a20cd81a8ebd",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "월 7만원 지원(계좌이체)되며, 서울시 보훈수당 4종 수급자는 월 3만원 지급됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "보훈예우수당지급",
   "howToApply": [
-    "방문신청"
+    "거주지 동 주민센터 방문 신청"
   ],
   "id": "gov24-308000000121",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-12-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "308000000121",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 강북구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 보훈예우수당 : 「서울특별시 강북구 국가보훈대상자 예우 및 지원에 관한 조례」에서 정한 국가보훈대상자로, 현재 구에 주민등록을 두고 거주하는 사람에게 월 7만원 지원(계좌이체)",
-    "신청 기간: 상시신청"
+    "강북구는 국가보훈대상자를 대상으로 보훈예우수당을 지원합니다.",
+    "현재 강북구에 주민등록을 두고 거주하는 대상자에게 월 7만원을 계좌이체로 지원합니다.",
+    "상시로 거주지 동 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "강북구 보훈예우수당  지급",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-01"
 }

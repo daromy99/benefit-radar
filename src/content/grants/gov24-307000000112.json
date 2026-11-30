@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 성북구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,25 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "성북구 보건소에서 처방을 받은 장애인 환자"
+  "documents": [
+    "성북구보건소 원외처방전"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "성북구 보건소에서 처방을 받은 장애인 환자",
+    "성북구에 거주하는 등록 장애인"
+  ],
+  "enrichedHash": "e33ab186e4c83ded",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인환자약제비지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음"
   ],
   "id": "gov24-307000000112",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-12-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "307000000112",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 성북구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 성북구에 거주하는 등록 장애인이 보건소에서 처방 받을시에 장애 등급과 관계없이 약제비 총액에서 3,000원 지원",
-    "신청 기간: 상시신청"
+    "서울특별시 성북구에서 장애인환자 약제비 지원 사업을 진행합니다.",
+    "성북구에 거주하는 등록 장애인이 보건소에서 처방받을 시 장애 등급과 관계없이 약제비 총액에서 3,000원을 지원합니다.",
+    "신청 기간은 상시 신청입니다."
   ],
   "title": "장애인환자 약제비 지원",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-01"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시 연제구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,34 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "학대피해아동"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "8c6a9fb756992911",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "관할 시군구청 방문 또는 경찰서(112)를 통해 방문 신청할 수 있습니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "학대피해아동응급의료비지원",
   "howToApply": [
-    "방문신청"
+    "관할 시군구청 방문",
+    "경찰서(112)"
   ],
   "id": "gov24-337000000122",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-12-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +62,10 @@
   "sourceId": "337000000122",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시 연제구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 학대피해아동 응급의료비 지원",
-    "신청 기간: 상시신청"
+    "부산광역시 연제구에서 학대피해아동 응급의료비 지원 사업을 상시신청으로 진행합니다.",
+    "지원대상은 학대피해아동이며 현장 조사 후 응급 치료비 등을 지원합니다.",
+    "신청방법은 관할 시군구청 방문 또는 경찰서(112)를 통한 방문 신청입니다."
   ],
   "title": "학대피해아동 응급의료비 지원",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-01"
 }

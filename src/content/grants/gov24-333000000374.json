@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시 해운대구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,34 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "세대 월 건강보험료 부과액이 22,800원 이하(장기요양보험료 2,640원 포함)"
+  "documents": [
+    "신청인 제출서류 없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "세대 월 건강보험료 부과액이 22,800원 이하(장기요양보험료 2,640원 포함)인 저소득 노인세대"
+  ],
+  "enrichedHash": "b30d52cd9f4d09c6",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "신청인 제출서류는 없으며, 국민건강보험공단 저소득 건강보험료 지원 부서에서 자격을 확인합니다.",
+      "q": "신청하려면 어떤 서류를 내야 하나요?"
+    },
+    {
+      "a": "개인 신청절차는 없으며, 국민건강보험공단이 해운대구에 지급을 요청하는 방식으로 진행됩니다.",
+      "q": "지원금을 받기 위해 개인이 직접 신청해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득노인세대국민건강보험료지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "국민건강보험공단이 해운대구에 지급 요청"
   ],
   "id": "gov24-333000000374",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-12-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +65,10 @@
   "sourceId": "333000000374",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시 해운대구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 건강보험료 월 부과금액이 보건복지부 장관이 정하여 고시하는 최저보험료 이하인 저소득 노인세대의 월 건강보험료 전액 지원",
-    "신청 기간: 신청불필요"
+    "해운대구는 저소득 노인세대를 대상으로 국민건강보험료를 지원합니다.",
+    "세대 월 건강보험료 부과액이 22,800원 이하인 세대가 대상입니다.",
+    "개인이 별도로 신청할 필요 없이 국민건강보험공단이 자격을 확인하여 진행합니다."
   ],
   "title": "해운대구 저소득 노인세대 국민건강보험료 지원",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-01"
 }

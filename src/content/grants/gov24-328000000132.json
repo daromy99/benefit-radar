@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시 영도구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,24 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신청인 제출서류 : 없음"
+  ],
   "eligibility": [
     "관내 전체 어린이집 및 영유아, 보육교직원 전체"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "bec789b01fff93d5",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "어린이집안전공제회단체가입지원",
   "howToApply": [
-    "직접입력"
+    "구청 복지정책과 신청"
   ],
   "id": "gov24-328000000132",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-12-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +54,10 @@
   "sourceId": "328000000132",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시 영도구에서 안내하는 지원사업입니다.",
-    "지원 내용: 영유아‧보육교직원 등 안전사고 발생 시 생명‧신체 피해 보상",
-    "신청 기간: 상시신청"
+    "부산광역시 영도구에서 어린이집 안전공제회 단체가입을 지원합니다.",
+    "관내 전체 어린이집 및 영유아, 보육교직원 전체를 대상으로 합니다.",
+    "영유아와 보육교직원 등의 안전사고 발생 시 생명 및 신체 피해를 보상합니다."
   ],
   "title": "어린이집 안전공제회 단체가입 지원",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-01"
 }

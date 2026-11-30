@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 서초구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,24 +18,32 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "회원가입 및 이용신청서",
+    "아이돌보미 서비스 이용자 서약서",
+    "응급처치동의서",
+    "서비스 이용자 가정 약도",
+    "주민등록등본 1통",
+    "취업증명서(맞벌이 가정일 경우) 또는 양육공백확인서(진단서 등)"
+  ],
   "eligibility": [
     "서초아이돌보미 : 서초구 거주하는 3~23개월 이하 자녀를 둔 가정(한자녀(맞벌이) 이상가정)",
     "서초손주돌보미 : 부 또는 모, 조부모, 대상 아동 모두 서초구 거주하고 1~23개월 이하 손주를 둔 가정",
-    "서초119아이돌보미 : 서초구 거주하며 3~12개월 이하 자녀를 두고 긴급한 양육공백(질병 등)이 발생한 가정에"
+    "서초119아이돌보미 : 서초구 거주하며 3~12개월 이하 자녀를 두고 긴급한 양육공백(질병 등)이 발생한 가정"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a66e15334c89d1cd",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "서초아이돌보미손주돌보미119아이돌보미지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "방문 신청: 서초구가족센터 신청",
+    "온라인 신청: 서초구가족센터 홈페이지(https://www.seochofamily.com/) 신청"
   ],
   "id": "gov24-321000000102",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-12-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +62,10 @@
   "sourceId": "321000000102",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 서초구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 3~23개월 이하 자녀를 둔 가정에 아이돌보미(한자녀(맞벌이) 이상가정) 파견",
-    "신청 기간: 상시신청"
+    "서초구에서 3~23개월 이하 자녀를 둔 가정 등에 아이돌보미 및 손주돌보미를 지원합니다.",
+    "신청 기간은 상시신청입니다.",
+    "방문 신청은 서초구가족센터에서, 온라인 신청은 서초구가족센터 홈페이지에서 가능합니다."
   ],
   "title": "서초 아이돌보미·손주돌보미·119아이돌보미 지원",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-01"
 }

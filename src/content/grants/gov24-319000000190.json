@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 동작구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,24 +16,43 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "대상 : '26년 임신 사전건강관리지원사업 신청한 동작구 여성 중",
-    "‣ 의사가 필요하다고 판단한 경우",
-    "‣ HPV 검사를 희망하는 경우"
+  "documents": [
+    "동작구 여성 HPV 검사비 지원 참여 신청서",
+    "임신 사전건강관리 지원사업 검사 의뢰서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "2026년 임신 사전건강관리지원사업을 신청한 동작구 여성",
+    "의사가 필요하다고 판단한 경우",
+    "HPV 검사를 희망하는 경우"
+  ],
+  "enrichedHash": "ce3a10c1f8e1f5e5",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "HPV 검사비 급여 및 비급여 항목의 본인부담금 3만원 한도내 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "2027년 1월부터 사업이 중단될 예정이므로, 2026년 11~12월에 HPV검사를 하시는 경우 HPV 검사비 청구를 2026년 12월 6일(일)까지 완료하여 주시기 바랍니다.",
+      "q": "2026년 11~12월에 검사하는 경우 주의사항이 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "여성hpv검사비지원참여신청",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "참여신청: 동작구보건소 8층 모자건강센터 방문 또는 정부24 온라인 신청",
+    "승인 및 접수: 보건소",
+    "검사 및 상담: 동작구 관내 임신 사전건강관리 지원사업 참여 의료기관",
+    "청구신청: 대상자 (검사 후 1개월 이내 청구)"
   ],
   "id": "gov24-319000000190",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-12-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +71,10 @@
   "sourceId": "319000000190",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 동작구에서 안내하는 지원사업입니다.",
-    "지원 내용: (동작구) 여성 HPV 검사비 지원 신청",
-    "신청 기간: 상시신청"
+    "동작구는 여성 HPV 검사비 지원 참여 신청을 상시로 받고 있습니다.",
+    "임신 사전건강관리지원사업을 신청한 동작구 여성 중 의사가 필요하다고 판단하고 HPV 검사를 희망하는 분이 대상입니다.",
+    "HPV 검사비는 급여 및 비급여 항목의 본인부담금 3만원 한도 내에서 지원됩니다."
   ],
   "title": "동작구 여성 HPV 검사비 지원 참여신청",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-01"
 }

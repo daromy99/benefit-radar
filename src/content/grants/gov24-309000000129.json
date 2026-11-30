@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 도봉구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "가정위탁아동"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "enrichedHash": "a170d2cf760254a3",
+  "exclusions": [
+    "생계·의료급여를 받는 가정위탁아동 (단, 1세대에 생계·의료급여 수혜 중인 가정위탁아동이 2명 이상일 경우에는 아동청소년과에서 지급)"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "가정위탁아동지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "대상자 선별하여 지급"
   ],
   "id": "gov24-309000000129",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-12-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +55,10 @@
   "sourceId": "309000000129",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 도봉구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 설, 추석 명절 위문금 1인당 3만원/2월, 9월 (연 2회)",
-    "신청 기간: 상시신청"
+    "서울특별시 도봉구에서 가정위탁아동을 대상으로 지원사업을 운영합니다.",
+    "설과 추석 명절 위문금 및 입학·졸업 축하금을 지원합니다.",
+    "개인 신청 절차 없이 대상자를 선별하여 지급합니다."
   ],
   "title": "가정위탁아동 지원",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-01"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 동작구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "필수: 신분증",
+    "입양장려금 지급신청서(부서 구비)",
+    "입양 확정증명원 사본(법원 발급)",
+    "장애아동 증명 서류(장애아동에 한함)",
+    "예금통장 사본"
+  ],
   "eligibility": [
     "입양신고일 기준 6개월 전부터 서울특별시 동작구에 주민등록을 두고 장려금 신청일까지 실제 거주하고 있는 입양가정"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "8bed236481d1c1bd",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "일반아동 1회 100만 원, 장애아동 1회 200만 원을 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "입양신고일로부터 6개월 이내에 상시 신청할 수 있습니다.",
+      "q": "신청 기한은 언제까지인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "입양가정입양장려금지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "입양신고일로부터 6개월 이내에 동작구청 아동여성과 아동보호팀(동작구 아동보호통합지원센터) 방문 신청"
   ],
   "id": "gov24-319000000113",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-12-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +65,10 @@
   "sourceId": "319000000113",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 동작구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 입양아동의 건전한 양육을 위해 입양장려금 지원",
-    "신청 기간: 상시신청"
+    "서울특별시 동작구는 입양가정의 건전한 양육을 위해 입양장려금을 지원합니다.",
+    "일반아동은 1회 100만 원, 장애아동은 1회 200만 원을 지원합니다.",
+    "상시신청이 가능하며 동작구청 아동여성과 아동보호팀에 방문하여 신청할 수 있습니다."
   ],
   "title": "입양가정 입양장려금 지원",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-01"
 }

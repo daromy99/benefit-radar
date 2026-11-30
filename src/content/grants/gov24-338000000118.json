@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시 수영구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,30 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "건강보험료 기준 및 중위소득 100% 이하인 자 중 생활의 어려움이 있는 자"
+  "documents": [
+    "임대차계약서",
+    "통장사본",
+    "통장거래내역서",
+    "건강보험료 납부내역서",
+    "위기사유 증빙서류(소득확인서, 미납내역서, 진단서 등)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "건강보험료 기준 및 중위소득 100% 이하인 자",
+    "생활의 어려움이 있는 자"
+  ],
+  "enrichedHash": "3d70d4e9a1a1246e",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득주민생활안정지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "거주지 관할 읍면동 주민센터에 방문 신청",
+    "관할 군청 방문 신청"
   ],
   "id": "gov24-338000000118",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-12-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +58,10 @@
   "sourceId": "338000000118",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시 수영구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 생활이 어려운 저소득주민의 생활안정을 위해 생계비, 의료비, 주거비, 저장강박 의심 가구 물품처리비, 무연고사망자 유품정리비 등 지원",
-    "신청 기간: 상시신청"
+    "부산광역시 수영구에서 저소득 주민의 생활안정을 지원합니다.",
+    "생계비, 의료비, 주거비, 물품처리비, 유품정리비 등을 지원합니다.",
+    "상시로 신청할 수 있습니다."
   ],
   "title": "저소득 주민생활안정 지원",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-01"
 }

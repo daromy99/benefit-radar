@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 동대문구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,34 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "장애인복지카드 또는 장애인증명서"
+  ],
   "eligibility": [
     "동대문구에 주소를 둔 심한 장애인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "04763a9a92ee17ab",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "1인당 월 1회, 최대 2만원 지원(커트 1만원, 염색·펌 2만원 지원)됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "장애인복지카드 또는 장애인증명서가 필요합니다.",
+      "q": "어떤 서류가 필요한가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인친화미용실운영",
   "howToApply": [
-    "직접입력"
+    "동대문구 장애인친화미용실 목록 대상 전화 예약",
+    "장애인등록증 혹은 장애인증명서 지참하여 방문 이용"
   ],
   "id": "gov24-305000000301",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-12-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +62,10 @@
   "sourceId": "305000000301",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 동대문구에서 안내하는 지원사업입니다.",
-    "지원 내용: ㅇ서비스대상 : 동대문구에 주소를 둔 심한 장애인",
-    "신청 기간: 상시신청"
+    "동대문구에 주소를 둔 심한 장애인을 대상으로 친화미용실 이용료를 지원합니다.",
+    "이·미용 시 1인당 월 1회, 최대 2만원까지 지원됩니다.",
+    "유선으로 사전 예약 후 증빙서류를 지참하여 방문하면 됩니다."
   ],
   "title": "동대문구 장애인 친화미용실 운영",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-01"
 }

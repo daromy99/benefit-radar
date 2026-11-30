@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 강남구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,28 @@
   "eligibility": [
     "강남구에 주민등록을 두고 있는 모든 주민"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "ca6f5a7cd7f9d142",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "보험사 전화(1522-3556) 상담 후 팩스(0507-774-0662)로 신청합니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "구민안전보험",
   "howToApply": [
-    "직접입력"
+    "보험사 전화(1522-3556) 상담",
+    "팩스(0507-774-0662) 신청"
   ],
   "id": "gov24-322000000123",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-12-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +60,10 @@
   "sourceId": "322000000123",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 강남구에서 안내하는 지원사업입니다.",
-    "지원 내용: 강남구민이 상해로 화상(심재성2도 이상)을 입고 병원 또는 의원 등에서 수술을 받은 경우 100만원",
-    "신청 기간: 상시신청"
+    "강남구에 주민등록을 두고 있는 모든 주민을 대상으로 하는 강남구민안전보험 공고입니다.",
+    "상해 화상 수술, 어린이 보행중 교통사고 부상, 대중교통 이용중 사고, 강력범죄 피해 등 다양한 항목에 대해 지원합니다.",
+    "신청은 상시 가능하며 보험사 전화 상담 후 팩스로 신청할 수 있습니다."
   ],
   "title": "서울특별시 강남구 구민안전보험",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-01"
 }

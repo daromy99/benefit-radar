@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 송파구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "국가유공자 본인 또는 보훈부에 선순위로 등록된 유족"
+  "documents": [
+    "신청서(동주민센터 및 복지정책과 구비)",
+    "국가유공자(유족)증",
+    "통장사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "송파구 거주 중인 국가보훈대상자",
+    "국가유공자 본인 또는 보훈청(보훈부)에 선순위로 등록된 유족"
+  ],
+  "enrichedHash": "935a229c102e59e6",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국가보훈대상자보훈수당",
   "howToApply": [
-    "방문신청"
+    "관할 주민센터 방문 신청",
+    "구청(복지정책과) 방문 신청"
   ],
   "id": "gov24-323000000103",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-12-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +56,10 @@
   "sourceId": "323000000103",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 송파구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 국가유공자 본인 또는 보훈청에 선순위로 등록된 유족 중 신청자에게 10만원 지원",
-    "신청 기간: 상시신청"
+    "서울특별시 송파구는 국가보훈대상자를 위한 보훈수당 지원 사업을 상시 신청받고 있습니다.",
+    "송파구에 거주하는 국가유공자 본인 또는 보훈청에 선순위로 등록된 유족에게 10만 원을 지원합니다.",
+    "관할 주민센터 또는 구청(복지정책과)에 방문하여 신청할 수 있습니다."
   ],
   "title": "(송파구)국가보훈대상자 보훈수당",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-01"
 }

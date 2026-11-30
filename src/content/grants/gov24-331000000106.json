@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시 남구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,20 +20,30 @@
   ],
   "documents": [],
   "eligibility": [
-    "국민건강보험료 지역가입자 중 매월 보험료 부과금액이 최저보험료 이하인 노인 세대주세대, 장애인세대, 한부모 세대"
+    "국민건강보험료 지역가입자 중 매월 보험료 부과금액이 최저보험료 이하인 노인 세대주 세대, 장애인세대, 한부모 세대"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "fe0fb971aa04a651",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "개인 신청 절차는 없으며 국민건강보험공단에서 신청합니다.",
+      "q": "개인 신청이 필요한가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득노인세대등국민건강보험료지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음(국민건강보험공단에서 신청)",
+    "개인 신청 불요"
   ],
   "id": "gov24-331000000106",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-12-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +62,10 @@
   "sourceId": "331000000106",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시 남구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 국민건강보험료 지역가입자 중 매월 보험료 부과금액이 최저보험료 이하인 노인 세대주 세대, 장애인세대, 한부모 세대에 보험료 전액 지원",
-    "신청 기간: 상시신청"
+    "부산광역시 남구에서 저소득 노인세대 등을 대상으로 국민건강보험료를 지원합니다.",
+    "국민건강보험료 지역가입자 중 매월 보험료 부과금액이 최저보험료 이하인 노인 세대주 세대, 장애인세대, 한부모 세대에 보험료를 전액 지원합니다.",
+    "개인 신청 절차 없이 국민건강보험공단에서 신청하며 상시 신청이 가능합니다."
   ],
   "title": "저소득 노인세대 등 국민건강보험료 지원",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-01"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 동작구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,47 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "동작구 여성 HPV 검사비 참여 신청 승인자"
+  "documents": [
+    "(동작구) 여성 HPV 검사비 지원 청구서 및 개인정보동의서",
+    "외래 진료비 영수증",
+    "외래 진료비 세부산정내역서(세부내역서)",
+    "본인 통장사본",
+    "주민등록등본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "동작구 여성 HPV 검사비 참여 신청 승인자",
+    "2026년 임신 사전건강관리지원사업 신청한 여성 중 의사가 필요하다고 판단한 경우",
+    "HPV 검사를 희망하는 경우"
+  ],
+  "enrichedHash": "6dc52d135c9df4a7",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다. 단, 2026년 11~12월에 HPV 검사를 하시는 경우 청구를 2026년 12월 6일(일)까지 완료하여 주시기 바랍니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "보건소 8층 모자건강센터 방문 또는 정부24 온라인을 통해 신청하실 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    },
+    {
+      "a": "동작구 관내 임신 사전건강관리 지원사업 참여 의료기관을 이용하셔야 합니다.",
+      "q": "어떤 검사기관을 이용해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "여성hpv검사비청구",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "참여신청 (대상자)",
+    "승인, 접수 (보건소)",
+    "참여기관에서 검사 및 상담",
+    "청구신청 (대상자 / 검사 후 1개월 이내)",
+    "지급 (보건소)"
   ],
   "id": "gov24-319000000191",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-12-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +75,10 @@
   "sourceId": "319000000191",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 동작구에서 안내하는 지원사업입니다.",
-    "지원 내용: (동작구) 여성 HPV 검사비 지원 청구",
-    "신청 기간: 상시신청"
+    "동작구 여성 HPV 검사비 지원 참여 신청 승인자를 대상으로 검사비를 지원합니다.",
+    "HPV 검사비 급여 및 비급여 항목의 본인부담금을 3만원 한도 내에서 지원합니다.",
+    "신청은 보건소 8층 모자건강센터 방문 또는 정부24를 통해 상시 가능합니다."
   ],
   "title": "동작구 여성 HPV 검사비 청구",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-01"
 }

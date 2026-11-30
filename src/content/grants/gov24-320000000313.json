@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 관악구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,39 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "지원대상: 관악구 지정 유기동물 보호센터에서 유기동물을 반려의 목적으로 입양하여 동물등록(내장형)을 완료한 자"
+  "documents": [
+    "입양확인서",
+    "입양비 청구서: 홈페이지 URL의 체출서류 다운로드 후 작성",
+    "통장사본",
+    "증방자료사본(영수증 등): 홈페이지 URL의 체출서류 다운로드 후 작성",
+    "동물등록증사본",
+    "동물사랑배움터 입양예정자 교육 이수증"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "관악구 지정 유기동물 보호센터에서 유기동물을 반려의 목적으로 입양하여 동물등록(내장형)을 완료한 자"
+  ],
+  "enrichedHash": "90053d50340e3fb7",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "입양동물 1마리당 최대 25만원 이내(자부담 10만원 포함)이며, 2025.12.31.까지 입양 시 최대 15만원 지원, 2026.1.1.이후 입양 시 최대 25만원 지원됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "유기동물입양비지원",
   "howToApply": [
-    "정부24온라인신청||방문신청||직접입력"
+    "방문: 관악구청 일자리벤처과 또는 관악구 유기동물보호센터",
+    "팩스: 02-879-7834"
   ],
   "id": "gov24-320000000313",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-12-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +67,10 @@
   "sourceId": "320000000313",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 관악구에서 안내하는 지원사업입니다.",
-    "지원 내용: -지원비용: 입양동물 1마리당 최대 25만원 이내(자부담 10만원 포함)",
-    "신청 기간: 상시신청"
+    "관악구 지정 유기동물 보호센터에서 동물을 입양하고 내장형 동물등록을 완료한 자를 지원합니다.",
+    "입양동물 1마리당 최대 25만원 이내의 비용을 지원합니다.",
+    "방문 또는 팩스를 통해 상시 신청이 가능합니다."
   ],
   "title": "관악구 유기동물 입양비 지원",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-01"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시 서구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,22 @@
   ],
   "documents": [],
   "eligibility": [
-    "거주시설입소자 중 자립퇴소자"
+    "거주시설입소자 중 자립퇴소자",
+    "장애인거주시설 퇴소자 중 자립으로 인한 퇴소자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "437a20d57cc9390b",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "거주시설퇴소장애인자립정착금지원",
   "howToApply": [
-    "방문신청"
+    "개인 신청절차 없음",
+    "장애인거주시설에서 해당부서로 서류 신청"
   ],
   "id": "gov24-326000000157",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-12-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +52,10 @@
   "sourceId": "326000000157",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시 서구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원목적 : 시설퇴소장애인의 자립지원",
-    "신청 기간: 상시신청"
+    "부산광역시 서구에서 거주시설 퇴소장애인의 자립지원을 위한 자립정착금을 지원합니다.",
+    "장애인거주시설 퇴소자 중 자립으로 인한 퇴소자에 한해 1인당 1회 10,000천원을 지원합니다.",
+    "상시 신청 가능하며 개인 신청 절차 없이 장애인거주시설에서 해당부서로 서류를 신청합니다."
   ],
   "title": "거주시설 퇴소장애인 자립정착금 지원",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-01"
 }

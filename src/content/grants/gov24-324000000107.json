@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 강동구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "막내가 만 6세 미만인 다자녀가정 중 세자녀가정은 세대당 월 10만원, 네자녀 이상 가정은 세대당 월 20만원 지원"
+  "documents": [
+    "주민등록등본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "막내가 만 6세 미만인 다자녀가정"
+  ],
+  "enrichedHash": "b7c2fc8ae29afaa3",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "세자녀가정은 세대당 월 10만원, 네자녀 이상 가정은 세대당 월 20만원을 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "막내가 6세되기 직전 달까지 지원합니다.",
+      "q": "언제까지 지원받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "다자녀특별장려금지원",
   "howToApply": [
-    "방문신청"
+    "주민센터 방문 신청"
   ],
   "id": "gov24-324000000107",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-12-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +67,10 @@
   "sourceId": "324000000107",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 강동구에서 안내하는 지원사업입니다.",
-    "지원 내용: 강동구 거주하는 세자녀가정은 가구당 월 10만원, 네자녀 이상 가정은 가구당 월 20만원을 막내가 6세되기 직전달까지 지원",
-    "신청 기간: 상시신청"
+    "강동구에 거주하는 다자녀가정을 대상으로 장려금을 지원합니다.",
+    "세자녀가정은 월 10만원, 네자녀 이상 가정은 월 20만원을 지원합니다.",
+    "막내가 6세가 되기 직전 달까지 지원합니다."
   ],
   "title": "다자녀특별장려금 지원",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-01"
 }

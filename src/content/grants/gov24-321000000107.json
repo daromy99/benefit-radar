@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 서초구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,22 +19,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "서초구 1년이상 거주, 고용보험 가입한 남성 육아휴직근로자"
+  "documents": [
+    "주민등록등본 (성함, 거주기간, 가족관계를 알 수 있는 서류)",
+    "육아휴직급여지급결정통지서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "서초구 1년 이상 거주",
+    "고용보험 가입한 남성 육아휴직근로자"
+  ],
+  "enrichedHash": "2f537bfa8d672a9c",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "아빠육아휴직장려금지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "거주지 관할 읍면동 주민센터 방문 신청",
+    "관할 구청 방문 신청",
+    "서초구청 홈페이지 온라인 신청"
   ],
   "id": "gov24-321000000107",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-12-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +59,10 @@
   "sourceId": "321000000107",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 서초구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 육아휴직 중인 남성근로자에게 육아휴직장려금 지원",
-    "신청 기간: 상시신청"
+    "서울특별시 서초구에서 아빠육아 휴직 장려금을 지원합니다.",
+    "서초구에 1년 이상 거주하고 고용보험에 가입한 남성 육아휴직근로자가 대상입니다.",
+    "상시로 방문 또는 온라인 신청이 가능합니다."
   ],
   "title": "아빠육아 휴직 장려금 지원",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-01"
 }

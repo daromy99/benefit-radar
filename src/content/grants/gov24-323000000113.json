@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 송파구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,39 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "입양일을 기준으로 6개월 이상 송파구에 주민등록을 두고 실제 거주하고 있는 입양부모"
+  "documents": [
+    "신청인의 신분증명서(주민등록증, 운전면허증, 여권 등) 사본 1부",
+    "신청인 통장 사본 1부",
+    "입양아동임을 증명하는 서류(확정증명서 등) 1부",
+    "입양축하금 지원 신청서",
+    "입양아동이 장애아동일 경우 관련 서류(장애정도 확인서 등)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "입양일을 기준으로 6개월 이상 송파구에 주민등록을 두고 실제 거주하고 있는 입양부모",
+    "입양특례법에 따라 입양된 아동의 양육 부모"
+  ],
+  "enrichedHash": "0dcd1f10559bf599",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "입양아동 1명당 100만원, 장애입양아동 1명당 200만원을 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "입양부모가 입양신고 후 60일 이내에 신청해야 하며, 상시신청이 가능합니다.",
+      "q": "신청 기한은 언제까지인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "입양가정입양축하금지원",
   "howToApply": [
-    "방문신청"
+    "입양신고 후 60일 이내에 구비서류를 준비합니다.",
+    "송파구청 아동청소년과에 방문하여 신청합니다."
   ],
   "id": "gov24-323000000113",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-12-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +67,10 @@
   "sourceId": "323000000113",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 송파구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 입양부모에게 입양축하금 지원",
-    "신청 기간: 상시신청"
+    "서울특별시 송파구는 입양부모에게 예산의 범위 내에서 입양축하금을 지원합니다.",
+    "지원 금액은 일반 입양아동 1명당 100만원, 장애입양아동 1명당 200만원입니다.",
+    "입양부모가 입양신고 후 60일 이내에 송파구청 아동청소년과에 방문하여 신청해야 합니다."
   ],
   "title": "(송파구)입양가정 입양축하금 지원",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-01"
 }

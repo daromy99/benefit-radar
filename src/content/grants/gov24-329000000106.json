@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시 부산진구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,21 +20,24 @@
   ],
   "documents": [],
   "eligibility": [
-    "부산진구에 주소지를 둔 법정 한부모가구로 자녀가 중, 고등학교에 입학",
-    "※ 기초생계급여 수급자 및 부산광역시 한부모가족 입학준비금 지원자 제외"
+    "부산진구에 주소지를 둔 법정 한부모가구",
+    "자녀가 당해년도 중, 고등학교에 입학하는 경우"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "enrichedHash": "3d45f07838389f41",
+  "exclusions": [
+    "기초생계급여 수급자",
+    "부산광역시 한부모가족 입학준비금 지원자"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "한부모가족신입생입학준비금지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음 (별도 신청 없음)"
   ],
   "id": "gov24-329000000106",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-12-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +57,10 @@
   "sourceId": "329000000106",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시 부산진구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 부산진구에 거주하는 법정한부모가구의 당해년도 중.고등학교 입학하는 자녀 1인당 10만원 지급",
-    "신청 기간: 신청불필요"
+    "부산진구에 거주하는 법정한부모가구의 중·고등학교 입학 자녀에게 1인당 10만 원을 지급합니다.",
+    "별도의 개인 신청 절차가 없어 신청이 불필요합니다.",
+    "기초생계급여 수급자와 부산광역시 한부모가족 입학준비금 지원자는 제외됩니다."
   ],
   "title": "한부모가족 신입생 입학준비금 지원",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-01"
 }

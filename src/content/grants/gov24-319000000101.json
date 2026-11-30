@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 동작구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,25 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "의료급여 수급자 및 기타의료급여수급자"
+  "documents": [
+    "수급자 선정 후 장기요양기관입소신청서 및 입소내역서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "의료급여 수급자",
+    "기타의료급여수급자"
+  ],
+  "enrichedHash": "4cc75791fe99839b",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장기요양보험재가급여부담금지원",
   "howToApply": [
-    "방문신청"
+    "이용중인 장기요양기관에 방문 신청"
   ],
   "id": "gov24-319000000101",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-12-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "319000000101",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 동작구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 의료급여수급자의 장기요양보험 본인부담금 지원",
-    "신청 기간: 상시신청"
+    "의료급여수급자의 장기요양보험 본인부담금을 지원합니다.",
+    "서울특별시 동작구에서 상시신청으로 진행합니다.",
+    "이용 중인 장기요양기관에 방문하여 신청합니다."
   ],
   "title": "장기요양보험 재가급여 부담금 지원",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-01"
 }

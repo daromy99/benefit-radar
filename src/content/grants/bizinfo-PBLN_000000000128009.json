@@ -1,10 +1,10 @@
 {
   "agency": "경기도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128009",
   "audiences": [
@@ -18,9 +18,12 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "「농어업경영체 육성 및 지원에 관한 법률」 제4조에 따라 농업경영정보를 등록한 농업경영체",
+    "우리 시 농업인으로 구리시 작목반에 가입한 자",
+    "관외 농업인으로 구리시 작목반 가입 활동을 하는 자",
+    "개인(비 작목반)의 경우 채소류를 농협을 통하여 공동출하한 자 또는 규격포장재를 공급 실적이 있는 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "ca058e9760abfa28",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
@@ -30,9 +33,9 @@
     "접수처 : 구리시청 별관 1층 산업지원과"
   ],
   "id": "bizinfo-PBLN_000000000128009",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-12-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +54,10 @@
   "sourceId": "PBLN_000000000128009",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128009",
   "summary3": [
-    "경기도에서 안내하는 지원사업입니다.",
-    "지원 내용: 구리시 생산 농산물의 품질 향상과 물류비 부담 경감으로 농업인 경영 안정을 도모하기 위한 「2026년 농산물유통사업 물류비 지원사업」신청을 다음과 같이 공고합니다.",
-    "신청 기간: 2026-12-01 ~ 2026-12-08"
+    "구리시 생산 농산물의 품질 향상과 물류비 부담 경감을 위한 2026년 농산물유통사업 물류비 지원 신청 공고입니다.",
+    "농업경영정보를 등록한 농업경영체 중 구리시 작목반 가입자, 관외 농업인 가입자, 개인 공동출하 및 포장재 공급 실적이 있는 자를 지원합니다.",
+    "신청 기간은 2026-12-01부터 2026-12-08까지이며, 구리시청 별관 1층 산업지원과에 방문 접수합니다."
   ],
   "title": "[경기] 구리시 2026년 농산물유통사업 물류비 지원 신청 공고",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-01"
 }

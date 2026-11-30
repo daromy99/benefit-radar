@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 금천구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,20 @@
   "eligibility": [
     "가정위탁보호 책정 가구"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "9f81045a902e1c6a",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "가정위탁아동격려금지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "별도신청절차 없음",
+    "담당자가 가정위탁보호 가구에 직접 지급"
   ],
   "id": "gov24-317000000102",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-12-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +52,10 @@
   "sourceId": "317000000102",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 금천구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 설,추석,어린이날 가정위탁아동(보호연장아동) 세대당 격려금 50천원 지원",
-    "신청 기간: 상시신청"
+    "서울특별시 금천구에서 가정위탁아동 격려금을 지원합니다.",
+    "설, 추석, 어린이날에 가정위탁아동(보호연장아동) 세대당 50천원의 격려금을 지원합니다.",
+    "개인 신청 절차 없이 담당자가 가정위탁보호 가구에 직접 지급합니다."
   ],
   "title": "가정위탁아동 격려금 지원",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-01"
 }

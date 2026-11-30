@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 은평구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "건강보험 지역가입자 중 저소득 장애, 노인가구, 수급자 및 차상위계층, 국가유공자 등"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "건강보험 지역가입자 중 저소득 장애, 노인가구",
+    "수급자 및 차상위계층",
+    "국가유공자 등",
+    "보건복지부 고시 건강보험 지역가입자 최저 보험료(22,340원) 이하를 납부하는 세대 중 노인으로만 구성된 가구, 등록장애인 포함가구, 한부모가구등 건강보험 경감코드 적용 대상자"
+  ],
+  "enrichedHash": "7aad86ff219926ab",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "개인 신청절차는 없습니다.",
+      "q": "개인이 직접 신청해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득주민국민건강보험료지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음"
   ],
   "id": "gov24-311000000108",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-12-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +66,10 @@
   "sourceId": "311000000108",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 은평구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 보건복지부 고시 건강보험 지역가입자 최저 보험료(22,340원) 이하를 납부하는 세대 중 노인으로만 구성된 가구, 등록장애인 포함가구, 한부모가구등 건강보험 경감코드 적용 대상자의 명단을 건강보험공단으로부터 통보받아 지자체에서 해당세대의 건강보험…",
-    "신청 기간: 상시신청"
+    "서울특별시 은평구에서 저소득 주민을 위한 국민건강보험료 지원 사업을 안내합니다.",
+    "건강보험 지역가입자 최저 보험료 이하를 납부하는 노인, 장애인, 한부모 가구 등을 대상으로 합니다.",
+    "건강보험공단으로부터 명단을 통보받아 지자체에서 해당 세대의 건강보험료를 대납합니다."
   ],
   "title": "저소득 주민 국민건강보험료 지원",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-01"
 }

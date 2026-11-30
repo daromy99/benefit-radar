@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시 영도구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신청서",
+    "국가유공자증",
+    "통장사본"
+  ],
   "eligibility": [
     "독립유공자 유가족"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "2d108313ac63577d",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "독립유공자유가족지원",
   "howToApply": [
-    "신청불필요"
+    "개인신청절차 불필요(보훈청 통보 명단으로 갈음)"
   ],
   "id": "gov24-328000000101",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-12-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +54,10 @@
   "sourceId": "328000000101",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시 영도구에서 안내하는 지원사업입니다.",
-    "지원 내용: (목적) 3.1, 8.15 광복절 독립유공자 유족의 자긍심 고취",
-    "신청 기간: 상시신청"
+    "부산광역시 영도구에서 독립유공자 유가족을 지원합니다.",
+    "3.1절과 8.15 광복절에 독립유공자 유족의 자긍심을 고취하기 위한 목적입니다.",
+    "독립유가족 격려금 및 성품을 지원합니다."
   ],
   "title": "독립유공자유가족 지원",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-01"
 }

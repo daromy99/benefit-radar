@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 강서구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "관내 주민등록을 두고, 법정 저소득 한부모가구(중위소득65% 이하) 지원(단, 생계, 의료급여 지원가구는 제외)"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "eligibility": [
+    "관내 주민등록을 둔 자",
+    "법정 저소득 한부모가구 (중위소득 65% 이하)"
+  ],
+  "enrichedHash": "c54bb56a6bd99527",
+  "exclusions": [
+    "생계급여 지원가구",
+    "의료급여 지원가구"
+  ],
+  "faq": [
+    {
+      "a": "연 2회 3만원이 지원됩니다.",
+      "q": "지원 금액과 횟수가 어떻게 되나요?"
+    },
+    {
+      "a": "개인 신청절차는 없습니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득한부모명절위문금지원",
   "howToApply": [
-    "신청불필요"
+    "상시신청",
+    "개인 신청절차 없음"
   ],
   "id": "gov24-315000000104",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-12-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +66,10 @@
   "sourceId": "315000000104",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 강서구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 저소득 한부모가구에 명절위문금 연 2회 3만원 지원",
-    "신청 기간: 상시신청"
+    "서울특별시 강서구에서 저소득 한부모가구를 대상으로 명절위문금을 지원합니다.",
+    "명절위문금은 연 2회 각 3만 원이 지원됩니다.",
+    "상시신청으로 진행되며 개인 신청 절차는 없습니다."
   ],
   "title": "저소득 한부모 명절위문금 지원",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-01"
 }

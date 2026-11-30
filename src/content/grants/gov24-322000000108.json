@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 강남구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,24 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "주민등록상 강남구 거주 난임부부 중 정액검사상 이상소견이 있는 남성"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "6be984b91e4eb56b",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "남성난임지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "관할 보건소 방문"
   ],
   "id": "gov24-322000000108",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-12-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +52,10 @@
   "sourceId": "322000000108",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 강남구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 남성 난임 검진 상담 및 비용(일부본인부담금 및 비급여) 지원",
-    "신청 기간: 상시신청"
+    "서울특별시 강남구에서 남성 난임 지원 사업을 상시 신청받습니다.",
+    "주민등록상 강남구 거주 난임부부 중 정액검사상 이상소견이 있는 남성을 대상으로 합니다.",
+    "남성 난임 검진 상담 및 비용을 지원합니다."
   ],
   "title": "남성 난임 지원",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-01"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 구로구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "입양축하금 신청서 1부",
+    "입양기관에서 발급한 입양사실확인서 1부",
+    "입양관계증명서 또는 친양자입양관계증명서 1부",
+    "신청인 명의 예금통장 사본 1부"
+  ],
   "eligibility": [
     "입양신고일 1년 전부터 계속하여 서울특별시 구로구에 주민등록을 두고 입양축하금 신청일까지 실제 거주하고 있는 사람"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a3d68c9431265ca9",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "아동 입양 시 1명당 100만원을 지급합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "입양 신고일로부터 90일 이내에 필요 서류를 제출해야 합니다.",
+      "q": "언제까지 신청해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "입양축하금지급비장애아동",
   "howToApply": [
-    "방문신청"
+    "관할 동 주민센터 방문",
+    "입양 신고일로부터 90일 이내에 필요 서류 제출"
   ],
   "id": "gov24-316000000139",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-12-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +65,10 @@
   "sourceId": "316000000139",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 구로구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 아동 입양 시 1명당 100만원 지급",
-    "신청 기간: 상시신청"
+    "서울특별시 구로구에서 비장애아동 입양가정을 대상으로 입양축하금을 지원합니다.",
+    "아동 입양 시 1명당 100만원을 지급합니다.",
+    "입양 신고일로부터 90일 이내에 관할 동 주민센터를 방문하여 신청해야 합니다."
   ],
   "title": "입양축하금 지급(비장애아동)",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-01"
 }

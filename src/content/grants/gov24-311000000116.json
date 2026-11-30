@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 은평구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,27 @@
   "eligibility": [
     "보호대상아동(시설보호아동, 가정위탁아동, 가정위탁아동고교졸업자)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "87dfc7b9e43d7b56",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "아니요, 개인 신청 절차 및 별도 신청이 불필요하며 지급기준일에 지급 처리됩니다.",
+      "q": "개인적으로 따로 신청해야 하나요?"
+    },
+    {
+      "a": "시설보호아동은 1인당 15천원, 가정위탁아동은 1인당 20천원, 가정위탁아동 졸업축하금은 1인당 30천원입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "보호대상아동축하위문금지원",
   "howToApply": [
-    "신청불필요"
+    "별도 신청 절차가 없으며, 당해 연도 12월 중 지급기준일에 지급 처리됩니다."
   ],
   "id": "gov24-311000000116",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-12-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +59,10 @@
   "sourceId": "311000000116",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 은평구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 보호대상아동 연말위문금 및 가정위탁아동에게 졸업축하금 지급",
-    "신청 기간: 상시신청"
+    "서울특별시 은평구에서 보호대상아동을 위한 축하 및 위문금을 지원합니다.",
+    "시설보호아동에게는 연말위문금이, 가정위탁아동에게는 연말위문금과 졸업축하금이 지급됩니다.",
+    "별도의 개인 신청 절차 없이 지급기준일에 맞춰 처리됩니다."
   ],
   "title": "보호대상아동 축하·위문금 지원",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-01"
 }

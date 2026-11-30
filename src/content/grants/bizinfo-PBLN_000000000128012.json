@@ -1,10 +1,10 @@
 {
   "agency": "울산광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128012",
   "audiences": [
@@ -18,23 +18,34 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "중소기업",
+    "혁신도시 클러스터 용지 내에 사무공간을 임차하거나 직접 분양 받아 입주하는 기업, 대학, 연구소(기업 연구소 포함) 등"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "enrichedHash": "d41de22903d1daa9",
+  "exclusions": [
+    "「공공기관의 운영에 관한 법률」 제4조에 따른 공공기관",
+    "「건축법」에 의한 제1ㆍ2종 근린생활시설"
+  ],
+  "faq": [
+    {
+      "a": "2026-12-01 ~ 2026-12-08입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "최초 입주일로부터 최대 3+2년간입니다.",
+      "q": "지원 기간은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "중구4분기공공기관연관산업기업유치등지원사업공고",
   "howToApply": [
-    "방문, 우편 접수",
-    "접수처 : 울산 중구청 4층 일자리정책과(단장골길 1)",
-    "※ 우편 접수의 경우 우체국 소인 날짜가 접수기간 내인 경우만 인정",
-    "※ 미접수 방지를 위해 담당자 주소(tjftpgus1125@korea.kr)로 사본 송부를 권장함."
+    "방문 또는 우편 접수",
+    "접수처: 울산 중구청 4층 일자리정책과(단장골길 1)"
   ],
   "id": "bizinfo-PBLN_000000000128012",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-12-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +64,10 @@
   "sourceId": "PBLN_000000000128012",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128012",
   "summary3": [
-    "울산광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: 울산혁신도시 이전공공기관과 연관되는 기업 등을 유치·육성하여 혁신도시를 지역의 새로운 성장거점으로 육성하기 위한「2026년도 4/4분기 공공기관 연관산업 기업유치 등 지원사업」을 다음과 같이 공고합니다.",
-    "신청 기간: 2026-12-01 ~ 2026-12-08"
+    "울산혁신도시 이전공공기관 연관산업 기업 등을 유치·육성하여 지역 성장거점으로 만들기 위한 지원사업입니다.",
+    "혁신도시 클러스터 용지 내 사무공간을 임차하거나 분양 받아 입주하는 중소기업, 대학, 연구소 등을 대상으로 합니다.",
+    "예산 범위 내에서 사무공간 임차료 또는 분양 대출이자의 일정 비율을 지원합니다."
   ],
   "title": "[울산] 중구 2026년 4분기 공공기관 연관산업 기업유치 등 지원사업 공고",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-01"
 }

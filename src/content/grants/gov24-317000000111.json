@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 금천구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,24 +16,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "입양축하금 지원 신청서 1부(별지 1호 서식)",
+    "입양사실확인서(입양기관 발급)",
+    "예금통장 사본 1부",
+    "입양아동이 장애아동임을 증명하는 서류(장애아동을 입양한 가정에 한정함)"
+  ],
   "eligibility": [
     "입양특례법상 입양기관을 통해 입양한 국내 입양아동 및 입양가정",
     "장애등록 및 선천적 요인의 장애, 질환이 있는 입양아동",
     "입양일 기준 6개월 이상 금천구에 주민등록을 두고 실거주하고 있는 입양 부모"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "9945c620a19908a2",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능하며, 입양 신고 후 90일 이내에 방문신청해야 합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "일반아동 100만원, 장애아동 200만원을 구에서 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국내입양가정입양축하금지원",
   "howToApply": [
-    "방문신청"
+    "입양 신고 후 90일 이내 금천구청(아동청소년과) 방문"
   ],
   "id": "gov24-317000000111",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-12-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +66,10 @@
   "sourceId": "317000000111",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 금천구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 입양부모에게 입양아동 1명당 200만원 현금지원",
-    "신청 기간: 상시신청"
+    "서울특별시 금천구에서 국내 입양가정을 대상으로 입양축하금을 지원합니다.",
+    "입양부모에게 입양아동 1명당 현금을 지원하며 일반아동 100만원, 장애아동 200만원을 구에서 지원합니다.",
+    "상시로 신청할 수 있으며 입양 신고 후 90일 이내에 금천구청 아동청소년과로 방문하여 신청해야 합니다."
   ],
   "title": "국내 입양가정 입양축하금 지원",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-01"
 }

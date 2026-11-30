@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 은평구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "기초생계·기초의료 수급가구"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a6af88aa417fcf1d",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "가구당 4만 원으로 설, 추석 전에 지급됩니다.",
+      "q": "얼마나 지원받을 수 있나요?"
+    },
+    {
+      "a": "개인 신청 절차가 없어 신청이 필요 없습니다.",
+      "q": "따로 신청해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "명절설추석위문금지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차가 없으며 신청이 필요 없습니다."
   ],
   "id": "gov24-311000000114",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-12-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +65,10 @@
   "sourceId": "311000000114",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 은평구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 기초생계·기초의료 수급가구에 명절위문금 지급",
-    "신청 기간: 상시신청"
+    "서울특별시 은평구에서 기초생계·기초의료 수급가구를 대상으로 명절 위문금을 지원합니다.",
+    "설과 추석 전에 가구당 4만 원이 지급됩니다.",
+    "개인 신청 절차가 없어 별도로 신청할 필요가 없습니다."
   ],
   "title": "명절(설,추석) 위문금 지원",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-01"
 }

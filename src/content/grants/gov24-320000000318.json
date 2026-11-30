@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 관악구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,39 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신청인의 신분증명서(주민등록증, 운전면허증, 여권 등) 사본 1부",
+    "신청인 통장 사본 1부",
+    "입양아동임을 증명하는 서류(확정증명서 등) 1부"
+  ],
   "eligibility": [
     "「국내입양에 관한 특별법」에 의해 보호대상아동을 신규 입양한 가정"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e9f75c688ac4cd02",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "200만원(1회)입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "관악구청 아동청소년과 아동보호팀(관악구 관악로 145, 별관 5층)으로 문의하실 수 있습니다.",
+      "q": "어디서 문의할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국내입양가정입양축하금지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "정부24 온라인 신청"
   ],
   "id": "gov24-320000000318",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-12-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +67,10 @@
   "sourceId": "320000000318",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 관악구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 초기 양육비용 부담을 완화하고 안정적인 양육지원을 위해 입양축하금 지원",
-    "신청 기간: 상시신청"
+    "관악구 국내 입양가정 입양축하금 지원 사업은 초기 양육비용 부담을 완화하고 안정적인 양육을 지원하기 위해 마련되었습니다.",
+    "「국내입양에 관한 특별법」에 의해 보호대상아동을 신규 입양한 가정을 대상으로 200만 원(1회)의 입양축하금이 지원됩니다.",
+    "신청 기간은 상시신청이며, 정부24를 통한 온라인 신청이 가능합니다."
   ],
   "title": "관악구 국내 입양가정 입양축하금 지원",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-01"
 }

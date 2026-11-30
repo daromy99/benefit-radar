@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 양천구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "효도수당 신청서",
+    "신분증",
+    "통장사본"
+  ],
   "eligibility": [
     "양천구에 실제 거주하고 주민등록이 되어 있는 만100세 이상의 부모 등을 부양하고 있는 가정의 세대주 또는 가족대표"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "6eb7bfa9919884a5",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "효도수당",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "동주민센터 방문 신청"
   ],
   "id": "gov24-314000000101",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-12-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +54,10 @@
   "sourceId": "314000000101",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 양천구에서 안내하는 지원사업입니다.",
-    "지원 내용: 양천구에 실제 거주하고, 주민등록이 되어 있는 100세 이상의 부모 등을 부양하고 있는 가정의 세대주 또는 가족 대표에게 세대당 연 20만원 1회 지급",
-    "신청 기간: 상시신청"
+    "서울시 양천구에서 100세 이상의 부모 등을 부양하는 가정을 대상으로 효도수당을 지원합니다.",
+    "양천구에 실제 거주하며 주민등록이 되어 있는 가정의 세대주 또는 가족 대표에게 세대당 연 20만원을 1회 지급합니다.",
+    "신청 기간은 상시 신청이며, 동주민센터에 방문하여 접수할 수 있습니다."
   ],
   "title": "효도수당",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-01"
 }

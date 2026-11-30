@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 금천구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,24 +16,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "보훈예우수당 신청서",
+    "국가유공자증 또는 유족증 사본",
+    "통장사본"
+  ],
   "eligibility": [
-    "서울시 보훈수당(참전명예수당, 생활보조수당, 독립유공생활지원수당, 서울시보훈예우수당) 대상자인 국가유공자 또는",
-    "국가유공자 유족증 소지자",
+    "서울시 보훈수당 대상자인 국가유공자 또는 국가유공자 유족증 소지자",
     "신청일 현재 금천구 거주자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4358ce76358b3e9b",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "월 7만원 금천구 보훈예우수당 지급",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "보훈대상자보훈예우수당",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "서울시 보훈수당 대상자는 별도신청없이 직권지급",
+    "국가유공자 유족증 소지자는 거주지 관할 읍면동 주민센터에 방문 신청"
   ],
   "id": "gov24-317000000115",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-12-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +65,10 @@
   "sourceId": "317000000115",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 금천구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 서울시 보훈수당(참전명예수당, 생활보조수당, 독립유공생활지원수당, 서울시보훈예우수당) 대상자인 국가유공자 또는 ",
-    "신청 기간: 상시신청"
+    "금천구 거주 국가유공자 및 유족증 소지자에게 금천구 보훈예우수당을 지원합니다.",
+    "서울시 보훈수당 대상자는 별도 신청 없이 직권지급됩니다.",
+    "국가유공자 유족증 소지자는 주거지 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "금천구 보훈대상자 보훈예우수당",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-01"
 }

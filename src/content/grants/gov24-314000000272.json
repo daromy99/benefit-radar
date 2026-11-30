@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 양천구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "양천형밤샘긴급돌봄 신청서 및 서약서"
+  ],
   "eligibility": [
     "양천구 거주 12개월 ~ 6세 미만 영유아"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "99960eb1fefa6292",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "운영시간은 19:00부터 익일 07:30까지이며, 아동당 최대 월 80시간 이용할 수 있습니다.",
+      "q": "운영시간과 이용 한도가 어떻게 되나요?"
+    },
+    {
+      "a": "시간당 1천원이며 가정에서 부담합니다.",
+      "q": "보육료는 얼마인가요?"
+    },
+    {
+      "a": "양천구청 당직실(2620-3000) 또는 응답소(120)로 유선전화 문의가 가능합니다.",
+      "q": "문의는 어디로 해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "양천형밤샘긴급돌봄어린이집운영",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인: 양천구청 홈페이지",
+    "방문: 어린이집"
   ],
   "id": "gov24-314000000272",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-12-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +68,10 @@
   "sourceId": "314000000272",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 양천구에서 안내하는 지원사업입니다.",
-    "지원 내용: 야간에도 긴급하게 보육수요 발생시 공백 없는 보육서비스 제공",
-    "신청 기간: 상시신청"
+    "야간 긴급 보육 공백을 해소하기 위한 양천형 밤샘 긴급돌봄 어린이집을 운영합니다.",
+    "양천구 거주 12개월 이상 6세 미만 영유아를 대상으로 상시 신청을 받습니다.",
+    "시간당 1천원의 가정부담 보육료로 아동당 최대 월 80시간까지 이용할 수 있습니다."
   ],
   "title": "양천형 밤샘 긴급돌봄 어린이집 운영",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-01"
 }

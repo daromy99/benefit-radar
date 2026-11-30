@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 동작구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,22 +19,33 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "동작구 소재 1인이상 중소기업에 정규직으로 취업한 동작구 거주 39세이하 청년"
+  "documents": [
+    "동작 청년내일근속지원 참여 신청서",
+    "졸업(예정)확인서 등 학력사항 입증서류",
+    "근로계약서 사본",
+    "재직증명서",
+    "기업 사업자등록증 사본",
+    "기업 중소이겁(소상공인)확인서",
+    "기업 고용보험 사업장 가입자 명부 각 1부"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "동작구 소재 1인이상 중소기업에 정규직으로 취업한 자",
+    "동작구 거주자",
+    "39세 이하 청년"
+  ],
+  "enrichedHash": "546bafecbd55c630",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "동작청년내일근속지원",
   "howToApply": [
-    "정부24온라인신청||직접입력"
+    "동작구청 홈페이지에서 신청서식 다운로드 (우리동작-새소식-고시공고 '근속지원' 검색)",
+    "전자메일(wjddmsdl35@dongjak.go.kr)로 신청"
   ],
   "id": "gov24-319000000128",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-12-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +64,10 @@
   "sourceId": "319000000128",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 동작구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 동작구 중소기업에 동작구 거주 청년이 정규직으로 채용되었을 때, 청년에게 2년간 최대 200만원(근속장려금) 지급",
-    "신청 기간: 상시신청"
+    "동작구 중소기업에 정규직으로 취업한 동작구 거주 청년에게 근속장려금을 지원합니다.",
+    "2년간 최대 200만 원의 지원금이 지급됩니다.",
+    "신청은 상시 가능하며 전자메일을 통해 접수할 수 있습니다."
   ],
   "title": "동작 청년내일근속지원",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-01"
 }

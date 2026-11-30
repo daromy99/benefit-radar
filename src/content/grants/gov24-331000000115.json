@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시 남구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -19,20 +19,21 @@
   "documents": [],
   "eligibility": [
     "기준 중위소득 65% 이하인 저소득 한부모가족 및 조손가족",
-    "기준 중위소득 65% 이하인 저소득 청소년 한부모가족(24세이하 모 또는 부)"
+    "기준 중위소득 65% 이하인 저소득 청소년 한부모가족(24세 이하 모 또는 부)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "619e15d2023334f7",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득한부모가족지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "방문신청: 거주지 관할 행정복지센터에 방문 신청",
+    "온라인신청: 복지로 (https://www.bokjiro.go.kr) 사이트 신청"
   ],
   "id": "gov24-331000000115",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-12-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +52,10 @@
   "sourceId": "331000000115",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시 남구에서 안내하는 지원사업입니다.",
-    "지원 내용: *대상: 기준 중위소득 65%이하인 저소득 한부모가족 및 조손가족",
-    "신청 기간: 상시신청"
+    "부산광역시 남구에서 저소득 한부모가족 및 조손가족, 청소년 한부모가족을 지원합니다.",
+    "기준 중위소득 65% 이하인 가구를 대상으로 아동양육비, 학용품비, 생활보조금 등이 지원됩니다.",
+    "상시신청이 가능하며 방문 또는 온라인을 통해 신청할 수 있습니다."
   ],
   "title": "저소득 한부모가족 지원",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-01"
 }

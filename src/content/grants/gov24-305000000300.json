@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 동대문구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,34 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "장애인등록증 등 증빙서류"
+  ],
   "eligibility": [
     "동대문구 등록 장애인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5612494139870f07",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "일요일부터 금요일까지 10:00부터 17:00까지 운영하며, 토요일 및 공휴일은 휴무입니다.",
+      "q": "운영 시간이 어떻게 되나요?"
+    },
+    {
+      "a": "커트 6,000원, 일반펌 19,000원, 염색 15,000원, 열펌 39,000원이며 차상위 및 수급자는 50% 감면됩니다.",
+      "q": "시술 메뉴와 가격은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인전용미용실동행헤어운영",
   "howToApply": [
-    "기타 온라인신청||직접입력"
+    "동대문시각특화장애인복지관 누리집 또는 전화 사전예약",
+    "복지관 방문"
   ],
   "id": "gov24-305000000300",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-12-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +62,10 @@
   "sourceId": "305000000300",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 동대문구에서 안내하는 지원사업입니다.",
-    "지원 내용: ㅇ 장애인 전용미용실〔동행헤어〕운영 ",
-    "신청 기간: 상시신청"
+    "동대문구 등록 장애인을 위한 장애인 전용 미용실〔동행헤어〕을 운영합니다.",
+    "커트, 염색, 펌 등 이·미용 서비스를 저렴한 가격으로 제공하며 차상위 및 수급자는 50% 감면됩니다.",
+    "상시신청 가능하며 동대문시각특화장애인복지관 누리집 또는 전화로 사전 예약 후 방문하면 됩니다."
   ],
   "title": "동대문구 장애인 전용 미용실 [동행헤어] 운영",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-01"
 }

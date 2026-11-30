@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 성북구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "저소득층 취약계층 대상자 중 최저보험료가 22,340원(2025년) 미만 세대"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "국민건강보험공단 서울특별시 성북구 지역가입자",
+    "보험료 부과금액이 최저보험료 이하를 납부하는 세대",
+    "최저보험료가 22,340원(2025년) 미만 세대 중 65세 이상 노인가구, 등록장애인 가구, 기타 한부모 또는 조손가구, 만성질환자 가구 등"
+  ],
+  "enrichedHash": "b3d50440a15c7895",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득층국민건강보험료지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음"
   ],
   "id": "gov24-307000000101",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-12-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +54,10 @@
   "sourceId": "307000000101",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 성북구에서 안내하는 지원사업입니다.",
-    "지원 내용: 국민건강보험공단 서울특별시 성북구 지역가입자로서 보험료 부과금액이 최저보험료(「월별 건강보험료액의 상한과 하한에 관한 고시」에 따른 월별 보험료의 하한액과 이에 따른 노인장기요양보험료를 합한 보험료) 이하를 납부하는 65세 이상 노인가구, 등록장애인…",
-    "신청 기간: 상시신청"
+    "서울특별시 성북구에서 저소득층을 위한 국민건강보험료 지원 사업을 상시신청으로 운영합니다.",
+    "국민건강보험공단 성북구 지역가입자 중 최저보험료가 22,340원(2025년) 미만인 세대를 지원합니다.",
+    "65세 이상 노인가구, 등록장애인 가구, 한부모 또는 조손가구, 만성질환자 가구 등이 대상이 될 수 있습니다."
   ],
   "title": "저소득층 국민건강보험료 지원",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-01"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 마포구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,37 @@
   ],
   "documents": [],
   "eligibility": [
-    "서울특별시 마포구에 주민등록을 둔 모든 구민(등록 외국인, 거소등록동포 포함)"
+    "서울특별시 마포구에 주민등록을 둔 모든 구민",
+    "등록 외국인 및 거소등록동포 포함"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "enrichedHash": "aff86672606c958c",
+  "exclusions": [
+    "실손의료보험 가입 시 의료비 중복 지급 불가"
+  ],
+  "faq": [
+    {
+      "a": "서울특별시 마포구에 주민등록을 둔 모든 구민(등록 외국인, 거소등록동포 포함)입니다.",
+      "q": "지원 대상은 누구인가요?"
+    },
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "상해를 입은 구민이 보험사에 직접 청구하며, 전화, 팩스, 이메일, 등기우편을 통해 신청할 수 있습니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "구민안전보험",
   "howToApply": [
-    "직접입력"
+    "상해를 입은 구민이 보험사에 직접 청구",
+    "전화(하나손해보험 02-6714-6835), 팩스(0504-3764-0765), 이메일(hanaclaim@hanafn.com), 등기우편((03137) 서울특별시 종로구 창경궁로 117, 6층 하나손해보험 장기일반보상팀)을 통해 접수"
   ],
   "id": "gov24-313000000168",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-12-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +67,10 @@
   "sourceId": "313000000168",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 마포구에서 안내하는 지원사업입니다.",
-    "지원 내용: º상해사고로 장례비가 발생한 경우 1인당 1천만원 한도로 보장(공제없음) ",
-    "신청 기간: 상시신청"
+    "마포구에 주민등록을 둔 모든 구민을 대상으로 합니다.",
+    "상해사고로 장례비나 의료비가 발생한 경우 보장을 지원합니다.",
+    "상해를 입은 구민이 보험사에 직접 청구하여 신청할 수 있습니다."
   ],
   "title": "2026년 마포구 구민안전보험",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-01"
 }

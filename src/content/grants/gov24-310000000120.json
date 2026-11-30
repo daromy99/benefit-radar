@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 노원구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "국가보훈대상자등록증(유족증,유공자증) 또는 참전유공자 확인서",
+    "통장사본",
+    "가족관계증명서(사망위로금, 참전유공자 배우자 복지수당 신청시)",
+    "말소자 초본(참전유공자 배우자 복지수당 신청시)"
+  ],
   "eligibility": [
     "국가보훈대상자 및 수권유족",
     "유족승계를 받지 못한 사망한 참전유공자 배우자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7e44409f4726b797",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "신청월을 수당지급 개시일로 하여 수급자 계좌에 직접 입금됩니다.",
+      "q": "수당은 어떻게 지급되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국가유공자위문지원",
   "howToApply": [
-    "방문신청"
+    "동 주민센터로 노원구보훈예우수당, 사망위로금, 참전유공자 배우자 복지수당 신청"
   ],
   "id": "gov24-310000000120",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-12-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +65,10 @@
   "sourceId": "310000000120",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 노원구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 국가유공자 본인 및 수권유족에 사망위로금, 보훈예우수당, 보훈명절위문금 지급",
-    "신청 기간: 상시신청"
+    "서울특별시 노원구에서 국가유공자를 대상으로 위문 지원 사업을 상시 신청받고 있습니다.",
+    "국가유공자 본인 및 수권유족, 사망한 참전유공자 배우자 등이 지원 대상에 해당합니다.",
+    "동 주민센터에 방문하여 신청할 수 있으며 수급자 계좌로 직접 지급됩니다."
   ],
   "title": "국가유공자 위문 지원",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-01"
 }

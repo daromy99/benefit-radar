@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 구로구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "자립정착금 사용계획서",
+    "신분증",
+    "통장사본"
+  ],
   "eligibility": [
     "만 18세 이상 구로구에서 보호 종료된 자립준비청년"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "da074919d655119b",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "구로형자립정착금",
   "howToApply": [
-    "직접입력"
+    "아동보호시설에서 취합해서 해당 담당 아동전담요원한테 신청"
   ],
   "id": "gov24-316000000142",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-12-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +56,10 @@
   "sourceId": "316000000142",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 구로구에서 안내하는 지원사업입니다.",
-    "지원 내용: 만 18세 이상 구로구에서 보호 종료된 자립준비청년한테 자립비용 지원",
-    "신청 기간: 상시신청"
+    "구로구에서 보호가 종료된 만 18세 이상 자립준비청년을 지원하는 사업입니다.",
+    "자립준비청년에게 자립비용을 지원합니다.",
+    "아동보호시설을 통해 담당 아동전담요원에게 상시 신청할 수 있습니다."
   ],
   "title": "구로형 자립정착금",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-01"
 }

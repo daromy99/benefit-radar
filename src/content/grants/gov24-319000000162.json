@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 동작구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,24 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "지원 대상: 신생아 출생일 전·후 6개월 연속하여 신청일까지 계속하여 동작구에 주민등록상 주소를 두고 실제 거주하고 있는 신생아의 부 또는 모",
-    "동작구 출생등록",
-    "신청 기한: 서비스 종료후 12개월이내 신청"
+  "documents": [
+    "산모신생아 건강관리 서비스 영수증",
+    "주민등록 등본(상세)",
+    "통장사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "신생아 출생일 전·후 6개월 연속하여 신청일까지 계속하여 동작구에 주민등록상 주소를 두고 실제 거주하고 있는 신생아의 부 또는 모",
+    "동작구 출생등록"
+  ],
+  "enrichedHash": "b4f6eeb37fe1e69a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "서비스 종료 후 12개월 이내 신청해야 합니다.",
+      "q": "신청 기한은 언제까지인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "산모신생아건강관리본인부담금지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "산모신생아 서비스 종료 후 보건소에 환급 신청",
+    "방문신청 : 동작구보건소 8층 모자건강센터 방문",
+    "우편신청 : 서울특별시 동작구 장승배기로 10길 42, 동작구 보건소 모자건강팀",
+    "온라인신청 : 정부24"
   ],
   "id": "gov24-319000000162",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-12-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +63,10 @@
   "sourceId": "319000000162",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 동작구에서 안내하는 지원사업입니다.",
-    "지원 내용: 지원대상: 신생아 출생일을 기준으로 6개월 전부터 신청일까지 계속하여 동작구 거주하는 신생아의 부 또는 모, 동작구 출생등록",
-    "신청 기간: 상시신청"
+    "동작구는 산모신생아 건강관리 본인부담금을 지원합니다.",
+    "신생아 출생일 전·후 6개월 연속하여 동작구에 거주하고 동작구에 출생등록한 부 또는 모가 신청할 수 있습니다.",
+    "서비스 종료 후 12개월 이내에 보건소 방문, 우편 또는 정부24를 통해 신청할 수 있습니다."
   ],
   "title": "동작구 산모신생아 건강관리 본인부담금 지원",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-01"
 }

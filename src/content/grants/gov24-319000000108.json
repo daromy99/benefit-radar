@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 동작구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,39 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "동작구에 주민등록을 두고 거주하는 국가보훈대상자(보훈예우수당, 배우자복지수당 지급 대상) 유족",
-    "※ 보훈처에서 사망 일시금 등 수령시 대상에서 제외"
+  "documents": [
+    "사망증빙서류",
+    "통장사본",
+    "가족관계증명서",
+    "등본"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "eligibility": [
+    "동작구에 주민등록을 두고 거주하는 국가보훈대상자(보훈예우수당, 배우자복지수당 지급 대상) 유족"
+  ],
+  "enrichedHash": "3e5aff3b5723c0f5",
+  "exclusions": [
+    "보훈처에서 사망 일시금 등 수령시 대상에서 제외"
+  ],
+  "faq": [
+    {
+      "a": "위로금 20만원을 지급합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "관할 동주민센터 또는 구청(복지정책과)에 방문하여 신청할 수 있습니다.",
+      "q": "신청 방법은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "보훈대상자사망위로금지급",
   "howToApply": [
-    "방문신청"
+    "관할 동주민센터 방문 신청",
+    "구청(복지정책과) 방문 신청"
   ],
   "id": "gov24-319000000108",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-12-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +67,10 @@
   "sourceId": "319000000108",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 동작구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 동작구에 주민등록을 두고 거주하는 국가보훈대상자 사망시 유족 1인에게 위로금(20만원) 지급",
-    "신청 기간: 상시신청"
+    "동작구에 거주하던 국가보훈대상자가 사망할 경우 유족 1인에게 위로금을 지급합니다.",
+    "지원 금액은 20만원입니다.",
+    "신청 기간은 상시신청이며 방문을 통해 접수할 수 있습니다."
   ],
   "title": "보훈대상자 사망위로금 지급",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-01"
 }

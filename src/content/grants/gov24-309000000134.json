@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 도봉구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,27 @@
   "eligibility": [
     "도봉구에 주소지를 둔 등록장애인 중 수동휠체어, 전동휠체어, 의료용 스쿠터 등 보장구 사용자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e85de5e9612d3a34",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간이 어떻게 되나요?"
+    },
+    {
+      "a": "기초생활수급자 및 차상위계층 등록장애인은 연간 300,000원 한도 내 전액지원, 일반 등록장애인은 연간 150,000원 한도 내 수리비 50% 지원입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인보장구수리센터운영지원",
   "howToApply": [
-    "방문신청"
+    "전화 신청 (연락처: 02-955-0397, 도봉사랑길장애인자립생활센터)"
   ],
   "id": "gov24-309000000134",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-12-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +59,10 @@
   "sourceId": "309000000134",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 도봉구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 도봉구에 주소를 둔 등록장애인이 사용하는 전동휠체어, 의료용 스쿠터, 수동휠체어 등 보장구 수리 지원",
-    "신청 기간: 상시신청"
+    "도봉구에 주소를 둔 등록장애인의 전동휠체어, 의료용 스쿠터, 수동휠체어 등 보장구 수리를 지원합니다.",
+    "기초생활수급자 및 차상위계층은 연간 300,000원 한도 내 전액, 일반 등록장애인은 연간 150,000원 한도 내 50%를 지원합니다.",
+    "신청 기간은 상시 신청이며, 전화(02-955-0397)로 신청할 수 있습니다."
   ],
   "title": "장애인 보장구 수리센터 운영 지원",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-01"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 마포구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,25 +18,22 @@
   ],
   "documents": [],
   "eligibility": [
-    "보훈단체위문금",
-    "국가유공자 등 단체설립에 관한 법률 적용 단체",
-    "참전유공자 예우 및 단체설립에 관한 법률 적용 단체",
-    "고엽제휴우의증 등 환자지원 및 단체설립에 관한 법률 적용 단체",
-    "특수유공자 예우 및 단체설립에 관한 법률 적용 단체",
-    "독립유공자 위문금: 독립유공자(유족)"
+    "마포구 보훈예우수당 및 참전명예수당 지급자",
+    "국가유공자 등 단체설립에 관한 법률 적용 단체, 참전유공자 예우 및 단체설립에 관한 법률 적용 단체, 고엽제휴우의증 등 환자지원 및 단체설립에 관한 법률 적용 단체, 특수유공자 예우 및 단체설립에 관한 법률 적용 단체",
+    "마포구 거주 독립유공자(선순위 유족)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "8388382721995ea8",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국가보훈대상자위문금지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청 절차 없음"
   ],
   "id": "gov24-313000000163",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-12-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -56,10 +53,10 @@
   "sourceId": "313000000163",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 마포구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 명절위문금: 마포구 보훈예우수당 및 참전명예수당 지급자에게 명절(설, 추석)에 각 5만원 지원(신청불필요)",
-    "신청 기간: 개인 신청절차 없음"
+    "마포구는 보훈예우수당 및 참전명예수당 지급자에게 명절마다 각 5만 원의 명절위문금을 지원합니다.",
+    "마포구 보훈단체에 호국보훈의 달에 위문금 100만 원을 지급합니다.",
+    "마포구 거주 독립유공자(선순위 유족)에게 광복절에 위문금 10만 원을 지급합니다."
   ],
   "title": "국가보훈대상자 위문금 지원",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-01"
 }

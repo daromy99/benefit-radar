@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 구로구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,23 +18,25 @@
     "loan",
     "housing"
   ],
-  "documents": [],
-  "eligibility": [
-    "1. 구로구에서「전세사기피해자 지원 및 주거안정에 관한 특별법」에 따라 전세사기피해자등으로 결정된 임차인 중 무주택자",
-    "2. 구로구 내 주거용 건물을 새로 임차하여 인도(점유)와 전입신고(주민등록)가 되어 있는 임차인"
+  "documents": [
+    "보증료: 영수증(실비지원)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "구로구에서 '전세사기피해자 지원 및 주거안정에 관한 특별법'에 따라 전세사기피해자등으로 결정된 임차인 중 무주택자",
+    "구로구 내 주거용 건물을 새로 임차하여 인도(점유)와 전입신고(주민등록)가 되어 있는 임차인"
+  ],
+  "enrichedHash": "2cff1a2793661638",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전세사기피해지원금보증료지원",
   "howToApply": [
-    "방문신청"
+    "방문신청 : 구로구청 부동산정보과"
   ],
   "id": "gov24-316000000144",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-12-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +55,10 @@
   "sourceId": "316000000144",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 구로구에서 안내하는 지원사업입니다.",
-    "지원 내용: 전세사기피해자 지원금(택1, 중복불가, 소득기준 적용 없음)",
-    "신청 기간: 상시신청"
+    "구로구에서 전세사기피해자를 위한 지원금 사업을 상시신청으로 진행합니다.",
+    "특별법에 따른 피해자로 결정된 무주택 임차인을 대상으로 합니다.",
+    "방문 신청을 통해 전세보증금 반환보증 보증료를 지원받을 수 있습니다."
   ],
   "title": "구로구 전세사기피해지원금(보증료) 지원",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-01"
 }

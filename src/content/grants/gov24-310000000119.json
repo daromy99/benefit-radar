@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 노원구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,34 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
-    "한부모가족복지시설 입소자 명절위문금 지원",
     "한부모가족복지시설 입소 중인 한부모가족"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5397a88835dcf30a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "설, 추석 명절위문금 1인당 3만원 지원(시비 1만원, 구비 2만원)됩니다.",
+      "q": "명절위문금은 얼마를 지원받나요?"
+    },
+    {
+      "a": "개인 신청절차가 없으며 신청 불필요합니다. 저소득 한부모가족 보장가구에 대해 동 주민센터 및 구청에서 확인 지원합니다.",
+      "q": "개인적으로 직접 신청해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "한부모가족지원",
   "howToApply": [
-    "신청불필요"
+    "신청 불필요 (개인 신청절차 없음)",
+    "저소득 한부모가족 보장가구에 대해 동 주민센터 및 구청에서 확인 지원"
   ],
   "id": "gov24-310000000119",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-12-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +63,10 @@
   "sourceId": "310000000119",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 노원구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 한부모가족복지시설 입소자 명절위문금 지원",
-    "신청 기간: 신청 불필요"
+    "한부모가족복지시설 입소자를 대상으로 설과 추석 명절위문금이 지원됩니다.",
+    "명절위문금은 1인당 3만원으로 시비 1만원과 구비 2만원이 포함됩니다.",
+    "개인 신청 절차는 없으며 동 주민센터 및 구청에서 확인 후 지원합니다."
   ],
   "title": "한부모가족 지원",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-01"
 }

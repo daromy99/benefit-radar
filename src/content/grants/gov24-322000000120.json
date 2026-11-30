@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 강남구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,24 +18,32 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신청서 및 개인정보제공동의서",
+    "신분증 사본",
+    "장애인 본인 명의 입금계좌 통장 사본"
+  ],
   "eligibility": [
     "출산한 등록 장애인가정",
-    "출산일 기준 1년 전부터 계속하여 신청일 현재까지 계속하여 강남구에 주민등록을 두고 거주",
-    "강남구에 거주한 기간이 1년 미만인 사람의 경우 계속하여 거주한 기간이 1년이 지나면 지원대상이 됨"
+    "출산일 기준 1년 전부터 계속하여 신청일 현재까지 계속하여 강남구에 주민등록을 두고 거주한 경우 (강남구 거주 기간이 1년 미만인 경우 계속하여 거주한 기간이 1년이 지나면 지원대상 됨)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "42715f5c1cf087a9",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "부모가 모두 장애인인 경우 중복하여 지원할 수 없으며, 부모 중 지원액이 많은 금액으로 지원됩니다.",
+      "q": "부모가 모두 장애인인 경우 지원금을 중복으로 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인가정출산지원금지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "거주지 관할 주민센터 방문 신청"
   ],
   "id": "gov24-322000000120",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-12-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +62,10 @@
   "sourceId": "322000000120",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 강남구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 강남구 장애인가정 출산지원금 지원금액",
-    "신청 기간: 상시신청"
+    "강남구에 거주하는 등록 장애인가정을 대상으로 출산지원금을 지원합니다.",
+    "장애 정도에 따라 신생아 1인당 100만원 또는 70만원이 지원됩니다.",
+    "거주지 관할 주민센터에 방문하여 상시 신청할 수 있습니다."
   ],
   "title": "장애인가정 출산지원금 지원",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-01"
 }

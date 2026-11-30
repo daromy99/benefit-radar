@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 은평구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -23,18 +23,33 @@
     "만 12세 이하(초등학생 이하) 취약계층 아동 및 가족, 임산부",
     "기초생활보장수급자, 한부모가정, 차상위계층 등"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "521e15088c9d0ad5",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "기초학습지, 방문 독서지도, 아동잡지 정기구독, 심리검사 및 치료, 특기 적성 프로그램, 현장체험학습/가족활동 등 아동 맞춤형 서비스가 제공됩니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    },
+    {
+      "a": "해당없음",
+      "q": "필요한 구비 서류가 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "드림스타트",
   "howToApply": [
-    "방문신청"
+    "유선상담 진행",
+    "자격요건 확인",
+    "사례관리 담당자의 가정방문 예정"
   ],
   "id": "gov24-311000000133",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-12-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +68,10 @@
   "sourceId": "311000000133",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 은평구에서 안내하는 지원사업입니다.",
-    "지원 내용: □ 아동 맞춤형 서비스 제공",
-    "신청 기간: 상시신청"
+    "은평구 드림스타트는 만 12세 이하 취약계층 아동과 가족, 임산부를 지원합니다.",
+    "기초학습지, 심리검사 및 치료, 특기 적성 프로그램 등 다양한 맞춤형 서비스를 제공합니다.",
+    "상시신청이 가능하며, 유선상담 및 자격요건 확인 후 가정방문이 진행됩니다."
   ],
   "title": "은평구 드림스타트",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-01"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 강북구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "지원대상: 입양신고일 3개월 전부터 서울특별시 강북구에 주민등록을 두고 입양축하금 신청일까지 실제 거주하고 있는 입양아동의 부 또는 모 (단, 국가와 지방자치단체에 등록된 입양기관에서 아동을 입양한 부모로 함)"
+  "documents": [
+    "입양축하금 지원신청서 1부",
+    "입양기관의 입양확인서 1부",
+    "예금통장 사본 1부",
+    "입양아동이 장애아동임을 증명하는 서류"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "입양신고일 3개월 전부터 서울특별시 강북구에 주민등록을 두고 입양축하금 신청일까지 실제 거주하고 있는 입양아동의 부 또는 모",
+    "국가와 지방자치단체에 등록된 입양기관에서 아동을 입양한 부모",
+    "｢국내입양에 관한 특별법｣상 허가를 받은 입양기관에 의해 아동을 국내입양한 가정"
+  ],
+  "enrichedHash": "b701c887fcda00b6",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "입양아동 1명당 60만 원이며, 장애 아동일 경우 120만 원이 지급됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "입양축하금지원",
   "howToApply": [
-    "방문신청"
+    "강북구청 청소년과 방문신청"
   ],
   "id": "gov24-308000000119",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-12-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +66,10 @@
   "sourceId": "308000000119",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 강북구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 서비스내용: ｢국내입양에 관한 특별법｣상 허가를 받은 입양기관에 의해 아동을 국내입양한 가정 중에 일정 금액의 축하금을 지원",
-    "신청 기간: 상시신청"
+    "서울특별시 강북구에서 국내입양 가정을 대상으로 입양축하금을 지원합니다.",
+    "입양아동 1명당 60만 원이 지급되며, 장애 아동일 경우 120만 원이 지급됩니다.",
+    "강북구청 청소년과에 방문하여 상시로 신청할 수 있습니다."
   ],
   "title": "입양축하금 지원",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-01"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시 영도구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,22 +17,35 @@
     "cash",
     "housing"
   ],
-  "documents": [],
-  "eligibility": [
-    "주택에 발생한 화재로 직접적인 피해를 입은 구민"
+  "documents": [
+    "지원신청서",
+    "화재증명원",
+    "세대주 명의 통장 사본 1부",
+    "증빙서류 (폐기물 처리비 카드결제 영수증 등)",
+    "가족관계증명서 (가족 등 대리 신청 시)"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "eligibility": [
+    "주택에 발생한 화재로 직접적인 피해를 입은 구민 (건축물 소유주 또는 세입자)"
+  ],
+  "enrichedHash": "943b891926c69e9e",
+  "exclusions": [
+    "다른 법령이나 조례에서 동일·유사 지원을 받은 경우",
+    "화재보험 가입자",
+    "빈집",
+    "경미한 피해 (10% 미만 소실)",
+    "고의성 화재",
+    "불법 건축물"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "주택화재피해주민지원",
   "howToApply": [
-    "방문신청"
+    "영도구 도시안전과 3층 방문 신청"
   ],
   "id": "gov24-328000000128",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-12-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +64,10 @@
   "sourceId": "328000000128",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시 영도구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상 : 주택에 발생한 화재로 직접적인 피해를 입은 구민(건축물 소유주 또는 세입자)",
-    "신청 기간: 상시신청"
+    "영도구는 주택 화재로 직접적인 피해를 입은 구민을 대상으로 지원사업을 상시 신청받습니다.",
+    "지원내용에는 보건소 의뢰를 통한 심리지원서비스, 화재폐기물 처리비, 임시거처 숙박비 실비 지급이 포함됩니다.",
+    "신청방법은 영도구 도시안전과 3층을 직접 방문하여 서류를 제출하는 것입니다."
   ],
   "title": "영도구 주택 화재피해주민 지원",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-01"
 }
