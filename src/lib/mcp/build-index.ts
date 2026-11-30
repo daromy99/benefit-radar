@@ -7,10 +7,14 @@ import { getStatus } from '../status';
 import { REGION_CODES } from './regions';
 import type { Detail, Meta, RefundDoc } from './types';
 
-export const BUCKET_SIZE = 64;
+// 상세 버킷 크기: 검색 결과(≤20건)가 흩어져 있어도 요청당 파싱량이 작도록 16건(~15KB)씩 나눈다.
+// (64건이면 버킷당 ~58KB → 결과 10건이 서로 다른 버킷이면 ~580KB 파싱, 무료 티어 CPU 10ms 에 근접)
+// 파일 수: 공고 1.1만 건 기준 ~700개 → 정적 페이지 포함 총 ~1.2만 개 (Workers 버전당 2만 개 한도 이내).
+export const BUCKET_SIZE = 16;
 const HAY_MAX = 200;
-const FILE_WARN_BYTES = 1.5 * 1024 * 1024;
-const BUCKET_WARN_BYTES = 64 * 1024;
+// all.txt 는 디코드 1회(로컬 ~1.2ms/1.85MB) 후 isolate 단위로 재사용된다. 2.5MB 를 넘으면 경고.
+const FILE_WARN_BYTES = 2.5 * 1024 * 1024;
+const BUCKET_WARN_BYTES = 24 * 1024;
 
 const KIND_CHAR = { fixed: 'f', always: 'a', budget: 'b', unknown: 'u' } as const;
 

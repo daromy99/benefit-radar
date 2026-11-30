@@ -3,7 +3,7 @@ import { REGIONS } from '../src/lib/constants';
 import { sortGrants } from '../src/lib/filter';
 import { isListed, toIndexItem } from '../src/lib/grant-index';
 import { getStatus } from '../src/lib/status';
-import { buildMcpIndex, fnv1a } from '../src/lib/mcp/build-index';
+import { BUCKET_SIZE, buildMcpIndex, fnv1a } from '../src/lib/mcp/build-index';
 import { REGION_CODES } from '../src/lib/mcp/regions';
 import { parseLine } from '../src/lib/mcp/search';
 import type { Detail, Meta, RefundDoc } from '../src/lib/mcp/types';
@@ -52,7 +52,7 @@ describe('buildMcpIndex', () => {
     expect(ranks).toEqual(ids.map((_, i) => i));
     const meta = JSON.parse(fx.files.get('meta.json')!) as Meta;
     expect(meta.total).toBe(ids.length);
-    expect(meta.buckets).toBe(Math.ceil(ids.length / 64));
+    expect(meta.buckets).toBe(Math.ceil(ids.length / BUCKET_SIZE));
     expect(meta.version).toBe(fnv1a(fx.files.get('idx/all.txt')!));
     expect(meta.version).toMatch(/^[0-9a-f]{8}$/);
     expect(meta.siteUrl).toBe('https://example.test');
