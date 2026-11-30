@@ -1,7 +1,7 @@
 // /llms.txt · /llms-full.txt 본문 생성기. astro:content 에 의존하지 않는 순수 함수만 둔다(vitest 대상).
 import type { Grant, Refund } from './schema';
 import { AUDIENCES, BENEFIT_TYPES } from './schema';
-import { getStatus, getStatusView, statusRank } from './status';
+import { daysLeft, getStatus, getStatusView, statusRank } from './status';
 import { formatDotted } from './date';
 import { AUDIENCE_LABELS, BENEFIT_LABELS, SOURCE_ATTRIBUTION } from './labels';
 import { NOT_OFFICIAL_NOTICE, SITE_DESCRIPTION, SITE_NAME } from './site';
@@ -22,6 +22,8 @@ export interface LlmsInput {
 }
 
 const REPRESENTATIVE_LIMIT = 5;
+/** 대표 공고에서 제외할 마감 임박 기준(일). llms.txt 는 빌드 후 하루 이상 읽힐 수 있어 곧 마감될 공고는 대표로 두지 않는다. */
+const REPRESENTATIVE_MIN_DAYS_LEFT = 3;
 
 function esc(text: string): string {
   return text.replace(/\[/g, '\\[').replace(/\]/g, '\\]');
@@ -112,9 +114,13 @@ export function buildLlmsTxt(input: LlmsInput): string {
   lines.push('');
 
   const live = liveGrants(input);
-  const rep = indexableGrants(input);
+  const rep = indexableGrants(input).filter((g) => {
+    const left = daysLeft(g.period, input.today);
+    return left === null || left >= REPRESENTATIVE_MIN_DAYS_LEFT;
+  });
+  // 상대 표현(D-3, 오늘 마감) 대신 절대 날짜를 쓴다: 파일이 빌드 다음 날 읽혀도 틀리지 않게.
   const grantLine = (g: Grant) =>
-    `  - ${link(g.title, `${site}/grants/${g.id}`)} — ${oneLine(g.agency)} · ${getStatusView(g.period, input.today).text}`;
+    `  - ${link(g.title, `${site}/grants/${g.id}`)} — ${oneLine(g.agency)} · ${periodText(g, input.today)}`;
 
   lines.push('## 지원사업 카테고리', '### 대상별');
   for (const a of AUDIENCES) {

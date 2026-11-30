@@ -68,6 +68,26 @@ function input(over: Partial<LlmsInput> = {}): LlmsInput {
 }
 
 describe('llms.txt', () => {
+  it('대표 공고는 곧 마감(D-2 이내)인 공고를 빼고 절대 날짜로 표시한다', () => {
+    const out = buildLlmsTxt(
+      input({
+        grants: [
+          grant({ id: 'gov24-today', title: '오늘마감공고', period: { kind: 'fixed', startDate: null, endDate: TODAY, rawText: '' } }),
+          grant({ id: 'gov24-d2', title: '이틀남은공고', period: { kind: 'fixed', startDate: null, endDate: '2026-12-02', rawText: '' } }),
+          grant({ id: 'gov24-d3', title: '사흘남은공고', period: { kind: 'fixed', startDate: '2026-11-01', endDate: '2026-12-03', rawText: '' } }),
+          grant({ id: 'gov24-always', title: '상시공고', period: { kind: 'always', startDate: null, endDate: null, rawText: '' } }),
+        ],
+      }),
+    );
+    expect(out).not.toContain('오늘마감공고');
+    expect(out).not.toContain('이틀남은공고');
+    expect(out).toContain('사흘남은공고](https://example.test/grants/gov24-d3) — 국토부 · 2026.11.01 ~ 2026.12.03');
+    expect(out).toContain('상시공고');
+    expect(out).not.toMatch(/D-\d|오늘 마감/);
+    // 건수에는 곧 마감 공고도 포함된다 (대표 링크에서만 제외)
+    expect(out).toContain('접수 가능·예정 공고 4건');
+  });
+
   it('draft 환급금은 제외하고 verified 는 order 순서로 포함한다', () => {
     const out = buildLlmsTxt(
       input({
