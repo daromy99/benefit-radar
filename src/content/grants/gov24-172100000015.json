@@ -1,10 +1,10 @@
 {
   "agency": "과학기술정보통신부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,25 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "국내에 90일을 초과하여 거주하고 있는 외국인 및 한국 국적을 취득한 자와 그 자녀"
+  "documents": [
+    "외국인 주민임을 증명하는 서류(신분증, 국내거소신고증)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "국내에 90일을 초과하여 거주하고 있는 외국인 및 한국 국적을 취득한 자와 그 자녀",
+    "외국인 등록증 체류자격이 외국인 근로자(E-9, H-2), 외국인 유학생(D-2, D-4), 외국국적동포(F-4), 기타 외국인(D-10, F-1, F-2, F-3, F-5)으로 명시된 자",
+    "국적 취득자의 경우 주민등록증 및 가족관계증명서 등으로 확인 가능한 자"
+  ],
+  "enrichedHash": "6fcdf9acb08e319b",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "외국인주민ems요금할인지원",
   "howToApply": [
-    "신청불필요"
+    "서울시내 우체국을 방문합니다.",
+    "지원대상임을 증빙하여 즉시 EMS 요금 할인 지원을 받습니다(별도 신청불필요)."
   ],
   "id": "gov24-172100000015",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-30",
   "lifecycle": "active",
@@ -52,9 +57,9 @@
   "sourceId": "172100000015",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "과학기술정보통신부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 외국인 주민(외국인 근로자, 유학생 등)이 발송하는 국제특급(EMS) 우편물에 대해 요금 감액(2025년 현재 10%)",
-    "신청 기간: 상시신청"
+    "외국인 주민이 발송하는 국제특급(EMS) 우편물 요금을 감액(2025년 현재 10%) 지원합니다.",
+    "국내에 90일을 초과하여 거주하는 외국인 및 한국 국적 취득자와 그 자녀가 대상입니다.",
+    "서울시내 우체국을 방문하여 지원대상임을 증빙하면 즉시 요금 할인을 받을 수 있습니다."
   ],
   "title": "외국인 주민 EMS 요금 할인 지원",
   "verifiedAt": "2026-11-30"

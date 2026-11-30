@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 동대문구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,21 +16,32 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "사망진단서",
+    "수급자증명서",
+    "가족관계증명서",
+    "혼인관게증명서",
+    "제적등본"
+  ],
   "eligibility": [
     "장제급여 대상 중 무연고 사망자",
-    "※ 장제급여 대상: 국민기초생활보장 기초생계, 기초의료, 기초주거급여 수급자"
+    "장제급여 대상: 국민기초생활보장 기초생계, 기초의료, 기초주거급여 수급자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "1c450f86247a694b",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득공영장례지원",
   "howToApply": [
-    "방문신청"
+    "대상자 주민등록지 관할 동주민센터 방문 신청"
   ],
   "id": "gov24-305000000139",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-30",
   "lifecycle": "active",
@@ -51,9 +62,9 @@
   "sourceId": "305000000139",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 동대문구에서 안내하는 지원사업입니다.",
-    "지원 내용: 장제급여 대상 무연고 사망자 공영장례 지원 ",
-    "신청 기간: 상시신청"
+    "장제급여 대상 무연고 사망자를 위한 공영장례를 지원합니다.",
+    "서울특별시 동대문구에서 상시 신청할 수 있습니다.",
+    "고인모심 및 공영 장례서비스를 제공합니다."
   ],
   "title": "저소득 공영장례 지원",
   "verifiedAt": "2026-11-30"

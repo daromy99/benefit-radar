@@ -1,10 +1,10 @@
 {
   "agency": "국가유산청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,25 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "국가 또는 지방자치단체에서 관리하는 국가지정문화유산 및 천연기념물 등을 공개하는 경우 문화유산법 제49조 제3항에 따라 관람료를 감면",
-    "장애인, 국가유공자 등",
-    "해당 국가유산이 소재하는 시, 군, 구(자치구)의 주민",
-    "해당 신분증 지참"
+  "documents": [
+    "신분증",
+    "관계서류"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "장애인, 국가유공자 등",
+    "해당 국가유산이 소재하는 시, 군, 구(자치구)의 주민"
+  ],
+  "enrichedHash": "0e909861c9188076",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국가지정문화유산및천연기념물등의관람료감면",
   "howToApply": [
-    "방문신청"
+    "국가유산 관리기관 현장 매표소 방문",
+    "관련 신분증 등 증빙서류 제시"
   ],
   "id": "gov24-155000000023",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-30",
   "lifecycle": "active",
@@ -53,9 +55,9 @@
   "sourceId": "155000000023",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "국가유산청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 국가 또는 지방자치단체가 관리하는 국가지정 문화유산 및 천연기념물 중 관람료를 징수하는 국가유산에 대해 관람료를 감면받을 수 있음",
-    "신청 기간: 상시신청"
+    "국가 또는 지방자치단체가 관리하는 국가지정문화유산 및 천연기념물의 관람료를 감면받을 수 있습니다.",
+    "장애인, 국가유공자, 해당 지역 주민 등을 대상으로 관람료 감면이 적용됩니다.",
+    "현장 매표소에서 관련 신분증 및 증빙서류를 제시하여 신청할 수 있습니다."
   ],
   "title": "국가지정문화유산 및 천연기념물 등의 관람료 감면",
   "verifiedAt": "2026-11-30"

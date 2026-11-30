@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 동대문구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신분증"
+  ],
   "eligibility": [
     "동대문구 거주 만 4세이상 주민"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e982fc896113a18a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "만 65세 이상 서울시민 및 국가유공자, 의료급여대상자, 장애인 1~3급은 무료이며, 만 65세 미만 서울시민은 진료비 500원~6,090원입니다.",
+      "q": "진료비는 얼마인가요?"
+    },
+    {
+      "a": "치아홈메우기(관내 초등학생 건전한 영구치 큰 어금니), 급성 치주질환 치료, 치아마모증 치료(보험재료), 초기 충치치료(보험재료), 단순발치를 지원합니다.",
+      "q": "어떤 진료를 받을 수 있나요?"
+    },
+    {
+      "a": "신경치료, 스케일링, 난발치(사랑니, 뿌리만 남은 치아 등), 비보험치료(레진, 보철)는 진료에서 제외됩니다.",
+      "q": "제외되는 진료가 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "구강보건서비스",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 보건소 방문"
   ],
   "id": "gov24-305000000293",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-30",
   "lifecycle": "active",
@@ -50,9 +65,9 @@
   "sourceId": "305000000293",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 동대문구에서 안내하는 지원사업입니다.",
-    "지원 내용: ㅇ대상 : 동대문구 거주 만 4세이상 주민",
-    "신청 기간: 상시신청"
+    "동대문구에 거주하는 만 4세 이상 주민을 대상으로 구강보건서비스를 제공합니다.",
+    "치아홈메우기, 급성 치주질환 치료, 초기 충치치료 등의 진료를 지원합니다.",
+    "신분증을 지참하여 거주지 관할 보건소에 방문하여 상시 신청할 수 있습니다."
   ],
   "title": "구강보건서비스",
   "verifiedAt": "2026-11-30"

@@ -1,10 +1,10 @@
 {
   "agency": "농림축산식품부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -22,16 +22,25 @@
   "eligibility": [
     "농촌형 워케이션 사업 참여하고자 하는 근로자 및 사업주, 프리랜서 등"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "3446b8e94ea8c2b0",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "워케이션 2박3일 기준 1인 15만원(1일 5만원) 정액 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "농촌관계인구형성지원농촌형워케이션",
   "howToApply": [
-    "기타 온라인신청"
+    "웰촌 홈페이지(https://www.welchon.com/web/index.do)에서 온라인 신청"
   ],
   "id": "gov24-154300005043",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-30",
   "lifecycle": "active",
@@ -52,9 +61,9 @@
   "sourceId": "154300005043",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "농림축산식품부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 워케이션 2박3일 기준 1인 15만원(1일 5만원) 정액 지원",
-    "신청 기간: 상시신청"
+    "농림축산식품부에서 농촌형 워케이션 참여를 지원합니다.",
+    "워케이션 2박 3일 기준 1인 15만 원을 정액 지원합니다.",
+    "웰촌 홈페이지를 통해 상시 신청할 수 있습니다."
   ],
   "title": "농촌관계인구 형성 지원(농촌형 워케이션)",
   "verifiedAt": "2026-11-30"

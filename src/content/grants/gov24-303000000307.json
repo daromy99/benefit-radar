@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 성동구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,18 +18,29 @@
   ],
   "documents": [],
   "eligibility": [
-    "당해년도 한부모가족 복지급여 지급기준에 적합한 성동구 거주 미혼모.미혼부 한부모가족"
+    "당해년도 한부모가족 복지급여 지급기준에 적합한 성동구 거주 미혼모·미혼부 한부모가족",
+    "저소득 한부모가족 중 성동구에 6개월 이상 거주한 미혼모·미혼부 가구"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "209965b8e15bb892",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "연 2회(1월~2월, 7월~8월) 각 5만 원 지원입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "미혼모미혼부냉난방비지원",
   "howToApply": [
-    "신청불필요"
+    "해당 서비스는 신청 없이 자격대상자에게 자동적으로 제공됩니다.",
+    "관할 동주민센터에 신청하시면 지원이 가능합니다."
   ],
   "id": "gov24-303000000307",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-30",
   "lifecycle": "active",
@@ -50,9 +61,9 @@
   "sourceId": "303000000307",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 성동구에서 안내하는 지원사업입니다.",
-    "지원 내용: *미혼모,미혼부 냉난방비 지원",
-    "신청 기간: 상시신청"
+    "서울특별시 성동구에서 미혼모와 미혼부를 위한 냉난방비를 지원합니다.",
+    "당해년도 한부모가족 복지급여 지급기준에 적합한 성동구 거주 가구가 대상입니다.",
+    "연 2회(1월~2월, 7월~8월) 각 5만 원을 지원합니다."
   ],
   "title": "미혼모.미혼부 냉난방비 지원",
   "verifiedAt": "2026-11-30"

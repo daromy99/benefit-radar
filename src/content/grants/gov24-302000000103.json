@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 용산구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,25 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "가정위탁 보호아동, 아동복지시설 생활아동, 아동복지시설"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "가정위탁 보호아동",
+    "아동복지시설 생활아동",
+    "아동복지시설"
+  ],
+  "enrichedHash": "3b606ea9e6b8e947",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "보호대상아동지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "신청 불요"
   ],
   "id": "gov24-302000000103",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-30",
   "lifecycle": "active",
@@ -50,9 +55,9 @@
   "sourceId": "302000000103",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 용산구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 서비스내용",
-    "신청 기간: 상시신청"
+    "서울특별시 용산구에서 보호대상아동을 대상으로 상시 지원사업을 운영합니다.",
+    "가정위탁 보호아동 및 아동복지시설 생활아동을 위한 양육비와 다양한 위문금 및 지원금을 제공합니다.",
+    "개인 신청 절차가 없으며 신청이 불요합니다."
   ],
   "title": "보호대상아동 지원",
   "verifiedAt": "2026-11-30"

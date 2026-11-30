@@ -1,10 +1,10 @@
 {
   "agency": "과학기술정보통신부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "내국인과 결혼한 다문화 가족"
+  "documents": [
+    "다문화가정 가족원임을 증명하는 서류(신분증)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "내국인과 결혼한 다문화 가족",
+    "외국인 등록증에 체류자격 F-6-1, F-6-2, F-6-3으로 명시된 자",
+    "다문화 가족지원법 제2조 제2호에 의한 결혼이민자, 귀화 허가를 받은 자임을 증빙할 수 있는 자",
+    "국적 취득자의 경우 주민등록증 및 가족관계증명서 등으로 확인 가능한 자"
+  ],
+  "enrichedHash": "fd62a9fdbc4e07aa",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "다문화가정ems요금할인지원",
   "howToApply": [
-    "신청불필요"
+    "전국 우체국 방문",
+    "지원대상임을 증빙 시 즉시 EMS 요금 할인 지원 (별도 신청 불필요)"
   ],
   "id": "gov24-171000000008",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-30",
   "lifecycle": "active",
@@ -50,9 +56,9 @@
   "sourceId": "171000000008",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "과학기술정보통신부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 다문화 가족(결혼이민자, 배우자 등)이 발송하는 국제 특급(EMS) 우편물에 대해 요금 감액(2025년 현재 10%)",
-    "신청 기간: 상시신청"
+    "과학기술정보통신부에서 다문화가정의 국제 특급(EMS) 우편물 요금 감액을 지원합니다.",
+    "내국인과 결혼한 다문화 가족 등 요건을 충족하는 대상이 발송하는 EMS 요금을 2025년 현재 10% 감액합니다.",
+    "전국 우체국을 방문하여 지원대상임을 증빙하면 즉시 EMS 요금 할인 지원을 받을 수 있습니다."
   ],
   "title": "다문화가정 EMS 요금 할인 지원",
   "verifiedAt": "2026-11-30"

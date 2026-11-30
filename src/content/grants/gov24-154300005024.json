@@ -1,10 +1,10 @@
 {
   "agency": "농림축산식품부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,31 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신청서"
+  ],
   "eligibility": [
     "난소결찰 시술 시 14개월령 이하 한우 암소"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f74ea0083c903e21",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "난소결찰 시술 시 14개월령 이하 한우 암소입니다.",
+      "q": "어떤 소가 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "한우암소난소결찰난소적출시술비용지원",
   "howToApply": [
     "방문신청"
   ],
   "id": "gov24-154300005024",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-30",
   "lifecycle": "active",
@@ -50,9 +61,9 @@
   "sourceId": "154300005024",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "농림축산식품부에서 안내하는 지원사업입니다.",
-    "지원 내용: 한우 암소 난소결찰 시술비용 일부 지원",
-    "신청 기간: 상시신청"
+    "농림축산식품부에서 한우 암소 난소결찰 시술비용 일부를 지원합니다.",
+    "난소결찰 시술 시 14개월령 이하의 한우 암소가 지원 대상입니다.",
+    "신청 기간은 상시 신청 가능하며, 방문하여 신청할 수 있습니다."
   ],
   "title": "한우 암소 난소결찰, 난소적출 시술비용 지원",
   "verifiedAt": "2026-11-30"

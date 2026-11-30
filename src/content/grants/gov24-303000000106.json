@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 성동구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,24 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "저소득 차상위계층으로 2025년 건강보험료 기준 22,340원(장기요양보험 포함) 이하인 노인 또는 장애인 세대"
+  "documents": [
+    "신청서",
+    "건강보험료 납부 증명서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "저소득 차상위계층으로 2025년 건강보험료 기준 22,340원(장기요양보험 포함) 이하인 노인 또는 장애인 세대",
+    "2026년도 기준 건강+장기요양 총 22,800원 이하"
+  ],
+  "enrichedHash": "ea3db801d8b5f161",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득주민국민건강보험료지원",
   "howToApply": [
-    "방문신청"
+    "주민등록상 주소지 동주민센터에 지원대상자 조건 확인 후 방문 신청"
   ],
   "id": "gov24-303000000106",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-30",
   "lifecycle": "active",
@@ -52,9 +56,9 @@
   "sourceId": "303000000106",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 성동구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원내용: 월 건강(장기요양) 보험료 전액 지원",
-    "신청 기간: 상시신청"
+    "서울특별시 성동구에서 저소득 주민을 위한 국민건강보험료 지원사업을 상시 신청받습니다.",
+    "월 건강 및 장기요양 보험료 전액을 지원합니다.",
+    "주민등록상 주소지 동주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "저소득 주민 국민건강보험료 지원",
   "verifiedAt": "2026-11-30"

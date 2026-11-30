@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 종로구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,25 +18,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "저소득주민 국민건강보험료 지원 신청서 1부",
+    "납부 고지서 또는 영수증 1부"
+  ],
   "eligibility": [
-    "지원기준: 의료수급자가 아닌 기준중위소득 60%이하의 종로구 지역 가입자 중 아래의 요건을 충족하는 자",
+    "의료수급자가 아닌 기준중위소득 60% 이하의 종로구 지역 가입자",
     "주민등록상 65세 이상 노인거주세대",
     "장애인복지법에 따라 등록한 장애인이 있는 세대",
     "한부모가족지원법에 따른 한부모가족",
-    "그 밖에 구청장이 지원이 필요하다고 인정하는 세대로 최저보험료 이하의 자",
-    "2026년 최저보험료: 22,800원"
+    "그 밖에 구청장이 지원이 필요하다고 인정하는 세대로 최저보험료 이하의 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "ef161604406f4090",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득주민국민건강보험료지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 주민센터에 방문하여 신청"
   ],
   "id": "gov24-300000000102",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-30",
   "lifecycle": "active",
@@ -57,9 +59,9 @@
   "sourceId": "300000000102",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 종로구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 국민기초생활보장법에 따른 의료급여 수급자에 해당하지 않으면서 중위소득 60% 이하 저소득주민 중 최저보험료(22,800원, 2026년 기준) 이하 ",
-    "신청 기간: 상시신청"
+    "서울특별시 종로구에서 저소득주민을 대상으로 국민건강보험료를 지원합니다.",
+    "의료급여 수급자가 아니며 기준중위소득 60% 이하이면서 최저보험료(22,800원, 2026년 기준) 이하인 지역가입자를 대상으로 합니다.",
+    "신청 기간은 상시신청이며 거주지 관할 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "저소득주민 국민건강보험료 지원",
   "verifiedAt": "2026-11-30"

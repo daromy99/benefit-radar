@@ -1,10 +1,10 @@
 {
   "agency": "농림축산식품부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,20 +17,23 @@
     "cash",
     "loan"
   ],
-  "documents": [],
-  "eligibility": [
-    "꿀을 원료로 하여 벌꿀 식품 등을 생산하는 업체 및 생산자 단체"
+  "documents": [
+    "해당협회에 문의하여 구비"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "꿀을 원료로 하여 벌꿀 식품 등을 생산하는 업체 및 생산자 단체",
+    "선정심의회를 통해 선정된 자"
+  ],
+  "enrichedHash": "a671439757c9f409",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "꿀가공산업육성지원",
   "howToApply": [
-    "방문신청"
+    "필요서류 구비"
   ],
   "id": "gov24-154300000033",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-30",
   "lifecycle": "active",
@@ -51,9 +54,9 @@
   "sourceId": "154300000033",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "농림축산식품부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 꿀 가공업체 대상 필요한 구매자금 등 지원",
-    "신청 기간: 상시신청"
+    "꿀 가공산업 육성 지원사업은 꿀을 원료로 식품을 만드는 업체와 단체를 대상으로 합니다.",
+    "꿀 가공업체에 필요한 구매자금 등을 지원합니다.",
+    "신청 기간은 상시 신청입니다."
   ],
   "title": "꿀 가공산업 육성 지원",
   "verifiedAt": "2026-11-30"

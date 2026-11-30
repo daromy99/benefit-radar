@@ -1,10 +1,10 @@
 {
   "agency": "농림축산식품부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,27 +16,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "지원자격",
-    "저탄소 농업기술을 적용하여 생산하고 있는 농가, 작목반, 영농조합법인, 농업회사법인",
-    "사업대상 분야 및 저탄소농업기술",
-    "에너지이용효율화사업: 미활용 온배수, 수막재배, LED, 고효율보온자재",
-    "신재생에너지사업: 지열, 신재생에너지(태양광, 태양열, 풍력, 소수력)",
-    "질소질비료 절감사업: 저탄소비료, 녹비작물",
-    "농축산부산물 및 바이오매스 활용사업: 바이오가스 플랜트, 목질바이오매스, 왕겨이용",
-    "기타 감축사업: 보존경운, 물관리 등"
+  "documents": [
+    "농가: 사업 참여신청서 1부",
+    "대표자 및 사업관리자: 사업 참여 신청서 1부",
+    "공통: 개인정보수집 및 이용 동의서 1부",
+    "관련참부(증빙)서류 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "저탄소 농업기술을 적용하여 생산하고 있는 농가, 작목반, 영농조합법인, 농업회사법인",
+    "저탄소 농업기술을 적용하여 온실가스를 감축한 자"
+  ],
+  "enrichedHash": "f54c05361714dba9",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "농업농촌자발적온실가스감축사업",
   "howToApply": [
-    "방문신청"
+    "우편, FAX 등을 통해 신청합니다."
   ],
   "id": "gov24-154300000312",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-30",
   "lifecycle": "active",
@@ -57,9 +56,9 @@
   "sourceId": "154300000312",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "농림축산식품부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원형태 : 국고보조 100%",
-    "신청 기간: 상시신청"
+    "농림축산식품부에서 주관하는 농업농촌 자발적 온실가스 감축사업이 상시신청으로 진행됩니다.",
+    "저탄소 농업기술을 적용하여 온실가스를 감축한 농가, 작목반, 영농조합법인, 농업회사법인 등이 지원대상입니다.",
+    "컨설팅 지원 및 정부구매 지원 단가 1톤CO2당 1만원, 현장방문 교육 등을 국고보조 100%로 지원합니다."
   ],
   "title": "농업농촌 자발적 온실가스 감축사업",
   "verifiedAt": "2026-11-30"

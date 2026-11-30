@@ -1,10 +1,10 @@
 {
   "agency": "농림축산식품부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,29 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "조사료생산기반확충사업 공통요건에 부합하는 자로서 조사료 생산을 위한 종자를 구입하고자 하고자 하는 자"
+  "documents": [
+    "종자공급 실적을 증빙할 수 있는 서류"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "eligibility": [
+    "조사료생산기반확충사업 공통요건에 부합하는 자로서 조사료 생산을 위한 종자를 구입하고자 하고자 하는 자",
+    "농업인, 경영체, 생산자단체",
+    "시·도, 시·군 (지방자치단체 또는 지방자치단체에 소속된 사업단)"
+  ],
+  "enrichedHash": "6b645edf700973d7",
+  "exclusions": [
+    "법인이 아닌 한우회, 낙우회 등은 제외",
+    "운영실적이 1년 미만의 법인이 지원을 받고자 할 경우에는 기존의 조사료 재배지 이외의 신규 재배지를 확보하지 않은 경우 제외"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "조사료용종자구입지원",
   "howToApply": [
-    "방문신청"
+    "사업대상자가 시·군(농업기술센터 포함), 지역조합 및 한국낙농육우협회에 종자 신청",
+    "국립종자원, 지역조합, 한국낙농육우협회 및 농업기술센터가 사업대상자에게 종자 공급",
+    "농가자담분 납부 및 시장·군수의 종자공급 완료 확인 후 보조금 지급"
   ],
   "id": "gov24-154300000382",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-30",
   "lifecycle": "active",
@@ -50,9 +59,9 @@
   "sourceId": "154300000382",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "농림축산식품부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 옥수수, 보리, 호밀(호맥), 귀리(연맥), 유채, 수단그라스, 이탈리안 라이그라스, 총체벼, 사료용 콩 등 사료작물 또는 목초 종자 등 사료작물 및 목초 재배에 필요한 종자 구입비",
-    "신청 기간: 상시신청"
+    "농림축산식품부에서 조사료용 종자 구입비를 지원합니다.",
+    "신청 기간은 상시신청입니다.",
+    "자세한 지원 조건과 내용은 공식 공고에서 최종 확인이 필요합니다."
   ],
   "title": "조사료용 종자 구입 지원",
   "verifiedAt": "2026-11-30"

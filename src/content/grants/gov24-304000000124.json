@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 광진구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,31 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "기초생활수급(생계, 의료) 가구"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "fb7785f5a3372066",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "개인 신청 절차 없이 대상자 선정 시 지급됩니다.",
+      "q": "개인적으로 따로 신청해야 하나요?"
+    },
+    {
+      "a": "설과 추석에 현금 2만 원을 지급합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득가구명절위문비지급",
   "howToApply": [
-    "신청불필요"
+    "별도 신청 절차 없이 대상자 선정 시 지급"
   ],
   "id": "gov24-304000000124",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-30",
   "lifecycle": "active",
@@ -51,9 +62,9 @@
   "sourceId": "304000000124",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 광진구에서 안내하는 지원사업입니다.",
-    "지원 내용: 생계,의료수급 가구에 현금2만원 지급(설,추석)",
-    "신청 기간: 별도신청없이 대상자 선정시 지급"
+    "서울특별시 광진구에서 저소득가구 명절위문비를 지급합니다.",
+    "기초생활수급 중 생계 및 의료수급 가구를 대상으로 합니다.",
+    "설과 추석에 가구당 현금 2만 원을 지급합니다."
   ],
   "title": "저소득가구 명절위문비 지급",
   "verifiedAt": "2026-11-30"

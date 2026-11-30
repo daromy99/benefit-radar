@@ -1,10 +1,10 @@
 {
   "agency": "국가보훈부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "국가보훈부에서 정한 생활수준 기준에 해당되고 장기요양등급(1~5급, 인지지원등급) 판정을 받아 민간시설에서 장기요양급여를 받는 고령의 국가보훈대상자"
+  "documents": [
+    "국민건강보험공단 발행 장기요양인정서 및 개인별장기요양이용계획서 사본 각 1부",
+    "주민등록등본 1부(입소자와 보호자 각 1부)",
+    "전염병 질환 여부를 알 수 있는 건강진단서 1부(보건소, 보건의료원, 병원 등 발행)",
+    "국민기초생활수급자증명서 및 의료급여증 사본(해당자에 한함)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "국가보훈부에서 정한 생활수준 기준에 해당되는 분",
+    "장기요양등급(1~5급, 인지지원등급) 판정을 받은 분",
+    "민간시설에서 장기요양급여를 받는 고령의 국가보훈대상자"
+  ],
+  "enrichedHash": "a2b5328f28f7a6bc",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국가보훈대상자장기요양급여이용지원",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 보훈지(방) 청 방문신청"
   ],
   "id": "gov24-183000000023",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-30",
   "lifecycle": "active",
@@ -52,9 +59,9 @@
   "sourceId": "183000000023",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "국가보훈부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 장기요양급여 이용에 따라 발생한 본인부담금의 일부 지원",
-    "신청 기간: 상시신청"
+    "국가보훈부에서 장기요양급여 이용에 따른 본인부담금의 일부를 지원합니다.",
+    "상시신청이 가능하며 주소지 관할 보훈지(방) 청에 방문하여 신청할 수 있습니다.",
+    "정확한 지원 기준과 내용은 공식 공고를 통해 최종 확인하시기 바랍니다."
   ],
   "title": "국가보훈대상자 장기요양급여 이용지원",
   "verifiedAt": "2026-11-30"

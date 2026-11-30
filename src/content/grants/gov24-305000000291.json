@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 동대문구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,32 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "만15세 이상 전 구민"
+  "documents": [
+    "신분증",
+    "관련서류"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "만 15세 이상 전 구민"
+  ],
+  "enrichedHash": "306fe4f504b73fd7",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "만 65세 이상 서울시민 및 의료급여수급권자, 장애인 1~3급, 국가유공자 본인 등은 무료진료이며, 65세 미만 주민은 1,100원부터 시작하여 약 처방 일수에 따라 추가됩니다.",
+      "q": "진료 비용은 어떻게 되나요?"
+    },
+    {
+      "a": "매주 월요일부터 금요일까지 오전 9시부터 오후 6시까지입니다.",
+      "q": "진료 시간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "보건소한방진료지원",
   "howToApply": [
-    "방문신청"
+    "방문 및 전화로 사전예약"
   ],
   "id": "gov24-305000000291",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-30",
   "lifecycle": "active",
@@ -50,9 +62,9 @@
   "sourceId": "305000000291",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 동대문구에서 안내하는 지원사업입니다.",
-    "지원 내용: ㅇ진료내용 : 한방건강상담 및 한방보험약제 처방 침, 부항 등 한방요법 진료",
-    "신청 기간: 상시신청"
+    "동대문구 주민을 위한 보건소 한방진료 지원 사업입니다.",
+    "만 15세 이상 전 구민을 대상으로 한방 건강상담 및 침, 부항 등의 한방요법을 지원합니다.",
+    "방문 및 전화로 사전 예약하여 신청할 수 있습니다."
   ],
   "title": "보건소 한방진료 지원",
   "verifiedAt": "2026-11-30"

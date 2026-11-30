@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 동대문구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,32 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "관련 기관(학교, 주민센터) 추천자 중 적격자 선정"
+  "documents": [
+    "추천서 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "관내에 주소를 두고 추천일 현재 1년 이상 거주한 자",
+    "일반장학생: 중위소득 이하의 가구로 학비 지원이 필요한 자녀",
+    "성적우수장학생: 관내 중학교 졸업 성적 상위 3% 이내인 관내 고교 입학자",
+    "지역사회봉사장학생: 지역사회 봉사와 발전에 공이 있는 사람"
+  ],
+  "enrichedHash": "1af55ab21712cd8d",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "개인 신청 절차는 없으며, 구 공문 시달 후 학교장 및 동장 추천에 의해 선정됩니다.",
+      "q": "개인이 직접 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장학금지원",
   "howToApply": [
-    "신청불필요"
+    "구 공문 시달",
+    "학교장 및 동장 추천",
+    "구 장학기금 심의위원회에서 선정"
   ],
   "id": "gov24-305000000107",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-30",
   "lifecycle": "active",
@@ -50,9 +62,9 @@
   "sourceId": "305000000107",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 동대문구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 성적이 우수한 학생 및 경제적 이유로 교육받기 곤란한 청소년들에게 장학금 지원",
-    "신청 기간: 상시신청"
+    "동대문구에서 성적이 우수하거나 경제적 이유로 교육이 곤란한 청소년에게 장학금을 지원합니다.",
+    "관내에 주소를 두고 추천일 현재 1년 이상 거주한 자 중 관련 기관 추천을 받은 적격자를 대상으로 합니다.",
+    "개인 신청 절차는 없으며 학교장 및 동장 추천에 의해 구 장학기금 심의위원회에서 선정합니다."
   ],
   "title": "동대문구 장학금 지원",
   "verifiedAt": "2026-11-30"

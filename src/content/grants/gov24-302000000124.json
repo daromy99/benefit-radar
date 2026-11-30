@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 용산구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "보훈예우수당",
-    "지급조건 : 용산구에 거주하는 국가보훈대상자 (제대군인은 미해당)",
-    "지급금액 : 월 10만원"
+  "documents": [
+    "국가보훈등록증 또는 국가유공자 확인서",
+    "통장사본"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "eligibility": [
+    "용산구에 거주하는 국가보훈대상자"
+  ],
+  "enrichedHash": "f3ab3c063516aea9",
+  "exclusions": [
+    "제대군인은 미해당"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "보훈예우수당신청",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "동주민센터 방문 신청",
+    "온라인 신청"
   ],
   "id": "gov24-302000000124",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-30",
   "lifecycle": "active",
@@ -52,9 +56,9 @@
   "sourceId": "302000000124",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 용산구에서 안내하는 지원사업입니다.",
-    "지원 내용: 국가보훈대상자에게 예우수당 지원(월10만원)",
-    "신청 기간: 상시신청"
+    "서울특별시 용산구에서 국가보훈대상자를 대상으로 보훈예우수당을 지원합니다.",
+    "지원 금액은 월 10만원입니다.",
+    "상시 신청이 가능하며 동주민센터 방문 또는 온라인으로 신청할 수 있습니다."
   ],
   "title": "보훈예우수당 신청",
   "verifiedAt": "2026-11-30"

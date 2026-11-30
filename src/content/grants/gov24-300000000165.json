@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 종로구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,26 +18,24 @@
     "loan",
     "housing"
   ],
-  "documents": [],
-  "eligibility": [
-    "1. 지원대상",
-    "재난 및 안전관리 기본법 제40조부터 제42조까지의 규정에 따른 대피명령 또는 퇴거명령을 이행하는 임대주택으로의 이주자",
-    "2. 지원기준(융자금)",
-    "이주비: 임대주택 이주에 소요된 실비",
-    "주택임차비: 임차비의 70%이하, 융자한도 3천만원 이하",
-    "이자율: 연 3%, 다만 거치 기간 중에는 무이자",
-    "상환기간: 2년 거치 3년 균등분할상환"
+  "documents": [
+    "재난관리기금 융자신청서",
+    "재난관리기금 사용계획서",
+    "기타 필요서류"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "재난 및 안전관리 기본법 제40조부터 제42조까지의 규정에 따른 대피명령 또는 퇴거명령을 이행하는 임대주택으로의 이주자"
+  ],
+  "enrichedHash": "b0b64cd81356a11d",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "재난관리기금의임대주택이주지원및임차비용융자",
   "howToApply": [
-    "방문신청"
+    "필요서류 지참 후 방문신청"
   ],
   "id": "gov24-300000000165",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-30",
   "lifecycle": "active",
@@ -58,9 +56,9 @@
   "sourceId": "300000000165",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 종로구에서 안내하는 지원사업입니다.",
-    "지원 내용: 1. 지원대상",
-    "신청 기간: 상시신청"
+    "재난 및 안전관리 기본법에 따른 대피명령 또는 퇴거명령을 이행하는 임대주택으로의 이주자를 지원합니다.",
+    "이주비 실비 및 주택임차비 70% 이하(3천만원 한도) 융자 등을 지원합니다.",
+    "상시 신청이 가능하며 필요서류를 지참하여 방문 신청할 수 있습니다."
   ],
   "title": "재난관리기금의 임대주택 이주 지원 및 임차비용 융자",
   "verifiedAt": "2026-11-30"

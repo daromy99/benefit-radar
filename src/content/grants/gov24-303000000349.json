@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 성동구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,30 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "신청일 현재 성동구에 주민등록을 두고 거주하는 사망 참전유공자의 배우자",
-    "※ 성동구 보훈예우수당 기지급자 제외(중복지급불가)",
-    "※ 재혼으로 가족관계등록부를 달리 하는 경우 제외",
-    "※ 기초생활수급자 소득 반영에 따라 미신청 또는 제외를 희망하는 경우 제외"
+  "documents": [
+    "배우자 복지수당 지급 신청서",
+    "사망 참전유공자 증명서 등 유공자 증명서류 (참전유공자증 또는 참전유공자 증명서)",
+    "가족관계증명서",
+    "주민등록(초본)",
+    "본인 통장사본"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "eligibility": [
+    "신청일 현재 성동구에 주민등록을 두고 거주하는 사망 참전유공자의 배우자"
+  ],
+  "enrichedHash": "1640426a2b0f7fcc",
+  "exclusions": [
+    "성동구 보훈예우수당 기지급자 (중복지급불가)",
+    "재혼으로 가족관계등록부를 달리 하는 경우",
+    "기초생활수급자 소득 반영에 따라 미신청 또는 제외를 희망하는 경우"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "참전유공자배우자복지수당지급",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "관할 동주민센터 방문 신청"
   ],
   "id": "gov24-303000000349",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-30",
   "lifecycle": "active",
@@ -53,9 +60,9 @@
   "sourceId": "303000000349",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 성동구에서 안내하는 지원사업입니다.",
-    "지원 내용: 성동구에 주민등록을 두고 거주하고 있는 사망한 참전유공자의 배우자에게 복지수당(월 5만원) 지급",
-    "신청 기간: 상시신청"
+    "서울특별시 성동구에서 사망한 참전유공자의 배우자에게 복지수당을 상시로 지급합니다.",
+    "지원 금액은 월 5만원이며, 신청일 현재 성동구에 주민등록을 두고 거주해야 합니다.",
+    "관할 동주민센터를 방문하여 신청할 수 있습니다."
   ],
   "title": "참전유공자 배우자 복지수당 지급",
   "verifiedAt": "2026-11-30"

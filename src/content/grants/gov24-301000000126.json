@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 중구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,18 +20,28 @@
   ],
   "documents": [],
   "eligibility": [
-    "신생아 출생일 현재, 중구에서 1년 이상 거주한 신생아 부모"
+    "신생아 출생일 현재, 중구에서 1년 이상 거주한 신생아 부모",
+    "12개월 이상 중구에 주민등록 되어있는 출생아의 부모 (2023.1.1. 이후 출생아부터 확대지원 적용)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b1d2f177a823f141",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "첫째아 100만원, 둘째아 200만원, 셋째아 300만원, 넷째아 500만원, 다섯째아 이상 1,000만원입니다.",
+      "q": "지원 금액은 어떻게 되나요?"
+    },
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출산양육지원금지급",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "거주지 관할 동주민센터 방문 (오프라인 신청)"
   ],
   "id": "gov24-301000000126",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-30",
   "lifecycle": "active",
@@ -52,9 +62,9 @@
   "sourceId": "301000000126",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 중구에서 안내하는 지원사업입니다.",
-    "지원 내용: 중구형 출산양육지원금 확대 안내",
-    "신청 기간: 상시신청"
+    "서울특별시 중구에서 출산양육지원금을 확대하여 지원합니다.",
+    "신생아 출생일 현재 중구에서 1년 이상 거주한 신생아 부모 또는 12개월 이상 중구에 주민등록 되어있는 출생아의 부모가 신청할 수 있습니다.",
+    "신청은 거주지 관할 동주민센터에서 상시 가능합니다."
   ],
   "title": "출산양육지원금 지급",
   "verifiedAt": "2026-11-30"

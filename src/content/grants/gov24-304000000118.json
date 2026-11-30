@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 광진구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,25 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "국민건강보험료 및 장기요양보험료 지원 신청서"
+  ],
   "eligibility": [
-    "광진구에 거주하는 저소득주민 중 보험료 부과금액이 월 최저보험료 이하인 국민건강보험공단 광진지사의 지역 가입자로 아래의 대상자로 구성된 세대",
+    "광진구에 거주하는 저소득주민 중 보험료 부과금액이 월 최저보험료 이하인 국민건강보험공단 광진지사의 지역 가입자",
     "주민등록상 만 65세 이상 노인 세대",
     "장애인복지법에 따른 등록장애인 세대",
     "한부모가족지원법에 따른 한부모가족 세대"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b71f1db355c44544",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득국민건강보험료및장기요양보험료지원",
   "howToApply": [
-    "방문신청"
+    "거주지 동주민센터 방문 신청"
   ],
   "id": "gov24-304000000118",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-30",
   "lifecycle": "active",
@@ -55,9 +57,9 @@
   "sourceId": "304000000118",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 광진구에서 안내하는 지원사업입니다.",
-    "지원 내용: 건강보험료 및 장기요양보험료 월 최저보험료 이하 전액 지원",
-    "신청 기간: 상시신청"
+    "서울특별시 광진구에서 저소득 주민을 대상으로 건강보험료 및 장기요양보험료를 지원합니다.",
+    "광진구에 거주하며 보험료 부과금액이 월 최저보험료 이하인 국민건강보험공단 광진지사 지역 가입자가 대상입니다.",
+    "상시신청이 가능하며 거주지 동주민센터에서 신청할 수 있습니다."
   ],
   "title": "저소득 국민건강보험료 및 장기요양보험료 지원",
   "verifiedAt": "2026-11-30"

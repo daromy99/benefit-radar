@@ -1,10 +1,10 @@
 {
   "agency": "국가보훈부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,25 +18,22 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "보상금은 [1. 본인 2. 배우자 3. 자녀 4. 손자녀(1945.8.14 이전에 사망한 독립유공자의 손자녀 1명/1945.8.15 이후에 사망한 독립 유공자의 유족으로 최초 등록 당시 자녀까지 모두 사망한 경우 및 생존 자녀가 있었으나 보상금을 지급 받지 못하고 사망한 경우 손자녀 1명) 5. 며느리(1945.8.14 이전에 구호적에 기재된 분)] 까지만 승계 지급",
-    "※ 그 외 유가족은 보상금 비대상임 단, 최초 등록 당시 자녀,손자녀까지 사망한 경우 가장 가까운 직계비속 중 1명을 손자녀로 인정('12.7.1. 자 시행)",
-    "※ 동 순위가 2인 이상인 경우 순위",
-    "1. 동순위 유족간의 협의에 의하여 보상금을 받는 자로 지정된 유족",
-    "2. 독립유공자를 주로 부양한 분(다툼이 있는 경우 보훈심사위원회 심의 후 결정)",
-    "3. 연장자 우선(단, 손자녀의 경우에는 생활수준을 고려하여 지급)"
+  "documents": [
+    "신청서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "본인, 배우자, 자녀, 손자녀, 며느리까지만 승계 지급됩니다."
+  ],
+  "enrichedHash": "d3edab83b72eb4fa",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국가유공자등보상금",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 보훈지(방) 청에 방문하여 신청합니다."
   ],
   "id": "gov24-183000000015",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-30",
   "lifecycle": "active",
@@ -57,9 +54,9 @@
   "sourceId": "183000000015",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "국가보훈부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 보상금 원 지급액 (2026년도) (단위 : 원)",
-    "신청 기간: 상시신청"
+    "국가유공자 등을 위한 보상금 지원 사업입니다.",
+    "신청 기간은 상시신청입니다.",
+    "방문신청을 통해 주소지 관할 보훈지(방) 청에서 신청할 수 있습니다."
   ],
   "title": "국가유공자 등 보상금",
   "verifiedAt": "2026-11-30"

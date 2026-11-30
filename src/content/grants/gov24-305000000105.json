@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 동대문구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "출생신고서(주민등록등본)",
+    "통장사본",
+    "출산서비스통합처리신청서(방문 신청 시 작성, 장애인정보란 기재)"
+  ],
   "eligibility": [
     "본인 또는 배우자가 출산한 장애인 가정"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "cd514e7fbd057994",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "중증 여성장애인 250만원, 중증 남성장애인 250만원, 경증 여성장애인 200만원, 경증 남성장애인 200만원으로 구분되어 지원됩니다.",
+      "q": "지원 금액은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인가정출산지원금지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인 신청: 복지로(http://www.bokjiro.go.kr) 사이트에서 장애인가정출산지원금 신청",
+    "방문 신청: 자녀 출생신고시 '출산서비스통합처리신청서' 작성 및 장애인정보란 기재"
   ],
   "id": "gov24-305000000105",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-30",
   "lifecycle": "active",
@@ -52,9 +67,9 @@
   "sourceId": "305000000105",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 동대문구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 자녀를 출산한 장애인 가정에 출산지원금 지원",
-    "신청 기간: 상시신청"
+    "서울특별시 동대문구에서 자녀를 출산한 장애인 가정을 대상으로 출산지원금을 지원합니다.",
+    "장애 정도와 성별에 따라 200만원에서 250만원의 지원금이 지급됩니다.",
+    "상시 신청이 가능하며 복지로 온라인 신청 또는 방문 신청으로 접수할 수 있습니다."
   ],
   "title": "장애인가정 출산지원금 지원",
   "verifiedAt": "2026-11-30"

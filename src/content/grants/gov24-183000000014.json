@@ -1,10 +1,10 @@
 {
   "agency": "국가보훈부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,22 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신청서"
+  ],
   "eligibility": [
     "1~2급 중상이자 중 다친 정도가 심해 다른 사람의 보조 없이는 활동이 어려운 사람"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e7ab62a0b3f73ff7",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국가유공자등간호수당",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 보훈지(방)청 방문신청"
   ],
   "id": "gov24-183000000014",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-30",
   "lifecycle": "active",
@@ -50,9 +52,9 @@
   "sourceId": "183000000014",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "국가보훈부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 간병 필요성에 따라 매월 간호수당 지급",
-    "신청 기간: 상시신청"
+    "국가유공자 등 중상이자 중 간병이 필요한 분들에게 매월 간호수당을 지급합니다.",
+    "상시 신청이 가능하며 주소지 관할 보훈지(방)청에 방문하여 신청할 수 있습니다.",
+    "등록 시기와 부상 정도에 따라 지급액이 다르게 적용됩니다."
   ],
   "title": "국가유공자 등 간호수당",
   "verifiedAt": "2026-11-30"

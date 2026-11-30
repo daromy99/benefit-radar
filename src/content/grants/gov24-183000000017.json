@@ -1,10 +1,10 @@
 {
   "agency": "국가보훈부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,31 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신청서"
+  ],
   "eligibility": [
     "만 60세 이상의 무공훈장(태극, 을지, 충무, 화랑, 인헌) 수여자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "ded5b88f353c1175",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "주소지 관할 보훈지(방) 청에 방문하여 신청할 수 있습니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "무공영예수당",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 보훈지(방) 청에 방문하여 신청"
   ],
   "id": "gov24-183000000017",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-30",
   "lifecycle": "active",
@@ -50,9 +61,9 @@
   "sourceId": "183000000017",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "국가보훈부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 훈격에 따라 매월 수당 지급",
-    "신청 기간: 상시신청"
+    "국가보훈부에서 무공훈장 수여자를 대상으로 무공영예수당을 지원합니다.",
+    "만 60세 이상의 무공훈장(태극, 을지, 충무, 화랑, 인헌) 수여자가 신청할 수 있습니다.",
+    "훈격에 따라 매월 수당이 지급되며 상시신청이 가능합니다."
   ],
   "title": "무공영예수당",
   "verifiedAt": "2026-11-30"

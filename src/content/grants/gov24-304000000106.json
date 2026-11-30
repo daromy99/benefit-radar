@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 광진구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-11-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,16 +20,26 @@
   "eligibility": [
     "법정한부모가족(소득인정액 기준중위소득 63% 이하)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "ad3952f9bcf68925",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "개인 신청절차 없이 법정 한부모가족 대상으로 자동지급됩니다.",
+      "q": "명절격려금을 받기 위해 따로 신청해야 하나요?"
+    },
+    {
+      "a": "1가구당 5만원씩 연 2회 (설, 추석) 명절대비 격려금이 지급됩니다.",
+      "q": "얼마가 지원되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "법정한부모가족명절격려금지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음 (법정 한부모가족 대상으로 자동지급)",
+    "법정 한부모가족 신청은 관할 동 주민센터 혹은 \"복지로\"(http://www.bokjiro.go.kr) 온라인 신청"
   ],
   "id": "gov24-304000000106",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-11-30",
   "lifecycle": "active",
@@ -50,9 +60,9 @@
   "sourceId": "304000000106",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 광진구에서 안내하는 지원사업입니다.",
-    "지원 내용: 법정 한부모가족 대상으로 1가구당 5만원씩 명절대비 격려금 지급",
-    "신청 기간: 상시신청"
+    "법정 한부모가족을 대상으로 명절 대비 격려금을 지원합니다.",
+    "1가구당 5만원씩 연 2회 설과 추석에 지급합니다.",
+    "별도의 격려금 신청 절차 없이 자동 지급됩니다."
   ],
   "title": "법정 한부모가족 명절격려금 지원",
   "verifiedAt": "2026-11-30"
