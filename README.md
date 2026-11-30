@@ -72,6 +72,8 @@ npm run dev         # http://localhost:4321
 - [ ] 문의 이메일(`PUBLIC_CONTACT_EMAIL`), 방문 분석 도입 시 `/privacy` 갱신
 - [ ] 고품질 공고 30~50건 확인 후 Search Console 등록, 애드센스 신청
 - [ ] 카카오톡 공유 미리보기가 갱신되지 않으면 카카오 공유 디버거에서 캐시 초기화
+- [ ] **AI 크롤러 차단 해제 확인** (커스텀 도메인 연결 후, workers.dev 는 해당 없음): Cloudflare 대시보드 → 도메인 → Security(또는 AI Crawl Control)에서 "AI 봇/크롤러 차단"이 꺼져 있는지, "관리형 robots.txt"가 꺼져 있는지 확인. 켜져 있으면 `robots.txt` 의 허용 규칙과 무관하게 GPTBot·ClaudeBot 등이 403 으로 막힘
+- [ ] 네이버 서치어드바이저에 사이트 등록 + 사이트맵 제출 (네이버 AI 브리핑은 Yeti 크롤링 기반)
 
 ## 구조
 
