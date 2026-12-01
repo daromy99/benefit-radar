@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시 제물포구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,30 @@
   ],
   "documents": [],
   "eligibility": [
-    "자활근로 참가자 및 자활공동체"
+    "자활근로 참가자",
+    "자활공동체"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e20d9367024e3c0e",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "관할 구청에 방문하여 신청할 수 있습니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "자활지원",
   "howToApply": [
-    "방문신청"
+    "관할 구청 방문"
   ],
   "id": "gov24-350000000104",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +60,10 @@
   "sourceId": "350000000104",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시 제물포구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 자활근로 참가자 및 자활공동체 창업자금 대여, 자활지원계획의 집행을 위하여 필요한 비용 지원",
-    "신청 기간: 상시신청"
+    "인천광역시 제물포구에서 자활지원 사업을 안내하고 있습니다.",
+    "자활근로 참가자와 자활공동체를 대상으로 창업자금 대여 및 자활지원계획 집행 비용을 지원합니다.",
+    "상시신청으로 진행되며 관할 구청에 방문하여 신청할 수 있습니다."
   ],
   "title": "자활지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시 옹진군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,27 @@
   "eligibility": [
     "80세 이상의 직계존속과 직계비속을 포함한 3대가 지급 기준일 현재 3년 이상 계속 옹진군에 주민등록 되어 함께 실거주하는 세대"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4f225b1c61ce0a13",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "월 50,000원 효행수당을 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "효행수당",
   "howToApply": [
-    "방문신청"
+    "방문 신청 (주민센터: 면사무소 신청)"
   ],
   "id": "gov24-358000000105",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +59,10 @@
   "sourceId": "358000000105",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시 옹진군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 월 50,000원 효행수당 지원",
-    "신청 기간: 상시신청"
+    "인천광역시 옹진군에서 효행수당을 지원합니다.",
+    "월 50,000원의 효행수당을 지원합니다.",
+    "신청은 상시로 가능합니다."
   ],
   "title": "효행수당",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

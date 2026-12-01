@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시 영종구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,32 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "산모 신분증",
+    "본인부담금 납부 영수증(원본)",
+    "통장사본(산모 명의)"
+  ],
   "eligibility": [
-    "지원대상",
     "관내 산모·신생아 건강관리서비스 이용 완료자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "8223abbae74d4958",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "서비스 종료 후 60일 이내에 신청해야 합니다.",
+      "q": "신청은 언제까지 해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "산모신생아건강관리서비스본인부담금지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "보건소 직접 방문 접수 (방문 전 문의전화 032-760-6106 권장)",
+    "정부24(혜택알리미) 온라인 신청 (본인부담금 영수증, 산모 명의 통장사본 사진 필수 첨부)"
   ],
   "id": "gov24-349000000127",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +60,10 @@
   "sourceId": "349000000127",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시 영종구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 산모·신생아 건강관리서비스 본인부담금 지원",
-    "신청 기간: 상시신청"
+    "인천광역시 영종구에서 산모·신생아 건강관리서비스 본인부담금 지원 사업을 진행합니다.",
+    "관내 산모·신생아 건강관리서비스 이용 완료자를 대상으로 본인부담금 일부 또는 셋째아 이상 2주간 전액을 지원합니다.",
+    "서비스 종료 후 60일 이내에 보건소 방문 또는 정부24를 통해 신청할 수 있습니다."
   ],
   "title": "산모·신생아 건강관리서비스 본인부담금 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

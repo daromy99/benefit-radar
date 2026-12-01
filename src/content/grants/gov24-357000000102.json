@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시 강화군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -19,20 +19,30 @@
   "documents": [],
   "eligibility": [
     "강화군 도서 주민 정주생활지원금 지원 조례 제4조에 따른 강화군 도서지역 거주자",
-    "주민등록법에 따라 1년 이상 섬에 주소가 등록되어 있고 실 거주기간 1년 이상"
+    "주민등록법에 따라 1년 이상 섬에 주소가 등록되어 있고 실 거주기간 1년 이상인 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "3b27aeb51344ed00",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "주소지 관할 주민센터에 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "섬주민정주생활지원금지원",
   "howToApply": [
-    "방문신청"
+    "거주지 마을 이장의 확인을 받기",
+    "주소지 관할 주민센터에 방문하여 신청서 제출하기"
   ],
   "id": "gov24-357000000102",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +61,10 @@
   "sourceId": "357000000102",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시 강화군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 섬 지역의 지리적 특성을 고려하여 주민들에게 정주생활지원금을 지급하여 주민생활안정 및 복지증진에 기여",
-    "신청 기간: 상시신청"
+    "강화군 섬 주민들의 생활 안정과 복지 증진을 위해 정주생활지원금을 지원합니다.",
+    "주민등록법에 따라 1년 이상 섬에 주소가 등록되어 있고 실 거주기간이 1년 이상인 강화군 도서지역 거주자가 대상입니다.",
+    "거주지 마을 이장의 확인을 받아 주소지 관할 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "강화군 섬 주민 정주생활지원금 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

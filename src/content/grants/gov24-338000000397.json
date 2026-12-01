@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시 수영구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,32 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "13세 미만 수영구 어린이(등록외국인, 외국국적동포 포함)"
+  "documents": [
+    "보험금 청구서",
+    "사고경위서",
+    "개인정보처리동의서",
+    "주민등록등본(초본)",
+    "보호자(수취인)의 통장사본",
+    "자녀 기준 가족관계증명서(주민번호 표시)",
+    "진료비 영수증(급여/비급여를 확인할 수 있는 영수증 필수)",
+    "초진의무기록지 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "13세 미만 수영구 어린이 (등록외국인, 외국국적동포 포함)"
+  ],
+  "enrichedHash": "ccb1134ad63026f7",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "어린이안전보험",
   "howToApply": [
-    "신청불필요"
+    "수영구에 주민등록 시 자동 가입(전입 시 자동가입 및 전출 시 자동해지)",
+    "신청 없이 자격대상자에게 자동적으로 제공됨"
   ],
   "id": "gov24-338000000397",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +61,10 @@
   "sourceId": "338000000397",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시 수영구에서 안내하는 지원사업입니다.",
-    "지원 내용: *상해 의료비: 어린이가 국내에서 발생한 상해사고로 치료를 받은 경우 의료비의 본인부담금 보상(응급비용, 치료비, 수술비, 입원비 등) 200만원 한도",
-    "신청 기간: 수영구에 주민등록 시 자동 가입(전입 시 자동가입 및 전출 시 자동해지)"
+    "수영구에 주민등록이 된 13세 미만 어린이는 자동으로 안전보험에 가입됩니다.",
+    "상해 의료비, 보행 중 교통사고 부상치료비, 골절진단비 등을 보상합니다.",
+    "해당 서비스는 별도의 신청 없이 자격 대상자에게 자동으로 제공됩니다."
   ],
   "title": "수영구 어린이 안전보험",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "울산광역시 울주군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "농업인, 생산자단체, 작목반"
+  "documents": [
+    "친환경인증 농산물 장려금 지급대상자 선정 신청서",
+    "국립농산물품질관리원장 또는 민간인증기관의 장이 교부한 친환경농산물인증서 사본(지번별 조서 포함)",
+    "친환경인증비용 관련 전자세금계산서(친환경인증을 위한 검사를 했을 경우만 해당)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "농업인",
+    "생산자단체",
+    "작목반"
+  ],
+  "enrichedHash": "652459b9fc43b2bc",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "관할 행정복지센터에 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "친환경인증농산물장려금지원",
   "howToApply": [
-    "방문신청"
+    "관할 행정복지센터 방문"
   ],
   "id": "gov24-373000000103",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +65,10 @@
   "sourceId": "373000000103",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "울산광역시 울주군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 유기, 유기전환, 무농약 농산물 인증품을 생산하는 농업인, 생산자단체, 작목반을 대상으로 장려금 지급",
-    "신청 기간: 상시신청"
+    "유기, 유기전환, 무농약 농산물 인증품을 생산하는 농업인 등을 대상으로 장려금을 지급합니다.",
+    "울산광역시 울주군에서 상시신청으로 진행합니다.",
+    "관할 행정복지센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "친환경 인증 농산물 장려금 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

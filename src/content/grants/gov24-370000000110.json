@@ -1,10 +1,10 @@
 {
   "agency": "울산광역시 남구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,20 +20,23 @@
   ],
   "documents": [],
   "eligibility": [
-    "건강보험료 최저보험료 이하인 노인세대,장애인 포함 세대,한부모 세대"
+    "건강보험료 최저보험료 이하인 노인세대",
+    "건강보험료 최저보험료 이하인 장애인 포함 세대",
+    "건강보험료 최저보험료 이하인 한부모 세대"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4bb9d2f3a1bd6ee8",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득가구국민건강보험료지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "건강보험공단에서 대상자 추출 후 적합 여부 심사하여 지원"
   ],
   "id": "gov24-370000000110",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +55,10 @@
   "sourceId": "370000000110",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "울산광역시 남구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 건강보험료 최저보험료인 노인세대, 장애인 포함 세대, 한부모 세대에 건강보험료 지원",
-    "신청 기간: 상시신청"
+    "울산광역시 남구에서 저소득가구를 대상으로 국민건강보험료를 지원합니다.",
+    "건강보험료 최저보험료 이하인 노인세대, 장애인 포함 세대, 한부모 세대가 대상입니다.",
+    "상시 신청이 가능하며 개인 신청 절차는 없습니다."
   ],
   "title": "저소득가구 국민건강보험료 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

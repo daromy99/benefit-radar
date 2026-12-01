@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시 부평구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "저소득 어르신 틀니 본인부담금 신청서 1부.",
+    "진료비 영수증 1부.",
+    "통장 사본 1부."
+  ],
   "eligibility": [
     "65세 이상 의료급여 수급권자 중 틀니 시술을 완료한 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "9b9dc92ebbd45ab0",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "틀니 시술 완료 후 12개월 이내에 관할 주민센터 또는 부평구청 사회보장과에 방문하여 신청해야 합니다.",
+      "q": "언제까지 신청해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득어르신틀니본인부담금지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "틀니 시술 완료 후 12개월 이내 관할 주민센터 방문 신청",
+    "시군구(부평구청 사회보장과) 방문 신청"
   ],
   "id": "gov24-354000000107",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +66,10 @@
   "sourceId": "354000000107",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시 부평구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 65세 이상 의료급여 수급권자 중 틀니 시술한 어르신에게 틀니 시술 시 발생한 본인부담금 지원",
-    "신청 기간: 상시신청"
+    "인천광역시 부평구에서 65세 이상 의료급여 수급권자 중 틀니 시술을 완료한 어르신에게 본인부담금을 지원합니다.",
+    "신청 기간은 상시신청이며, 예산 소진 시 서비스가 종료됩니다.",
+    "주민센터 또는 부평구청 사회보장과에 방문하여 신청할 수 있습니다."
   ],
   "title": "저소득 어르신 틀니 본인부담금 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

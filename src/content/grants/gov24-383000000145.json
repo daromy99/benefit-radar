@@ -1,10 +1,10 @@
 {
   "agency": "경기도 안양시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,24 +18,34 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "대상자 : 60세 이상 노인 중「국민기초생활 보장법」에 따른 수급자 또는 차상위계층",
-    "차상위계층: 차상위장애인, 차상위본인부담 경감, 차상위자활, 차상위계층확인, 한부모가족",
-    "※ 행려환자, 타법적용자(국가유공자, 이재민 등) 의료급여 1종은 지원 불가"
+  "documents": [
+    "안질환 의료지원 신청서 1부",
+    "개인정보수집 및 이용제공동의서 각 1부",
+    "행정정보 공동이용 사전동의서 1부",
+    "수술할 병원의 안과 진단서 또는 진료소견서(어느쪽 눈, 수술명 기재) 1부",
+    "기초생활수급자·차상위계층·한부모가족증명서 1부"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "eligibility": [
+    "60세 이상 노인 중 국민기초생활 보장법에 따른 수급자 또는 차상위계층",
+    "차상위계층 세부 대상: 차상위장애인, 차상위본인부담 경감, 차상위자활, 차상위계층확인, 한부모가족"
+  ],
+  "enrichedHash": "99db1aed1bf8b9eb",
+  "exclusions": [
+    "행려환자, 타법적용자(국가유공자, 이재민 등) 의료급여 1종",
+    "지원 대상자로 선정되기 이전에 발생한 의료비",
+    "눈수술과 관련 없는 질환 치료비",
+    "간병비 및 상급병실료, 제증명료, 보호자 식대 등 비급여 항목"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "노인개안수술지원",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 보건소에 연중 수시 접수"
   ],
   "id": "gov24-383000000145",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +64,10 @@
   "sourceId": "383000000145",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 안양시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 수술 ",
-    "신청 기간: 상시신청"
+    "경기도 안양시는 60세 이상 저소득 노인을 대상으로 개안수술 및 안구내주입술 의료비를 지원합니다.",
+    "국민기초생활보장법에 따른 수급자 또는 차상위계층이 신청 대상입니다.",
+    "주소지 관할 보건소에 연중 상시 신청할 수 있습니다."
   ],
   "title": "노인 개안수술 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

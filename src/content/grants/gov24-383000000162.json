@@ -1,10 +1,10 @@
 {
   "agency": "경기도 안양시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,22 +17,33 @@
     "cash",
     "housing"
   ],
-  "documents": [],
+  "documents": [
+    "업체에 문의"
+  ],
   "eligibility": [
     "안양시 소재 주택 또는 신축주택 소유자 또는 소유예정자(단독주택)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "de267ef58bdc4844",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "지원범위는 3kW이며, 안양시 지원금 사업비는 15,800천원입니다.",
+      "q": "지원 범위와 사업비는 어떻게 되나요?"
+    },
+    {
+      "a": "상시신청이며, 사업기간은 2026. 4. ~ (사업비 소진 시까지)입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "주택태양광시설설치지원",
   "howToApply": [
-    "직접입력"
+    "한국에너지공단 주택지원사업 홈페이지, 경기도 주택태양광 지원시스템 홈페이지 - 참여시공업체에 접수"
   ],
   "id": "gov24-383000000162",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +62,10 @@
   "sourceId": "383000000162",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 안양시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 주택 태양광시설 설치지원(에너지공단 국비 지원, 경기도 도비 지원 - 2가지)",
-    "신청 기간: 상시신청"
+    "경기도 안양시 소재 주택 또는 신축주택 소유자나 소유예정자를 대상으로 주택 태양광시설 설치를 지원합니다.",
+    "사업기간은 2026년 4월부터 사업비 소진 시까지 진행됩니다.",
+    "한국에너지공단 주택지원사업 홈페이지 및 경기도 주택태양광 지원시스템 홈페이지를 통해 신청할 수 있습니다."
   ],
   "title": "주택 태양광시설 설치지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

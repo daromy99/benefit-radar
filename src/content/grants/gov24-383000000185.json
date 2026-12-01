@@ -1,10 +1,10 @@
 {
   "agency": "경기도 안양시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "사망일 기준, 안양시에 3개월 이전부터 주민등록이 되어있는 자로, 사망인의 연고자가 사망당시 안양시에 주소를 둔 경우",
-    "※차상위자활 / 차상위 장애 / 차상위 계층만 해당됨"
+  "documents": [
+    "사망진단서 또는 사망자임을 확인할 수 있는 서류",
+    "신청인 주민등록등본 또는 제적등본",
+    "신청인 신분증 사본",
+    "입금통장 사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "사망일 기준, 안양시에 3개월 이전부터 주민등록이 되어있는 자",
+    "사망인의 연고자가 사망당시 안양시에 주소를 둔 경우",
+    "차상위자활, 차상위 장애, 차상위 계층만 해당됨"
+  ],
+  "enrichedHash": "cae69a0e5298be71",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "사망자 기준 해당 행정복지센터에서 신청하실 수 있습니다.",
+      "q": "어디서 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "차상위계층장제비지원",
   "howToApply": [
-    "방문신청"
+    "사망자 기준 해당 행정복지센터 방문 신청"
   ],
   "id": "gov24-383000000185",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +66,10 @@
   "sourceId": "383000000185",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 안양시에서 안내하는 지원사업입니다.",
-    "지원 내용: 안양시에는 취약계층인 차상위 대상자의 재정적인 어려움과 가족관계 해체 등으로 장례를 치를 수 없는 저소득 주민의 실질적인 복지향상을 도모하기 위하여 차상위계층 장제비를 지원합니다.",
-    "신청 기간: 상시신청"
+    "경기도 안양시는 차상위계층 대상자의 실질적인 복지 향상을 위해 장제비를 지원합니다.",
+    "사망일 기준 안양시에 3개월 이전부터 주민등록이 되어 있고 사망인의 연고자가 안양시에 주소를 둔 경우 신청할 수 있습니다.",
+    "상시로 사망자 기준 해당 행정복지센터에서 신청 가능합니다."
   ],
   "title": "차상위계층 장제비 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

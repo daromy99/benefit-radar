@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시 수영구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -22,18 +22,28 @@
   "eligibility": [
     "국민건강보험료 부과금액이 보건복지부장관이 정하여 고시하는 최저보험료 이하인 저소득 노인, 장애인, 한부모 세대"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a20e7fa10b446569",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "개인 신청절차가 없으며, 건강보험공단에서 대상자를 선정 및 통보합니다.",
+      "q": "어떻게 신청하나요?"
+    },
+    {
+      "a": "국민건강보험료 부과금액이 보건복지부장관이 정하여 고시하는 최저보험료 이하인 저소득 노인, 장애인, 한부모 세대입니다.",
+      "q": "지원 대상은 누구인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득세대국민건강보험료지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "건강보험공단에서 대상자 선정 및 통보"
   ],
   "id": "gov24-338000000121",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +62,10 @@
   "sourceId": "338000000121",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시 수영구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 국민건강보험료 지원",
-    "신청 기간: 상시신청"
+    "부산광역시 수영구에서 저소득세대를 대상으로 국민건강보험료를 지원합니다.",
+    "지원대상은 국민건강보험료 부과금액이 최저보험료 이하인 저소득 노인, 장애인, 한부모 세대입니다.",
+    "개인 신청 절차는 없으며, 건강보험공단에서 대상자 선정 및 통보를 진행합니다."
   ],
   "title": "저소득세대 국민건강보험료 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

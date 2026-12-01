@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시 계양구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "노란우산 고객센터 (1666-9988) 문의"
+  ],
   "eligibility": [
     "관내 소상공인 중 노란우산 공제부금 신규가입자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "89299d06578070cd",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "월 3만원 가입장려금 지원으로 1년간 최대 36만원(인천시 2만원, 계양구 1만원)을 지원합니다.",
+      "q": "얼마를 지원받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "노란우산공제부금가입장려금지급",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "금융기관 가입창구",
+    "노란우산 고객센터(1666-9988)",
+    "중소기업중앙회",
+    "노란우산홈페이지",
+    "스마트폰 앱"
   ],
   "id": "gov24-355000000111",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +67,10 @@
   "sourceId": "355000000111",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시 계양구에서 안내하는 지원사업입니다.",
-    "지원 내용: 월 3만원 가입장려금 지원 (1년간 최대 36만원 지원, 인천시 2만원, 계양구 1만원)",
-    "신청 기간: 상시신청"
+    "인천광역시 계양구에서 노란우산공제부금 가입장려금을 지원합니다.",
+    "관내 소상공인 중 노란우산 공제부금 신규가입자를 대상으로 합니다.",
+    "월 3만원씩 1년간 최대 36만원의 가입장려금을 지원합니다."
   ],
   "title": "노란우산공제부금 가입장려금 지급",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

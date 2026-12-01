@@ -1,10 +1,10 @@
 {
   "agency": "경기도 성남시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,20 +20,22 @@
   ],
   "documents": [],
   "eligibility": [
-    "지원대상 : 『입양특례법』상 허가를 받은 입양기관에서 입양한 가정 중 성남시 1년 이상 거주 가정, 신청일부터 입양아동이 만18세가 될 때까지 지원"
+    "입양특례법상 허가를 받은 입양기관에서 입양한 가정",
+    "성남시 1년 이상 거주 가정",
+    "신청일부터 입양아동이 만 18세가 될 때까지 지원"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "55c5e29080f9c029",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "입양아동양육수당추가",
   "howToApply": [
-    "방문신청"
+    "시청 아동보육과 방문 신청"
   ],
   "id": "gov24-378000000159",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +54,10 @@
   "sourceId": "378000000159",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 성남시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 성남시 1년 이상 거주 가정의 입양 아동에게 양육수당 5만원/월 지원",
-    "신청 기간: 상시신청"
+    "경기도 성남시에서 입양아동을 위한 양육수당(추가)을 지원합니다.",
+    "성남시에 1년 이상 거주한 입양 가정의 아동에게 월 5만 원의 양육수당을 지급합니다.",
+    "신청일부터 입양아동이 만 18세가 될 때까지 상시 신청이 가능합니다."
   ],
   "title": "입양아동 양육수당(추가)",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

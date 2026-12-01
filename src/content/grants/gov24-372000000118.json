@@ -1,10 +1,10 @@
 {
   "agency": "울산광역시 북구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "출생아의 부 또는 모가 출생신고일 전후 1개월 이상 울산 북구에 주민등록을 두고 거주한 자로 출생아의 출생일로부터 6개월 이내 신청"
+  "documents": [
+    "신청서",
+    "출생증명서",
+    "통장사본 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "출생아의 부 또는 모가 출생신고일 전후 1개월 이상 울산 북구에 주민등록을 두고 거주한 자",
+    "출생아의 출생일로부터 6개월 이내 신청하는 자"
+  ],
+  "enrichedHash": "9f1ee869a207da96",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "첫째아 60만 원, 둘째아 이상 100만 원입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "출생일로부터 6개월 이내에 신청해야 합니다.",
+      "q": "언제까지 신청해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출산지원금지원",
   "howToApply": [
-    "방문신청"
+    "정부24(http://www.gov.kr)를 통한 온라인 신청",
+    "주소지 관할 읍면동 주민센터 방문 신청"
   ],
   "id": "gov24-372000000118",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +67,10 @@
   "sourceId": "372000000118",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "울산광역시 북구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 첫째아 60만원, 둘째아 이상 100만원",
-    "신청 기간: 상시신청"
+    "울산광역시 북구에서 출산지원금을 지원합니다.",
+    "첫째아는 60만 원, 둘째아 이상은 100만 원을 지원합니다.",
+    "상시 신청이 가능하며 출생일로부터 6개월 이내에 신청해야 합니다."
   ],
   "title": "출산지원금 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

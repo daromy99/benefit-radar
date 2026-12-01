@@ -1,10 +1,10 @@
 {
   "agency": "울산광역시 남구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "소득인정액이 기준 중위소득 65%이하 저소득 미혼 한부모가족의 5세 이하 아동"
+  "documents": [
+    "가족관계 증명서",
+    "혼인관계 증명서",
+    "한부모가족 증명서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "소득인정액이 기준 중위소득 65% 이하인 저소득 미혼 한부모가족의 5세 이하 아동"
+  ],
+  "enrichedHash": "4fc927387322e3a8",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득미혼한부모가족추가아동양육비지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "거주지 관할 동 행정복지센터에 방문하여 신청",
+    "정부24를 통한 온라인 신청"
   ],
   "id": "gov24-370000000101",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +57,10 @@
   "sourceId": "370000000101",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "울산광역시 남구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 소득인정액이 기준 중위소득 65%이하인 저소득 미혼 한부모가족의 5세 이하 아동에 추가 아동양육비 월/5만원 지급",
-    "신청 기간: 상시신청"
+    "소득인정액이 기준 중위소득 65% 이하인 저소득 미혼한부모가족의 5세 이하 아동을 지원합니다.",
+    "추가 아동양육비로 월 5만 원이 지급됩니다.",
+    "상시 신청이 가능하며 거주지 관할 동 행정복지센터 방문 또는 정부24를 통해 온라인으로 신청할 수 있습니다."
   ],
   "title": "저소득 미혼한부모가족 추가아동양육비 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

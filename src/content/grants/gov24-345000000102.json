@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시 북구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "참전유공자 사망 시 유족 중 선순위자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "38ed7ee570432412",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "참전유공자사망위로금지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 행정복지센터에 방문 신청",
+    "관할 구청 방문",
+    "유족 본인 또는 대리인 방문 신청"
   ],
   "id": "gov24-345000000102",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +54,10 @@
   "sourceId": "345000000102",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시 북구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원근거 : 대구광역시 북구 국가보훈대상자 예우 및 지원에 관한 조례 제7조",
-    "신청 기간: 상시신청"
+    "대구광역시 북구에서 참전유공자 사망 시 유족 중 선순위자에게 사망위로금을 지원합니다.",
+    "지원금액은 1인 100,000원이며 상시로 신청할 수 있습니다.",
+    "거주지 관할 읍면동 행정복지센터 또는 관할 구청에 방문하여 신청할 수 있습니다."
   ],
   "title": "참전유공자 사망위로금 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

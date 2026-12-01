@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시 서구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,20 @@
   "eligibility": [
     "관내 어린이집 재원아동"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7245c32e1eec4e5d",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "어린이집간식비지원",
   "howToApply": [
-    "방문신청"
+    "개인 신청절차 없음",
+    "해당 어린이집 직접신청",
+    "어린이집에서 보육통합정보시스템을 이용하여 신청"
   ],
   "id": "gov24-343000000126",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +52,10 @@
   "sourceId": "343000000126",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시 서구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 매월 급간식비 지원 ",
-    "신청 기간: 상시신청"
+    "대구광역시 서구에서 관내 어린이집 재원아동을 대상으로 매월 급간식비를 지원합니다.",
+    "지원 금액은 0~5세 기준 3,700원/월입니다.",
+    "개인 신청 절차는 없으며, 해당 어린이집에서 직접 보육통합정보시스템을 이용하여 신청합니다."
   ],
   "title": "어린이집 간식비 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

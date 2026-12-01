@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시 달성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "힘겨루기 소 사육농가"
+  "documents": [
+    "지급신청서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "힘겨루기 소 사육농가",
+    "소힘겨루기 대회 출전 축산농가"
+  ],
+  "enrichedHash": "87a06dd392d885f6",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "관할 군청을 방문하여 지급신청서를 작성하여 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "힘겨루기소육성지원",
   "howToApply": [
-    "방문신청"
+    "관할 군청 방문",
+    "지급신청서 작성 및 제출"
   ],
   "id": "gov24-348000000338",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "348000000338",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시 달성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 소힘겨루기 대회 출전 축산농가에 사료비, 입상장려금, 출전경비 지원",
-    "신청 기간: 상시신청"
+    "대구광역시 달성군에서 힘겨루기 소 육성 지원사업을 안내합니다.",
+    "소힘겨루기 대회 출전 축산농가에 사료비, 입상장려금, 출전경비를 지원합니다.",
+    "신청은 상시 가능하며 관할 군청에 방문하여 신청할 수 있습니다."
   ],
   "title": "힘겨루기 소 육성 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

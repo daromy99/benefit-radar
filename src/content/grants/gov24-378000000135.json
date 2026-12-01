@@ -1,10 +1,10 @@
 {
   "agency": "경기도 성남시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -22,20 +22,23 @@
   ],
   "documents": [],
   "eligibility": [
-    "성남시에 거주하는 무주택 다자녀가구(기준 중위소득 180%이하, 18세 이하 자녀가 3명 이상인 가구)"
+    "성남시에 거주하는 무주택 다자녀가구",
+    "기준 중위소득 180% 이하인 가구",
+    "18세 이하 자녀가 3명 이상인 가구"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7a8f4fc32c0682f6",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "다자녀가구전세자금대출이자지원",
   "howToApply": [
-    "기타 온라인신청"
+    "성남시 홈페이지(https://www.seongnam.go.kr) 접속",
+    "온라인 신청 (매년 신규 신청)"
   ],
   "id": "gov24-378000000135",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +57,10 @@
   "sourceId": "378000000135",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 성남시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 주택전세자금 대출잔액의 1.5%, 연간 최대 100만원, 최대 5년간 (매년 신규 신청)",
-    "신청 기간: 상시신청"
+    "성남시 거주 무주택 다자녀가구를 대상으로 전세자금 대출이자를 지원합니다.",
+    "주택전세자금 대출잔액의 1.5%를 연간 최대 100만원까지 최대 5년간 지원합니다.",
+    "성남시 홈페이지를 통해 상시로 온라인 신청할 수 있습니다."
   ],
   "title": "성남시 다자녀가구 전세자금 대출이자 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

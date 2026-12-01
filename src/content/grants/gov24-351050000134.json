@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시 미추홀구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,25 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "유공자증 1부",
+    "통장 사본 1부"
+  ],
   "eligibility": [
     "미추홀구에 주민등록을 두고 거주하는 독립유공자 및 유가족"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "95f357ef4471b571",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "독립유공자보훈명예수당지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 동 행정복지센터 방문"
   ],
   "id": "gov24-351050000134",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "351050000134",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시 미추홀구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 독립유공자 및 유가족에게 연령에 따라 매월 보훈명예수당 지급(65세 미만 7만원, 65세 이상 12만원)",
-    "신청 기간: 상시신청"
+    "인천광역시 미추홀구에서 독립유공자 및 유가족을 대상으로 보훈명예수당을 지원합니다.",
+    "연령에 따라 65세 미만은 매월 7만 원, 65세 이상은 매월 12만 원을 지급합니다.",
+    "상시로 거주지 관할 동 행정복지센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "독립유공자 보훈명예수당 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

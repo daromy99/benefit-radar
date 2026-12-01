@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시 강화군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,20 +20,31 @@
   ],
   "documents": [],
   "eligibility": [
-    "출산일 전에 군에 주민등록 두고 같은 세대에 출생신고한 대상아의 부 또는 모, 관내 2년 이상 거주"
+    "출산일 전에 군에 주민등록 두고 같은 세대에 출생신고한 대상아의 부 또는 모",
+    "관내 2년 이상 거주"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "dc5bacbb34628d6e",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "첫째 500만원, 둘째 800만원, 셋째아 1,300만원, 넷째아 2,000만원입니다.",
+      "q": "출산지원금 금액은 얼마인가요?"
+    },
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출산지원금등지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청: 출생신고 60일 이내 거주지 읍면 사무소",
+    "온라인 신청: 정부24 (www.gov.kr)"
   ],
   "id": "gov24-357000000119",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +63,10 @@
   "sourceId": "357000000119",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시 강화군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 출산지원금 : 첫째 500만원, 둘째 800만원, 셋째아 1,300만원, 넷째아 2,000만원",
-    "신청 기간: 상시신청"
+    "인천광역시 강화군에서 출산지원금 등을 지원합니다.",
+    "출산지원금은 첫째 500만 원부터 넷째아 2,000만 원까지 지원됩니다.",
+    "방문 또는 온라인(정부24)을 통해 신청할 수 있습니다."
   ],
   "title": "출산지원금 등 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

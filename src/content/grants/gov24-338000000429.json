@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시 수영구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,20 +20,22 @@
   ],
   "documents": [],
   "eligibility": [
-    "수영구에 주소를 둔 70세 이상자로서 기초생활보장수급자 및 차상위계층확인 보장 대상자"
+    "수영구에 주소를 둔 70세 이상자",
+    "기초생활보장수급자 및 차상위계층확인 보장 대상자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4edf416bab2151c9",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득노인건강효도비지원",
   "howToApply": [
-    "신청불필요"
+    "신청 불필요",
+    "자격대상자에게 자동적으로 제공"
   ],
   "id": "gov24-338000000429",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +55,10 @@
   "sourceId": "338000000429",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시 수영구에서 안내하는 지원사업입니다.",
-    "지원 내용: 저소득 노인 건강효도비 10만원 매년 1회（노인의날） 지원",
-    "신청 기간: 신청불필요"
+    "부산광역시 수영구에서 저소득 노인 건강효도비를 지원합니다.",
+    "매년 1회 노인의 날에 10만 원을 지원합니다.",
+    "별도의 신청 없이 자격 대상자에게 자동 제공됩니다."
   ],
   "title": "저소득노인 건강효도비 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

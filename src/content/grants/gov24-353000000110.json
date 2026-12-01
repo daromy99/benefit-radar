@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시 남동구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,21 @@
   ],
   "documents": [],
   "eligibility": [
-    "3톤 미만 어선원(임의가입) 및 3톤 이상 어선원(당연가입)"
+    "3톤 미만 어선원(임의가입)",
+    "3톤 이상 어선원(당연가입)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d39339390afa0934",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "어업인재해보상보험료지원",
   "howToApply": [
-    "방문신청"
+    "지구별·업종 수협 방문 신청"
   ],
   "id": "gov24-353000000110",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +51,10 @@
   "sourceId": "353000000110",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시 남동구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 연근해 어선어업인이 부담하는 어선원 재해보상보험료 중 국비지원을 제외한 납입 보험료의 일부를 지방비로 지원",
-    "신청 기간: 상시신청"
+    "인천광역시 남동구에서 어업인을 대상으로 재해보상보험료를 지원합니다.",
+    "3톤 미만 어선원(임의가입) 및 3톤 이상 어선원(당연가입)이 지원 대상입니다.",
+    "국비지원을 제외한 납입 보험료의 일부를 지방비로 지원합니다."
   ],
   "title": "어업인 재해보상보험료 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

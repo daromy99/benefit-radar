@@ -1,10 +1,10 @@
 {
   "agency": "울산광역시 울주군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,30 @@
   ],
   "documents": [],
   "eligibility": [
-    "가축사육업 허가된 산란계 종가"
+    "가축사육업 허가된 산란계 종가",
+    "축산업 허가된 산란계 사육농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "32f212a3890e9ab5",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "방문 신청으로, 읍면행정복지센터 산업팀을 통하여 사업계획서에 첨부된 사업신청서를 제출하면 됩니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "양계농가1회용난좌지원",
   "howToApply": [
-    "방문신청"
+    "주민센터 읍면행정복지센터 산업팀을 통해 사업계획서에 첨부된 사업신청서 제출"
   ],
   "id": "gov24-373000000121",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +60,10 @@
   "sourceId": "373000000121",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "울산광역시 울주군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 축산업 허가된 산란계 사육농가에서 1회용 난좌 구입비 신청시 대상자 확정 후 사업 추진",
-    "신청 기간: 상시신청"
+    "울산광역시 울주군에서 양계농가를 위한 1회용 난좌 지원사업을 진행합니다.",
+    "축산업 허가를 받은 산란계 사육농가를 대상으로 합니다.",
+    "신청기간은 상시신청이며 방문을 통해 신청할 수 있습니다."
   ],
   "title": "양계농가 1회용 난좌 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

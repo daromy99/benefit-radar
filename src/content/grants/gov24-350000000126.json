@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시 제물포구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "유공자증",
+    "통장사본",
+    "주민등록등본",
+    "신분증"
+  ],
   "eligibility": [
     "인천광역시 제물포구에 끊김없이 1년 이상 계속 거주하고 있는 65세 이상인 국가유공자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "deaec42e1df3b287",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "건강생활지원수당지급",
   "howToApply": [
-    "방문신청"
+    "거주하고 있는 동 행정복지센터 방문 신청"
   ],
   "id": "gov24-350000000126",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +55,10 @@
   "sourceId": "350000000126",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시 제물포구에서 안내하는 지원사업입니다.",
-    "지원 내용: 인천광역시 제물포구에 계속 1년 이상 거주하는 65세 이상 국가유공자에게 6월, 12월 2번 10만원씩 지급",
-    "신청 기간: 상시신청"
+    "인천광역시 제물포구에 1년 이상 계속 거주하는 65세 이상 국가유공자를 대상으로 합니다.",
+    "6월과 12월에 연 2회, 각 10만 원씩 건강생활지원수당을 지급합니다.",
+    "상시신청이 가능하며 거주지 동 행정복지센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "건강생활지원수당 지급",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

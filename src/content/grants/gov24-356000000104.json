@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시 서해구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,19 @@
   "eligibility": [
     "건강보험 최저보험료 이하인 저소득 한부모 가정"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a13accb8a08f3d5d",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득한부모가족국민건강보험료지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "자동선정됨으로 별도 신청없음"
   ],
   "id": "gov24-356000000104",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +51,10 @@
   "sourceId": "356000000104",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시 서해구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 보건복지부가 정한 최저보험료 이하인 한부모가족 세대 건강보험료 지원(22,800원 이내)",
-    "신청 기간: 상시신청"
+    "인천광역시 서해구에서 저소득 한부모가족의 국민건강보험료를 지원합니다.",
+    "보건복지부가 정한 최저보험료 이하인 한부모가족 세대를 대상으로 22,800원 이내에서 지원합니다.",
+    "개인 신청 절차 없이 자동 선정되므로 별도의 신청이 필요 없습니다."
   ],
   "title": "저소득 한부모가족 국민건강보험료 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

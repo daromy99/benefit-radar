@@ -1,10 +1,10 @@
 {
   "agency": "울산광역시 중구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "14세~ 64세",
-    "장애인, 기초의료급여수급자, 국가유공자 대상 인플루엔자 백신 무료접종 지원(10월말~12월)"
+  "documents": [
+    "주민등록거주지 증빙 서류",
+    "장애인, 의료급여수급권자, 국가유공자 증빙 서류"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "14세~64세 (1962. 1. 1. ~ 2012. 12. 31. 출생자)",
+    "장애인",
+    "기초의료급여수급자",
+    "국가유공자"
+  ],
+  "enrichedHash": "85e98a57a0515041",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "취약계층인플루엔자예방접종지원",
   "howToApply": [
-    "신청불필요"
+    "방문 신청 (관내 위탁의료기관 접종)"
   ],
   "id": "gov24-369000000117",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +56,10 @@
   "sourceId": "369000000117",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "울산광역시 중구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 14세~64세 (1962. 1. 1. ~ 2012. 12. 31. 출생자)",
-    "신청 기간: 상시신청"
+    "울산광역시 중구에서 취약계층을 위한 인플루엔자 예방접종을 지원합니다.",
+    "14세부터 64세까지의 장애인, 기초의료급여수급자, 국가유공자를 대상으로 합니다.",
+    "관내 위탁의료기관에서 접종을 받을 수 있습니다."
   ],
   "title": "취약계층 인플루엔자 예방접종 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

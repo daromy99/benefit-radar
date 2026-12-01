@@ -1,10 +1,10 @@
 {
   "agency": "울산광역시 동구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,24 +16,45 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "소득 : 기준 중위소득의 80%이하",
-    "재산 : 135,000천원 이하 ․",
-    "금융 : 5,000천원 이하"
+  "documents": [
+    "신청서",
+    "통장거래내역",
+    "통장사본",
+    "위기사유 증빙서류 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "소득: 기준 중위소득의 80% 이하",
+    "재산: 135,000천원 이하",
+    "금융: 5,000천원 이하",
+    "실직자가 있는 가구",
+    "긴급복지지원가구 중 추가적 보호가 필요한 가구",
+    "질병·노령·장애·이혼 등으로 생활에 어려움을 겪고 있는 사람 등"
+  ],
+  "enrichedHash": "498bf0c32e5166f5",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "전기요금, 상하수도 요금, 난방비, 의료비, 임대보증금, 교육비, 기술습득비, 해산비 및 장제비, 생활지원비 등을 지원합니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    },
+    {
+      "a": "주소등록지 동행정복지센터에 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득층맞춤형지원",
   "howToApply": [
-    "방문신청"
+    "주소등록지 동행정복지센터 문의 및 방문 신청"
   ],
   "id": "gov24-371000000106",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +73,10 @@
   "sourceId": "371000000106",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "울산광역시 동구에서 안내하는 지원사업입니다.",
-    "지원 내용: 1. 전기요금: 50만원 범위 1회",
-    "신청 기간: 상시신청"
+    "울산광역시 동구에서 저소득층을 위한 맞춤형 지원사업을 상시 신청받습니다.",
+    "소득, 재산, 금융 기준을 충족하는 대상자에게 전기요금, 상하수도 요금, 난방비, 의료비 등을 지원합니다.",
+    "주소등록지의 동행정복지센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "저소득층 맞춤형 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

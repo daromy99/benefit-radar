@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시 영종구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "지원 신청서",
+    "개인정보동의서",
+    "사업자등록증 사본 1부",
+    "통장 사본 1부",
+    "신분증 사본 1부(대리인 방문시 위임장 작성 및 대리인 신분증 지참)"
+  ],
   "eligibility": [
     "영종구 관내 상생가맹점"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "1649f08b576e1db5",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "[인천e음] 및 [영종구청] 신청을 모두 완료해야 캐시백 환급이 가능합니다.",
+      "q": "캐시백 환급을 받기 위해 어떤 신청을 모두 완료해야 하나요?"
+    },
+    {
+      "a": "방문 외 신청 시 담당자 유선연락이 필수입니다.",
+      "q": "방문 외 신청 시 주의해야 할 점이 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "인천e음상생가맹점지원",
   "howToApply": [
-    "방문신청"
+    "[인천e음] 어플 또는 홈페이지를 통한 상생가맹점 신청",
+    "[영종구청] 신청서 및 구비서류 제출(방문·우편·이메일·팩스)"
   ],
   "id": "gov24-349000000115",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +68,10 @@
   "sourceId": "349000000115",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시 영종구에서 안내하는 지원사업입니다.",
-    "지원 내용: 인천e음 상생가맹점 캐시백(1~5%) 환급(월 최대 30만원)",
-    "신청 기간: 상시신청"
+    "인천광역시 영종구 관내 상생가맹점을 대상으로 인천e음 캐시백 환급을 지원합니다.",
+    "상시신청으로 진행되며, 월 최대 30만원의 캐시백(1~5%) 환급 혜택이 있습니다.",
+    "인천e음 어플 또는 홈페이지 신청과 영종구청 서류 제출을 모두 완료해야 합니다."
   ],
   "title": "인천e음 상생가맹점 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

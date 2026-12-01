@@ -1,10 +1,10 @@
 {
   "agency": "경기도 수원시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,24 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "홈페이지 참조"
+  ],
   "eligibility": [
     "수원시에 주민등록을 둔 시민(등록외국인, 거소동포 포함)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "42e27876106745f8",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "시민안전보험",
   "howToApply": [
-    "직접입력"
+    "구비서류 준비하여 시민안전보험 보상센터로 제출(팩스 또는 이메일)"
   ],
   "id": "gov24-374000000560",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +52,10 @@
   "sourceId": "374000000560",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 수원시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 상해의료비",
-    "신청 기간: 상시신청"
+    "수원시 시민안전보험은 수원시에 주민등록을 둔 시민을 대상으로 합니다.",
+    "상해의료비는 보장한도 70만원이며, 상해사망 장례비는 만 15세 이상 수원시민을 대상으로 보장한도 1,000만원을 지원합니다.",
+    "신청은 상시 가능하며 구비서류를 준비하여 시민안전보험 보상센터로 팩스 또는 이메일 제출합니다."
   ],
   "title": "수원시 시민안전보험",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

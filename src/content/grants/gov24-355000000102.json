@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시 계양구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,27 +18,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "아래의 요건 모두 충족",
-    "장려금 신청일 기준 계양구에 1년 이상 주민등록",
-    "육아휴직 대상아동과 동일세대 주민등록",
-    "고용보험법 제 70조 규정에 의한 지급 요건 충족",
-    "육아휴직 급여가 통상임금의 100분의 80에 해당될 경우 지급",
-    "※ 「고용보험법 시행령」 제95조 및 제95조의3에 따라 육아휴직급여가 통상임금의 80%로 전환되는 7개월차부터 신청 가능"
+  "documents": [
+    "육아휴직급여 지급 결정 통지서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "장려금 신청일 기준 계양구에 1년 이상 주민등록을 유지한 자",
+    "육아휴직 대상아동과 동일세대로 주민등록이 되어 있는 자",
+    "고용보험법 제 70조 규정에 의한 지급 요건을 충족한 자",
+    "육아휴직 급여가 통상임금의 100분의 80에 해당될 경우 지급",
+    "고용보험법 시행령 제95조 및 제95조의3에 따라 육아휴직급여가 통상임금의 80%로 전환되는 7개월차부터 신청 가능"
+  ],
+  "enrichedHash": "2ba33a697dfa076e",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "아빠육아휴직장려금지원",
   "howToApply": [
-    "방문신청"
+    "계양구청 여성보육과 출산정책팀에 방문하여 신청"
   ],
   "id": "gov24-355000000102",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -57,10 +58,10 @@
   "sourceId": "355000000102",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시 계양구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 매월 최대 50만원을 최대 6개월간 지원",
-    "신청 기간: 상시신청"
+    "인천광역시 계양구에서 아빠 육아휴직 장려금을 지원합니다.",
+    "매월 최대 50만원을 최대 6개월간 지원합니다.",
+    "상시로 방문 신청할 수 있습니다."
   ],
   "title": "아빠 육아휴직 장려금 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

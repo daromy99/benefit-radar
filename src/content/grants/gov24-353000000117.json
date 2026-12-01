@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시 남동구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,22 +19,41 @@
     "cash",
     "loan"
   ],
-  "documents": [],
+  "documents": [
+    "신청서",
+    "사업자등록증 사본",
+    "금융거래사실확인서",
+    "최근3년간 재무제표",
+    "부동산등기부등본 등 기타 인천신용보증재단에서 요청하는 서류"
+  ],
   "eligibility": [
     "담보력이 부족한 남동구 소재 소기업(제조업) 및 소공인"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "enrichedHash": "c3d3671a200f28f0",
+  "exclusions": [
+    "세금 체납",
+    "소유 부동산 권리침해 사실 또는 신용관리 정보대상자",
+    "유흥사치성 업종 등"
+  ],
+  "faq": [
+    {
+      "a": "인천신용보증재단(전화번호: 032-429-7982)으로 문의 및 접수하실 수 있습니다.",
+      "q": "접수처와 문의처는 어디인가요?"
+    },
+    {
+      "a": "신청접수 및 심사(인천신용보증재단) -> 추천요청(인천신용보증재단->남동구) -> 추천(남동구->인천신용보증재단) -> 보증서발급(인천신용보증재단) 순으로 진행됩니다.",
+      "q": "처리 절차는 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "소기업소공인특례보증",
   "howToApply": [
-    "직접입력"
+    "방문신청 (인천신용보증재단 남동지점)"
   ],
   "id": "gov24-353000000117",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +72,10 @@
   "sourceId": "353000000117",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시 남동구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 사업기간 : 2026. 2. ~ 자금 소진 시까지",
-    "신청 기간: 상시신청"
+    "인천광역시 남동구는 담보력이 부족한 소기업 및 소공인을 대상으로 특례보증을 지원합니다.",
+    "사업기간은 2026년 2월부터 자금 소진 시까지 상시 신청할 수 있습니다.",
+    "소기업(제조업)은 3천만 원 이내, 소공인은 2천만 원 이내로 보증한도가 적용됩니다."
   ],
   "title": "소기업, 소공인 특례보증",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

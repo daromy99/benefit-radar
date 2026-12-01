@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시 부평구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "만65세 이상 참전유공자에게 매월 25일 21~23만원 지급"
+  "documents": [
+    "신청서",
+    "개인정보활용동의서",
+    "국가유공자증",
+    "통장사본",
+    "신분증"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "만65세 이상 참전유공자"
+  ],
+  "enrichedHash": "996a108cf6089272",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "참전유공자명예수당",
   "howToApply": [
-    "방문신청"
+    "주소지 행정복지센터 또는 구청 복지정책과에 방문접수"
   ],
   "id": "gov24-354000000120",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +56,10 @@
   "sourceId": "354000000120",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시 부평구에서 안내하는 지원사업입니다.",
-    "지원 내용: 만65세 이상 참전유공자에게 매월 25일 21~23만원 지급",
-    "신청 기간: 상시신청"
+    "인천광역시 부평구에서 만65세 이상 참전유공자에게 명예수당을 상시 신청받습니다.",
+    "지원 대상자로 선정되면 매월 25일에 21~23만 원이 지급됩니다.",
+    "주소지 행정복지센터 또는 구청 복지정책과에 방문하여 신청할 수 있습니다."
   ],
   "title": "참전유공자 명예수당",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

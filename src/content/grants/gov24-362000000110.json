@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 북구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -21,20 +21,30 @@
   "documents": [],
   "eligibility": [
     "북구에 출생신고한 둘째아 이상 아동",
-    "출생신고 당시 부 또는 모 전남광주통합특별시 북구 거주"
+    "출생신고 당시 부 또는 모가 전남광주통합특별시 북구 거주"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5415010b9bf56a68",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "둘째아 10만원, 셋째아 이상 20만원입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "둘째아이상출산축하금지원",
   "howToApply": [
-    "방문신청"
+    "주민센터 방문 신청: 거주지 관할 읍면동 주민센터 방문 (출생신고 후 출산서비스 신청 시 안내)",
+    "온라인 신청: 정부24 (www.gov.kr)"
   ],
   "id": "gov24-362000000110",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +63,10 @@
   "sourceId": "362000000110",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 북구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 북구에 출생신고한 둘째아 이상 아동에게 출산축하금 지원(1회)",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시 북구에 출생신고한 둘째아 이상 아동에게 출산축하금을 1회 지원합니다.",
+    "출생신고일 현재 부 또는 모가 북구에 거주하고 있어야 합니다.",
+    "방문 또는 온라인을 통해 상시 신청할 수 있습니다."
   ],
   "title": "둘째아이상 출산축하금 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

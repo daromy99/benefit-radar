@@ -1,10 +1,10 @@
 {
   "agency": "대전광역시 중구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "사망일 현재 대전 중구에 주민등록을 두고 거주한 참전유공자( 신청 및 위로금 수령은 1년 이내 신청한 유족에 한함)"
+  "documents": [
+    "신청서 1부",
+    "지급통장 사본 1부",
+    "참전유공자증 또는 유공자확인원 1부",
+    "참전유공자와 신청인과의 관계 증명 서류(가족관계증명서 등) 1부"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "사망일 현재 대전 중구에 주민등록을 두고 거주한 참전유공자",
+    "사망일로부터 1년 이내 신청한 유족"
+  ],
+  "enrichedHash": "a47f982d7a811e31",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "1인당 200천원입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "사망일로부터 1년 이내에 신청해야 합니다.",
+      "q": "언제까지 신청해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "참전유공자사망위로금지원",
   "howToApply": [
-    "방문신청"
+    "사망일로부터 1년 이내 유족이 직접 방문 신청",
+    "사망 당시 동 행정복지센터(거주지 관할 읍면동 행정복지센터)에 방문"
   ],
   "id": "gov24-365000000103",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +66,10 @@
   "sourceId": "365000000103",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대전광역시 중구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 기간 : 연중 상시",
-    "신청 기간: 상시신청"
+    "대전광역시 중구에서 참전유공자 사망위로금 지원 사업을 연중 상시로 진행합니다.",
+    "사망일 현재 대전 중구에 주민등록을 두고 거주한 참전유공자의 유족이 신청할 수 있습니다.",
+    "1인당 200천원을 지급하며, 사망일로부터 1년 이내에 유족이 직접 방문하여 신청해야 합니다."
   ],
   "title": "참전유공자 사망위로금 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시 영종구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,22 +19,27 @@
     "cash",
     "loan"
   ],
-  "documents": [],
-  "eligibility": [
-    "지원대상 : 인천광역시 영종구에 사업장을 둔 소상공인"
+  "documents": [
+    "신분증",
+    "사업자등록증",
+    "융자신청서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "인천광역시 영종구에 사업장을 둔 소상공인"
+  ],
+  "enrichedHash": "bc236d893ae89b5a",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "소상공인특례협약보증이차보전지원",
   "howToApply": [
-    "방문신청"
+    "인천 신용보증재단 중부지점(032-766-8090~3) 상담",
+    "구비서류 지참 후 본인 방문 신청"
   ],
   "id": "gov24-349000000116",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +58,10 @@
   "sourceId": "349000000116",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시 영종구에서 안내하는 지원사업입니다.",
-    "지원 내용: 지원내용 ",
-    "신청 기간: 상시신청"
+    "인천광역시 영종구에 사업장을 둔 소상공인을 대상으로 합니다.",
+    "경영자금, 시설개선자금, 협약보증 및 최초 3년간 이자의 2.5%를 지원합니다.",
+    "상시 신청이 가능하며 인천 신용보증재단 중부지점에 방문하여 신청할 수 있습니다."
   ],
   "title": "소상공인 특례협약보증 이차보전 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

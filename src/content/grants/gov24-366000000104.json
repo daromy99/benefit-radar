@@ -1,10 +1,10 @@
 {
   "agency": "대전광역시 서구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,25 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "국민기초생활보장가구(생계,의료급여)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4edfe28de1646fbd",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "어려운이웃명절위문",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "행복e음 시스템에서 대상자 자동추출"
   ],
   "id": "gov24-366000000104",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "366000000104",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대전광역시 서구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 위문세대에 직접 방문하여 상품권 전달",
-    "신청 기간: 상시신청"
+    "대전광역시 서구에서 어려운 이웃 명절 위문 사업을 상시신청으로 진행합니다.",
+    "국민기초생활보장가구(생계,의료급여)를 대상으로 합니다.",
+    "위문세대에 직접 방문하여 상품권을 전달합니다."
   ],
   "title": "어려운 이웃 명절 위문",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

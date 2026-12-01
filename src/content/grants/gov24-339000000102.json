@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시 사상구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "온라인 신청: 별도 구비서류 없음",
+    "방문신청 필수서류: 신분증",
+    "대리인 신청 시: 위임장"
+  ],
   "eligibility": [
     "사상구에 부모 1인과 함께 거주(주민등록)하는 출생아"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "62915ce3a50452f1",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "출생일로부터 1년 이내 상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "첫째 20만원, 둘째 50만원, 셋째 이후 100만원입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출산축하금지원",
   "howToApply": [
-    "방문신청"
+    "동행정복지센터 방문 신청",
+    "온라인 출산 관련 서비스 통합처리 신청(행복출산)"
   ],
   "id": "gov24-339000000102",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +66,10 @@
   "sourceId": "339000000102",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시 사상구에서 안내하는 지원사업입니다.",
-    "지원 내용: 사상구 출산축하금 (출생일로부터 1년이내 신청 가능)",
-    "신청 기간: 상시신청"
+    "사상구에 부모 1인과 함께 주민등록을 두고 거주하는 출생아에게 출산축하금을 지원합니다.",
+    "출생일로부터 1년 이내에 신청할 수 있습니다.",
+    "동행정복지센터 방문 또는 온라인 행복출산을 통해 신청 가능합니다."
   ],
   "title": "출산축하금 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

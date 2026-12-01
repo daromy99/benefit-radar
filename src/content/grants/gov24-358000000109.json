@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시 옹진군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,30 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "출생증명서(출산 후 신청 시) 등"
+  ],
   "eligibility": [
     "출생일 및 입양일을 기준으로 보호자 중 1명이 1년 이상 관내에 거주하고 있는 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "1275c6a107231245",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "출생신고일로부터 90일까지입니다.",
+      "q": "신청 기한이 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출생장려금지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "방문 신청 (면사무소)",
+    "온라인 신청 (복지로 http://www.bokjiro.go.kr)"
   ],
   "id": "gov24-358000000109",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +58,10 @@
   "sourceId": "358000000109",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시 옹진군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 출생일 및 입양일을 기준으로 보호자 중 1명이 1년 이상 관내에 거주하고 있는 자에게 출산장려금 지급",
-    "신청 기간: 상시신청"
+    "인천광역시 옹진군에서 출생장려금 지원 사업을 상시 신청받고 있습니다.",
+    "출생일 및 입양일 기준으로 보호자 중 1명이 1년 이상 관내에 거주하고 있는 자를 대상으로 합니다.",
+    "면사무소 방문 또는 복지로 홈페이지를 통해 신청할 수 있습니다."
   ],
   "title": "출생장려금 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

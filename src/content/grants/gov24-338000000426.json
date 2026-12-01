@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시 수영구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "처리영수증",
+    "이체가 가능한 통장사본"
+  ],
   "eligibility": [
     "대형폐기물을 처리한 관내 기초생활수급자 세대"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a97880dbb250267a",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "기초생활수급세대대형폐기물처리수수료지원",
   "howToApply": [
-    "방문신청"
+    "대형폐기물 처리일로부터 6개월 이내에 영수증을 지참하여 방문 신청"
   ],
   "id": "gov24-338000000426",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +54,10 @@
   "sourceId": "338000000426",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시 수영구에서 안내하는 지원사업입니다.",
-    "지원 내용: 기초생활수급세대 대형폐기물 처리 수수료 지원사업을 통한 주거환경 개선",
-    "신청 기간: 상시신청"
+    "부산광역시 수영구에서 기초생활수급세대를 대상으로 대형폐기물 처리 수수료를 지원합니다.",
+    "대형폐기물을 처리한 관내 기초생활수급자 세대가 신청할 수 있습니다.",
+    "신청 기간은 상시신청이며, 처리일로부터 6개월 이내에 방문하여 신청해야 합니다."
   ],
   "title": "기초생활수급세대 대형폐기물 처리 수수료 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

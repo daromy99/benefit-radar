@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시 강화군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,33 @@
   ],
   "documents": [],
   "eligibility": [
-    "기준중위소득 63% 이하 한부모 가족(기초생계, 의료급여 대상자 제외)"
+    "기준중위소득 63% 이하 한부모 가족"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "enrichedHash": "ec454c41e28f8455",
+  "exclusions": [
+    "기초생계 대상자 제외",
+    "의료급여 대상자 제외"
+  ],
+  "faq": [
+    {
+      "a": "세대 당 5만원입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "한부모가정명절위문",
   "howToApply": [
-    "방문신청"
+    "온라인 신청 (복지로 www.bokjiro.go.kr)",
+    "방문 신청 (주소지 관할 읍면동 주민센터)"
   ],
   "id": "gov24-357000000108",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "357000000108",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시 강화군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 관내 저소득 한부모가족 명절 위문금(세대 당 5만원) 지급",
-    "신청 기간: 상시신청"
+    "인천광역시 강화군에서 관내 저소득 한부모가족을 대상으로 명절 위문금을 지원합니다.",
+    "지원 금액은 세대 당 5만원입니다.",
+    "상시로 온라인 또는 방문 신청이 가능하며, 최종 선정 여부는 공식 공고에서 확인하시기 바랍니다."
   ],
   "title": "한부모가정 명절 위문",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

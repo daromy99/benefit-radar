@@ -1,10 +1,10 @@
 {
   "agency": "경기도 수원시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,33 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "사전 문의"
+  ],
   "eligibility": [
     "수원지역 범죄 피해를 입은 대상 및 가족"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f6c0259b53dcea13",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "생계비, 병원비, 장례비, 학자금, 간병비 등의 경제적·정신적 지원을 받을 수 있습니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    },
+    {
+      "a": "수원지역범죄피해자지원센터에서 위원회 심의를 거쳐 범죄피해자 대상 및 가족을 선정하여 지원합니다.",
+      "q": "대상자는 어떻게 선정되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "수원지역범죄피해자지원",
   "howToApply": [
-    "방문신청"
+    "수원지역범죄피해자지원센터 방문 신청"
   ],
   "id": "gov24-374000000119",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +61,10 @@
   "sourceId": "374000000119",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 수원시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 수원지역 범죄피해자에 대한 경제적 정신적 지원",
-    "신청 기간: 상시신청"
+    "수원지역 범죄 피해를 입은 대상 및 가족을 지원합니다.",
+    "생계비, 병원비, 장례비, 학자금, 간병비 등의 경제적·정신적 지원을 제공합니다.",
+    "상시로 방문 신청이 가능합니다."
   ],
   "title": "수원지역 범죄 피해자 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시 동구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,21 @@
   ],
   "documents": [],
   "eligibility": [
-    "출생등록일부터 신청일(*출생일로부터 1년 이내)까지 대구 동구에 주소지를 둔 영아"
+    "출생등록일부터 신청일(출생일로부터 1년 이내)까지 대구 동구에 주소지를 둔 영아"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f1e2c405742fcdc1",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "동구아이사랑통장개설축하금지원",
   "howToApply": [
-    "방문신청||직접입력"
+    "온라인 신청: 정부24(https://www.gov.kr) 내 출산관련 서비스 통합처리 신청(행복출산)에서 인증서 로그인 후 신청",
+    "방문 신청: 출생아 주소지 관할 읍면동 주민센터 방문 신청"
   ],
   "id": "gov24-342000000105",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +51,10 @@
   "sourceId": "342000000105",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시 동구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 출생아 명의 일반입출금통장 개설시 축하금 지원(10만원/1회한)",
-    "신청 기간: 상시신청"
+    "대구광역시 동구에서 출생아 명의의 일반입출금통장 개설 시 축하금을 지원합니다.",
+    "지원 금액은 10만 원이며 1회 한정으로 지급됩니다.",
+    "상시 신청이 가능하며 정부24 또는 관할 읍면동 주민센터에서 신청할 수 있습니다."
   ],
   "title": "동구아이사랑 통장개설축하금 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

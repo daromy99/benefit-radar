@@ -1,10 +1,10 @@
 {
   "agency": "경기도 안양시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,23 +19,29 @@
     "cash",
     "loan"
   ],
-  "documents": [],
-  "eligibility": [
-    "제조업, 지식기반서비스업 등 563개 업종으로 안양시 관내 등록된 중소기업",
-    "※제외: 신용등급 A+이상 기업, 지원대상외 업종, 자금한도액 초과기업"
+  "documents": [
+    "육성자금 융자신청서 및 해당서류",
+    "접수 은행 요구 서류 등"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "eligibility": [
+    "제조업, 지식기반서비스업 등 563개 업종으로 안양시 관내 등록된 중소기업"
+  ],
+  "enrichedHash": "36c511323a03633d",
+  "exclusions": [
+    "신용등급 A+이상 기업",
+    "지원대상외 업종",
+    "자금한도액 초과기업"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "중소기업육성자금융자이자차액보전지원",
   "howToApply": [
-    "방문신청"
+    "안양시 관내 협약은행(기업, 농협, 국민, 신한, 우리, 하나, 산업) 방문신청"
   ],
   "id": "gov24-383000000148",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +60,10 @@
   "sourceId": "383000000148",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 안양시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ (융자규모) 1,000억원",
-    "신청 기간: 상시신청"
+    "안양시 관내 등록된 중소기업을 대상으로 중소기업육성자금 융자 이자차액보전을 지원합니다.",
+    "상시신청이 가능하며 관내 협약은행 7개(기업, 농협, 국민, 신한, 우리, 하나, 산업)를 통해 방문 신청할 수 있습니다.",
+    "운전, 일반시설, 특별시설, 특별시책 등의 자금 종류별 한도와 이자차액보전율이 다르게 적용됩니다."
   ],
   "title": "안양시 중소기업육성자금 융자 이자차액보전 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경기도 수원시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,25 +16,40 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "수원시에 주민등록을 두고 실제 거주하며 본인 소유로 동물등록 완료된 개, 고양이를 기르는 사회적 취약가구",
-    "차상위계층",
-    "기초생활 수급자",
-    "장애인 등"
+  "documents": [
+    "돌봄 취약가구 반려동물 의료서비스 지원 사업 신청 및 청구서 1부",
+    "행정정보 공동이용 사전동의서 1부",
+    "서비스 이용 영수증 및 세부내역서 1부",
+    "개인정보 처리 동의서 1부",
+    "신분증, 통장, 동물등록증 사본 각 1부"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "수원시에 주민등록을 두고 실제 거주하는 자",
+    "본인 소유로 동물등록 완료된 개, 고양이를 기르는 자",
+    "차상위계층, 기초생활 수급자, 장애인 등의 사회적 취약가구"
+  ],
+  "enrichedHash": "3e7fe4adede73942",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "의료, 돌봄, 장례는 마리당 최대 16만원이며, 노령동물 종합검진은 마리당 최대 32만원까지 지원됩니다.",
+      "q": "지원 금액은 마리당 얼마인가요?"
+    },
+    {
+      "a": "인당 2마리까지 지원됩니다.",
+      "q": "몇 마리까지 지원받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "사회적약자반려동물진료비등지원",
   "howToApply": [
-    "방문신청"
+    "반려동물센터 방문 신청",
+    "등기우편 접수"
   ],
   "id": "gov24-374000000596",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +68,10 @@
   "sourceId": "374000000596",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 수원시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상 : 수원시에 주민등록을 두고 실제 거주하며 본인 소유로 동물등록 완료된 개, 고양이를 기르는 사회적 취약가구",
-    "신청 기간: 상시신청"
+    "수원시는 사회적 취약가구를 대상으로 반려동물 진료비 등을 지원합니다.",
+    "신청 기간은 상시신청이며 3월부터 11월까지 진행됩니다(사업비 소진 시 조기 종료).",
+    "인당 2마리까지 의료, 돌봄, 장례, 노령동물 종합검진 비용을 지원합니다."
   ],
   "title": "(수원시) 사회적 약자 반려동물 진료비 등 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

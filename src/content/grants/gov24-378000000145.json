@@ -1,10 +1,10 @@
 {
   "agency": "경기도 성남시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,22 +17,34 @@
     "cash",
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "성남시에 주민등록이 되어 있는 8세 미만 아동"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "0c9c031a74c11267",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매월 2만원 아동수당 체크카드 포인트를 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "아동수당플러스지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인 신청 (복지로 : http://www.bokjiro.go.kr)",
+    "방문 신청 (거주지 관할 읍·면·동 행정복지센터 방문)"
   ],
   "id": "gov24-378000000145",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +63,10 @@
   "sourceId": "378000000145",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 성남시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 매월 2만원 아동수당 체크카드 포인트 지원",
-    "신청 기간: 상시신청"
+    "성남시에 주민등록이 있는 8세 미만 아동을 대상으로 합니다.",
+    "매월 2만원의 아동수당 체크카드 포인트를 지원합니다.",
+    "상시로 온라인 또는 방문 신청이 가능합니다."
   ],
   "title": "아동수당플러스 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

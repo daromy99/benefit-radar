@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 남구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,40 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "전남광주통합특별시 남구에 주민등록을 둔 모든 구민(등록 외국인 포함)",
-    "► 전출, 전입 시 별도 절차 없이 자동으로 가입과 탈퇴 처리 됨"
+  "documents": [
+    "보험금청구서",
+    "주민등록(초)본 등",
+    "기타 필요서류(보험사에 문의)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "전남광주통합특별시 남구에 주민등록을 둔 모든 구민(등록 외국인 포함)"
+  ],
+  "enrichedHash": "5fc034bd4d93e72a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "개인부담 없음(남구청 전액부담)입니다.",
+      "q": "보험료는 본인 부담인가요?"
+    },
+    {
+      "a": "타 보험가입 여부와 관계없이 중복보상됩니다.",
+      "q": "타 보험에 가입되어 있어도 중복으로 보상받을 수 있나요?"
+    },
+    {
+      "a": "고객센터(☏ 1522-3556)로 문의하시면 됩니다.",
+      "q": "보험 관련 문의는 어디로 해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전남광주통합특별시구민안전보험",
   "howToApply": [
-    "직접입력"
+    "사고일로부터 3년 이내에 본인 또는 그 가족이 청구",
+    "증빙서류를 첨부하여 보험사에 청구"
   ],
   "id": "gov24-361000000542",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +68,10 @@
   "sourceId": "361000000542",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 남구에서 안내하는 지원사업입니다.",
-    "지원 내용: - 2026년 남구 구민안전보험 안내문 -",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시 남구에 주민등록을 둔 모든 구민(등록 외국인 포함)을 대상으로 합니다.",
+    "개인부담 없이 남구청이 전액부담하며, 보험기간은 2026. 3. 31. ~ 2027. 3. 30.입니다.",
+    "대중교통상해부상치료비, 상해사고, 화상수술비, 온열질환 진단 등을 보장합니다."
   ],
   "title": "전남광주통합특별시 남구 구민안전보험",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

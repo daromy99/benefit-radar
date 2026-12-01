@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시 계양구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,41 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "인천광역시 계양구에 주민등록을 두고 거주하는 65세이상 국가보훈대상자[단, 독립유공자(순국선열 및 애국지사 관련)는 65세미만도 지급]"
+  "documents": [
+    "신분증(필수)",
+    "통장사본(필수)",
+    "국가보훈대상자 증명서류 (국가유공자증, 국가유공자확인서 등)",
+    "사망진단서 등 사망을 확인할 수 있는 서류(사망위로금 신청시)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "인천광역시 계양구에 주민등록을 두고 거주하는 65세 이상 국가보훈대상자",
+    "독립유공자(순국선열 및 애국지사 관련)는 65세 미만도 지급"
+  ],
+  "enrichedHash": "79b94afb955d8d52",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "매월 11만 원을 지원합니다.",
+      "q": "보훈예우수당은 얼마를 지원하나요?"
+    },
+    {
+      "a": "20만 원이며 1회, 사망일로부터 1년 이내 유족이 신청할 수 있습니다.",
+      "q": "사망위로금은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국가보훈대상자수당",
   "howToApply": [
-    "방문신청"
+    "관할 행정복지센터 방문 신청"
   ],
   "id": "gov24-355000000106",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +69,10 @@
   "sourceId": "355000000106",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시 계양구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 보훈예우수당(상이군경 포함) : 매월 11만원",
-    "신청 기간: 상시신청"
+    "인천광역시 계양구에 거주하는 국가보훈대상자를 위한 수당 지원 사업입니다.",
+    "보훈예우수당은 매월 11만 원, 전몰군경유족수당 및 독립유공유족지원수당은 매월 12만 원 등이 지급됩니다.",
+    "신청은 상시 가능하며 관할 행정복지센터에 방문하여 접수할 수 있습니다."
   ],
   "title": "국가보훈대상자 수당",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경기도 안양시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,43 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "「국민기초생활보장법」에 따른 수급자(생계, 의료,주거,교육),차상위본인부담경감대상자, 한부모가족(60%급여), 생계형자살자(장제)"
+  "documents": [
+    "지원내용별로 상이하므로 관할동 행정복지센터에 문의 후 내방"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "eligibility": [
+    "국민기초생활보장법에 따른 수급자(생계, 의료, 주거, 교육)",
+    "차상위본인부담경감대상자",
+    "한부모가족(60%급여)",
+    "생계형자살자(장제)"
+  ],
+  "enrichedHash": "b1c6df5dcad1eab6",
+  "exclusions": [
+    "의료비 신청 제외: 한방치료비, 치과치료비 지급 제외",
+    "의료비 지급 제외: 식대, 상급 병실료, 한약, 약국 의료비, 증명료 기타 제외"
+  ],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "200만원 이내(비급여)/인 지원됩니다.",
+      "q": "의료비는 얼마까지 지원되나요?"
+    },
+    {
+      "a": "주소지 관할 동 행정복지센터에 방문하여 신청합니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득주민지원복지기금지원",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 동 행정복지센터 방문 신청"
   ],
   "id": "gov24-383000000119",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +71,10 @@
   "sourceId": "383000000119",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 안양시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 의료비 지원 : 200만원이내(비급여)/인",
-    "신청 기간: 상시신청"
+    "안양시 저소득주민지원복지기금 지원 사업입니다.",
+    "의료비, 장제비, 대학교재비, 중고 입학축하금 등을 지원합니다.",
+    "상시 신청이 가능하며, 대상자별로 기준과 금액이 다릅니다."
   ],
   "title": "저소득주민지원복지기금 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

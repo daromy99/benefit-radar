@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 북구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,32 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "저소득 사망자로 연고자가 없거나 알 수 없는 경우"
+  "documents": [
+    "공영장례지원신청서 1부",
+    "공영장례비용 청구서 1부",
+    "통장사본",
+    "세금계산서",
+    "견적서",
+    "사업자등록증 사본",
+    "화장증명서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "저소득 사망자로 연고자가 없거나 알 수 없는 경우",
+    "무연고자 (가족이나 주소, 신분, 직업 등을 알 수 없어 신원이 불분명한 사람)"
+  ],
+  "enrichedHash": "2c146b6c48ca899d",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "소외계층장례지원",
   "howToApply": [
-    "방문신청"
+    "관할 시군구청 방문",
+    "전화 신청 (공영장례지원을 받고자 하는 연고자, 이웃사람 등)"
   ],
   "id": "gov24-362000000109",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +60,10 @@
   "sourceId": "362000000109",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 북구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 무연고, 저소득 주민을 위한 장례지원서비스",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시 북구에서 소외계층을 위한 장례 지원 사업을 상시 신청받습니다.",
+    "지원 대상은 저소득 사망자로 연고자가 없거나 알 수 없는 경우 등입니다.",
+    "관할 시군구청 방문 또는 전화를 통해 신청할 수 있습니다."
   ],
   "title": "소외계층 장례 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

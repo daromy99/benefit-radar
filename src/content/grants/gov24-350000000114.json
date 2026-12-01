@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시 제물포구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,31 @@
   "eligibility": [
     "만70세 이상 부모 등을 부양하고 있는 직계존속과 직계비속을 포함한 3대 이상이 제물포구에 주민등록되어 5년 이상 함께 실거주하는 세대"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "58ddd9d017d6bd14",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "추석 7일 이전에 연 1회 지급됩니다.",
+      "q": "지원금은 언제 지급되나요?"
+    },
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "50만원입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "효행지원금",
   "howToApply": [
-    "방문신청"
+    "동 행정복지센터 방문신청"
   ],
   "id": "gov24-350000000114",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "350000000114",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시 제물포구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 70세 이상의 부모 등을 부양하고 있는 직계존속과 직계비속을 포함한 3대 이상이 ",
-    "신청 기간: 상시신청"
+    "인천광역시 제물포구에서 70세 이상 부모를 부양하는 3대 이상 세대를 대상으로 효행지원금을 지급합니다.",
+    "추석 7일 이전 연 1회 50만 원이 지급되며, 지급 기준일 현재 5년 이상 계속 제물포구에 주민등록을 두고 함께 실거주해야 합니다.",
+    "신청은 동 행정복지센터를 방문하여 상시로 할 수 있습니다."
   ],
   "title": "효행지원금",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

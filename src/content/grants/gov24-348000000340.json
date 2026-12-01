@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시 달성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,28 @@
   "eligibility": [
     "저소득 한부모가족 중위소득 65% 이하"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "ffd24ba796f3cc1d",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "개인 신청절차는 없으며, 기준 중위소득 65% 이하 한부모 가족을 대상으로 자체 선정합니다.",
+      "q": "개인적으로 직접 신청해야 하나요?"
+    },
+    {
+      "a": "연 2회(설, 추석) 제수용품비 1가구당 약 70,000원을 지원합니다.",
+      "q": "얼마나 지원되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득한부모가족제수용품구입비지원",
   "howToApply": [
-    "방문신청"
+    "개인 신청절차 없음",
+    "기준 중위소득 65% 이하 한부모 가족 대상 자체 선정"
   ],
   "id": "gov24-348000000340",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +60,10 @@
   "sourceId": "348000000340",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시 달성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 연 2회(설,추석) 제수용품비 1가구당 약 70,000원 지원",
-    "신청 기간: 상시신청"
+    "대구광역시 달성군에서 저소득 한부모가족을 위한 제수용품 구입비를 지원합니다.",
+    "설과 추석 연 2회에 걸쳐 1가구당 약 70,000원을 지원합니다.",
+    "개인 신청 절차 없이 기준 중위소득 65% 이하 한부모 가족을 대상으로 자체 선정합니다."
   ],
   "title": "저소득 한부모가족 제수용품 구입비 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

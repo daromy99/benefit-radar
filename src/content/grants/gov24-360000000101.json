@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 서구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "셋째아 이상을 출산해야 하고, 부 또는 모가 서구에 거주해야 합니다."
+  "documents": [
+    "본인 확인을 위한 신분증",
+    "출산축하금을 지급받을 계좌의 통장 사본",
+    "출생 사실을 확인할 수 있는 출생증명서 1부",
+    "출생아가 셋째아 이상인지 확인할 수 있는 가족관계증명서 1부"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "셋째아 이상을 출산해야 합니다.",
+    "부 또는 모가 서구에 거주해야 합니다."
+  ],
+  "enrichedHash": "d1aff36e202c6830",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "셋째아이상출산축하금지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "동행정복지센터에서 출생신고 시 원스탑으로 신청"
   ],
   "id": "gov24-360000000101",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +58,10 @@
   "sourceId": "360000000101",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 서구에서 안내하는 지원사업입니다.",
-    "지원 내용: 셋째아 이상을 출산하면, 현금 20만 원을 1회 지급합니다.",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시 서구에서 셋째아 이상을 출산한 가정에 출산축하금을 지원합니다.",
+    "셋째아 이상 출산 시 현금 20만 원을 1회 지급합니다.",
+    "상시신청이 가능하며 동행정복지센터에서 출생신고 시 원스탑으로 신청할 수 있습니다."
   ],
   "title": "셋째아이상 출산축하금 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

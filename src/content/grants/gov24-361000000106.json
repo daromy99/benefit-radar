@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 남구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -23,18 +23,28 @@
     "가정위탁 양육보조금 지원 대상 지원",
     "가정위탁 대상자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "8a52b165f2da1c9b",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "가정위탁아동 1인 × 월 4만원(아동발달지원계좌로 입금)입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "개인 신청절차가 없으며, 가정위탁 양육보조금 지급시기와 동일하게 처리됩니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "가정위탁아동자립준비금지원",
   "howToApply": [
-    "신청불필요"
+    "신청 불요 / 가정위탁 양육보조금 지급시기와 동일",
+    "개인 신청절차 없음"
   ],
   "id": "gov24-361000000106",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +64,10 @@
   "sourceId": "361000000106",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 남구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 가정위탁아동 1인 × 월 4만원(아동발달지원계좌로 입금)",
-    "신청 기간: 신청불요/가정위탁 양육보조금 지급시기와 동일"
+    "가정위탁아동을 대상으로 자립준비금을 지원합니다.",
+    "가정위탁아동 1인당 월 4만 원을 아동발달지원계좌로 입금합니다.",
+    "별도의 개인 신청 절차는 필요하지 않습니다."
   ],
   "title": "가정위탁아동 자립준비금 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

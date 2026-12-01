@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시 수영구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,31 @@
   ],
   "documents": [],
   "eligibility": [
-    "수영구에 주민등록 되어 있는 모든 구민(거소 및 등록외국인 포함)"
+    "수영구에 주민등록 되어 있는 모든 구민 (거소 및 등록외국인 포함)"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "enrichedHash": "70ff4582272c80c4",
+  "exclusions": [
+    "개인형 이동장치 상해사망 및 상해후유장해 중 공유형 모빌리티 업체에서 대여한 개인형 이동장치는 미해당"
+  ],
+  "faq": [
+    {
+      "a": "별도의 신청 없이 수영구에 주민등록 시 자동으로 가입됩니다.",
+      "q": "어떻게 신청하나요?"
+    },
+    {
+      "a": "해당없음",
+      "q": "필요한 구비 서류가 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "수영구민안전보험",
   "howToApply": [
-    "신청불필요"
+    "해당 서비스는 신청 없이 자격대상자에게 자동적으로 제공됩니다."
   ],
   "id": "gov24-338000000396",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +62,10 @@
   "sourceId": "338000000396",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시 수영구에서 안내하는 지원사업입니다.",
-    "지원 내용: *온열질환 진단비: 약관에서 정하는 온열질환으로 진단 확정된 경우(개인당 1회에 한하여 보험금 지급) 10만원",
-    "신청 기간: 수영구에 주민등록 시 자동 가입(전입 시 자동가입 및 전출 시 자동해지)"
+    "수영구에 주민등록이 되어 있는 모든 구민은 별도의 신청 없이 자동으로 수영구민 안전보험에 가입됩니다.",
+    "전입 시 자동 가입되고 전출 시 자동 해지되며, 거소 및 등록외국인도 포함됩니다.",
+    "온열질환 진단비, 화상 수술비, 가스사고, 뺑소니/무보험차 상해, 자연재해 및 사회재난 등 다양한 항목을 보장합니다."
   ],
   "title": "수영구민 안전보험",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

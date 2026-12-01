@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시 기장군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,34 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "기장한우작목반 회원"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "84e112beb6e72b7d",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "밀기울 구입 시 보조금 50%를 지원합니다.",
+      "q": "지원 내용은 무엇인가요?"
+    },
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "언제 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "한우작목반발효사료자재지원",
   "howToApply": [
-    "방문신청"
+    "관할 군청 방문",
+    "상시신청"
   ],
   "id": "gov24-340000000114",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +62,10 @@
   "sourceId": "340000000114",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시 기장군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 밀기울 구입시 보조금 지원(50%)",
-    "신청 기간: 상시신청"
+    "부산광역시 기장군에서 한우 작목반 발효사료 자재 지원 사업을 진행합니다.",
+    "기장한우작목반 회원을 대상으로 밀기울 구입 시 보조금 50%를 지원합니다.",
+    "관할 군청에 방문하여 상시로 신청할 수 있습니다."
   ],
   "title": "한우 작목반 발효사료 자재 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

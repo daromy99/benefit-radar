@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시 부평구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,21 @@
   ],
   "documents": [],
   "eligibility": [
-    "만65세 이상 부평구에 거주하는 보훈예우수당 또는 참전명예수당을 지급받고 있는자에게 매 반기 5만원 지급"
+    "만65세 이상 부평구에 거주하는 자",
+    "보훈예우수당 또는 참전명예수당을 지급받고 있는자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d04754acce471e5d",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "건강생활지원수당",
   "howToApply": [
-    "신청불필요"
+    "신청 없이 자격대상자에게 자동적으로 제공됩니다."
   ],
   "id": "gov24-354000000114",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +52,10 @@
   "sourceId": "354000000114",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시 부평구에서 안내하는 지원사업입니다.",
-    "지원 내용: 만65세 이상 부평구에 거주하는 보훈예우수당 또는 참전명예수당을 지급받고 있는자에게 매 반기 5만원 지급",
-    "신청 기간: 신청없이 자격대상자에게 자동 지급"
+    "인천광역시 부평구에서 건강생활지원수당을 지원합니다.",
+    "만 65세 이상 부평구 거주자 중 보훈예우수당 또는 참전명예수당을 지급받는 자가 대상입니다.",
+    "매 반기 5만원이 자동 지급되며 별도의 신청이 필요 없습니다."
   ],
   "title": "건강생활지원수당",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

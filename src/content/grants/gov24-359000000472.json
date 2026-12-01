@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 동구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,30 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "의료기관에서 치매로 진단(치매 상병코드 : F00~ F03, G30중 하나 이상 해당) 받고 치매치료약을 복용하는 기준중위소득 120% 이하인 동구 주민(주민등록 기준)"
+  "documents": [
+    "지원신청서",
+    "통장 사본(대상지 본인 및 가족)",
+    "신청일로부터 직전 1년 이내에 발행된 치매치료제가 포함된 약 처방전 또는 약품명이 기재된 약국 영수증",
+    "소득재산 조사 동의서",
+    "행정정보 공동이용 사전 동의서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "의료기관에서 치매로 진단(치매 상병코드 : F00~ F03, G30중 하나 이상 해당) 받고 치매치료약을 복용하는 자",
+    "기준중위소득 120% 이하인 자",
+    "주민등록 기준 동구 주민"
+  ],
+  "enrichedHash": "ac5a68bb071e324a",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "치매치료관리비지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "주민등록 관할 보건소에 신청"
   ],
   "id": "gov24-359000000472",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +58,10 @@
   "sourceId": "359000000472",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 동구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원내역",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시 동구 주민을 대상으로 치매 치료관리비를 지원합니다.",
+    "의료기관에서 치매 진단을 받고 치료약을 복용하는 기준중위소득 120% 이하인 분이 대상입니다.",
+    "월 3만원, 연 36만원 상한 내에서 실비로 지원합니다."
   ],
   "title": "치매 치료관리비 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

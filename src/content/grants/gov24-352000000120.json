@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시 연수구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,30 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "영유아 건강검진 결과 통보서('심화평가 권고' 체크)",
+    "정밀검사 진료비 영수증",
+    "정밀검사 진료비 세부내역서",
+    "영유아 발달 정밀검사 결과통보서(또는 진단서 등) : 연수구보건소 홈페이지에서 양식 다운",
+    "입금통장 사본",
+    "지원대상자임을 확인할 수 있는 증빙서류(행정정보공동이용 동의서 생략)"
+  ],
   "eligibility": [
     "영유아 건강검진 발달평가(한국 영유아 발달선별검사 : K-DST)에서 '심화평가 권고'로 판정된 영유아"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c35398c6251050f2",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "영유아발달장애정밀검사비지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "방문신청 : 연수구보건소 2층 모자건강팀",
+    "정부24(혜택알리미) 온라인 신청 : 본인인증 후 구비서류 첨부"
   ],
   "id": "gov24-352000000120",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +60,10 @@
   "sourceId": "352000000120",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시 연수구에서 안내하는 지원사업입니다.",
-    "지원 내용: 영유아 기초건강관리 강화를 위해 발달평가 결과 '심화평가 권고' 판정자에게 발달 정밀검사비 지원",
-    "신청 기간: 상시신청"
+    "영유아 건강검진 발달평가에서 '심화평가 권고' 판정을 받은 영유아를 대상으로 발달 정밀검사비를 지원합니다.",
+    "인천광역시 연수구에 거주하는 대상자는 상시로 신청할 수 있습니다.",
+    "연수구보건소 방문 또는 정부24 온라인을 통해 신청할 수 있습니다."
   ],
   "title": "[연수구] 영유아 발달장애 정밀검사비 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

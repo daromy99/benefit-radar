@@ -1,10 +1,10 @@
 {
   "agency": "울산광역시 울주군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,34 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "동물복지차량을 이용하여 한우 수송을 한 관내 한우사육농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "9ce91e9b74020ae5",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "김해 20천원/두, 고령 40천원/두, 그외지역 50천원/두가 지원됩니다.",
+      "q": "지원금은 두당 얼마인가요?"
+    },
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "동물복지차량한우수송비지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "접수처 및 문의: 전국한우협회 울산광역시지회(052-262-5840)"
   ],
   "id": "gov24-373000000129",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +62,10 @@
   "sourceId": "373000000129",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "울산광역시 울주군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 동물복지차량 한우수송 장려금 지원 : 동물복지차량을 이용하여 한우 수송을 한 관내 한우사육농가에게 보조금 지원",
-    "신청 기간: 상시신청"
+    "울산광역시 울주군에서 동물복지차량을 이용해 한우를 수송한 관내 농가를 지원합니다.",
+    "김해 20천원/두, 고령 40천원/두, 그외지역 50천원/두의 수송 장려금을 보조합니다.",
+    "신청 기간은 상시 신청이며, 방문 신청으로 접수할 수 있습니다."
   ],
   "title": "동물복지차량 한우 수송비 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

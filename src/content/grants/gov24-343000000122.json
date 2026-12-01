@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시 서구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신청서",
+    "유공자증 또는 사본",
+    "통장사본(본인명의)",
+    "가족관계증명서",
+    "사망진단서 또는 사망자기준 기본증명서(원본)"
+  ],
   "eligibility": [
     "참전 유공자 유족"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "05ca7c7d889a5187",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "사망일로부터 6개월 이내에 상시신청이 가능합니다.",
+      "q": "신청 기간은 언제까지인가요?"
+    },
+    {
+      "a": "참전유공자 사망위로금 10만원 (1회)을 지원하며, 2027년부터 20만원으로 인상됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "참전유공자사망위로금지원",
   "howToApply": [
-    "방문신청"
+    "방문신청 (주소지 동 사무소 또는 복지정책과 4층)"
   ],
   "id": "gov24-343000000122",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +65,10 @@
   "sourceId": "343000000122",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시 서구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 참전유공자 사망위로금 10만원 (1회), 사망일로부터 6개월 이내 신청",
-    "신청 기간: 상시신청"
+    "대구광역시 서구에서 참전유공자 사망위로금을 지원합니다.",
+    "참전유공자 사망 시 사망위로금 10만원을 1회 지급하며, 2027년부터는 20만원으로 인상됩니다.",
+    "사망일로부터 6개월 이내에 주소지 동 사무소 또는 복지정책과로 방문하여 신청할 수 있습니다."
   ],
   "title": "참전유공자 사망위로금 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

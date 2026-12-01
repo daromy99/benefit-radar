@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시 달성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,24 +18,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "달성군 다둥이 가정",
-    "달성군에 주민등록을 둔 군민 중 최연소 자녀가 18세 이하인 2자녀 이상 가정",
-    "※ 부·모·자녀 중 2인 이상 달성군에 주민등록 조건"
+  "documents": [
+    "주민등록등본(달성군 소재)",
+    "가족관계증명서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "달성군에 주민등록을 둔 군민 중 최연소 자녀가 18세 이하인 2자녀 이상 가정",
+    "부·모·자녀 중 2인 이상 달성군에 주민등록 조건"
+  ],
+  "enrichedHash": "d5549ee186a6c344",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "다둥이가족숙박시설이용요금지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "인터넷 홈페이지에서 온라인 예약"
   ],
   "id": "gov24-348000000438",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +56,10 @@
   "sourceId": "348000000438",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시 달성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○육아지원서비스",
-    "신청 기간: 상시신청"
+    "대구광역시 달성군에서 다둥이 가족을 위한 숙박시설 이용요금 지원 사업을 안내합니다.",
+    "달성군에 주민등록을 둔 2자녀 이상 가정을 대상으로 합니다.",
+    "인터넷 홈페이지를 통해 상시 신청할 수 있습니다."
   ],
   "title": "다둥이 가족 숙박시설 이용요금  지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

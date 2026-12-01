@@ -1,10 +1,10 @@
 {
   "agency": "경기도 수원시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,33 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "소득인정액이 기준중위소득 32% 이하이면서 고소득.고재산 부양의무자가 없는 생계급여 수급자"
+  "documents": [
+    "사회보장급여 신청(변경)서",
+    "금융정보 등 제공 동의서",
+    "소득재산 신고서 및 관련 서류",
+    "통장사본",
+    "신분증",
+    "임대차계약서",
+    "소득신고서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "소득인정액이 기준중위소득 32% 이하이면서 고소득·고재산 부양의무자가 없는 생계급여 수급자",
+    "소득인정액 기준 충족 및 고소득(연 1.3억, 세전)·고재산(12억) 부양의무자가 없어야 함",
+    "소득인정액 기준이 기준중위소득 32% 이하"
+  ],
+  "enrichedHash": "b0f0d9165bb9b0ea",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "기초생활보장생계급여",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인 신청: 복지로(http://www.bokjiro.go.kr)",
+    "방문 신청: 거주지 관할 읍면동 주민센터에 방문 신청"
   ],
   "id": "gov24-374000000145",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +61,10 @@
   "sourceId": "374000000145",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 수원시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상 : 소득인정액이 기준중위소득 32% 이하이면서 고소득.고재산 부양의무자가 없는 생계급여 수급자",
-    "신청 기간: 상시신청"
+    "소득인정액이 기준중위소득 32% 이하인 가구를 대상으로 생계급여를 지원합니다.",
+    "기준 중위소득 32%에 해당하는 금액과 가구의 소득인정액과의 차액을 가구 단위로 매월 지급합니다.",
+    "상시로 신청할 수 있으며 복지로 온라인 신청 또는 거주지 관할 주민센터 방문 신청이 가능합니다."
   ],
   "title": "기초생활보장 생계급여",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

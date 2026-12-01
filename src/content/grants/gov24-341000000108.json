@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시 중구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,22 @@
   ],
   "documents": [],
   "eligibility": [
-    "장애인복지법에 따른 저소득 장애인 및 한부모가족지원법에 따른 한부모세대"
+    "장애인복지법에 따른 저소득 장애인",
+    "한부모가족지원법에 따른 한부모세대"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "dff2f7496c9d66bc",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득주민국민건강보험료지원",
   "howToApply": [
-    "방문신청"
+    "개인 신청절차 없음",
+    "건강보험공단 지원가능세대 통보받아 검토 후 결정"
   ],
   "id": "gov24-341000000108",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +52,10 @@
   "sourceId": "341000000108",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시 중구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 저소득 장애인 및 한부모 지원 세대의 건강보험료 본인분담금을 지원함",
-    "신청 기간: 상시신청"
+    "대구광역시 중구에서 저소득 주민 국민건강보험료를 지원합니다.",
+    "장애인복지법에 따른 저소득 장애인 및 한부모가족지원법에 따른 한부모세대가 대상입니다.",
+    "개인 신청 절차는 없으며 건강보험공단 지원가능세대 통보받아 검토 후 결정됩니다."
   ],
   "title": "중구 저소득 주민 국민건강보험료 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

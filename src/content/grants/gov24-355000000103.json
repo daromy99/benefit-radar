@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시 계양구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "지원대상 : 2024년 12월 31일까지 출생한 6세 미만의 둘째 이상 자녀 (※ 2021년까지는 셋째 이상 자녀)",
-    "지원자격 : 양육비 신청일 기준 부 또는 모가 계양구에 1년 이상 거주하며 지원대상 아동과 동일 세대 주민등록"
+  "documents": [
+    "신분증",
+    "통장 사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "2024년 12월 31일까지 출생한 6세 미만의 둘째 이상 자녀 (※ 2021년까지는 셋째 이상 자녀)",
+    "양육비 신청일 기준 부 또는 모가 계양구에 1년 이상 거주하며 지원대상 아동과 동일 세대 주민등록"
+  ],
+  "enrichedHash": "240e698f54a65d33",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "대상아동 1명당 월 10만원입니다.",
+      "q": "지원금액은 얼마인가요?"
+    },
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "다자녀가정양육비지원",
   "howToApply": [
-    "방문신청"
+    "관할 동 행정복지센터 방문접수"
   ],
   "id": "gov24-355000000103",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +65,10 @@
   "sourceId": "355000000103",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시 계양구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상 : 2024년 12월 31일까지 출생한 6세 미만의 둘째 이상 자녀 (※ 2021년까지는 셋째 이상 자녀)",
-    "신청 기간: 상시신청"
+    "인천광역시 계양구에서 다자녀가정 양육비 지원 사업을 안내하고 있습니다.",
+    "2024년 12월 31일까지 출생한 6세 미만의 둘째 이상 자녀를 대상으로 합니다.",
+    "대상 아동 1명당 월 10만 원을 지원합니다."
   ],
   "title": "다자녀가정 양육비 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

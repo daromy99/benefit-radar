@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시 부평구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "만65세 이상 국가유공자 또는 수권자로 지정된 유족에게 매월 12~13만원 지급"
+  "documents": [
+    "신청서",
+    "개인정보활용동의서",
+    "국가유공자증",
+    "통장사본",
+    "신분증"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "만 65세 이상 국가유공자 또는 수권자로 지정된 유족"
+  ],
+  "enrichedHash": "8cb1d0d716b0a129",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "전몰군경유족은 13만원, 그외 보훈대상자는 12만원을 매월 지급합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "보훈예우수당",
   "howToApply": [
-    "방문신청"
+    "주소지 행정복지센터 또는 구청 복지정책과 방문접수"
   ],
   "id": "gov24-354000000113",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +65,10 @@
   "sourceId": "354000000113",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시 부평구에서 안내하는 지원사업입니다.",
-    "지원 내용: 65세이상 국가유공자 또는 수권자로 지정된 유족에게 매월 12~13만원 지급",
-    "신청 기간: 상시신청"
+    "인천광역시 부평구에서 보훈예우수당을 상시신청으로 접수합니다.",
+    "만 65세 이상 국가유공자 또는 수권자로 지정된 유족을 대상으로 합니다.",
+    "전몰군경유족은 13만원, 그외 보훈대상자는 12만원을 매월 지급합니다."
   ],
   "title": "보훈예우수당",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

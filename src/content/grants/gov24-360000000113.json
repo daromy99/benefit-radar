@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 서구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "청구서",
+    "제품내역서(설명서)",
+    "지출증빙자료(입금증, 카드영수증 등)",
+    "세금계산서 등"
+  ],
   "eligibility": [
     "친환경인증 신규취득 농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "1d658ea3b65653fd",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청으로 진행됩니다.",
+      "q": "신청은 언제 할 수 있나요?"
+    },
+    {
+      "a": "인증 취득 후 시군구에 방문하여 개별 신청합니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "친환경농자재지원",
   "howToApply": [
-    "방문신청"
+    "인증취득 후 개별신청",
+    "방문 신청"
   ],
   "id": "gov24-360000000113",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +65,10 @@
   "sourceId": "360000000113",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 서구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 친환경인증 신규취득농가에 친환경비료 등 구입비 지원",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시 서구에서 친환경인증 신규취득 농가를 대상으로 친환경비료 등 구입비를 지원합니다.",
+    "신청 기간은 상시신청으로 진행됩니다.",
+    "인증 취득 후 개별적으로 방문하여 신청할 수 있습니다."
   ],
   "title": "친환경 농자재 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경기도 수원시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,29 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "체외(인공) 시술확인서(병원에서 발급)",
+    "처방전",
+    "약제비 상세내역서 및 약국영수증 (2개 이상 약 처방 시 약제비 상세 내역서 필수)",
+    "(여성)본인명의 통장사본"
+  ],
   "eligibility": [
     "난임부부 시술비 지원사업 대상자 중 해당 지원 회차의 정부 지원금 잔액이 남은 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "91a0d7ab133a7d1a",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "난임부부원외처방약제비지원영통구",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "해당 회차 시술 완료 후 관련 서류를 첨부하여 1개월 이내에 관할 보건소로 청구",
+    "온라인 신청: 정부24",
+    "방문 신청: 지원결정통지서 발급 받았던 관할 보건소 방문 신청(여성 주소지 기준)"
   ],
   "id": "gov24-374000000558",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +57,10 @@
   "sourceId": "374000000558",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 수원시에서 안내하는 지원사업입니다.",
-    "지원 내용: 난임 시술과 직접적 관련 있는 원외처방 약제비에 대해 정부지원금액 한도 내에서 지원",
-    "신청 기간: 상시신청"
+    "난임부부 시술비 지원사업 대상자 중 정부 지원금 잔액이 남은 분을 대상으로 합니다.",
+    "난임 시술과 직접 관련 있는 원외처방 약제비를 지원합니다.",
+    "해당 회차 시술 완료 후 1개월 이내에 관할 보건소 또는 정부24에서 신청할 수 있습니다."
   ],
   "title": "수원시 난임부부 원외처방 약제비 지원(영통구)",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

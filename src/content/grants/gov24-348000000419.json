@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시 달성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "❍ 지원대상 : 달성군 소재 수출 중소기업체(업체별 연간 300만원 한도 내)",
-    "❍ 지원분야 : 단기수출보험, 수출신용보증보험, 환변동보험"
+  "documents": [
+    "수출보험료 지원신청서",
+    "사업자등록증",
+    "원화통장사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "달성군 소재 수출 중소기업체"
+  ],
+  "enrichedHash": "2b4c37409518387c",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "수출보험료지원사업",
   "howToApply": [
-    "기타 온라인신청||직접입력"
+    "팩스 송부(Fax : 02-6234-1441)",
+    "사이버영업점에서 직접 신청 (사이버영업점 > 조회서비스 > 보험료지원사업 > 보험료지원사업신청)"
   ],
   "id": "gov24-348000000419",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +57,10 @@
   "sourceId": "348000000419",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시 달성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ❍ 사업기간 : 2024. 1. 1 ~ 12. 31.",
-    "신청 기간: 상시신청"
+    "대구광역시 달성군에서 관내 수출 중소기업을 대상으로 수출보험료를 지원합니다.",
+    "지원 분야는 단기수출보험, 수출신용보증보험, 환변동보험이며 기업별 연간 300만 원 한도 내에서 지원합니다.",
+    "신청 기간은 상시신청이며 예산 소진 시까지 진행됩니다."
   ],
   "title": "수출보험료 지원사업",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

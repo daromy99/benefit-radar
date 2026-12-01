@@ -1,10 +1,10 @@
 {
   "agency": "대전광역시 유성구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,22 @@
   ],
   "documents": [],
   "eligibility": [
-    "국가보훈처에 참전유공자로 등록된 자이면서 서구에 주민등록을 두고 거주하는 자"
+    "국가보훈처에 참전유공자로 등록된 자이면서 서구에 주민등록을 두고 거주하는 자",
+    "대전에서 2년 이상 주소와 계속 거주하는 만 100세 장수노인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "8a05548d87c7be74",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "참전유공자사망위로금지원",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 읍면동 주민센터에 방문 신청",
+    "관할 구청 방문"
   ],
   "id": "gov24-367000000117",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +52,10 @@
   "sourceId": "367000000117",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대전광역시 유성구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 대상 : 대전에서 2년 이상 주소와 계속 거주하는 만 100세 장수노인",
-    "신청 기간: 상시신청"
+    "대전광역시 유성구에서 참전유공자 사망위로금 지원 사업을 안내합니다.",
+    "신청기간은 상시신청입니다.",
+    "자세한 지원 내용과 신청 방법은 공식 공고에서 최종 확인하시기 바랍니다."
   ],
   "title": "참전유공자 사망위로금 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

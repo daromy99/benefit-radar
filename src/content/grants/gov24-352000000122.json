@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시 연수구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "65세이상의 연수구에 거주하고있는 참전유공자 및 사망한 참전유공자의 배우자",
-    "※ 65세 이상 : (2026년 기준) 1961년생 생일이 속한 달부터 대상"
+  "documents": [
+    "참전유공자 명예수당: 신분증, 국가보훈대상자 증 사본 등 증빙서류 1부, 계좌번호가 기재된 통장사본 1부",
+    "사망한 참전유공자 배우자수당: 신분증, (사망한 배우자의) 참전유공자 확인서류, 계좌번호가 기재된 통장사본 1부, 참전유공자의 사망사실을 확인할 수 있는 서류, 참전유공자와의 관계를 확인할 수 있는 서류"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "65세 이상의 연수구에 거주하고 있는 참전유공자 및 사망한 참전유공자의 배우자",
+    "65세 이상 기준: (2026년 기준) 1961년생 생일이 속한 달부터 대상"
+  ],
+  "enrichedHash": "392c82d49f28a448",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "참전유공자수당및사망위로금지원",
   "howToApply": [
-    "방문신청"
+    "구비서류 준비 (국가보훈대상자 증 사본 등 증빙서류, 계좌번호가 기재된 통장사본 1부 등)",
+    "관할 동 행정복지센터 방문하여 신청접수"
   ],
   "id": "gov24-352000000122",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +55,10 @@
   "sourceId": "352000000122",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시 연수구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 65세 이상의 연수구에 거주하고있는 참전유공자 및 배우자에게 수당 지원",
-    "신청 기간: 상시신청"
+    "인천광역시 연수구에 거주하는 65세 이상의 참전유공자 및 배우자에게 수당을 지원하는 사업입니다.",
+    "신청 기간은 상시신청으로 진행됩니다.",
+    "관할 동 행정복지센터에 방문하여 신청 접수할 수 있습니다."
   ],
   "title": "참전유공자수당 및 사망위로금 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

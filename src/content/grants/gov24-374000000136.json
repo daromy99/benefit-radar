@@ -1,10 +1,10 @@
 {
   "agency": "경기도 수원시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,26 +18,40 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "2026. 1. 1. 시행",
-    "수원시 거주 180일 이상인 첫째 자녀 이상 출산가정",
-    "수원시 거주 180일 이상인 넷째 자녀 이상 입양가정",
-    "※ 「수원시 자녀 출산ㆍ입양 지원금 지급 조례」일부개정 (2025. 11. 13.)",
-    "2026년 1월 1일 출산·입양한 자녀부터 적용하며, 2025년 12월 31일 이전 출산·입양한 자녀에 대하여는 이 조례를 개정함에도 불구하고 종전의 규정에 따름"
+  "documents": [
+    "신분증",
+    "통장사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "수원시 거주 180일 이상인 첫째 자녀 이상 출산가정",
+    "수원시 거주 180일 이상인 넷째 자녀 이상 입양가정"
+  ],
+  "enrichedHash": "51bf24badf3af0ab",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "첫째 50만원, 둘째 100만원, 셋째 200만원, 넷째 500만원, 다섯째이상 1,000만원이 지급됩니다.",
+      "q": "출산지원금은 자녀 순서에 따라 얼마가 지급되나요?"
+    },
+    {
+      "a": "넷째 300만원, 다섯째 이상 800만원이 지급됩니다.",
+      "q": "입양지원금은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출생입양지원금지급",
   "howToApply": [
-    "방문신청"
+    "방문 신청 : 주소지 행정복지센터",
+    "온라인 신청 : 정부 24(https://www.gov.kr) - 행복출산원스톱서비스"
   ],
   "id": "gov24-374000000136",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -56,10 +70,10 @@
   "sourceId": "374000000136",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 수원시에서 안내하는 지원사업입니다.",
-    "지원 내용: 2026. 1. 1. 시행",
-    "신청 기간: 상시신청"
+    "수원시에서 2026년 1월 1일 이후 출산 또는 입양한 가정에 지원금을 지급합니다.",
+    "지원 대상은 수원시 거주 180일 이상인 첫째 자녀 이상 출산가정 및 넷째 자녀 이상 입양가정입니다.",
+    "방문 신청은 주소지 행정복지센터에서, 온라인 신청은 정부 24를 통해 가능합니다."
   ],
   "title": "수원시 출생·입양 지원금 지급",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경기도 부천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,21 @@
   ],
   "documents": [],
   "eligibility": [
-    "농업인(농업경영체 등록) 및 농업회사법인"
+    "농업인(농업경영체 등록)",
+    "농업회사법인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "02ad5f2109d286b8",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "농업인농기계종합보험가입지원",
   "howToApply": [
-    "방문신청"
+    "지역 농협 방문 신청"
   ],
   "id": "gov24-386000000120",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +51,10 @@
   "sourceId": "386000000120",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 부천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 농기계종합보험 및 농업인안전보험 가입비 지원",
-    "신청 기간: 상시신청"
+    "부천시는 농업인과 농업회사법인을 대상으로 농기계종합보험 및 농업인안전보험 가입비를 지원합니다.",
+    "신청 기간은 상시 신청입니다.",
+    "지역 농협에 방문하여 신청할 수 있습니다."
   ],
   "title": "농업인 농기계 종합보험 가입 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

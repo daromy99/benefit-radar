@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시 중구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,25 +16,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "참전유공자*로서 사망일 현재 중구에 주소를 둔 사람에 대하여 그 유족에게 위로금(10만원) 지급",
-    "'참전유공자'란 다음 각 목의 어느 하나에 해당하는 사람임",
-    "「참전유공자 예우 및 단체설립에 관한 법률」 제2조제2호에 해당하는 사람으로서 같은 법 제5조에 따라 국가보훈처에 참전유공자로 등록된 사람",
-    "「국가유공자 등 예우 및 지원에 관한 법률」제4조제1항제4호 및 제7호에 해당하는 사람으로서 같은 법 제6조에 따라 국가보훈처에 등록된 사람"
+  "documents": [
+    "신청자(사망자 유족1인) 신분증",
+    "신청자(사망자 유족1인) 통장사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "참전유공자로서 사망일 현재 중구에 주소를 둔 사람의 유족",
+    "참전유공자 예우 및 단체설립에 관한 법률 제2조제2호에 해당하는 사람으로서 국가보훈처에 참전유공자로 등록된 사람",
+    "국가유공자 등 예우 및 지원에 관한 법률 제4조제1항제4호 및 제7호에 해당하는 사람으로서 국가보훈처에 등록된 사람"
+  ],
+  "enrichedHash": "fbce335db1b2f1ca",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "참전유공자사망위로금지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터에 방문합니다.",
+    "지원신청서를 작성하여 제출합니다."
   ],
   "id": "gov24-341000000107",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +56,10 @@
   "sourceId": "341000000107",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시 중구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 참전유공자사망위로금지원(20만원/인)",
-    "신청 기간: 상시신청"
+    "참전유공자 사망위로금 지원 사업은 대구광역시 중구에서 상시 신청을 받습니다.",
+    "사망일 현재 중구에 주소를 둔 참전유공자의 유족에게 위로금을 지급합니다.",
+    "거주지 관할 읍면동 주민센터를 방문하여 신청할 수 있습니다."
   ],
   "title": "참전유공자 사망위로금 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

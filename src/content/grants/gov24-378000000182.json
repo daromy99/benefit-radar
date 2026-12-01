@@ -1,10 +1,10 @@
 {
   "agency": "경기도 성남시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,23 @@
   ],
   "documents": [],
   "eligibility": [
-    "지원대상: 한부모가족지원사업 복지급여 대상자(에너지바우처 지원 대상 세대 제외)"
+    "성남시 거주 한부모가족지원사업 복지급여 대상자",
+    "해당 월 20일 저소득 한부모가족 자격유지자"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "enrichedHash": "b8813ee0538666e2",
+  "exclusions": [
+    "에너지바우처 지원 대상 세대"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득한부모가족냉난방비지원",
   "howToApply": [
-    "신청불필요"
+    "해당 서비스는 신청없이 자격대상자에게 자동적으로 제공됩니다."
   ],
   "id": "gov24-378000000182",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +54,10 @@
   "sourceId": "378000000182",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 성남시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상: 성남시 거주 한부모가족지원사업 복지급여 대상자(에너지바우처 지원 대상 세대 제외)",
-    "신청 기간: 해당 서비스는 신청없이 자격대상자에게 자동적으로 제공됩니다."
+    "성남시 거주 한부모가족지원사업 복지급여 대상자에게 가구당 월 50,000원의 냉난방비를 지원합니다.",
+    "에너지바우처 지원 대상 세대는 제외됩니다.",
+    "별도의 신청 없이 자격대상자에게 자동으로 제공됩니다."
   ],
   "title": "성남시 저소득 한부모가족 냉난방비 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

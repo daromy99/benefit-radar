@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시 제물포구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "치아홈메우기(만 14세 이하 아동) : 치아홈메우기 시술비 지원액 총액 중 본인부담금 지원",
-    "노인완전틀니 본인부담금 지원(만65세 이상) : 차상위 본인부담 경감대상자, 의료급여 수급권자(6개월 이상 관내 거주자)"
+  "documents": [
+    "노인 틀비 본인부담금 지원: 신청서 1부, 진료비 내역 영수증 1부, 입금계좌통장 사본 1부, 주민등록등본 1부, 의료급여자 또는 차상위본인부담경감대상자 확인증(해당자) 1부",
+    "치아홈메우기: 신청서 1부, 진료기록부 사본 1부, 입금계좌통장 사본 1부"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "치아홈메우기: 만 14세 이하 아동",
+    "노인완전틀니 본인부담금 지원: 만 65세 이상 중 차상위 본인부담 경감대상자, 의료급여 수급권자 (6개월 이상 관내 거주자)"
+  ],
+  "enrichedHash": "5bb23af0fd7607ad",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "생애주기별맞춤형구강보건서비스",
   "howToApply": [
-    "방문신청"
+    "보건소 구강보건실 방문예약 및 전화예약 후 방문 신청"
   ],
   "id": "gov24-350000000106",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +56,10 @@
   "sourceId": "350000000106",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시 제물포구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 구강보건 사업",
-    "신청 기간: 상시신청"
+    "인천광역시 제물포구에서 생애주기별 맞춤형 구강보건 서비스를 상시로 신청받습니다.",
+    "치아홈메우기와 노인완전틀니 본인부담금 등을 지원하는 사업입니다.",
+    "자세한 사항은 보건소 구강보건실로 방문 또는 전화로 예약하여 확인하시기 바랍니다."
   ],
   "title": "생애주기별 맞춤형 구강보건 서비스",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

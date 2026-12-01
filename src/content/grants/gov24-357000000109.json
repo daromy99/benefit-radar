@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시 강화군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,20 +20,25 @@
   ],
   "documents": [],
   "eligibility": [
-    "만65세이상 노인, 장애인, 한부모세대 등"
+    "건강보험 지역가입자 중 최저보험료 이하인 만65세 이상 노인",
+    "건강보험 지역가입자 중 최저보험료 이하인 장애인",
+    "건강보험 지역가입자 중 최저보험료 이하인 한부모세대"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "enrichedHash": "7abcf47d26251568",
+  "exclusions": [
+    "지방세 체납자"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득주민국민건강보험료지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "별도 신청 필요없음 (국민건강보험공단으로부터 매월 지원가능대상자 수신 후 지원여부 결정)"
   ],
   "id": "gov24-357000000109",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +57,10 @@
   "sourceId": "357000000109",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시 강화군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 건강보험 지역가입자 중 최저보험료 이하 만65세이상 노인, 장애인, 한부모세대 건강보험료 지원(지방세 체납자 제외)",
-    "신청 기간: 상시신청"
+    "인천광역시 강화군에서 저소득 주민을 대상으로 국민건강보험료를 지원합니다.",
+    "건강보험 지역가입자 중 최저보험료 이하인 만65세 이상 노인, 장애인, 한부모세대가 대상입니다.",
+    "개인이 별도로 신청할 필요 없이 국민건강보험공단으로부터 대상자를 수신하여 지원 여부를 결정합니다."
   ],
   "title": "저소득 주민 국민건강보험료 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

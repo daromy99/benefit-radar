@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시 부평구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,21 +20,23 @@
   ],
   "documents": [],
   "eligibility": [
-    "신생아의 부가 등록장애인으로 출산일 기준으로 1년 전부터 부평구에 주민등록을 두고 거주하고 있는 가정",
-    "※ 단, 여성장애인출산비용지원사업과 중복지급 불가"
+    "신생아의 부가 등록장애인인 가정",
+    "출산일 기준으로 1년 전부터 부평구에 주민등록을 두고 거주하고 있는 가정"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "enrichedHash": "9c9e42dcef5b03a5",
+  "exclusions": [
+    "여성장애인출산비용지원사업과 중복지급 불가"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인출산지원금지급",
   "howToApply": [
-    "방문신청"
+    "관할 행정복지센터 방문신청"
   ],
   "id": "gov24-354000000106",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +55,10 @@
   "sourceId": "354000000106",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시 부평구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 신생아의 부가 장애정도가 심한 장애인일 경우 70만원 이내, 장애정도가 심하지 않은 장애인일 경우 30만원 이내 지원",
-    "신청 기간: 상시신청"
+    "인천광역시 부평구에서 장애인 출산지원금을 상시 신청받고 있습니다.",
+    "신생아의 부가 장애 정도에 따라 70만원 이내 또는 30만원 이내로 지원합니다.",
+    "출산일 기준 1년 전부터 부평구에 주민등록을 두고 거주한 등록장애인 가정이 대상입니다."
   ],
   "title": "장애인 출산지원금 지급",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

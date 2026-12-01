@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시 옹진군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,25 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "국가보훈대상자로서 지급기준일 현재 군에 주민등록을 둔 만 65세 이상 대상자 및 유가족",
-    "보훈예우수당 지급(월 160,000원~170,000원)"
+  "documents": [
+    "지급신청서",
+    "통장사본 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "국가보훈대상자로서 지급기준일 현재 군에 주민등록을 둔 만 65세 이상 대상자 및 유가족"
+  ],
+  "enrichedHash": "b9f3fc927db19a7d",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "보훈예우수당신청",
   "howToApply": [
-    "방문신청"
+    "면사무소 방문 신청"
   ],
   "id": "gov24-358000000147",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +53,10 @@
   "sourceId": "358000000147",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시 옹진군에서 안내하는 지원사업입니다.",
-    "지원 내용: 보훈예우수당 지원(월 160,000원~170,000원)",
-    "신청 기간: 상시신청"
+    "인천광역시 옹진군에서 보훈예우수당 신청을 상시 접수합니다.",
+    "지원대상은 국가보훈대상자로서 지급기준일 현재 군에 주민등록을 둔 만 65세 이상 대상자 및 유가족입니다.",
+    "월 160,000원~170,000원의 보훈예우수당을 지원합니다."
   ],
   "title": "보훈예우수당 신청",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

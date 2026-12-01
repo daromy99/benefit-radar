@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시 미추홀구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,25 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "유공자증 1부",
+    "통장 사본 1부"
+  ],
   "eligibility": [
     "미추홀구에 주민등록을 두고 거주하는 65세 이상 국가보훈대상자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f860b02260fc78e7",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국가보훈대상자보훈예우수당지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 동 행정복지센터 방문 신청"
   ],
   "id": "gov24-351050000132",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "351050000132",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시 미추홀구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 65세 이상 국가보훈대상자에게 매월 11만원 지급(시비 6만원, 구비 5만원)",
-    "신청 기간: 상시신청"
+    "인천광역시 미추홀구에서 65세 이상 국가보훈대상자를 대상으로 보훈예우수당을 지원합니다.",
+    "미추홀구에 주민등록을 두고 거주하는 65세 이상 국가보훈대상자에게 매월 11만원을 지급합니다.",
+    "거주지 관할 동 행정복지센터를 방문하여 상시 신청할 수 있습니다."
   ],
   "title": "국가보훈대상자 보훈예우수당 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

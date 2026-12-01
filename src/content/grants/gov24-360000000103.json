@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 서구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "장애인등록을 한 산모나 배우자로 구성되었거나, 부부 모두 장애인인 가정",
-    "신생아 등의 출생일을 기준으로 지원받을 장애인이 1년 전부터 계속하여 서구 관내에 주민등록 두고 거주하여야 함"
+  "documents": [
+    "신분증",
+    "통장사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "장애인등록을 한 산모나 배우자로 구성된 가정, 또는 부부 모두 장애인인 가정",
+    "신생아 등의 출생일을 기준으로 지원받을 장애인이 1년 전부터 계속하여 서구 관내에 주민등록을 두고 거주한 경우"
+  ],
+  "enrichedHash": "117433e0b5d70bdf",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "장애 정도 및 성별에 따라 70-100만원의 출산지원금을 차등 지원합니다.",
+      "q": "출산지원금은 얼마를 지원받나요?"
+    },
+    {
+      "a": "거주지 관할 읍면동 주민센터에 방문하여 상시 신청할 수 있습니다.",
+      "q": "신청은 어떻게 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인가정출산지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "거주지 관할 읍면동 주민센터 방문"
   ],
   "id": "gov24-360000000103",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +65,10 @@
   "sourceId": "360000000103",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 서구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 장애인가정에서 아이를 출산한 경우 장애정도 및 성별에 따라 70-100만원의 출산지원금 차등 지원",
-    "신청 기간: 상시신청"
+    "장애인가정에서 아이를 출산한 경우 출산지원금을 차등 지원합니다.",
+    "지원 금액은 장애 정도와 성별에 따라 70~100만 원입니다.",
+    "상시로 거주지 관할 읍면동 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "장애인가정출산 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

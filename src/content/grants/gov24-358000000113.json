@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시 옹진군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,32 @@
   ],
   "documents": [],
   "eligibility": [
-    "도시지역에서 농업전업으로 옹진군 전입하고 농업경영체에 등록된 세대주(만20세 이상 65세 이하)"
+    "도시지역에서 농업전업으로 옹진군 전입하고 농업경영체에 등록된 세대주 (만 20세 이상 65세 이하)",
+    "타직종 겸업 불가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "3cb2f39efa21916a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "세대 4인 이상 1,200만원, 세대 2인~3인 720만원, 세대 1인 480만원이 지원됩니다.",
+      "q": "정착장려금은 얼마나 지원되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "귀농인지원",
   "howToApply": [
-    "방문신청"
+    "각 면사무소에서 귀농인 신고",
+    "군청에서 대상자 심의",
+    "귀농인 선정 후 면사무소에서 지원사업 신청서 작성"
   ],
   "id": "gov24-358000000113",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +62,10 @@
   "sourceId": "358000000113",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시 옹진군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 사업대상 : 도시지역에서 농업전업으로 옹진군 전입하고 농업경영체에 등록된 세대주(만 20세 이상 65세 이하), 타직종 겸업불가",
-    "신청 기간: 상시신청"
+    "인천광역시 옹진군에서 귀농인을 지원하는 사업입니다.",
+    "도시지역에서 옹진군으로 전입하여 농업경영체에 등록한 세대주를 대상으로 합니다.",
+    "정착장려금, 이사비용, 교육훈련비, 농업기반사업비 등을 지원합니다."
   ],
   "title": "귀농인 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

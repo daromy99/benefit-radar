@@ -1,10 +1,10 @@
 {
   "agency": "경기도 안양시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "임신증빙자료(임신확인서 또는 산모수첩)"
+  ],
   "eligibility": [
     "안양시 주민등록이 되어 있는 임신부로 지정병의원에서 검사시 지원"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7a991f791a7f5777",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "봄빛병원, 안양샘병원, 산본제일병원, 한림대성심병원, 유앤장 산부인과, 꽃과샘 산부인과, 필 산부인과입니다.",
+      "q": "지정의료기관은 어디인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "기형아검사비지원",
   "howToApply": [
-    "방문신청"
+    "주민등록거주지 보건소에서 임산부에게 기형아쿠폰 발급",
+    "보건소에서 쿠폰 발급 후 협약된 의료기관에서 기형아 검사 실시",
+    "의료기관은 보건소에 검사비 청구"
   ],
   "id": "gov24-383000000154",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "383000000154",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 안양시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 임신부 기형아검사비지원을 통해 임신에 따른 경제적 부담을 경감하고 건강한 분만을 유도",
-    "신청 기간: 상시신청"
+    "경기도 안양시는 임신부의 경제적 부담을 덜고 건강한 분만을 유도하기 위해 기형아검사비를 지원합니다.",
+    "안양시에 주민등록이 되어 있는 임신부를 대상으로 지정병의원에서 검사 시 지원합니다.",
+    "보건소에서 쿠폰을 발급받아 협약된 의료기관에서 기형아 검사를 받을 수 있습니다."
   ],
   "title": "기형아검사비 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

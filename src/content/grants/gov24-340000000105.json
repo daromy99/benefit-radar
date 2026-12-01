@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시 기장군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,29 @@
   ],
   "documents": [],
   "eligibility": [
-    "관내 거주하면서 관내 농지에서 원예(화훼) 작묵을 재배하는 작목반"
+    "관내 거주하면서 관내 농지에서 원예(화훼) 작목을 재배하는 작목반"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "cb90e3bbcbae6d7e",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "관할 군청을 방문하여 방문 신청할 수 있습니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "화훼농가포트지원",
   "howToApply": [
-    "방문신청"
+    "관할 군청 방문"
   ],
   "id": "gov24-340000000105",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +59,10 @@
   "sourceId": "340000000105",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시 기장군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 화훼용 포트(트레이 등) 구입비 일부 지원",
-    "신청 기간: 상시신청"
+    "부산광역시 기장군에서 화훼농가를 대상으로 포트 구입비를 일부 지원합니다.",
+    "관내에 거주하며 관내 농지에서 원예 및 화훼 작물을 재배하는 작목반이 신청할 수 있습니다.",
+    "신청 기간은 상시 신청이며, 관할 군청을 방문하여 신청하면 됩니다."
   ],
   "title": "화훼농가 포트 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

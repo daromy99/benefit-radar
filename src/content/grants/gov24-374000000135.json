@@ -1,10 +1,10 @@
 {
   "agency": "경기도 수원시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "저소득 법정한부모가족 고3학년 재학생(디딤씨앗 및 희망키움통장 등 자산형성지원사업 중복 참여 가구 제외)"
+  "documents": [
+    "두드림통장 지원사업 신청서",
+    "금융정보제공 동의서",
+    "개인정보제공 동의서"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "eligibility": [
+    "저소득 법정한부모가족 고3학년 재학생"
+  ],
+  "enrichedHash": "91b5ec5b16665524",
+  "exclusions": [
+    "디딤씨앗 및 희망키움통장 등 자산형성지원사업 중복 참여 가구"
+  ],
+  "faq": [
+    {
+      "a": "매월 3만원 이내 지급(1~12월)하며, 대상자가 3만원 입금 시 매칭형식으로 3만원을 지원합니다.",
+      "q": "지원 금액은 어떻게 되나요?"
+    },
+    {
+      "a": "매년 12월부터 1월 초까지 집중신청기간이며 상시신청도 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "자립지원두드림통장",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍·면·동 행정복지센터 방문하여 신청"
   ],
   "id": "gov24-374000000135",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +65,10 @@
   "sourceId": "374000000135",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 수원시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 법정 저소득 한부모가족 고3학년 자녀 중 2026년 고3 재학 예정자 매월 3만원 이내 지급(1~12월)",
-    "신청 기간: 집중신청기간: 매년 12월~1월 초 / 상시신청 가능"
+    "경기도 수원시에서 자립지원 두드림통장 사업을 진행합니다.",
+    "법정 저소득 한부모가족의 2026년 고3 재학 예정 자녀에게 매칭형식으로 지원합니다.",
+    "매년 12월부터 1월 초까지 집중신청기간이며 상시신청도 가능합니다."
   ],
   "title": "자립지원 두드림통장",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

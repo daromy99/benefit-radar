@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시 옹진군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,24 +17,30 @@
     "cash",
     "housing"
   ],
-  "documents": [],
+  "documents": [
+    "주거비 지급 신청서",
+    "월세 납부 증빙자료",
+    "월세계약서 사본",
+    "주택임대차계약신고필증",
+    "주민등록등본",
+    "통장사본 등"
+  ],
   "eligibility": [
     "관내 사회복지시설에서 사회복지사업에 종사하는 \"사회복지사 등\"",
-    "월세 임대차계약을 맺고, 주민등록 확정일자를 부여받거나 주택 임대차계약을 신고한 종사자",
-    "월세액의 50%, 최대 200,000원 지원"
+    "월세 임대차계약을 맺고, 주민등록 확정일자를 부여받거나 주택 임대차계약을 신고한 종사자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "38cd47bff1a221c3",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "사회복지시설종사자주거비지원",
   "howToApply": [
-    "직접입력"
+    "근무중인 사회복지시설의 장에게 신청"
   ],
   "id": "gov24-358000000152",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +59,10 @@
   "sourceId": "358000000152",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시 옹진군에서 안내하는 지원사업입니다.",
-    "지원 내용: 사회복지시설 종사자 도서벽지처우개선수당 및 주거비 지원",
-    "신청 기간: 상시신청"
+    "인천광역시 옹진군에서 사회복지시설 종사자를 위한 주거비를 지원합니다.",
+    "월세액의 50%, 최대 200,000원을 지원합니다.",
+    "신청기간은 상시신청입니다."
   ],
   "title": "사회복지시설 종사자 주거비 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

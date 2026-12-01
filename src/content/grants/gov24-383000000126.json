@@ -1,10 +1,10 @@
 {
   "agency": "경기도 안양시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,25 +18,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "졸업생 앨범비",
-    "저소득 한부모가족(급여지급대상가구) 자녀 초,중,고등학교 졸업생",
-    "동절기 난방비",
-    "저소득 한부모가족(급여지급대상가구) 세대"
+  "documents": [
+    "졸업앨범 구입 영수증 또는 통장이체내역 (졸업생 앨범비)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "저소득 한부모가족(급여지급대상가구) 초,중,고등학교 졸업생 자녀 (졸업생 앨범비)",
+    "저소득 한부모가족(급여지급대상가구) 세대 (동절기 난방비)"
+  ],
+  "enrichedHash": "680fb40f6fb12ccb",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득한부모가족생활안정지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "지자체(시군구)에서 대상 가구 선정"
   ],
   "id": "gov24-383000000126",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -56,10 +57,10 @@
   "sourceId": "383000000126",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 안양시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 졸업생앨범비 : 저소득 한부모가족(급여지급대상가구) 초중고등학교 졸업생 자녀에게 졸업앨범비 1인당 5만원 현금지원",
-    "신청 기간: 개인 신청절차 없음"
+    "저소득 한부모가족을 대상으로 생활안정 지원 사업을 시행합니다.",
+    "초·중·고등학교 졸업생 자녀에게 졸업앨범비 1인당 5만원을 현금으로 지원합니다.",
+    "저소득 한부모가족 세대에 동절기 난방비 월 10만원을 현금으로 지원합니다."
   ],
   "title": "저소득 한부모가족 생활안정 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

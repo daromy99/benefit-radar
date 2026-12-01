@@ -1,10 +1,10 @@
 {
   "agency": "울산광역시 울주군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,30 @@
   ],
   "documents": [],
   "eligibility": [
-    "전년도 어선원‧어선 재해보상보험을 가입하고 보험료를 납부한 관내 어선 선주, 전년도 어업인 재해보상보험을 가입하고 보험료를 납부한 관내 어업인"
+    "전년도 어선원·어선 재해보상보험을 가입하고 보험료를 납부한 관내 어선 선주",
+    "전년도 어업인 재해보상보험을 가입하고 보험료를 납부한 관내 어업인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "541a024b1796dabd",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "울산수산업협동조합에 방문하여 신청합니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "수산정책보험료지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청 (접수처: 울산수산업협동조합)"
   ],
   "id": "gov24-373000000118",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +60,10 @@
   "sourceId": "373000000118",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "울산광역시 울주군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 전년도 어선원·어선·어업인 재해보상보험료 자부담 일부 지원",
-    "신청 기간: 상시신청"
+    "전년도 어선원·어선·어업인 재해보상보험료 자부담 일부를 지원합니다.",
+    "상시 신청이 가능합니다.",
+    "방문 신청으로 접수합니다."
   ],
   "title": "수산정책보험료 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

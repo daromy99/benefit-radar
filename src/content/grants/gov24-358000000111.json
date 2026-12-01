@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시 옹진군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,25 @@
   ],
   "documents": [],
   "eligibility": [
-    "백령·대쳥면에 거주하며 PLS등록된 농약을 구입한 자"
+    "백령·대청면에 거주하며 PLS등록된 농약을 구입한 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f010c2018421f3db",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청이며, 예산 소진 시 서비스는 종료됩니다.",
+      "q": "신청 기간은 언제까지인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "서북도서농약지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청 (옹진군 관내 백령농협지점)"
   ],
   "id": "gov24-358000000111",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +55,10 @@
   "sourceId": "358000000111",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시 옹진군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 백령·대청 농가에 농림축산식품부 PLS등록 농약 구입시 일부 보조",
-    "신청 기간: 상시신청"
+    "백령 및 대청면에 거주하며 농림축산식품부 PLS등록 농약을 구입한 농가를 대상으로 일부 보조금을 지원합니다.",
+    "신청 기간은 상시 신청이나 예산 소진 시 서비스가 종료됩니다.",
+    "옹진군 관내 백령농협지점을 통해 방문 신청할 수 있습니다."
   ],
   "title": "서북도서 농약 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경기도 광명시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,29 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "보조금 교부신청서",
+    "세금계산서",
+    "톱밥구입 입금표",
+    "통장사본",
+    "지방보조사업 청렴이행서약서",
+    "지방세납세증명서"
+  ],
   "eligibility": [
     "광명시 소, 돼지 사육농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c82efef71d3fd93d",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "축분자원화톱밥지원",
   "howToApply": [
-    "방문신청"
+    "시청에 방문하여 신청서류 작성"
   ],
   "id": "gov24-390000000103",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +57,10 @@
   "sourceId": "390000000103",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 광명시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 소, 돼지 사육농가에 톱밥 지원으로 사육환경 개선",
-    "신청 기간: 상시신청"
+    "경기도 광명시는 소와 돼지 사육농가를 대상으로 톱밥을 지원합니다.",
+    "사육환경 개선을 위해 지원되며, 신청은 상시 가능합니다.",
+    "자세한 사항은 공식 공고에서 최종 확인하시기 바랍니다."
   ],
   "title": "축분자원화(톱밥) 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

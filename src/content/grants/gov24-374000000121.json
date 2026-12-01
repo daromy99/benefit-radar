@@ -1,10 +1,10 @@
 {
   "agency": "경기도 수원시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,42 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "85세 이상으로 수원시에 1년이상 거주하고 있는 기초연금 미수급 노인에게 지급"
+  "documents": [
+    "신청인 신분증",
+    "신청인 통장 사본",
+    "대리인 신분증 (대리 신청의 경우)",
+    "효사랑 지원금 지급신청서 (대리 신청의 경우 신청인의 서명 또는 도장 날인 필요)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "85세 이상 노인",
+    "수원시에 1년 이상 거주하고 있는 분",
+    "기초연금 미수급 노인"
+  ],
+  "enrichedHash": "40a0d734bba4b552",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "분기별(4월·7월·10월·12월)로 지급됩니다.",
+      "q": "언제 지급되나요?"
+    },
+    {
+      "a": "개인별 6만 원이 지급됩니다.",
+      "q": "얼마를 지원받나요?"
+    },
+    {
+      "a": "대리 신청이 가능하며, 대리인 신분증과 신청인의 서명 또는 도장이 날인된 효사랑 지원금 지급신청서 등이 필요합니다.",
+      "q": "대리 신청도 가능한가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "효사랑지원금지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "거주지 관할 동 행정복지센터 방문 신청 (대리신청 가능)"
   ],
   "id": "gov24-374000000121",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +72,10 @@
   "sourceId": "374000000121",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 수원시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 분기별(4월·7월·10월·12월), 개인별 6만원 지급",
-    "신청 기간: 상시신청"
+    "수원시는 85세 이상이며 1년 이상 거주한 기초연금 미수급 노인을 대상으로 효사랑 지원금을 지급합니다.",
+    "지원 금액은 분기별(4월·7월·10월·12월) 개인별 6만 원입니다.",
+    "신청 기간은 상시 신청이며, 거주지 관할 동 행정복지센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "수원시 효사랑 지원금 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

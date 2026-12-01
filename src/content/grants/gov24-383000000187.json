@@ -1,10 +1,10 @@
 {
   "agency": "경기도 안양시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,9 +16,13 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "소하천점용허가신청서",
+    "신분증",
+    "사업계획서",
+    "원상복구 계획서"
+  ],
   "eligibility": [
-    "대통령령으로 정하는 사업에 대한 점용료등의 감면",
     "재해 응급복구를 위한 사업",
     "관리청이 시행하는 소하천공사 및 그 밖에 소하천 관리를 위한 사업",
     "국가 또는 지방자치단체가 직접 시행하는 도로의 유지보수 공사를 위한 사업",
@@ -26,18 +30,19 @@
     "사립학교법에 따른 학교 법인이 사립학교를 설치 경영하기 위한 사업",
     "군 작전 또는 국가 안보를 위한 사업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4b82b4ad46a32950",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "소하천점용료및사용료감면",
   "howToApply": [
-    "방문신청"
+    "구비서류(소하천허가신청서, 신분증, 사업계획서, 원상복구 계획서)를 준비합니다.",
+    "방문하여 신청합니다."
   ],
   "id": "gov24-383000000187",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -56,10 +61,10 @@
   "sourceId": "383000000187",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 안양시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○소하천 점용료 감면기준",
-    "신청 기간: 상시신청"
+    "경기도 안양시에서 소하천 점용료 및 사용료 감면 사업을 상시 신청받습니다.",
+    "대통령령으로 정하는 재해 복구, 공익 사업, 학교 법인 등의 사업이 감면 대상에 해당합니다.",
+    "소하천점용허가신청서, 신분증, 사업계획서 등을 구비하여 방문 신청할 수 있습니다."
   ],
   "title": "소하천 점용료 및 사용료 감면",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 동구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,43 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "관내 첫째아 이상 출산가정(전남광주통합특별시 동구 출생신고 필수, 2026년 이후 출생아)"
+  "documents": [
+    "신분증",
+    "통장사본",
+    "가족관계증명서",
+    "등본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "관내 첫째아 이상 출산가정",
+    "전남광주통합특별시 동구 출생신고 필수",
+    "2026년 이후 출생아"
+  ],
+  "enrichedHash": "0dc761fb0774d76b",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "첫째아 이상 출산축하금 20만원을 일시금으로 지급합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "언제까지 신청할 수 있나요?"
+    },
+    {
+      "a": "신청 후 1달 이내에 지급됩니다.",
+      "q": "지급은 언제 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출산축하금",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "출산신고 후 주민등록 주소지 관할 읍면동 주민센터에 방문하여 신청",
+    "신청 후 1달 이내 대상자 신청 계좌에 직접 입금"
   ],
   "id": "gov24-359000000102",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +73,10 @@
   "sourceId": "359000000102",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 동구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 첫째아 이상 출산축하금 20만원 지급(일시금, 2026년 이후 출생아)",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시 동구에서 관내 첫째아 이상 출산가정을 대상으로 출산축하금을 지원합니다.",
+    "2026년 이후 출생아를 대상으로 일시금 20만원을 지급합니다.",
+    "주민등록 주소지 관할 읍면동 주민센터에 방문하여 상시 신청할 수 있습니다."
   ],
   "title": "동구 출산축하금",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

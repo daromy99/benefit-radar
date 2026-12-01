@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시 남동구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,41 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "국민기초생활수급자(생계,의료) 중 재가중증장애인"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "eligibility": [
+    "국민기초생활수급자(생계, 의료) 중 재가 중증장애인"
+  ],
+  "enrichedHash": "9d1fe3bfbd1fb7af",
+  "exclusions": [
+    "국민기초생활보장법 제32조(보장시설) 입소 장애인"
+  ],
+  "faq": [
+    {
+      "a": "별도의 개인 신청절차 없이 직권신청을 통해 대상자로 선정됩니다.",
+      "q": "개인이 직접 신청해야 하나요?"
+    },
+    {
+      "a": "기존 장애인연금 및 장애아동수당 외 월 3만원을 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "관할 행정복지센터 또는 장애인지원과(032-453-2576)에 문의하시기 바랍니다.",
+      "q": "문의처는 어디인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "재가중증장애인생계보조수당",
   "howToApply": [
-    "신청불필요"
+    "지원대상 및 자격 확인(직권신청 적합여부 검토)",
+    "대상자 결정",
+    "재가 중증장애인 생계보조수당 제공"
   ],
   "id": "gov24-353000000111",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +69,10 @@
   "sourceId": "353000000111",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시 남동구에서 안내하는 지원사업입니다.",
-    "지원 내용: 1. 서비스 신청방법",
-    "신청 기간: 상시신청"
+    "인천광역시 남동구에서 재가 중증장애인 생계보조수당을 지원합니다.",
+    "국민기초생활수급자(생계, 의료) 중 재가 중증장애인에게 월 3만 원을 지원합니다.",
+    "별도의 개인 신청 절차 없이 직권신청을 통해 대상자로 선정됩니다."
   ],
   "title": "재가 중증장애인 생계보조수당",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

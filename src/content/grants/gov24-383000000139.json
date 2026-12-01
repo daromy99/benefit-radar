@@ -1,10 +1,10 @@
 {
   "agency": "경기도 안양시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,40 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "지원 대상: 안양시에 입양 신고일을 기준으로 1년 이상 주민등록을 두고 「국내입양에 관한 특별법」에 따라 아동을 입양한 가정"
+  "documents": [
+    "입양아동 양육보조금 등 신청서 1부(입양특례법 시행규칙 별지 제15호 서식)",
+    "입양축하금 등 지급신청서 1부(안양시 입양가정 지원 조례 별지 제1호 서식)",
+    "입양 확정증명원(가정법원 발급)",
+    "가족관계증명서 1부",
+    "장애아동임을 증명하는 서류 1부(장애아동을 입양하는 가정에 한함)",
+    "신청인 예금통장 사본 1부"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "안양시에 입양 신고일을 기준으로 1년 이상 주민등록을 둔 가정",
+    "「국내입양에 관한 특별법」에 따라 아동을 입양한 가정"
+  ],
+  "enrichedHash": "2d687f15b8e8e2e0",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "입양아동 1명당 첫째아 300만원, 둘째아 400만원, 셋째아 이상 500만원, 장애아동인 경우 500만원을 지원합니다.",
+      "q": "지원금액은 어떻게 되나요?"
+    },
+    {
+      "a": "입양신고 후 6개월 이내에 신청해야 합니다.",
+      "q": "언제까지 신청해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "입양아동입양축하금지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "입양신고 후 6개월 이내 신청",
+    "관할지 주민센터로 방문하여 신청"
   ],
   "id": "gov24-383000000139",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +68,10 @@
   "sourceId": "383000000139",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 안양시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 입양가정에 입양 축하금 지원",
-    "신청 기간: 상시신청"
+    "경기도 안양시에서 입양가정을 대상으로 입양축하금을 지원합니다.",
+    "안양시에 입양 신고일 기준 1년 이상 주민등록을 두고 입양한 가정이 대상입니다.",
+    "입양아동 1명당 순번에 따라 금액이 지원되며 입양신고 후 6개월 이내에 신청해야 합니다."
   ],
   "title": "입양아동 입양축하금 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

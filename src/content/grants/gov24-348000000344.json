@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시 달성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,43 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "GAP농산물우수관리인증서",
+    "재배내역",
+    "신청 수수료·심사원 출장비 세금계산서(영수증)",
+    "입금통장내역",
+    "통장사본 등"
+  ],
   "eligibility": [
+    "달성군 관내 주민등록주소 및 농경지를 두고 「농수산물 품질관리법」 제6조 및 제7조에 따라 GAP 인증을 받은 농업인",
     "농업인, 농업법인, 작목반 등"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "0d0d603cc9959238",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "GAP 인증에 소요되는 신청 수수료와 심사원 출장비가 지원됩니다.",
+      "q": "어떤 수수료가 지원되나요?"
+    },
+    {
+      "a": "거주지 관할 읍면동 주민센터에 방문하여 사업신청서를 제출하면 됩니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "농산물인증수수료지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터 방문",
+    "사업신청서 제출"
   ],
   "id": "gov24-348000000344",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +71,10 @@
   "sourceId": "348000000344",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시 달성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 달성군 관내 주민등록주소 및 농경지를 두고 「농수산물 품질관리법」 제6조 및 제7조에 따라 GAP 인증을 받은 농업인에게 GAP 인증에 소요되는 수수료(신청 수수료, 심사원 출장비) 지원",
-    "신청 기간: 상시신청"
+    "대구광역시 달성군에서 GAP 인증을 받은 농업인을 대상으로 인증수수료를 지원합니다.",
+    "지원 대상은 달성군 관내에 주민등록 주소와 농경지를 둔 농업인, 농업법인, 작목반 등입니다.",
+    "신청 기간은 상시신청이며, 거주지 관할 읍면동 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "농산물 인증수수료 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시 수영구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,30 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "협약병원에서 진단검사 또는 감별검사가 필요한 자 중 만 60세 이상, 소득재산 조사 결과 소득인정액 기준 중위소득 120% 이하인 자"
+  "documents": [
+    "(공통) 치매검사비 지원 신청서",
+    "(공통) 대상자 및 배우자 소득재산 조사 동의서",
+    "(필요시) 최근 3개월 내 발급한 주민등록등･초본 (치매안심센터 미등록자일 경우)",
+    "(필요시) 행정정보 공동이용 사전동의서 (보호자로 등록되지 않은 가족의 소득을 판단해야 할 경우)",
+    "(필요시) 대상자 본인명의의 통장사본 1부 (기초생활수급권자의 건강생활비 차감내역 지원할 경우)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "협약병원에서 진단검사 또는 감별검사가 필요한 자",
+    "만 60세 이상인 자",
+    "소득재산 조사 결과 소득인정액 기준 중위소득 120% 이하인 자"
+  ],
+  "enrichedHash": "f91f8daa40f1bad3",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "치매진단감별검사비지원",
   "howToApply": [
-    "신청불필요"
+    "해당 서비스는 신청없이 자격대상자에게 자동적으로 제공됩니다."
   ],
   "id": "gov24-338000000400",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +58,10 @@
   "sourceId": "338000000400",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시 수영구에서 안내하는 지원사업입니다.",
-    "지원 내용: 지원 대상자가 치매안심센터 협약병원에서 치매 검사 시행, 검사비는 병원에서 치매안심센터에 별도 청구(지원액 초과분은 대상자 본인 부담)",
-    "신청 기간: 상시신청"
+    "부산광역시 수영구에서 치매진단(감별)검사비를 지원합니다.",
+    "만 60세 이상이면서 중위소득 120% 이하인 대상자가 협약병원에서 검사를 받으면 지원됩니다.",
+    "상시 신청이 가능하며 자격 대상자에게 자동적으로 제공됩니다."
   ],
   "title": "치매진단(감별)검사비 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

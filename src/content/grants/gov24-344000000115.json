@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시 남구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,29 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "남구에 주소를 두고 보훈청에 등록된 독립유공자 및 유족 등"
+  "documents": [
+    "의료비 청구서",
+    "의료비 영수증",
+    "통장",
+    "신분증"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "eligibility": [
+    "남구에 주소를 두고 보훈청에 등록된 독립유공자 및 유족 등 (남구 거주 독립유공자 및 선순위 유족, 배우자 포함)"
+  ],
+  "enrichedHash": "b98f45fdebfbe1a0",
+  "exclusions": [
+    "의료급여 1종 수급권자"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국가유공자및유족의료비지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "관할 구청 방문"
   ],
   "id": "gov24-344000000115",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +57,10 @@
   "sourceId": "344000000115",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시 남구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 서비스 내용: 독립유공자 및 그 유족 중 선순위자 가구 의료비 지원(의료급여 1종 수급권자 제외)",
-    "신청 기간: 상시신청"
+    "대구광역시 남구에서 국가유공자 및 유족을 대상으로 의료비를 지원합니다.",
+    "가구당 연 150만원 범위 내에서 의료비 실비를 지원합니다.",
+    "관할 구청을 방문하여 연내 상시 신청할 수 있습니다."
   ],
   "title": "국가유공자 및 유족 의료비 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

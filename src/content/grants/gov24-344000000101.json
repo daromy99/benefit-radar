@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시 남구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,25 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "자립정착금 사용계획서",
+    "통장사본"
+  ],
   "eligibility": [
     "만 18세 이후 보호가 종료된 아동복지시설 및 가정위탁 보호종료아동"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "35e67df9352d155a",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "아동복지시설퇴소자지원",
   "howToApply": [
-    "방문신청"
+    "퇴소(예정)한 아동복지시설 또는 가정위탁지원센터를 통해 방문 신청"
   ],
   "id": "gov24-344000000101",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "344000000101",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시 남구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 만 18세 이후 보호가 종료된 아동복지시설 및 가정위탁 보호종료아동에게 자립정착금 지원",
-    "신청 기간: 상시신청"
+    "만 18세 이후 보호가 종료된 아동복지시설 및 가정위탁 보호종료아동을 지원합니다.",
+    "자립정착금을 지원하는 사업으로 상시 신청이 가능합니다.",
+    "퇴소(예정)한 아동복지시설 또는 가정위탁지원센터를 통해 방문 신청할 수 있습니다."
   ],
   "title": "아동복지시설 퇴소자 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

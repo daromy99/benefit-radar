@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시 남구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,27 +18,29 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "의료급여 수급권자가 아닌 남구주민 중 보험료의 매월 부과금액이 보건복지부가 정한 최저 보험료 이하인 세대",
-    "국민건강보험공단 남구지역 가입자 중 다음 각호의 어느 하나에 해당하는 세대",
     "주민등록상 만65세이상 노인만 거주하는 세대",
-    "「장애인 복지법」에 따라 등록한 장애인이 있는 세대",
-    "「한부모 가족지원법」에 의한 모자,부자가정이 있는 세대",
+    "장애인 복지법에 따라 등록한 장애인이 있는 세대",
+    "한부모 가족지원법에 의한 모자,부자가정이 있는 세대",
     "그 밖에 보험료 지원이 필요하다고 대구광역시 남구청장이 인정한 세대"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "3e34a8ae7243ebf2",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득층국민건강보험료지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "매월 국민건강보험공단에서 명단을 통보받은 후 선정기준 적합여부 판단하여 지원대상자 선정"
   ],
   "id": "gov24-344000000106",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -57,10 +59,10 @@
   "sourceId": "344000000106",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시 남구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 의료급여 수급권자에 해당하지 않는 저소득주민에게 국민건강보험료 및 노인장기요양보험료를 지원함으로써 구민들의 건강증진과 복지 향상을 도모",
-    "신청 기간: 상시신청"
+    "의료급여 수급권자에 해당하지 않는 저소득주민에게 국민건강보험료 및 노인장기요양보험료를 지원합니다.",
+    "대구광역시 남구에 거주하며 최저 보험료 이하인 세대 등이 지원 대상입니다.",
+    "개인 신청 절차는 없으며, 매월 명단을 통보받아 선정합니다."
   ],
   "title": "저소득층 국민건강보험료 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시 강화군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "본인부담금(지불) 영수증",
+    "통장사본"
+  ],
   "eligibility": [
     "인천시에 주민등록을 둔 산모신생아 건강관리서비스 이용자",
     "기준중위소득 150% 이하 출산가정"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "8eb9577451e26392",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "보건소 모자보건실에 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "산모신생아건강관리본인부담금지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "보건소 모자보건실 방문 신청"
   ],
   "id": "gov24-357000000107",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +65,10 @@
   "sourceId": "357000000107",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시 강화군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 산모신생아 건강관리사 지원 후 정부지원금 제외 본인부담금 일부 지원",
-    "신청 기간: 상시신청"
+    "인천광역시 강화군에서 산모·신생아 건강관리 본인부담금을 지원합니다.",
+    "인천시에 주민등록을 두고 기준중위소득 150% 이하인 출산가정의 산모신생아 건강관리서비스 이용자가 대상입니다.",
+    "상시로 보건소 모자보건실에 방문하여 신청할 수 있습니다."
   ],
   "title": "산모·신생아 건강관리 본인부담금 지원(강화군)",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

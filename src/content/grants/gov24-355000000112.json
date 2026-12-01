@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시 계양구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,25 +20,31 @@
     "cash",
     "loan"
   ],
-  "documents": [],
+  "documents": [
+    "사업자등록증",
+    "사업장 및 거주주택 임차계약서",
+    "납세증명서(국세, 지방세) 등"
+  ],
   "eligibility": [
     "담보력이 없는 소상공인",
-    "소상공인 정의 : 소기업 중 상시근로자 10인(5인) 미만 기업",
-    "업종별 3년 평균 매출 10억원 ~ 120억원 이하",
-    "제조업, 광업, 건설업, 운수업은 10인 미만, 기타 업종은 5인 미만"
+    "소기업 중 상시근로자 10인(5인) 미만 기업",
+    "제조업, 광업, 건설업, 운수업은 10인 미만, 기타 업종은 5인 미만",
+    "업종별 3년 평균 매출 10억원 ~ 120억원 이하"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "19910df863588fdb",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "소상공인특례보증",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "1. 특례보증 방문 신청접수 -> 인천신용보증재단 계양지점 (☏ 542-3911)",
+    "2. 서류심사 및 보증서 발행 -> 계양구청 및 인천신용보증재단",
+    "3. 대출실행(은행)"
   ],
   "id": "gov24-355000000112",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -57,10 +63,10 @@
   "sourceId": "355000000112",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시 계양구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 사업개요",
-    "신청 기간: 상시신청"
+    "담보력이 없는 계양구 소상공인을 대상으로 은행대출을 지원합니다.",
+    "업체당 보증한도는 3천만원 이내이며, 보증기간은 5년입니다.",
+    "인천신용보증재단 계양지점에서 상시 방문 신청할 수 있습니다."
   ],
   "title": "소상공인 특례보증",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

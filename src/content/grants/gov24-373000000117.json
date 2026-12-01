@@ -1,10 +1,10 @@
 {
   "agency": "울산광역시 울주군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,41 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "가축사육업 허가 또는 등록증",
+    "가축사육업 허가, 등록증의 기재된 소재지의 건축물대장 및 가설건축물 필증 각 1부(임대시 임대차 계약서 또는 사용대차 계약서 첨부)",
+    "토지대장 1부",
+    "경영체 등록확인서 1부",
+    "축사 CCTV 설치예상 장소 사진 1부",
+    "축사 CCTV 설치 견적서 1부",
+    "지방세 납세 증명서 1부",
+    "무허가 축사 적법화 이행농가 확약서(해당 농가일시)1부"
+  ],
   "eligibility": [
     "가축사육업 등록·허가된 한우 사육농가",
     "축사면적 250㎡ 미만 소규모 가축사육농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5fb70104cae3bcec",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "구비서류 지참 후 읍·면 행정복지센터 방문 신청",
+      "q": "어떻게 신청하나요?"
+    },
+    {
+      "a": "상시신청",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "축사cctv설치지원",
   "howToApply": [
-    "방문신청"
+    "구비서류 지참"
   ],
   "id": "gov24-373000000117",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +69,10 @@
   "sourceId": "373000000117",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "울산광역시 울주군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 축사 CCTV 지원사업",
-    "신청 기간: 상시신청"
+    "울산광역시 울주군에서 관내 한우 사육농가를 대상으로 축사 CCTV 설치 비용을 지원합니다.",
+    "상시 신청이 가능하며 구비서류를 지참해 읍·면 행정복지센터를 방문해 신청할 수 있습니다.",
+    "정확한 지원 금액과 조건 등은 공식 공고를 통해 최종 확인하시기 바랍니다."
   ],
   "title": "축사 CCTV 설치 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

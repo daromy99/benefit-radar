@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시 부평구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,19 @@
   "eligibility": [
     "생계, 의료급여 수급자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "231de546036b1bd9",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "기초생활수급자쓰레기처리지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "쓰레기봉투 및 납부필증 수령 필요시 동 행정복지센터 방문"
   ],
   "id": "gov24-354000000103",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +51,10 @@
   "sourceId": "354000000103",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시 부평구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 생계, 의료급여 수급자에게 쓰레기봉투 월 1인당 20리터, 음식물류 폐기물 납부필증 월 1인당 10리터 지원",
-    "신청 기간: 상시신청"
+    "생계 및 의료급여 수급자를 대상으로 쓰레기 처리를 지원합니다.",
+    "월 1인당 쓰레기봉투 20리터와 음식물류 폐기물 납부필증 10리터를 지원합니다.",
+    "개인 신청 절차는 없으며 수령 필요 시 동 행정복지센터를 방문해야 합니다."
   ],
   "title": "기초생활수급자 쓰레기 처리 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

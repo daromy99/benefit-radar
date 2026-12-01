@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시 수영구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,40 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "사회적 약자임을 증명하는 서류",
+    "보조금 신청서",
+    "통장사본 및 신분증",
+    "진료비영수증·장례확인서 등 증빙자료"
+  ],
   "eligibility": [
     "동물등록(내장형, 외장형)을 완료한 반려동물을 양육하고 있는 수영구 거주 중인 사회적약자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b99720a2fa908061",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "예방접종 등 진료행위와 수술 등 질병 치료에 소요된 비용의 75%를 최대 15만원까지 지원합니다.",
+      "q": "진료비는 얼마나 지원되나요?"
+    },
+    {
+      "a": "허가받은 동물장묘업체 이용 장례비를 최대 20만원 이내로 지원합니다.",
+      "q": "장례비는 얼마나 지원되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "사회적약자반려동물진료비장례비지원사업",
   "howToApply": [
     "방문신청"
   ],
   "id": "gov24-338000000427",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +70,10 @@
   "sourceId": "338000000427",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시 수영구에서 안내하는 지원사업입니다.",
-    "지원 내용: - 진료비 : 예방접종 등 진료행위와 수술 등 질병 치료에 소요된 비용의 75% 지원(최대 15만원)",
-    "신청 기간: 상시신청"
+    "부산광역시 수영구에서 사회적약자 반려동물 진료비 및 장례비 지원사업을 상시신청으로 진행합니다.",
+    "진료비는 예방접종 및 질병 치료 비용의 75%(최대 15만원)를 지원합니다.",
+    "장례비는 허가받은 동물장묘업체 이용 시 최대 20만원 이내로 지원합니다."
   ],
   "title": "사회적약자 반려동물 진료비, 장례비 지원사업",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

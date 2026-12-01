@@ -1,10 +1,10 @@
 {
   "agency": "대전광역시 서구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,24 +18,24 @@
   ],
   "documents": [],
   "eligibility": [
-    "야생동물에 의한 농작물 피해 보상금 지원",
-    "지원대상: 야생동물에 의한 농작물 등을 피해입은 농·임업인",
-    "신청방법: 관할 행정복지센터 방문하여 피해발생 신고서 작성",
-    "지원요건: 대전광역시 서구 관내에서 경작 또는 재배된 농작물, 산림작물에 직접 피해가 발생하는 경우",
-    "(단, 과수시설, 농작물시설, 묘지 및 인·축 피해 그 밖에 시설물 피해는 지원 불가)"
+    "야생동물에 의한 농작물 등을 피해입은 농·임업인",
+    "대전광역시 서구 관내에서 경작 또는 재배된 농작물, 산림작물에 직접 피해가 발생하는 경우"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "enrichedHash": "b1a7a74a18099327",
+  "exclusions": [
+    "과수시설, 농작물시설, 묘지 및 인·축 피해 그 밖에 시설물 피해는 지원 불가"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "야생동물에의한농작물등피해지원",
   "howToApply": [
-    "방문신청"
+    "관할 행정복지센터 방문",
+    "피해발생 신고서 작성"
   ],
   "id": "gov24-366000000120",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +54,10 @@
   "sourceId": "366000000120",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대전광역시 서구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 야생동물에 의한 농작물 피해 보상금 지원",
-    "신청 기간: 상시신청"
+    "대전광역시 서구에서 야생동물로 인해 농작물 피해를 입은 농·임업인을 지원합니다.",
+    "관내에서 직접 피해가 발생한 농작물과 산림작물을 대상으로 보상금을 지원합니다.",
+    "상시 신청이 가능하며 관할 행정복지센터에 방문하여 피해발생 신고서를 작성하면 됩니다."
   ],
   "title": "야생동물에 의한 농작물 등 피해 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

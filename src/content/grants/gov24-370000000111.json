@@ -1,10 +1,10 @@
 {
   "agency": "울산광역시 남구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "참전유공자 명예수당 : 울산 남구 거주 중인 만65세 이상의 참전유공자",
-    "보훈명예수당: 울산 남구 거주 중인 만65세 이상의 국가보훈대상자"
+  "documents": [
+    "신분증",
+    "국가보훈증",
+    "본인명의의 통장사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "울산 남구 거주 중인 만 65세 이상의 참전유공자",
+    "울산 남구 거주 중인 만 65세 이상의 국가보훈대상자"
+  ],
+  "enrichedHash": "c64e42cfc9bd2bff",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매월 25일 신청인의 예금계좌로 입금됩니다.",
+      "q": "수당은 언제 지급되나요?"
+    },
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "명예수당지급",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "행정복지센터로 명예수당 신청"
   ],
   "id": "gov24-370000000111",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +64,10 @@
   "sourceId": "370000000111",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "울산광역시 남구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 참전유공자 명예수당 : 울산 남구 거주 중인 만65세 이상의 참전 유공자에게 월 15~22만원 지원",
-    "신청 기간: 상시신청"
+    "울산광역시 남구에서 거주 중인 만 65세 이상 참전유공자와 국가보훈대상자에게 명예수당을 지원합니다.",
+    "참전유공자 명예수당은 월 15~22만원, 보훈명예수당은 월 15만원을 지원합니다.",
+    "신청기간은 상시신청이며, 행정복지센터로 방문하여 신청할 수 있습니다."
   ],
   "title": "명예수당 지급",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

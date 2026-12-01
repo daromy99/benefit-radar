@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시 기장군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,30 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "입학준비금 신청일 기준 우리군에 주소를 두고, 2019년 1월 1일 이후 어린이집 입학한 영유아 중 부모가 부담하는 입학준비금 납부 아동"
+  "documents": [
+    "지원신청서",
+    "통장사본",
+    "재원증명서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "입학준비금 신청일 기준 기장군에 주소를 둔 영유아",
+    "2019년 1월 1일 이후 어린이집 입학한 영유아",
+    "부모가 부담하는 입학준비금 납부 아동"
+  ],
+  "enrichedHash": "1abc722a9ef7c9af",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "어린이집신입생입학준비금지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "주민센터(관외 어린이집): 거주지 관할 읍면동 주민센터에 방문 신청",
+    "기타(관내 어린이집): 관내 어린이집을 통해 신청"
   ],
   "id": "gov24-340000000112",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +60,10 @@
   "sourceId": "340000000112",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시 기장군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 입학준비금 신청일 기준 기장군에 주소를 두고, 2019년 1월 1일 이후 어린이집 입학한 영유아 중 부모가 부담하는 입학준비금 납부 아동대상으로 입학준비금 1인당 10만원 지급",
-    "신청 기간: 상시신청"
+    "부산광역시 기장군에서 어린이집 신입생 입학준비금 지원 사업을 진행합니다.",
+    "신청일 기준 기장군에 주소를 두고 2019년 1월 1일 이후 어린이집에 입학한 영유아 중 부모가 입학준비금을 납부한 아동이 대상입니다.",
+    "입학준비금은 1인당 10만 원이 지급되며 상시 신청할 수 있습니다."
   ],
   "title": "어린이집 신입생 입학준비금 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 남구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,39 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "전남광주통합특별시(남구)에 주민등록을 두고 거주하는 65세 이상 참전유공자"
+  "documents": [
+    "유공자증",
+    "신분증",
+    "통장사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "전남광주통합특별시(남구)에 주민등록을 두고 거주하는 65세 이상 참전유공자",
+    "6.25전쟁 및 월남전 참전유공자",
+    "고엽제, 전상군경, 공상군경, 재일학도의용군, 재해부상군경"
+  ],
+  "enrichedHash": "b4178296bd4a52ef",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "거주지 관할 동 행정복지센터 또는 관할 구청에 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "참전유공자명예수당",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "주민센터: 거주지 관할 동 행정복지센터 신청",
+    "시군구: 관할 구청에 신청",
+    "방문 신청 방식으로 상시신청 가능"
   ],
   "id": "gov24-361000000102",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +67,10 @@
   "sourceId": "361000000102",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 남구에서 안내하는 지원사업입니다.",
-    "지원 내용: *전남광주통합특별시에 주민등록을 두고 거주하는 65세 이상의 참전유공자",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시 남구에 거주하는 65세 이상 참전유공자 등을 위한 명예수당 지원 사업입니다.",
+    "참전유공자 및 고엽제, 전상군경 등 대상별로 금액이 다르게 지급됩니다.",
+    "거주지 관할 동 행정복지센터 또는 구청에 방문하여 상시 신청할 수 있습니다."
   ],
   "title": "참전유공자명예수당",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

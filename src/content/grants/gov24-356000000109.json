@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시 서해구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,22 @@
   ],
   "documents": [],
   "eligibility": [
-    "서구에 주소를 두고 거주하는 기초생활수급자 장애인세대"
+    "서구에 주소를 두고 거주하는 기초생활수급자 장애인세대",
+    "기초생활수급자 및 지역 가입자 중 국민건강보험료 부과금액이 월 22,340원 미만인 세대"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "6c0857163113007a",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득장애인세대국민건강보험료지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "별도신청X"
   ],
   "id": "gov24-356000000109",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +52,10 @@
   "sourceId": "356000000109",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시 서해구에서 안내하는 지원사업입니다.",
-    "지원 내용: 서구에 주소를 두고 거주하는 기초생활수급자 및 지역 가입자 중 국민건강보험료 부과금액이 월 22,340원 미만인 세대 지원",
-    "신청 기간: 상시신청"
+    "인천광역시 서해구 거주 저소득 장애인세대를 위한 국민건강보험료 지원 사업입니다.",
+    "서구에 주소를 두고 거주하는 기초생활수급자 및 지역 가입자 중 월 22,340원 미만인 세대를 지원합니다.",
+    "개인 신청 절차가 없으며 별도의 신청이 필요 없습니다."
   ],
   "title": "저소득 장애인세대 국민건강보험료 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }

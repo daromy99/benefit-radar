@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시 수영구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-02",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,31 @@
   ],
   "documents": [],
   "eligibility": [
-    "친환경 카페 이용 고객, 친환경 카페 협약 업소"
+    "친환경 카페 이용 고객",
+    "친환경 카페 협약 업소"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "1c4a0548f23f39e5",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "없음",
+      "q": "구비서류가 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "친환경카페거리텀블러이용시할인서비스비용일부감면",
   "howToApply": [
-    "방문신청"
+    "친환경 카페 협약을 원하는 업주는 구청 직접 방문",
+    "친환경 이용 고객은 친환경 인증 카페 텀블러 지참 방문"
   ],
   "id": "gov24-338000000414",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
+  "lastSeenAt": "2026-12-02",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +61,10 @@
   "sourceId": "338000000414",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시 수영구에서 안내하는 지원사업입니다.",
-    "지원 내용: 친환경 카페 텀블러 이용 고객 구매금액 일부 할인, 친환경 카페 협약 업소 인센티브 지원",
-    "신청 기간: 상시신청"
+    "부산광역시 수영구에서 친환경 카페거리 텀블러 이용 고객 할인 서비스를 제공합니다.",
+    "친환경 카페 텀블러 이용 고객에게는 구매금액 일부를 할인하고, 협약 업소에는 인센티브를 지원합니다.",
+    "상시 신청이 가능하며 협약 업주는 구청 방문, 고객은 친환경 인증 카페를 방문하여 이용할 수 있습니다."
   ],
   "title": "수영구 친환경 카페거리 텀블러 이용시 할인 서비스(비용 일부 감면)",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-02"
 }
