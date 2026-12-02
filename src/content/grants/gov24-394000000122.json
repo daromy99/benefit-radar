@@ -1,10 +1,10 @@
 {
   "agency": "경기도 고양시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,20 +20,21 @@
   ],
   "documents": [],
   "eligibility": [
-    "신생아의 출생일을 기준으로 신생아의 부모가 모두 고양시에 주민등록을 두고, 신생아의 부 또는 모가 1년이상 고양시에 계속 거주한 장애인가정"
+    "신생아의 출생일을 기준으로 신생아의 부모가 모두 고양시에 주민등록을 둔 경우",
+    "신생아의 부 또는 모가 1년이상 고양시에 계속 거주한 장애인가정"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "8741a97aeb1577bc",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인가정출산지원금지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 동 행정복지센터(주민센터)에 방문하여 신청"
   ],
   "id": "gov24-394000000122",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +53,10 @@
   "sourceId": "394000000122",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 고양시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 장애인 가정이 신생아 출생 시 출산지원금 100만원 지원",
-    "신청 기간: 상시신청"
+    "장애인 가정이 신생아 출생 시 출산지원금 100만원을 지원받는 사업입니다.",
+    "신청 기간은 상시신청입니다.",
+    "거주지 관할 동 행정복지센터(주민센터)에 방문하여 신청할 수 있습니다."
   ],
   "title": "장애인가정 출산지원금 지원",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

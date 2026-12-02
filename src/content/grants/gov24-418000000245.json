@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 춘천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -21,18 +21,27 @@
     "춘천시 주소지를 두고 농업경영체를 등록한 농업인",
     "춘천시에 소재하는 생산자단체"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "ab878bb8ab02738a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "농가당 연간 60만원 한도 지원(대형농기계 1기종당 60만원 이내, 중소형농기계 1기종당 15만원 이내)됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "농기계수리비지원",
   "howToApply": [
-    "방문신청"
+    "농기계 수리지정점 방문"
   ],
   "id": "gov24-418000000245",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +60,10 @@
   "sourceId": "418000000245",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 춘천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 농기계 수리비 지원 : 농기계 수리지정점 이용 농기계 수리(부품)비 지원",
-    "신청 기간: 상시신청"
+    "춘천시가 농기계 수리비 지원사업 신청을 상시 접수합니다.",
+    "춘천시에 주소지를 두고 농업경영체를 등록한 농업인과 춘천시 소재 생산자단체가 대상입니다.",
+    "농기계 수리지정점을 방문하여 신청할 수 있습니다."
   ],
   "title": "농기계 수리비 지원",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

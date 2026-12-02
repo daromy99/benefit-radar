@@ -1,10 +1,10 @@
 {
   "agency": "경기도 평택시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,20 +20,21 @@
   ],
   "documents": [],
   "eligibility": [
-    "셋째아 이상 자녀를 둔 가정에 36개월 이하의 자녀가 있는 가정(신청일 기준 부 또는 모 한명이상과 함께 평택시 주민등록이 된 가정)"
+    "셋째아 이상 자녀를 둔 가정에 36개월 이하의 자녀가 있는 가정",
+    "신청일 기준 부 또는 모 한 명 이상과 함께 평택시 주민등록이 된 가정"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "3ef76c00ab80bbf6",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "다자녀가정양육지원금지급",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "주소지 관할 읍·면·동 주민센터 방문"
   ],
   "id": "gov24-391000000149",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +53,10 @@
   "sourceId": "391000000149",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 평택시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 대상가정 : 셋째아 이상 자녀를 둔 가정에 36개월 이하의 자녀가 있는 가정",
-    "신청 기간: 상시신청"
+    "경기도 평택시는 셋째아 이상 자녀를 둔 가정 중 36개월 이하의 자녀가 있는 가정을 지원합니다.",
+    "대상 가정에는 매월 10만원의 양육지원금이 지급됩니다.",
+    "상시로 신청할 수 있으며 주소지 관할 읍·면·동 주민센터를 방문하여 신청합니다."
   ],
   "title": "다자녀가정 양육지원금 지급",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

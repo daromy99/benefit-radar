@@ -1,10 +1,10 @@
 {
   "agency": "경기도 이천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "셋 이상의 자녀와 함께 이천시에 주민등록을 두고 실제 거주하는 가정의 만1세~6세(12개월~84개월)인 셋째 이후 자녀"
+  "documents": [
+    "신분증",
+    "등본(필요시 가족관계증명서)",
+    "통장사본(등본상 함께 거주하는 보호자(부모) 또는 대상자(셋째)의 입출금 통장만 가능, 적금통장 불가, 대상자의 형제자매 불가)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "셋 이상의 자녀와 함께 이천시에 주민등록을 두고 실제 거주하는 가정",
+    "생후 12개월 이상 84개월 이하(만 7세 생일이 속한 달)인 셋째 이후 자녀"
+  ],
+  "enrichedHash": "fd1bb854f93a2e11",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "다자녀셋째이상가정양육비지원",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 읍·면·동 주민센터 방문"
   ],
   "id": "gov24-407000000104",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +57,10 @@
   "sourceId": "407000000104",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 이천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원기준 : 셋 이상의 자녀와 함께 이천시에 주민등록을 두고 실제 거주하며 양육하는 가정(주민등록상 동일세대 구성)",
-    "신청 기간: 상시신청"
+    "이천시 다자녀(셋째이상) 가정 양육비 지원 사업은 상시 신청할 수 있습니다.",
+    "지원 대상은 셋 이상의 자녀와 함께 이천시에 주민등록을 두고 실제 거주하는 만 1세에서 6세 사이의 셋째 이후 자녀입니다.",
+    "지원 내용으로 셋 이상 자녀 당 월 5만 원의 현금이 지급됩니다."
   ],
   "title": "이천시 다자녀(셋째이상) 가정 양육비 지원",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

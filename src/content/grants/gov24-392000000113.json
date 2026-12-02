@@ -1,10 +1,10 @@
 {
   "agency": "경기도 동두천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,27 @@
   "eligibility": [
     "소, 닭, 돼지 사육농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "0039b4954bcf33ce",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "관할 시청 농업축산과에 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "축산농가톱밥지원",
   "howToApply": [
-    "방문신청"
+    "관할 시청 농업축산과 방문"
   ],
   "id": "gov24-392000000113",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +59,10 @@
   "sourceId": "392000000113",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 동두천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 수분조절제(톱밥) 구입비 지원으로 양질의 축분 퇴비 생산 확대 및 가축분뇨의 원활하고 효율적인 처리",
-    "신청 기간: 상시신청"
+    "동두천시는 축산농가를 대상으로 톱밥 구입비를 지원하여 가축분뇨의 효율적 처리를 돕습니다.",
+    "소, 닭, 돼지 사육농가가 지원 대상에 해당합니다.",
+    "상시 신청이 가능하며 관할 시청 농업축산과를 방문하여 신청할 수 있습니다."
   ],
   "title": "축산농가 톱밥 지원",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

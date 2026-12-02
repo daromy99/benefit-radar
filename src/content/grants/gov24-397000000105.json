@@ -1,10 +1,10 @@
 {
   "agency": "경기도 과천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "기초수급자 중 근로능력정기평가대상자 및 차상위본인부담경감대상자 중 만18세 이상자"
+  "documents": [
+    "신청서",
+    "진료영수증(진단서 발급내욕)",
+    "통장사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "기초수급자 중 근로능력정기평가대상자",
+    "차상위본인부담경감대상자 중 만18세 이상자",
+    "질환의 적합여부 판정대상자"
+  ],
+  "enrichedHash": "5c65e050218da611",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "거주지 관할 읍면동 주민센터에 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "진단서발급비용지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터 방문",
+    "근로능력평가용진단서 제출 시 진료비 계산서 영수증 및 통장사본 함께 제출"
   ],
   "id": "gov24-397000000105",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +66,10 @@
   "sourceId": "397000000105",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 과천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 기초수급자 중 근로능력정기평가대상자 및 차상위본인부담경감대상자 중 만18세 이상자로 질환의 적합여부 판정대상자 근로능력평가용진단서 발급비용 전액 지원",
-    "신청 기간: 상시신청"
+    "경기도 과천시에서 기초수급자 및 차상위본인부담경감대상자를 대상으로 진단서 발급비용을 지원합니다.",
+    "기초수급자 중 근로능력정기평가대상자 및 차상위본인부담경감대상자 중 만18세 이상자가 지원 대상입니다.",
+    "신청은 상시 가능하며 거주지 관할 읍면동 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "진단서 발급비용 지원",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

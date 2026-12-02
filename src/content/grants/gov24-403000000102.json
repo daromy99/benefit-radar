@@ -1,10 +1,10 @@
 {
   "agency": "경기도 의왕시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,27 @@
   "eligibility": [
     "관내 개업수의사"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "0f07cfeaa91d7afb",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "시청 도시농업과로 방문하시면 됩니다.",
+      "q": "어디로 방문하여 신청해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "광견병예방접종시술비지원",
   "howToApply": [
-    "방문신청"
+    "시청 도시농업과 방문"
   ],
   "id": "gov24-403000000102",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +59,10 @@
   "sourceId": "403000000102",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 의왕시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 관내 광견병접종 시술한 동물병원 수의사에게 지급",
-    "신청 기간: 상시신청"
+    "경기도 의왕시에서 관내 광견병접종 시술한 동물병원 수의사를 대상으로 시술비를 지원합니다.",
+    "신청 기간은 상시신청입니다.",
+    "시청 도시농업과에 방문하여 신청할 수 있습니다."
   ],
   "title": "광견병 예방접종 시술비 지원",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

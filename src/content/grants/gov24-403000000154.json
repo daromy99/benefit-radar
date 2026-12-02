@@ -1,10 +1,10 @@
 {
   "agency": "경기도 의왕시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,25 +18,47 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "(필수) 신청서, 개인정보 동의서",
+    "(필수) 주민등록초본, 주민등록등본, 가족관계증명서",
+    "(필수) 건강보험자격확인서, 건강보험납부확인서",
+    "(필수) 임대차계약서, 이사비 및 중개보수 지출 증빙서류",
+    "(필수) 지방세 세목별 미과세 증명서 (최근 2년치)",
+    "(필수) 통장사본",
+    "(해당시) 장애인증명서, 보호종료아동 확인서, 한부모가족 증명서"
+  ],
   "eligibility": [
     "의왕시로 이사한 기준중위소득 150% 이하의 무주택 청년 세대주 (19 ~ 39세)",
-    "주택조건: 1) 또는 2) 충족",
-    "1) 임차보증금 5천만원 이하, 월세 40만원 이하",
-    "2) (임차보증금 * 5.5% /12개월 ) + 월세 ≤ 61만원"
+    "주택조건 1) 임차보증금 5천만원 이하, 월세 40만원 이하",
+    "주택조건 2) (임차보증금 * 5.5% /12개월 ) + 월세 ≤ 61만원"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "6a4fa9a74a3f6258",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "이사비 실비 지원으로 최대 40만원, 생애 1회 지원됩니다.",
+      "q": "지원 금액과 횟수는 어떻게 되나요?"
+    },
+    {
+      "a": "잡아바 어플라이(https://apply.jobaba.net/bsns/bsnsDetailView.do?bsnsSeq=2958)를 통해 온라인으로 신청할 수 있습니다.",
+      "q": "어디서 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청년이사비지원",
   "howToApply": [
-    "기타 온라인신청"
+    "온라인 신청 (잡아바 어플라이)",
+    "링크: https://apply.jobaba.net/bsns/bsnsDetailView.do?bsnsSeq=2958",
+    "전월 신청한 건에 대하여 익월 15일 계좌 입금"
   ],
   "id": "gov24-403000000154",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -55,10 +77,10 @@
   "sourceId": "403000000154",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 의왕시에서 안내하는 지원사업입니다.",
-    "지원 내용: 이사비 실비 지원 (최대 40만원, 생애 1회)",
-    "신청 기간: 상시신청"
+    "경기도 의왕시에서 청년 이사비 지원사업을 상시신청으로 진행합니다.",
+    "의왕시로 이사한 기준중위소득 150% 이하의 무주택 청년 세대주를 대상으로 합니다.",
+    "이사비 실비를 최대 40만원까지 생애 1회 지원합니다."
   ],
   "title": "청년 이사비 지원",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

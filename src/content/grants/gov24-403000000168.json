@@ -1,10 +1,10 @@
 {
   "agency": "경기도 의왕시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "어린이집 기자재 렌탈비 지원사업 보조금 지원 신청서",
+    "렌탈 계약서",
+    "어린이집 통장사본",
+    "청렴이행서약서",
+    "증빙사진"
+  ],
   "eligibility": [
     "관내 어린이집"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "53da405e7adb8493",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "어린이집 운영 및 보육 관련 기자재로 제한되며 사적 물품은 불가합니다.",
+      "q": "지원되는 기자재의 범위는 어떻게 되나요?"
+    },
+    {
+      "a": "개소당 1대 한정, 월 25,000원 한도입니다.",
+      "q": "지원 금액과 한도는 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "어린이집기자재렌탈비지원사업",
   "howToApply": [
-    "기타 온라인신청||직접입력"
+    "보육통합정보시스템(cpms.childcare.go.kr) 업무연락을 통한 신청",
+    "유선문의"
   ],
   "id": "gov24-403000000168",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +66,10 @@
   "sourceId": "403000000168",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 의왕시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○어린이집 기자재 렌탈비 지원",
-    "신청 기간: 상시신청"
+    "경기도 의왕시에서 관내 어린이집을 대상으로 기자재 렌탈비를 지원합니다.",
+    "개소당 1대 한정으로 월 25,000원 한도 내에서 지원이 이루어집니다.",
+    "신청은 상시 가능하며 매년 상반기(1-6월)에 일괄하여 신청서를 받습니다."
   ],
   "title": "어린이집 기자재 렌탈비 지원사업",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

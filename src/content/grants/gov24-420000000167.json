@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 강릉시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "국가유공자 증명서",
+    "통장사본"
+  ],
   "eligibility": [
     "관내 거주 참전유공자(6.25전쟁, 월남전쟁)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "13c2323fbfd80e5f",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "참전유공자참전명예수당",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍·면·동 주민센터에 방문 신청"
   ],
   "id": "gov24-420000000167",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +54,10 @@
   "sourceId": "420000000167",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 강릉시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 참전유공자 명예수당 월 20만원 지원",
-    "신청 기간: 상시신청"
+    "강릉시는 관내 거주하는 참전유공자에게 참전명예수당을 지원합니다.",
+    "지원 금액은 월 20만원이며, 상시로 신청할 수 있습니다.",
+    "거주지 관할 읍·면·동 주민센터를 방문하여 신청하면 됩니다."
   ],
   "title": "참전유공자 참전명예수당",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

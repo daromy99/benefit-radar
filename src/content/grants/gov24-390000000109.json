@@ -1,10 +1,10 @@
 {
   "agency": "경기도 광명시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,28 @@
   "eligibility": [
     "만30세 이상 고혈압 당뇨병 등록관리사업 등록자(필수교육 이수 완료자) - 검사비 감면"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c4dab9a7945d7d3b",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "만30세 이상 고혈압 당뇨병 등록관리사업 대상자 연 1회 만성질환 합병증(만성콩팥병 및 안질환) 검사비 지급(안질환 검사비 - 교육이수자만 해당)입니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "합병증검사비지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "광명시 고혈압 당뇨병 등록교육센터에서 관리"
   ],
   "id": "gov24-390000000109",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +60,10 @@
   "sourceId": "390000000109",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 광명시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 만30세 이상 고혈압 당뇨병 등록관리사업 대상자 연 1회 만성질환 합병증(만성콩팥병 및 안질환) 검사비 지급(안질환 검사비 - 교육이수자만 해당)",
-    "신청 기간: 상시신청"
+    "경기도 광명시에서 만 30세 이상 고혈압 당뇨병 등록관리사업 대상자를 지원합니다.",
+    "연 1회 만성콩팥병 및 안질환의 만성질환 합병증 검사비를 지급합니다.",
+    "상시 신청 가능하며 개인 신청 절차는 없고 광명시 고혈압 당뇨병 등록교육센터에서 관리합니다."
   ],
   "title": "합병증 검사비 지원",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경기도 의왕시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "75세 이상 노인을 포함한 4대 이상이 주민등록상 한 세대를 구성하고 실제 생활하며 시에 1년 이상 주소를 두고 거주하는 가정"
+  "documents": [
+    "효행장려수당 신청서(주민센터 비치)",
+    "75세 이상 어르신 급여 통장"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "75세 이상의 직계존속과 직계비속(배우자의 직계존비속 포함)을 포함한 4대 이상이 주민등록상 한 세대를 구성하고 실제 생활하는 가정",
+    "시에 1년 이상 주소를 두고 거주하는 가정"
+  ],
+  "enrichedHash": "0c12efeeddc3fdfa",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "효행장려금지원",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 읍·면·동 주민센터 방문 신청"
   ],
   "id": "gov24-403000000112",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +56,10 @@
   "sourceId": "403000000112",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 의왕시에서 안내하는 지원사업입니다.",
-    "지원 내용: 75세 이상의 직계존속과 직계비속(배우자의 직계존비속을 포함한다)을 포함한 4대 이상이 주민등록상 한 세대를 구성하고 실제 생활하며 시에 1년이상 주소를 둔 가정에 500,000원의 효행장려금을 지급(일회성)",
-    "신청 기간: 상시신청"
+    "경기도 의왕시는 75세 이상의 노인을 포함한 4대 이상 가정에 효행장려금을 지원합니다.",
+    "지원 금액은 500,000원으로 일회성 지급됩니다.",
+    "신청 기간은 상시신청이며, 주소지 관할 주민센터를 방문하여 신청할 수 있습니다."
   ],
   "title": "효행장려금 지원",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

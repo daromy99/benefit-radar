@@ -1,10 +1,10 @@
 {
   "agency": "경기도 과천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,22 +18,36 @@
     "loan",
     "housing"
   ],
-  "documents": [],
+  "documents": [
+    "신청서",
+    "개인정보 수집이용동의서",
+    "설문지",
+    "혼인관계증명서",
+    "가족관계증명서 2부(부부 각 1부씩)",
+    "임대차 계약서 사본(확정일자 필수)",
+    "금융거래확인서(금융권 발행 주택전세자금 대출 확인 서류)",
+    "소득금액증명원(부부 각 1부씩)",
+    "소득신고 사실증명원(신고사실없음, 소득금액 없을 경우 제출)",
+    "재산세(주택) 세목별 과세증명서 2부(부부 각 1부씩)",
+    "등기부등본 말소사항 전부포함(재산세 세목별 과세증명서에 과세 사실 있는 경우만 제출)",
+    "통장사본 및 신청인 신분증 사본",
+    "임신확인서(해당자만 제출)"
+  ],
   "eligibility": [
     "관내 무주택 신혼부부"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c4426938ac0921ce",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "신혼부부주택전세자금대출이자지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터에 방문하여 신청"
   ],
   "id": "gov24-397000000114",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +66,10 @@
   "sourceId": "397000000114",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 과천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 관내 무주택 신혼부부의 주거비 부담 완화를 위한 대출이자지원",
-    "신청 기간: 상시신청"
+    "경기도 과천시에서 관내 무주택 신혼부부의 주거비 부담을 완화하기 위해 주택전세자금 대출이자를 지원합니다.",
+    "신청 기간은 상시신청으로 진행됩니다.",
+    "거주지 관할 읍면동 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "신혼부부 주택전세자금 대출이자 지원",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

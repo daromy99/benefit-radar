@@ -1,10 +1,10 @@
 {
   "agency": "경기도 광명시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "출산축하금 : 출산일 기준 광명시에 1년 이상 주민등록을 두고 실제 거주하고 있는 영아(생후 12개월 미만)의 부 또는 모",
-    "(단, 출산일 기준 광명시 거주 기간이 1년 미만인 경우 1년이 경과하는 시점에 신청 가능, 전입일은 최종 전입일 기준)"
+  "documents": [
+    "출산 서비스 통합처리 신청서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "출산일 기준 광명시에 1년 이상 주민등록을 두고 실제 거주하고 있는 영아(생후 12개월 미만)의 부 또는 모",
+    "출산일 기준 광명시 거주 기간이 1년 미만인 경우 1년이 경과하는 시점에 신청 가능 (전입일은 최종 전입일 기준)"
+  ],
+  "enrichedHash": "edfe4969a84dd21b",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출산축하금지급",
   "howToApply": [
-    "방문신청"
+    "주민센터 방문 신청: 거주지 관할 읍면동 주민센터 방문",
+    "온라인 신청: 정부24에서 출산 관련 서비스 통합처리 신청(행복출산)"
   ],
   "id": "gov24-390000000113",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +56,10 @@
   "sourceId": "390000000113",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 광명시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 출산축하금 신청 (출산축하금 1회 700,000원 지급)",
-    "신청 기간: 상시신청"
+    "출산일 기준 광명시에 거주하는 부 또는 모를 대상으로 출산축하금이 지급됩니다.",
+    "출산축하금은 1회 700,000원입니다.",
+    "방문 또는 온라인을 통해 상시 신청할 수 있습니다."
   ],
   "title": "출산축하금 지급",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

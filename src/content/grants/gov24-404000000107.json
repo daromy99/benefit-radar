@@ -1,10 +1,10 @@
 {
   "agency": "경기도 하남시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,24 +18,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "출생증명서 1부(출생신고를 했을 경우 생략)",
+    "통장 사본 1부",
+    "장애인 등록증 사본 또는 장애인 증명서 1부",
+    "출생아가 등재된 주민등록등본 1부"
+  ],
   "eligibility": [
     "신생아 출생일 기준 관내 6개월 이상 거주한 등록 장애인가정",
     "6개월 미만 거주자의 경우 6개월이 경과한 날까지 시에 거주하는 경우",
     "지원금을 받으려는 자는 신생아의 출생일부터 2년 이내 신청 가능"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "eb332892bdb2ff47",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청이 가능하며, 신생아의 출생일부터 2년 이내 신청할 수 있습니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "심한 장애는 100만 원, 심하지 않은 장애는 70만 원을 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인가정출산지원금지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 동 행정복지센터 방문 신청"
   ],
   "id": "gov24-404000000107",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +68,10 @@
   "sourceId": "404000000107",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 하남시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 신생아 출생일 기준 관내 6개월 이상 거주한 등록 장애인가정에 출산지원금 지원",
-    "신청 기간: 상시신청"
+    "경기도 하남시는 관내 등록 장애인가정을 대상으로 출산지원금을 지원합니다.",
+    "지원금은 심한 장애의 경우 100만 원, 심하지 않은 장애의 경우 70만 원입니다.",
+    "신청은 상시 가능하며 거주지 관할 동 행정복지센터에 방문하여 접수할 수 있습니다."
   ],
   "title": "장애인가정 출산지원금 지원",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

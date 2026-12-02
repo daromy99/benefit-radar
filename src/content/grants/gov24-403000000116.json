@@ -1,10 +1,10 @@
 {
   "agency": "경기도 의왕시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,22 @@
   ],
   "documents": [],
   "eligibility": [
-    "보건복지부장관이 고시한 최저보험료 이하인 세대(장애인, 한부모, 만성질환)에게 건강보험료 지원"
+    "보건복지부장관이 고시한 최저보험료 이하인 세대 (장애인, 한부모, 만성질환)",
+    "건강보험 지역가입자 중 보건복지부장관이 고시한 최저보험료 미만으로 부과되는 장애인, 한부모가족, 만성질환, 희귀난치성질환자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "72154784b202549c",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득층국민건강보험료지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "직권신청"
   ],
   "id": "gov24-403000000116",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +52,10 @@
   "sourceId": "403000000116",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 의왕시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 건강보험 지역가입자 중 보건복지부장관이 고시한 최저보험료 미만으로 부과되는 장애인, 한부모가족, 만성질환, 희귀난치성질환자 건강보험료 지원",
-    "신청 기간: 상시신청"
+    "경기도 의왕시에서 저소득층을 위한 국민건강보험료 지원 사업을 안내합니다.",
+    "장애인, 한부모가족, 만성질환, 희귀난치성질환자 중 최저보험료 미만 부과 대상 세대를 지원합니다.",
+    "상시 신청이 가능하며 개인 신청 절차 없이 직권으로 신청됩니다."
   ],
   "title": "저소득층 국민건강보험료 지원",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

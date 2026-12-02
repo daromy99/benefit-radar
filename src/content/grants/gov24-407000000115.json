@@ -1,10 +1,10 @@
 {
   "agency": "경기도 이천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,30 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "시설퇴소 및 가정위탁 종료아동 중 자립정착금 교육수료자"
+  "documents": [
+    "자립정착금 신청서",
+    "자립정착금 사용계획서",
+    "아동명의 통장",
+    "1차 의무교육확인서(자립전담기관 발급용)",
+    "개인정보 수집·이용·제공 동의서",
+    "보호종료확인서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "18세 도달하여 시설퇴소 및 가정위탁 종료아동",
+    "자립정착금 교육수료자"
+  ],
+  "enrichedHash": "c7dea40f2da841ed",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "퇴소및보호종결아동자립정착금지원",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 읍면동 또는 시군구청(청년아동과)에 방문하여 신청합니다."
   ],
   "id": "gov24-407000000115",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +58,10 @@
   "sourceId": "407000000115",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 이천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 18세 도달하여 시설퇴소 및 가정위탁 종료아동에게 자립정착금 1,500만원 지원(2차에 걸쳐 지급 - 퇴소한 연도에 10백만원 지원, 다음연도에 5백만원 지원)",
-    "신청 기간: 상시신청"
+    "경기도 이천시에서 18세에 도달하여 시설퇴소 및 가정위탁이 종료되는 아동을 지원합니다.",
+    "자립정착금 1,500만원을 2차에 걸쳐 나누어 지급합니다.",
+    "상시신청이 가능하며 주소지 관할 읍면동 또는 시군구청을 방문해 신청할 수 있습니다."
   ],
   "title": "퇴소 및 보호종결아동 자립정착금 지원",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

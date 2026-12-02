@@ -1,10 +1,10 @@
 {
   "agency": "경기도 시흥시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,41 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "사망자의 참전유공자(국가유공자)증 또는 국가(참전)유공자 증명원 등 참전유공자임을 확인할 수 있는 서류",
+    "가족관계증명서",
+    "사망 증빙서류(사망진단서 또는 기본증명서 등)",
+    "통장사본(제출 시 통장번호 오류 감소)",
+    "대리인인 경우 위임장(해당자)",
+    "신분증(본인확인용)"
+  ],
   "eligibility": [
     "사망한 참전유공자의 배우자",
-    "국가보훈자격이 유족에게 승계되지 않는 참전유공자의 배우자"
+    "국가보훈자격이 유족에게 승계되지 않는 참전유공자의 배우자",
+    "신청일 현재 시에 주소를 두고 거주하는 배우자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "bab7224b8a377c52",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "신청이 있는 날이 속하는 달부터 매월 25일에 지급됩니다. (지급일이 토요일이나 공휴일인 경우 그 전일에 지급)",
+      "q": "수당은 언제 지급되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "사망참전유공자배우자수당",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "정부24 온라인 신청 또는 읍/면/동 주민센터 방문신청",
+    "신청일이 속하는 달부터 매월 25일 지정 계좌로 지급"
   ],
   "id": "gov24-401000000122",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +69,10 @@
   "sourceId": "401000000122",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 시흥시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 사망 참전유공자 배우자 수당",
-    "신청 기간: 상시신청"
+    "시흥시는 사망한 참전유공자의 배우자에게 수당을 지원합니다.",
+    "신청일 현재 시에 주소를 두고 거주하는 배우자가 대상입니다.",
+    "상시로 정부24 온라인 신청 또는 읍·면·동 주민센터 방문 신청이 가능합니다."
   ],
   "title": "시흥시 사망 참전유공자 배우자 수당",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

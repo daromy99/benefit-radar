@@ -1,10 +1,10 @@
 {
   "agency": "경기도 의왕시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신청서",
+    "수급자증명서",
+    "등본",
+    "신분증(방문 신청 시 지참)"
+  ],
   "eligibility": [
     "국민기초생활보장법에 따른 수급자 중 생계급여, 의료급여 수급자 세대"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "298efd953cc51b0a",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "상하수도요금감면수급자",
   "howToApply": [
-    "방문신청"
+    "방문 신청: 해당 세대 주민등록지 주민센터(신분증 지참)",
+    "유선 신청: 주민센터 내방이 어려운 세대(신청서 및 증빙서류 발송)"
   ],
   "id": "gov24-403000000140",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +56,10 @@
   "sourceId": "403000000140",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 의왕시에서 안내하는 지원사업입니다.",
-    "지원 내용: ※ 조례에서 정한 감면대상자 중 신청하신 세대에 대하여, 일정량 또는 일정금액으로 상하수도요금을 감면해드리는 서비스입니다.",
-    "신청 기간: 상시신청"
+    "의왕시 상하수도 요금 감면(수급자) 사업은 조례에서 정한 감면대상자 중 신청 세대에 요금을 감면해 주는 서비스입니다.",
+    "국민기초생활보장법에 따른 생계급여 및 의료급여 수급자 세대가 신청할 수 있습니다.",
+    "상시 신청이 가능하며 주민센터 방문 또는 유선으로 신청할 수 있습니다."
   ],
   "title": "의왕시 상하수도 요금 감면(수급자)",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

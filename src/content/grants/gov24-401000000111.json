@@ -1,10 +1,10 @@
 {
   "agency": "경기도 시흥시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "차상위계층(기준중위소득 50%)이하인 국가유공자"
+  "documents": [
+    "통장사본",
+    "대리인인 경우 위임장(해당자)",
+    "신분증(본인확인용 지참)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "차상위계층(기준중위소득 50%) 이하인 국가유공자"
+  ],
+  "enrichedHash": "51f85fb2f01ba588",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "신청일을 포함한 달의 25일에 지급되며, 지급일이 주말이나 공휴일인 경우 그 전일에 지급됩니다.",
+      "q": "수당은 언제 지급되나요?"
+    },
+    {
+      "a": "정부24를 통한 온라인 신청 또는 주소지 관할 읍·면·동 주민센터 방문 신청이 가능합니다.",
+      "q": "어떻게 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국가유공자생활보조수당",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "정부24 온라인 신청",
+    "주소지 관할 읍·면·동 주민센터 방문 신청"
   ],
   "id": "gov24-401000000111",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "401000000111",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 시흥시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 기준중위소득 50%이하인 국가유공자에게 월 3만원의 생활보조수당 지원",
-    "신청 기간: 상시신청"
+    "기준중위소득 50% 이하인 국가유공자에게 월 3만 원의 생활보조수당을 지원합니다.",
+    "상시로 신청할 수 있으며 정부24 온라인 또는 주소지 관할 읍·면·동 주민센터를 방문해 접수합니다.",
+    "신청일이 속한 달의 25일에 신청 계좌로 지급됩니다."
   ],
   "title": "시흥시 국가유공자 생활보조수당",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

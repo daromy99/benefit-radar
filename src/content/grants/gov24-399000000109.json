@@ -1,10 +1,10 @@
 {
   "agency": "경기도 남양주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,30 @@
   ],
   "documents": [],
   "eligibility": [
-    "80세 이상 참전유공자 및 사망한 참전유공자의 배우자"
+    "80세 이상 참전유공자",
+    "사망한 참전유공자의 배우자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "9e06f02915a41fe8",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "참전명예수당 및 참전유공자 배우자 복지수당 모두 월 3만원 현금 지급입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "참전명예수당및배우자복지수당",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍·면·동 주민센터 방문"
   ],
   "id": "gov24-399000000109",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +60,10 @@
   "sourceId": "399000000109",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 남양주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 참전명예수당 : 80세 이상의 참전유공자에게 월 3만원 현금지급",
-    "신청 기간: 상시신청"
+    "경기도 남양주시에서 참전유공자 및 사망한 참전유공자의 배우자를 위한 수당을 지원합니다.",
+    "80세 이상의 참전유공자에게는 월 3만원의 참전명예수당을 현금으로 지급합니다.",
+    "사망한 참전유공자의 배우자에게는 월 3만원의 배우자 복지수당을 현금으로 지급합니다."
   ],
   "title": "참전명예수당 및 배우자 복지수당",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

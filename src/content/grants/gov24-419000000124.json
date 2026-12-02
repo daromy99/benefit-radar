@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 원주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "원주시민(1년 이상 거주) 중 만 65세 이상 기초생활 의료급여수급자 및 차상위 본인부담경감대상자"
+  "documents": [
+    "주민등록표 등본(원주시 1년 이상 거주 확인)",
+    "노인의치 시술 지원 신청서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "원주시민(1년 이상 거주) 중 만 65세 이상",
+    "기초생활 의료급여수급자 및 차상위 본인부담경감대상자"
+  ],
+  "enrichedHash": "e945c78f3315f259",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "노인의치틀니시술비지원",
   "howToApply": [
-    "방문신청"
+    "보건소 방문 신청 (방문 전 전화 필수)"
   ],
   "id": "gov24-419000000124",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +56,10 @@
   "sourceId": "419000000124",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 원주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 만 65세 이상 기초생활 의료급여수급자 및 차상위 본인부담경감대상자 대상으로 노인의치(틀니) 시술비 지원",
-    "신청 기간: 상시신청"
+    "원주시는 만 65세 이상 기초생활 의료급여수급자 및 차상위 본인부담경감대상자를 대상으로 노인의치 시술비를 지원합니다.",
+    "신청 기간은 상시 신청으로 운영됩니다.",
+    "방문 전 전화가 필수인 보건소 방문 신청 방식으로 진행됩니다."
   ],
   "title": "노인의치(틀니) 시술비 지원",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

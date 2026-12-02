@@ -1,10 +1,10 @@
 {
   "agency": "경기도 이천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,21 @@
   ],
   "documents": [],
   "eligibility": [
-    "이천시 1년 이상 거주, 90세 이상 기초연금 미수급자"
+    "이천시 1년 이상 거주",
+    "90세 이상 기초연금 미수급자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a8b70563c0554fb8",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장수수당",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 읍·면·동 주민센터 방문"
   ],
   "id": "gov24-407000000112",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +51,10 @@
   "sourceId": "407000000112",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 이천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 매월 4만원 장수수당 지원",
-    "신청 기간: 상시신청"
+    "경기도 이천시에서 90세 이상 어르신을 대상으로 장수수당을 지원합니다.",
+    "매월 4만원의 장수수당을 지급합니다.",
+    "주소지 관할 읍·면·동 주민센터에 방문하여 상시 신청할 수 있습니다."
   ],
   "title": "이천시 장수수당",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경기도 안산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,25 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "소사육농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "9b37ac4a4a027a88",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "한육우브루셀라검사보정및채혈비지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "모든 소사육농가 대상으로 지원"
   ],
   "id": "gov24-393000000132",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "393000000132",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 안산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 소사육농가에 채혈비 지원",
-    "신청 기간: 상시신청"
+    "경기도 안산시에서 소사육농가를 대상으로 한육우 브루셀라 검사 보정 및 채혈비를 지원합니다.",
+    "소사육농가에게 채혈비를 지원하는 사업입니다.",
+    "개인 신청 절차 없이 모든 소사육농가를 대상으로 지원합니다."
   ],
   "title": "한육우 브루셀라 검사 보정 및 채혈비 지원",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

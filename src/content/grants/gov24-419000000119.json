@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 원주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,21 +20,22 @@
   ],
   "documents": [],
   "eligibility": [
-    "원주시에 주소를 둔 국민건강보험공단 지역가입자로서「국민건강보험법」에 따라 산정ㆍ부과된 건강보험료가 보건복지부가 정한",
-    "최저보험료 이하인 65세 이상 노인세대"
+    "원주시에 주소를 둔 국민건강보험공단 지역가입자",
+    "건강보험료가 보건복지부가 정한 최저보험료 이하인 세대",
+    "세대주 또는 세대원이 보험료 부과 기준일 현재 주민등록상 65세 이상인 세대"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c3a9aac07ffbdb3d",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득주민국민건강보험료지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차가 없으며 별도의 신청이 불요합니다."
   ],
   "id": "gov24-419000000119",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +54,10 @@
   "sourceId": "419000000119",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 원주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 원주시에 주소를 둔 국민건강보험공단 지역가입자로서 「국민건강보험법」에 따라 산정ㆍ부과된 건강보험료가 보건복지부가 정한 ",
-    "신청 기간: 상시신청"
+    "원주시에 주소를 둔 국민건강보험공단 지역가입자를 대상으로 합니다.",
+    "산정·부과된 건강보험료가 보건복지부가 정한 최저보험료 이하인 65세 이상 노인세대를 지원합니다.",
+    "개인 신청 절차나 별도의 신청이 필요 없습니다."
   ],
   "title": "저소득주민 국민건강보험료 지원",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경기도 오산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "장애인복지법 시행규칙 제2조에 따른 장애의 정도가 심한 등록장애인(※시설 입소 장애인 제외)"
+  "documents": [
+    "신분증(주민등록증 또는 운전면허증)",
+    "도장(통장거래용)",
+    "복지카드"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "eligibility": [
+    "오산시 등록장애인 중 장애의 정도가 심한 등록장애인 (장애인복지법 시행규칙 제2조에 따름)"
+  ],
+  "enrichedHash": "4251434145d04b9e",
+  "exclusions": [
+    "시설 입소 장애인"
+  ],
+  "faq": [
+    {
+      "a": "전용체크카드(농협발급 희망플러스카드) 결재 시 익월 말 본인계좌로 환급됩니다.",
+      "q": "어떻게 지원금을 받게 되나요?"
+    },
+    {
+      "a": "택시요금의 60%를 지원하며, 1인 최대 월 5만원 범위 내에서 지원됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "중증장애인택시요금할인지원",
   "howToApply": [
-    "방문신청"
+    "오산시청 노인장애인과 방문 신청",
+    "NH농협은행 오산시청지점 전용 체크카드(희망플러스카드) 발급"
   ],
   "id": "gov24-400000000117",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +66,10 @@
   "sourceId": "400000000117",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 오산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 대상 : 오산시 등록장애인 중 장애의 정도가 심한 장애인(시설입소 장애인 제외)",
-    "신청 기간: 상시신청"
+    "오산시에 등록된 심한 장애인을 대상으로 택시요금이 지원됩니다.",
+    "택시요금의 60%를 1인 최대 월 5만원 범위 내에서 지원합니다.",
+    "오산시청 노인장애인과 방문을 통해 상시 신청할 수 있습니다."
   ],
   "title": "중증장애인 택시요금 할인 지원",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

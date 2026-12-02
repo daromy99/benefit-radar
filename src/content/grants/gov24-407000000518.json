@@ -1,10 +1,10 @@
 {
   "agency": "경기도 이천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "시술확인서(병원에서 발급)",
+    "원외약처방전",
+    "약제비 영수증 (약이름, 금액이 표시된 약봉투 또는 약국 영수증)",
+    "(여성) 본인명의 통장사본",
+    "신분증"
+  ],
   "eligibility": [
     "난임부부 시술비 지원사업 대상자 중 해당 지원 회차의 정부지원금 잔액이 남은 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "79bde0513f2413b7",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "난임시술과 직접적 관련이 있는 약제비에 대해 정부지원금액 한도 내에서 일부 본인부담금, 비급여(전액본인부담금 포함) 약제비를 난임 시술비 한도 내에서 지급 가능합니다.",
+      "q": "어떤 약제비가 지원되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "난임부부시술비약제비지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "정부24(혜택알리미) 신청",
+    "방문신청: 이천시보건소 1층 모자보건팀"
   ],
   "id": "gov24-407000000518",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +66,10 @@
   "sourceId": "407000000518",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 이천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 난임부부 시술비 중 약제비 일부 지원",
-    "신청 기간: 상시신청"
+    "이천시는 난임부부 시술비 중 약제비 일부를 지원합니다.",
+    "난임부부 시술비 지원사업 대상자 중 정부지원금 잔액이 남은 분이 대상입니다.",
+    "상시 신청이 가능하며 정부24 또는 이천시보건소로 접수할 수 있습니다."
   ],
   "title": "이천시 난임부부 시술비 약제비 지원",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

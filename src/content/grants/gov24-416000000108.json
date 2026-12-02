@@ -1,10 +1,10 @@
 {
   "agency": "경기도 가평군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "가평군에 거주하고 있으면서 국가유공자 등 예우 및 지원에 관한 법률의 적용을 받는 국가유공자 본인 또는 유족(참전명예수당과 중복지급 불가)"
+  "documents": [
+    "신분증",
+    "신청서",
+    "통장사본",
+    "국가유공자 증명서류"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "eligibility": [
+    "가평군에 거주하고 있으면서 국가유공자 등 예우 및 지원에 관한 법률의 적용을 받는 국가유공자 본인 또는 유족"
+  ],
+  "enrichedHash": "f8ab351ed55c8a31",
+  "exclusions": [
+    "참전명예수당과 중복지급 불가"
+  ],
+  "faq": [
+    {
+      "a": "매월 15일에 지급됩니다.",
+      "q": "언제 지급되나요?"
+    },
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "가평보훈명예수당",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터에 방문하여 신청"
   ],
   "id": "gov24-416000000108",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +66,10 @@
   "sourceId": "416000000108",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 가평군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 가평군에 주소지를 두고 있고, 국가보훈처에 등록되어 있는 국가유공자 본인 또는 유족에게 매월 15일 170,000원 지급",
-    "신청 기간: 상시신청"
+    "가평군에 주소지를 두고 국가보훈처에 등록된 국가유공자 본인 또는 유족에게 매월 15일 수당을 지급합니다.",
+    "지원 금액은 매월 170,000원입니다.",
+    "상시로 신청할 수 있습니다."
   ],
   "title": "가평보훈명예수당",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

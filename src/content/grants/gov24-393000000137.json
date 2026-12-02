@@ -1,10 +1,10 @@
 {
   "agency": "경기도 안산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "사회복지시설 및 국가유공자"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "사회복지시설",
+    "국가유공자 (보훈단체 추천 회원)",
+    "광복회원"
+  ],
+  "enrichedHash": "79002d33462fea5f",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "개인 신청절차는 없으며별도 신청은 불필요합니다.",
+      "q": "개인 신청이 필요한가요?"
+    },
+    {
+      "a": "연 2회(설, 추석)에 지급됩니다.",
+      "q": "국가유공자 위문금은 언제 지급되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국가유공자위문",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "별도 신청 불필요"
   ],
   "id": "gov24-393000000137",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "393000000137",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 안산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 사회복지시설 위문금",
-    "신청 기간: 상시신청"
+    "경기도 안산시에서 국가유공자와 사회복지시설을 대상으로 위문금을 지원합니다.",
+    "사회복지시설은 연 3회, 국가유공자는 연 2회, 광복회원은 연 2회 위문금을 지급합니다.",
+    "개인 신청 절차가 없으며 별도의 신청은 불필요합니다."
   ],
   "title": "국가유공자 위문",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경기도 과천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "1. 신청일 기준 과천시 1년 이상 주민등록된 거주자",
-    "2. 2025.1.1. 부터 입영(소집)하는 현역병 및 사회복무요원"
+  "documents": [
+    "신분증",
+    "입영(소집)통지서 또는 병적증명서",
+    "주민등록초본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "신청일 기준 과천시 1년 이상 주민등록된 거주자",
+    "2025.1.1. 부터 입영(소집)하는 현역병 및 사회복무요원",
+    "입영예정이거나 입영중인 현역병 및 사회복무요원"
+  ],
+  "enrichedHash": "79b7de0eb5d9d352",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "1인당 지역화폐 10만원입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "입영(소집)통지서 수령 후부터 입영(소집)일 전까지 상시신청 가능합니다.",
+      "q": "언제까지 신청해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "입영지원금지급",
   "howToApply": [
-    "방문신청"
+    "입영(소집)통지서 수령 후부터 입영(소집)일 전까지 신청",
+    "주소지 동 주민센터 방문 신청"
   ],
   "id": "gov24-397000000130",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +66,10 @@
   "sourceId": "397000000130",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 과천시에서 안내하는 지원사업입니다.",
-    "지원 내용: 과천 입영지원금 지급",
-    "신청 기간: 상시신청"
+    "과천시는 입영하는 현역병 및 사회복무요원에게 입영지원금을 지급합니다.",
+    "신청일 기준 과천시 1년 이상 주민등록된 거주자가 대상입니다.",
+    "1인당 지역화폐 10만원을 지원합니다."
   ],
   "title": "과천시 입영지원금 지급",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

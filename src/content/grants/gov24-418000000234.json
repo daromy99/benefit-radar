@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 춘천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,27 @@
   "eligibility": [
     "관내 축산업 등록을 한 한우농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f90e013a19efcb74",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "거세 시술비는 1두당 5만원이며 보조 40%, 자부담 60%입니다. 정액 지원은 1두당 1만원이며 보조 50%, 자부담 50%입니다.",
+      "q": "거세 시술비와 정액 지원 금액 및 비율은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "한우정액및거세시술비지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청 (춘천철원화천양구축협)"
   ],
   "id": "gov24-418000000234",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +59,10 @@
   "sourceId": "418000000234",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 춘천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 춘천시 관내에서 한우를 사육하는 농가 대상으로 거세 시술비, 정액지원(후보종모우)",
-    "신청 기간: 상시신청"
+    "춘천시 관내 축산업 등록을 한 한우농가를 대상으로 한우 정액 및 거세 시술비를 지원합니다.",
+    "거세 시술비는 1두당 5만원(보조 40%, 자부담 60%), 정액 지원은 1두당 1만원(보조 50%, 자부담 50%)입니다.",
+    "상시 신청이 가능하며 방문 신청으로 접수할 수 있습니다."
   ],
   "title": "한우 정액 및 거세 시술비 지원",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

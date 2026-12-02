@@ -1,10 +1,10 @@
 {
   "agency": "경기도 과천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "관내 1년이상 거주한 65세 이상 어르신 중 의료급여 수급권자 또는 차상위본인부담금 감경자"
+  "documents": [
+    "신청서",
+    "개인정보 동의서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "과천시 관내 1년 이상 거주한 65세 이상 어르신",
+    "의료급여 수급권자 또는 차상위본인부담금 감경자"
+  ],
+  "enrichedHash": "9883813a608cb093",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "인당 최대 200만 원을 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득층의치보철및임플란트지원",
   "howToApply": [
-    "방문신청"
+    "전화 예약을 통해 구강보건실에서 치과의사 상담 진행",
+    "상담 후 신청서 작성"
   ],
   "id": "gov24-397000000146",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +66,10 @@
   "sourceId": "397000000146",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 과천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 의치보철 및 임플란트 치료비 인당 최대 200만원 지원",
-    "신청 기간: 상시신청"
+    "과천시는 저소득층 어르신을 대상으로 의치보철 및 임플란트 치료비를 지원합니다.",
+    "인당 최대 200만 원까지 지원받을 수 있습니다.",
+    "상시 신청이 가능하며 전화 예약 후 상담을 통해 신청할 수 있습니다."
   ],
   "title": "저소득층 의치보철 및 임플란트 지원",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경기도 과천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "입양사실 확인서",
+    "통장사본",
+    "입양아동 양육보조금 등 신청서"
+  ],
   "eligibility": [
     "만18세~만19세미만 입양아동",
     "신규입양아동"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "22a1811e876c9965",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "입양아동양육수당",
   "howToApply": [
-    "방문신청"
+    "과천시청 가족아동과 방문 신청"
   ],
   "id": "gov24-397000000121",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +57,10 @@
   "sourceId": "397000000121",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 과천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 입양아동이 건전하게 성장할 수 있도록 양육보조금을 월 10만 원 정기 지급",
-    "신청 기간: 상시신청"
+    "입양아동이 건전하게 성장할 수 있도록 양육보조금을 월 10만 원 정기 지급합니다.",
+    "만18세~만19세미만 입양아동 및 신규입양아동을 대상으로 합니다.",
+    "과천시청 가족아동과에 방문하여 상시 신청할 수 있습니다."
   ],
   "title": "입양아동 양육수당",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

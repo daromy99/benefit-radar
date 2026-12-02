@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 강릉시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,24 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "시설입소 의료급여수급자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "55904f6024a0c14b",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장기요양급여비용지자체부담금지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음"
   ],
   "id": "gov24-420000000145",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +52,10 @@
   "sourceId": "420000000145",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 강릉시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 의료급여수급권자의 노인장기요양급여 지원",
-    "신청 기간: 상시신청"
+    "강원특별자치도 강릉시에서 시설입소 의료급여수급자를 대상으로 장기요양급여비용 지자체 부담금을 지원합니다.",
+    "상시 신청이 가능하며, 개인 신청 절차는 없습니다.",
+    "자세한 사항은 공식 공고에서 최종 확인하시기 바랍니다."
   ],
   "title": "장기요양급여비용 지자체 부담금 지원",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

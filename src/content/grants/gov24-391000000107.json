@@ -1,10 +1,10 @@
 {
   "agency": "경기도 평택시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,21 @@
   ],
   "documents": [],
   "eligibility": [
-    "해면 어선어업인"
+    "해면 어선어업인",
+    "평택시 등록어선"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c0bcac517f83f80a",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "어선원재해보험가입지원",
   "howToApply": [
-    "직접입력"
+    "수협에서 어선원재해보험 가입 시 자동신청 (평택시 등록어선에 대해서만 지원)"
   ],
   "id": "gov24-391000000107",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +51,10 @@
   "sourceId": "391000000107",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 평택시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 어선원 등이 어업활동 시 부상, 질병, 사망 등 재해발생 시 안정적 어업할동을 보장하고자 보험금의 일부 지원",
-    "신청 기간: 상시신청"
+    "어선원 등이 어업활동 시 부상, 질병, 사망 등 재해발생 시 안정적 어업활동을 보장하고자 보험금의 일부를 지원합니다.",
+    "신청기간은 상시신청입니다.",
+    "수협에서 어선원재해보험 가입 시 자동신청됩니다."
   ],
   "title": "어선원 재해보험 가입지원",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

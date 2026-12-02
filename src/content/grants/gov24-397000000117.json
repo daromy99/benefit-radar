@@ -1,10 +1,10 @@
 {
   "agency": "경기도 과천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "신청인이 과천시에 180일 이전부터 전입신고를 완료하여 주민등록을 두고 실제 계속 거주하며 출생신고를 한 출산가정"
+  "documents": [
+    "신청서",
+    "통장사본 및 신분증"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "신청인이 과천시에 180일 이전부터 전입신고를 완료하여 주민등록을 두고 실제 계속 거주하며 출생신고를 한 출산가정",
+    "출산일 기준 부모 중 1명이 관내 180일 이상 계속 거주한 출산가정",
+    "출생 후 출생일 기준 관내 180일 이상 계속 거주한 가정"
+  ],
+  "enrichedHash": "6fdde2ca6b1840c3",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출산장려금지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터 방문 신청"
   ],
   "id": "gov24-397000000117",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +57,10 @@
   "sourceId": "397000000117",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 과천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 출산일기준 부모 중 1명이 관내 180일 이상 계속 거주한 출산가정 또는 출생후 출생일 기준 관내 180일 이상 계속 거주한 가정에 출산장려금 지원",
-    "신청 기간: 상시신청"
+    "경기도 과천시에서 출산가정을 대상으로 출산장려금을 지원합니다.",
+    "출산일 기준 부모 중 1명이 관내 180일 이상 계속 거주했거나, 출생 후 출생일 기준 관내 180일 이상 계속 거주한 가정이 대상입니다.",
+    "첫째아 1,000천원, 둘째아 1,500천원, 셋째아 3,000천원, 넷째아 이상 5,000천원이 지원됩니다."
   ],
   "title": "과천시 출산장려금 지원",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경기도 안산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,29 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "(주민등록세대 기준)부 또는 모와, 18세 이하 자녀 1명을 포함한 2명 이상의 자녀가 안산시에 주민등록을 두고 있고, 주민등록표상 세대를 같이 하는 가정의 부, 모, 18세 이하 자녀"
+  "documents": [
+    "신청서",
+    "개인사진",
+    "본인 명의 차량등록증",
+    "실제이용차량 차량등록증(차량번호확인용/리스·렌트 차량인 경우 계약서 지참)",
+    "가족관계증명서(주민등록등본으로 가구원을 확인할 수 없을 시 필수 제출)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "주민등록세대 기준 부 또는 모와, 18세 이하 자녀 1명을 포함한 2명 이상의 자녀가 안산시에 주민등록을 두고 있고, 주민등록표상 세대를 같이 하는 가정의 부, 모, 18세 이하 자녀"
+  ],
+  "enrichedHash": "5c6dcdcaa6c74150",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "다자녀행복플러스카드",
   "howToApply": [
-    "방문신청||직접입력"
+    "모바일 앱카드: '경기똑D'앱 설치 후 본인인증을 통해 도민카드와 안산시 다자녀카드 동시 발급 (본인 명의 핸드폰 소지자)",
+    "플라스틱 카드: 모바일 앱카드 발급이 불가능한 자는 관할 동 행정복지센터 방문 신청"
   ],
   "id": "gov24-393000000149",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +59,10 @@
   "sourceId": "393000000149",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 안산시에서 안내하는 지원사업입니다.",
-    "지원 내용: 공공기관 및 공영주차장 등 이용료 감면",
-    "신청 기간: 상시신청"
+    "안산시 다자녀 행복플러스카드는 공공기관 및 공영주차장 등 이용료 감면 혜택을 제공합니다.",
+    "신청 기간은 상시신청입니다.",
+    "모바일 앱카드 또는 관할 동 행정복지센터를 통해 신청할 수 있습니다."
   ],
   "title": "안산시 다자녀 행복플러스카드",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

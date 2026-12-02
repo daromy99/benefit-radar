@@ -1,10 +1,10 @@
 {
   "agency": "경기도 고양시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,25 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "자활사업 참여주민"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c3fcd2c5f3c5f573",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "자활기금기초생활보장지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "고양지역자활센터에서 관련 대상자 발굴하여 신청 안내"
   ],
   "id": "gov24-394000000124",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "394000000124",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 고양시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 자립활동지원 사업",
-    "신청 기간: 상시신청"
+    "고양시는 자활사업 참여주민을 대상으로 자활기금 기초생활보장 지원사업을 운영합니다.",
+    "지원내용에는 자립활동지원, 자립구직지원, 자활참여자 의료비 지원 및 사회보험료 지원 사업이 포함됩니다.",
+    "개인이 직접 신청하는 절차는 없으며, 고양지역자활센터에서 대상자를 발굴하여 안내합니다."
   ],
   "title": "고양시 자활기금 기초생활보장 지원",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

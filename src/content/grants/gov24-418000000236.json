@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 춘천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,27 @@
   "eligibility": [
     "관내 축산업 등록을 한 한우농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a2d9e344c1426904",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "1회 당 5만원이며, 보조 50%, 자부담 50%입니다.",
+      "q": "인공수정료 지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "방문 신청으로 가능하며, 춘천철원화천양구축협으로 접수합니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "한우인공수정료지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청 (춘천철원화천양구축협)"
   ],
   "id": "gov24-418000000236",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +59,10 @@
   "sourceId": "418000000236",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 춘천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 춘천시 관내에서 한우를 사육하는 농가 대상으로 인공수정료 비용 지원",
-    "신청 기간: 상시신청"
+    "춘천시 관내에서 한우를 사육하는 농가를 대상으로 인공수정료 비용을 지원합니다.",
+    "지원 금액은 1회 당 5만 원이며, 보조 50%와 자부담 50%로 구성됩니다.",
+    "신청 기간은 상시 신청이며, 방문 신청으로 접수할 수 있습니다."
   ],
   "title": "한우 인공수정료 지원",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

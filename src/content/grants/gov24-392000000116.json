@@ -1,10 +1,10 @@
 {
   "agency": "경기도 동두천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,32 @@
   "eligibility": [
     "동두천시 거주 등록 장애인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "399b62a8645255de",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "휠체어(전동, 수동), 전동스쿠터의 타이어, 모터, 컨트롤러, 배터리 등 수리 및 소모품 교체를 지원합니다.",
+      "q": "지원 내용은 무엇인가요?"
+    },
+    {
+      "a": "수급자·차상위 장애인은 연 20만원 이내, 차상위 초과 장애인은 수리비용의 1/2(최대 10만원)을 지원합니다.",
+      "q": "지원 금액은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인보장구수리비지원",
   "howToApply": [
-    "방문신청"
+    "동두천시 지체장애인협회 방문 신청",
+    "동두천시 교통장애인협회 방문 신청"
   ],
   "id": "gov24-392000000116",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "392000000116",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 동두천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 휠체어(전동, 수동), 전동스쿠터의 타이어, 모터, 컨트롤러, 배터리 등 수리 및 소모품 교체",
-    "신청 기간: 상시신청"
+    "경기도 동두천시는 거주 등록 장애인을 대상으로 보장구 수리비를 지원합니다.",
+    "지원 항목은 휠체어와 전동스쿠터의 타이어, 모터, 컨트롤러, 배터리 등 수리 및 소모품 교체입니다.",
+    "수급자·차상위 장애인과 차상위 초과 장애인에 따라 지원 금액 및 비율이 다릅니다."
   ],
   "title": "장애인 보장구 수리비 지원",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

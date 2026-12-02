@@ -1,10 +1,10 @@
 {
   "agency": "경기도 연천군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,26 +18,43 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "신청일 기준 만65세 이상 연천군 거주 어르신",
-    "※지원제외",
-    "대한민국 국적이 아닌 자",
-    "국가유공자(통합복지카드 사용)",
-    "※유의사항: 국민기초생활수급자 및 차상위계층 대상자는 해당 주소지 행정복지센터 사회복지 담당자와 상담 후 신청"
+  "documents": [
+    "신분증",
+    "기존 G-PASS카드",
+    "농협통장(기발급자에 한함)"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "eligibility": [
+    "신청일 기준 만65세 이상 연천군 거주 어르신"
+  ],
+  "enrichedHash": "2823e7a994803a53",
+  "exclusions": [
+    "대한민국 국적이 아닌 자",
+    "국가유공자(통합복지카드 사용)"
+  ],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "분기별 남은금액은 이월되지 않습니다.",
+      "q": "분기별 남은 금액은 다음 분기로 이월되나요?"
+    },
+    {
+      "a": "해당 주소지 행정복지센터 사회복지 담당자와 상담 후 신청해야 합니다.",
+      "q": "국민기초생활수급자 및 차상위계층은 어떻게 신청해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "어르신교통비지원사업",
   "howToApply": [
-    "방문신청"
+    "신분증, 기존 G-PASS카드, 농협통장(기발급자에 한함)을 지참합니다.",
+    "관내 농협은행 및 농·축협에 직접 방문하여 신청합니다."
   ],
   "id": "gov24-414000000449",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -56,10 +73,10 @@
   "sourceId": "414000000449",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 연천군에서 안내하는 지원사업입니다.",
-    "지원 내용: 연천군 65세 이상 어르신을 대상으로 연간 20만원(분기별 5만원) 한도 시내버스 교통비 실사용액 지원",
-    "신청 기간: 상시신청"
+    "연천군은 65세 이상 어르신을 대상으로 시내버스 교통비 실사용액을 지원합니다.",
+    "연간 20만원 한도이며 분기별 최대 5만원까지 지원됩니다.",
+    "신청은 관내 농협은행 및 농·축협에 직접 방문하여 상시 가능합니다."
   ],
   "title": "연천군 어르신 교통비 지원사업",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

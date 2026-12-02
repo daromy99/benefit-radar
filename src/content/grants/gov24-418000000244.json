@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 춘천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,20 +20,23 @@
   ],
   "documents": [],
   "eligibility": [
-    "국민건강보험법에 따른 춘천시 지역가입자 중 월별 보험료 부과금액이 동 시행령 제32조제2호나목에 따른 보건복지부 장관 고시 하한액 미만 만 65세이상 노인가구"
+    "국민건강보험법에 따른 춘천시 지역가입자",
+    "월별 보험료 부과금액이 동 시행령 제32조제2호나목에 따른 보건복지부 장관 고시 하한액 미만인 세대",
+    "만 65세 이상 노인가구"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "8db96fa23a2f4855",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득노인가구국민건강보험료지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "국민건강보험공단 춘천지사에서 대상자DB 통계 자체 추출"
   ],
   "id": "gov24-418000000244",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +56,10 @@
   "sourceId": "418000000244",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 춘천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 국민건강보험료 가입세대 중 생활이 어려운 저소득 노인가구를 대상으로 건강보험료와 노인장기요양보험료를 지원",
-    "신청 기간: 신청불필요(국민건강보험공단에서 지원대상자 추출)"
+    "강원특별자치도 춘천시에서 저소득 노인가구를 대상으로 국민건강보험료와 노인장기요양보험료를 지원합니다.",
+    "국민건강보험법에 따른 춘천시 지역가입자 중 월별 보험료 부과금액이 보건복지부 장관 고시 하한액 미만인 만 65세 이상 노인가구가 대상입니다.",
+    "개인별 별도 신청 절차 없이 국민건강보험공단 춘천지사에서 대상자 DB를 자체 추출하여 지원합니다."
   ],
   "title": "저소득 노인가구 국민건강보험료 지원",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경기도 시흥시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,25 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "차상위계층 따른 지원대상자"
+  "documents": [
+    "국민기초생활 보장법에 따른 차상위 계층 증명서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "차상위계층에 따른 지원대상자"
+  ],
+  "enrichedHash": "03453cc4fa2cc838",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "종량제봉투무료지원차상위",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "정부24 온라인신청",
+    "관할 행정복지센터 방문 신청"
   ],
   "id": "gov24-401000000510",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "401000000510",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 시흥시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 「시흥시 폐기물 관리 조례」 제23조(수수료의 감면) 제1항 제1호, 제2호에 따라  차상위계층에게 가구당 매월120ℓ이내에서 공급한다. ",
-    "신청 기간: 상시신청"
+    "시흥시가 차상위계층을 대상으로 종량제 봉투를 무료로 지원합니다.",
+    "가구당 매월 120ℓ 이내로 공급하며, 1인 가구는 월 60ℓ 범위 내에서 지급합니다.",
+    "신청 기간은 상시 신청으로 진행됩니다."
   ],
   "title": "종량제 봉투 무료 지원(차상위)",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

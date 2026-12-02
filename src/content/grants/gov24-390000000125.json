@@ -1,10 +1,10 @@
 {
   "agency": "경기도 광명시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,29 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "O 광명시에서 보험대상 농작물을 경작하고, 농업경영체 등록을 한 농업인"
+  "documents": [
+    "신분증"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "광명시에서 보험대상 농작물을 경작하고, 농업경영체 등록을 한 농업인"
+  ],
+  "enrichedHash": "ec9dc473676bd959",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "등본상 주소지의 지역농축협에서 가능하며, 참고로 광명농협(☎02-2169-8040)이 있습니다.",
+      "q": "어디서 가입 문의를 할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "농작물재해보험및농업인농기계안전재해보험가입지원",
   "howToApply": [
-    "직접입력"
+    "등본상 주소지의 지역농축협에 가입 문의"
   ],
   "id": "gov24-390000000125",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +57,10 @@
   "sourceId": "390000000125",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 광명시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 농작물 재해보험 가입비의 90% 지원 (자부담10%)",
-    "신청 기간: 상시신청"
+    "광명시에서 농작물재해보험 및 농업인·농기계 안전재해보험 가입비를 지원합니다.",
+    "농작물재해보험 가입비의 90%를 지원하며 자부담은 10%입니다.",
+    "농업인 및 농기계 안전재해보험 가입비의 87.5%를 지원하며 자부담은 12.5%입니다."
   ],
   "title": "농작물재해보험 및 농업인-농기계 안전재해보험 가입지원",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

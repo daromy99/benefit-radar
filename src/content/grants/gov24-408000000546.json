@@ -1,10 +1,10 @@
 {
   "agency": "경기도 안성시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -19,20 +19,30 @@
   ],
   "documents": [],
   "eligibility": [
-    "지역농협과 농작물 출하약정 쳬결한 농가"
+    "지역농협과 농작물 출하약정 체결한 농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "76396a8fef5cb93e",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "농협수매 출하 예상액의 60%이며, 상한액은 농가당 1,600만원입니다.",
+      "q": "융자한도는 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "농업인월급제융자지원",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 읍·면·동 주민센터 방문",
+    "지역 농협 방문"
   ],
   "id": "gov24-408000000546",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +61,10 @@
   "sourceId": "408000000546",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 안성시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 농업인 융자실시에 따른 이자 보전",
-    "신청 기간: 상시신청"
+    "경기도 안성시에서 농업인 월급제 융자 지원 사업을 안내합니다.",
+    "지역농협과 농작물 출하약정을 체결한 농가를 대상으로 융자이자를 보전합니다.",
+    "상시 신청이 가능하며 주소지 관할 읍·면·동 주민센터 또는 지역 농협에 방문하여 신청할 수 있습니다."
   ],
   "title": "농업인 월급제 융자 지원",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경기도 남양주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,31 @@
   ],
   "documents": [],
   "eligibility": [
-    "국가보훈대상자"
+    "국가보훈대상자",
+    "남양주시 국가보훈명예수당 기 지급자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "98ac9c54b45bd120",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "남양주시 국가보훈명예수당으로 받고 있는 자는 별도의 신청 절차 없이 지급됩니다.",
+      "q": "별도의 신청 절차가 필요한가요?"
+    },
+    {
+      "a": "해당없음",
+      "q": "구비서류가 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국가보훈대상자명절위문수당",
   "howToApply": [
-    "방문신청"
+    "남양주시 국가보훈명예수당 기 수급자는 별도의 신청 절차 없이 지급",
+    "남양주시 국가보훈명예수당 신청은 해당 주소 관할 읍면동으로 문의"
   ],
   "id": "gov24-399000000116",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +62,10 @@
   "sourceId": "399000000116",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 남양주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 명절(설,추석)에 관내 국가보훈대상자 수당 지급",
-    "신청 기간: 남양주시 국가보훈명예수당으로 받고 있는 자는 별도의 신청 절차 없이 지급(단, 남양주시 국가보훈명예수당 기 지급자여야함)"
+    "국가보훈대상자를 대상으로 명절(설, 추석)에 수당을 지급하는 사업입니다.",
+    "남양주시 국가보훈명예수당을 이미 받고 있는 자는 별도의 신청 절차가 없습니다.",
+    "자세한 남양주시 국가보훈명예수당 신청은 해당 주소 관할 읍면동에서 가능합니다."
   ],
   "title": "국가보훈대상자 명절위문 수당",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

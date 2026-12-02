@@ -1,10 +1,10 @@
 {
   "agency": "경기도 가평군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,34 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "처방전(또는 진단서)"
+  ],
   "eligibility": [
     "만 65세 이상 가평군민(주민등록상 주소지) 중 고혈압 당뇨병 진단을 받고 약을 처방받아 복용하는 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "da88c5a80e02aab6",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "고혈압 당뇨병에 대한 약제비 본인 부담금을 최대 월 12,000원까지 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "고혈압당뇨병약제비지원",
   "howToApply": [
-    "방문신청"
+    "관할 보건소, 보건지소, 보건진료소 방문 신청"
   ],
   "id": "gov24-416000000105",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +62,10 @@
   "sourceId": "416000000105",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 가평군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 고혈압 당뇨병에 대한 약제비 본인 부담금을 최대 월 12,000원까지 지원(매월 초일~말일 기준)",
-    "신청 기간: 상시신청"
+    "경기도 가평군은 만 65세 이상 군민을 대상으로 고혈압 및 당뇨병 약제비 본인 부담금을 지원합니다.",
+    "고혈압 당뇨병 진단을 받고 약을 처방받아 복용하는 자에게 최대 월 12,000원까지 지원합니다.",
+    "상시신청이 가능하며 관할 보건소, 보건지소, 보건진료소를 방문하여 신청할 수 있습니다."
   ],
   "title": "고혈압·당뇨병 약제비 지원",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

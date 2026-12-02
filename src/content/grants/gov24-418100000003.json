@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 춘천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,24 +16,34 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "지원신청서",
+    "서약서",
+    "사전설문지",
+    "대상자 신분증",
+    "대상자 난임진단서(단, 부부 모두 난임을 유발할 수 있는 질환 지원 대상자 제외)",
+    "대상자 주민등록등본(세대 분리인 경우, 사실혼 부부관계일 경우 추가 제출)",
+    "가족관계증명서(세대 분리인 경우, 사실혼 부부관계일 경우 추가 제출)",
+    "사실혼 확인보증서(사실혼 부부관계일 경우 추가 제출)",
+    "보증인 신분증 사본(사실혼 부부관계일 경우 추가 제출)"
+  ],
   "eligibility": [
     "한방 난임 치료를 희망하는 춘천시 거주 여성 및 부부 10명(사실혼 포함)",
     "여성: 난임 진단받은 대상자",
     "남성: 여성 지원자 중 남성 요인이 포함된 배우자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c41c4227eb509a11",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "한방난임지원",
   "howToApply": [
-    "방문신청"
+    "관할 보건소 방문"
   ],
   "id": "gov24-418100000003",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +62,10 @@
   "sourceId": "418100000003",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 춘천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 3개월 한약투여(15일분/6회) 및 침, 뜸 등 특별프로그램 운영",
-    "신청 기간: 상시신청"
+    "춘천시 거주 여성 및 부부를 대상으로 한방 난임 치료를 지원합니다.",
+    "3개월간 한약 투여와 침, 뜸 등의 특별 프로그램을 운영합니다.",
+    "관할 보건소를 통해 상시 방문 신청이 가능합니다."
   ],
   "title": "한방난임 지원",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

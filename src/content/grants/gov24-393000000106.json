@@ -1,10 +1,10 @@
 {
   "agency": "경기도 안산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,33 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "건강보험료 납부액이 월10,500원 이하인 안산시 지역가입 장애인 세대"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "건강보험료 납부액이 월 10,500원 이하인 안산시 지역가입 장애인 세대"
+  ],
+  "enrichedHash": "5cf73ced598c8290",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청으로 진행됩니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "개인 신청절차는 없습니다.",
+      "q": "개인 신청 절차가 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득장애인가구국민건강보험료지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음"
   ],
   "id": "gov24-393000000106",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +61,10 @@
   "sourceId": "393000000106",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 안산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 저소득 장애인가구에게 건강보험료 지원",
-    "신청 기간: 상시신청"
+    "경기도 안산시에서 저소득 장애인가구를 대상으로 국민건강보험료를 지원합니다.",
+    "상시 신청이 가능하며 별도의 개인 신청 절차는 없습니다.",
+    "정확한 지원 금액과 조건은 공식 공고에서 최종 확인이 필요합니다."
   ],
   "title": "저소득 장애인가구 국민건강보험료 지원",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경기도 오산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "저소득 한부모 가족 초,중,고등학생 자녀(한부모증명서 발급자)"
+  "documents": [
+    "안경구입비 영수증",
+    "입금계좌 사본",
+    "신분증"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "저소득 한부모 가족 초,중,고등학생 자녀",
+    "한부모증명서 발급자"
+  ],
+  "enrichedHash": "2e2a8dedac87119f",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "학생 1인당 50,000원 이내로 연 1회 지원합니다.",
+      "q": "얼마나 지원받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득한부모가정지원안경구입비지원",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 읍·면·동 주민센터 방문 신청"
   ],
   "id": "gov24-400000000116",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +66,10 @@
   "sourceId": "400000000116",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 오산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 저소득 한부모 가족 초,중,고등학생 자녀(한부모증명서 발급자) 학생 1인당 50,000원 이내 지원(연1회)",
-    "신청 기간: 상시신청"
+    "경기도 오산시에서 저소득 한부모가정의 초, 중, 고등학생 자녀를 대상으로 안경구입비를 지원합니다.",
+    "한부모증명서 발급자를 대상으로 학생 1인당 연 1회 50,000원 이내로 지원합니다.",
+    "상시로 주소지 관할 읍·면·동 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "저소득 한부모가정 지원(안경구입비 지원)",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경기도 평택시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,25 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신청서",
+    "장기요양등급외 판정서 또는 의사진단서 및 소견서(거동불편으로 보행기 지원 필요성 명시)"
+  ],
   "eligibility": [
     "65세 이상 기초생활수급자 및 차상위계층 중 장기요양등급 외 판정자 또는 거동불편자(의사진단서 및 소견서 징구)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "6db8656092650236",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "노인성인용보행기지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터 방문 신청"
   ],
   "id": "gov24-391000000133",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +55,10 @@
   "sourceId": "391000000133",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 평택시에서 안내하는 지원사업입니다.",
-    "지원 내용: 거동불편 어르신에게 일상생활에 필요한 보행기 구입 비용 지원",
-    "신청 기간: 상시신청"
+    "경기도 평택시에서 거동이 불편한 어르신을 대상으로 노인 성인용 보행기 구입 비용을 지원합니다.",
+    "상시 신청이 가능하며, 거주지 관할 읍면동 주민센터에 방문하여 신청할 수 있습니다.",
+    "자세한 사항은 공식 공고를 통해 최종 확인하시기 바랍니다."
   ],
   "title": "노인 성인용 보행기 지원",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

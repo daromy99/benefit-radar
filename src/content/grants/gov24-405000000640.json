@@ -1,10 +1,10 @@
 {
   "agency": "경기도 용인시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "용인지역자활센터 자활사업 참여자 중 취.창업 성공자"
+  "documents": [
+    "자활성공수당 지원신청서",
+    "취.창업 확인 가능 서류(취업기간 확인 가능)",
+    "신분증",
+    "통장사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "용인지역자활센터 자활사업 참여자 중 취·창업 성공자"
+  ],
+  "enrichedHash": "74eb628bff155e33",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "자활성공수당",
   "howToApply": [
-    "방문신청"
+    "대상자 주소 읍면동주민센터 방문 신청"
   ],
   "id": "gov24-405000000640",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +55,10 @@
   "sourceId": "405000000640",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 용인시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 대 상: 자활근로사업단 참여자 중 취·창업에 성공한 대상자 ",
-    "신청 기간: 상시신청"
+    "용인지역자활센터 자활사업 참여자 중 취·창업에 성공한 대상자를 지원합니다.",
+    "취·창업 유지기간에 따라 자활성공수당을 차등 지급합니다.",
+    "대상자 주소지의 읍면동주민센터에 방문하여 상시 신청할 수 있습니다."
   ],
   "title": "자활성공수당",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경기도 안성시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,39 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "기준 중위소득 140% 초과자(140%이하자는 지원예산 별도)"
+  "documents": [
+    "신분증",
+    "치매치료관리관리비 신청서 (치매안심센터 구비)",
+    "건강보험자 행정공동이용 사전동의서 (치매안심센터 구비)",
+    "통장사본",
+    "당해연도 질병구분코드 명시된 처방전, 약국영수증",
+    "가족관계증명서 (신청인 대리인 신청 시)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "기준 중위소득 140% 초과자"
+  ],
+  "enrichedHash": "c3ed920cf8b339c1",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "치매약제비 본인부담금 또는 약 처방 당일의 진료비 본인부담금을 월 3만원 상한 내 실비 지원합니다.",
+      "q": "얼마나 지원받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "치매치료관리비본인부담금확대지원",
   "howToApply": [
-    "방문신청"
+    "최초 방문 신청(보건소)",
+    "국민건강보험공단 자동 산정 지급"
   ],
   "id": "gov24-408000000551",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +67,10 @@
   "sourceId": "408000000551",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 안성시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 치매환자의 치매약제비 본인부담금 또는 약 처방 당일의 진료비 본인부담금을 월 3만원 상한 내 실비 지원",
-    "신청 기간: 상시신청"
+    "치매환자의 약제비와 당일 진료비 본인부담금을 지원합니다.",
+    "월 3만원 상한 내에서 실비로 지원하는 사업입니다.",
+    "기준 중위소득 140% 초과자가 신청할 수 있습니다."
   ],
   "title": "치매 치료관리비 본인부담금 확대 지원",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경기도 안성시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,34 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "사회복지시설 및 사회복지사업 수행기관 종사자"
+  "documents": [
+    "신청서 (수행기관에서 제출)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "사회복지시설 종사자",
+    "사회복지사업 수행기관 종사자"
+  ],
+  "enrichedHash": "685807b9d52d71d3",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "1인당 월 50,000원이 경기도 지역화폐로 지급됩니다.",
+      "q": "지원 금액과 지급 방식은 어떻게 되나요?"
+    },
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "언제 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "사회복지시설처우개선비",
   "howToApply": [
-    "방문신청"
+    "문서24 및 시설정보시스템으로 신청"
   ],
   "id": "gov24-408000000553",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +62,10 @@
   "sourceId": "408000000553",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 안성시에서 안내하는 지원사업입니다.",
-    "지원 내용: 사회복지시설 및 사회복지사업 수행기관 종사자 처우개선비 지원",
-    "신청 기간: 상시신청"
+    "경기도 안성시에서 사회복지시설 및 사회복지사업 수행기관 종사자를 위한 처우개선비를 지원합니다.",
+    "1인당 월 50,000원이 경기도 지역화폐로 지급됩니다.",
+    "수행기관에서 문서24 및 시설정보시스템을 통해 상시 신청할 수 있습니다."
   ],
   "title": "사회복지시설 처우개선비",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

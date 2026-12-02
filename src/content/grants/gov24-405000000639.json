@@ -1,10 +1,10 @@
 {
   "agency": "경기도 용인시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신청서",
+    "신청인 통장사본",
+    "신분증"
+  ],
   "eligibility": [
     "용인시 5년 이상 계속하여 4세대 이상 가정을 유지하고 있는 70세 이상의 효도 대상자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a9881cd776c4415e",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "주소지 관할 읍·면·동 행정복지센터에 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "효도수당",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 읍·면·동 행정복지센터 방문"
   ],
   "id": "gov24-405000000639",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "405000000639",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 용인시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 용인시 5년 이상 계속하여 4세대 이상 가정을 유지하고 있는 70세 이상의 효도 대상자 1인 3만원",
-    "신청 기간: 상시신청"
+    "용인시는 5년 이상 계속하여 4세대 이상 가정을 유지하고 있는 70세 이상의 효도 대상자를 지원합니다.",
+    "지원 대상자에게는 1인당 3만원을 지급합니다.",
+    "신청 기간은 상시신청이며 주소지 관할 읍·면·동 행정복지센터로 방문하여 신청할 수 있습니다."
   ],
   "title": "효도수당",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경기도 시흥시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "만70세 이상 직계존속, 직계비속과 5년 이상 시흥시 관내 동일 주소지에 주민등록을 두고 실제 거주하는 3세대 가정"
+  "documents": [
+    "온라인 신청 : 별도 구비서류 없음",
+    "방문신청 시 필수 : 신분증, 입금계좌 사본, 세대별 등초본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "만 70세 이상 직계존속과 직계비속이 5년 이상 시흥시 관내 동일 주소지에 주민등록을 두고 실제 거주하는 3세대 가정"
+  ],
+  "enrichedHash": "a38c75bc96b43107",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "3세대 가정의 직계비속(2대 세대구성원)에게 매월 3만원 효도수당을 지급합니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "시흥효도수당",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "방문 신청: 주소지 관할 읍·면·동 주민센터 방문",
+    "온라인 신청 (복지로): http://www.bokjiro.go.kr",
+    "온라인 신청 (정부24 혜택알리미): https://plus.gov.kr"
   ],
   "id": "gov24-401000000107",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "401000000107",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 시흥시에서 안내하는 지원사업입니다.",
-    "지원 내용: 3세대 가정의 직계비속(2대 세대구성원)에게 매월 3만원 효도수당 지급",
-    "신청 기간: 상시신청"
+    "시흥시에서 3세대 가정의 직계비속에게 매월 3만원의 효도수당을 지급합니다.",
+    "만 70세 이상 직계존속과 직계비속이 5년 이상 시흥시 관내에 동일 주소지를 두고 실제 거주해야 합니다.",
+    "상시 신청이 가능하며 방문 또는 온라인을 통해 접수할 수 있습니다."
   ],
   "title": "시흥 효도수당",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

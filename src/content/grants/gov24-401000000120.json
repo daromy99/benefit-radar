@@ -1,10 +1,10 @@
 {
   "agency": "경기도 시흥시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "공인인증서 등록 혹은 간편인증을 통한 거주지 확인",
+    "실제 사용중인 본인 교통카드 정보",
+    "환급받을 지역화폐 정보(온라인 신청시 정보 등록) 혹은 똑타 앱을 통한 공유자전거 이용요금 결제"
+  ],
   "eligibility": [
     "시흥시에 주민등록이 되어있는 6세~18세"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "fe0fdb9cb6d7567f",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "카드 한장으로 (경기도+시흥시)분기 최대 18만원 지급(6~18세 분기 6만원(경기도 지원금), 11~18세 분기 12만원(시흥시 추가지원금))됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "수시 접수, 분기별 지급으로 기간 내 정보 수정이 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "시흥형기본교통비지원확대시흥패스플러스",
   "howToApply": [
-    "기타 온라인신청"
+    "경기도 어린이 청소년 교통비 지원 포털 회원가입 (https://www.gbuspb.kr/childUserMain.do) 후 온라인 신청"
   ],
   "id": "gov24-401000000120",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "401000000120",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 시흥시에서 안내하는 지원사업입니다.",
-    "지원 내용: 경기도 어린이청소년 교통비 지원은 물론, 11~18세 시흥시민은 추가 지원",
-    "신청 기간: 수시 접수, 분기별 지급으로 기간 내 정보 수정 가능"
+    "시흥시는 시흥시에 주민등록이 되어있는 6세부터 18세를 대상으로 시흥형 기본교통비 지원을 확대합니다.",
+    "수도권 대중교통 및 공유자전거 이용 시 교통비 실 사용액을 분기별 지역화폐로 지급합니다.",
+    "수시 접수를 진행하며 분기별 지급으로 기간 내 정보 수정이 가능합니다."
   ],
   "title": "시흥형 기본교통비 지원 확대(시흥패스+(플러스))",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

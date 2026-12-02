@@ -1,10 +1,10 @@
 {
   "agency": "경기도 용인시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,30 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "난임부부 시술비 지원사업 대상자 중 해당지원회차의 정부지원금액 잔액이 남은 자(주소지 처인구만 해당)"
+  "documents": [
+    "시술확인서(병원에서 발급)",
+    "처방전",
+    "약제비 영수증",
+    "(여성) 본인명의 통장사본(온라인 신청 시 생략)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "난임부부 시술비 지원사업 대상자 중 해당지원회차의 정부지원금액 잔액이 남은 자",
+    "주소지 처인구만 해당"
+  ],
+  "enrichedHash": "45b26bbb347c50fc",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "난임부부시술비약제비지원처인구",
   "howToApply": [
-    "정부24온라인신청||방문신청||직접입력"
+    "시술 완료 후 관련서류 첨부하여 1개월 이내 관할 보건소로 청구합니다.",
+    "온라인 신청의 경우 정부24를 통해 진행합니다.",
+    "방문 신청의 경우 '지원결정통지서를 발급받았던' 관할 보건소(여성 주소지 기준)에 방문하여 신청합니다."
   ],
   "id": "gov24-405000000685",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +58,10 @@
   "sourceId": "405000000685",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 용인시에서 안내하는 지원사업입니다.",
-    "지원 내용: 난임시술과 직접적 관련 있는 원외처방 약제비에 대해 정부지원금액 한도 내에서 지원",
-    "신청 기간: 상시신청"
+    "용인시 처인구는 난임부부 시술비 지원사업 대상자 중 잔액이 남은 분을 대상으로 약제비 지원을 상시 접수합니다.",
+    "난임시술과 직접 관련 있는 원외처방 약제비를 정부지원금액 한도 내에서 지원합니다.",
+    "시술 완료 후 1개월 이내에 정부24 온라인 신청 또는 관할 보건소 방문 신청이 가능합니다."
   ],
   "title": "용인시 난임부부 시술비 약제비 지원(처인구)",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

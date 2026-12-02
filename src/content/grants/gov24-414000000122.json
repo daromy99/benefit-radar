@@ -1,10 +1,10 @@
 {
   "agency": "경기도 연천군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,34 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "주민등록등,초본"
+  ],
   "eligibility": [
+    "2025. 12. 31. 이전 전입대상자",
     "전입일 기준 다른 시군구에 2년 이상 주민등록을 두고 있다가 전입한 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4b7658bc98c08028",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "전입 후 6개월 이상 거주 시 연천사랑상품권 10만 원, 전입 후 2년 이상 거주 시 연천사랑상품권 20만 원이 지원됩니다.",
+      "q": "지원금은 어떻게 지급되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "정착지원금지급",
   "howToApply": [
-    "방문신청"
+    "해당 거주지 읍면사무소에 신청"
   ],
   "id": "gov24-414000000122",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +62,10 @@
   "sourceId": "414000000122",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 연천군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 정착지원금(2025. 12. 31. 이전 전입대상자에 한함)",
-    "신청 기간: 상시신청"
+    "연천군은 2025년 12월 31일 이전 전입자를 대상으로 정착지원금을 지급합니다.",
+    "전입일 기준 다른 시군구에 2년 이상 주민등록을 두었던 분이 신청 대상입니다.",
+    "거주 기간에 따라 연천사랑상품권 10만 원 또는 20만 원이 지원됩니다."
   ],
   "title": "연천군 정착지원금 지급",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

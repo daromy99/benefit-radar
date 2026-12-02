@@ -1,10 +1,10 @@
 {
   "agency": "경기도 광명시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "사회보장급여제공신청서",
+    "출생증명서(출생등록시 제출 불필요)",
+    "사산의 경우 의료기관 발행 사산 진단서"
+  ],
   "eligibility": [
-    "여성장애인 출산비 지원",
     "여성장애인 출산 및 임신기간 4개월 이상의 태아를 유산, 사산한 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b218f3312ffeee21",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득장애인생활안정지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "거주지 행정복지센터 방문신청",
+    "복지로 온라인 신청(여성장애인출산지원금만 해당)"
   ],
   "id": "gov24-390000000115",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +57,10 @@
   "sourceId": "390000000115",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 광명시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 여성장애인 출산금 지원 : 120만원(1회) / 예산 범위 내",
-    "신청 기간: 상시신청"
+    "경기도 광명시에서 저소득 장애인 생활안정을 위한 지원사업을 상시 신청받습니다.",
+    "여성장애인 출산 및 임신기간 4개월 이상의 태아를 유산, 사산한 자를 대상으로 출산금 120만원을 1회 지원합니다.",
+    "거주지 행정복지센터 방문 신청 또는 복지로 온라인 신청이 가능합니다."
   ],
   "title": "저소득 장애인 생활안정 지원",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

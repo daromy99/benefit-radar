@@ -1,10 +1,10 @@
 {
   "agency": "경기도 양평군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,30 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "경기도내 거주시설(개인시설 포함) 장애인 및 체험홈 퇴거 장애인으로서 자립을 목적으로 시설에서 퇴소하는 장애인(소득기준 적용 안함)"
+  "documents": [
+    "자립정착금 신청서",
+    "지역사회 자립확인서",
+    "거주시설 퇴소 증명서",
+    "자립정착금 반납 각서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "경기도내 거주시설(개인시설 포함) 장애인",
+    "체험홈 퇴거 장애인",
+    "자립을 목적으로 시설에서 퇴소하는 장애인 (소득기준 적용 안함)"
+  ],
+  "enrichedHash": "26ed0fd54a6c8823",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인자립생활정착금지원",
   "howToApply": [
-    "방문신청"
+    "시군구 방문 신청: 양평군청 가족복지과 방문",
+    "각 읍면 방문 신청: 각 읍면 복지팀 방문"
   ],
   "id": "gov24-417000000107",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +58,10 @@
   "sourceId": "417000000107",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 양평군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 장애인 거주시설 및 체험 수료 장애인을 대상으로 자립을 위해 시설에서 퇴소 시 초기 거주비용(임대보증금, 월세), 편의시설 설치, 생활용품 구입 등 정착금 지원",
-    "신청 기간: 상시신청"
+    "경기도 양평군에서 장애인 자립생활 정착금을 상시 지원합니다.",
+    "장애인 거주시설 및 체험 수료 후 퇴소하여 자립하는 장애인을 대상으로 합니다.",
+    "방문 신청을 통해 초기 거주비용, 편의시설 설치, 생활용품 구입 등을 지원합니다."
   ],
   "title": "장애인 자립생활 정착금 지원",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

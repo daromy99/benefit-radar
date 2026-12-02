@@ -1,10 +1,10 @@
 {
   "agency": "경기도 연천군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,30 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "개장신고증명서",
+    "장사등에 관한 법률에 따른 납골시설, 봉안시설, 자연장지 이용계약서 또는 신고수리증 및 허가증(해당자에 한함)",
+    "화장증명서",
+    "납부영수증",
+    "통장사본"
+  ],
   "eligibility": [
     "연천군에 6개월 이상 계속 거주한 자의 유족",
     "연천군 소재 분묘를 개장하여 적법한 절차를 거쳐 화장하고 이장 예정인 유족"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e2e25c6ab90b2734",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "화장장려금지급",
   "howToApply": [
-    "방문신청"
+    "고인의 사망 당시 주소지 또는 개장분묘 소재지 읍·면주민센터 방문신청"
   ],
   "id": "gov24-414000000429",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +58,10 @@
   "sourceId": "414000000429",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 연천군에서 안내하는 지원사업입니다.",
-    "지원 내용: 시신화장장려금 및 분묘개장에 따른 개장유골 화장비 지급",
-    "신청 기간: 상시신청"
+    "연천군은 시신화장장려금 및 분묘개장에 따른 개장유골 화장비를 지급합니다.",
+    "신청 기간은 상시신청입니다.",
+    "방문신청을 통해 고인의 사망 당시 주소지 또는 개장분묘 소재지 읍·면주민센터로 접수할 수 있습니다."
   ],
   "title": "화장장려금 지급",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

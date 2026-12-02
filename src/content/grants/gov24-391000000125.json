@@ -1,10 +1,10 @@
 {
   "agency": "경기도 평택시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,21 @@
   ],
   "documents": [],
   "eligibility": [
-    "해면 어선어업인"
+    "해면 어선어업인",
+    "평택시 등록어선"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "0222ab9927cbf77a",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "어선보험가입지원",
   "howToApply": [
-    "직접입력"
+    "수협에서 어선보험 가입 시 자동신청"
   ],
   "id": "gov24-391000000125",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +51,10 @@
   "sourceId": "391000000125",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 평택시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 어선의 침몰, 충돌, 화재 등 각종 재해발생 시 어선 수리 및 신규어선의 건조 비용 지원",
-    "신청 기간: 상시신청"
+    "평택시 등록어선을 대상으로 어선보험 가입을 지원합니다.",
+    "어선 침몰, 충돌, 화재 등 재해 발생 시 수리 및 건조 비용을 지원합니다.",
+    "수협에서 어선보험 가입 시 자동으로 신청됩니다."
   ],
   "title": "어선보험 가입 지원",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경기도 동두천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,22 @@
   ],
   "documents": [],
   "eligibility": [
-    "소 15두 이상, 돼지 300두 이상, 닭10,000수 이상 농가"
+    "소 15두 이상 농가",
+    "돼지 300두 이상 농가",
+    "닭 10,000수 이상 농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e002558162df1616",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "축산농가미생물제지원",
   "howToApply": [
-    "방문신청"
+    "관할 시청 농업축산과 방문"
   ],
   "id": "gov24-392000000101",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +52,10 @@
   "sourceId": "392000000101",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 동두천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 축사 내 유해가스, 악취, 발생억제로 가축 사육여건을 개선하기 위한 미생물제 구입비 지원",
-    "신청 기간: 상시신청"
+    "경기도 동두천시는 축산농가의 미생물제 구입비를 지원하여 가축 사육여건을 개선합니다.",
+    "소 15두 이상, 돼지 300두 이상, 닭 10,000수 이상 농가가 신청 대상입니다.",
+    "상시로 관할 시청 농업축산과에 방문하여 신청할 수 있습니다."
   ],
   "title": "축산농가 미생물제 지원",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

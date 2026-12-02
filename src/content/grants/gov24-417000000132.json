@@ -1,10 +1,10 @@
 {
   "agency": "경기도 양평군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,24 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "관내 가금류 및 기타 가축 사육농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a87828af637617a6",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "가금류및기타가축사육환경개선지원",
   "howToApply": [
-    "방문신청"
+    "관할 읍·면사무소 방문 신청"
   ],
   "id": "gov24-417000000132",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +52,10 @@
   "sourceId": "417000000132",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 양평군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 가금류 및 기타 가축 사육농가를 대상으로 사육환경개선비용 지원",
-    "신청 기간: 상시신청"
+    "경기도 양평군에서 가금류 및 기타가축 사육농가를 대상으로 사육환경개선비용을 지원합니다.",
+    "관내 가금류 및 기타 가축 사육농가라면 상시로 신청할 수 있습니다.",
+    "관할 읍·면사무소에 방문하여 신청하실 수 있습니다."
   ],
   "title": "가금류 및 기타가축 사육 환경 개선 지원",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

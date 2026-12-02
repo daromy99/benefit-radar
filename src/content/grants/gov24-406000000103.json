@@ -1,10 +1,10 @@
 {
   "agency": "경기도 파주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "국가유공자증 사본",
+    "통장사본",
+    "참전명예수당 신청서",
+    "가족관계증명서 (대리인 신청시)"
+  ],
   "eligibility": [
     "국가보훈부에 6.25 및 월남 참전유공자로 등록되어 있는 파주시민"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "04e9b83dbaffe93e",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "참전명예수당",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "방문 신청: 해당 읍면동 복지팀 주민센터",
+    "온라인 신청: 국가보훈처(보훈자격 신청)"
   ],
   "id": "gov24-406000000103",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +56,10 @@
   "sourceId": "406000000103",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 파주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 파주시 내 참전 유공자에게 연 1회 80만원 지급",
-    "신청 기간: 상시신청"
+    "파주시 내 참전 유공자에게 연 1회 80만원을 지급합니다.",
+    "상시 신청이 가능하며 방문 또는 온라인으로 접수할 수 있습니다.",
+    "국가보훈부 등록 여부 등 공식 공고에서 최종 확인이 필요합니다."
   ],
   "title": "참전명예수당",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

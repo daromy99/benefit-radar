@@ -1,10 +1,10 @@
 {
   "agency": "경기도 용인시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,34 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "입학준비금 납부 및 물품 수령 확인서류",
+    "통장사본"
+  ],
   "eligibility": [
     "어린이집을 이용하고 있는 장애아 및 법정저소득층 영유아"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "0597710461437884",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "연 1회, 10만원 이내로 아당당 지원됩니다.",
+      "q": "얼마나 지원받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "취약계층입학준비금지원",
   "howToApply": [
-    "직접입력"
+    "아동의 보호자가 어린이집에 신청"
   ],
   "id": "gov24-405000000628",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +64,10 @@
   "sourceId": "405000000628",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 용인시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 필요경비 중 입학준비금 지원(연 1회/10만원 이내/ 아동당)",
-    "신청 기간: 상시신청"
+    "경기도 용인시에서 취약계층 영유아를 대상으로 입학준비금을 지원합니다.",
+    "어린이집을 이용하는 장애아 및 법정저소득층 영유아가 대상입니다.",
+    "연 1회, 아동당 10만원 이내의 필요경비를 지원하며 상시 신청할 수 있습니다."
   ],
   "title": "취약계층 입학준비금 지원",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경기도 구리시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신청서",
+    "신분증",
+    "통장사본",
+    "출생증명서"
+  ],
   "eligibility": [
     "부 또는 모가 등록 장애인인 출산가정"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "752f4e6ab5e81022",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "심한장애는 100만 원, 심하지 않은 장애는 70만 원을 신생아 1인 기준으로 지원합니다.",
+      "q": "얼마나 지원받을 수 있나요?"
+    },
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "언제 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인가정출산지원장려금지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "거주지 관할 읍·면·동 주민센터 방문"
   ],
   "id": "gov24-398000000103",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +66,10 @@
   "sourceId": "398000000103",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 구리시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 부 또는 모가 등록 장애인인 가정에 출산시 신생아 1인 기준 70만원~1백만원 지원",
-    "신청 기간: 상시신청"
+    "경기도 구리시에서 장애인가정 출산지원장려금을 지원합니다.",
+    "부 또는 모가 등록 장애인인 출산가정을 대상으로 합니다.",
+    "신생아 1인 기준 70만 원에서 1백만 원을 지원합니다."
   ],
   "title": "장애인가정 출산지원장려금 지원",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

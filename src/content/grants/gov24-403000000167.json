@@ -1,10 +1,10 @@
 {
   "agency": "경기도 의왕시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "공기청정기 지원신청서",
+    "계약서 등 증빙서류(설치 및 필터교체)",
+    "통장사본",
+    "렌탈: 렌탈 계약서(청약서) 및 영수증",
+    "자가(유지관리 및 필터교환): 유지관리 계약서 및 필터구입(설치) 영수증"
+  ],
   "eligibility": [
     "관내 어린이집"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "ecbe5ade8e8b03a6",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청이며 매년 3월에 일괄하여 신청서를 받고 있습니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "보육실 및 유희실 실당 1대 지원하며 렌탈비는 1대당 월 최대 22천원, 유지관리비 및 필터교체비는 1대당 연 최대 130천원 지원합니다.",
+      "q": "어떤 내용을 지원하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "어린이집공기청정기지원사업",
   "howToApply": [
-    "기타 온라인신청||직접입력"
+    "보육통합정보시스템(cpms.childcare.go.kr) 업무연락을 통한 신청",
+    "상시 유선문의"
   ],
   "id": "gov24-403000000167",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +66,10 @@
   "sourceId": "403000000167",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 의왕시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원내용 ",
-    "신청 기간: 상시신청"
+    "경기도 의왕시 관내 어린이집을 대상으로 공기청정기 지원사업을 상시 신청받습니다.",
+    "보육실 및 유희실에 실당 1대 기준으로 렌탈비와 유지관리비 및 필터교체비를 지원합니다.",
+    "보육통합정보시스템 업무연락을 통해 신청할 수 있으며 매년 3월에 일괄 신청서를 받고 있습니다."
   ],
   "title": "어린이집 공기청정기 지원사업",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

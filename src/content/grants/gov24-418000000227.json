@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 춘천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,43 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "가정위탁가정 및 소년소녀가정"
+  "documents": [
+    "가정위탁보호신청서",
+    "범죄경력조회동의서",
+    "가정위탁보호동의서",
+    "아동통합정보시스템 정보 조회 동의서",
+    "건강보험요양급여내역서(최근 3개년)",
+    "재산 및 소득 증빙 서류"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "가정위탁가정",
+    "소년소녀가정"
+  ],
+  "enrichedHash": "1c81fc7ad05a7b64",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "매달 20일에 지급됩니다.",
+      "q": "양육보조금은 언제 지급되나요?"
+    },
+    {
+      "a": "만 7세 미만은 320천원, 만 7세~13세 미만은 425천원, 만 13세 이상은 530천원입니다.",
+      "q": "연령별 양육보조금 지원 금액은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "가정위탁양육보조금지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터에 방문하여 신청"
   ],
   "id": "gov24-418000000227",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +73,10 @@
   "sourceId": "418000000227",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 춘천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 가정위탁아동 양육보조금 연령별 차등 지급(매달 20일)",
-    "신청 기간: 상시신청"
+    "강원특별자치도 춘천시에서 가정위탁 양육보조금 지원 사업을 상시 신청받고 있습니다.",
+    "가정위탁가정 및 소년소녀가정을 대상으로 가정위탁아동 양육보조금을 연령별로 차등 지급합니다.",
+    "지원금은 매달 20일에 지급되며 거주지 관할 읍면동 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "가정위탁 양육보조금 지원",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

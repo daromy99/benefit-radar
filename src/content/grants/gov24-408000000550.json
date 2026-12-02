@@ -1,10 +1,10 @@
 {
   "agency": "경기도 안성시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,20 +20,29 @@
   ],
   "documents": [],
   "eligibility": [
-    "장애인세대, 한부모가정세대 중 보건복지부 '월별 건강보험료의 상한과 하한에 관한 고시' 최저보험료 이하인 가구"
+    "보건복지부 '월별 건강보험료의 상한과 하한에 관한 고시' 최저보험료 이하인 가구",
+    "「장애인복지법」에 따른 장애인세대",
+    "「한부모가족지원법」상의 저소득 한 부모 가정세대"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "dd33c2512bf247d5",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "아니오, 개인 신청절차가 없는 사업입니다. 국민건강보험공단 안성지사에서 대상 세대를 추출하여 안성시에서 자격 확인 후 지원합니다.",
+      "q": "개인이 직접 신청해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득가구및노인국민건강보험료지원",
   "howToApply": [
-    "신청불필요"
+    "신청에 의한 지원사업이 아니므로 개인 신청절차가 없습니다.",
+    "국민건강보험공단 안성지사에서 최저보험료 이하 가구 중 조건에 해당하는 세대를 추출합니다.",
+    "안성시에서 자격 확인 후 지원합니다."
   ],
   "id": "gov24-408000000550",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +62,10 @@
   "sourceId": "408000000550",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 안성시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 보건복지부에서 고시한 최저보험료 이하 저소득가구 중 아래 해당 가구에 국민건강보험료 및 노인장기요양보험료 지원",
-    "신청 기간: 신청 불필요"
+    "보건복지부 최저보험료 이하인 저소득 가구 중 장애인세대와 한부모가정세대를 지원합니다.",
+    "국민건강보험료 및 노인장기요양보험료를 지원하는 사업입니다.",
+    "별도의 개인 신청 절차 없이 국민건강보험공단 안성지사와 안성시에서 대상자를 확인하여 지원합니다."
   ],
   "title": "저소득 가구 및 노인 국민건강보험료 지원",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

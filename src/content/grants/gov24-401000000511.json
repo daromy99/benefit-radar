@@ -1,10 +1,10 @@
 {
   "agency": "경기도 시흥시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,25 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "한부모가족지원법에 따른 지원대상자 증명서"
+  ],
   "eligibility": [
     "한부모가족지원법에 따른 지원대상자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a6fc3919ab7baddd",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "종량제봉투무료지원한부모",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "정부24 온라인 신청",
+    "관할 행정복지센터 방문 신청"
   ],
   "id": "gov24-401000000511",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "401000000511",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 시흥시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 「시흥시 폐기물 관리 조례」 제23조(수수료의 감면) 제1항 제1호, 제2호에 따라「한부모가족지원법」에 따른 지원대상자에게 가구당 매월120ℓ이내에서 공급한다. ",
-    "신청 기간: 상시신청"
+    "시흥시는 「한부모가족지원법」에 따른 지원대상자에게 종량제 봉투를 무료로 지원합니다.",
+    "가구당 매월 120ℓ 이내에서 공급하며, 1인 가구는 월 60ℓ 범위 내에서 지급합니다.",
+    "상시로 신청할 수 있으며 정부24 온라인 또는 관할 행정복지센터 방문을 통해 신청 가능합니다."
   ],
   "title": "종량제 봉투 무료 지원(한부모)",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경기도 광명시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "등록 의료기관을 통해 등록"
+  ],
   "eligibility": [
     "관내 거주 만 65세 이상 고혈압·당뇨병 환자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "ab01731f60fa8fbe",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "고혈압당뇨병진료비약제비지원",
   "howToApply": [
-    "방문신청"
+    "광명시 고혈압·당뇨병 등록교육센터 문의",
+    "참여 의료기관 확인",
+    "의료기관에서 신청"
   ],
   "id": "gov24-390000000432",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +54,10 @@
   "sourceId": "390000000432",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 광명시에서 안내하는 지원사업입니다.",
-    "지원 내용: 관내 거주 만65세 이상 고혈압·당뇨병 환자를 대상으로 (고혈압·당뇨병 등록 관리 사업 참여 의료기관, 약국을 통한) 진료비, 약제비 지원",
-    "신청 기간: 상시신청"
+    "경기도 광명시는 관내 거주 만 65세 이상 고혈압·당뇨병 환자를 지원합니다.",
+    "사업 참여 의료기관과 약국을 통해 진료비와 약제비를 지원받을 수 있습니다.",
+    "신청은 상시 가능하며 참여 의료기관을 통해 등록할 수 있습니다."
   ],
   "title": "고혈압·당뇨병 진료비, 약제비 지원",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

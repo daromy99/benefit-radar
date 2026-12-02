@@ -1,10 +1,10 @@
 {
   "agency": "경기도 안산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "안산시에 주민등록을 두고 있는 모든 시민(등록외국인 및 거소신고된 외국국적동포 포함)"
+  "documents": [
+    "보험금청구서",
+    "주민등록등(초)본",
+    "기타 상담센터에서 요구하는 추가 서류"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "안산시에 주민등록을 두고 있는 모든 시민",
+    "등록외국인 및 거소신고된 외국국적동포 포함"
+  ],
+  "enrichedHash": "5ccadd174e7a6b8e",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "시민안전보험",
   "howToApply": [
-    "직접입력"
+    "보험사 유선신청 (1522-3556)"
   ],
   "id": "gov24-393000000270",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +55,10 @@
   "sourceId": "393000000270",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 안산시에서 안내하는 지원사업입니다.",
-    "지원 내용: 안산시민이 폭발․화재․붕괴․산사태 사고로 상해 사망한 경우 (만15세미만제외) 1500만원",
-    "신청 기간: 상시신청"
+    "안산시에 주민등록을 둔 모든 시민을 대상으로 하는 안산시 시민안전보험 공고입니다.",
+    "폭발, 화재, 대중교통 이용, 자연재해 등 다양한 사고 및 상해 발생 시 보장 금액을 지원합니다.",
+    "상시신청이 가능하며 보험사 유선신청(1522-3556)을 통해 접수할 수 있습니다."
   ],
   "title": "안산시 시민안전보험",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

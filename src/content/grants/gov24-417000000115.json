@@ -1,10 +1,10 @@
 {
   "agency": "경기도 양평군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,7 +18,11 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "보훈수당 신청서",
+    "통장사본",
+    "국가유공자 증"
+  ],
   "eligibility": [
     "보훈명예수당 : 양평군 거주 국가보훈대상자",
     "참전명예수당 : 양평군 거주 참전유공자(6.25, 월남)",
@@ -27,18 +31,29 @@
     "독립유공자 광복절기념 위문금 : 양평군 거주(8월 기준) 독립유공자 및 수권유족",
     "사망위로금 : 양평군 거주 국가보훈대상자 사망 시(사망 후 1년이내 신청)"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "enrichedHash": "96cdf8ba28f0d500",
+  "exclusions": [
+    "위 수당별 중복지급 안됨"
+  ],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "위 수당별 중복지급 안됩니다.",
+      "q": "수당별 중복 지급이 가능한가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "보훈대상자수당지원",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 읍·면·동 주민센터 방문 신청"
   ],
   "id": "gov24-417000000115",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -57,10 +72,10 @@
   "sourceId": "417000000115",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 양평군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 서비스 내용 : 양평군 국가보훈대상자를 대상으로 수당 지원",
-    "신청 기간: 상시신청"
+    "양평군에 거주하는 국가보훈대상자와 유가족 등을 대상으로 각종 수당과 위문금을 지원합니다.",
+    "수당 종류에 따라 월 15만 원에서 25만 원, 연 30만 원, 일시금 30만 원이 각각 지급됩니다.",
+    "신청은 상시 가능하며 주소지 관할 읍·면·동 주민센터에 방문하여 접수할 수 있습니다."
   ],
   "title": "양평군 보훈대상자 수당지원",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경기도 김포시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,23 +17,41 @@
     "cash",
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "김포시에 거주하는 북한이탈주민(주민등록 기준) 25명",
-    "※ 선착순, 예산소진 시 서비스 종료"
+  "documents": [
+    "지원신청서",
+    "북한이탈주민확인서",
+    "취득 자격증",
+    "수강확인서(또는 수료증)",
+    "수강료 납입 영수증",
+    "통장사본(본인)",
+    "개인정보 이용수집 동의서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "김포시에 거주하는 북한이탈주민(주민등록 기준)",
+    "25명(선착순, 예산소진 시 서비스 종료)"
+  ],
+  "enrichedHash": "d28edd7e5dda0ca9",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "주민등록 기준 김포시에 거주하는 북한이탈주민 25명을 대상으로 하며, 선착순 및 예산소진 시 서비스가 종료됩니다.",
+      "q": "지원 대상 인원이 정해져 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "북한이탈주민교육수강료지원",
   "howToApply": [
-    "정부24온라인신청||방문신청||직접입력"
+    "시군구: 김포시청 자치행정과 방문",
+    "담당자 메일: hynjl15@korea.kr"
   ],
   "id": "gov24-409000000101",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +70,10 @@
   "sourceId": "409000000101",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 김포시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 취업에 필요한 자격증 취득시 학원 및 교육 수강료 지원",
-    "신청 기간: 상시신청"
+    "김포시에 거주하는 북한이탈주민을 대상으로 취업에 필요한 자격증 취득 학원 및 교육 수강료를 지원합니다.",
+    "주민등록 기준 김포시 거주 북한이탈주민 25명을 대상으로 하며 선착순 및 예산소진 시 서비스가 종료됩니다.",
+    "상시신청이 가능하며 김포시청 자치행정과 방문 또는 담당자 메일로 신청할 수 있습니다."
   ],
   "title": "북한이탈주민 교육수강료 지원",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경기도 군포시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,22 +19,45 @@
     "cash",
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "관내 임산부"
+  "documents": [
+    "신분증",
+    "임신축하금 지원 신청서",
+    "소견서 또는 모자보건수첩, 그 밖에 증빙할 수 있는 서류(임신확인서 등)",
+    "임신부 예금통장 사본",
+    "개인정보의 수집이용 동의서",
+    "외국인등록사실증명서 또는 국내 거주 사실을 증명하는 서류 1부 (외국인 임신부의 경우)",
+    "가족관계증명서 1부 (외국인 임신부의 경우)",
+    "임신확인서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "관내 임산부",
+    "3개월 이상 군포시에 주민등록을 둔 임신부 (임신축하금)",
+    "12주 미만 임신부 (엽산제 지원)",
+    "16주 이상 임신부 (철분제 지원)",
+    "임신 16-18주 임신부 (쿼드검사비 지원)",
+    "관내 출산가정 (모유수유용품 대여)"
+  ],
+  "enrichedHash": "ccd799586e8976d4",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "100,000원 지원합니다.",
+      "q": "임신축하금은 얼마를 지원하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "모자건강지원",
   "howToApply": [
-    "방문신청"
+    "산본보건지소 1층 모자건강실 방문"
   ],
   "id": "gov24-402000000104",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +76,10 @@
   "sourceId": "402000000104",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 군포시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 임신축하금 지원 ",
-    "신청 기간: 상시신청"
+    "경기도 군포시에서 관내 임산부를 대상으로 모자건강지원 사업을 상시 신청받습니다.",
+    "임신축하금, 영양제, 쿼드검사비 지원 및 모유수유용품 대여 등의 혜택을 제공합니다.",
+    "신분증과 신청서 등의 구비서류를 갖추어 산본보건지소 1층 모자건강실에 방문하여 신청할 수 있습니다."
   ],
   "title": "모자건강지원",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

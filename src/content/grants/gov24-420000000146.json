@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 강릉시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "국가유공임을 확인할 수 있는 서류(국가유공자증 사본) 1부",
+    "유족의 경우, 국가유공자와의 관계를 확인할 수 있는 서류 1부",
+    "신분증",
+    "통장사본"
+  ],
   "eligibility": [
     "관내 거주 국가보훈대상자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c8f4f3cfca5b4846",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국가보훈대상자보훈명예수당",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "거주지 관할 읍면동 주민센터에 방문하여 신청"
   ],
   "id": "gov24-420000000146",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +55,10 @@
   "sourceId": "420000000146",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 강릉시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 국가보훈대상자 명예수당 월 20만원 지원(보국수훈자의 경우 65세 이상 15만원)",
-    "신청 기간: 상시신청"
+    "강릉시는 관내 거주 국가보훈대상자를 대상으로 보훈명예수당을 지원합니다.",
+    "지원 금액은 월 20만 원이며, 보국수훈자의 경우 65세 이상은 15만 원을 지원합니다.",
+    "신청 기간은 상시신청이며 거주지 관할 읍면동 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "국가보훈대상자 보훈명예수당",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

@@ -2,12 +2,14 @@
   "agency": "대구광역시 수성구",
   "ai": {
     "generated": true,
-    "generatedAt": "2026-12-02",
+    "generatedAt": "2026-12-03",
     "grounded": true,
     "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
-  "audiences": [],
+  "audiences": [
+    "parent"
+  ],
   "benefit": {
     "amountMax": null,
     "amountText": null,
@@ -23,14 +25,14 @@
     "신청인의 통장사본"
   ],
   "eligibility": [
-    "참전 유공자 유족"
+    "참전 유공자 유족 (1순위 배우자, 2순위 자녀)"
   ],
-  "enrichedHash": "20680143e6ff8093",
+  "enrichedHash": "ffc53d3a7502eb0a",
   "exclusions": [],
   "faq": [
     {
       "a": "대상자 사망일로부터 1년 이내에 신청해야 합니다.",
-      "q": "신청 기한은 언제까지인가요?"
+      "q": "언제까지 신청해야 하나요?"
     },
     {
       "a": "30만원입니다.",
@@ -45,7 +47,7 @@
   "id": "gov24-346000000102",
   "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -60,14 +62,14 @@
   ],
   "seriesKey": null,
   "source": "gov24",
-  "sourceHash": "20680143e6ff8093",
+  "sourceHash": "ffc53d3a7502eb0a",
   "sourceId": "346000000102",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
     "대구광역시 수성구에서 참전유공자 사망 시 유족에게 위로금을 지원합니다.",
-    "지원금액은 30만 원이며, 대상자 사망일로부터 1년 이내에 신청해야 합니다.",
+    "지원 금액은 30만원이며 대상자 사망일로부터 1년 이내에 신청해야 합니다.",
     "거주지 관할 읍면동 주민센터에 방문하여 상시 신청할 수 있습니다."
   ],
   "title": "참전유공자 사망위로금 지원",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

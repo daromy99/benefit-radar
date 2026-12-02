@@ -1,10 +1,10 @@
 {
   "agency": "경기도 하남시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,21 +20,27 @@
   ],
   "documents": [],
   "eligibility": [
-    "1926년 12월 31일 이전 출생자로서 2016년 1월 1일 이전부터 하남시에서 주민등록을 두고 계속하여 거주하고 있는 장수노인",
-    "(본 사업은 일몰사업으로, 현재 신규 신청은 받고 있지 않으며 기존 장수수당 수급자에 한하여 지원하고 있습니다.)"
+    "1926년 12월 31일 이전 출생자",
+    "2016년 1월 1일 이전부터 하남시에서 주민등록을 두고 계속하여 거주하고 있는 장수노인",
+    "기존 장수수당 수급자에 한함"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "2c6fb6699ff4e5a0",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "본 사업은 일몰사업으로 현재 신규 신청은 받고 있지 않으며 기존 장수수당 수급자에 한하여 지원하고 있습니다.",
+      "q": "지금 새로 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "노인장수수당지원",
   "howToApply": [
-    "방문신청"
+    "본 사업은 일몰사업으로 현재 신규 신청은 받고 있지 않습니다."
   ],
   "id": "gov24-404000000114",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +59,10 @@
   "sourceId": "404000000114",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 하남시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 장수수당 지급/월(30,000원)",
-    "신청 기간: 상시신청"
+    "경기도 하남시에서 노인 장수수당을 지원합니다.",
+    "장수수당으로 월 30,000원을 지급합니다.",
+    "본 사업은 일몰사업으로 신규 신청은 받고 있지 않으며 기존 수급자에 한해 지원합니다."
   ],
   "title": "노인 장수수당 지원",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

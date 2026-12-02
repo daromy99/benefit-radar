@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 강릉시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,20 +20,25 @@
   ],
   "documents": [],
   "eligibility": [
-    "강릉시 관내 거주하는 저소득주민 중 건강보험료 세대당 월 최저보험료 20,160원 미만의 노인, 장애인, 한부모, 조손세대 등 건강보험료 지원(체납사실이 없는자)"
+    "강릉시 관내 거주하는 저소득주민",
+    "건강보험료 세대당 월 최저보험료 20,160원 미만",
+    "노인, 장애인, 한부모, 조손세대 등",
+    "체납사실이 없는 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "ce54b6f3f33548e2",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득주민국민건강보험료지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "국민건강보험공단 강릉지사에서 매월 지원대상자 자료추출 후 강릉시 문서 통보",
+    "강릉시 해당여부 확인하여 지원 대상자 결정"
   ],
   "id": "gov24-420000000160",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +57,10 @@
   "sourceId": "420000000160",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 강릉시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 노령, 장애, 한부모가족, 조손세대 등 저소득으로 인하여 생활이 어려운 저소득·취약계층 가구의 건강보험료 지원을 통해 안정적인 의료혜택을 보장함으로써 주민의 건강증진 및 의료사각지대 해소하고자 함",
-    "신청 기간: 상시신청"
+    "강릉시는 저소득 주민의 건강보험료를 지원하여 의료사각지대를 해소하고자 합니다.",
+    "지원대상은 강릉시 관내 거주하는 저소득주민 중 세대당 월 최저보험료 20,160원 미만의 노인, 장애인, 한부모, 조손세대 등입니다.",
+    "개인 신청 절차는 없으며, 국민건강보험공단 강릉지사에서 자료를 추출하여 강릉시가 대상자를 결정합니다."
   ],
   "title": "저소득 주민 국민건강보험료 지원",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

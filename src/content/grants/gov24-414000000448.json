@@ -1,10 +1,10 @@
 {
   "agency": "경기도 연천군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "보훈명예수당: 국가유공자증, 지급신청서, 통장사본",
+    "사망참전유공자의 배우자 복지수당: 국가유공자증, 지급신청서, 통장사본, 가족관계증명서, 배우자 참전유공자확인서"
+  ],
   "eligibility": [
     "보훈 명예수당: 연천군에 주민등록을 두고 국가보훈부에 국가보훈대상자로 등록된 자",
     "사망참전유공자의 배우자 복지수당: 연천군에 주민등록을 둔 사망참전유공자의 배우자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "ce6f47f5c024494c",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "매월 25일에 지급됩니다.",
+      "q": "지원금은 언제 지급되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "보훈명예수당등사망참전유공자의배우자복지수당",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 읍·면 주민센터 방문 신청"
   ],
   "id": "gov24-414000000448",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +63,10 @@
   "sourceId": "414000000448",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 연천군에서 안내하는 지원사업입니다.",
-    "지원 내용: 연천군에 주민등록을 두고 국가보훈부에 국가보훈대상자로 등록된 자, 사망참전유공자의 배우자에게 매월 25일 150,000원 지급",
-    "신청 기간: 상시신청"
+    "연천군은 국가보훈대상자와 사망참전유공자의 배우자에게 수당을 지원합니다.",
+    "대상자에게 매월 25일에 150,000원을 지급합니다.",
+    "신청은 주소지 관할 읍·면 주민센터를 통해 상시 가능합니다."
   ],
   "title": "보훈명예수당 등,  사망참전유공자의 배우자 복지수당",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

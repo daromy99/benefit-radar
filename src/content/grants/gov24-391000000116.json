@@ -1,10 +1,10 @@
 {
   "agency": "경기도 평택시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "입양아동 양육보조금 등 신청서 1부.",
+    "입양사실 확인서 1부.",
+    "통장사본 1부.",
+    "장애아동 등임을 증명하는 서류(장애인 등록증, 질환의 경우는 의사소견서) 1부"
+  ],
   "eligibility": [
     "「국내입양에 관한 특별법」상 장애아동을 국내 입양한 가정"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "dacc14f8bd40d57c",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애아동입양양육보조금지원",
   "howToApply": [
-    "방문신청"
+    "관할 시군구 방문 및 문의"
   ],
   "id": "gov24-391000000116",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +57,10 @@
   "sourceId": "391000000116",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 평택시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 국내입양에 관한 특별법 상 장애아동을 국내 입양한 가정에 양육보조금 지원",
-    "신청 기간: 상시신청"
+    "경기도 평택시는 「국내입양에 관한 특별법」상 장애아동을 국내 입양한 가정에 양육보조금을 지원합니다.",
+    "중증장애아동은 월 72.1만원, 경증장애아동은 월 63.4만원을 만 18세가 될 때까지 지원하며 학교 재학 시 졸업 시까지 지원합니다.",
+    "신청은 상시 가능하며 관할 시군구에 방문하여 접수할 수 있습니다."
   ],
   "title": "장애아동 입양 양육보조금 지원",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

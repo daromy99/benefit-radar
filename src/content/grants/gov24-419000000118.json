@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 원주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "3대이상 만85세 이상 노인을 직계존비속으로 구성된 가족이 3년 이상 원주시에 주민등록상 한 세대를 구성하고 실제 거주하는 가정"
+  "documents": [
+    "신청서(별지 제1호 서식)",
+    "신청인의 신분증(주민등록증, 운전면허증, 여권 등)",
+    "주민등록등본 1부",
+    "계좌번호가 표기된 통장 사본 1부"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "3대 이상 만 85세 이상 노인을 직계존비속으로 구성된 가족",
+    "3년 이상 원주시에 주민등록상 한 세대를 구성하고 실제 거주하는 가정"
+  ],
+  "enrichedHash": "515ae0043fca940f",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "분기당 7만5천원 지급됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "효행장려금지급",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "거주지 관할 읍면동 주민센터 방문 신청",
+    "정부24(혜택알리미) 온라인 신청"
   ],
   "id": "gov24-419000000118",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +68,10 @@
   "sourceId": "419000000118",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 원주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 분기당 7만5천원 지급",
-    "신청 기간: 상시신청"
+    "원주시는 3대 이상으로 구성된 가정 중 만 85세 이상 노인이 포함된 가정을 대상으로 효행장려금을 지급합니다.",
+    "지원 금액은 분기당 7만 5천원입니다.",
+    "상시로 신청할 수 있으며 거주지 관할 읍면동 주민센터 방문 또는 정부24(혜택알리미)를 통해 신청 가능합니다."
   ],
   "title": "효행장려금 지급",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

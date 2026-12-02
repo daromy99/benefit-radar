@@ -1,10 +1,10 @@
 {
   "agency": "경기도 광명시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,30 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "자립정착금 지원 신청서",
+    "자립정착금 사용계획서(증빙관련 서류와 현금카드사용내역 등 추가 제출)",
+    "아동 명의 통장사본",
+    "의무교육확인서(자립지원전담기관용 발급용만 인정)",
+    "개인정보 수집·이용제공동의서(유효기간 : 보호종료 후 5년)",
+    "보호종료확인서"
+  ],
   "eligibility": [
     "아동복지법 제38조2항에 의해 만18세 이후 보호가 종료된 아동복지시설 및 가정위탁 보호종료아동"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7b1a23af0cc624b7",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "시설퇴소및가정위탁종결아동자립정착금지급",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "시설에서 관리"
   ],
   "id": "gov24-390000000108",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +58,10 @@
   "sourceId": "390000000108",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 광명시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 만 18세 이후 퇴소한 아동복지시설 및 가정위탁보호 종결아동에게 1회 1천5백만원의 자립정착금 지급(1차, 2차 분할지급)",
-    "신청 기간: 상시신청"
+    "만 18세 이후 보호가 종료된 아동복지시설 및 가정위탁 보호종결아동을 지원합니다.",
+    "1회 1천5백만원의 자립정착금을 1차와 2차로 분할하여 지급합니다.",
+    "상시신청 가능하며 개인 신청 절차 없이 시설에서 관리합니다."
   ],
   "title": "시설퇴소 및 가정위탁종결아동 자립정착금 지급",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

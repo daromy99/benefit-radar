@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 동해시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -22,18 +22,27 @@
     "북한이탈주민",
     "사회복지시설"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "04e5daf5b82ab437",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "해당없음",
+      "q": "신청을 위해 필요한 서류가 있나요?"
+    },
+    {
+      "a": "년 2회(설, 추석) 위문이 지원됩니다.",
+      "q": "언제 지원을 받게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "명절어려운이웃위문지원",
   "howToApply": [
-    "신청불필요"
+    "신청 불필요"
   ],
   "id": "gov24-421000000629",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +62,10 @@
   "sourceId": "421000000629",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 동해시에서 안내하는 지원사업입니다.",
-    "지원 내용: 년 2회(설, 추석) 저소득가구(기초수급자, 보훈대상자 ,진폐대상자,북한이탈주민) 및 사회복지시설 위문 지원",
-    "신청 기간: 신청 불필요"
+    "동해시에서 년 2회 설과 추석 명절에 어려운 이웃과 사회복지시설을 위문 지원합니다.",
+    "지원대상은 기초생활 수급자, 국가유공자, 진폐재해자, 북한이탈주민 및 사회복지시설입니다.",
+    "별도의 신청 기간과 구비 서류 없이 신청 불필요로 진행됩니다."
   ],
   "title": "명절 어려운 이웃 위문 지원",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

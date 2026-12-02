@@ -1,10 +1,10 @@
 {
   "agency": "경기도 양평군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,11 +16,19 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "관내 기준중위소득 80%이하 가정 또는 한 부모, 조손 부모 가정(소득 기준 제외) 의 만 18세 이하(2008년 이후 출생) 알레르기 환아"
+  "documents": [
+    "알레르기질환 의료비 지원신청서, 개인정보수집 및 이용.제공 동의서",
+    "신청자 신분증(신청 시 확인용), 주민등록등본, 통장사본",
+    "의료급여증 또는 건강보험 자격확인서(소득원 2인 이상 이실 경우 각각 제출)",
+    "건강보험 납부확인서(소득원이 2인 이상 이실 경우 각각 제출)",
+    "진료확인서(통원확인서 또는 처방전): 2026년 진료 날짜별 알레르기 질병코드 모두 기재",
+    "진료비 세부 내역서: 2026년 진료 날짜별 알레르기 질병코드 모두 기재",
+    "약제비 영수증: 처방전과 함께 제출시 인정"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "관내 기준중위소득 80%이하 가정 또는 한 부모, 조손 부모 가정(소득 기준 제외)의 만 18세 이하(2008년 이후 출생) 알레르기 환아"
+  ],
+  "enrichedHash": "380afe868e0347f4",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
@@ -29,9 +37,9 @@
     "방문신청"
   ],
   "id": "gov24-417000000136",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +58,10 @@
   "sourceId": "417000000136",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 양평군에서 안내하는 지원사업입니다.",
-    "지원 내용: 아토피, 천식 예방사업 추진",
-    "신청 기간: 상시신청"
+    "경기도 양평군에서 취약계층 알레르기질환 의료비 지원사업을 상시 신청받습니다.",
+    "관내 기준중위소득 80% 이하 가정 또는 한부모·조손부모 가정의 만 18세 이하 알레르기 환아가 지원대상입니다.",
+    "알레르기질환 의료비 지원신청서, 진료확인서, 진료비 세부 내역서 등을 갖추어 방문 신청하면 됩니다."
   ],
   "title": "취약계층 알레르기질환 의료비 지원",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

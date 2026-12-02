@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 원주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "유족·장애위로금 : 생계·의료급여 수급가구(시설수급자 제외)",
-    "기타위로금 : 생계·의료·주거·교육급여 수급가구"
+  "documents": [
+    "사망진단서 또는 시체검안서 또는 인우증명서(주민등록상 사망신고가 되어 있지 아니한 사망자에 한한다.) 1부",
+    "장애진단서(장애인복지법에 따라 등록되어 있지 아니한 장애인에 한한다.) 1부",
+    "읍·면·동장의 사실확인서(특별위로금 신청자에 한한다.) 1부",
+    "그 밖의 지원금 지급에 필요한 서류(통장사본 등)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "유족·장애위로금: 생계·의료급여 수급가구(시설수급자 제외)",
+    "기타위로금: 생계·의료·주거·교육급여 수급가구"
+  ],
+  "enrichedHash": "e5b48695daea608a",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득주민생활안정지원금지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "주민등록 주소지 관할 읍면동행정복지센터 방문 신청"
   ],
   "id": "gov24-419000000130",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +56,10 @@
   "sourceId": "419000000130",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 원주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 생계급여, 의료급여를 받는 대상자(시설수급자 제외)",
-    "신청 기간: 상시신청"
+    "강원특별자치도 원주시에서 저소득주민을 위한 생활안정지원금을 상시 신청받습니다.",
+    "유족 및 장애위로금은 생계·의료급여 수급가구를 대상으로 하며, 기타위로금은 생계·의료·주거·교육급여 수급가구를 대상으로 합니다.",
+    "주민등록 주소지 관할 읍면동행정복지센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "저소득주민 생활안정지원금 지원",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

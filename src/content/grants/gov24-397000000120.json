@@ -1,10 +1,10 @@
 {
   "agency": "경기도 과천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,24 @@
   ],
   "documents": [],
   "eligibility": [
-    "생계, 의료 수급자가 관내로 이사한 가구"
+    "국민기초생활보장수급자 중 생계, 의료 수급자",
+    "관내에서 관내로 이사한 가구"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "enrichedHash": "a1f81793c654b1a4",
+  "exclusions": [
+    "지원 후 2년 이내 추가 신청불가"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "기초생활보장수급자이사비용지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "전입신고 후 계약서 제출시 자동지급"
   ],
   "id": "gov24-397000000120",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +54,10 @@
   "sourceId": "397000000120",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 과천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 국민기초생활보장수급자 중 생계,의료 수급자가 관내에서 관내로 이사시 세대당 20만원 지급",
-    "신청 기간: 상시신청"
+    "경기도 과천시에서 기초생활보장수급자 중 생계, 의료 수급자를 대상으로 이사비용을 지원합니다.",
+    "관내에서 관내로 이사한 세대에 세대당 20만원을 지급합니다.",
+    "상시신청 가능하며 전입신고 후 계약서 제출시 자동지급됩니다."
   ],
   "title": "기초생활보장수급자 이사비용 지원",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

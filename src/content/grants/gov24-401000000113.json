@@ -1,10 +1,10 @@
 {
   "agency": "경기도 시흥시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,34 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "출산서비스 통합처리신청서",
+    "주민등록등초본",
+    "가족관계증명서(출생순위 확인)"
+  ],
   "eligibility": [
     "출생신고일(입양일) 기준 부 또는 모가 시흥시에 180일 이전부터 주민등록을 두고 실제 거주하고 출생등록한 출산가정",
-    "※ 출생신고일 기준 180일 미만 거주자는 180일 경과할 때까지 주민등록을 두고 실제 거주한 경우 지원대상이 됨"
+    "출생신고일 기준 180일 미만 거주자는 180일 경과할 때까지 주민등록을 두고 실제 거주한 경우"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "1ef9e0d928b44744",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출생축하금지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "방문 신청: 주소지의 동 주민센터",
+    "온라인 신청: 정부24"
   ],
   "id": "gov24-401000000113",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +64,10 @@
   "sourceId": "401000000113",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 시흥시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 2025년 출생아: 둘째아 50만원, 셋째아 100만원, 넷째아 이상 800만원(200만원씩 4년간 지급) ",
-    "신청 기간: 상시신청"
+    "경기도 시흥시에서 2025년 및 2026년 이후 출생아를 대상으로 출생축하금을 지원합니다.",
+    "출생신고일 기준 부 또는 모가 시흥시에 거주하며 출생등록한 출산가정이 대상입니다.",
+    "방문 신청은 주소지의 동 주민센터, 온라인 신청은 정부24를 통해 가능합니다."
   ],
   "title": "출생축하금 지원",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

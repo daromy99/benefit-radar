@@ -1,10 +1,10 @@
 {
   "agency": "경기도 시흥시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,43 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "시흥시에 주민등록을 둔 만 65세 이상"
+  "documents": [
+    "신분증",
+    "기존 G-PASS카드 (소지자에 한함, 실제 사용중인 본인 교통카드 정보)",
+    "농협통장 (교통비 지원금 받을 계좌정보)"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "eligibility": [
+    "시흥시에 주민등록을 둔 만 65세 이상 어르신"
+  ],
+  "enrichedHash": "5ee50f37dd187ca5",
+  "exclusions": [
+    "공항버스",
+    "시외버스"
+  ],
+  "faq": [
+    {
+      "a": "2025.11.3.(월)부터 계속 신청하실 수 있습니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "분기별 최대 4만 원, 연 최대 16만 원까지 지원됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "대리 신청은 불가하며 본인이 직접 방문해야 합니다.",
+      "q": "대리 신청이 가능한가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "어르신기본교통비지원",
   "howToApply": [
-    "방문신청"
+    "(필수)신분증, (소지자에 한함) 기존 G-PASS카드, 농협통장을 지참합니다.",
+    "관내 농협 및 농축협에 본인이 직접 방문하여 신청합니다. (대리 신청 불가)"
   ],
   "id": "gov24-401000000512",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +73,10 @@
   "sourceId": "401000000512",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 시흥시에서 안내하는 지원사업입니다.",
-    "지원 내용: 2026년 1월 1일 시행",
-    "신청 기간: 상시신청"
+    "시흥시에 주민등록을 둔 만 65세 이상 어르신을 대상으로 교통비를 지원합니다.",
+    "분기별 최대 4만 원(연 최대 16만 원)의 시내, 마을, 광역버스 및 똑버스 요금을 지원합니다.",
+    "2025년 11월 3일부터 계속해서 관내 농협 및 농축협에 본인이 직접 방문하여 신청할 수 있습니다."
   ],
   "title": "시흥시 어르신 기본교통비 지원",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

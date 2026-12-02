@@ -1,10 +1,10 @@
 {
   "agency": "경기도 평택시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,31 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "체외수정 또는 인공수정 시술확인서(병원에서 발급)",
+    "원외처방전(병원에서 발급)",
+    "약제비 세부내역서 및 약국영수증(약국에서 발급, 2개 이상 약 처방 시 약제비 상세 내역서 필수)",
+    "(여성)본인명의 통장사본"
+  ],
   "eligibility": [
     "난임부부 시술비 지원사업 대상자 중 해당 지원 회차의 정부 지원금 잔액이 남은 자",
-    "(주민등록등본상 관할 보건소에서 난임부부 시술비 지원 신청 및 지원결정을 받은 자)"
+    "주민등록등본상 관할 보건소에서 난임부부 시술비 지원 신청 및 지원결정을 받은 자",
+    "시술과 직접적 관련이 있는 원외약 처방을 받은 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "20867d3d482528e7",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "난임부부약제비지원평택보건소",
   "howToApply": [
-    "정부24온라인신청||방문신청||직접입력"
+    "해당 회차 시술 완료 후 1개월 이내에 관련 서류를 첨부하여 관할 보건소로 청구합니다.",
+    "방문신청: 주민등록등본상 관할 보건소",
+    "온라인신청: 정부24(혜택알리미) 온라인신청 또는 e보건소(난임시술비 지원 신청을 한 경우 약제비 청구 가능)"
   ],
   "id": "gov24-391000000550",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +59,10 @@
   "sourceId": "391000000550",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 평택시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상 ",
-    "신청 기간: 상시신청"
+    "평택시 난임부부 시술비 지원사업 대상자 중 해당 지원 회차의 정부 지원금 잔액이 남은 자를 지원합니다.",
+    "시술과 직접적 관련이 있는 원외약 처방 약제비를 정부지원금 한도 내에서 지급합니다.",
+    "시술 종료 후 1개월 이내에 관할 보건소 방문 또는 온라인(정부24, e보건소)으로 상시 신청할 수 있습니다."
   ],
   "title": "평택시 난임부부 약제비 지원(평택보건소)",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

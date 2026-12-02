@@ -1,10 +1,10 @@
 {
   "agency": "경기도 평택시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,22 +17,24 @@
     "cash",
     "housing"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "읍면동 맞춤형복지팀 및 복지정책과의 사례관리 대상자로 한정"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "2ad3c88aa41158d7",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "위기가정주거안정지원",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 읍·면·동 주민센터 방문"
   ],
   "id": "gov24-391000000131",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +53,10 @@
   "sourceId": "391000000131",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 평택시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 주거취약계층으로 임대주택에 선정되었으나, 최소한의 보증금도 마련하지 못하여 입주가 어려운 대상자를 발굴하여 1가구 최대 300만원 한도 내에서 입주보증금의 일부를 지원",
-    "신청 기간: 상시신청"
+    "경기도 평택시에서 위기가정의 주거안정을 위한 지원사업을 상시 신청받습니다.",
+    "임대주택에 선정되었으나 보증금 마련이 어려운 대상자에게 1가구 최대 300만 원 한도로 입주보증금의 일부를 지원합니다.",
+    "도덕적 해이 방지를 위해 10% 이상 자부담이 원칙이며 자부담 확보 가능 시에만 지원합니다."
   ],
   "title": "위기가정 주거안정 지원",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경기도 평택시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "각 항목에 맞는 신청서",
+    "영수증 등"
+  ],
   "eligibility": [
     "가정위탁 보호 중인 만 18세 미만 아동",
-    "다만, 가정위탁아동이 만 18세 이상인 경우에도 제2조에 따른 대학 이하의 학교에 재학 중인 경우엔 졸업 시(졸업하는 날이 속하는 달)까지 지원 가능"
+    "가정위탁아동이 만 18세 이상인 경우에도 대학 이하의 학교에 재학 중인 경우 졸업 시까지 지원 가능"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a88b211d87d45d2c",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "가정위탁아동학습활동지원",
   "howToApply": [
-    "방문신청"
+    "관할 시군구 방문 및 문의"
   ],
   "id": "gov24-391000000111",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +54,10 @@
   "sourceId": "391000000111",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 평택시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 가정위탁 보호 중인 아동",
-    "신청 기간: 상시신청"
+    "경기도 평택시에서 가정위탁아동을 위한 학습활동 지원사업을 상시 신청받습니다.",
+    "학습재료비, 특별위로비, 교육보호비, 참고서비, 체험학습비, 대학진학준비금 등을 지원합니다.",
+    "관할 시군구에 방문하여 신청할 수 있습니다."
   ],
   "title": "가정위탁아동 학습활동 지원",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

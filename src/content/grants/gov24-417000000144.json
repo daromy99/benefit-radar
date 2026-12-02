@@ -1,10 +1,10 @@
 {
   "agency": "경기도 양평군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,27 +18,39 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신청서",
+    "육아휴직확인서",
+    "매월 발행된 육아휴직급여지급결정통지서",
+    "통장사본"
+  ],
   "eligibility": [
-    "지원기준(아래의 요건을 모두 충족한 자)",
     "관내에 신청일 기준 1년 이상 계속하여 주민등록을 두고 있는 경우",
     "육아휴직 대상 자녀가 신청일 기준 관내에 주민등록이 되어 있는 경우",
     "고용보험법 제70조 규정에 따른 지급요건을 충족한 경우",
-    "※ 고용보험법 시행령 제95조의2에 따른 육아휴직급여의 특례자는 특례적용기간을 제외하고 지원",
-    "※ 지원대상자의 월 통상임금을 넘지 않는 범위 내에서 장려금 지급"
+    "신청기한: 육아휴직 시작일 이후 1개월부터 육아후직 종료일 이후 12개월 이내"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4c4410187bbf590a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "읍면사무소 방문 신청이 가능합니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "아빠육아휴직장려금지원",
   "howToApply": [
-    "방문신청"
+    "읍면사무소 방문 신청"
   ],
   "id": "gov24-417000000144",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -57,10 +69,10 @@
   "sourceId": "417000000144",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 양평군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원기준(아래의 요건을 모두 충족한 자) ",
-    "신청 기간: 상시신청"
+    "경기도 양평군에서 아빠육아휴직 장려금 지원 사업을 상시신청으로 받고 있습니다.",
+    "신청일 기준 1년 이상 양평군에 거주하고 육아휴직 대상 자녀도 관내에 주민등록이 되어 있어야 합니다.",
+    "방문 신청 시 신청서, 육아휴직확인서, 육아휴직급여지급결정통지서, 통장사본이 필요합니다."
   ],
   "title": "아빠육아휴직 장려금 지원",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

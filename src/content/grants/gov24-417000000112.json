@@ -1,10 +1,10 @@
 {
   "agency": "경기도 양평군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -21,20 +21,21 @@
   "documents": [],
   "eligibility": [
     "출생일 기준 현재 6개월 이상 양평군에 주민등록을 두고 거주하는 부 또는 모",
-    "(※ 군에 거주한 기간이 6개월 미만인 경우 6개월이 경과한 후 지원할 수 있음. 단, 아이 출생일 이전부터 양평군에 거주)"
+    "군에 거주한 기간이 6개월 미만인 경우 6개월이 경과한 후 지원 가능 (단, 아이 출생일 이전부터 양평군에 거주)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c26ba33a896933e7",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출산장려금지원",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 읍·면·동 주민센터 방문 신청",
+    "정부24(www.gov.kr) 온라인 신청"
   ],
   "id": "gov24-417000000112",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +54,10 @@
   "sourceId": "417000000112",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 양평군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 서비스 내용 : 양평군에 거주하는 가정을 대상으로 출산장려금 지원",
-    "신청 기간: 상시신청"
+    "경기도 양평군 거주 가정을 대상으로 출산장려금을 지원합니다.",
+    "첫째아와 둘째아는 각각 500만원, 셋째아는 1,000만원, 넷째아 이상은 2,000만원을 지원합니다.",
+    "상시로 주소지 관할 읍·면·동 주민센터 방문 또는 정부24 온라인을 통해 신청할 수 있습니다."
   ],
   "title": "출산장려금 지원",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

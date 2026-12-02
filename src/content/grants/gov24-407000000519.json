@@ -1,10 +1,10 @@
 {
   "agency": "경기도 이천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,11 +16,13 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "지역 주민 모두"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "92e07ff96585331b",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
@@ -29,9 +31,9 @@
     "방문신청"
   ],
   "id": "gov24-407000000519",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +52,10 @@
   "sourceId": "407000000519",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 이천시에서 안내하는 지원사업입니다.",
-    "지원 내용: 자연재난 사망 만15세 미만자 제외 1000",
-    "신청 기간: 상시신청"
+    "이천시 지역 주민 모두를 대상으로 하는 시민안전보험 공고입니다.",
+    "신청 기간은 상시신청입니다.",
+    "방문신청을 통해 진행할 수 있습니다."
   ],
   "title": "이천시 시민안전보험",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

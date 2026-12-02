@@ -1,10 +1,10 @@
 {
   "agency": "경기도 과천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,25 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "국민기초생활보장수급자 중 생계·의료 수급자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "0abd5e70ac10539e",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "기초생활보장수급자쓰레기봉투비지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "분기마다 대상자 파악해서 자동 지급"
   ],
   "id": "gov24-397000000106",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "397000000106",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 과천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 국민기초생활보장수급자 중 생계,의료 수급자 1인당 월880원 지급(20리터 2장 금액) x 3개월",
-    "신청 기간: 상시신청"
+    "경기도 과천시에서 기초생활보장수급자 중 생계 및 의료 수급자를 대상으로 쓰레기봉투비를 지원합니다.",
+    "1인당 월 880원(20리터 2장 금액)이 3개월치로 계산되어 지급됩니다.",
+    "개인 신청 절차 없이 분기마다 대상자를 파악하여 자동 지급됩니다."
   ],
   "title": "기초생활보장수급자 쓰레기봉투비 지원",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

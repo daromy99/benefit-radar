@@ -1,10 +1,10 @@
 {
   "agency": "경기도 김포시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,24 +18,31 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "김포금쌀밥집 지정 신청서 1부",
+    "업소 소개서 (사진포함) 1부",
+    "사업자등록증 사본 1부",
+    "영업신고증 사본 1부",
+    "지정 운영 서약서 1부",
+    "최근 1년간 김포금쌀 거래증빙(영수증, 세금계산서 등)"
+  ],
   "eligibility": [
-    "김포금쌀밥집 지정 기준",
     "1년 이상 김포금쌀을 사용하고 있는 관내·외 일반음식점",
     "현장평가 결과 85점 이상인 식당"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "ffcd388b634cd843",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "김포금쌀밥집육성지원",
   "howToApply": [
-    "방문신청||직접입력"
+    "방문신청 : 김포시농업기술센터 농업정책과 유통팀",
+    "우편접수 : 경기도 김포시 월곶면 오리정로 13(농업기술센터), 본관 2층 농업정책과 유통팀"
   ],
   "id": "gov24-409000000158",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +61,10 @@
   "sourceId": "409000000158",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 김포시에서 안내하는 지원사업입니다.",
-    "지원 내용: - 김포금쌀밥집 인증간판 및 지정증(케이스 포함) 제공",
-    "신청 기간: 상시신청"
+    "김포시가 김포금쌀밥집 지정을 통해 인증간판 및 지정증을 제공합니다.",
+    "1년 이상 김포금쌀을 사용하고 현장평가 85점 이상인 일반음식점이 신청할 수 있습니다.",
+    "신청은 김포시농업기술센터 농업정책과 유통팀에 방문 또는 우편으로 가능합니다."
   ],
   "title": "김포금쌀밥집 육성 지원",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경기도 광명시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,25 +18,33 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "❍ 대상 : 광명시 거주 노인(만65세 이상,대한민국 국적자)",
-    "※ 주민등록주소 기준이며, 소득 등 다른 기준·요건 없음",
-    "※ 기초생활수급자, 차상위계층인 경우 지원금이 소득으로 산정되므로 카드 발급 전 주민센터(사회복지담당자) 방문 후 결정필요",
-    "※ 국가유공자인 경우 교통비혜택을 받고 있으므로 지패스카드 신청시 국가유공자 교통비 혜택 없음"
+  "documents": [
+    "신분증"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "광명시 거주 노인(만65세 이상, 대한민국 국적자)"
+  ],
+  "enrichedHash": "7314e8f7de44a720",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "지원금이 소득으로 산정되므로 카드 발급 전 주민센터(사회복지담당자) 방문 후 결정이 필요합니다.",
+      "q": "기초생활수급자나 차상위계층도 지원받을 수 있나요?"
+    },
+    {
+      "a": "국가유공자인 경우 이미 교통비 혜택을 받고 있으므로 지패스카드 신청 시 국가유공자 교통비 혜택은 없습니다.",
+      "q": "국가유공자도 교통비 혜택을 중복으로 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "노인대중교통비지원",
   "howToApply": [
-    "방문신청"
+    "광명시 농축협 직접 방문·발급"
   ],
   "id": "gov24-390000000127",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -55,10 +63,10 @@
   "sourceId": "390000000127",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 광명시에서 안내하는 지원사업입니다.",
-    "지원 내용: 광명시 노인을 대상으로 연간 16만원 한도 대중교통비 지원 (분기당 최대 4만원)",
-    "신청 기간: 상시신청"
+    "광명시 거주 만 65세 이상 대한민국 국적 노인을 대상으로 합니다.",
+    "연간 16만 원 한도로 대중교통비를 지원하며, 분기당 최대 4만 원까지 받을 수 있습니다.",
+    "광명시 농축협을 직접 방문하여 신분증을 지참하고 신청하면 됩니다."
   ],
   "title": "광명시 노인 대중교통비 지원",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

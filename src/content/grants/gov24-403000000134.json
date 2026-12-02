@@ -1,10 +1,10 @@
 {
   "agency": "경기도 의왕시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -21,8 +21,10 @@
   ],
   "documents": [],
   "eligibility": [
-    "의왕시 관내에 사업자 등록을 두고 있는 소상공인",
-    "지원 제외대상",
+    "의왕시 관내에 사업자 등록을 두고 있는 소상공인"
+  ],
+  "enrichedHash": "7a07f21a74b5204b",
+  "exclusions": [
     "금융업, 유흥업, 불법도박 및 사치‧향락 업종 등 신용보증기관에서 제한하고 있는 업종을 영위하는 업체",
     "지방세 등 그밖에 체납액이 있는 업체",
     "사업장 또는 대표자의 소유 주택이 압류, 가압류, 가처분 또는 경매 진행중인 경우",
@@ -31,18 +33,25 @@
     "휴‧폐업 중인 업체",
     "경기신용보증재단의 제규정에 정하는 바에 어긋나는 업체"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "경기신용보증재단 군포지점 방문 또는 유선신청(☎1577-5900)으로 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "소상공인특례보증지원",
   "howToApply": [
-    "방문신청||직접입력"
+    "경기신용보증재단 군포지점 방문 또는 유선신청(☎1577-5900)"
   ],
   "id": "gov24-403000000134",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -61,10 +70,10 @@
   "sourceId": "403000000134",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 의왕시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 소상공인 특례보증 지원",
-    "신청 기간: 상시신청"
+    "경기도 의왕시 관내에 사업자 등록을 두고 있는 소상공인을 대상으로 특례보증 지원을 실시합니다.",
+    "소상공인이 신용보증기관으로부터 경영안정자금에 대한 특례보증을 받을 수 있도록 지원합니다.",
+    "신청은 상시 가능하며 경기신용보증재단 군포지점 방문 또는 유선신청으로 진행합니다."
   ],
   "title": "소상공인 특례보증 지원",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

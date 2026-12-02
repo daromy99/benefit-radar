@@ -1,10 +1,10 @@
 {
   "agency": "경기도 동두천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -21,20 +21,21 @@
   ],
   "documents": [],
   "eligibility": [
-    "영아의 출생일 또는 입양 일을 기준으로 1년 이상 계속하여 동두천시에 주민등록을 두고 거주한 부 또는 모(거주기간 1년 미만시 주민등록상 거주 기간 1년이 경과한 날 지원 가능)"
+    "영아의 출생일 또는 입양 일을 기준으로 1년 이상 계속하여 동두천시에 주민등록을 두고 거주한 부 또는 모 (거주기간 1년 미만시 주민등록상 거주 기간 1년이 경과한 날 지원 가능)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "69f12a7cade6a1f7",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출산장려금지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 행정복지센터 방문",
+    "영아의 출생신고 후 1년이내 신청"
   ],
   "id": "gov24-392000000106",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +54,10 @@
   "sourceId": "392000000106",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 동두천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 출산장려금 지원",
-    "신청 기간: 상시신청"
+    "경기도 동두천시는 출산장려금을 지원합니다.",
+    "영아의 출생일 또는 입양일 기준 동두천시 거주 부 또는 모가 대상입니다.",
+    "신청은 거주지 관할 행정복지센터를 방문하여 출생신고 후 1년 이내에 할 수 있습니다."
   ],
   "title": "출산장려금 지원",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경기도 과천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "신생아의 출산일을 기준으로 신생아의 부 또는 모가 과천시관내에 주민등록을 두고 180일 이상 계속 거주한 장애인가정"
+  "documents": [
+    "신청서(동 주민센터 비치)",
+    "임신진단서 및 출생증명서(출산서비스통합처리신청서로 갈음 가능)",
+    "신분증",
+    "통장 사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "신생아의 출산일을 기준으로 신생아의 부 또는 모가 과천시 관내에 주민등록을 두고 180일 이상 계속 거주한 장애인가정"
+  ],
+  "enrichedHash": "3869b03f3bde6fef",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "장애의 정도가 심한 장애인은 100만원 이내, 장애의 정도가 심하지 않은 장애인은 70만원 이내, 건강검진비용은 30만원 이내로 장애정도에 따라 30~130만원이 계좌이체 형식으로 지원됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인가정출산지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터 방문 신청"
   ],
   "id": "gov24-397000000124",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +66,10 @@
   "sourceId": "397000000124",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 과천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 출산한 장애인 가정에게 장애정도에 따라 30~130만원 계좌이체 형식으로 지원",
-    "신청 기간: 상시신청"
+    "경기도 과천시는 출산한 장애인 가정에 장애 정도에 따라 지원금을 계좌이체로 지급합니다.",
+    "신생아 출산일 기준으로 부 또는 모가 과천시에 180일 이상 계속 거주해야 합니다.",
+    "거주지 관할 읍면동 주민센터에 방문하여 상시 신청할 수 있습니다."
   ],
   "title": "장애인가정 출산 지원",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

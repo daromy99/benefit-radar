@@ -1,10 +1,10 @@
 {
   "agency": "경기도 양평군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,24 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "관내 젖소 사육농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "be144d9a5ef127bc",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "젖소개체관리장비지원",
   "howToApply": [
-    "방문신청"
+    "관할 읍·면사무소 방문 신청"
   ],
   "id": "gov24-417000000113",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +52,10 @@
   "sourceId": "417000000113",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 양평군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 자동급이기, 보정목걸이, 착유펌프 등 젖소 개체 관리 장비 구입비 지원",
-    "신청 기간: 상시신청"
+    "경기도 양평군에서 젖소 사육농가를 대상으로 개체 관리장비 구입비를 지원합니다.",
+    "지원 장비는 자동급이기, 보정목걸이, 착유펌프 등입니다.",
+    "상시로 관할 읍·면사무소에 방문하여 신청할 수 있습니다."
   ],
   "title": "젖소 개체 관리장비 지원",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

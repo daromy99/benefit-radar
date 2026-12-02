@@ -1,10 +1,10 @@
 {
   "agency": "경기도 광명시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,39 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "기준중위소득 180%이하 체외수정 신선배아 1-4차 신청자"
+  "documents": [
+    "신분증",
+    "통장사본",
+    "아이소망지원사업 신청서 (우편접수 시)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "기준중위소득 180% 이하 체외수정 신선배아 1-4차 신청자"
+  ],
+  "enrichedHash": "2f6ac1ebb8eb6dbe",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "1회당 최대 50만원(최대 4회, 최대 200만원)까지 지원됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "난임부부(남편 또는 아내)가 보건소 방문 접수 또는 우편접수로 신청할 수 있습니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "아이소망지원사업",
   "howToApply": [
-    "방문신청||직접입력"
+    "난임부부(남편 또는 아내)가 보건소 방문 접수 또는 우편접수"
   ],
   "id": "gov24-390000000129",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +67,10 @@
   "sourceId": "390000000129",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 광명시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상",
-    "신청 기간: 상시신청"
+    "경기도 광명시는 기준중위소득 180% 이하 체외수정 신선배아 1~4차 신청자를 대상으로 아이소망 지원사업을 상시 신청받습니다.",
+    "정부지원금을 우선 지원한 뒤, 국가 지원금 추가금에 대해 1회당 최대 50만원(최대 4회, 최대 200만원) 한도 내에서 시에서 차액을 지원합니다.",
+    "신청방법은 난임부부(남편 또는 아내)가 보건소에 방문 접수하거나 우편으로 접수할 수 있습니다."
   ],
   "title": "아이소망 지원사업",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경기도 하남시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "구비서류는 하남시청 홈페이지(https://www.hanam.go.kr/www/contents.do?key=6100) 참조"
+  ],
   "eligibility": [
     "하남시에 주민등록을 둔 모든 시민(등록 외국인, 거소등록동포 포함)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "de6ce332cfb99019",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "시민안전보험",
   "howToApply": [
-    "방문신청"
+    "전화문의: 02-6714-6835",
+    "팩스: 0504-3764-0765",
+    "이메일: hanaclaim@hanafn.com",
+    "모바일접수: QR코드를 이용하여 모바일 Web(www.hanainsure.co.kr/dXKE59JA)로 접수 가능"
   ],
   "id": "gov24-404000000129",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +55,10 @@
   "sourceId": "404000000129",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 하남시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 상해 의료비(실손의료비 보험 미가입자) ",
-    "신청 기간: 상시신청"
+    "하남시에 주민등록을 둔 모든 시민을 대상으로 하는 시민안전보험입니다.",
+    "상해 의료비, 장례비, 재난 의료비 등을 지원하며, 상세 내용은 공식 공고에서 최종 확인이 필요합니다.",
+    "신청은 사고일로부터 3년 이내에 가능합니다."
   ],
   "title": "하남시 시민안전보험",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

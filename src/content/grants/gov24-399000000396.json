@@ -1,10 +1,10 @@
 {
   "agency": "경기도 남양주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "신청일 현재 남양주시에 거주하는 북한이탈주민 및 가정*",
-    "가정 : 주민등록법상 남양주시에 함께 거주하는 배우자 및 직계존비속에 한함"
+  "documents": [
+    "물품구입비: 지원신청서, 통장 사본, 개인정보 수집‧이용에 대한 동의서, 지출증빙서류(카드 매출전표, 현금영수증 등), 구입 물품 배치 사진",
+    "병원진료비: 지원신청서, 통장 사본, 개인정보 수집‧이용에 대한 동의서, 지출증빙서류(카드 매출전표, 현금영수증 등), 진료비 상세 납부내역서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "신청일 현재 남양주시에 거주하는 북한이탈주민 및 가정",
+    "가정의 경우 주민등록법상 남양주시에 함께 거주하는 배우자 및 직계존비속에 한함"
+  ],
+  "enrichedHash": "6de7ef7f1539c91f",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "신청일 기준 1년 이내 주거용 생활필수품 구매비용(가전제품, 가구)과 자부담한 병원 진료비를 지원합니다.",
+      "q": "어떤 비용을 지원받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "북한이탈주민정착지원",
   "howToApply": [
-    "방문신청||직접입력"
+    "방문 신청",
+    "이메일 신청"
   ],
   "id": "gov24-399000000396",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +64,10 @@
   "sourceId": "399000000396",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 남양주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 정착 물품 구입비 지원",
-    "신청 기간: 상시신청"
+    "경기도 남양주시에서 북한이탈주민을 대상으로 정착지원 사업을 상시 신청받고 있습니다.",
+    "신청일 기준 1년 이내에 주거용 생활필수품을 구매한 비용이나 자부담한 병원 진료비를 지원합니다.",
+    "지원 신청은 방문 또는 이메일을 통해 가능하며 자세한 사항은 공식 공고에서 확인하시기 바랍니다."
   ],
   "title": "북한이탈주민 정착지원",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경기도 의왕시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-03",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,39 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신청서",
+    "재학증명서",
+    "통장사본",
+    "구입영수증",
+    "구매내역서",
+    "학교규정(교복학칙) 등"
+  ],
   "eligibility": [
     "입학일 또는 전입일 기준 의왕시에 주민등록을 둔 중고등학교 및 대안교육기관 신입생"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4c61436b539e1378",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "신청기한은 3. 11.~12. 17.이며 상시신청입니다.",
+      "q": "신청기한은 어떻게 되나요?"
+    },
+    {
+      "a": "의왕시 평생교육과(031-345-2273)로 문의바랍니다.",
+      "q": "구비서류 관련 문의는 어디로 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "중고등학교신입생교복및체육복지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "경기도 내 중고등학교 입학생: 재학중인 학교로 문의",
+    "대안교육기관 등 중1, 고1 과정 입학생: 동주민센터(오프라인) 또는 경기민원24(온라인) 신청"
   ],
   "id": "gov24-403000000122",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-02",
+  "lastSeenAt": "2026-12-03",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +67,10 @@
   "sourceId": "403000000122",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 의왕시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원내용 : 교복·체육복 지원",
-    "신청 기간: 상시신청"
+    "의왕시가 중·고등학교 및 대안교육기관 신입생에게 교복 및 체육복을 지원합니다.",
+    "지원 금액은 1인당 교복 및 체육복 400,000만원이내입니다.",
+    "신청은 상시 가능하며 대안교육기관 등은 동주민센터 또는 경기민원24를 통해 신청할 수 있습니다."
   ],
   "title": "중·고등학교 신입생 교복 및 체육복 지원",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2026-12-03"
 }
