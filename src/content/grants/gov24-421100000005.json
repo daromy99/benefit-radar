@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 동해시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,24 +18,40 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "산후조리 관련 증빙자료(이름, 사용처, 이용날짜, 결제금액 기재 必)",
+    "주민등록등·초본(반드시 신청 당일에 발급된 것이어야 함, 행정정보공동이용 동의 시 생략 가능)",
+    "가족관계증명서(반드시 신청 당일에 발급된 것이어야 함, 출생아와 등본상 세대분리 되어 있는 경우·등본으로 배우자 확인 불가의 경우 제출)",
+    "출생증명서(신청일 이전 신생아가 사망한 경우 제출)"
+  ],
   "eligibility": [
     "출산한 산모 가정(소득 제한 없음)",
     "신생아는 출생신고를 통해 동해시에 주민등록이 되었을 것",
     "임산부가 신청일 현재 동해시에 주민등록을 두고 6개월 이상 계속 거주하고 있을 것"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d417b6d31578c314",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "신생아의 출생일로부터 12개월 이내에 상시신청 가능합니다.",
+      "q": "신청 기간은 언제까지인가요?"
+    },
+    {
+      "a": "산모 1인당 최대 50만원을 지역화폐로 지급합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "산후조리비지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "방문 신청 : 동해시보건소",
+    "온라인 신청 : 정부24(혜택알리미 https://plus.gov.kr)"
   ],
   "id": "gov24-421100000005",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +70,10 @@
   "sourceId": "421100000005",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 동해시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 출산 후 산후조리 관련 업종 이용에 대한 비용을 산모 1인당 최대 50만원 지역화폐로 지급",
-    "신청 기간: 상시신청"
+    "출산 후 산후조리 관련 업종 이용 비용을 산모 1인당 최대 50만원 지역화폐로 지원합니다.",
+    "신청 기간은 신생아의 출생일로부터 12개월 이내입니다.",
+    "방문 신청은 동해시보건소, 온라인 신청은 정부24에서 할 수 있습니다."
   ],
   "title": "동해시 산후조리비 지원",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

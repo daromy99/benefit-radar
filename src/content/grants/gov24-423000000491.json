@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 속초시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "다자녀가구 수도요금 감면 신청서",
+    "행정정보 공동이용 사전동의서",
+    "주민등록등본",
+    "위임장"
+  ],
   "eligibility": [
     "속초시 관내에 주소지를 두고 있는 19세 이하 미성년 자녀가 세 명 이상 있는 다자녀 가구"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d93322dd07e007b8",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "다자녀가구상하수도요금감면",
   "howToApply": [
-    "방문신청"
+    "관할 주민센터, 맑은물관리사업소, 시청 종합민원실 17번 창구 방문 신청"
   ],
   "id": "gov24-423000000491",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +57,10 @@
   "sourceId": "423000000491",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 속초시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 19세 이하의 미성년 자녀가 세 명 이상 있는 다자녀 가구 : 상하수도 요금의 100분의 30에 대하여 감면",
-    "신청 기간: 상시신청"
+    "속초시는 관내 다자녀 가구를 대상으로 상하수도 요금을 감면하는 사업을 진행합니다.",
+    "19세 이하 미성년 자녀가 세 명 이상인 다자녀 가구는 상하수도 요금의 100분의 30을 감면받을 수 있습니다.",
+    "신청 기간은 상시 신청이며, 관할 주민센터, 맑은물관리사업소, 시청 종합민원실 17번 창구로 방문하여 신청할 수 있습니다."
   ],
   "title": "다자녀 가구 상하수도 요금 감면",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

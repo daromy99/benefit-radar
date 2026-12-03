@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 괴산군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,39 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "괴산군에 3개월 이상 주민등록이 되어있는 자가 사망하여 관내 장례식장을 이용하여 치른 연고자"
+  "documents": [
+    "장례식장 이용 장려금 신청서",
+    "가족관계 증명 관련 서류, 주민등록초본",
+    "장례식장 이용 영수증"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "괴산군에 3개월 이상 주민등록이 되어 있는 자가 사망하여 관내 장례식장을 이용하여 치른 연고자"
+  ],
+  "enrichedHash": "d684ac1d36f4df20",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청이 가능합니다.",
+      "q": "신청은 언제 할 수 있나요?"
+    },
+    {
+      "a": "100만원 지원입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "관할 읍면사무소 주민센터에 방문하여 신청할 수 있습니다.",
+      "q": "어디로 방문해서 신청해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장례식장이용장려금지원",
   "howToApply": [
-    "방문신청"
+    "관할 읍면사무소 방문 신청"
   ],
   "id": "gov24-446000000105",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +67,10 @@
   "sourceId": "446000000105",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 괴산군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 괴산군에 3개월 이상 주민등록이 되어있는 자가 사망하여 관내 장례식장을 이용하여 치른 연고자에게 100만원 지원",
-    "신청 기간: 상시신청"
+    "괴산군에 3개월 이상 주민등록이 되어 있던 사람이 사망한 후 관내 장례식장을 이용해 장례를 치른 연고자에게 지원금을 지급합니다.",
+    "지원 금액은 100만 원입니다.",
+    "신청 기간은 상시 신청 가능하며 관할 읍면사무소에 방문하여 신청할 수 있습니다."
   ],
   "title": "장례식장 이용 장려금 지원",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

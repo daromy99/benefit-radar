@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 보은군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,24 +16,41 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "(국적취득) 대한민국 국적을 취득한 사실이 없는 외국인이 법무부장관으로부터 귀화허가를 받아 2022. 7. 1. 이후 대한민국 국적을 취득한 자(국적법 제4조제1항)",
-    "(거주기간) 대한민국 국적취득 후, 보은군에 6개월 이상 주민등록을 둔 자",
-    "출생, 인지에 의한 국적취득자 및 국적 회복한 자 및 복수국적자는 제외"
+  "documents": [
+    "국적취득확인서(기본증명서 대체 가능)",
+    "결초보은카드 사본",
+    "기타 국적취득 증빙에 필요한 서류"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "eligibility": [
+    "2022. 7. 1. 이후 대한민국 국적을 취득한 자 (법무부장관으로부터 귀화허가를 받은 자)",
+    "대한민국 국적취득 후, 보은군에 6개월 이상 주민등록을 둔 자"
+  ],
+  "enrichedHash": "c4dc4bed03831b96",
+  "exclusions": [
+    "출생에 의한 국적취득자",
+    "인지에 의한 국적취득자",
+    "국적을 회복한 자",
+    "복수국적자"
+  ],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "1인당 50만원이며, 1회 한정으로 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국적취득축하금",
   "howToApply": [
     "방문신청"
   ],
   "id": "gov24-442000000659",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +69,10 @@
   "sourceId": "442000000659",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 보은군에서 안내하는 지원사업입니다.",
-    "지원 내용: 국적취득축하금 지원(1회 한정, 1인당 50만원)",
-    "신청 기간: 상시신청"
+    "법무부장관으로부터 귀화허가를 받아 2022년 7월 1일 이후 대한민국 국적을 취득한 사람을 지원합니다.",
+    "국적 취득 후 보은군에 6개월 이상 주민등록을 둔 사람이 신청할 수 있습니다.",
+    "1인당 50만 원을 1회 한정하여 지원합니다."
   ],
   "title": "국적취득축하금",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 횡성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,24 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "진단서. 소견서 등"
+  ],
   "eligibility": [
     "만 70세이상 저소득 노인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "32aaf10d6e3b5982",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득어르신지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터에 방문 신청"
   ],
   "id": "gov24-426000000124",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +54,10 @@
   "sourceId": "426000000124",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 횡성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 보청기, 보행기, 목욕비 및 이미용비 지원",
-    "신청 기간: 상시신청"
+    "강원특별자치도 횡성군에서 저소득 어르신을 지원합니다.",
+    "만 70세 이상 저소득 노인을 대상으로 합니다.",
+    "보청기, 보행기, 목욕비 및 이미용비를 지원합니다."
   ],
   "title": "저소득 어르신 지원",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

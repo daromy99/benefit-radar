@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 제천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "노인약제비 신청 서류",
+    "65세이상 처방전",
+    "통장사본"
+  ],
   "eligibility": [
     "제천시에 주소를 둔 만 65세 이상 주민"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "6bc9edec3ced1b7a",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "65세이상노인약제비지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "보건소: 의약분업지역의 약국에서 약제비 감면 후 분기별 정산하여 보건소로 지급 청구"
   ],
   "id": "gov24-440000000112",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +57,10 @@
   "sourceId": "440000000112",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 제천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 만 65세 이상 지역주민을 대상으로 보건소 및 보건지소 진료 후 원외 처방 시, 1인당 1일 1회 약제비 1,000원 지원",
-    "신청 기간: 상시신청"
+    "충청북도 제천시는 만 65세 이상 지역주민을 대상으로 약제비 지원 사업을 진행합니다.",
+    "보건소 및 보건지소 진료 후 원외 처방 시 1인당 1일 1회 약제비 1,000원을 지원합니다.",
+    "신청 기간은 상시 신청이며, 방문을 통해 신청할 수 있습니다."
   ],
   "title": "65세이상 노인약제비 지원",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

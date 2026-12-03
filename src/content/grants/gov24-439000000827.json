@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 충주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "만70세 이상의 직계존속(효도대상자)과 직계비속이 함께 충주시에 1년 이상 주소를 두고 실제로 거주하며 부양하는 4대 이상 구성 가정",
-    "만100세 이상의 직계존속(효도대상자)과 직계비속이 함께 충주시에 주소를 두고 실제 거주하며 부양하는 가정"
+  "documents": [
+    "신분증",
+    "부양의무자 통장사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "만70세 이상의 직계존속과 직계비속이 함께 충주시에 1년 이상 주소를 두고 실제로 거주하며 부양하는 4대 이상 구성 가정",
+    "만100세 이상의 직계존속과 직계비속이 함께 충주시에 주소를 두고 실제 거주하며 부양하는 가정"
+  ],
+  "enrichedHash": "b678ebd89117fb03",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "월 10만원 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "거주지 읍면동 주민센터에 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "효도수당",
   "howToApply": [
-    "방문신청"
+    "거주지 읍면동 주민센터 방문 신청"
   ],
   "id": "gov24-439000000827",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +63,10 @@
   "sourceId": "439000000827",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 충주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 효도대상자를 부양하는 자에게 월 10만원 지원",
-    "신청 기간: 상시신청"
+    "충청북도 충주시에서 효도대상자를 부양하는 가정에 월 10만원을 지원합니다.",
+    "신청기간은 상시신청으로 거주지 읍면동 주민센터에 방문하여 신청할 수 있습니다.",
+    "자세한 지원 조건과 대상은 공식 공고에서 최종 확인이 필요합니다."
   ],
   "title": "효도수당",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

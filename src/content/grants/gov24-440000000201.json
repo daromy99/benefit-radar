@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 제천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,40 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "주민등록상 제천시에 주소를 둔 한부모 가족 및 조손 가족"
+  "documents": [
+    "한부모 가족 증명서 1부",
+    "상하수도 요금 감면신청서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "주민등록상 제천시에 주소를 둔 한부모 가족",
+    "주민등록상 제천시에 주소를 둔 조손 가족"
+  ],
+  "enrichedHash": "967fb66b41e7a74b",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "가정용 기준으로 월 5톤에 해당하는 상수도 요금을 감면합니다.",
+      "q": "지원 내용은 무엇인가요?"
+    },
+    {
+      "a": "감면대상이 중복될 경우 이중으로 감면이 되지 않습니다.",
+      "q": "감면대상이 중복되면 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "한부모가족및조손가족상수도요금감면",
   "howToApply": [
-    "방문신청"
+    "관할 주민센터 방문 (신분증 지참)",
+    "상하수도 요금 감면신청서 제출"
   ],
   "id": "gov24-440000000201",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +68,10 @@
   "sourceId": "440000000201",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 제천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 한부모 가족 및 조손 가족 수도요금 감면 서비스",
-    "신청 기간: 상시신청"
+    "제천시는 주민등록상 주소를 둔 한부모 가족 및 조손 가족을 대상으로 상수도요금 감면 서비스를 상시 신청받습니다.",
+    "가정용 기준으로 월 5톤에 해당하는 상수도 요금을 감면받을 수 있습니다.",
+    "관할 주민센터에 방문하여 신분증과 구비서류를 지참해 신청할 수 있습니다."
   ],
   "title": "한부모가족 및 조손가족 상수도요금 감면",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

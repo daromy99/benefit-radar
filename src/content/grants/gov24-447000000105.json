@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 음성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,30 @@
   ],
   "documents": [],
   "eligibility": [
-    "관내 장애인세대 중 가구 건강보험료 납부액 20,160원 이하 세대"
+    "관내 장애인세대 중 가구 건강보험료 납부액 20,160원 이하 세대",
+    "국민건강보험법에 따른 지역가입자로서 최저보험료 이하를 납부하는 장애인세대"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e056728ff28c0133",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "신청 불필요하며 개인 신청절차가 없습니다.",
+      "q": "어떻게 신청하나요?"
+    },
+    {
+      "a": "관내 장애인세대 중 가구 건강보험료 납부액 20,160원 이하 세대이며, 국민건강보험법에 따른 지역가입자로서 최저보험료 이하를 납부하는 장애인세대입니다.",
+      "q": "지원 대상 조건은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득장애인국민건강보험료지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음 (신청 불필요)"
   ],
   "id": "gov24-447000000105",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +61,10 @@
   "sourceId": "447000000105",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 음성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 「국민건강보험법」에 따른 지역가입자로서 최저보험료 이하를 납부하는 장애인세대에 대한 건강보험료 지원",
-    "신청 기간: 신청 불필요"
+    "충청북도 음성군에서 저소득 장애인 세대의 국민건강보험료를 지원합니다.",
+    "관내 장애인 세대 중 가구 건강보험료 납부액이 20,160원 이하인 세대를 대상으로 합니다.",
+    "별도의 개인 신청 절차가 필요하지 않습니다."
   ],
   "title": "저소득 장애인 국민건강보험료 지원",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

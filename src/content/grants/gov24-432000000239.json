@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 양구군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -21,20 +21,21 @@
   ],
   "documents": [],
   "eligibility": [
-    "기초생활수급자 및 차상위계층"
+    "기초생활수급자",
+    "차상위계층"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d5a13b90ef763300",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득층전세자금및창업자금융자지원",
   "howToApply": [
-    "방문신청"
+    "해당 군청에 방문 신청"
   ],
   "id": "gov24-432000000239",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +54,10 @@
   "sourceId": "432000000239",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 양구군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 저소득층 주민에게 전세자금 및 창업자금 융자지원",
-    "신청 기간: 상시신청"
+    "강원특별자치도 양구군에서 저소득층 주민을 대상으로 전세자금 및 창업자금 융자지원을 실시합니다.",
+    "신청 자격은 기초생활수급자 및 차상위계층입니다.",
+    "신청 기간은 상시신청이며 해당 군청에 방문하여 신청할 수 있습니다."
   ],
   "title": "저소득층 전세자금 및 창업자금 융자지원",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

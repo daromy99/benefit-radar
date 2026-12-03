@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 괴산군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "둘째아 이상 자녀",
-    "관내 초등학교 입학 및 전학 자녀"
+  "documents": [
+    "둘째아 이상 자녀: 출생아 성명 기재된 보험증권(실비, 건강보험등)(출생신고시 민원팀 제출), 통장사본",
+    "관내 초등학교 입학 및 전학 자녀: 가족관계증명서, 통장사본, 구매증명서류(영수증 등)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "출산일 기준 부모가 관내 1년 이상 거주(주민등록)하고 출생신고를 한 부모의 둘째아 이상 출생아",
+    "입학일 기준 자녀가 주민등록 또는 출입국관리법에 따른 관내 체류지 등록하여 관내 초등학교에 입학한 자녀",
+    "전학일 기준 자녀가 주민등록 또는 출입국관리법에 따른 관내 체류지 등록하여 관내 초등학교에 전학한 자녀"
+  ],
+  "enrichedHash": "1b892ac0a2da6040",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "관할 읍면사무소 주민센터에 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "다자녀가구지원",
   "howToApply": [
-    "방문신청"
+    "관할 읍면사무소 주민센터 방문 신청"
   ],
   "id": "gov24-446000000108",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +66,10 @@
   "sourceId": "446000000108",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 괴산군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 출산일 기준 부모가 관내 1년 이상 거주(주민등록), 출생신고 한 부모의 둘째아 이상 출생아, 월 최대 25,000원씩 분기별 / 최대 5년 지급",
-    "신청 기간: 상시신청"
+    "출산일 기준 부모가 관내 1년 이상 거주하고 출생신고를 한 둘째아 이상 출생아에게 월 최대 25,000원씩 분기별로 최대 5년간 지급합니다.",
+    "관내 초등학교 입학 시 입학축하금 300,000원을 지원합니다.",
+    "관내 초등학교 전학 시 전학지원금 300,000원을 1회 지원합니다."
   ],
   "title": "다자녀가구 지원",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

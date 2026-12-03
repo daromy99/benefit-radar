@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 제천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,21 +20,22 @@
   ],
   "documents": [],
   "eligibility": [
-    "장수수당 : 1년이상 제천시에 주민등록을 두고 있는 1931년 12월 31일 이전 출생자",
-    "장수 축하물품지원 : 제천시에 1년이상 주민등록을 둔 만100세이상 노인"
+    "장수수당: 1년 이상 제천시에 주민등록을 두고 있는 1931년 12월 31일 이전 출생자",
+    "장수 축하물품지원: 제천시에 1년 이상 주민등록을 둔 만 100세 이상 노인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "37e34d3306e84803",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장수수당및축하물품지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "주민센터: 읍면동 행정복지센터 방문 신청"
   ],
   "id": "gov24-440000000120",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +54,10 @@
   "sourceId": "440000000120",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 제천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 장수수당 : 1년 이상 제천시에 주민등록을 두고 있는 1931년 12월 31일 이전 출생자에게 월 3만원씩 분기별로 지원",
-    "신청 기간: 상시신청"
+    "충청북도 제천시에서 장수 수당 및 축하물품 지원사업을 운영합니다.",
+    "장수수당은 1년 이상 제천시에 주민등록을 둔 1931년 12월 31일 이전 출생자에게 월 3만원씩 분기별로 지원합니다.",
+    "장수 축하물품은 제천시에 1년 이상 주민등록을 둔 만 100세 이상 노인에게 생일이 속한 달에 20만원 상당으로 지원합니다."
   ],
   "title": "장수 수당 및 축하물품 지원",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

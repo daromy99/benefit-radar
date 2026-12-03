@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 횡성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "보훈수당신청서",
+    "유공자임을 확인하는 증명원",
+    "가족관계증명서",
+    "통장사본"
+  ],
   "eligibility": [
     "횡성군에 거주하고 있는 국가유공자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b675e5be23968b9d",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "보훈대상자지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터에 방문 신청"
   ],
   "id": "gov24-426000000109",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +55,10 @@
   "sourceId": "426000000109",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 횡성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 국가유공자 수당지원",
-    "신청 기간: 상시신청"
+    "강원특별자치도 횡성군에서 보훈대상자를 위한 수당 지원 사업을 상시 신청받습니다.",
+    "참전 명예수당, 참전유공자 유족(배우자) 복지수당, 보훈영예수당 등을 지원합니다.",
+    "거주지 관할 읍면동 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "보훈대상자 지원",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

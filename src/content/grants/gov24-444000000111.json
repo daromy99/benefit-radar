@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 영동군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,48 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "자살의도자, 초발정신질환자, 부부상담, 중독문제등 정신과 치료를 필요로 하는 대상자 중 사례회의를 통하여 지급 대상자 결정"
+  "documents": [
+    "정신건강의료비 신청서",
+    "진단서 혹은 의사 소견서",
+    "개인정보 제공동의서",
+    "사례관리 동의서",
+    "신분증 또는 주민등록등본",
+    "영수증"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "eligibility": [
+    "자살의도자, 초발정신질환자, 부부상담, 중독문제 등 정신과 치료를 필요로 하는 대상자 중 사례회의를 통하여 지급 대상자로 결정된 자",
+    "정신건강복지센터 사례관리에 동의한 자"
+  ],
+  "enrichedHash": "5ba2b6b98d946624",
+  "exclusions": [
+    "타사업과 이중지원 불가",
+    "증명서 발급수수료 등 제반비용 지원 불가",
+    "비급여 본인 부담금 지원 불가",
+    "민간기관의 심리검사 및 상담치료는 지원하지 않음"
+  ],
+  "faq": [
+    {
+      "a": "상시신청 가능하며, 연중(사업비 소진시까지) 진행됩니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "1인 최대 150만원 지원(직접치료비)입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "응급 이송비는 1회한 35만원 한도내에서 지원됩니다.",
+      "q": "응급 이송비도 지원되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "정신건강의료비지원",
   "howToApply": [
-    "방문신청"
+    "본인 선 결제 후 방문 신청"
   ],
   "id": "gov24-444000000111",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +76,10 @@
   "sourceId": "444000000111",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 영동군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 기 간 : 연중(사업비 소진시까지)",
-    "신청 기간: 상시신청"
+    "충청북도 영동군에서 정신건강 의료비를 지원합니다.",
+    "자살의도자, 초발정신질환자, 부부상담, 중독문제 등 정신과 치료가 필요한 대상자를 사례회의를 통해 결정합니다.",
+    "1인당 최대 150만 원의 직접치료비를 예산 소진 시까지 연중 지원합니다."
   ],
   "title": "정신건강 의료비 지원",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 양구군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,22 +17,24 @@
     "cash",
     "housing"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "저소득 국가유공자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d6473e7bc0611672",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국가유공자및보훈가족집수리지원",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 읍면동 주민센터에 방문 신청"
   ],
   "id": "gov24-432000000247",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +53,10 @@
   "sourceId": "432000000247",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 양구군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 저소득 국가유공자 집수리 지원(1가구 200만원 상한, 총 5가구)",
-    "신청 기간: 상시신청"
+    "강원특별자치도 양구군에서 저소득 국가유공자 집수리 지원 사업을 상시신청으로 진행합니다.",
+    "지원 내용은 1가구당 200만원 상한으로 총 5가구를 지원합니다.",
+    "신청 방법은 주소지 관할 읍면동 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "국가유공자 및 보훈가족 집수리 지원",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

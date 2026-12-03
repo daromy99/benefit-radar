@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 철원군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,34 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "민원인 준비서류: 거세시술 확인서, 임신진단 확인서, 우수정액 신청서 / 구입내역, 능력검정 신청서",
+    "공무원확인서류: 축산업 등록증, 축산물이력제"
+  ],
   "eligibility": [
     "한우사육농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "aa63d1bc778226fa",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "한우 거세시술료 일부지원, 한우 임신진단료 지원, 우수정액 구매비용 일부지원, 한우능력검정비 일부지원을 받을 수 있습니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "한우혈통개량지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청 (접수처: 춘천철원화천양구축협 철원지점)"
   ],
   "id": "gov24-430000000140",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +62,10 @@
   "sourceId": "430000000140",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 철원군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 거세시술료 지원 : 한우 거세시술료 일부지원",
-    "신청 기간: 상시신청"
+    "강원특별자치도 철원군에서 한우 혈통개량 지원사업을 상시 신청받습니다.",
+    "한우 거세시술료, 임신진단료, 우수정액공급, 한우능력검정비를 지원합니다.",
+    "춘천철원화천양구축협(철원지점)을 방문하여 신청할 수 있습니다."
   ],
   "title": "한우 혈통개량 지원",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

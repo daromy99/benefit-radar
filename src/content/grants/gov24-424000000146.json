@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 삼척시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,25 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "삼척시에 주소를 둔 국민건강보험 지역가입자로,",
-    "국민건강보험료 납부액이 최저보험료 이하인 만65세 이상 노인가구"
+  "documents": [
+    "구비서류 없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "삼척시에 주소를 둔 국민건강보험 지역가입자",
+    "국민건강보험료 납부액이 최저보험료 이하인 만 65세 이상 노인가구"
+  ],
+  "enrichedHash": "1021eb6a552d81ff",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득층국민건강보험료지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음 (신청 불요)"
   ],
   "id": "gov24-424000000146",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +55,10 @@
   "sourceId": "424000000146",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 삼척시에서 안내하는 지원사업입니다.",
-    "지원 내용: 국민건강보험료 납부액이 최저보험료 이하인 만65세 이상 저소득층 노인가구의 국민건강보험료 지원",
-    "신청 기간: 상시신청"
+    "삼척시에 주소를 둔 만 65세 이상 저소득층 노인가구를 대상으로 국민건강보험료를 지원합니다.",
+    "국민건강보험료 납부액이 최저보험료 이하인 대상자가 지원 대상에 해당합니다.",
+    "개인 신청 절차가 없어 별도로 신청할 필요가 없습니다."
   ],
   "title": "저소득층 국민건강보험료 지원",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 평창군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "GAP인증농가 확대육성 지원 사업 신청서(읍면사무소 비치)",
+    "GAP인증서",
+    "GAP인증소요비용(심사비, 출장비, 사후관리비) 확인서",
+    "전자세금계산서",
+    "인증기관 입금 거래내역(통장 사본 등)"
+  ],
   "eligibility": [
     "GAP인증(신규 및 갱신)을 받은 관내 농가(단체)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "df9fdc426d54c09a",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "gap인증농가육성지원",
   "howToApply": [
-    "방문신청"
+    "평창군농업기술센터 또는 읍면사무소 방문 신청"
   ],
   "id": "gov24-428000000103",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +56,10 @@
   "sourceId": "428000000103",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 평창군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ GAP인증(신규, 갱신)에 소요되는 심사비, 출장비, 사후관리비 등 지원",
-    "신청 기간: 상시신청"
+    "평창군은 GAP 인증(신규, 갱신)을 받은 관내 농가와 단체를 지원합니다.",
+    "심사비, 출장비, 사후관리비 등의 GAP 인증 소요 비용을 지원합니다.",
+    "신청 기간은 상시신청이며, 방문하여 신청할 수 있습니다."
   ],
   "title": "GAP 인증농가 육성 지원",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

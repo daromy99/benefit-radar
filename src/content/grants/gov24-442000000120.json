@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 보은군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,26 @@
   ],
   "documents": [],
   "eligibility": [
-    "양봉등록 또는 양봉업 관련 농업경영체 등록 농가 중, 양봉 30군 이상 또는 토종벌 10군 이상 사육하는 농가를 대상으로 설탕사료 구입비 지원"
+    "양봉등록 또는 양봉업 관련 농업경영체 등록 농가",
+    "양봉 30군 이상 또는 토종벌 10군 이상 사육하는 농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f9bce3ff7ea805fe",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "꿀벌생산량향상지원",
   "howToApply": [
-    "방문신청"
+    "관할 읍면행정복지센터 방문 신청"
   ],
   "id": "gov24-442000000120",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +56,10 @@
   "sourceId": "442000000120",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 보은군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 양봉등록 또는 양봉업 관련 농업경영체 등록 농가 중, 양봉 30군 이상 또는 토종벌 10군 이상 사육하는 농가를 대상으로 설탕사료 구입비 지원",
-    "신청 기간: 상시신청"
+    "보은군에서 꿀벌 생산량 향상을 위해 설탕사료 구입비를 지원합니다.",
+    "양봉등록 또는 양봉업 관련 농업경영체 등록 농가가 신청 대상입니다.",
+    "양봉 30군 이상 또는 토종벌 10군 이상 사육하는 농가가 지원 대상에 포함됩니다."
   ],
   "title": "꿀벌 생산량 향상 지원",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

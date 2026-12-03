@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 괴산군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "괴산군 군민 모두(괴산군에 체류지(거소) 등록되어 있는 외국인 포함)"
+  "documents": [
+    "한국지방재정공제회 1577-5939 상담 후 필요서류 제출"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "괴산군 군민 모두",
+    "괴산군에 체류지(거소) 등록되어 있는 외국인 포함"
+  ],
+  "enrichedHash": "b9e7384ab46e8025",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "괴산군에 체류지(거소) 등록되어 있는 외국인도 지원 대상에 포함됩니다.",
+      "q": "외국인도 지원받을 수 있나요?"
+    },
+    {
+      "a": "한국지방재정공제회 1577-5939로 전화 상담하시면 됩니다.",
+      "q": "어디로 문의해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "군민안전보험",
   "howToApply": [
-    "방문신청"
+    "한국지방재정공제회 1577-5939 전화상담"
   ],
   "id": "gov24-446000000376",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +66,10 @@
   "sourceId": "446000000376",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 괴산군에서 안내하는 지원사업입니다.",
-    "지원 내용: 일상생활에서 발생 할 수 있는 우발적 사고, 재난으로부터 안정적 대처할 수 있는 제도적 장치 마련",
-    "신청 기간: 상시신청"
+    "괴산군 군민안전보험은 일상생활 속 우발적 사고와 재난에 대처하기 위한 제도적 장치입니다.",
+    "괴산군에 주민등록이 된 군민과 체류지(거소)가 등록된 외국인 모두가 지원 대상입니다.",
+    "상시 신청이 가능하며, 한국지방재정공제회 전화 상담을 통해 절차를 진행합니다."
   ],
   "title": "괴산군 군민안전보험",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

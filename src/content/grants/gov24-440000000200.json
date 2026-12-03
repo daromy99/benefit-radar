@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 제천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,40 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "주민등록상 제천시에 주소를 둔 생후 36개월이하의 자녀를 양육하는 가정"
+  "documents": [
+    "주민 등록 등본 1부",
+    "상하수도 요금 감면신청서",
+    "신분증(방문 시 지참)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "주민등록상 제천시에 주소를 둔 생후 36개월 이하의 자녀를 양육하는 가정"
+  ],
+  "enrichedHash": "4a0daf4d8f3c5e35",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "가정용 기준으로 월 5톤에 해당하는 상수도 요금을 감면합니다.",
+      "q": "지원 내용은 무엇인가요?"
+    },
+    {
+      "a": "이중으로 감면이 되지 않습니다.",
+      "q": "감면 대상이 중복될 경우 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "생후36개월이하의자녀를양육하는가정상수도요금감면",
   "howToApply": [
-    "방문신청"
+    "관할 주민센터 방문",
+    "신분증 지참 및 상하수도 요금 감면신청서 제출"
   ],
   "id": "gov24-440000000200",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +70,10 @@
   "sourceId": "440000000200",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 제천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 생후 36개월 이하의 자녀르 양육하는 가정 수도요금 감면 서비스",
-    "신청 기간: 상시신청"
+    "제천시는 생후 36개월 이하의 자녀를 양육하는 가정을 대상으로 상수도요금 감면 서비스를 제공합니다.",
+    "주민등록상 제천시에 주소를 둔 가정용 기준 월 5톤에 해당하는 상수도 요금이 감면됩니다.",
+    "상시 신청이 가능하며 주민센터 방문을 통해 신청할 수 있습니다."
   ],
   "title": "생후 36개월 이하의 자녀를 양육하는 가정  상수도요금  감면",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 양구군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "난임부부 시술비 지원 신청서 1부",
+    "난임 진단서 원본 1부",
+    "부부 모두의 건강보험증 사본 또는 건강보험자격확인서 1부씩",
+    "주민등록등본 1부(부부가 별도의 주민등록지 거주 시 가족관계증명서 1부)"
+  ],
   "eligibility": [
-    "난임시술을 요하는 의사의 '난임진단서' 제출자로",
+    "난임시술을 요하는 의사의 '난임진단서' 제출자",
     "법적 혼인상태에 있거나, 신청일 기준 1년 이상 사실상 혼인관계를 유지하였다고 관할 보건소로부터 확인된 난임부부(지원신청 접수일 기준)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "497b1c77c13c57a9",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "체외수정시술 및 인공수정시술 등 보조생식술을 받는 난임부부에게 건강보험 본인부담 및 비급여 일부를 지원합니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "난임부부시술비지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인 신청: 정부24(www.gov.kr) 또는 e보건소 공공보건포털(https://www.e-health.go.kr) 이용",
+    "방문 신청: 주소지 관할 보건소 방문"
   ],
   "id": "gov24-432000000232",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +66,10 @@
   "sourceId": "432000000232",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 양구군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 서비스내용 : 체외수정시술 및 인공수정시술 등 보조생식술을 받는 난임부부(난임진단서 제출)에게 건강보험 본인부담 및 비급여 일부를 지원",
-    "신청 기간: 상시신청"
+    "양구군에서 난임부부를 대상으로 시술비 지원 사업을 상시 신청받고 있습니다.",
+    "체외수정 및 인공수정 등 보조생식술을 받는 부부에게 건강보험 본인부담 및 비급여 일부를 지원합니다.",
+    "정부24, e보건소 공공보건포털을 통한 온라인 신청 또는 주소지 관할 보건소 방문 신청이 가능합니다."
   ],
   "title": "난임부부 시술비 지원",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

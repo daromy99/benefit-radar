@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 영월군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,40 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "장기기증자 사망 위로금 지급신청서(서식 제공)",
+    "고인 사망진단서 1부",
+    "장기기증사실 확인서(이식기관에서 발급) 1부",
+    "가족관계증명서(상세) 1부",
+    "장기기증(사망)자 기본증명서(상세) 1부",
+    "청구인 본인 신분증",
+    "청구인 본인명의 통장사본 1부"
+  ],
   "eligibility": [
     "장기등 기증사망자의 배우자, 직계존비속, 형제자매 등의 유족"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e127c65ab4f9fe23",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "보건소에 방문하여 신청합니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장기등기증사망자사망위로금지급",
   "howToApply": [
-    "방문신청"
+    "장기등 기증자가 사망한 후에 배우자, 직계존비속, 형제자매 등의 유족이 장기이식 의료기관에서 발급한 장기 등 기증사실을 증명하는 서류 등을 구비합니다.",
+    "보건소를 방문하여 신청합니다."
   ],
   "id": "gov24-427000000246",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +68,10 @@
   "sourceId": "427000000246",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 영월군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 장기 등 기증 사망자 사망위로금 지급",
-    "신청 기간: 상시신청"
+    "장기 등 기증 사망자의 유족에게 사망위로금을 지급하는 사업입니다.",
+    "상시 신청이 가능하며 영월군 보건소를 방문하여 접수할 수 있습니다.",
+    "최종 지원 여부 및 상세 내용은 공식 공고에서 확인하시기 바랍니다."
   ],
   "title": "장기 등 기증 사망자 사망위로금 지급",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

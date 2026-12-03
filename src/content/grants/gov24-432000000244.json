@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 양구군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,22 +19,24 @@
     "cash",
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "출산서비스 통합처리 신청서(임신·출산 관련 서비스 통합처리에 관한 규정[별지 제2호 서식])"
+  ],
   "eligibility": [
     "부모가 양구군에 주민등록을 두고 6개월 이상 거주한 영아가 있는 가정"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7da558749117b221",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출산장려금지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터에 방문하여 신청"
   ],
   "id": "gov24-432000000244",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +55,10 @@
   "sourceId": "432000000244",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 양구군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 출생순서에 따라 양구사랑 배꼽페이로 지급",
-    "신청 기간: 상시신청"
+    "강원특별자치도 양구군에서 출산장려금을 지원합니다.",
+    "출생순서에 따라 양구사랑 배꼽페이로 지급합니다.",
+    "상시로 신청할 수 있습니다."
   ],
   "title": "출산장려금 지원",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

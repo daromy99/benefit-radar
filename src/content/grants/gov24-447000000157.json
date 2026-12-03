@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 음성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "난임부부 시술비 지원사업 대상자 중 해당지원회차의 지원금 잔액이 남은자"
+  "documents": [
+    "해당 회차 시술확인서",
+    "원외약 처방전",
+    "약제비 영수증(약품별 약가표시)",
+    "시술자 본인 통장 사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "난임부부 시술비 지원사업 대상자 중 해당지원회차의 지원금 잔액이 남은 자"
+  ],
+  "enrichedHash": "428cef1ecc958845",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "난임부부약제비지원시술후원외약제비신청",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "방문신청",
+    "정부24 온라인 신청"
   ],
   "id": "gov24-447000000157",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +56,10 @@
   "sourceId": "447000000157",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 음성군에서 안내하는 지원사업입니다.",
-    "지원 내용: 시술 종료 후 지원금 남은 경우, 지원금액 한도 내에서 시술과 직접적 관련 있는 원외약처방 일부 약제 지원",
-    "신청 기간: 상시신청"
+    "음성군은 난임부부 시술비 지원사업 대상자 중 잔액이 남은 사람을 대상으로 원외 약제비를 지원합니다.",
+    "시술 종료 후 지원금액 한도 내에서 시술과 직접적으로 관련된 일부 원외약 처방 약제를 지원합니다.",
+    "상시로 방문 신청하거나 정부24를 통해 온라인으로 신청할 수 있습니다."
   ],
   "title": "음성군 난임부부 약제비 지원(시술 후 원외 약제비 신청)",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

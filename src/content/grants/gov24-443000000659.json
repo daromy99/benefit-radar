@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 옥천군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,30 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "건축물대장",
+    "시설분담금 고지서",
+    "사업계획서 등(공고문 참고)"
+  ],
   "eligibility": [
     "도시가스 미공급지역 단독주택, 연립주택, 다세대주택 등",
     "도시가스 공급시설 설치 길이 100m 기준 50세대 미만인 공급대상 구역"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "03f2fda91bdbc96e",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "도시가스시설분담금지원",
   "howToApply": [
-    "방문신청"
+    "도시가스 공급 희망구역의 공급가능 여부를 도시가스에 확인",
+    "해당 사업 신청서 제출 및 도시가스 공급 계약(공급사)",
+    "토지 경계 내, 외부 배관 시공 (사유지 내 내관공사 업체 개별 선정)",
+    "보조금 신청서 제출 및 가스공급(안전점검)"
   ],
   "id": "gov24-443000000659",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +58,10 @@
   "sourceId": "443000000659",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 옥천군에서 안내하는 지원사업입니다.",
-    "지원 내용: 도시가스 공급배관 확대에 따른 보조금 지원",
-    "신청 기간: 상시신청"
+    "옥천군은 도시가스 공급배관 확대에 따른 보조금을 상시 지원합니다.",
+    "도시가스 미공급지역의 단독·연립·다세대주택 등을 대상으로 합니다.",
+    "도시가스 공급 가능 여부를 확인한 후 공사 착공 전에 사업 신청서를 제출해야 합니다."
   ],
   "title": "옥천군 도시가스 시설분담금 지원",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 삼척시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,27 +18,29 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "가정위탁보호 신청서",
+    "건강보험요양급여내역서",
+    "재산 및 서득 증빙 서류"
+  ],
   "eligibility": [
-    "보호대상아동",
-    "18세 미만의 아동으로 보호자가 없거나 보호자로부터 이탈된 아동",
+    "보호대상아동: 18세 미만의 아동으로 보호자가 없거나 보호자로부터 이탈된 아동",
     "아동을 학대하는 경우 등 그 보호자가 아동을 양육하기에 적당하지 아니하거나 능력이 없는 경우의 아동",
     "보호자가 입양허가 또는 임시양육결정 전까지 아동을 직접 보호 양육하기 어려운 경우",
-    "보호연장아동",
-    "만18세에 달한 보호대상아동이 보호조치를 연장할 의사가 있는 경우 만 25세에 달할때 까지 연장(결혼, 취업, 독립 등의 사유와 무관)"
+    "보호연장아동: 만 18세에 달한 보호대상아동이 보호조치를 연장할 의사가 있는 경우 만 25세에 달할 때까지 연장"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c30c3f939bf118a7",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "가정위탁아동양육보조금",
   "howToApply": [
-    "방문신청"
+    "주소지 읍면동 행정복지전테 방문 신청"
   ],
   "id": "gov24-424100000004",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -57,10 +59,10 @@
   "sourceId": "424100000004",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 삼척시에서 안내하는 지원사업입니다.",
-    "지원 내용: 가정위탁아동 1인/월 7세 미만 300천원, 7세 이상 ~ 13세 미만 400천원, 13세 이상 500천원 양육보조급 지급",
-    "신청 기간: 상시신청"
+    "강원특별자치도 삼척시에서 가정위탁아동 양육보조금을 상시 신청받습니다.",
+    "아동의 연령에 따라 월 300천원에서 500천원의 양육보조금이 지급됩니다.",
+    "주소지 읍면동 행정복지센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "가정위탁아동 양육보조금",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

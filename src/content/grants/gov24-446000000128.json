@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 괴산군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,30 @@
   ],
   "documents": [],
   "eligibility": [
-    "전입자 지원대상: 군 이외의 지역에 1년 이상 주민등록을 두고 거주하던 사람이 군에 전입 후 6개월 이상 거주하는 사람"
+    "군 이외의 지역에 1년 이상 주민등록을 두고 거주하던 사람",
+    "군에 전입 후 6개월 이상 거주하는 사람"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4d49fdb66ca041b3",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "1인당 20만원(괴산사랑상품권)입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전입지원금지급",
   "howToApply": [
-    "방문신청"
+    "주민등록상 거주지 읍면동 주민센터에 방문 신청"
   ],
   "id": "gov24-446000000128",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +60,10 @@
   "sourceId": "446000000128",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 괴산군에서 안내하는 지원사업입니다.",
-    "지원 내용: 전입일 기준 6개월 경과 후 전입 지원금: 1인당 20만원(괴산사랑상품권)",
-    "신청 기간: 상시신청"
+    "충청북도 괴산군에서 전입지원금을 지급합니다.",
+    "군 외 지역에 1년 이상 거주하다 괴산군으로 전입 후 6개월 이상 거주한 사람이 신청할 수 있습니다.",
+    "전입일 기준 6개월 경과 후 1인당 20만원을 괴산사랑상품권으로 지급합니다."
   ],
   "title": "전입지원금 지급",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

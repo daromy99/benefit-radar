@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 진천군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "진천군 관내에 주소지를 두고 있는 국민기초생활수급자(생계, 의료, 주거, 교육), 중증 장애인 수용가, 다자녀 가구 상하수도 요금감면(막내가 만18세 이하의 직계비속 2명 이상을 양육하는 다자녀 가구)"
+  "documents": [
+    "수급자 증명서",
+    "장애인 증명서",
+    "주민등록표 등본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "진천군 관내에 주소지를 두고 있는 국민기초생활수급자(생계, 의료, 주거, 교육)",
+    "중증 장애인 수용가",
+    "다자녀 가구(막내가 만18세이하의 직계비속 2명 이상을 직접 양육)"
+  ],
+  "enrichedHash": "2cc1d106a0423cae",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "상하수도요금감면",
   "howToApply": [
-    "방문신청"
+    "관할 주민센터 방문 신청"
   ],
   "id": "gov24-445000000110",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +58,10 @@
   "sourceId": "445000000110",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 진천군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 국민기초생활수급자(생계, 의료, 주거, 교육) : 상수도 10톤 요금, 하수도 5톤 요금 감면",
-    "신청 기간: 상시신청"
+    "충청북도 진천군에서 상하수도 요금 감면 사업을 상시 신청받습니다.",
+    "국민기초생활수급자, 중증 장애인 수용가, 다자녀 가구를 대상으로 합니다.",
+    "관할 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "상하수도 요금 감면",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

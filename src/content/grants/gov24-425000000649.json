@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 홍천군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,34 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신청서",
+    "통장사본"
+  ],
   "eligibility": [
     "18세 미만의 가정위탁보호아동"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "400e9734cd5a354c",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "가정위탁보호결정일이 포함된 달부터 매월 지급됩니다.",
+      "q": "양육보조금은 언제부터 지급되나요?"
+    },
+    {
+      "a": "만 7세 미만 340,000원, 만 12세 미만 450,000원, 13세 이상 560,000원이 지원됩니다.",
+      "q": "연령별 지원 금액은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "가정위탁양육보조금지원",
   "howToApply": [
-    "방문신청"
+    "위탁가정 소재지 시군구에 방문하여 상시 신청"
   ],
   "id": "gov24-425000000649",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +64,10 @@
   "sourceId": "425000000649",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 홍천군에서 안내하는 지원사업입니다.",
-    "지원 내용: 가정위탁 : 보호를 필요로 하는 아동을 보호하기에 적합한 가정에 일정기간 위탁",
-    "신청 기간: 상시신청"
+    "강원특별자치도 홍천군에서 가정위탁 양육보조금 지원 사업을 상시 신청받습니다.",
+    "18세 미만의 가정위탁보호아동을 대상으로 연령에 따라 양육보조금이 차등 지원됩니다.",
+    "신청서와 통장사본을 구비하여 위탁가정 소재지 시군구에 신청할 수 있습니다."
   ],
   "title": "가정위탁 양육보조금 지원",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

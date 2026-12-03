@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 충주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,31 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "자활사업 참여대상자 또는 자산형성지원(희망저축계좌 1,2/청년내일저축계좌)가입자"
+  "documents": [
+    "조건부수급자 등 자활근로사업 참여 : 역량평가표 등 구비서류 제출"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "자활사업 참여대상자",
+    "자산형성지원(희망저축계좌 1,2/청년내일저축계좌) 가입자"
+  ],
+  "enrichedHash": "3c53c00c0aa4ed4a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "자활사업지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "각 읍면동 행정복지센터 가입신청"
   ],
   "id": "gov24-439000000830",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +61,10 @@
   "sourceId": "439000000830",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 충주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 조건부수급자 등 자활근로사업 참여대상자 자활근로 상담 및 의뢰",
-    "신청 기간: 상시신청"
+    "충청북도 충주시에서 자활사업 지원을 시행합니다.",
+    "자활근로사업 참여대상자 자활근로 상담 및 의뢰를 지원합니다.",
+    "자산형성 지원으로 희망저축계좌 1,2 및 청년내일저축계좌 가입자를 지원합니다."
   ],
   "title": "자활사업 지원",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

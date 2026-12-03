@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 동해시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "보훈증(독립유공자 선순위유족 증빙)",
+    "의료비 내역서"
+  ],
   "eligibility": [
     "동해시 거주 독립유공자 유족"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b2bb7b9fc2c85537",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "연 1인 100만원, 배우자 포함 200만원입니다.",
+      "q": "의료비 지원금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "보훈가족지원",
   "howToApply": [
-    "방문신청"
+    "필요서류 구비",
+    "동해시청 복지과 방문 신청"
   ],
   "id": "gov24-421000000640",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "421000000640",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 동해시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 독립유공자 위문(3·1절, 보훈의달, 광복절)",
-    "신청 기간: 상시신청"
+    "동해시 거주 독립유공자 유족을 위한 보훈가족 지원사업입니다.",
+    "독립유공자 위문과 의료비를 지원합니다.",
+    "신청은 상시 가능하며 동해시청 복지과를 방문하여 접수할 수 있습니다."
   ],
   "title": "보훈가족 지원",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

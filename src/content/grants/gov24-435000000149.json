@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 양양군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "관내 축산업에 등록된 한우사육 농가"
+  "documents": [
+    "견적서 및 세금계산서 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "관내 축산업에 등록된 한우사육 농가",
+    "관내 수정란이식 한우 사육농가"
+  ],
+  "enrichedHash": "73f5504ccb98dd37",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "양양한우브랜드명품화지원",
   "howToApply": [
-    "방문신청"
+    "상시신청 가능",
+    "관할 군청 방문 신청"
   ],
   "id": "gov24-435000000149",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +54,10 @@
   "sourceId": "435000000149",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 양양군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 수정란이식 수란우·공란우 지원 및 수송아지, 송아지 제왕절개 지원",
-    "신청 기간: 상시신청"
+    "양양군 한우 브랜드 명품화를 위한 지원사업입니다.",
+    "수정란이식 수란우 및 공란우, 수송아지와 제왕절개 비용 등을 지원합니다.",
+    "한우 우수축 출하장려금 지원도 함께 이루어집니다."
   ],
   "title": "양양 한우 브랜드 명품화 지원",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

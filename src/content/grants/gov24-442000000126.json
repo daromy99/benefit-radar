@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 보은군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,27 @@
   ],
   "documents": [],
   "eligibility": [
-    "참전유공자, 참전유공자 미망인, 전몰군경유족, 독립유공자 및 유족, 공상군경(만65세이상), 순직군경유족, 보국수훈자(만65세이상)"
+    "참전유공자",
+    "참전유공자 미망인",
+    "전몰군경유족",
+    "독립유공자 및 유족",
+    "공상군경(만65세이상)",
+    "순직군경유족",
+    "보국수훈자(만65세이상)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7b38683680400f94",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "보훈수당",
   "howToApply": [
-    "방문신청"
+    "주민센터: 읍면 행정복지센터 방문하여 신청서 및 구비서류 제출",
+    "시군구: 보은군청 주민복지과 방문하여 신청서 및 구비서류 제출"
   ],
   "id": "gov24-442000000126",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +57,10 @@
   "sourceId": "442000000126",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 보은군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 보은군 참전유공자 지원 조례, 보은군 독립유공자 지원 조례, 보은군 국가보훈대상자 예우 및 지원에 관한 조례에 의거한 보훈수당 지급",
-    "신청 기간: 상시신청"
+    "보은군은 관련 조례에 따라 참전유공자와 독립유공자 및 국가보훈대상자에게 보훈수당을 지급합니다.",
+    "신청 기간은 상시신청이며, 지원 대상에 따라 금액과 요건이 다릅니다.",
+    "방문 신청을 통해 읍면 행정복지센터 또는 보은군청 주민복지과에서 신청할 수 있습니다."
   ],
   "title": "보은군 보훈수당",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

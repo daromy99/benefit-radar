@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 횡성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,23 @@
   ],
   "documents": [],
   "eligibility": [
-    "주민등록상 횡성군 거주 만30세이상 관내 의료기관 이용 고혈압·당뇨환자"
+    "주민등록상 횡성군 거주자",
+    "만 30세 이상",
+    "관내 의료기관 이용 고혈압·당뇨환자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "cc9765eaf358c7b2",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "고혈압당뇨등록관리지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "보건소 : 관할 보건소 문의"
   ],
   "id": "gov24-426000000120",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "426000000120",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 횡성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 고혈압·당뇨 등록비 지원 : 참여 의료기관 3,000원 지원",
-    "신청 기간: 상시신청"
+    "주민등록상 횡성군에 거주하는 만 30세 이상 관내 의료기관 이용 고혈압·당뇨 환자를 지원합니다.",
+    "참여 의료기관 이용 시 등록비 3,000원 및 관내 의원 이용 시 진료비 1,000원/월을 지원합니다.",
+    "교육 이수 시 신장검사 및 안과검진쿠폰을 지급합니다."
   ],
   "title": "고혈압·당뇨 등록관리 지원",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

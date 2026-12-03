@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 옥천군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,34 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "자립정착금사용계획서",
+    "아동 본인 명의 통장사본"
+  ],
   "eligibility": [
     "시설퇴소 등 보호종료 아동"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "bfdc0f877a9b4c47",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "자립정착금 10,000천원/1인 1회, 대학등록금 5,000천원/1인 1회(대학 입학 시 범위 내 실비)를 지원합니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "소년소녀가정및시설퇴소아동등자립지원",
   "howToApply": [
-    "방문신청"
+    "시·군·구청 방문 신청"
   ],
   "id": "gov24-443000000110",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +62,10 @@
   "sourceId": "443000000110",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 옥천군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 사업내용: 시설 퇴소 아동의 자립지원금(정착금, 대학진학) 지원",
-    "신청 기간: 상시신청"
+    "충청북도 옥천군에서 소년소녀가정 및 시설퇴소아동 등 자립지원을 실시합니다.",
+    "시설 퇴소 아동의 자립지원금으로 정착금과 대학진학을 지원합니다.",
+    "신청은 상시 가능하며 시·군·구청을 통해 방문 신청할 수 있습니다."
   ],
   "title": "소년소녀가정 및 시설퇴소아동 등 자립지원",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

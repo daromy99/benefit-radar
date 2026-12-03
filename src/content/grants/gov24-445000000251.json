@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 진천군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "후유장해 진단서",
+    "사망진단서",
+    "범죄사실 확인원 등"
+  ],
   "eligibility": [
     "지역 주민 모두"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "926ff69d9f80b344",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "군민안전보험",
   "howToApply": [
-    "방문신청"
+    "방문 접수",
+    "온라인 접수"
   ],
   "id": "gov24-445000000251",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +55,10 @@
   "sourceId": "445000000251",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 진천군에서 안내하는 지원사업입니다.",
-    "지원 내용: 진천군민이 자연재해(일사병,열사병 포함)로 인한 사망한 경우 (만15세 미만자 제외) 2000",
-    "신청 기간: 상시신청"
+    "충청북도 진천군민을 위한 군민안전보험 제도가 운영되고 있습니다.",
+    "자연재해, 화재, 대중교통 사고, 농기계 사고 등 다양한 사고에 대비한 보장 내용을 담고 있습니다.",
+    "상시 신청이 가능하며 방문 및 온라인으로 접수할 수 있습니다."
   ],
   "title": "충청북도 진천군 군민안전보험",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

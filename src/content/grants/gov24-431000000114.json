@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 화천군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "학생의 부모 모두 또는 실질적으로 부양한 보호자가 주민등록상 3년이상 관내에 주소를 둔 실거주자"
+  "documents": [
+    "부모 각각 초본",
+    "가족관계증명서",
+    "통장사본",
+    "재단 제공 서식 서류 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "학생의 부모 모두 또는 실질적으로 부양한 보호자가 주민등록상 3년 이상 관내에 주소를 둔 실거주자"
+  ],
+  "enrichedHash": "b15a816f5b6394f3",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "재단법인화천군인재육성특별지원금",
   "howToApply": [
-    "방문신청"
+    "화천군인재육성재단 문의 및 방문 신청"
   ],
   "id": "gov24-431000000114",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +55,10 @@
   "sourceId": "431000000114",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 화천군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 10대 대학 대학생 등록금 지원",
-    "신청 기간: 상시신청"
+    "재단법인 화천군인재육성에서 10대 대학 대학생 등록금을 지원합니다.",
+    "상시신청으로 진행되며 화천군인재육성재단에 방문하여 신청할 수 있습니다.",
+    "공식 공고에서 최종 확인이 필요합니다."
   ],
   "title": "재단법인 화천군인재육성(특별지원금)",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

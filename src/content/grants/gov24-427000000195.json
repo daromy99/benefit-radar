@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 영월군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,33 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "임신 축하 기념품 신청인 제출서류: 없음",
+    "출산 축하 꾸러미 신청인 제출서류: 출산서비스 통합 처리 신청서"
+  ],
   "eligibility": [
     "임신 축하 기념품: 관내 주민등록을 둔 임신 20주 이후 임산부",
-    "출산 축하 꾸러미: 영월군에 출생신고 된 신생아 및 입양아동의 부모가 출산·입양일 기준으로 6개월 전부터 영월군에 주민등록을 두고, 지원일 현재 영월군에 계속 거주하는 사람(다만, 출산·입양일 기준으로 거주기간 6개월 미만인 경우, 부모 거주기간 6개월 충족 후 지급)"
+    "출산 축하 꾸러미: 영월군에 출생신고 된 신생아 및 입양아동의 부모가 출산·입양일 기준으로 6개월 전부터 영월군에 주민등록을 두고, 지원일 현재 영월군에 계속 거주하는 사람",
+    "출산·입양일 기준으로 거주기간 6개월 미만인 경우, 부모 거주기간 6개월 충족 후 지급"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "0884c73266a7aefc",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임신및출산축하기념품지원",
   "howToApply": [
-    "방문신청"
+    "임신 축하 기념품: 보건소 방문신청",
+    "출산 축하 꾸러미: 거주지 관할 주민센터에 방문 신청"
   ],
   "id": "gov24-427000000195",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +63,10 @@
   "sourceId": "427000000195",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 영월군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 임신 축하 기념품: 임신 20주 이후 임신축하기념품(지역화폐 7만원) 제공",
-    "신청 기간: 상시신청"
+    "강원특별자치도 영월군에서 임신 및 출산 축하기념품을 지원합니다.",
+    "임신 20주 이후 임산부에게 지역화폐 7만 원을 지급합니다.",
+    "출산가정에는 미역, 소고기, 티슈 세트 등으로 구성된 축하 꾸러미를 지원합니다."
   ],
   "title": "임신 및 출산 축하기념품 지원",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

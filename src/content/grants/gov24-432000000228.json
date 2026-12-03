@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 양구군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,9 +18,10 @@
   ],
   "documents": [],
   "eligibility": [
-    "보호아동(가정위탁아동, 그룹홈 입소 아동)"
+    "보호아동 (가정위탁아동, 그룹홈 입소 아동)",
+    "초중고생 보호아동"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "fe905f9f7a1bd1db",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
@@ -29,9 +30,9 @@
     "신청불필요"
   ],
   "id": "gov24-432000000228",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +51,10 @@
   "sourceId": "432000000228",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 양구군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 보호아동 학용품비 지원(분기별 초: 30천원, 중: 50천원, 고: 70천원)",
-    "신청 기간: 상시신청"
+    "강원특별자치도 양구군에서 보호아동을 대상으로 학용품비를 지원합니다.",
+    "초등학생은 분기별 30천원, 중학생은 50천원, 고등학생은 70천원을 지원합니다.",
+    "신청 기간은 상시신청이며, 별도의 신청 절차는 필요하지 않습니다."
   ],
   "title": "보호아동 학용품 지원",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

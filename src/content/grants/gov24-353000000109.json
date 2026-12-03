@@ -1,9 +1,9 @@
 {
   "agency": "인천광역시 남동구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
     "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
@@ -18,20 +18,32 @@
   ],
   "documents": [],
   "eligibility": [
-    "만 18세 미만의 보호대상아동 중 긴급보호조치가 필요한 아동으로 군수, 구청장이 결정"
+    "만 18세 미만의 보호대상아동 중 긴급보호조치가 필요한 아동으로 군수, 구청장이 결정한 경우"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "enrichedHash": "7596b0d53c648881",
+  "exclusions": [
+    "일시보호 중 전문아동보호비를 지원받는 경우 일시위탁보호비는 미지급"
+  ],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "보호조치일로부터 보호일수를 산정하여 30,000원(일/인)을 지급합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "일시위탁보호비지급",
   "howToApply": [
-    "방문신청"
+    "관할 군, 구 방문",
+    "서식 작성 후 신청"
   ],
   "id": "gov24-353000000109",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +62,10 @@
   "sourceId": "353000000109",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시 남동구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 보호조치일로부터 보호일수를 산정하여 30,000원(일/인)을 일시위탁 부모 계좌로 지급",
-    "신청 기간: 상시신청"
+    "인천광역시 남동구에서 긴급보호조치가 필요한 아동을 대상으로 일시위탁 보호비를 지급합니다.",
+    "보호조치일로부터 보호일수를 산정하여 일 30,000원을 일시위탁 부모 계좌로 지급합니다.",
+    "상시로 관할 군 및 구에 방문하여 신청할 수 있습니다."
   ],
   "title": "일시위탁 보호비 지급",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

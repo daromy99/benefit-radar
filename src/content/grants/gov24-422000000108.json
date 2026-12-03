@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 태백시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,25 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "요보호 노인 5명"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5cb6ec1a2eb44171",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "요보호노인구호",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "주민센터 방문 신청",
+    "시군구 신청"
   ],
   "id": "gov24-422000000108",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +55,10 @@
   "sourceId": "422000000108",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 태백시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 요보호 노인 발생시 급식비, 위탁비, 피복피를 일시적 현금, 현물 지원",
-    "신청 기간: 상시신청"
+    "강원특별자치도 태백시에서 요보호 노인을 대상으로 지원사업을 진행합니다.",
+    "요보호 노인 발생 시 급식비, 위탁비, 피복비를 일시적으로 현금 또는 현물로 지원합니다.",
+    "신청은 상시 가능하며 주민센터 또는 시군구를 방문하여 신청할 수 있습니다."
   ],
   "title": "요보호 노인 구호",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

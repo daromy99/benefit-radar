@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 옥천군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,39 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "신생아 출생일을 기준으로 부 또는 모가 1년 이전부터 계속하여 옥천군에 주민등록을 두고 거주하고, 신생아 또한 옥천군에 출생신고한 경우, 관내 임산부"
+  "documents": [
+    "옥천군 인구감소 대응 조례 시행규칙 별지 제2호서식",
+    "산모 신생아 건강관리 본인부담금 지원 청구서",
+    "본인부담금 납입영수증 1부",
+    "본인 통장사본 1부",
+    "서비스기록지"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "신생아 출생일을 기준으로 부 또는 모가 1년 이전부터 계속하여 옥천군에 주민등록을 두고 거주하는 경우",
+    "신생아 또한 옥천군에 출생신고한 경우",
+    "관내 임산부"
+  ],
+  "enrichedHash": "b5f001f534486d07",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청이며, 서비스 이용 종료 후 3개월 이내에 신청해야 합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "산모신생아 건강관리 지원사업 본인부담금 90%를 지원받을 수 있습니다.",
+      "q": "어떤 내용을 지원받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "산모신생아건강관리본인부담금지원자체",
   "howToApply": [
-    "방문신청"
+    "보건소 방문신청"
   ],
   "id": "gov24-443000000128",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +69,10 @@
   "sourceId": "443000000128",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 옥천군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 산모신생아 건강관리 지원사업 본인부담금 90% 지원",
-    "신청 기간: 상시신청"
+    "충청북도 옥천군에서 산모·신생아 건강관리 본인부담금 지원(자체) 사업을 안내하고 있습니다.",
+    "산모신생아 건강관리 지원사업 본인부담금의 90%를 지원합니다.",
+    "신청 기간은 상시신청이며, 서비스 이용 종료 후 3개월 이내에 방문 신청할 수 있습니다."
   ],
   "title": "산모·신생아 건강관리 본인부담금 지원(자체)",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

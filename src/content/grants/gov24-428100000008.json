@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 평창군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,30 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "주민등록 전입일 기준 다른 시군구에 1년이상 거주하다 평창군으로 전입한 자 또는 세대"
+  "documents": [
+    "신분증 지참",
+    "주민등록표 등본 또는 초본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "주민등록 전입일 기준 다른 시군구에 1년 이상 거주하다 평창군으로 전입한 자 또는 세대"
+  ],
+  "enrichedHash": "b17764e4d72fdedf",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "전입 월 6개월 이후 모바일로 지급되며, 한국조폐공사 Chak 앱 설치 및 가입이 필수입니다.",
+      "q": "전입지원금은 어떻게 지급되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전입세대축하물품지원",
   "howToApply": [
-    "방문신청"
+    "방문신청(정부24로 전입신고를 수리받아도 방문신청 필수)"
   ],
   "id": "gov24-428100000008",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +58,10 @@
   "sourceId": "428100000008",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 평창군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 전입세대(원)에 전입지원금(평창사랑상품권 인당 30만 원), 종량제봉투(세대당 20ℓ×20매), 평창시네마 영화관람권(인당 1매) 지원",
-    "신청 기간: 상시신청"
+    "평창군으로 전입한 세대와 세대원에게 축하물품을 지원합니다.",
+    "평창사랑상품권, 종량제봉투, 평창시네마 영화관람권을 제공합니다.",
+    "상시 신청이 가능하며 방문하여 신청해야 합니다."
   ],
   "title": "평창군 전입세대 축하물품 지원",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

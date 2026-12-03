@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 인제군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,30 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "주민등록등·초본 부부 각 1부",
+    "본인부담금 영수증 1부",
+    "통장사본 1부"
+  ],
   "eligibility": [
-    "신생아의 출생일 6개월 전부터 부모 모두 인제군에 계속 거주(신생아와 부모는 동일 세대원)하며",
+    "신생아의 출생일 6개월 전부터 부모 모두 인제군에 계속 거주한 산모",
+    "신생아와 부모가 동일 세대원인 산모",
     "산모·신생아 건강관리 서비스를 이용한 산모"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "185f69b76037fbc0",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "산모신생아건강관리서비스본인부담금지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "보건소 방문",
+    "등기우편",
+    "정부24 온라인 신청"
   ],
   "id": "gov24-433100000001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +58,10 @@
   "sourceId": "433100000001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 인제군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 인제군 산모·신생아 건강관리 서비스 본인부담금 지원 ",
-    "신청 기간: 상시신청"
+    "인제군 산모·신생아 건강관리 서비스 본인부담금 지원 사업은 상시 신청을 받습니다.",
+    "표준서비스(신생아) 최대 10일 기준 본인부담금의 90%를 지원합니다.",
+    "신청은 보건소 방문, 등기우편, 정부24 온라인을 통해 가능합니다."
   ],
   "title": "인제군 산모·신생아 건강관리 서비스 본인부담금 지원",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 제천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,33 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "만65세 이상 노인으로 구성된 세대(이하 “노인세대”라 한다)로 세대주가 건강보험료 부과기준일 현재 제천시에 주소를 두고 거주하는 사람"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "만 65세 이상 노인으로 구성된 세대",
+    "세대주가 건강보험료 부과기준일 현재 제천시에 주소를 두고 거주하는 사람",
+    "국민건강보험 제천시 지역가입자",
+    "국민건강보험료 부과금액이 보건복지부장관이 고시하는 월별 보험료액의 하한액 미만 세대"
+  ],
+  "enrichedHash": "7a3dc7dfeab9f299",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "개인 신청절차는 없으며, 국민건강보험공단이 매월 제천시에 신청합니다.",
+      "q": "개인 신청을 어떻게 해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득노인국민건강보험료지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "국민건강보험공단이 매월 제천시에 신청"
   ],
   "id": "gov24-440000000111",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +63,10 @@
   "sourceId": "440000000111",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 제천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 만 65세 이상 노인으로 구성된 세대의 세대주가 국민건강보험 제천시 지역가입자로서 국민건강 보험료 부과금액이 보건복지부장관이 고시하는 월별 보험료액의 하한액 미만 세대의 보험료를 예산의 범위 안에서 지원",
-    "신청 기간: 상시신청"
+    "만 65세 이상 노인으로 구성된 세대의 세대주인 제천시 지역가입자의 건강보험료를 지원합니다.",
+    "국민건강보험료 부과금액이 보건복지부장관이 고시하는 월별 보험료액의 하한액 미만인 세대를 대상으로 합니다.",
+    "개인 신청 절차는 없으며 국민건강보험공단이 매월 제천시에 신청합니다."
   ],
   "title": "저소득 노인 국민건강보험료 지원",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

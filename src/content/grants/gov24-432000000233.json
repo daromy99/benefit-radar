@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 양구군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,29 @@
   ],
   "documents": [],
   "eligibility": [
-    "의료수급권자 및 차상위건강보험전화자 중 만19세 이상"
+    "의료수급권자 및 차상위건강보험전환자 중 만19세 이상"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "253e91bde23f9c9a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "관할 보건소를 방문하여 신청할 수 있습니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "의치보철지원",
   "howToApply": [
-    "방문신청"
+    "관할 보건소 방문 신청"
   ],
   "id": "gov24-432000000233",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +59,10 @@
   "sourceId": "432000000233",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 양구군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 노인틀니, 임플란트 진료비 지원",
-    "신청 기간: 상시신청"
+    "양구군에서 의료수급권자 및 차상위건강보험전환자를 대상으로 의치보철 지원 사업을 상시신청으로 운영합니다.",
+    "노인틀니 및 임플란트 진료비를 지원하며, 연령에 따라 군비 지원 방식이 다릅니다.",
+    "신청은 관할 보건소 방문을 통해 할 수 있습니다."
   ],
   "title": "의치보철 지원",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

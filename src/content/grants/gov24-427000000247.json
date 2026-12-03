@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 영월군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신청서",
+    "신분증",
+    "자격확인서류 등",
+    "거주지확인서류(행정정보공동이용 사전동의필요, 공무원 확인가능 서류)"
+  ],
   "eligibility": [
     "6.25전쟁 및 월남전쟁에 참전하고 사망한 참전유공자의 배우자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "9d1299ae6ff6d8f2",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "참전유공자배우자수당",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터에 방문하여 신청"
   ],
   "id": "gov24-427000000247",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +55,10 @@
   "sourceId": "427000000247",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 영월군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 사망한 참전유공자의 배우자에게 월 200,000원 지원",
-    "신청 기간: 상시신청"
+    "강원특별자치도 영월군에서 참전유공자 배우자수당을 상시신청으로 지원합니다.",
+    "지원대상은 6.25전쟁 및 월남전쟁에 참전하고 사망한 참전유공자의 배우자입니다.",
+    "사망한 참전유공자의 배우자에게 월 200,000원을 지원합니다."
   ],
   "title": "참전유공자 배우자수당",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

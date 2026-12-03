@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 진천군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,20 +20,32 @@
   ],
   "documents": [],
   "eligibility": [
-    "만18세 미만의 아동 중 가정위탁 보호 아동중인 위탁부모 가구"
+    "만 18세 미만의 아동 중 가정위탁 보호 아동 중인 위탁부모 가구"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "04e89771694ec526",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "주소지 읍면동 행정복지센터에 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "가정위탁아동양육수당지원",
   "howToApply": [
-    "방문신청"
+    "주소지 읍면동 행정복지센터 방문하여 상담 후 가정위탁 보호 신청",
+    "위탁부모 가정의 양육환경 조사 등 상담 진행",
+    "보호여부 심의 결정 필요",
+    "위탁부모양성교육 참석 필수"
   ],
   "id": "gov24-445000000107",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +64,10 @@
   "sourceId": "445000000107",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 진천군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 보호를 필요로 하는 만 18세 미만의 아동에 대해 양육지원",
-    "신청 기간: 상시신청"
+    "보호를 필요로 하는 만 18세 미만의 가정위탁 보호 아동을 대상으로 양육을 지원합니다.",
+    "대학재학, 직업능력개발훈련, 대학진학교육 등의 기간 동안 보호 연장이 가능합니다.",
+    "주소지 읍면동 행정복지센터를 방문하여 상시 신청할 수 있습니다."
   ],
   "title": "가정위탁아동 양육수당 지원",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

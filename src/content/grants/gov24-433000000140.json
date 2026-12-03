@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 인제군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,22 +19,27 @@
     "cash",
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "국민기초생활보장법에 따른 기초수급 및 차상위 가정의 자녀로 입학하기 6개월 전부터 관내에 주민등록을 둔 보호자 또는 학생"
+  "documents": [
+    "신청서",
+    "통장사본",
+    "납부증빙자료"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "국민기초생활보장법에 따른 기초수급 및 차상위 가정의 자녀",
+    "입학하기 6개월 전부터 관내에 주민등록을 둔 보호자 또는 학생"
+  ],
+  "enrichedHash": "c38354da5a01b5c1",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "교육부가급여금지원",
   "howToApply": [
-    "방문신청"
+    "주민등록 주소지 관할 읍면동 주민센터 방문 신청"
   ],
   "id": "gov24-433000000140",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +58,10 @@
   "sourceId": "433000000140",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 인제군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 기숙사비 : 고등학교 기숙사비 실 납입금 지원 ",
-    "신청 기간: 상시신청"
+    "강원특별자치도 인제군에서 교육부가급여금을 지원합니다.",
+    "기숙사비, 수학여행비, 교복비를 실 납입금 등에 맞춰 지원합니다.",
+    "신청기간은 상시신청이며 주민등록 주소지 관할 읍면동 주민센터에서 방문 신청합니다."
   ],
   "title": "교육부가급여금 지원",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

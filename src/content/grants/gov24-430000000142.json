@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 철원군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,25 +16,42 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신청서",
+    "개인정보제공동의서",
+    "통장사본",
+    "건강보험료납부내역확인서",
+    "진료비 명세서",
+    "진단서 등"
+  ],
   "eligibility": [
     "위기상황에 처한 복지사각지대",
     "소득기준 : 중위소득 100% 이하(기준중위소득 참조)",
     "재산기준 : 2억원 이하[(일반재산+금융재산+보험, 청약저축) - 부채]",
     "금융재산기준 : 15백만원 이하"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "cd60295a563ef725",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "1인가구 월60만원 이내(1인추가시 20만원), 최대 3개월 지원합니다. 단, 생계급여 수급자와 긴급지원수급자는 중복지원이 제외됩니다.",
+      "q": "생계비 지원은 어떻게 되나요?"
+    },
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "두루웰천사지원사업",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터에 방문 신청",
+    "관할 군청 방문"
   ],
   "id": "gov24-430000000142",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +70,10 @@
   "sourceId": "430000000142",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 철원군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 생계비 : 1인가구 월60만원 이내(1인추가시 20만원), 최대 3개월 지원(생계급여 수급자, 긴급지원수급자 중복지원 제외) ",
-    "신청 기간: 상시신청"
+    "위기상황에 처한 복지사각지대를 대상으로 다양한 지원을 제공합니다.",
+    "소득은 중위소득 100% 이하, 재산은 2억원 이하, 금융재산은 15백만원 이하 기준을 충족해야 합니다.",
+    "상시로 거주지 관할 읍면동 주민센터 또는 관할 군청에 방문하여 신청할 수 있습니다."
   ],
   "title": "두루웰 천사 지원사업",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

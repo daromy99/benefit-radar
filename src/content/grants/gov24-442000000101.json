@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 보은군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,22 +20,31 @@
   ],
   "documents": [],
   "eligibility": [
-    "8세 이후 보호가 종료된 아동복지시설 및 가정위탁 보호종료 아동에게 자립수당 지원",
-    "지급대상: 아동복지시설, 가정위탁 보호종료 5년 이내 아동(보호 종료 전 30일 이내 신청)",
-    "지급내용: 월 50만원/인(매월 20일 지급)"
+    "8세 이후 보호가 종료된 아동복지시설 및 가정위탁 보호종료 아동",
+    "아동복지시설, 가정위탁 보호종료 5년 이내 아동 (보호 종료 전 30일 이내 신청)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a58243e9667a2e49",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "월 50만원/인 이며, 매월 20일에 지급됩니다.",
+      "q": "지원 금액과 지급일은 어떻게 되나요?"
+    },
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "자립준비청년자립수당지급",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "방문 신청 또는 온라인 신청 진행",
+    "복지로 사이트 또는 가정위탁지원센터 이용"
   ],
   "id": "gov24-442000000101",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +63,10 @@
   "sourceId": "442000000101",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 보은군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 보호종료아동 자립수당 지급",
-    "신청 기간: 상시신청"
+    "충청북도 보은군에서 자립준비청년을 위한 자립수당을 지원합니다.",
+    "아동복지시설 및 가정위탁 보호종료 5년 이내 아동을 대상으로 월 50만원을 매월 20일에 지급합니다.",
+    "상시로 방문 신청 또는 온라인 신청이 가능합니다."
   ],
   "title": "자립준비청년 자립수당 지급",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

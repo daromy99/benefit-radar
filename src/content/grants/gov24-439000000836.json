@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 충주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,20 +20,29 @@
   ],
   "documents": [],
   "eligibility": [
-    "가정위탁결정아동"
+    "가정위탁결정아동 (대리양육, 친인척위탁, 일반위탁가정 아동)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e93af84dc44dbf85",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "만 7세 미만은 15만원, 만 7세~만 13세 미만은 20만원, 만 14세 이상은 23만원을 차등 지원합니다.",
+      "q": "연령별 지원 금액이 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "가정위탁양육보조금지원",
   "howToApply": [
-    "방문신청"
+    "가정위탁 신청자의 주소지 주민센터 방문하여 신청"
   ],
   "id": "gov24-439000000836",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +61,10 @@
   "sourceId": "439000000836",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 충주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 대리양육, 친인척위탁, 일반위탁가정 아동 양육보조금 차등지원",
-    "신청 기간: 상시신청"
+    "충청북도 충주시는 가정위탁결정아동을 대상으로 양육보조금을 차등 지원합니다.",
+    "지원 금액은 연령에 따라 만 7세 미만 15만원, 만 7세~만 13세 미만 20만원, 만 14세 이상 23만원입니다.",
+    "신청은 상시 가능하며 주소지 주민센터를 방문하여 진행할 수 있습니다."
   ],
   "title": "가정위탁 양육보조금 지원",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

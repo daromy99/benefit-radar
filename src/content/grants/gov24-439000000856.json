@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 충주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "만20세 이상 만65세 미만 청장년층 의료급여 수급자 중 틀니임플란트 수요자",
-    "시술을 신청한 날부터 시술이 완전히 종료될 때까지 주소지가 충주시 관내로 되어 있어야 함"
+  "documents": [
+    "의료급여 청장년층 틀니임플란트 대상자 신청서",
+    "소견서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "만 20세 이상 만 65세 미만 청장년층 의료급여 수급자 중 틀니임플란트 수요자",
+    "시술을 신청한 날부터 시술이 완전히 종료될 때까지 주소지가 충주시 관내로 되어 있는 자"
+  ],
+  "enrichedHash": "fed1ae960c2e7a8f",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "지원횟수는 7년에 1회이며, 지원금액은 1악당 1,000천원(중간 정도의 품질)입니다.",
+      "q": "지원 횟수와 금액은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "의료급여청장년층틀니지원사업",
   "howToApply": [
-    "방문신청"
+    "방문 신청: 거주지 관할 읍면동 주민센터 또는 관할 시군청에 방문하여 신청",
+    "우편 신청"
   ],
   "id": "gov24-439000000856",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +64,10 @@
   "sourceId": "439000000856",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 충주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 청장년층 의료급여 수급자의 틀니임플란트 시술비 지원",
-    "신청 기간: 상시신청"
+    "충청북도 충주시는 청장년층 의료급여 수급자를 대상으로 틀니 및 임플란트 시술비를 지원합니다.",
+    "만 20세 이상 만 65세 미만의 충주시 거주 의료급여 수급자 중 틀니임플란트 수요자가 신청할 수 있습니다.",
+    "지원 횟수는 7년에 1회이며, 지원 금액은 1악당 1,000천원입니다."
   ],
   "title": "의료급여 청장년층 틀니지원사업",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

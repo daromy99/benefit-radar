@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 태백시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,11 +16,16 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "농촌 외의 지역에서 농업 외의 산업분야에 종사한(하는) 자(귀농인을 말함. 이하 ‘귀농인’이라 한다) 또는 농촌 지역에서 거주하면서 농업에 종사하지 않은 자(재촌 비농업인을 말함. 이하 ‘재촌 비농업인’이라 한다)가 농업을 전업으로 하거나, 농업에 종사하면서 이와 관련된 자가(自家) 생산 농산물의 부가가치 제고를 위한 농식품 가공․서비스업을 겸업하기 위해, ‘농촌’으로 이주하여(재촌 비농업인 제외) 농업에 종사하는(하려는) 자"
+  "documents": [
+    "신청서 1부",
+    "주민등록 1부"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "농촌 외의 지역에서 농업 외의 산업분야에 종사한(하는) 자(귀농인)",
+    "농촌 지역에서 거주하면서 농업에 종사하지 않은 자(재촌 비농업인)",
+    "농업을 전업으로 하거나, 농업에 종사하면서 이와 관련된 자가(自家) 생산 농산물의 부가가치 제고를 위한 농식품 가공·서비스업을 겸업하기 위해 '농촌'으로 이주하여(재촌 비농업인 제외) 농업에 종사하는(하려는) 자"
+  ],
+  "enrichedHash": "080f2ded9c4cbd1d",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
@@ -29,9 +34,9 @@
     "방문신청"
   ],
   "id": "gov24-422000000141",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +55,10 @@
   "sourceId": "422000000141",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 태백시에서 안내하는 지원사업입니다.",
-    "지원 내용: 귀농가구 지원",
-    "신청 기간: 상시신청"
+    "강원특별자치도 태백시에서 귀농인가구를 지원하는 사업입니다.",
+    "신청 기간은 상시신청입니다.",
+    "방문을 통해 신청할 수 있습니다."
   ],
   "title": "귀농인정착지원금",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

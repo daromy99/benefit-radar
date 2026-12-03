@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 횡성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,33 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "추진대상: 횡성군에 주민등록을 둔 여성"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "횡성군에 주민등록을 둔 여성"
+  ],
+  "enrichedHash": "f3cbfbba9f586d35",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "신청불요",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "횡성시네마 무료관람, 횡성호수길 무료탐방(매월 마지막주 수요일), 찾아가는 문화강좌, 찾아가는 토크콘서트가 운영됩니다.",
+      "q": "어떤 혜택이 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "횡성여성문화의날운영",
   "howToApply": [
-    "신청불필요"
+    "신청없이 자격대상자에게 자동적으로 제공됩니다."
   ],
   "id": "gov24-426000000143",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +62,10 @@
   "sourceId": "426000000143",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 횡성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 횡성여성문화의 날 운영",
-    "신청 기간: 신청불요"
+    "횡성군은 횡성군에 주민등록을 둔 여성을 대상으로 '횡성여성문화의 날'을 운영합니다.",
+    "매월 마지막 주 수요일에 횡성시네마 무료 관람과 횡성호수길 무료 탐방 혜택을 제공합니다.",
+    "찾아가는 문화강좌와 찾아가는 토크콘서트도 함께 진행됩니다."
   ],
   "title": "횡성여성문화의 날 운영",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

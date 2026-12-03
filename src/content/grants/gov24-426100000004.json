@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 횡성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "신청일 현재, 횡성군에 주민등록을 두고 거주하며 2년 이내 발급한 ‘난임 진단서’를 제출한 부부(1년 이상 사실혼 부부 포함)"
+  "documents": [
+    "한방 난임 의료비 지원사업 신청서",
+    "개인정보 제공 동의서",
+    "난임진단서 (남성의 경우 정액검사결과지 제출)",
+    "신분증"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "신청일 현재 횡성군에 주민등록을 두고 거주하는 사람",
+    "2년 이내 발급한 ‘난임 진단서’를 제출한 부부 (1년 이상 사실혼 부부 포함)"
+  ],
+  "enrichedHash": "4cbf9aa5c6277bad",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "한방난임의료비지원",
   "howToApply": [
-    "방문신청"
+    "횡성군보건소 1층 모자보건실 방문신청"
   ],
   "id": "gov24-426100000004",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +56,10 @@
   "sourceId": "426100000004",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 횡성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원 대상자 1인당 150만원 이내 지원(1인당 연 1회)",
-    "신청 기간: 상시신청"
+    "강원특별자치도 횡성군에서 한방 난임 의료비 지원사업을 상시 신청받고 있습니다.",
+    "지원 대상자 1인당 150만원 이내로 지원하며 1인당 연 1회 제공됩니다.",
+    "신청은 횡성군보건소 1층 모자보건실을 방문하여 접수할 수 있습니다."
   ],
   "title": "한방 난임 의료비 지원",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

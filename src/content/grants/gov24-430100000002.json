@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 철원군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,21 +18,29 @@
   ],
   "documents": [],
   "eligibility": [
-    "타 시․군․구에서 1년 이상 주민등록을 두고 있다가 군에 30일 이상 거주하기 위하여 전입하는 세대",
-    "(다른 세대에 편입하는 경우도 포함)"
+    "타 시․군․구에서 1년 이상 주민등록을 두고 있다가 군에 30일 이상 거주하기 위하여 전입하는 세대 (다른 세대에 편입하는 경우도 포함)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a91ad86eb691a8dd",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "세대원 1인당 10만원, 세대당 오대쌀 1포/4kg 또는 포포면 1박스, 쓰레기 봉투 세대당 20매/20ℓ를 지원합니다.",
+      "q": "지원 내용은 무엇인가요?"
+    },
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전입세대지원",
   "howToApply": [
     "방문신청"
   ],
   "id": "gov24-430100000002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +59,10 @@
   "sourceId": "430100000002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 철원군에서 안내하는 지원사업입니다.",
-    "지원 내용: 세대원 1인당 10만원",
-    "신청 기간: 상시신청"
+    "타 시․군․구에서 1년 이상 주민등록을 두고 있다가 철원군에 30일 이상 거주하기 위하여 전입하는 세대를 지원합니다.",
+    "지원 내용은 세대원 1인당 10만원, 세대당 오대쌀 1포(4kg) 또는 포포면 1박스, 쓰레기 봉투 세대당 20매(20ℓ)입니다.",
+    "신청 기간은 상시신청이며, 방문신청으로 진행됩니다."
   ],
   "title": "전입세대 지원",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 화천군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "(거주기준) 자녀의 출생일을 기준으로 관내에 거주한 기간이 1년 이상인 장애인가정",
-    "(소득기준) 등록장애인 중 국민기초생활보장법에 의한 차상위계층까지의 저소득층"
+  "documents": [
+    "신청서",
+    "신청인 가정의 주민등록등본",
+    "통장사본",
+    "신생아의 출생증명서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "자녀의 출생일을 기준으로 관내에 거주한 기간이 1년 이상인 장애인가정",
+    "등록장애인 중 국민기초생활보장법에 의한 차상위계층까지의 저소득층"
+  ],
+  "enrichedHash": "931d0247bdd0bedb",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인가정출산및양육지원금지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "거주지 관할 읍면동 주민센터 방문 신청"
   ],
   "id": "gov24-431000000118",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +58,10 @@
   "sourceId": "431000000118",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 화천군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 장애인가정출산지원 및 양육지원금지원",
-    "신청 기간: 상시신청"
+    "강원특별자치도 화천군에서 장애인가정 출산 및 양육 지원금을 상시 접수합니다.",
+    "자녀 출생일 기준 화천군에 1년 이상 거주한 등록장애인 중 차상위계층까지의 저소득층이 대상입니다.",
+    "신청서와 주민등록등본, 통장사본, 출생증명서를 지참해 거주지 읍면동 주민센터를 방문하면 됩니다."
   ],
   "title": "장애인가정출산 및 양육 지원금 지원",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 양양군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,24 @@
   ],
   "documents": [],
   "eligibility": [
-    "양양군 주민 중 건강보험료와 장기요양보험료 납부에 어려움을 겪는 저소득층"
+    "양양군 주민 중 건강보험료와 장기요양보험료 납부에 어려움을 겪는 저소득층",
+    "노인세대",
+    "모자세대",
+    "장애인세대"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "79153bbc1b520db7",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득주민국민건강보험료대납",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "매월 국민건강보험공단에서 명단 통보"
   ],
   "id": "gov24-435000000144",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +54,10 @@
   "sourceId": "435000000144",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 양양군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 양양군 저소득층 건강보험료 대납",
-    "신청 기간: 상시신청"
+    "양양군 거주 저소득층을 대상으로 건강보험료를 대납해 드립니다.",
+    "노인세대, 모자세대, 장애인세대가 지원 대상에 해당합니다.",
+    "상시 방문 신청이 가능합니다."
   ],
   "title": "저소득 주민 국민건강보험료 대납",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 영동군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,20 +20,22 @@
   ],
   "documents": [],
   "eligibility": [
-    "영동군 거주 만 60세 이상 어르신 중 노인복지관 및 노인교실 이용 어르신"
+    "영동군 거주 만 60세 이상 어르신",
+    "노인복지관 및 노인교실 이용 어르신",
+    "가정형편이 어렵거나, 끼니를 거를 우려가 있는 어르신"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "0c16c7f21acab5fe",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "경로식당급식지원",
   "howToApply": [
-    "방문신청"
+    "영동군노인복지관 2층 식당 및 행복가득노인교실 1층 식당 방문"
   ],
   "id": "gov24-444000000105",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +54,10 @@
   "sourceId": "444000000105",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 영동군에서 안내하는 지원사업입니다.",
-    "지원 내용: 가정형편이 어렵거나, 끼니를 거를 우려가 있는 노인복지관 및 노인교실 이용 어르신에게 급식비 2천원 지원(자부담 3천원 발생)",
-    "신청 기간: 상시신청"
+    "충청북도 영동군에서 경로식당 급식지원을 상시신청으로 받고 있습니다.",
+    "영동군 거주 만 60세 이상 어르신 중 노인복지관 및 노인교실 이용 어르신에게 급식비 2천원을 지원합니다.",
+    "신청은 영동군노인복지관 2층 식당 및 행복가득노인교실 1층 식당 방문을 통해 가능합니다."
   ],
   "title": "경로식당 급식지원",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

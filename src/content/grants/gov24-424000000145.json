@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 삼척시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "기초생활수급자(생계급여 또는 의료급여 또는 주거급여)"
+  "documents": [
+    "기초생활수급자 이사비용 지원사업 신청서",
+    "이사비용 영수증 (세금계산서, 현금영수증, 카드영수증 중 하나)",
+    "신청인 통장사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "기초생활보장수급자 (생계급여 또는 의료급여 또는 주거급여 수급자)",
+    "삼척시 관내 이사 업체를 이용하여 삼척시 관내로 이사한 가구"
+  ],
+  "enrichedHash": "4e6bf09a8d03e49d",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "전입신고일로부터 60일 이내에 신청해야 합니다.",
+      "q": "신청 기한은 언제까지인가요?"
+    },
+    {
+      "a": "1가구 최대 40만원이며, 연 1회 지원됩니다.",
+      "q": "지원 금액과 횟수가 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "기초생활보장수급자이사비용지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "전입주소지 관할 행정복지센터(읍면동) 방문 신청"
   ],
   "id": "gov24-424000000145",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "424000000145",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 삼척시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 신청인 자격: 기초생활보장수급자(생계급여 또는 의료급여 또는 주거급여)",
-    "신청 기간: 상시신청"
+    "기초생활보장수급자를 위한 이사비용 지원 사업입니다.",
+    "삼척시 관내에서 이사 업체를 이용하여 삼척시 관내로 이사한 경우 1가구 최대 40만원을 연 1회 지원합니다.",
+    "전입신고일로부터 60일 이내에 전입주소지 관할 행정복지센터로 방문하여 신청할 수 있습니다."
   ],
   "title": "기초생활보장수급자 이사비용 지원",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

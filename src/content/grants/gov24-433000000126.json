@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 인제군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -21,24 +21,32 @@
   "documents": [],
   "eligibility": [
     "축산업 등록‧허가자(향후 5년 이상 해당 농장을 임대하여 운영하는 농가 포함)",
-    "우선 지원 대상",
     "고령농업인 및 영세농가",
     "제1종가축전염병으로 예방백신이 없는 가축질병 사육농가",
     "최근년도 지원을 받지 못한 농가",
     "농장 자율방역 등 차단방역에 의지가 있는 농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "cd4031ccf9dab2b9",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "인제군 농업기술센터로 방문 신청하시면 됩니다.",
+      "q": "어디로 방문하여 신청해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "가축질병예방및소독시설장비지원",
   "howToApply": [
-    "방문신청"
+    "인제군 농업기술센터에 방문하여 신청"
   ],
   "id": "gov24-433000000126",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -57,10 +65,10 @@
   "sourceId": "433000000126",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 인제군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 가축사육업 허가 받은 농가의 소독·방역시설 신규설치 및 수리·보완 지원",
-    "신청 기간: 상시신청"
+    "인제군에서 가축사육업 허가 농가의 소독 및 방역시설 신규 설치와 수리·보완을 지원합니다.",
+    "축산업 등록 및 허가자가 신청할 수 있으며 상시 신청이 가능합니다.",
+    "방역 개선 목적에 부합하는 시설과 장비를 지원합니다."
   ],
   "title": "가축질병 예방 및 소독 시설장비 지원",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

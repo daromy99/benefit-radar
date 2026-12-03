@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 태백시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "출산일 현재 관내에 주민등록을 두고 1년 전부터 거주하고 있는 영유아의 부·모 (영아 입양가정 및 미혼 부 · 모 포함)"
+  "documents": [
+    "신청인의 통장사본",
+    "신분증"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "출산일 현재 관내에 주민등록을 두고 1년 전부터 거주하고 있는 영유아의 부·모 (영아 입양가정 및 미혼 부·모 포함)",
+    "태백시 거주기간 1년 이상 부 또는 모"
+  ],
+  "enrichedHash": "19f9e57acf1f826e",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출산양육비지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터에 방문 신청"
   ],
   "id": "gov24-422000000124",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +56,10 @@
   "sourceId": "422000000124",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 태백시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○지원조건: 태백시 거주기간 1년이상 부 또는 모 ",
-    "신청 기간: 상시신청"
+    "태백시에서 출산 가정을 대상으로 출산양육비를 지원합니다.",
+    "출산일 현재 태백시에 1년 전부터 거주한 부 또는 모가 신청할 수 있습니다.",
+    "첫째아 50만원, 둘째아 100만원, 셋째아 이상 360만원이 지원됩니다."
   ],
   "title": "출산양육비 지원",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

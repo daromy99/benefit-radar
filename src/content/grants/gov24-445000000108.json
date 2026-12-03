@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 진천군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "학원비 영수증"
+  ],
   "eligibility": [
     "저소득 한부모 책정세대 중 미취학·초·중학생(소득인정액 65%이내)"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "enrichedHash": "ee803c62c3ff4d6a",
+  "exclusions": [
+    "생계급여 수급자 중복지급 불가"
+  ],
+  "faq": [
+    {
+      "a": "1인당 60,000원입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "한부모가족특기적성개발비지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "읍·면 주민센터 방문"
   ],
   "id": "gov24-445000000108",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "445000000108",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 진천군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 한부모가족 자녀 특기적성개발 ",
-    "신청 기간: 상시신청"
+    "충청북도 진천군에서 한부모가족 자녀 특기적성개발비를 지원합니다.",
+    "저소득 한부모 책정세대 중 미취학·초·중학생 자녀를 대상으로 합니다.",
+    "상시신청이 가능하며 읍·면 주민센터를 방문하여 신청할 수 있습니다."
   ],
   "title": "한부모가족 특기적성개발비 지원",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

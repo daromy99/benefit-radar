@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 정선군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,27 @@
   "eligibility": [
     "지역 주민 모두"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "31a9291017e13b79",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "해당없음",
+      "q": "구비 서류는 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "정선군민안전보험",
   "howToApply": [
     "방문신청"
   ],
   "id": "gov24-429100000003",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +59,10 @@
   "sourceId": "429100000003",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 정선군에서 안내하는 지원사업입니다.",
-    "지원 내용: 자연재해(일사병, 열사병, 저체온증 포함)로 사망한 경우(단, 15세 미만자 제외) 3000",
-    "신청 기간: 상시신청"
+    "정선군민 안전보험은 지역 주민 모두를 대상으로 상시 신청을 받습니다.",
+    "자연재해, 화재·폭발·붕괴, 대중교통 이용, 농기계 사고 등으로 인한 사망 및 후유장애를 지원합니다.",
+    "금액 등 변동사항이 있을 수 있으므로 유선 문의가 필요합니다."
   ],
   "title": "정선군민 안전보험",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

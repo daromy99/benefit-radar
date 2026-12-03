@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 양구군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "가정위탁보호(대리양육) 신청서(시행규칙 별지 1호)",
+    "건강보험요양급여내역서(최근 3년)"
+  ],
   "eligibility": [
     "가정위탁아동"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "3b5ebf2db6995159",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "가정위탁 아동 양육보조금 1인 월 20만원을 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "가정위탁아동양육보조금지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터 방문 신청",
+    "관할 군청 방문 신청"
   ],
   "id": "gov24-432000000237",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +65,10 @@
   "sourceId": "432000000237",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 양구군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 가정위탁 아동 양육보조금 1인 월 20만원 지원",
-    "신청 기간: 상시신청"
+    "가정위탁 아동에게 1인 월 20만원의 양육보조금을 지원합니다.",
+    "상시로 신청할 수 있습니다.",
+    "거주지 관할 읍면동 주민센터나 관할 군청에 방문하여 신청합니다."
   ],
   "title": "가정위탁아동 양육보조금 지원",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

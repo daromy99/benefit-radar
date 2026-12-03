@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 고성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,20 +20,32 @@
   ],
   "documents": [],
   "eligibility": [
-    "65세 이상 노인, 등록장애인, 한부모가족"
+    "65세 이상 노인",
+    "등록장애인",
+    "한부모가족",
+    "보험료가 최저보험료(월별보험료 하한액) 미만 세대"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "8a6ac8638ccc9624",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "65세 이상 노인, 등록장애인, 한부모가족 중 보험료가 최저보험료(월별보험료 하한액) 미만 세대가 대상입니다.",
+      "q": "어떤 대상이 지원을 받게 되나요?"
+    },
+    {
+      "a": "개인 신청절차가 없습니다.",
+      "q": "신청 방법은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득층국민건강보험료지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음"
   ],
   "id": "gov24-434000000105",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +64,10 @@
   "sourceId": "434000000105",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 고성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 보험료가 최저보험료(월별보험료 하한액)미만 세대에 대해 국민건강보험료 전액 지원(65세 이상 노인, 등록장애인, 한부모가족)",
-    "신청 기간: 상시신청"
+    "강원특별자치도 고성군에서 저소득층 국민건강보험료를 지원합니다.",
+    "보험료가 최저보험료 미만인 세대의 국민건강보험료 전액을 지원합니다.",
+    "상시 신청이 가능하며 별도의 개인 신청 절차는 없습니다."
   ],
   "title": "저소득층 국민건강보험료 지원",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

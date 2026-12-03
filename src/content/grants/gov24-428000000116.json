@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 평창군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,20 +20,27 @@
   ],
   "documents": [],
   "eligibility": [
-    "평창군 지역가입자 중 보건복지부 장관이 고시한 월별 건강보험료 하한액 이하인 만65세 이상 저소득 노인가구"
+    "평창군 지역가입자 중 만 65세 이상 저소득 노인가구",
+    "보건복지부 장관이 고시한 월별 건강보험료 하한액 이하인 가구"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c6580b00b3453ce0",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "신청은 불필요하며, 국민건강보험공단에서 매월 대상자를 선정하여 통보합니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득노인국민건강보험료지원",
   "howToApply": [
-    "신청불필요"
+    "신청 불필요",
+    "국민건강보험공단에서 매월 대상자 선정 및 통보"
   ],
   "id": "gov24-428000000116",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +60,10 @@
   "sourceId": "428000000116",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 평창군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 국민건강보험공단에서 매월 대상자 선정 및 보험료 청구",
-    "신청 기간: 신청 불필요"
+    "평창군의 만 65세 이상 저소득 노인가구를 대상으로 국민건강보험료를 지원합니다.",
+    "국민건강보험공단에서 매월 대상자를 직접 선정하여 보험료를 청구합니다.",
+    "별도의 개인 신청 절차가 필요하지 않습니다."
   ],
   "title": "저소득 노인 국민건강보험료 지원",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

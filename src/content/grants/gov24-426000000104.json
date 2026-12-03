@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 횡성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,30 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신청서 1부",
+    "모 국적취득 시 : 부의 주민등록등본(2년이상 횡성거주 확인가능/가족구성원 확인)",
+    "모 국적취득 시 : 통장사본(자녀통장 중 택1)",
+    "모 국적 미취득 시 : 혼인관계증명서 및 주민등록등본(자녀확인)",
+    "모 국적 미취득 시 : 모 외국인 등록증(앞뒤)",
+    "모 국적 미취득 시 : 통장사본(부,모, 자녀통장 중 택1)",
+    "모 국적 미취득 시 : 모 외국인증명서"
+  ],
   "eligibility": [
     "관내 거주 2년 이상 취학전 다문화가족 자녀"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "9820cb1110fe9bee",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "다문화가족취학전자녀양육비지원",
   "howToApply": [
-    "방문신청"
+    "읍면 행정복지센터 방문 신청"
   ],
   "id": "gov24-426000000104",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +60,10 @@
   "sourceId": "426000000104",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 횡성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 다문화가족 취학전 자녀 대상 양육비 월 3만원 지급",
-    "신청 기간: 상시신청"
+    "강원특별자치도 횡성군에서 다문화가족 취학전 자녀를 대상으로 양육비를 지원합니다.",
+    "지원 대상은 관내에 2년 이상 거주한 취학전 다문화가족 자녀입니다.",
+    "대상자에게는 월 3만원의 양육비가 지급되며 상시 신청이 가능합니다."
   ],
   "title": "다문화가족 취학전 자녀 양육비 지원",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

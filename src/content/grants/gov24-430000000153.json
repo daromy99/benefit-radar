@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 철원군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,20 +20,21 @@
   ],
   "documents": [],
   "eligibility": [
-    "최저보험료이하를 납부하고 있는 65세 이상 독거노인 및 노인부부세대"
+    "최저보험료 이하를 납부하고 있는 65세 이상 독거노인 및 노인부부세대"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "faf184fafe1dbbf7",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득노인가구국민건강보험료지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "국민건강보험공단에서 자료 추출 후 명단통보, 건강보험료 국민건강보험공단으로 일괄 입금"
   ],
   "id": "gov24-430000000153",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +54,10 @@
   "sourceId": "430000000153",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 철원군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 최저보험료 이하 65세 이상 독거노인 및 노인부부세대(저소득 노인가구)의 건강보험료 지원",
-    "신청 기간: 신청불필요"
+    "강원특별자치도 철원군에서 저소득 노인가구를 대상으로 국민건강보험료를 지원합니다.",
+    "지원 대상은 최저보험료 이하를 납부하는 65세 이상 독거노인 및 노인부부세대입니다.",
+    "개인별 별도의 신청 절차 없이 국민건강보험공단을 통해 처리됩니다."
   ],
   "title": "저소득 노인가구 국민건강보험료 지원",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

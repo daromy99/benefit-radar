@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 양구군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,26 +18,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "공공산후조리원 감면이용료 지원 대상자",
-    "「모자보건법」에 따라 셋째자녀, 다문화가족, 장애인, 국가 유공자 등, 양구관내 1년 이상 거주 산모와 그 배우자는 100% 감면",
-    "양구군 관내 1년이하 거주자 50% 감면",
-    "인접 시군(인제, 화천) 주민 30% 감면",
-    "※ 관내 거주자 산모에게 공공산후조리원 이용 예약 우선 적용"
+  "documents": [
+    "시행규칙 별표2에 서식을 받아 제출"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "「모자보건법」에 따라 셋째자녀, 다문화가족, 장애인, 국가 유공자 등, 양구관내 1년 이상 거주 산모와 그 배우자 (100% 감면)",
+    "양구군 관내 1년이하 거주자 (50% 감면)",
+    "인접 시군(인제, 화천) 주민 (30% 감면)",
+    "양구군 관내 1년 미만 거주자 (70% 감면)",
+    "출산일 현재 양구군에 3년 이상 주민등록을 두고 거주한 (외)조부모(출생아 기준)의 직계비속 산모 또는 배우자 (30% 감면)"
+  ],
+  "enrichedHash": "04330c7d81b023cf",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "공공산후조리원감면이용료지원",
   "howToApply": [
-    "방문신청"
+    "양구군 공공산후조리원 이용자 대상으로 조리원 내원시 신청"
   ],
   "id": "gov24-432000000243",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -56,10 +58,10 @@
   "sourceId": "432000000243",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 양구군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 공공산후조리원 감면이용료 지원 대상자",
-    "신청 기간: 상시신청"
+    "양구군 공공산후조리원 이용료 감면을 지원합니다.",
+    "거주 기간 및 조건에 따라 이용료의 일정 비율이 감면됩니다.",
+    "상시로 신청할 수 있습니다."
   ],
   "title": "공공산후조리원 감면이용료 지원",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

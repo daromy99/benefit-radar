@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 영동군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "가정위탁신청서",
+    "급여지급받을 통장"
+  ],
   "eligibility": [
     "가정위탁 보호대상 아동"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7aa87724dce9c5d5",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "가정위탁양육지원",
   "howToApply": [
-    "방문신청"
+    "가정위탁아동보호결정 후 가정위탁신청과 급여지급받을 통장을 첨부하여 신청",
+    "가정위탁보호아동 개별 신청"
   ],
   "id": "gov24-444000000122",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +56,10 @@
   "sourceId": "444000000122",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 영동군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 가정위탁 돌봄 아동에 양육보조금 지원",
-    "신청 기간: 상시신청"
+    "충청북도 영동군에서 가정위탁 돌봄 아동을 대상으로 양육보조금을 지원합니다.",
+    "지원대상은 가정위탁 보호대상 아동입니다.",
+    "신청기간은 상시신청으로 진행됩니다."
   ],
   "title": "가정위탁 양육 지원",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

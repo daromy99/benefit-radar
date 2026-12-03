@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 삼척시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -21,20 +21,33 @@
   ],
   "documents": [],
   "eligibility": [
-    "지원대상: 삼척시 거주 75세 이상인 어르신"
+    "삼척시 거주 75세 이상인 어르신"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f2d5489c8446edac",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "바우처카드인 삼척사랑카드(지역화폐)에 지원금이 지급됩니다.",
+      "q": "지원금은 어떻게 지급되나요?"
+    },
+    {
+      "a": "연 180천원으로 상하반기에 지급됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "어르신목욕비및이미용비지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 행정복지센터에 방문 신청"
   ],
   "id": "gov24-424000000148",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +66,10 @@
   "sourceId": "424000000148",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 삼척시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 어르신 목욕비 및 이미용비 지원",
-    "신청 기간: 상시신청"
+    "삼척시에 거주하는 75세 이상 어르신을 대상으로 목욕비 및 이미용비를 지원합니다.",
+    "지원금은 연 180천원으로 상하반기에 나누어 삼척사랑카드 바우처카드로 지급됩니다.",
+    "거주지 관할 읍면동 행정복지센터에 방문하여 상시로 신청할 수 있습니다."
   ],
   "title": "어르신 목욕비 및 이미용비 지원",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

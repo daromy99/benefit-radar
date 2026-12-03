@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 평창군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,30 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "공제금 청구서",
+    "개인(신용)정보 처리 동의서",
+    "사고자 기준 주민등록 등본 또는 초본(주소변동 및 전출입 일자 표시) ※외국인은 외국인등록 사실증명서(체류지변동 포함)",
+    "신분증 사본(공제금 수령인)",
+    "통장 사본(공제금 수령인)",
+    "미성년자 본인의 기본증명서 및 가족관계증명서 (사고자가 미성년자인 경우)",
+    "법정대리인(부모 중 대표 1인에 위임 시 위임장 및 위임하는 자의 인감증명서)의 신분증 사본 및 통장 사본 (사고자가 미성년자인 경우)"
+  ],
   "eligibility": [
     "평창군 지역 주민 모두"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "07ffa52685dd11e7",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "군민안전보험",
   "howToApply": [
-    "직접입력"
+    "한국지방재정공제회 사고처리부서(1577-5939) 서류 제출"
   ],
   "id": "gov24-428100000005",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +58,10 @@
   "sourceId": "428100000005",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 평창군에서 안내하는 지원사업입니다.",
-    "지원 내용: 자연재해(열사병, 일사병, 저체온증)로 인하여 사망한 경우 2000",
-    "신청 기간: 상시신청"
+    "평창군 지역 주민 모두를 대상으로 상시 신청 가능한 군민안전보험 공고입니다.",
+    "자연재해, 폭발, 화재, 대중교통 이용, 농기계 사고 등 다양한 사고에 따른 사망 및 후유장해 등을 지원합니다.",
+    "한국지방재정공제회 사고처리부서로 구비서류를 제출하여 신청할 수 있습니다."
   ],
   "title": "평창군 군민안전보험",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 홍천군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "한센사업대상자 중 생계급여와 의료급여에서 제외된 자로서 중위소득 60% 이하인 자"
+  "documents": [
+    "생계비 지원 제공 신청서",
+    "개인정보 수집이용 및 제공 동의서",
+    "소득재산정보 제공 동의서 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "한센사업대상자 중 생계급여와 의료급여에서 제외된 자",
+    "중위소득 60% 이하인 자"
+  ],
+  "enrichedHash": "530c3f67f0c1d033",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "1인당 연 2,262,000원/인/년입니다. (매년 금액 변동)",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "한센병환자생계비지원",
   "howToApply": [
-    "방문신청"
+    "관할 보건소 방문 또는 우편 신청"
   ],
   "id": "gov24-425000000646",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "425000000646",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 홍천군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상 : 한센사업대상자 중 생계급여와 의료급여에서 제외된 자로서 중위소득 60% 이하인 자",
-    "신청 기간: 상시신청"
+    "강원특별자치도 홍천군에서 한센병 환자 생계비 지원 사업을 상시 신청받습니다.",
+    "한센사업대상자 중 생계급여와 의료급여에서 제외된 중위소득 60% 이하인 자를 지원합니다.",
+    "1인당 연 2,262,000원의 지원금액이 제공되며 관할 보건소에 방문 또는 우편으로 신청할 수 있습니다."
   ],
   "title": "한센병 환자 생계비 지원",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

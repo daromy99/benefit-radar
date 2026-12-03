@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 영동군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,24 +18,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "통합신청서 또는 출산양육지원금 지원신청서(조례 별지 제1호 서식)",
+    "통장사본(영동군내 거주하는 보호자 명의)"
+  ],
   "eligibility": [
     "출생일 기준으로 6개월 전부터 군내에 주민등록을 둔 부 또는 모",
     "주민등록을 둔 기간이 6개월 미만인 경우 6개월 경과한 날부터 지급",
-    "※ 둘째 자녀 이후 자녀 그 이전(19세 미만) 출생 자녀도 영동군에 주소 둔 경우"
+    "둘째 자녀 이후 자녀 그 이전(19세 미만) 출생 자녀도 영동군에 주소 둔 경우"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "fad705b0ff801225",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "주소지 읍면 주민센터에 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출산양육지원금지원",
   "howToApply": [
-    "방문신청"
+    "주소지 읍면 주민센터 방문 신청"
   ],
   "id": "gov24-444000000108",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +66,10 @@
   "sourceId": "444000000108",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 영동군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 군내 출산 가정에 지원",
-    "신청 기간: 상시신청"
+    "충청북도 영동군에서 군내 출산 가정을 대상으로 출산양육지원금을 상시 신청받습니다.",
+    "지원대상은 출생일 기준으로 6개월 전부터 군내에 주민등록을 둔 부 또는 모입니다.",
+    "지원 금액은 첫째아부터 넷째아 이상까지 구분되어 일시금과 분할금으로 지급됩니다."
   ],
   "title": "출산양육지원금 지원",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

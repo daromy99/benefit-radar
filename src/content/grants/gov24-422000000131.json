@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 태백시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "사업신청서 1부.",
+    "견적서 1부",
+    "보조금 통장 사본 1부."
+  ],
   "eligibility": [
     "태백시 관내 농업경영체 등록 농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "865f1d9274470dc3",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "건조기 지원 10대입니다.",
+      "q": "지원 규모는 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역소득작목육성사업건조기지원",
   "howToApply": [
-    "방문신청"
+    "방문신청: 농업기술센터 접수",
+    "온라인신청: 정부24온라인 신청"
   ],
   "id": "gov24-422000000131",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "422000000131",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 태백시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 건조기 지원 10대",
-    "신청 기간: 상시신청"
+    "태백시에서 지역소득작목 육성사업(건조기 지원)을 진행합니다.",
+    "태백시 관내 농업경영체 등록 농가를 대상으로 건조기 10대를 지원합니다.",
+    "상시신청이 가능하며 방문 또는 온라인으로 접수할 수 있습니다."
   ],
   "title": "지역소득작목 육성사업(건조기 지원)",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

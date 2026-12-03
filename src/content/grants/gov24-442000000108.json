@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 보은군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "부모(둘다)또는 본인이 주소를 6개월 이상 두고 있는 경우"
+  "documents": [
+    "장학생 신청서",
+    "성적표",
+    "재학증명서",
+    "등·초본 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "부모(둘다) 또는 본인이 주소를 6개월 이상 두고 있는 경우",
+    "해당기준에 맞는 중고생 및 대학생"
+  ],
+  "enrichedHash": "6402712fa4018af3",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "방문 신청 또는 우편(등기) 신청이 가능합니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "보은군민장학회장학금지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청 (장학사업 공고시 신청서 및 구비서류 보은군 주민행복과 교육지원팀)",
+    "우편 신청(등기) 가능"
   ],
   "id": "gov24-442000000108",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +66,10 @@
   "sourceId": "442000000108",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 보은군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 해당기준에 맞는 중고생 및 대학생에게 장학금 지급",
-    "신청 기간: 상시신청"
+    "충청북도 보은군에서 기준에 맞는 중고생 및 대학생에게 장학금을 지급합니다.",
+    "부모 모두 또는 본인이 주소를 6개월 이상 두고 있는 경우 신청할 수 있습니다.",
+    "신청은 상시 가능하며 방문 또는 우편(등기)으로 접수합니다."
   ],
   "title": "보은군민장학회 장학금 지원",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

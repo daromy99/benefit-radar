@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 홍천군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,20 +20,21 @@
   ],
   "documents": [],
   "eligibility": [
-    "관내거주 만65세이상 의료급여 수급권자"
+    "관내 거주 만 65세 이상 의료급여 수급권자 중 건강진단 희망자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "918ad0d64b5ab420",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득노인건강진단비지원",
   "howToApply": [
-    "신청불필요"
+    "개인신청 불필요",
+    "읍면 대상자 조사"
   ],
   "id": "gov24-425000000626",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +53,10 @@
   "sourceId": "425000000626",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 홍천군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 관내 거주 만 65세 이상 의료급여 수급권자 중 건강진단 희망자에 검진비지원",
-    "신청 기간: 상시신청"
+    "강원특별자치도 홍천군에서 저소득 노인 건강진단비 지원 사업을 안내하고 있습니다.",
+    "관내 거주 만 65세 이상 의료급여 수급권자 중 건강진단 희망자를 대상으로 검진비를 지원합니다.",
+    "개인신청은 불필요하며, 읍면에서 대상자를 조사합니다."
   ],
   "title": "저소득 노인 건강진단비 지원",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

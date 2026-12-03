@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 음성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -22,18 +22,28 @@
   "eligibility": [
     "보호대상아동을 위탁 보호‧양육하는 가정"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "cc8533c4f345c41a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "요보호아동양육을 희망하는 위탁가정에 가정위탁아동 양육비 매월 30만원(1인)을 지원합니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "가정위탁아동양육보조금지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "주민센터: 읍면 행정복지센터 신청"
   ],
   "id": "gov24-447000000102",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +62,10 @@
   "sourceId": "447000000102",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 음성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 요보호아동양육을 희망하는 위탁가정에 가정위탁아동 양육비 매월 30만원(1인) 지원",
-    "신청 기간: 상시신청"
+    "충청북도 음성군에서 가정위탁아동 양육보조금 지원 사업을 안내합니다.",
+    "보호대상아동을 위탁 보호 및 양육하는 가정에 아동 양육비 매월 30만원(1인)을 지원합니다.",
+    "상시로 신청할 수 있으며 읍면 행정복지센터에 방문하여 신청하면 됩니다."
   ],
   "title": "가정위탁아동 양육보조금 지원",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

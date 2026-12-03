@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 충주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,26 @@
   ],
   "documents": [],
   "eligibility": [
-    "65세이상 공상군경 및 전상군경, 무공수훈자, 순직군경 유족, 65세 이상 공상군경 유족(배우자), 특수임무유공자, 65세 이상 보국수훈자, 65세 미만 공상군경 및 전상군경"
+    "65세 이상 공상군경 및 전상군경",
+    "무공수훈자",
+    "순직군경 유족",
+    "65세 이상 공상군경 유족(배우자)",
+    "특수임무유공자",
+    "65세 이상 보국수훈자",
+    "65세 미만 공상군경 및 전상군경"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "ea2dddcfcfce484d",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "보훈예우수당",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "신청자 주소지 행정복지센터 방문 신청"
   ],
   "id": "gov24-439000000847",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +56,10 @@
   "sourceId": "439000000847",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 충주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 65세 이상 전상군경, 공상군경 : 월 20만원 지원",
-    "신청 기간: 상시신청"
+    "충청북도 충주시에서 보훈예우수당을 상시신청으로 지원합니다.",
+    "대상자에 따라 월 12만원에서 20만원까지 차등 지원됩니다.",
+    "신청자 주소지의 행정복지센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "보훈예우수당",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

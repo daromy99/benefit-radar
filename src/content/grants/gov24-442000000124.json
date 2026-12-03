@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 보은군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "1. 학습활동(학교에서 운영하는 수업, 방과후 프로그램 및 야간자율학습) 종료 후 농어촌버스 운행 시간이 종료된 지역에 거주하는 경우",
-    "2. 오전 7시 30분 이전에 운행되는 농어촌버스를 이용하지 않으면 정상적인 등교가 어려운 지역에 거주하는 경우"
+  "documents": [
+    "신청서",
+    "주민등록등본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "학습활동(학교에서 운영하는 수업, 방과후 프로그램 및 야간자율학습) 종료 후 농어촌버스 운행 시간이 종료된 지역에 거주하는 경우",
+    "오전 7시 30분 이전에 운행되는 농어촌버스를 이용하지 않으면 정상적인 등교가 어려운 지역에 거주하는 경우"
+  ],
+  "enrichedHash": "b5837e065d69351b",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "언제 신청할 수 있나요?"
+    },
+    {
+      "a": "재학중인 학교 및 보은군청 주민행복과 교육지원팀에 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "중고등학생택시비지원",
   "howToApply": [
-    "방문신청"
+    "재학중인 학교 및 보은군청 주민행복과 교육지원팀 방문 신청"
   ],
   "id": "gov24-442000000124",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +63,10 @@
   "sourceId": "442000000124",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 보은군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 택시비 지원",
-    "신청 기간: 상시신청"
+    "충청북도 보은군에서 중·고등학생을 대상으로 택시비를 지원합니다.",
+    "농어촌버스 이용이 어려운 시간대에 등교하거나 학습활동을 마치는 학생이 대상입니다.",
+    "상시 신청이 가능하며 재학 중인 학교 또는 보은군청 주민행복과 교육지원팀에서 방문 신청할 수 있습니다."
   ],
   "title": "중·고등학생 택시비 지원",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 제천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "난임부부 시술비 지원사업 대상자 중 해당지원회차의 지원금 잔액이 남은자"
+  "documents": [
+    "해당회차 시술확인서",
+    "원외약 처방전",
+    "약제비 영수증",
+    "시술자본인 통장사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "난임부부 시술비 지원사업 대상자 중 해당 지원 회차의 지원금 잔액이 남은 자"
+  ],
+  "enrichedHash": "2f0f5ef7fd778215",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "난임부부약제비지원시술후원외약제비신청",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "방문신청",
+    "정부24(혜택알리미) 온라인 신청"
   ],
   "id": "gov24-440000000192",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +56,10 @@
   "sourceId": "440000000192",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 제천시에서 안내하는 지원사업입니다.",
-    "지원 내용: 난임부부시술비 지원 대상자 시술과 직접적 관련 있는 원외약처방 약제비에 대하여 정부지원금액 한도 내에서 지급 가능.",
-    "신청 기간: 상시신청"
+    "제천시는 난임부부 시술비 지원 대상자를 위한 약제비 지원 사업을 운영합니다.",
+    "난임 시술과 직접 관련된 원외 약제비를 정부 지원금액 한도 내에서 지급합니다.",
+    "상시 신청이 가능하며 방문 또는 온라인으로 접수할 수 있습니다."
   ],
   "title": "제천시 난임부부 약제비지원(시술 후 원외 약제비 신청)",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

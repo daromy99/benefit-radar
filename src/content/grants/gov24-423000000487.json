@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 속초시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "국가유공자 및 유족, 참전유공자 및 (참전유공자 사망 시) 배우자 등"
+  "documents": [
+    "신청서",
+    "국가유공자 확인서 또는 국가유공자증",
+    "신분증",
+    "통장사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "국가유공자 및 유족",
+    "참전유공자 및 참전유공자 사망 시 배우자 등"
+  ],
+  "enrichedHash": "65dea774ce54470a",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국가보훈대상자수당",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "거주지 관할 읍면동 주민센터 또는 해당 시군에 방문하여 서면 신청합니다."
   ],
   "id": "gov24-423000000487",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +56,10 @@
   "sourceId": "423000000487",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 속초시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 국가유공자 및 유족, 참전유공자 및 (참전유공자 사망 시) 배우자 등에게 수당 지원",
-    "신청 기간: 상시신청"
+    "강원특별자치도 속초시에서 국가보훈대상자 수당을 상시 신청받습니다.",
+    "국가유공자 및 유족, 참전유공자 및 참전유공자 사망 시 배우자 등을 대상으로 수당을 지원합니다.",
+    "거주지 관할 읍면동 주민센터 또는 해당 시군에 방문하여 서면으로 신청할 수 있습니다."
   ],
   "title": "국가보훈대상자 수당",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

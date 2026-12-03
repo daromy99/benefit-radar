@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 평창군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "강원 명태산업 광역특구 통합브랜드 사용승인서",
+    "농어업경영체 등록증",
+    "보조사업 청구서류 일체",
+    "세금체납 정보현황 (공무원 확인 가능 서류)"
+  ],
   "eligibility": [
     "관내 황태 가공·생산업체"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "ea57af06663ffd5e",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "명태산업광역특구황태기자재지원",
   "howToApply": [
-    "방문신청"
+    "시군 사업자모집 공고 시 방문 신청"
   ],
   "id": "gov24-428000000112",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +57,10 @@
   "sourceId": "428000000112",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 평창군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 황태 가공·생산 기자재 구입 지원",
-    "신청 기간: 상시신청"
+    "평창군은 관내 황태 가공·생산업체를 대상으로 기자재 구입을 지원합니다.",
+    "신청 기간은 상시 신청입니다.",
+    "방문하여 신청할 수 있습니다."
   ],
   "title": "명태산업 광역특구 황태 기자재 지원",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

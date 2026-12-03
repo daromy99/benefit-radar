@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 태백시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "가정위탁 신청서",
+    "건강보험 내역서",
+    "범죄경력 및 성범죄 조회 동의서"
+  ],
   "eligibility": [
     "가정위탁보호 책정 아동"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "031b8f788f7f6eae",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "만 7세 미만 아동은 월 30만 원, 만 7세 이상 13세 미만 아동은 월 40만 원, 만 13세 이상 아동은 월 45만 원을 지원합니다.",
+      "q": "지원 금액은 연령에 따라 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "가정위탁아동양육보조금지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 동 행정복지센터 방문 신청"
   ],
   "id": "gov24-422000000126",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +65,10 @@
   "sourceId": "422000000126",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 태백시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 가정위탁아동 1인당 양육보조금 현금 지원",
-    "신청 기간: 상시신청"
+    "강원특별자치도 태백시에서 가정위탁아동을 대상으로 양육보조금을 현금 지원합니다.",
+    "아동의 연령에 따라 월 30만 원에서 월 45만 원까지 차등 지원됩니다.",
+    "거주지 관할 동 행정복지센터에 방문하여 상시로 신청할 수 있습니다."
   ],
   "title": "가정위탁아동 양육보조금 지원",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

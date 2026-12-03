@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 진천군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -19,21 +19,22 @@
   "documents": [],
   "eligibility": [
     "긴급복지지원 후에도 위기상황이 해결되지 않아 계속해서 지원이 필요한 가구",
-    "소득인정액이 기준중위소득 75%이하",
+    "소득인정액이 기준중위소득 75% 이하",
     "재산의 합계액 기준 130,000,000원 이하, 금융재산 기준 600만원 이하"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "10e21190b0b5ba6d",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "틈새계층위기가구지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "주민센터(읍·면 주민센터) 또는 시군구(군청 주민복지과) 신청"
   ],
   "id": "gov24-445000000119",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +53,10 @@
   "sourceId": "445000000119",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 진천군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 생계비 : 생계비, 식료품비, 피복비 등 783,000원(1인)",
-    "신청 기간: 상시신청"
+    "충청북도 진천군에서 틈새계층 위기가구를 상시 지원합니다.",
+    "긴급복지지원 후에도 위기가 해결되지 않은 가구를 대상으로 합니다.",
+    "1인 기준 783,000원의 생계비, 식료품비, 피복비 등을 지원합니다."
   ],
   "title": "틈새계층 위기가구 지원",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

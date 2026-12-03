@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 보은군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,25 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "본인부담금 납입 영수증",
+    "통장사본"
+  ],
   "eligibility": [
     "산모신생아 건강관리 지원 대상자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "6c8452fb970a76b4",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "산모신생아건강관리이용본인부담금지원",
   "howToApply": [
-    "방문신청"
+    "보건소 방문 신청서 작성"
   ],
   "id": "gov24-442000000110",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "442000000110",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 보은군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 건강관리사 서비스 이용 후 본인부담금의 90% 지원",
-    "신청 기간: 상시신청"
+    "산모·신생아 건강관리 서비스 이용 후 본인부담금의 90%를 지원합니다.",
+    "최대 지원한도는 50만원입니다.",
+    "보건소를 방문하여 상시 신청할 수 있습니다."
   ],
   "title": "산모·신생아 건강관리 이용 본인부담금 지원",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

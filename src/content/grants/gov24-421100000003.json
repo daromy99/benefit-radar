@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 동해시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,33 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "시민안전보험 콜센터에 문의(1522-3556)"
+  ],
   "eligibility": [
     "지역 주민 모두"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "2067fcaede47b2fd",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "시민안전보험 콜센터(1522-3556)에 문의하여 확인하시기 바랍니다.",
+      "q": "필요한 서류는 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "시민안전보험",
   "howToApply": [
-    "직접입력"
+    "시민안전보험 통합 콜센터를 통한 전화 신청(1522-3556)"
   ],
   "id": "gov24-421100000003",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +61,10 @@
   "sourceId": "421100000003",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 동해시에서 안내하는 지원사업입니다.",
-    "지원 내용: 온열 질환으로 진단 확정된 경우(최초1회한) 10",
-    "신청 기간: 상시신청"
+    "동해시 지역 주민 모두를 대상으로 하는 시민안전보험 공고입니다.",
+    "온열 질환 진단, 자연재해, 화재 및 사고, 대중교통 이용 중 상해 등 다양한 항목을 지원합니다.",
+    "상시신청 가능하며, 시민안전보험 통합 콜센터(1522-3556)를 통해 전화 신청할 수 있습니다."
   ],
   "title": "동해시 시민안전보험",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

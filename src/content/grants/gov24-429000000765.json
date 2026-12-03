@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 정선군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,24 +18,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "정선군 출생아 양육비 지원신청서"
+  ],
   "eligibility": [
     "정선군 출생 첫째, 둘째아",
     "정선군 출생 셋째아 이상",
     "전입세대 셋째아 이상"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "8c73fa392770db90",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출생아양육비지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "거주지 관할 읍면 행정복지센터에 방문하여 신청"
   ],
   "id": "gov24-429000000765",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +56,10 @@
   "sourceId": "429000000765",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 정선군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 정선군 출생 첫째, 둘째 생후1년간 월 10만원 양육비지원",
-    "신청 기간: 상시신청"
+    "정선군은 출생아 및 전입세대를 대상으로 양육비를 지원합니다.",
+    "출생 첫째와 둘째는 생후 1년간 월 10만 원을 지원받습니다.",
+    "출생 셋째아 이상 및 전입세대 셋째아 이상은 12세까지 월 10만 원을 지원받습니다."
   ],
   "title": "정선군 출생아 양육비 지원",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

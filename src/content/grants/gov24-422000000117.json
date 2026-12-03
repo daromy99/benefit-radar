@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 태백시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,22 +20,31 @@
   ],
   "documents": [],
   "eligibility": [
-    "❍ 여성청소년: 만 11세~18세 (2006. 1. 1. ~ 2013. 12. 31. 출생자)",
-    "❍ 3자녀 이상 다자녀가정 여성: 만 19세~54세(1970. 1. 1. ~ 2005. 12. 31. 출생자)",
-    "(만 54세 이하 모 및 모와 세대를 함께하는 자녀)"
+    "여성청소년: 만 11세~18세 (2006. 1. 1. ~ 2013. 12. 31. 출생자)",
+    "3자녀 이상 다자녀가정 여성: 만 19세~54세 (1970. 1. 1. ~ 2005. 12. 31. 출생자)",
+    "만 54세 이하 모 및 모와 세대를 함께하는 자녀"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d4916656cbbe965e",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "연 156,000원/1인 탄탄페이 지원입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청소년및다자녀가정여성보건위생물품지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "거주지 관할 읍면동 주민센터 방문 신청"
   ],
   "id": "gov24-422000000117",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +63,10 @@
   "sourceId": "422000000117",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 태백시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 여성 보건위생물품 탄탄페이 지원(연 156,000원/1인)",
-    "신청 기간: 상시신청"
+    "강원특별자치도 태백시에서 청소년 및 다자녀가정 여성을 대상으로 보건위생물품을 지원합니다.",
+    "여성 보건위생물품 탄탄페이가 1인당 연 156,000원 지원됩니다.",
+    "상시로 거주지 관할 읍면동 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "청소년 및 다자녀가정 여성 보건위생물품 지원",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }

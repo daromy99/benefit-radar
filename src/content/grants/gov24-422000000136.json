@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 태백시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-04",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,24 +16,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "보훈명예수당: 태백시에 주소를 둔 국가유공자 월 22만원",
-    "참전유공자 배우자 복지수당: 태백시에 주소를 둔 사망한 참전유공자 배우자 월 15만원",
-    "국가유공자 사망위로금 30만원"
+  "documents": [
+    "국가유공자증(국가유공자확인원, 참전유공자증, 유공자유족증)",
+    "가족관계증명서(필요에 따라)",
+    "신분증(주민등록증, 여권, 운전면허증)",
+    "사망진단서(필요에 따라)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "태백시에 주소를 둔 국가유공자 (보훈명예수당)",
+    "태백시에 주소를 둔 사망한 참전유공자 배우자 (참전유공자 배우자 복지수당)",
+    "국가유공자 (국가유공자 사망위로금)"
+  ],
+  "enrichedHash": "82c0f18ca466d98c",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청이 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "태백시청 복지정책과 복지기획팀(033-550-3893)으로 문의하실 수 있습니다.",
+      "q": "문의처는 어디인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "보훈관련수당",
   "howToApply": [
-    "방문신청"
+    "태백시 8개 행정복지센터 또는 태백시청 복지정책과 복지기획팀 방문 접수"
   ],
   "id": "gov24-422000000136",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-03",
+  "lastSeenAt": "2026-12-04",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +66,10 @@
   "sourceId": "422000000136",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 태백시에서 안내하는 지원사업입니다.",
-    "지원 내용: - 보훈명예수당: 태백시에 주소를 둔 국가유공자 월 22만원",
-    "신청 기간: 상시신청"
+    "태백시에서 국가유공자와 참전유공자 배우자 등을 대상으로 보훈관련수당을 지원합니다.",
+    "보훈명예수당은 월 22만원, 참전유공자 배우자 복지수당은 월 15만원, 국가유공자 사망위로금은 30만원입니다.",
+    "상시신청이 가능하며 태백시 8개 행정복지센터 및 태백시청 복지정책과 복지기획팀에서 접수할 수 있습니다."
   ],
   "title": "태백시 보훈관련수당",
-  "verifiedAt": "2026-12-03"
+  "verifiedAt": "2026-12-04"
 }
