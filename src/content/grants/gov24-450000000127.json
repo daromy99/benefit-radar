@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 공주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,20 +20,24 @@
   ],
   "documents": [],
   "eligibility": [
-    "세대주가 65세이상 노인세대 · 장애인세대, 보훈청에 등록된 국가유공자세대"
+    "세대주가 65세이상 노인세대",
+    "장애인세대",
+    "보훈청에 등록된 국가유공자세대",
+    "저소득층 최저보험료 대상자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "8a7905a2fddd29d2",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득층국민건강보험료지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "매월 국민건강보험공단에서 명단 통보 받아 대상자 선정"
   ],
   "id": "gov24-450000000127",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +56,10 @@
   "sourceId": "450000000127",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 공주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 저소득층 최저보험료 대상자 건강보험료 지원",
-    "신청 기간: 상시신청"
+    "충청남도 공주시에서 저소득층 최저보험료 대상자를 위한 건강보험료를 지원합니다.",
+    "세대주가 65세 이상 노인세대, 장애인세대, 보훈청 등록 국가유공자세대가 대상입니다.",
+    "개인 신청 절차는 없으며 매월 국민건강보험공단에서 명단을 통보받아 대상자를 선정합니다."
   ],
   "title": "저소득층 국민건강보험료 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 남원시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,27 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "지원 대상(4가지 요건 충족자)",
-    "(연령기준) 만 60세 이상(초로기 치매환자도 지원 가능)",
-    "(진단기준) 의료기관에서 치매로 진단을 받은 치매환자",
-    "(치료기준) 치매치료제 성분이 포함된 약을 처방받은 경우",
-    "(소득기준) -기준 중위소득 140% 이하인 경우(국비 지원)",
-    "기준 중위소득 140% 이상인 경우(시비 지원)"
+  "documents": [
+    "신분증 사본",
+    "통장 사본",
+    "치매약 처방전",
+    "치매 소견서",
+    "개인 정보 제공 동의서",
+    "소득재산 조사 동의서",
+    "행정정보 공동이용 사전 동의서",
+    "치매치료관리비 지원 신청서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "만 60세 이상(초로기 치매환자 지원 가능)",
+    "의료기관에서 치매로 진단을 받은 치매환자",
+    "치매치료제 성분이 포함된 약을 처방받은 경우",
+    "기준 중위소득 140% 이하(국비 지원) 또는 140% 이상(시비 지원) 기준 충족자"
+  ],
+  "enrichedHash": "fd36eb0aa185bdab",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "치매치료관리비지원국민건강보험공단예탁",
   "howToApply": [
-    "방문신청"
+    "치매안심센터, 보건지소, 보건진료소에 방문합니다.",
+    "구비서류를 제출하고 신청서류를 작성합니다."
   ],
   "id": "gov24-470000000132",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -55,10 +63,10 @@
   "sourceId": "470000000132",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 남원시에서 안내하는 지원사업입니다.",
-    "지원 내용: ● 지원 대상(4가지 요건 충족자)",
-    "신청 기간: 상시신청"
+    "전북특별자치도 남원시에서 만 60세 이상 치매환자를 대상으로 치매치료관리비를 지원합니다.",
+    "의료기관에서 치매 진단을 받고 치매치료제 성분이 포함된 약을 처방받은 경우 신청할 수 있습니다.",
+    "치매안심센터, 보건지소, 보건진료소에 방문하여 상시 신청이 가능합니다."
   ],
   "title": "치매치료관리비 지원(국민건강보험공단 예탁)",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

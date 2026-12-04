@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 천안시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "시술 병원: 시술확인서, 처방전(시술기간 내)",
+    "약국: 처방전, 약제비 영수증(또는 약봉투)",
+    "본인: 여성명의 통장사본 1부"
+  ],
   "eligibility": [
     "난임시술비 지원 대상자 중 원외약처방 받은 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "fff8622f7691922d",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "서북구난임부부시술비원외약제비지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "난임부부 중 여성의 주소지 관할 보건소에 구비서류를 지참하여 방문 신청",
+    "정부24(혜택알리미)를 통한 온라인 신청"
   ],
   "id": "gov24-449000000508",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +55,10 @@
   "sourceId": "449000000508",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 천안시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 난임부부 시술 약제비 지원",
-    "신청 기간: 상시신청"
+    "충청남도 천안시에서 난임부부 시술비 원외약제비를 지원합니다.",
+    "난임시술비 지원 대상자 중 원외약처방을 받은 자가 신청할 수 있습니다.",
+    "관할 보건소 방문 또는 정부24를 통해 상시 신청 가능합니다."
   ],
   "title": "(충남 천안시 서북구)난임부부 시술비 원외약제비 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

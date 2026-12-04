@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 금산군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "금산군에 주민등록이 되어 있는 참전유공자증을 소지하고 있는 자 , 배우자 및 전몰군경유족"
+  "documents": [
+    "유공자증 사본 1부",
+    "통장사본 1부",
+    "사망자의 배우자임을 확인할 수 있는 서류(배우자복지수당 신청시) 1부"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "금산군에 주민등록이 되어 있는 참전유공자증을 소지하고 있는 자",
+    "배우자",
+    "전몰군경유족"
+  ],
+  "enrichedHash": "bd28b49f538ac239",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "충청남도 참전명예수당은 월 10만 원, 충청남도 배우자복지수당은 월 5만 원, 충청남도 전몰군경유족수당은 월 5만 원입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "참전명예복지수당",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "주민등록상 주소지 읍면행정복지센터 방문"
   ],
   "id": "gov24-455000000115",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +65,10 @@
   "sourceId": "455000000115",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 금산군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 충청남도 참전명예수당 : 월 10만원",
-    "신청 기간: 상시신청"
+    "충청남도 금산군에서 참전유공자와 배우자, 전몰군경유족을 대상으로 수당을 지원합니다.",
+    "참전명예수당은 월 10만 원, 배우자복지수당과 전몰군경유족수당은 각각 월 5만 원을 지원합니다.",
+    "신청 기간은 상시신청이며 주민등록상 주소지 읍면행정복지센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "충청남도 참전명예(복지)수당",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

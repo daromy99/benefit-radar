@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 예산군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,25 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "출생증명서",
+    "출산서비스통합처리신청서"
+  ],
   "eligibility": [
     "신생아 출생일 기준 부모 모두 6개월 전부터 계속하여 군에 주민등록을 두고 있는 가정"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "cab433d1d5970c05",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출산육아지원금지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면행정복지센터에 방문 신청"
   ],
   "id": "gov24-461000000124",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +55,10 @@
   "sourceId": "461000000124",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 예산군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 출산 가정에 출생 순위별 출산육아지원금 차등 지급",
-    "신청 기간: 상시신청"
+    "충청남도 예산군은 출산 가정에 출생 순위별로 출산육아지원금을 차등 지급합니다.",
+    "신생아 출생일 기준으로 부모 모두 6개월 전부터 계속하여 군에 주민등록을 두고 있어야 합니다.",
+    "거주지 관할 읍면행정복지센터에 방문하여 상시 신청할 수 있습니다."
   ],
   "title": "출산육아지원금 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 예산군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,25 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "시설하우스노후시설교체지원사업 신청서",
+    "신분증 등 기타서류"
+  ],
   "eligibility": [
     "시설하우스 농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "8b0dfa2e145369f0",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "시설하우스노후시설교체지원사업",
   "howToApply": [
-    "방문신청"
+    "관할 행정복지센터 산업팀 방문신청"
   ],
   "id": "gov24-461000000139",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "461000000139",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 예산군에서 안내하는 지원사업입니다.",
-    "지원 내용: 노후하우스 내재해형 하우스로 교체",
-    "신청 기간: 상시신청"
+    "충청남도 예산군에서 시설하우스노후시설교체지원사업을 진행합니다.",
+    "노후하우스를 내재해형 하우스로 교체하는 것을 지원합니다.",
+    "신청기간은 상시신청이며 관할 행정복지센터 산업팀에서 방문 접수합니다."
   ],
   "title": "시설하우스노후시설교체지원사업",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

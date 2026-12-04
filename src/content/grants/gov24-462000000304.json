@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 태안군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,25 +18,39 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "지원신청서",
+    "사망 또는 이혼의 경우 가족관계증명서(또는 혼인관계증명서)",
+    "직업상 등의 이유인 경우 재직증명서 등 입증서류"
+  ],
   "eligibility": [
     "태안군에서 출생(출생등록)하는 신생아",
-    "신생아 : 태안군에 주민등록",
-    "부모 : 출산일 전후로 6개월 이상 태안군에 주민등록을 두고 거주",
-    "※ 태안군에 주민등록을 두고 있으나 실제 거주하지 아니하는 경우에는 제외 대상임"
+    "신생아는 태안군에 주민등록이 되어 있어야 함",
+    "부모는 출산일 전후로 6개월 이상 태안군에 주민등록을 두고 거주해야 함"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "enrichedHash": "25181adfebfb9ef7",
+  "exclusions": [
+    "태안군에 주민등록을 두고 있으나 실제 거주하지 아니하는 경우"
+  ],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "첫째 50만원, 둘째 100만원, 셋째이상 200만원을 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출산장려금지원",
   "howToApply": [
-    "방문신청"
+    "관할 읍·면사무소 방문 신청"
   ],
   "id": "gov24-462000000304",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -55,10 +69,10 @@
   "sourceId": "462000000304",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 태안군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 출산장려금 : 첫째 50만원, 둘째 100만원, 셋째이상 200만원 지원",
-    "신청 기간: 상시신청"
+    "충청남도 태안군에서 출산장려금을 지원합니다.",
+    "첫째 50만 원, 둘째 100만 원, 셋째 이상 200만 원을 지원합니다.",
+    "상시신청이 가능하며 관할 읍·면사무소에 방문하여 신청할 수 있습니다."
   ],
   "title": "출산장려금 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

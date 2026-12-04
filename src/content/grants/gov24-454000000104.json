@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 논산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,33 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "포장재 지원대상업체 선정 제출(회의록포함)"
+  ],
   "eligibility": [
     "양곡가공협회논산시지부 소속 관내 소규모 도정공장"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "3a8a35a01238ce1b",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "쌀포장재 PP마대(20kg․40kg) 및 상자 구입비를 자율선택하여 지원받을 수 있습니다.",
+      "q": "어떤 포장재 구입비를 지원받을 수 있나요?"
+    },
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "소규모도정공장쌀포장재지원",
   "howToApply": [
-    "방문신청"
+    "소재지 관할 시청 방문 신청"
   ],
   "id": "gov24-454000000104",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +61,10 @@
   "sourceId": "454000000104",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 논산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 소규모 도정공장에 쌀 포장재 구입비 일부 지원",
-    "신청 기간: 상시신청"
+    "충청남도 논산시에서 소규모 도정공장을 대상으로 쌀 포장재 구입비 일부를 지원합니다.",
+    "양곡가공협회논산시지부 소속 관내 소규모 도정공장이 신청할 수 있습니다.",
+    "상시로 신청 가능하며 소재지 관할 시청에 방문하여 신청할 수 있습니다."
   ],
   "title": "소규모 도정공장 쌀 포장재 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 익산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,31 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "타도시에서 1년이상 거주 후 익산시 농촌지역으로 전입한 세대주 또는 세대원 중 1인",
-    "(장려수당의 경우 농업을 전업으로 하는 자)"
+  "documents": [
+    "사업신청서",
+    "주민등록 등본",
+    "초본(주소 이력 포함)",
+    "가족관계증명서",
+    "건강보험자격득실확인서(장려수당 신청시 추가)",
+    "농업경영체등록 확인서(장려수당 신청시 추가)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "타도시에서 1년 이상 거주 후 익산시 농촌지역으로 전입한 세대주 또는 세대원 중 1인",
+    "장려수당의 경우 농업을 전업으로 하는 자"
+  ],
+  "enrichedHash": "2832a42a80c5f80d",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "귀농귀촌정착지원",
   "howToApply": [
-    "방문신청"
+    "귀농귀촌인 이사비 지원: 거주지 관할 읍면동 주민센터 방문 신청 (수시 접수)",
+    "귀농인 농업장려 수당 지원: 익산시 농업기술센터 귀농귀촌계 방문 신청 (수시 접수)"
   ],
   "id": "gov24-468000000111",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +59,10 @@
   "sourceId": "468000000111",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 익산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 귀농인 농업 장려 수당 지원",
-    "신청 기간: 상시신청"
+    "전북특별자치도 익산시에서 귀농귀촌 정착 지원사업을 진행합니다.",
+    "귀농인 농업 장려 수당과 귀농귀촌인 이사비를 지원합니다.",
+    "상시로 신청할 수 있습니다."
   ],
   "title": "귀농귀촌 정착 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

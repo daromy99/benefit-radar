@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 홍성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,33 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "가금농가 주요질병 백신 지원사업 신청서 (신청자현황, 축산업현황, 사육두수, 사업계획 등)"
+  ],
   "eligibility": [
     "종계 및 산란계 사육농가 중 조건을 만족하는 백신 구입 희망농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "6828f0aa65475d11",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "보조금 50%, 자부담 50%입니다.",
+      "q": "보조금 지원 비율은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "가금농가주요질병백신지원",
   "howToApply": [
-    "방문신청"
+    "사업장(사육장)소재지 읍면 행정복지센터 산업팀에 방문하여 신청"
   ],
   "id": "gov24-460000000128",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +61,10 @@
   "sourceId": "460000000128",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 홍성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 가금농가의 백신구입을 사전신청 접수하고, 구입 확인 시 보조금 지급",
-    "신청 기간: 상시신청"
+    "충청남도 홍성군에서 종계 및 산란계 사육농가를 대상으로 가금농가 주요질병 백신 지원사업을 진행합니다.",
+    "백신 구입을 사전신청하여 접수한 뒤, 구입이 확인되면 보조금 50%, 자부담 50%의 조건으로 지원합니다.",
+    "신청 기간은 상시신청이며, 사업장 소재지의 읍면 행정복지센터 산업팀에 방문하여 신청할 수 있습니다."
   ],
   "title": "가금농가 주요질병 백신 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

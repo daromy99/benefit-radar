@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 단양군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,24 +16,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    " 지원대상: 결혼이민자",
-    "대한민국 국적 취득 후 1년 이상 관내 주민등록을 둔 결혼이민자",
-    "※ 2017. 12. 31. 이후 국적 취득자에 한함"
+  "documents": [
+    "국적취득사실확인서 1통 (다문화 가족 국적취득 시)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "결혼이민자",
+    "대한민국 국적 취득 후 1년 이상 관내 주민등록을 둔 결혼이민자",
+    "2017. 12. 31. 이후 국적 취득자에 한함"
+  ],
+  "enrichedHash": "34ad49436317c297",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "다문화가족국적취득자지원",
   "howToApply": [
-    "방문신청"
+    "신분증 지참",
+    "주민등록지 읍면동주민센터 방문신청"
   ],
   "id": "gov24-448000000675",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +55,10 @@
   "sourceId": "448000000675",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 단양군에서 안내하는 지원사업입니다.",
-    "지원 내용: 지원대상: 결혼이민자",
-    "신청 기간: 상시신청"
+    "충청북도 단양군에서 다문화가족 국적취득자를 지원합니다.",
+    "대한민국 국적 취득 후 1년 이상 관내 주민등록을 둔 결혼이민자에게 지원금(단양사랑상품권) 500천원을 지급합니다.",
+    "신청기간은 상시신청이며, 주민등록지 읍면동주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "다문화가족 국적취득자 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 예산군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "[별지 제1호서식]예산군 어르신 봉양수당 지급(변경)신청서 (읍·면행정복지센터 비치)",
+    "신분증",
+    "통장사본 등 지참"
+  ],
   "eligibility": [
     "예산군에 주소를 두고 80세 이상 어르신을 한 건물 내에서 사실상 모시며 생활하는 세대주나 가족대표"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "506cf18f5a1f0f20",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "어르신 1명을 모시고 생활하는 사람은 월 30,000원, 어르신 2명 이상을 모시고 생활하는 사람은 1명당 월 20,000원이 추가됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "어르신봉양수당",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍·면 행정복지센터에 방문 신청"
   ],
   "id": "gov24-461000000134",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +65,10 @@
   "sourceId": "461000000134",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 예산군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 예산군에 주소를 두고 80세 어르신을 한 건물 내에서 사실상 모시며 생활하는 세대주나 가족대표를 대상으로 지원",
-    "신청 기간: 상시신청"
+    "충청남도 예산군은 80세 이상 어르신을 모시는 세대주나 가족대표를 대상으로 어르신 봉양수당을 지원합니다.",
+    "어르신 1명을 모시는 경우 월 30,000원을, 2명 이상인 경우 1명당 월 20,000원을 추가하여 지원합니다.",
+    "거주지 관할 읍·면 행정복지센터에 방문하여 상시로 신청할 수 있습니다."
   ],
   "title": "어르신 봉양수당",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

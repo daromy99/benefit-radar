@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 태안군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "검사비 청구서",
+    "진료비영수증",
+    "검사결과지",
+    "통장사본"
+  ],
   "eligibility": [
     "보건의료원 등록 임산부"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "27befab3c026a340",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "검사 후 6개월 이내에 신청해야 합니다.",
+      "q": "신청은 언제까지 해야 하나요?"
+    },
+    {
+      "a": "산전검사, 2차 기형아검사, 임신성 당뇨검사 비용을 최대 5만원 지원받을 수 있습니다.",
+      "q": "어떤 검사 비용을 지원받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임산부검사비지원",
   "howToApply": [
-    "방문신청"
+    "태안군보건의료원 3층 모자보건실 방문 신청"
   ],
   "id": "gov24-462000000307",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +66,10 @@
   "sourceId": "462000000307",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 태안군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 임산부 검사비 지원 : 산전검사, 2차 기형아검사, 임신성 당뇨검사 (최대 5만원 지원)",
-    "신청 기간: 상시신청"
+    "태안군은 보건의료원에 등록한 임산부를 대상으로 검사비를 지원합니다.",
+    "산전검사, 2차 기형아검사, 임신성 당뇨검사 비용을 최대 5만원까지 지원합니다.",
+    "신청 기간은 검사 후 6개월 이내이며, 태안군보건의료원 모자보건실을 방문하여 신청할 수 있습니다."
   ],
   "title": "임산부 검사비 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

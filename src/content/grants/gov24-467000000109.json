@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 군산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "기초생활수급자 중 독거노인, 심한 장애인"
+  "documents": [
+    "전자세금계산서",
+    "견적서 및 계약서",
+    "이사비 지원 신청서",
+    "주민등록 등.초본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "기초생활수급자 중 독거노인",
+    "기초생활수급자 중 심한 장애인"
+  ],
+  "enrichedHash": "58ff719bc673a480",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능하며, 이사 후 14일 이내에 신청해야 합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "가구당 50만원 한도입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득층이사비지원",
   "howToApply": [
-    "방문신청"
+    "이사 후 14일 이내 관할 주민센터 방문 신청"
   ],
   "id": "gov24-467000000109",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +67,10 @@
   "sourceId": "467000000109",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 군산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 기초생활수급자 중 독거노인 및 심한장애인에게 이사비 지원 ",
-    "신청 기간: 상시신청"
+    "기초생활수급자 중 독거노인과 심한 장애인을 대상으로 이사비를 지원합니다.",
+    "가구당 50만원 한도로 지원됩니다.",
+    "이사 후 14일 이내에 관할 주민센터를 방문하여 상시 신청할 수 있습니다."
   ],
   "title": "저소득층 이사비 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

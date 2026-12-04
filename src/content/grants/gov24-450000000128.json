@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 공주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신청서",
+    "재학증명서 혹은 재직증명서 (1개월 이내 발급된 서류로 제출)"
+  ],
   "eligibility": [
     "공주시 외 타 시군에서 1년 이상 주민등록 후 공주시로 전입한 관내 고등학생, 대학(원)생, 정부기관 및 공공기관 근로자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f34b6d08a8017db0",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전입지원금지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인 신청: 공주시청(https://www.gongju.go.kr/kr/sub06_01_06_05_01.do)",
+    "방문 신청: 거주지 관할 읍면동 주민센터에 방문 신청"
   ],
   "id": "gov24-450000000128",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +56,10 @@
   "sourceId": "450000000128",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 공주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상",
-    "신청 기간: 상시신청"
+    "충청남도 공주시에서 타 시군에서 1년 이상 주민등록 후 전입한 고등학생, 대학생, 공공기관 근로자를 지원합니다.",
+    "지원금은 공주페이로 지급되며 대상에 따라 월 또는 회차별로 지원됩니다.",
+    "온라인 공주시청 홈페이지 또는 거주지 관할 읍면동 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "전입지원금 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

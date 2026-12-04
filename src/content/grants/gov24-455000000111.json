@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 금산군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,20 +20,23 @@
   ],
   "documents": [],
   "eligibility": [
-    "건강보험공단 지역가입자 중 최저보험료(22,800원)이하의 건강보험료를 납부하는 65세 이상 노인가구 및 장애인 세대"
+    "금산군에 거주하는 저소득대상자",
+    "건강보험공단 지역가입자",
+    "최저보험료(22,800원) 이하의 건강보험료를 납부하는 65세 이상 노인가구 및 장애인 세대"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "dca988c859346f6e",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득층국민건강보험료지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "국민건강보험공단에서 대상자를 선정하여 금산군에 통보하므로 별도의 신청과정 없음"
   ],
   "id": "gov24-455000000111",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +55,10 @@
   "sourceId": "455000000111",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 금산군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 금산군에 거주하는 저소득대상자 국민건강보험료 지원",
-    "신청 기간: 상시신청"
+    "충청남도 금산군은 금산군 거주 저소득 대상자의 국민건강보험료를 지원합니다.",
+    "지원 대상은 건강보험공단 지역가입자 중 최저보험료 이하를 납부하는 65세 이상 노인가구 및 장애인 세대입니다.",
+    "국민건강보험공단에서 대상자를 선정하여 금산군에 통보하므로 별도의 개인 신청 과정은 없습니다."
   ],
   "title": "저소득층 국민건강보험료 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 논산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,20 +20,21 @@
   ],
   "documents": [],
   "eligibility": [
-    "부 또는 모가 논산시에 주소를 두고 , 출생신고시 신생아의 주소를 시에 하는 가정"
+    "부 또는 모가 논산시에 주소를 두고, 출생신고 시 신생아의 주소를 시로 하는 가정"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a89fd9054f3f8d80",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출산지원금지급",
   "howToApply": [
-    "방문신청"
+    "온라인 신청: 정부24(www.gov.kr)",
+    "방문 신청: 거주지 관할 읍면동 주민센터"
   ],
   "id": "gov24-454000000150",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +53,10 @@
   "sourceId": "454000000150",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 논산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 부 또는 모가 논산시에 주소를 두고 , 출생신고시 신생아의 주소를 시에 하는 가정에 출산 지원금 지급",
-    "신청 기간: 상시신청"
+    "충청남도 논산시에서 출산지원금을 지급하는 사업입니다.",
+    "부 또는 모가 논산시에 주소를 두고 출생신고 시 신생아의 주소를 시로 하는 가정을 대상으로 합니다.",
+    "온라인(정부24) 또는 거주지 관할 읍면동 주민센터 방문을 통해 상시 신청할 수 있습니다."
   ],
   "title": "출산지원금 지급",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

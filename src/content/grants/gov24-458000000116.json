@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 서천군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,30 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "신청일 기준 주소지가 6개월 이상 서천군에 되어 있고 보건소 6개월 이상 임산부 등록자"
+  "documents": [
+    "분만 및 산후건강관리비 지원 신청서",
+    "입퇴원확인서 (또는 입퇴원진료확인서)",
+    "진료비 영수증",
+    "세부내역서 (또는 진료비 세부내역서)",
+    "출생신고가 우리군으로 되어있는 주민등록 등본 1부 (또는 주민등록등본 또는 초본)",
+    "산모통장사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "신청일 기준 주소지가 6개월 이상 서천군에 되어 있는 자",
+    "보건소 6개월 이상 임산부 등록자"
+  ],
+  "enrichedHash": "63d4fc988f49b36d",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임산부건강관리서비스",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "보건소 방문 신청"
   ],
   "id": "gov24-458000000116",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +60,10 @@
   "sourceId": "458000000116",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 서천군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 분만비 : 진찰료 및 수술료, 투약,주사, 검사료 등 본인 부담금 및 비급여진료비",
-    "신청 기간: 상시신청"
+    "충청남도 서천군에서 임산부 건강관리 서비스를 제공합니다.",
+    "분만비와 산후건강관리비를 지원합니다.",
+    "상시 신청이 가능합니다."
   ],
   "title": "임산부 건강관리 서비스",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 정읍시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "동학농민혁명참여자의 유족등록통지서",
+    "정읍시 동학농민혁명참여자 유족 수당 지급 신청서",
+    "신분증",
+    "통장 사본"
+  ],
   "eligibility": [
     "정읍시에 주민등록을 두고 1년 이상 거주한 동학농민혁명참여자의 자녀·손자녀 및 증손자녀"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "enrichedHash": "cee164ca3f500c00",
+  "exclusions": [
+    "타시군 전출 시 지원 불가"
+  ],
+  "faq": [
+    {
+      "a": "매월 20일 10만원 지원",
+      "q": "지원 금액과 지급일은 어떻게 되나요?"
+    },
+    {
+      "a": "상시신청 (매일)",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "동학농민혁명참여자유족수당제공",
   "howToApply": [
-    "방문신청"
+    "관할 읍·면·동 주민센터 방문 신청"
   ],
   "id": "gov24-469000000117",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +68,10 @@
   "sourceId": "469000000117",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 정읍시에서 안내하는 지원사업입니다.",
-    "지원 내용: ㅇ 서비스 정의 : 정읍시에 거주하는 동학농민혁명참여자 유족에게 수당을 지원함으로써 이들의 복지향상을 도모하고 동학농민혁명 정신 선양사업 적극 참여 유도",
-    "신청 기간: 상시신청"
+    "정읍시에 거주하는 동학농민혁명참여자 유족에게 수당을 지원하여 복지 향상을 도모합니다.",
+    "정읍시에 주민등록을 두고 1년 이상 거주한 참여자의 자녀, 손자녀 및 증손자녀가 대상입니다.",
+    "매월 20일 10만원이 지원되며 주소지 읍·면·동 주민센터에 직접 방문하여 상시 신청할 수 있습니다."
   ],
   "title": "정읍시 동학농민혁명참여자 유족수당 제공",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

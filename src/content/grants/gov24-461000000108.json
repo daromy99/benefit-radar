@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 예산군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,40 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "예산군에 3년이상 주소를 둔 결혼이주민과 한국인 배우자 사이에서 출생한 자녀하여 대한민국 국적을 취득한 자녀 중 24세 이하의 자녀"
+  "documents": [
+    "신청서",
+    "통장사본(보호자 또는 대상자 본인 명의)",
+    "입학 증빙서류(취학통지서 또는 입학금 납부영수증이나 입학 합격증)",
+    "주민등록등본, 초본(3년 이상 거주 확인용)",
+    "가족관계증명서(외국인 배우자와 한국인 사이 출생 확인)",
+    "외국인등록증 또는 기본증명서(외국인확인용)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "예산군에 3년 이상 주소를 둔 결혼이주민과 한국인 배우자 사이에서 출생한 자녀",
+    "대한민국 국적을 취득한 24세 이하의 자녀"
+  ],
+  "enrichedHash": "a51469eec1d33ce0",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "초등학생 10만 원, 중학생 20만 원, 고등학생 30만 원, 대학생 100만 원을 현금으로 지급합니다.",
+      "q": "학교 급별 지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "다문화가족자녀입학금지원",
   "howToApply": [
-    "방문신청"
+    "관할 읍면 행정복지센터 방문",
+    "필요 서류 지참 후 신청서 작성 및 제출"
   ],
   "id": "gov24-461000000108",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +70,10 @@
   "sourceId": "461000000108",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 예산군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상 : 예산군에 3년이상 거주하고 있는 결혼이주민과 한국인 배우자 사이에서 출생한 자녀",
-    "신청 기간: 상시신청"
+    "예산군에 3년 이상 거주한 결혼이주민과 한국인 배우자 사이의 자녀에게 입학금을 지원합니다.",
+    "지원 금액은 초등학생 10만 원, 중학생 20만 원, 고등학생 30만 원, 대학생 100만 원입니다.",
+    "신청은 상시로 관할 읍면 행정복지센터에 방문하여 할 수 있습니다."
   ],
   "title": "다문화가족 자녀 입학금 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

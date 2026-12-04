@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 서천군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,25 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "인증서",
+    "세금계산서, 영수증 등"
+  ],
   "eligibility": [
     "관내 거주 축산농가로서 HACCP(재)지정 또는 친환경축산물(재)인증을 신규 또는 유지하고자 하는 농가 및 단체 등"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "0303ae97415e165a",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "친환경haccp인증심사비지원",
   "howToApply": [
-    "방문신청"
+    "읍면 행정복지센터 또는 서천군농업기술센터 농업축산과 방문 신청"
   ],
   "id": "gov24-458000000119",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "458000000119",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 서천군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ HACCP 지정 및 무항생제축산물 인증에 소요되는 제비용 지원",
-    "신청 기간: 상시신청"
+    "충청남도 서천군에서 친환경 및 HACCP 인증심사비를 지원합니다.",
+    "관내 거주 축산농가로서 인증을 신규 또는 유지하고자 하는 농가 및 단체가 대상입니다.",
+    "상시신청이 가능하며 읍면 행정복지센터 또는 서천군농업기술센터 농업축산과에 방문하여 신청할 수 있습니다."
   ],
   "title": "친환경·HACCP 인증심사비 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

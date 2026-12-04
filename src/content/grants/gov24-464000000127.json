@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 전주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,23 @@
   "eligibility": [
     "이동기기 수리가 필요한 전주시 등록장애인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "0a91b54eacea53a3",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인이동기기수리지원",
   "howToApply": [
-    "방문신청"
+    "주민센터 방문 신청",
+    "신청 (민원인에서 동으로)",
+    "의뢰서 교부 (동에서 민원인으로)",
+    "수리 의뢰 (민원인에서 업체로)",
+    "수리 및 수리비용 청구 (업체에서 시로)",
+    "수리비용 지급 (시에서 업체로)"
   ],
   "id": "gov24-464000000127",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +55,10 @@
   "sourceId": "464000000127",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 전주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 장애인 이동기기(수동·전동 휠체어, 전동수쿠터) 수리비 지원",
-    "신청 기간: 상시신청"
+    "전북특별자치도 전주시에서 장애인 이동기기 수리비를 지원합니다.",
+    "전주시 등록장애인을 대상으로 상시 신청을 받고 있습니다.",
+    "기초수급·차상위 장애인은 연간 20만 원 이내, 일반장애인은 연간 10만 원 이내로 지원합니다."
   ],
   "title": "장애인 이동기기 수리 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

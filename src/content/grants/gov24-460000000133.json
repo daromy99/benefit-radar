@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 홍성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "생후3개월 이상 12세 이하의 아동(시간제 : 12세 이하, 종일제 : 36개월 이하)을 양육하는 가정이 맞벌이 등 기타 사유로 아이돌보미가 직접 방문하여 아동을 안전하게 돌봐주는 돌봄서비스 이용 시 본인부담 비용의 50% 지원(홍성군에 주민등록 거주해야 함)"
+  "documents": [
+    "홍성군 아이돌봄서비스 추가지원 신청서 1부.",
+    "신청인 통장 사본 1부."
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "생후 3개월 이상 12세 이하의 아동(시간제 : 12세 이하, 종일제 : 36개월 이하)을 양육하는 가정",
+    "맞벌이 등 기타 사유로 아이돌보미가 직접 방문하여 아동을 안전하게 돌봐주는 돌봄서비스 이용하는 가정",
+    "홍성군에 주민등록 거주해야 함"
+  ],
+  "enrichedHash": "930ab530fa1f70db",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "아이돌봄서비스지원",
   "howToApply": [
-    "방문신청"
+    "관할 행정복지센터 방문 신청"
   ],
   "id": "gov24-460000000133",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +57,10 @@
   "sourceId": "460000000133",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 홍성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 생후 3개월 이상 12세 이하의 아동(시간제 : 12세 이하, 종일제 : 36개월 이하)을 양육하는 가정이 맞벌이 등 기타 사유로 아이돌보미가 직접 방문하여 아동을 안전하게 돌봐주는 돌봄서비스 이용 시 본인부담 비용의 50% 지원(정부지원시간 범…",
-    "신청 기간: 상시신청"
+    "맞벌이 등으로 아이돌봄서비스를 이용하는 가정에 본인부담 비용의 50%를 지원합니다.",
+    "지원 대상은 생후 3개월 이상 12세 이하 아동을 양육하며 홍성군에 주민등록 거주해야 합니다.",
+    "상시로 관할 행정복지센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "아이돌봄서비스 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

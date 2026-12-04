@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 아산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,24 +16,29 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "통장사본 1부",
+    "국가 유공자 확인원 1부"
+  ],
   "eligibility": [
     "전몰군경, 순직군경, 전상군경·공상군경· 무공수훈자",
     "전몰군경· 순직군경의 유족, 전상군경· 공상군경· 무공수훈자 유족",
     "특수임무유공자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e0912e7d656a54dc",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "보훈명예수당",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "방문 신청",
+    "주민센터 : 관할 읍면동 행정복지센터 신청"
   ],
   "id": "gov24-452000000168",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +57,10 @@
   "sourceId": "452000000168",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 아산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 보훈명예수당 대상자에게 매월 10만 원 지급",
-    "신청 기간: 상시신청"
+    "충청남도 아산시에서 보훈명예수당 대상자에게 매월 10만 원을 지급합니다.",
+    "신청 기간은 상시신청입니다.",
+    "자세한 사항은 공식 공고에서 최종 확인이 필요합니다."
   ],
   "title": "보훈명예수당",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

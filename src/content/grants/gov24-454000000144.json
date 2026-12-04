@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 논산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,40 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "참전유공자 예우 및 단체설립에 관한 법률 제2조제2호의 규정에서 정한 사람으로 법 제5조에 따라 국가보훈처에 참전유공자로 등록된 자 중 논산시에 주소를 둔 사람"
+  "documents": [
+    "신청서",
+    "국가보훈등록증 또는 국가유공자확인증",
+    "신분증",
+    "통장사본 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "참전유공자 예우 및 단체설립에 관한 법률 제2조제2호의 규정에서 정한 사람",
+    "법 제5조에 따라 국가보훈처에 참전유공자로 등록된 자",
+    "논산시에 주소를 둔 사람",
+    "만 65세 이상 참전유공자(6.25, 월남)"
+  ],
+  "enrichedHash": "10dcbf30d71f7b6e",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "월 35만원을 지급합니다.",
+      "q": "지원금액은 얼마인가요?"
+    },
+    {
+      "a": "주소지 관할 주민센터에 방문하여 신청할 수 있습니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "참전유공자지원수당",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "방문 신청",
+    "주소지 관할 주민센터 신청"
   ],
   "id": "gov24-454000000144",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +68,10 @@
   "sourceId": "454000000144",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 논산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 만 65세 이상 참전유공자(6.25, 월남) 에게 월 35만원 지급",
-    "신청 기간: 상시신청"
+    "충청남도 논산시에서 참전유공자 지원수당을 상시신청으로 접수받고 있습니다.",
+    "만 65세 이상 참전유공자(6.25, 월남)에게 월 35만원을 지급합니다.",
+    "주소지 관할 주민센터를 방문하여 신청할 수 있습니다."
   ],
   "title": "참전유공자 지원수당",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

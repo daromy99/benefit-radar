@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 예산군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,41 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "장애인등록증"
+  ],
   "eligibility": [
     "65세이상 의료급여수급자 및 차상위본인부담경감 대상자 1종, 2종",
     "65세미만 심한장애인 중 의료급여수급자 1종, 2종"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "dda7c4d88315f4b1",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "취약계층 대상으로 의치(틀니) 보철 시술 시 본인부담금을 지원합니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "취약계층의치보철본인부담금지원",
   "howToApply": [
-    "방문신청"
+    "의료급여 틀니 대상자 등록 신청(관내치과의원)",
+    "의치 대상자 등록 및 확인증 통지(주민복지과)",
+    "의치시술지원 신청(보건소)",
+    "중복 수혜 여부 확인 및 시술 의뢰(보건소)",
+    "의치제작 및 시술(관내치과의원)",
+    "시술비용청구(관내치과의원)",
+    "시술비지급(보건소)"
   ],
   "id": "gov24-461000000110",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +69,10 @@
   "sourceId": "461000000110",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 예산군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 취약계층 대상으로 의치(틀니) 보철 시술 시 본인부담금 지원",
-    "신청 기간: 상시신청"
+    "충청남도 예산군은 취약계층을 대상으로 의치(틀니) 보철 시술 시 본인부담금을 지원합니다.",
+    "상시신청이 가능하며, 65세 이상 의료급여수급자 및 차상위본인부담경감 대상자 또는 65세 미만 심한장애인 중 의료급여수급자가 지원 대상입니다.",
+    "관내치과의원, 주민복지과, 보건소를 통해 신청 및 절차가 진행됩니다."
   ],
   "title": "취약계층 의치보철 본인부담금 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 천안시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,29 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "[저소득층 아동 치과의료비 지원]",
-    "(대상) 18세 미만 아동 중 기초생활수급자, 차상위본인부담경감자, 한부모가정(천안시 1년 이상 거주자)"
+  "documents": [
+    "기초생활수급자, 차상위본인부담경감자, 한부모가정 증빙 서류 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "18세 미만 아동",
+    "기초생활수급자, 차상위본인부담경감자, 한부모가정 중 하나에 해당하는 자",
+    "천안시 1년 이상 거주자"
+  ],
+  "enrichedHash": "72dc5283e57fac67",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "서북구저소득층아동치과의료비지원",
   "howToApply": [
-    "방문신청"
+    "보건소 전화예약",
+    "방문접수 (검진 및 서류작성 등)",
+    "협약 치과 치료",
+    "보건소에서 협약 치과에 의료비 지급"
   ],
   "id": "gov24-449000000530",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +57,10 @@
   "sourceId": "449000000530",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 천안시에서 안내하는 지원사업입니다.",
-    "지원 내용: [저소득층 아동 치과의료비 지원]",
-    "신청 기간: 상시신청"
+    "충청남도 천안시에서 저소득층 아동 치과의료비 지원 사업을 상시신청으로 진행합니다.",
+    "18세 미만의 기초생활수급자, 차상위본인부담경감자, 한부모가정 아동을 대상으로 합니다.",
+    "충치치료 본인부담금을 1인 50만원 한도로 지원합니다."
   ],
   "title": "(서북구) 저소득층 아동 치과의료비 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

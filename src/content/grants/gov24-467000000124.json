@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 군산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "생계 지원: 실직의 경우 실직 증명 서류, 재난의 경우 피해사실확인서 등(기초생계수급자 제외)",
+    "의료 지원: 병명이 확인되는 증빙서류(진단서 또는 소견서 등)와 진료비 영수증",
+    "체납 지원: 3개월 이상 체납액이 명시된 고지서",
+    "이 밖에 지원 내용에 따라 필요하다고 인정하는 서류"
+  ],
   "eligibility": [
     "군산시 거주자 중 정상적인 생활 유지가 어려운 위기상황 가구 또는 개인(수급자, 차상위계층 및 저소득층 등)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "743b89fff522fe31",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "관할 주민센터에 방문하여 접수합니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득주민생활안정지원금지원",
   "howToApply": [
-    "방문신청"
+    "관할 주민센터 방문 접수"
   ],
   "id": "gov24-467000000124",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "467000000124",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 군산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 1가구 30만원 범위 내",
-    "신청 기간: 상시신청"
+    "군산시 거주자 중 정상적인 생활 유지가 어려운 위기상황 가구 또는 개인을 지원합니다.",
+    "생계, 의료, 체납 등 항목별로 1가구 30만원 범위 내에서 지원합니다.",
+    "상시신청 가능하며 관할 주민센터에 방문하여 접수합니다."
   ],
   "title": "저소득주민 생활안정지원금 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

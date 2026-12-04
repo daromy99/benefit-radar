@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 익산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,30 @@
   ],
   "documents": [],
   "eligibility": [
-    "「국민기초생활보장법」에 따른 1종 의료급여수급권자"
+    "「국민기초생활보장법」에 따른 1종 의료급여 수급권자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f4f50a2cf995ae35",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "신청 불요, 해당 서비스는 신청 없이 자격대상자에게 자동적으로 제공됩니다.",
+      "q": "별도로 신청을 해야 하나요?"
+    },
+    {
+      "a": "현물로 종량제 봉투가 분기당 20L, 9매 지원됩니다.",
+      "q": "지원되는 내용이 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득층종량제봉투지원",
   "howToApply": [
-    "신청불필요"
+    "해당 서비스는 신청 없이 자격대상자에게 자동적으로 제공됩니다.",
+    "분기마다 읍면동 행정복지센터에서 명단 작성 후 취합됩니다."
   ],
   "id": "gov24-468100000020",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +61,10 @@
   "sourceId": "468100000020",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 익산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ■ 지원대상 : 「국민기초생활보장법」에 따른 1종 의료급여 수급권자",
-    "신청 기간: 신청불요"
+    "익산시는 저소득층을 대상으로 종량제봉투를 지원합니다.",
+    "지원 대상은 「국민기초생활보장법」에 따른 1종 의료급여 수급권자입니다.",
+    "분기마다 현물(종량제 봉투 20L, 9매)이 제공되며 별도의 신청은 필요하지 않습니다."
   ],
   "title": "저소득층 종량제봉투 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

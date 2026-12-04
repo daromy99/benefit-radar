@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 태안군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -21,22 +21,32 @@
   "documents": [],
   "eligibility": [
     "태안군 거주세대",
-    "건강보험료와 노인장기요양보험료의 합이 최저보험료 이하",
-    "노인, 장애인, 한부모나 조손세대 , 중병 등록한 세대 중 최소한 1개 해당",
-    "위 3가지 조건에 모두 부합하는 세대 지원"
+    "건강보험료와 노인장기요양보험료의 합이 최저보험료 이하인 세대",
+    "노인, 장애인, 한부모나 조손세대, 중병 등록한 세대 중 최소한 1개 해당하는 세대"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "614e0263f4e6dbcf",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "개인 신청절차는 없으며, 건강보험공단에서 태안군에 대상자를 통보하여 진행됩니다.",
+      "q": "개인이 직접 신청해야 하나요?"
+    },
+    {
+      "a": "없음",
+      "q": "필요한 구비 서류는 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득세대국민건강보험료지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "건강보험공단에서 태안군에 대상자 통보",
+    "행복e음에서 부적격자 검토 후 지원"
   ],
   "id": "gov24-462000000300",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -55,10 +65,10 @@
   "sourceId": "462000000300",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 태안군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 건강보험료와 노인장기요양보험료의 합이 최저보험료(22,310원) 이하인 저소득세대(노인, 장애인, 한부모, 중증난치질환 가구)의 건강보험료 대납",
-    "신청 기간: 상시신청"
+    "충청남도 태안군은 저소득세대의 국민건강보험료를 지원합니다.",
+    "건강보험료와 노인장기요양보험료의 합이 최저보험료 이하인 세대를 대상으로 합니다.",
+    "개인 신청 절차 없이 건강보험공단에서 태안군에 대상자를 통보하여 진행됩니다."
   ],
   "title": "저소득세대 국민건강보험료 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

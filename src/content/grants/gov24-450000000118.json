@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 공주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "공주시 관내거주기간 6개월 이상 출산가정"
+  "documents": [
+    "(산모) 주민등록초본",
+    "통장사본",
+    "영수증(해당자)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "공주시 관내거주기간 6개월 이상 출산가정",
+    "소득기준에 관계없이 지원"
+  ],
+  "enrichedHash": "57e915c194268cbb",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "산모신생아건강관리본인부담금지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "방문신청"
   ],
   "id": "gov24-450000000118",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +57,10 @@
   "sourceId": "450000000118",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 공주시에서 안내하는 지원사업입니다.",
-    "지원 내용: 산모신생아 산후조리 도우미 본인부담금 지원",
-    "신청 기간: 상시신청"
+    "공주시는 관내 6개월 이상 거주한 출산가정을 대상으로 산모신생아 산후조리 도우미 본인부담금을 지원합니다.",
+    "소득기준과 관계없이 본인부담금의 90%를 지원(환급)합니다.",
+    "신청은 상시 방문 신청으로 가능합니다."
   ],
   "title": "산모·신생아 건강관리 본인부담금 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

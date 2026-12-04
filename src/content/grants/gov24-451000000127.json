@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 보령시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,24 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "다른 자치단체에 2년 이상 주민등록을 두고있다가 전입하여 관내 고등학교·대학교에 재학 중인 자"
+  "documents": [
+    "재학증명서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "다른 자치단체에 2년 이상 주민등록을 두고 있다가 전입하여 관내 고등학교·대학교에 재학 중인 자"
+  ],
+  "enrichedHash": "f62d8a29096b37c6",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전입학생생활지원금지급",
   "howToApply": [
-    "방문신청"
+    "거주지 읍면동 행정복지센터 방문 신청"
   ],
   "id": "gov24-451000000127",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +52,10 @@
   "sourceId": "451000000127",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 보령시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상: 타 지방자지단체에서 2년 이상 주민등록을 두고 있다가 전입한 고등학생 및 대학생",
-    "신청 기간: 상시신청"
+    "충청남도 보령시에서 전입학생 생활지원금 지급 사업을 상시신청으로 진행합니다.",
+    "다른 자치단체에 2년 이상 주민등록을 두고 있다가 전입하여 관내 고등학교·대학교에 재학 중인 자를 대상으로 합니다.",
+    "거주 기간 충족 시 총 60만원 상당의 혜택이 단계별로 지급될 수 있습니다."
   ],
   "title": "전입학생 생활지원금 지급",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

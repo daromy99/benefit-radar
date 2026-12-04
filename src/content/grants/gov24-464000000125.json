@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 전주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,21 +20,25 @@
   ],
   "documents": [],
   "eligibility": [
-    "정부 주거급여 지원에서 제외된 전주시 거주 기준중위소득 60%이하 민간 월세 주택 임차 가구",
-    "국민기초생활보장(생계·의료·주거급여)수급자, 긴급복지(주거비) 지원자, 공공임대주택(국민임대, 영구임대, 매입임대, 전세임대 등) 거주 가구, 사회주택 등 공공지원주택 입주자 지원제외"
+    "정부 주거급여 지원에서 제외된 전주시 거주 기준중위소득 60% 이하 민간 월세 주택 임차 가구"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "enrichedHash": "f4ddefb3382b687f",
+  "exclusions": [
+    "국민기초생활보장(생계·의료·주거급여)수급자",
+    "긴급복지(주거비) 지원자",
+    "공공임대주택(국민임대, 영구임대, 매입임대, 전세임대 등) 거주 가구",
+    "사회주택 등 공공지원주택 입주자"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "주택바우처전주형주거급여",
   "howToApply": [
-    "방문신청"
+    "주소지 동 주민센터 방문신청"
   ],
   "id": "gov24-464000000125",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +57,10 @@
   "sourceId": "464000000125",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 전주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 정부 주거급여 지원에서 제외된 전주시 거주 기준중위소득 60% 이하 민간 월세 주택 임차 가구에게 기초주거급여 4급지 기준임대료 70% 정도의 정액 지원(임차료 지원)",
-    "신청 기간: 상시신청"
+    "정부 주거급여 지원에서 제외된 전주시 거주 기준중위소득 60% 이하 민간 월세 주택 임차 가구를 지원합니다.",
+    "기초주거급여 4급지 기준임대료 70% 정도의 정액을 가구원수별로 가구당 최대 12개월간 지원합니다.",
+    "상시신청 가능하며 주소지 동 주민센터를 방문하여 신청할 수 있습니다."
   ],
   "title": "주택바우처(전주형 주거급여)",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

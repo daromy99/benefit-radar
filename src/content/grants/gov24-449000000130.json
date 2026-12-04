@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 천안시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "사망자가 지급대상임을 증명할 수 있는 서류 (국가유공자증 등) 1부",
+    "사망진단서 등 사망을 확인할 수 있는 서류 1부",
+    "실제로 장례를 실시하는 사람임을 증명할 수 있는 서류 1부",
+    "신청인의 예금통장(계좌번호가 표시된 면) 사본 1부"
+  ],
   "eligibility": [
     "천안시에 주소를 두고 사망한 국가보훈대상자의 유족"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "720bf950c4b9ae47",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "생존애국지사 사망 시 100만 원, 국가보훈대상자 사망 시 50만 원이 지원됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "서북구국가보훈대상자장례비지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "국가유공자 주소지 관할 읍면동 행정복지센터 방문 신청"
   ],
   "id": "gov24-449000000130",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "449000000130",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 천안시에서 안내하는 지원사업입니다.",
-    "지원 내용: 국가보훈대상자 장례비 지원",
-    "신청 기간: 상시신청"
+    "천안시 서북구에서 국가보훈대상자 장례비 지원 사업의 상시 신청을 받고 있습니다.",
+    "지원 대상은 천안시에 주소를 두고 사망한 국가보훈대상자의 유족입니다.",
+    "생존애국지사 사망 시 100만 원, 국가보훈대상자 사망 시 50만 원이 지원됩니다."
   ],
   "title": "(천안시 서북구) 국가보훈대상자 장례비 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

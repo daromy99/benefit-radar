@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 부여군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "보험금 청구서",
+    "개인(신용)정보처리 동의서",
+    "신분증 사본",
+    "통장사본",
+    "항목별 추가서류는 농협손해보험 문의(1644-9666)"
+  ],
   "eligibility": [
     "부여군에 주소지를 둔 현역 군복무 청년"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e15ce01eb7d5b6a7",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "2026. 10. 16. ~ 2027. 10. 15.(1년)입니다.",
+      "q": "보장기간은 어떻게 되나요?"
+    },
+    {
+      "a": "농협손해보험(주) 1 또는 부여군청 안전총괄과 041-830-2321로 문의할 수 있습니다.",
+      "q": "문의처는 어디인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "군복무청년상해보험안내",
   "howToApply": [
-    "방문신청"
+    "방문 및 우편접수"
   ],
   "id": "gov24-457000000159",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +67,10 @@
   "sourceId": "457000000159",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 부여군에서 안내하는 지원사업입니다.",
-    "지원 내용: ㅇ 보장기간 : 2026. 10. 16. ~ 2027. 10. 15.(1년)",
-    "신청 기간: 상시신청"
+    "부여군은 군복무 청년을 대상으로 상해보험을 지원합니다.",
+    "부여군에 주소지를 둔 현역 군복무 청년이 대상입니다.",
+    "신청 기간은 상시신청입니다."
   ],
   "title": "부여군 군복무 청년 상해보험 안내",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

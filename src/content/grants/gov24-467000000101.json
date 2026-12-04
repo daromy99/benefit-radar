@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 군산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "국가보훈대상자임을 증명할 수 있는 서류 1부(국가보훈대상자 또는 유공자증, 국가유공자 증명서, 국가유공자 유족증 또는 유족확인원 등)",
+    "계좌번호가 기재된 통장 사본 1부",
+    "혼인관계증명서, 가족관계증명서(유공자와의 관계 확인용) 또는 제적등본(사망일자 기재) 1부",
+    "사망을 증명할 수 있는 서류 또는 사망자의 유족임을 확인할 수 있는 서류 1부(해당자만)"
+  ],
   "eligibility": [
     "국가보훈대상자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f99fbb7afd79a469",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "관할 읍면동 주민센터에 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국가보훈대상자보훈수당지급",
   "howToApply": [
-    "방문신청"
+    "관할 읍면동 주민센터 방문 신청"
   ],
   "id": "gov24-467000000101",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "467000000101",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 군산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 국가보훈대상자 보훈수당 지급",
-    "신청 기간: 상시신청"
+    "국가보훈대상자를 위한 보훈수당 지급 사업이 상시 진행됩니다.",
+    "군산시 관할 읍면동 주민센터를 방문하여 신청할 수 있습니다.",
+    "자격 증명 서류, 통장 사본, 관계 확인용 서류 등이 필요합니다."
   ],
   "title": "국가보훈대상자 보훈수당 지급",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

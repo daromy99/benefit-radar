@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 전주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "24개월 미만 아이를 양육하면서, 신청일 현재 전주시 관내에 주민등록을 두고 거주하는 장애인"
+  "documents": [
+    "신청인(대리신청인)의 신분증"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "신청일 현재 전주시 관내에 주민등록을 두고 거주하는 사람",
+    "24개월 이하의 영아를 양육하는 장애인가정",
+    "장애인가정의 부 또는 모가 장애인복지법에 따라 등록한 장애인으로 주민등록을 같이 하는 세대",
+    "5.18민주화운동 관련자이면서 장해등급 1급부터 14급까지에 해당하는 사람으로 주민등록을 같이 하는 세대",
+    "국가유공자 중 상이등급 1급부터 7급까지에 해당하는 사람으로 주민등록을 같이 하는 세대"
+  ],
+  "enrichedHash": "fb2a122eb13c84e0",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "자녀 1인당 월 10만 원이며, 생후 24개월까지 최대 2년 지원됩니다.",
+      "q": "지원 금액과 기간은 어떻게 되나요?"
+    },
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인가정양육비용지원",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 동 주민센터 방문"
   ],
   "id": "gov24-464000000119",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +67,10 @@
   "sourceId": "464000000119",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 전주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상",
-    "신청 기간: 상시신청"
+    "전북특별자치도 전주시는 24개월 미만 아이를 양육하는 장애인가정을 대상으로 양육비용을 지원합니다.",
+    "자녀 1인당 월 10만 원의 지원금이 생후 24개월까지 최대 2년간 지급됩니다.",
+    "상시로 주소지 관할 동 주민센터를 방문하여 신청할 수 있습니다."
   ],
   "title": "장애인가정 양육비용 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

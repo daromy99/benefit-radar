@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 태안군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "학부모 신청서",
+    "교복구입 영수증"
+  ],
   "eligibility": [
     "관내 고등학교 신입생(교복 착용학교)"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "enrichedHash": "9cf56d90ecb48879",
+  "exclusions": [
+    "교복 미착용 학교 학생",
+    "다른 법령이나 조례에 따라 지원을 받는 경우",
+    "학부모 또는 보호자가 직장 등에서 지원을 받은 자"
+  ],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "학생 1인당 지역사랑상품권 30만원이며, 교복 자율학교는 동복 구매 시 21만원, 하복 구매 시 9만원이 지원됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "고등학교신입생교복구입비지원",
   "howToApply": [
-    "직접입력"
+    "교복 착용학교에서 지원금 신청서 및 학생 명단 취합 후 군 제출"
   ],
   "id": "gov24-462000000340",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +66,10 @@
   "sourceId": "462000000340",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 태안군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 관내 고등학교 신입생 동·하복 교복 구입비 지원(교복 착용학교)",
-    "신청 기간: 상시신청"
+    "충청남도 태안군에서 관내 고등학교 신입생을 대상으로 교복 구입비를 지원합니다.",
+    "학생 1인당 지역사랑상품권 30만원을 지원하며, 교복 자율학교의 경우 구매 품목에 따라 차등 지원됩니다.",
+    "학부모 신청서와 교복구입 영수증을 준비하여 학교를 통해 신청할 수 있습니다."
   ],
   "title": "고등학교 신입생 교복구입비 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

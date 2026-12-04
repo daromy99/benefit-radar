@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 전주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,20 +20,23 @@
   ],
   "documents": [],
   "eligibility": [
-    "전주시에 출생 신고한 출생아로 출생일 현재 출생아의 부 또는 모가 전주시 관내에 주민등록이 되어 있고 출생아가 주민등록상 동일 세대원인 출생가정"
+    "전주시에 출생 신고한 출생아",
+    "출생일 현재 출생아의 부 또는 모가 전주시 관내에 주민등록이 되어 있는 경우",
+    "출생아가 주민등록상 부 또는 모와 동일 세대원인 출생가정"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4ff200c44a36205d",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출산장려금지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "방문 신청",
+    "출생신고 시 동 주민센터 신청"
   ],
   "id": "gov24-464000000117",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +55,10 @@
   "sourceId": "464000000117",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 전주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 모든 출생아 출생축하금 : 100만원 일시 지급(2026. 1. 1. 이후 출생아부터 적용)",
-    "신청 기간: 상시신청"
+    "전북특별자치도 전주시에서 출산장려금을 지원합니다.",
+    "2026년 1월 1일 이후 출생아부터 모든 출생아에게 출생축하금 100만 원을 일시 지급합니다.",
+    "2025년 12월 31일 이전 출생아와 셋째아 이상 자녀양육비 등은 별도의 기준이 적용됩니다."
   ],
   "title": "출산장려금 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

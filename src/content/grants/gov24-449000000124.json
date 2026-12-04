@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 천안시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,26 +18,40 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "천안시에 거주하는 조부모와 만18세 미만의 손자녀로 구성된 세대(단, 고등학교에 재학중인 아동은 18세 이상이라도 포함), 가정위탁세대는 제외",
-    "지급대상 구분",
-    "ㆍ 조부모와 손자녀가 모두 국민기초생활보장 수급자로 구성된 세대",
-    "ㆍ 손자녀만 국민기초생활보장 수급자인 세대",
-    "ㆍ 차상위계층"
+  "documents": [
+    "신분증",
+    "통장사본"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "eligibility": [
+    "천안시에 거주하는 조부모와 만 18세 미만의 손자녀로 구성된 세대 (단, 고등학교에 재학 중인 아동은 18세 이상이라도 포함)",
+    "조부모와 손자녀가 모두 국민기초생활보장 수급자로 구성된 세대",
+    "손자녀만 국민기초생활보장 수급자인 세대",
+    "차상위계층"
+  ],
+  "enrichedHash": "4ea9a9de3b909add",
+  "exclusions": [
+    "가정위탁세대"
+  ],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "조손가정(18세 미만) 아동 월 8만원을 지원합니다.",
+      "q": "얼마를 지원받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "동남구조손가정수당",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "통합조사팀에서 국민기초생활수급자 신규결정자 중 조손가구 통보 (직권선정, 수시)",
+    "읍면동 행정복지센터 방문 신청"
   ],
   "id": "gov24-449000000124",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -56,10 +70,10 @@
   "sourceId": "449000000124",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 천안시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 조손가정(18세 미만) 아동 월 8만원 지원",
-    "신청 기간: 상시신청"
+    "천안시에 거주하는 조손가정의 아동에게 월 8만 원을 지원합니다.",
+    "상시 신청이 가능하며 읍면동 행정복지센터를 방문하여 신청할 수 있습니다.",
+    "국민기초생활보장 수급자 또는 차상위계층에 해당하는 조손가정이 지원 대상입니다."
   ],
   "title": "(천안시 동남구) 조손가정수당",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

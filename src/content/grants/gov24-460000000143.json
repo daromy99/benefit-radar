@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 홍성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,29 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "기준중위소득 150% 초과가정(첫째아) -산모 홍성군 거주 6개월 이상시 정부지원금(바우처) 및 본인부담금(최대 90%-2주) 지원"
+  "documents": [
+    "산후조리비용 청구서",
+    "산후조리도우미 이용 영수증",
+    "산모 통장사본",
+    "주민등록 등본(산모 홍성군 거주 6개월 확인 용도)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "기준중위소득 150% 초과 가정(첫째아)",
+    "산모가 출산일 이전 홍성군 거주 6개월 이상인 경우"
+  ],
+  "enrichedHash": "0d8b9e46ad4e9113",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "산모신생아건강관리지원확대",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "방문 신청: 거주지 관할 보건소 방문",
+    "온라인 신청: 복지로(http://www.bokjiro.go.kr)"
   ],
   "id": "gov24-460000000143",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +57,10 @@
   "sourceId": "460000000143",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 홍성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 기준중위소득 150% 초과 가정 중(첫째아) 산모가 출산일 이전 홍성군 거주 6개월 이상시",
-    "신청 기간: 상시신청"
+    "충청남도 홍성군에서 산모·신생아 건강관리 지원 사업을 상시 신청받습니다.",
+    "기준중위소득 150% 초과 가정의 첫째아 출산 산모가 출산일 이전 홍성군에 6개월 이상 거주한 경우 정부지원금 및 본인부담금을 지원합니다.",
+    "거주지 관할 보건소를 방문하거나 복지로 홈페이지를 통해 온라인으로 신청할 수 있습니다."
   ],
   "title": "산모·신생아 건강관리 지원(확대)",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

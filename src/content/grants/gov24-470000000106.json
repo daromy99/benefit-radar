@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 남원시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신청서",
+    "문진표",
+    "외국인 등록증 또는 기본증명서"
+  ],
   "eligibility": [
     "남원시 거주 결혼이민자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d331ce1fbc025077",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "구강검진, 스케일링, 불소도포 등 치과 예방 진료에 대한 본인부담금을 지원합니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "결혼이민자구강예방진료지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "관할 보건소, 가족센터, 읍·면·동 주민센터 중 선택하여 방문"
   ],
   "id": "gov24-470000000106",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "470000000106",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 남원시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 결혼이민자에게 구강검진,스케일링,불소도포등 치과 예방 진료에 대한 본인부담금 지원",
-    "신청 기간: 상시신청"
+    "남원시 거주 결혼이민자를 대상으로 구강 예방진료 본인부담금을 지원합니다.",
+    "구강검진, 스케일링, 불소도포 등의 치과 예방 진료를 지원받을 수 있습니다.",
+    "신청 기간은 상시신청이며, 관할 보건소, 가족센터, 읍·면·동 주민센터를 방문하여 신청할 수 있습니다."
   ],
   "title": "결혼이민자 구강 예방진료 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

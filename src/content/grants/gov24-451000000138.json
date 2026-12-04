@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 보령시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,21 +20,21 @@
   ],
   "documents": [],
   "eligibility": [
-    "근로자 이주정착 지원금",
-    "「산업집적활성화 및 공장설립에 관한 법률」에 의거 보령시 관내에 공장 등록 등을 완료하고 정상 가동 중인 기업의 근로자(보령시 관내에 주민등록을 이전한 지 2년 이내)에게 지원"
+    "산업집적활성화 및 공장설립에 관한 법률에 의거 보령시 관내에 공장 등록 등을 완료하고 정상 가동 중인 기업의 근로자",
+    "보령시 관내에 주민등록을 이전한 지 2년 이내인 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "6253c32b63d00f56",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "근로자이주정착지원금지급",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "관할 시청 방문"
   ],
   "id": "gov24-451000000138",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +53,10 @@
   "sourceId": "451000000138",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 보령시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 근로자 이주정착 지원금",
-    "신청 기간: 상시신청"
+    "보령시 관내 등록 공장 기업의 근로자를 위한 이주정착지원금 사업입니다.",
+    "보령시로 주민등록을 이전한 지 2년 이내에 신청해야 합니다.",
+    "지원금은 조건에 따라 전입세대원 1인당 또는 세대당 금액이 달라집니다."
   ],
   "title": "근로자 이주정착지원금 지급",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

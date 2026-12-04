@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 태안군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,40 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신청서",
+    "견적서"
+  ],
   "eligibility": [
     "밭작물 재배위주 농가 중 농기계구입 희망농가"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "enrichedHash": "eb2fc94f55aba6be",
+  "exclusions": [
+    "트랙터, 콤바인, 승용이앙기 등 대형 농기계 지원 제외"
+  ],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "군비 50%, 자담 50%입니다.",
+      "q": "지원 비율은 어떻게 되나요?"
+    },
+    {
+      "a": "농업기계 모델등록 기종 중 소형농기계(16종)입니다.",
+      "q": "어떤 기종이 지원되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "농기계공급지원",
   "howToApply": [
-    "방문신청"
+    "해당 읍면사무소 주민센터 방문 신청 접수"
   ],
   "id": "gov24-462000000308",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +68,10 @@
   "sourceId": "462000000308",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 태안군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 소형농기계 구입비 지원",
-    "신청 기간: 상시신청"
+    "충청남도 태안군에서 밭작물 재배위주 농가를 대상으로 소형농기계 구입비를 지원합니다.",
+    "지원 비율은 군비 50%, 자담 50%로 구성되며 농업기계 모델등록 기종 중 소형농기계(16종)를 대상으로 합니다.",
+    "신청은 상시로 가능하며 해당 읍면사무소에 방문하여 접수할 수 있습니다."
   ],
   "title": "농기계 공급 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

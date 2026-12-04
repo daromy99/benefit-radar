@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 부여군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "출생증명서"
+  ],
   "eligibility": [
     "신생아의 출생일 기준으로 부모 중 어느 한 사람이 군에 주소를 두고 쌍둥이 이상을 출산한 가정",
     "관내 행정복지센터 방문 출생신고한 경우에 한함"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "aa4f81ca6b082e6e",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "다태아 이상 출산 가정에 지역화폐 100만원을 지급합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "다태아출산축하금지원",
   "howToApply": [
-    "방문신청"
+    "주민센터 방문 신청",
+    "출생신고시 출산서비스 통합처리 신청서 작성"
   ],
   "id": "gov24-457000000105",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +65,10 @@
   "sourceId": "457000000105",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 부여군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 다태아 이상 출산 가정에 지역화폐 100만원 지급",
-    "신청 기간: 상시신청"
+    "충청남도 부여군에서 다태아 이상 출산 가정에 지역화폐 100만원을 지원합니다.",
+    "신생아 출생일 기준 부모 중 한 명이 군에 주소를 두고 있어야 합니다.",
+    "상시신청이 가능하며, 관내 행정복지센터에 방문하여 출생신고를 해야 합니다."
   ],
   "title": "다태아 출산축하금 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

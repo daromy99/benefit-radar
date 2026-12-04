@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 군산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,33 @@
   ],
   "documents": [],
   "eligibility": [
-    "실직, 사고, 질병, 단수단전단가스 등의 사유로 위기상황에 처한 저소득 (기준 중위소득 85%이하, 일반재산 152백만원이하, 금융재산 10백만원 이하에 해당하는 가구)"
+    "실직, 사고, 질병, 단수단전단가스 등의 사유로 위기상황에 처한 저소득 가구",
+    "기준 중위소득 85% 이하",
+    "일반재산 152백만원 이하",
+    "금융재산 10백만원 이하"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5a95b44b71479a37",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "생계비(1인 30만원, 2인 50만원, 3인 70만원, 4인 90만원), 주거비(1~2인 20만원, 3~4인 35만원, 5인이상 40만원), 의료비(최대 150만원), 간병비(120만원 이내)를 지원합니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "군산형긴급복지지원",
   "howToApply": [
-    "방문신청"
+    "생계비는 주민센터에 방문하여 신청합니다.",
+    "의료비 등은 병원 사회사업실에 방문하여 신청합니다."
   ],
   "id": "gov24-467000000103",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "467000000103",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 군산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 보건복지부 긴급복지 신청 후 기준초과하여 선정되지 않은 자 중 위기상황에 처한 저소득자",
-    "신청 기간: 상시신청"
+    "군산시에서 위기상황에 처한 저소득자를 대상으로 긴급복지를 지원합니다.",
+    "보건복지부 긴급복지 신청 후 기준초과로 선정되지 않은 자를 대상으로 합니다.",
+    "생계비, 주거비, 의료비, 간병비 등을 지원합니다."
   ],
   "title": "군산형 긴급복지 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 부여군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "부여군에 거주하는등록장애인으로 중위소득 50%이내"
+  "documents": [
+    "취득한 운전면허증 사본 1부",
+    "통장사본 1부",
+    "학원수강료, 검정료 납부 영수증 사본 1부"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "부여군에 거주하는 등록장애인",
+    "중위소득 50% 이내"
+  ],
+  "enrichedHash": "28b2109dacd0efff",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인운전면허취득학원비지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "주민센터 : 해당읍면행정복지센터 방문 신청"
   ],
   "id": "gov24-457000000126",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +56,10 @@
   "sourceId": "457000000126",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 부여군에서 안내하는 지원사업입니다.",
-    "지원 내용: 장애인 운전면허 취득 학원비 지원(500,000원)",
-    "신청 기간: 상시신청"
+    "충청남도 부여군에서 장애인 운전면허 취득 학원비 지원 사업을 안내합니다.",
+    "부여군에 거주하는 등록장애인 중 중위소득 50% 이내인 분들을 대상으로 합니다.",
+    "장애인 운전면허 취득 학원비 500,000원을 지원하며 상시 신청이 가능합니다."
   ],
   "title": "장애인 운전면허 취득 학원비 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

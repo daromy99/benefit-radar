@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 보령시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "사망 당시 보령시에 거주하던 참전유공자 사망 후 3년이내"
+  "documents": [
+    "사망진단서 등 사망을 확인할 수 있는 서류",
+    "가족관계증명서 또는 제적등본(사망자와의 관계를 확인할 수 있는 서류)",
+    "장제를 행한 사람임을 증명할 수 있는 서류",
+    "대상자의 참전유공자증",
+    "신청인의 통장계좌사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "사망 당시 보령시에 거주하던 참전유공자 사망 후 3년 이내"
+  ],
+  "enrichedHash": "d06b50b271c9717a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "사망 후 1회 20만원을 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "참전유공자장제보조비지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터에 방문하여 신청"
   ],
   "id": "gov24-451000000135",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +65,10 @@
   "sourceId": "451000000135",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 보령시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 참전유공자 사망 후 1회 20만원 지원",
-    "신청 기간: 상시신청"
+    "보령시는 참전유공자 사망 후 1회 20만원의 장제보조비를 지원합니다.",
+    "사망 당시 보령시에 거주하던 참전유공자의 사망 후 3년 이내에 신청할 수 있습니다.",
+    "거주지 관할 읍면동 주민센터에 방문하여 상시 신청이 가능합니다."
   ],
   "title": "참전유공자 장제보조비 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

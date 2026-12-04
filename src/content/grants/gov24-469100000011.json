@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 정읍시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,34 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "타 시군구에 1년이상 주소를 두고 있다가, 정읍시에 전입한지 6개월이 경과한 자"
+  "documents": [
+    "전입지원금 지급 신청서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "타 시군구에 1년 이상 주민등록을 두고 있다가 정읍시에 전입한지 6개월이 경과한 자"
+  ],
+  "enrichedHash": "d7b45425c4195a0a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "정읍사랑상품권으로 전입일 기준 6개월 경과 시 20만 원, 1년 경과 시 30만 원을 지급하여 최대 50만 원을 지원합니다.",
+      "q": "지원금은 어떻게 지급되나요?"
+    },
+    {
+      "a": "상시신청이 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전입지원금지급",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "주소지 주민센터 전입신고 시 신청(전입신고일 기준 1년 이내 신청)",
+    "전입 후 6개월 경과 시 정부24 온라인 신청"
   ],
   "id": "gov24-469100000011",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +62,10 @@
   "sourceId": "469100000011",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 정읍시에서 안내하는 지원사업입니다.",
-    "지원 내용: 타 시군구에 1년 이상 주민등록을 두고 있다가 정읍시에 전입한지 6개월이 경과한 자",
-    "신청 기간: 상시신청"
+    "타 시군구에 1년 이상 주소를 두었다가 정읍시로 전입한 자를 지원합니다.",
+    "전입지원금은 정읍사랑상품권으로 최대 50만 원까지 지급됩니다.",
+    "상시 신청이 가능하며 주민센터 방문 또는 정부24를 통해 신청할 수 있습니다."
   ],
   "title": "정읍시 전입지원금 지급",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

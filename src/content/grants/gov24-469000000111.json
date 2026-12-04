@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 정읍시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,43 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "의료비 지원신청서",
+    "진료비 영수증(원본)",
+    "주민등록등본",
+    "입퇴원확인서",
+    "신분증",
+    "통장사본"
+  ],
   "eligibility": [
     "부 또는 모가 정읍시에 주민등록을 둔 생후 6개월 이내의 영아가 입원치료를 받은 경우"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "28e8d33f74a25ff0",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "퇴원일로부터 6개월 이내에 상시 신청 가능합니다.",
+      "q": "언제까지 신청해야 하나요?"
+    },
+    {
+      "a": "최대 50만원 지원됩니다.",
+      "q": "얼마까지 지원받을 수 있나요?"
+    },
+    {
+      "a": "부 또는 모가 보건소를 직접 방문하여 출생아의료비지원 신청서를 작성하여 신청합니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출생아의료비지원",
   "howToApply": [
-    "방문신청"
+    "퇴원일로부터 6개월 이내에 부 또는 모가 보건소에 직접 방문합니다.",
+    "출생아의료비지원 신청서를 작성하여 제출합니다."
   ],
   "id": "gov24-469000000111",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +71,10 @@
   "sourceId": "469000000111",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 정읍시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 생후 6개월 이전 입원치료를 받은 영아로 입원진료비 중 본인부담금 및 비급여(선택진료비 제외)",
-    "신청 기간: 상시신청"
+    "전북특별자치도 정읍시에서 출생아 의료비 지원사업을 상시 신청받고 있습니다.",
+    "생후 6개월 이전에 입원 치료를 받은 영아의 입원진료비를 최대 50만 원까지 지원합니다.",
+    "부 또는 모가 정읍시에 주민등록을 두고 있어야 하며, 퇴원일로부터 6개월 이내에 보건소를 방문하여 신청해야 합니다."
   ],
   "title": "출생아 의료비 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

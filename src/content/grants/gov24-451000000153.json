@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 보령시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,39 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "국가유공자증",
+    "국가유공자 상수도 사용료 감면 신청서 1부"
+  ],
   "eligibility": [
     "「국가유공자 등 예우 및 지원에 관한 법률」 제4조제1항제1호부터 제7호까지 및 제10호에 해당하는 국가유공자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b57b8436fdca7f41",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청이 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "월 2,000원 감면됩니다.",
+      "q": "얼마나 감면받을 수 있나요?"
+    },
+    {
+      "a": "전출입시 재신고 및 재신청이 필요합니다.",
+      "q": "전입하거나 전출할 때 어떻게 해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국가유공자상수도사용료감면",
   "howToApply": [
-    "방문신청"
+    "관할 읍·면·동사무소 방문신청",
+    "전출입시 재신청"
   ],
   "id": "gov24-451000000153",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +67,10 @@
   "sourceId": "451000000153",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 보령시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 국가유공자 상수도 사용료 감면(월 2,000원)",
-    "신청 기간: 상시신청"
+    "충청남도 보령시에서 국가유공자를 대상으로 상수도 사용료를 감면해 드립니다.",
+    "지원 금액은 월 2,000원입니다.",
+    "상시 신청이 가능하며 관할 읍·면·동사무소를 방문하여 신청할 수 있습니다."
   ],
   "title": "국가유공자 상수도 사용료 감면",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

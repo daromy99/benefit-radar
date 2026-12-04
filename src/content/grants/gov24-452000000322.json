@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 아산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,30 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "시술비 청구서(신청인용)",
+    "시술확인서",
+    "처방전",
+    "약제비 영수증",
+    "통장사본",
+    "신분증 (방문 신청 시 지참)"
+  ],
   "eligibility": [
     "난임부부 시술비 지원 대상자 중 난임 시술과 직접적 관련이 있는 원외처방을 받은 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "520d30a777a9afd7",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "난임부부시술비약제비지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "방문 신청 : 아산시 보건소 2층 모자보건팀 (신분증 지참)",
+    "온라인 신청 : 정부24(혜택알리미) (공동인증서 본인인증)"
   ],
   "id": "gov24-452000000322",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +58,10 @@
   "sourceId": "452000000322",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 아산시에서 안내하는 지원사업입니다.",
-    "지원 내용: 난임부부 시술비 약제비 지원",
-    "신청 기간: 상시신청"
+    "아산시에서 난임부부 시술비 약제비 지원 사업을 상시 신청받습니다.",
+    "지원대상은 난임부부 시술비 지원 대상자 중 난임 시술과 직접적 관련이 있는 원외처방을 받은 자입니다.",
+    "일부 본인부담금 및 비급여 약제비에 대해 정부지원금액 한도 내에서 지원합니다."
   ],
   "title": "아산시 난임부부 시술비 약제비 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

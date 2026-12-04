@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 아산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "사망진단서(또는 사망 확인할수 있는 서류)1부",
+    "유족확인서류(주민등록등본, 가족관계증명서, 제적등본 등)1부",
+    "통장사본1부",
+    "국가(참전)유공자 확인원1부."
+  ],
   "eligibility": [
     "참전유공자 유가족"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d2d2b2bab7d2543b",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "사망위로금 10만 원 지급입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "참전유공자사망위로금지급",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "관할 읍면동 행정복지센터 방문 신청"
   ],
   "id": "gov24-452000000111",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "452000000111",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 아산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 참전유공자 사망시 사망위로금 10만 원 지급",
-    "신청 기간: 상시신청"
+    "참전유공자 사망 시 사망위로금 10만 원을 지급합니다.",
+    "지원 대상은 참전유공자 유가족입니다.",
+    "상시로 관할 읍면동 행정복지센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "참전유공자 사망위로금 지급",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 익산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,21 +20,30 @@
   ],
   "documents": [],
   "eligibility": [
-    "출산장려금 지원사업",
-    "출산일 기준 부 또는 모가 1년 이상 익산시에 주민등록을 두고 출산한 가정(타 시군에서 관내로 전입한 경우 거주기간 1년이 지난날부터 12개월 이내에 신청가능)"
+    "출산일 기준 부 또는 모가 1년 이상 익산시에 주민등록을 두고 출산한 가정",
+    "타 시군에서 관내로 전입한 경우 거주기간 1년이 지난날부터 12개월 이내에 신청 가능한 가정"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "39a75417d113e817",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능하며, 출생신고 후 1년 이내에 거주지 주민센터에서 신청해야 합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "첫째아 100만원, 둘째아 200만원, 셋째아 300만원, 넷째아 500만원, 다섯째아 이상 1,000만원이 지원되며, 다태아는 추가로 쌍생아 200만원, 삼생아 이상 300만원이 지원됩니다.",
+      "q": "출산장려금은 자녀 수에 따라 얼마를 받나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출산장려금지원",
   "howToApply": [
-    "방문신청"
+    "출생신고 후 1년 이내 거주지 주민센터 방문 신청"
   ],
   "id": "gov24-468000000134",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +62,10 @@
   "sourceId": "468000000134",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 익산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 출산장려금 지원사업",
-    "신청 기간: 상시신청"
+    "익산시는 출산한 가정을 대상으로 출산장려금을 지원합니다.",
+    "자녀 순서와 다태아 여부에 따라 지원 금액이 다르게 지급됩니다.",
+    "출생신고 후 1년 이내에 거주지 주민센터를 방문하여 신청할 수 있습니다."
   ],
   "title": "출산장려금 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

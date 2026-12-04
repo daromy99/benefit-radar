@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 정읍시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,22 +19,25 @@
     "cash",
     "loan"
   ],
-  "documents": [],
+  "documents": [
+    "신청서 및 동의서(행정정보공동이용 포함)"
+  ],
   "eligibility": [
     "정읍시에 주소지를 둔 18세 이상 45세 이하 청년"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "059f5f76b3470122",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "학자금대출장기연체자신용회복지원",
   "howToApply": [
-    "방문신청||직접입력"
+    "일자리경제과 방문 접수",
+    "이메일 접수(swarthy8965@korea.kr)"
   ],
   "id": "gov24-469000000120",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +56,10 @@
   "sourceId": "469000000120",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 정읍시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 대상자와 한국장학재단 간 채무 분할상환 약정 체결시 초입금(총 채무액의 10% / 한도 100만원) 지원",
-    "신청 기간: 상시신청"
+    "전북특별자치도 정읍시에서 학자금대출 장기연체자의 신용회복을 지원합니다.",
+    "채무 분할상환 약정 체결 시 초입금 또는 성실상환자의 조기상환을 지원합니다.",
+    "정읍시에 주소지를 둔 18세 이상 45세 이하 청년을 대상으로 상시 신청을 받습니다."
   ],
   "title": "학자금대출 장기연체자 신용회복 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

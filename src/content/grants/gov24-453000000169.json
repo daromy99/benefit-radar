@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 서산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,22 +18,21 @@
   ],
   "documents": [],
   "eligibility": [
-    "「장애인연금법」 제2조제4호에 따른 수급자 가운데",
-    "「국민기초생활 보장법」 제2조제2호에 따른 수급자",
-    "「국민기초생활 보장법」 제2조제10호에 따른 차상위계층"
+    "「장애인연금법」 제2조제4호에 따른 수급자",
+    "「국민기초생활 보장법」 제2조제2호에 따른 수급자 또는 같은 법 제2조제10호에 따른 차상위계층"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "701b92fb1e65736a",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인연금급여지급자체",
   "howToApply": [
-    "방문신청"
+    "주민등록지 읍면동행정복지센터 방문"
   ],
   "id": "gov24-453000000169",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +51,10 @@
   "sourceId": "453000000169",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 서산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 장애인 연금을 받고 있는 중증 장애인 중 기초생활수급자 및 차상위 장애인에게 1인당 월 20,000원의 장애인연금 지급",
-    "신청 기간: 상시신청"
+    "장애인 연금을 받는 중증 장애인 중 기초생활수급자 및 차상위계층을 대상으로 합니다.",
+    "1인당 월 20,000원의 장애인연금을 지급합니다.",
+    "신청은 상시 가능하며 주민등록지 읍면동행정복지센터를 방문하여 접수합니다."
   ],
   "title": "장애인연금 급여 지급(자체)",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 전주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,32 @@
   ],
   "documents": [],
   "eligibility": [
-    "농업인"
+    "전주시에 주소를 두고 관내 농지를 1,000㎡이상 경작하는 농업경영체 등록 농업인 (중소형농기계)",
+    "전주시조합공동사업법인에 생산농산물 출하약정·확행농가 및 공선출하회 참여농가 (고소작업차, 과수방제기, 미나리뿌리 세척기)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4cf65fcb50b6184c",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "중소형농기계, 고소작업차, 과수방제기, 미나리뿌리 세척기 구입비를 지원합니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "영농작업환경개선지원",
   "howToApply": [
-    "방문신청"
+    "농지소재지 관할 동주민센터 방문 접수 (중소형농기계)",
+    "시 방문 접수 (고소작업차, 과수방제기)",
+    "전주시조합공동사업법인 접수 (미나리뿌리 세척기)"
   ],
   "id": "gov24-464000000108",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +62,10 @@
   "sourceId": "464000000108",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 전주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 중소형농기계 구입비 지원",
-    "신청 기간: 상시신청"
+    "전북특별자치도 전주시에서 영농작업 환경개선 지원사업을 상시신청으로 진행합니다.",
+    "중소형농기계, 고소작업차, 과수방제기, 미나리뿌리 세척기 구입비를 지원합니다.",
+    "농지소재지 관할 동주민센터, 시, 전주시조합공동사업법인을 통해 방문 접수합니다."
   ],
   "title": "영농작업 환경개선 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 천안시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,34 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "충청남도에 주소를 둔 어린이, 청소년 (만18세 미만)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "2f0487e62d6c1df4",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "충청남도에 주소를 둔 어린이, 청소년 (만18세 미만)입니다.",
+      "q": "지원 대상은 누구인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "어린이청소년교통비지원",
   "howToApply": [
-    "방문신청"
+    "어린이/청소년 알뜰교통카드 읍면동 행정복지센터 발급",
+    "'충남 알뜰교통카드 앱'에서 카드 등록 후 이용 가능"
   ],
   "id": "gov24-449000000536",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +62,10 @@
   "sourceId": "449000000536",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 천안시에서 안내하는 지원사업입니다.",
-    "지원 내용: 시내버스를 이용하는 학생의 요금 할인에 따른 운수업계 손실보상",
-    "신청 기간: 상시신청"
+    "충청남도 천안시에서 어린이 및 청소년 교통비 지원 사업을 안내하고 있습니다.",
+    "충청남도에 주소를 둔 만 18세 미만의 어린이와 청소년을 대상으로 합니다.",
+    "상시 신청이 가능하며 어린이/청소년 알뜰교통카드 발급 및 앱 등록을 통해 이용할 수 있습니다."
   ],
   "title": "어린이 · 청소년 교통비 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

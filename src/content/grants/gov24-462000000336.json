@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 태안군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,24 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "보험대상 농기계(14종)을 소유 또는 관리하는자",
-    "경운기, 트랙터, 콤바인, SS분무기, 관리기, 이앙기, 항공방제기(드론포함), 광역방제기,베일러, 농용굴삭기, 농용동력운반차, 농용로우더, 농업용 리프트, 농용 고소작업차"
+  "documents": [
+    "신청서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "보험대상 농기계(14종)을 소유 또는 관리하는자"
+  ],
+  "enrichedHash": "5acd1c8764c5c3e7",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "농기계종합보험지원",
   "howToApply": [
-    "방문신청"
+    "관내 지역 농협 방문 신청"
   ],
   "id": "gov24-462000000336",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +52,10 @@
   "sourceId": "462000000336",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 태안군에서 안내하는 지원사업입니다.",
-    "지원 내용: * 농기계 종합보험 가입비 지원",
-    "신청 기간: 상시신청"
+    "태안군은 농기계 종합보험 가입비를 지원합니다.",
+    "보험대상 농기계 14종을 소유 또는 관리하는 자가 신청할 수 있습니다.",
+    "방문 신청을 통해 접수할 수 있습니다."
   ],
   "title": "농기계 종합보험 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

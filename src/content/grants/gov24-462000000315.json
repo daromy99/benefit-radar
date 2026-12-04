@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 태안군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,22 +17,35 @@
     "cash",
     "housing"
   ],
-  "documents": [],
-  "eligibility": [
-    "관내 주소지를 두고 있는 저소득 보훈대상자 중 기초주거급여를 받고 있지 않는 무주택 가구"
+  "documents": [
+    "저소득 보훈대상자 주거급여 신청서",
+    "월세 계약서 등 주거관련 서류"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "관내 주소지를 두고 있는 저소득 보훈대상자",
+    "기초주거급여를 받고 있지 않는 무주택 가구"
+  ],
+  "enrichedHash": "4f636d1ff7761a47",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "월 8만원 주거급여를 지원합니다.",
+      "q": "얼마나 지원받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득보훈대상자주거급여지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면사무소 주민센터 방문 신청"
   ],
   "id": "gov24-462000000315",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +64,10 @@
   "sourceId": "462000000315",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 태안군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 저소득 무주택 보훈대상자 : 월 8만원 주거급여 지원",
-    "신청 기간: 상시신청"
+    "충청남도 태안군에서 저소득 보훈대상자를 위한 주거급여 지원사업을 안내합니다.",
+    "관내에 주소를 둔 무주택 보훈대상자 중 기초주거급여 미수급 가구에게 월 8만원의 주거급여를 지원합니다.",
+    "신청은 거주지 관할 읍면사무소에 방문하여 상시로 가능합니다."
   ],
   "title": "저소득 보훈대상자 주거급여 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

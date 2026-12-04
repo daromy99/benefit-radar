@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 보령시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "보습제 지원: 관내에 주민등록(법인주소지)을 두고 실제 거주하고 있는 만 12세 이하 아토피 환아",
-    "의료비 지원: 관내에 주민등록(법인주소지)을 두고 실제 거주하고 있는 만 10세 이하 중증 아토피 환아"
+  "documents": [
+    "의료비 지원 구비서류: 주민등록등본, 진료비 및 약제비 영수증, 처방전, 진료비 세부내역서, 건강보험자격확인서, 통장사본, 질병코드가 포함되어 있는 진단서 혹은 소견서",
+    "보습제 지원 구비서류: 주민등록등본, 질병코드가 포함되어 있는 진단서, 소견서, 진료확인서 중 1부"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "보습제 지원: 보령시 관내에 주민등록을 두고 실제 거주하는 만 12세 이하 아토피 환아",
+    "의료비 지원: 보령시 관내에 주민등록을 두고 실제 거주하는 만 10세 이하 중증 아토피 환아"
+  ],
+  "enrichedHash": "3d2028d3121458dd",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "아토피천식예방관리지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "접수처: 보건소 모자보건팀"
   ],
   "id": "gov24-451000000133",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +55,10 @@
   "sourceId": "451000000133",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 보령시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 아토피 천식 환아 보습제 지원",
-    "신청 기간: 상시신청"
+    "보령시는 관내 아토피 천식 환아를 대상으로 예방관리 지원사업을 운영합니다.",
+    "지원 내용은 보습제 지원 및 중증 아토피 환아 의료비 지원으로 구성됩니다.",
+    "상시 신청이 가능하며 보건소 모자보건팀에 방문하여 신청할 수 있습니다."
   ],
   "title": "아토피 천식 예방관리 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

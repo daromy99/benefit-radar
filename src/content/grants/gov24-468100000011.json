@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 익산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "타 시군구에서 전입한 검진 희망자(18세이상)"
+  "documents": [
+    "신분증 (현 전입주소, 전입날짜 확인)",
+    "주민등록등본 (전입주소 및 날짜가 기재된 신분증으로 대체 가능)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "타 시군구에서 전입한 검진 희망자 (18세 이상)",
+    "1회에 한함"
+  ],
+  "enrichedHash": "b6b752620eb7ad6a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "주말, 공휴일 및 평일 점심시간 12:00 ~ 13:00은 제외되며, 검진 전까지 12시간 공복을 유지해야 합니다.",
+      "q": "검진 시 주의사항이 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전입자무료건강검진",
   "howToApply": [
-    "방문신청"
+    "보건소 방문 후 민원실 접수"
   ],
   "id": "gov24-468100000011",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "468100000011",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 익산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ■ 익산시 전입자 무료 건강감진",
-    "신청 기간: 상시신청"
+    "익산시는 타 시군구에서 전입한 18세 이상 검진 희망자를 대상으로 무료 건강검진을 지원합니다.",
+    "지원 횟수는 1회에 한하며, 간기능 및 혈액학 검사 등 23종의 검진을 받을 수 있습니다.",
+    "보건소에 방문하여 민원실에서 접수할 수 있습니다."
   ],
   "title": "익산시 전입자 무료 건강검진",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

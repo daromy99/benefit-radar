@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 천안시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,39 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "입학일 기준으로 1년 전부터 신청일까지 계속하여 부 또는 모와 함께 천안시에 주민등록을 두고 둘째자녀 이상이 괸외고등학교 입학한 가정"
+  "documents": [
+    "신분증",
+    "입학통지서 또는 재학증명서",
+    "통장 사본",
+    "관외교복비 신청서 (읍면동 행정복지센터 구비서류)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "입학일 기준으로 1년 전부터 신청일까지 계속하여 부 또는 모와 함께 천안시에 주민등록을 둔 가정",
+    "둘째자녀 이상이 교복을 착용하는 관외 고등학교에 입학한 가정",
+    "입학 후 1년 이내에 신청하는 가정",
+    "타 기관 교복비 지원을 받지 않은 경우"
+  ],
+  "enrichedHash": "127b2dbeadc962e4",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "교복비 30만원을 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "상시신청 가능하며, 입학 후 1년 이내에 신청해야 합니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "관외고등학생입학둘째아교복비지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "거주지 관할 읍면동 행정복지센터 방문 신청"
   ],
   "id": "gov24-449000000107",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +69,10 @@
   "sourceId": "449000000107",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 천안시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 둘째 이상 자녀가 교복을 착용하는 관외 고등학교 입학시 교복비 30만원 지원하며",
-    "신청 기간: 상시신청"
+    "천안시는 둘째 이상 자녀가 교복을 착용하는 관외 고등학교에 입학할 경우 교복비를 지원합니다.",
+    "입학일 기준으로 1년 전부터 신청일까지 계속해서 부 또는 모와 함께 천안시에 주민등록을 두고 있어야 합니다.",
+    "입학 후 1년 이내에 거주지 관할 읍면동 행정복지센터를 방문하여 상시 신청할 수 있습니다."
   ],
   "title": "관외 고등학생 입학 둘째아 교복비 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

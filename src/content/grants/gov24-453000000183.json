@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 서산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,24 +18,29 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신청서",
+    "이송처치료 이용 영수증",
+    "통장사본"
+  ],
   "eligibility": [
-    "만 65세이상 기초생활수급권자 노인으로",
-    "주민등록등본상 1인가구 이면서 가족관계증명서상 1촌 직계혈족이 없거나 사망한경우, 혼인관계증명서상 배우자가 없거나 사망한 경우,",
+    "만 65세 이상 기초생활수급권자 노인",
+    "주민등록등본상 1인가구 이면서 가족관계증명서상 1촌 직계혈족이 없거나 사망한 경우, 혼인관계증명서상 배우자가 없거나 사망한 경우",
     "서산시 생활보장위원회에서 심의한 결과 부양가족 전원에 대하여 해체 심사 의결을 받은 사람"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "226110eb0114715a",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "무연고어르신이송처치료지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "이용환자 또는 충남129환자이송센터 환자이송비용을 실비청구"
   ],
   "id": "gov24-453000000183",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +59,10 @@
   "sourceId": "453000000183",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 서산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 서산시에 거주하는 무연고 기초생활수급자 어르신의 응급상황 발생시 사설구급차 이용에 따른 이송처치료 지원",
-    "신청 기간: 상시신청"
+    "서산시에서 무연고 기초생활수급자 어르신을 대상으로 사설구급차 이용에 따른 이송처치료를 지원합니다.",
+    "신청 기간은 상시 신청입니다.",
+    "방문 신청을 통해 이용환자 또는 충남129환자이송센터 환자이송비용을 실비청구할 수 있습니다."
   ],
   "title": "무연고 어르신 이송처치료 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

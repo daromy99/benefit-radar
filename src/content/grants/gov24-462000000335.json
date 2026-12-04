@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 태안군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "❍ 사업대상 : 관내 지역농협(RPC, DSC) 및 농업법인과 삼광벼 계약재배를 체결한 농가",
-    "※ 주소와 대상 농지가 태안군 내에 있는 농가로 한정"
+  "documents": [
+    "약정서",
+    "삼광벼 계약재배 내역",
+    "농가별 계약재배 내역",
+    "농가별 매입실적 내역"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "관내 지역농협(RPC, DSC) 및 농업법인과 삼광벼 계약재배를 체결한 농가",
+    "주소와 대상 농지가 태안군 내에 있는 농가"
+  ],
+  "enrichedHash": "569ea0bec6284fe3",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "매입 시 장려금 5,000원(포/40kg) 지원 (군비 3,000원 / 농협º법인 2,000원 지원)입니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "삼광벼재배면적확대지원",
   "howToApply": [
-    "방문신청"
+    "관내 지역 농협에 방문하여 신청"
   ],
   "id": "gov24-462000000335",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +65,10 @@
   "sourceId": "462000000335",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 태안군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 관내 지역농협과 삼광벼 계약재배 체결농가",
-    "신청 기간: 상시신청"
+    "충청남도 태안군에서 삼광벼 재배면적 확대 지원사업을 진행합니다.",
+    "관내 지역농협 및 농업법인과 삼광벼 계약재배를 체결한 농가를 대상으로 합니다.",
+    "매입 시 장려금을 지원하며 상시 신청이 가능합니다."
   ],
   "title": "삼광벼 재배면적 확대 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

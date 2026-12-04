@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 천안시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -21,20 +21,30 @@
   ],
   "documents": [],
   "eligibility": [
-    "저소득 한부모가족으로 선정된 가구의 초.중.고등학교 재학 자녀"
+    "저소득 한부모가족으로 선정된 가구의 초·중·고등학교 재학 자녀"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d998910ac61dc9e3",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "신청 불필요하며, 대상 자녀를 추출하여 연 2회(3월, 9월) 분할 지급됩니다.",
+      "q": "지원을 받기 위해 따로 신청해야 하나요?"
+    },
+    {
+      "a": "초등학생 50,000원, 중·고등학생 100,000원이 지원됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "한부모가족자녀교육활동비지원",
   "howToApply": [
-    "방문신청"
+    "신청 불필요",
+    "천안시 거주 저소득 한부모 가구의 초·중·고등학생 재학 자녀를 추출하여 연 2회(3월, 9월) 분할 지급"
   ],
   "id": "gov24-449000000118",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +64,10 @@
   "sourceId": "449000000118",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 천안시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 초·중·고등학생 수학여행경비 또는 현장학습경비",
-    "신청 기간: 신청 불필요"
+    "충청남도 천안시에서 저소득 한부모가족의 초·중·고등학생 자녀를 대상으로 교육활동비를 지원합니다.",
+    "초등학생에게는 50,000원, 중·고등학생에게는 100,000원의 수학여행경비 또는 현장학습경비를 지원합니다.",
+    "대상자를 추출하여 연 2회(3월, 9월) 분할 지급하므로 별도의 신청이 불필요합니다."
   ],
   "title": "한부모가족 자녀 교육활동비 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

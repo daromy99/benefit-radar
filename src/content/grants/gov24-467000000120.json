@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 군산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "군산시에 신생아의 출생등록을 한 산모로서, 신생아의 출생일 이전에 1년 이상 군산시에 주민등록된 산모"
+  "documents": [
+    "출산서비스 통합처리 신청서",
+    "통장사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "군산시에 신생아의 출생등록을 한 산모",
+    "신생아의 출생일 이전에 1년 이상 군산시에 주민등록된 산모"
+  ],
+  "enrichedHash": "4cfe36eb5c559fe9",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "기초생활수급권자 산모는 100만원, 그 외 산모는 50만원을 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "산후조리비용지원",
   "howToApply": [
-    "방문신청"
+    "관할 주민센터에 방문하여 신청"
   ],
   "id": "gov24-467000000120",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "467000000120",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 군산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 군산시에 신생아의 출생등록을 한 산모로서, 신생아의 출생일 이전에 1년 이상 군산시에 주민등록된 산모에게 산후조리비용지원",
-    "신청 기간: 상시신청"
+    "군산시에 신생아 출생등록을 하고 출생일 기준 1년 이상 주민등록을 둔 산모에게 산후조리비용을 지원합니다.",
+    "기초생활수급권자 산모는 100만원, 그 외 산모는 50만원을 지원합니다.",
+    "관할 주민센터에 방문하여 출산서비스 통합처리 신청서와 통장사본을 제출하여 상시 신청할 수 있습니다."
   ],
   "title": "산후 조리비용 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

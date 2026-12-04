@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 태안군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "18세 미만 가정위탁가정 아동 (※ 단, 18세 이상의 보호연장 아동은 지원대상임)"
+  "documents": [
+    "가정위탁보호 신청서",
+    "건강보험요양급여내역서(최근3년)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "18세 미만 가정위탁가정 아동",
+    "18세 이상의 보호연장 아동"
+  ],
+  "enrichedHash": "f71b10d10d8d38fb",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "가정위탁보호 신청 후 상담 및 조사 진행하여 책정되는 아동에게 지원하며, 아동 1인당 월 30만원의 양육보조금과 월 6만원의 보호비 추가 지원이 있습니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "가정위탁양육지원",
   "howToApply": [
-    "방문신청"
+    "관할 읍·면사무소 방문하여 신청 및 상담"
   ],
   "id": "gov24-462000000303",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +65,10 @@
   "sourceId": "462000000303",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 태안군에서 안내하는 지원사업입니다.",
-    "지원 내용: 가정위탁보호 신청 후, 상담 및 조사 진행하여 책정되는 아동에게 지원",
-    "신청 기간: 상시신청"
+    "충청남도 태안군에서 가정위탁 양육 지원 사업을 상시 신청받고 있습니다.",
+    "지원 대상은 18세 미만 가정위탁가정 아동 및 18세 이상의 보호연장 아동입니다.",
+    "양육보조금과 보호비 추가 지원 등이 제공되며 관할 읍·면사무소에 방문하여 신청할 수 있습니다."
   ],
   "title": "가정위탁 양육 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

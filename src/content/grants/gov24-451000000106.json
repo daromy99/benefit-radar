@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 보령시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,32 @@
   "eligibility": [
     "참전유공자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b3841a7a2e73a141",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "연 1회 생일이 속한 달에 10만 원을 지원합니다.",
+      "q": "얼마를 지원받나요?"
+    },
+    {
+      "a": "개인 신청절차가 없으며, 참전명예수당 신청 시 자동신청됩니다.",
+      "q": "별도의 생일축하금 신청 절차가 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "생일축하금지원",
   "howToApply": [
-    "신청불필요"
+    "참전명예수당 신청 시 자동신청(별도신청 불필요)",
+    "방문 신청: 거주지 관할 읍면동 주민센터에 방문하여 참전명예수당 신청"
   ],
   "id": "gov24-451000000106",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "451000000106",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 보령시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 참전유공자 생일축하금 : 연 1회 생일이 속한 달 10만원",
-    "신청 기간: 상시신청"
+    "보령시는 참전유공자를 대상으로 생일축하금을 지원합니다.",
+    "연 1회 생일이 속한 달에 10만 원을 지급합니다.",
+    "참전명예수당 신청 시 자동 신청됩니다."
   ],
   "title": "생일축하금 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

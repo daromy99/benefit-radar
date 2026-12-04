@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 군산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,26 +18,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "군산시 지역가입자로 보험료 최저보험료이하 노인 및 장애인세대",
-    "노인세대 : 주민등록상 65세이상 저소득세대",
-    "장애인세대 : 장애인복지법에 의한 등록 장애인이 포함된 세대",
-    "※ 대상자 선정 (국민건강보험공단)",
-    "최저보험료 : 22,000원(노인장기요양보험료 포함)"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "군산시 지역가입자로 보험료 최저보험료 이하 노인 및 장애인세대",
+    "노인세대: 주민등록상 65세 이상 저소득세대",
+    "장애인세대: 장애인복지법에 의한 등록 장애인이 포함된 세대",
+    "최저보험료: 22,000원(노인장기요양보험료 포함)"
+  ],
+  "enrichedHash": "6d3991416bd5e00b",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득층국민건강보험료지원",
   "howToApply": [
-    "신청불필요"
+    "주민센터: 추가 대상자는 주민센터에서 안내 후 신청서 접수",
+    "개인 신청절차 없음: 건강보험공단에서 군산시에 최저보험료 지원대상자 명단 송부하여 군산시에서 대상자 적격여부 확인 후 예산의 범위 내에서 명단 확정"
   ],
   "id": "gov24-467000000102",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -56,10 +58,10 @@
   "sourceId": "467000000102",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 군산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 매월 최저보험료 이하 납부하는 노인 및 장애인세대의 보험료를 국민건강보험공단에 일괄지급",
-    "신청 기간: 상시신청"
+    "매월 최저보험료 이하를 납부하는 노인 및 장애인세대의 보험료를 국민건강보험공단에 일괄지급합니다.",
+    "군산시 지역가입자 중 최저보험료 이하인 노인 및 장애인세대를 지원합니다.",
+    "상시 신청이 가능하며 주민센터 방문 신청 또는 건강보험공단을 통한 절차로 진행됩니다."
   ],
   "title": "저소득층 국민건강보험료 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

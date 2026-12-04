@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 아산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,40 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "선천성 갑상선기능저하증 진단받아 치료를 위해 발생한 의료비 지원이 필요한 신청일 기준 만 19세 미만 환아"
+  "documents": [
+    "신분증",
+    "진단서",
+    "진료비영수증",
+    "진료비세부내역서",
+    "처방전",
+    "약제비영수증",
+    "통장사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "선천성 갑상선기능저하증 진단받아 치료를 위해 발생한 의료비 지원이 필요한 신청일 기준 만 19세 미만 환아",
+    "선천성 갑상선기능저하증 진단 후 보건소에 환아 등록한 자"
+  ],
+  "enrichedHash": "e3666dc063149fbd",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "최대 25만원 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "선천성갑상선기능저하증환아의료비지원",
   "howToApply": [
-    "방문신청"
+    "관할 보건소 방문 신청"
   ],
   "id": "gov24-452000000135",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +68,10 @@
   "sourceId": "452000000135",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 아산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 선천성 갑상선기능저하증 진단 후 보건소에 환아 등록한 이후 치료를 위해 발생한 의료비 최대 25만원 지원",
-    "신청 기간: 상시신청"
+    "선천성 갑상선기능저하증 환아를 위한 의료비 지원 사업입니다.",
+    "보건소에 등록한 환아를 대상으로 치료에 발생한 의료비를 최대 25만원까지 지원합니다.",
+    "신청일 기준 만 19세 미만 환아를 대상으로 상시 신청할 수 있습니다."
   ],
   "title": "선천성 갑상선기능저하증 환아 의료비 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

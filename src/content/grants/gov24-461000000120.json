@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 예산군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,30 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "기초생활수급자(생계,의료) 중 장애 정도가 심한 장애인 분기별 50,000원 지급",
-    "단, 시설입소자 및 장기입원자는 제외"
+  "documents": [
+    "본인 확인 신분증 지참",
+    "중증장애인 교통비 신청서(읍면)"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "eligibility": [
+    "기초생활수급자(생계, 의료) 중 장애 정도가 심한 장애인"
+  ],
+  "enrichedHash": "b0020371b965e9a3",
+  "exclusions": [
+    "시설입소자",
+    "장기입원자",
+    "자동차소유자",
+    "장애인활동지원대상자"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "중증장애인교통비지원",
   "howToApply": [
-    "방문신청"
+    "주소지 행정복지센터 방문 신청"
   ],
   "id": "gov24-461000000120",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +58,10 @@
   "sourceId": "461000000120",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 예산군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 기초생활수급자(생계,의료) 중 장애 정도가 심한 장애인 분기별 50,000원 지급",
-    "신청 기간: 상시신청"
+    "충청남도 예산군에서 중증장애인 교통비를 지원합니다.",
+    "기초생활수급자(생계, 의료) 중 장애 정도가 심한 장애인에게 분기별 50,000원을 지급합니다.",
+    "신청은 주소지 행정복지센터에 방문하여 상시로 할 수 있습니다."
   ],
   "title": "중증장애인 교통비 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

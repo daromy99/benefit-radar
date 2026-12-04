@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 익산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,40 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "2022.1.1.이후 둘째 이상 출산가정(익산시에 거주하며 주민등록있어야 함)"
+  "documents": [
+    "신청서",
+    "신청인(대리신청인) 신분증(주민등록증, 운전면허증, 여권 등)",
+    "가족관계증명서(대리신청 또는 출생신고 완료 후 추후에 신청할 경우 해당)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "2022년 1월 1일 이후 둘째 이상 출산 가정",
+    "익산시에 거주하며 주민등록이 되어 있는 경우"
+  ],
+  "enrichedHash": "f217a5426a2cc08b",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "세대당 월 10만 원이 분기당 지역화폐 다이로움으로 지급됩니다.",
+      "q": "지원금은 어떻게 지급되나요?"
+    },
+    {
+      "a": "둘째는 만 0~3세 최대 36개월, 셋째 이상은 만 0~5세 60개월 동안 지원됩니다.",
+      "q": "지원 기간은 어떻게 되나요?"
+    },
+    {
+      "a": "둘째, 셋째 중복지원은 되지 않으며, 둘째아 출생 후 지원금을 수령 중인 가정이 셋째를 출산한 경우 셋째 기준으로 전환되어 0세부터 재지원됩니다.",
+      "q": "둘째와 셋째 지원을 중복으로 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "다둥이사랑지원금안내",
   "howToApply": [
-    "방문신청"
+    "출생자의 주민등록주소지 읍면동 행정복지센터 방문"
   ],
   "id": "gov24-468100000019",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +70,10 @@
   "sourceId": "468100000019",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 익산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ■ 지원대상 : 2022. 1. 1. 이후 둘째 이상 출산 가정(익산시에 거주하며 주민등록 있는 경우)",
-    "신청 기간: 상시신청"
+    "2022년 1월 1일 이후 둘째 이상을 출산한 익산시 거주 가정을 지원합니다.",
+    "세대당 월 10만 원의 지원금이 분기당 지역화폐 다이로움으로 지급됩니다.",
+    "방문 신청은 출생자의 주민등록 주소지 읍면동 행정복지센터에서 상시 가능합니다."
   ],
   "title": "다둥이사랑지원금 안내",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

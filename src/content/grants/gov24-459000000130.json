@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 청양군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,25 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "외국인등록증",
+    "가족관계등록부 등"
+  ],
   "eligibility": [
     "다문화가족"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "37f9fee61e1c44bf",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "다문화가족국제특송료ems지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청 (기타 : 우체국)"
   ],
   "id": "gov24-459000000130",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "459000000130",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 청양군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 다문화가정 국제특송료(1회당 30kg/ 연 2회) 지원",
-    "신청 기간: 상시신청"
+    "충청남도 청양군에서 다문화가족을 위한 국제특송료(EMS) 지원 사업을 상시 신청받고 있습니다.",
+    "다문화가정 국제특송료는 1회당 30kg, 연 2회 지원됩니다.",
+    "방문 신청을 통해 접수할 수 있습니다."
   ],
   "title": "다문화가족 국제특송료(EMS) 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

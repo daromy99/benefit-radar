@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 익산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,33 @@
   ],
   "documents": [],
   "eligibility": [
-    "익산시에 주소를 두고 벼농사에 종사하는 경영체(타 시․군에서 경작하는 벼재배 농지 포함)"
+    "익산시에 주소를 두고 벼농사에 종사하는 경영체 (타 시·군에서 경작하는 벼재배 농지 포함)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f597d74c112b0ebd",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "100,000원/ha이며 초과분은 자부담입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "농지소재지(공익직불제 관할) 읍·면·동에 방문하여 신청합니다.",
+      "q": "신청은 어디서 하나요?"
+    },
+    {
+      "a": "바이오농업과(063-859-5248)로 문의할 수 있습니다.",
+      "q": "문의처는 어디인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "벼육묘용상토지원",
   "howToApply": [
-    "방문신청"
+    "농지소재지(공익직불제 관할) 읍·면·동에 방문 신청"
   ],
   "id": "gov24-468000000124",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "468000000124",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 익산시에서 안내하는 지원사업입니다.",
-    "지원 내용: 1. 신청시기 : 2~3월 경 * 계획에 따라 달라질 수 있음",
-    "신청 기간: 상시신청"
+    "익산시에 주소를 두고 벼농사에 종사하는 경영체를 대상으로 벼 육묘용 상토 구입비를 지원합니다.",
+    "지원 기준은 100,000원/ha이며 초과분은 자부담이고, 시비 50%와 자담 50%로 구성됩니다.",
+    "신청 기간은 상시신청(2~3월 경, 계획에 따라 달라질 수 있음)이며 농지소재지 읍·면·동에 방문하여 신청합니다."
   ],
   "title": "벼 육묘용 상토 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

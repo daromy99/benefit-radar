@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 익산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,42 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "주민등록초본",
+    "진단서(4주미만 접수불가)",
+    "초진 진료차트",
+    "보험금청구서",
+    "개인정보동의서",
+    "입퇴원확인서 등"
+  ],
   "eligibility": [
     "익산시에 주민등록이 되어있는 모든 시민(외국인 포함)"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "enrichedHash": "68cc1044297049e2",
+  "exclusions": [
+    "피보험자의 고의, 범죄행위, 심신상실, 정신질환, 경기용 등으로 인한 사고는 지급이 제한됩니다"
+  ],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "초진 4주 이상 진단 시 보험금 청구가 가능합니다.",
+      "q": "어떤 경우에 보험금을 청구할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "익산시민자전거보험혜택안내",
   "howToApply": [
-    "직접입력"
+    "사고발생 후 DB손해보험 유선접수(1899-7751)",
+    "필요서류 작성 후 보험사 제출",
+    "보험사 심의 후 보험금 지급"
   ],
   "id": "gov24-468100000026",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +70,10 @@
   "sourceId": "468100000026",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 익산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ■ 보험보장내용 : 초진 4주 이상 진단시 (보험금 청구 가능)",
-    "신청 기간: 상시신청"
+    "익산시에 주민등록이 되어있는 모든 시민(외국인 포함)을 대상으로 자전거보험 혜택을 제공합니다.",
+    "사고 발생 시 초진 4주 이상 진단 시 보험금 청구가 가능합니다.",
+    "상시 신청이 가능하며 DB손해보험을 통해 유선 접수 후 서류를 제출합니다."
   ],
   "title": "익산시민 자전거보험 혜택 안내",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

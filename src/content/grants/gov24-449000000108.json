@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 천안시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,29 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "통장사본",
+    "출산서비스 통합처리 신청서"
+  ],
   "eligibility": [
     "영아의 출생월 기준으로 6개월전부터 신청일까지 계속하여 천안시에 주민등록을 두고 거주하고 있는 가정",
-    "(단, 출생신고 전 6개월 자격 기준이 미달인 대상은 천안시에 출생등록 후 6개월 되는 시점 이후 신청 가능 )"
+    "출생신고 전 6개월 자격 기준이 미달인 대상은 천안시에 출생등록 후 6개월 되는 시점 이후 신청 가능",
+    "조례 공포일 25.12.22. 이후 신청자",
+    "천안시에 출생신고한 아동"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4fa64897e1f550f4",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출생축하금지원",
   "howToApply": [
-    "방문신청"
+    "주소지 읍면동 행정복지센터 방문신청"
   ],
   "id": "gov24-449000000108",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +57,10 @@
   "sourceId": "449000000108",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 천안시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 첫째아 100만원, 둘째아 100만원, 셋째아 이상 1,000만원(5년 분할지급-5년간 계속하여 천안시 거주하여야 함) ",
-    "신청 기간: 상시신청"
+    "충청남도 천안시에서 출생축하금을 지원합니다.",
+    "첫째아와 둘째아는 각 100만원, 셋째아 이상은 1,000만원을 5년 분할지급합니다.",
+    "방문 신청을 통해 접수할 수 있습니다."
   ],
   "title": "출생축하금 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

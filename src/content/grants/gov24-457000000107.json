@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 부여군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "청일 현재 관내에 주민등록을 두고 거주하고 있는 국제결혼가정 자녀와 중도입국자녀 중 만 25세 이하의 대학 입학자"
+  "documents": [
+    "지원 신청서",
+    "입학 확인 가능 서류",
+    "통장사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "관내에 주민등록을 두고 거주하고 있는 국제결혼가정 자녀와 중도입국자녀 중 만 25세 이하의 대학 입학자"
+  ],
+  "enrichedHash": "689e2aaccd3fe5bc",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국제결혼가정자녀대학입학준비금지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터 방문 신청"
   ],
   "id": "gov24-457000000107",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +56,10 @@
   "sourceId": "457000000107",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 부여군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상: 관내 국제결혼가정 자녀와 중도입국자녀 중 만 25세 이하의 자녀",
-    "신청 기간: 상시신청"
+    "충청남도 부여군에서 국제결혼가정 및 중도입국자녀 중 대학 입학자를 지원합니다.",
+    "대학 입학자에게 입학준비금 50만원을 지원합니다.",
+    "신청기간은 상시신청이며, 거주지 관할 읍면동 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "국제결혼가정 자녀 대학 입학준비금 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

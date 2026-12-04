@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 예산군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "참전유공자 배우자로서 예산군에 주민등록을 두고 거주하는 자(소득·재산·연령 제한 없음)"
+  "documents": [
+    "수당지급대상자 등록신청서",
+    "사망한 참전유공자의 참전유공자증 사본",
+    "사망자의 배우자임을 확인할 수 있는 서류",
+    "통장사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "참전유공자 배우자로서 예산군에 주민등록을 두고 거주하는 자"
+  ],
+  "enrichedHash": "5cf21f4465b726a5",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "소득·재산·연령 제한 없음",
+      "q": "소득이나 연령 제한이 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "참전유공자배우자복지수당지급",
   "howToApply": [
-    "방문신청"
+    "관할 주민센터 방문 신청"
   ],
   "id": "gov24-461000000129",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "461000000129",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 예산군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 보훈수당 지원 : 참전유공자배우자복지수당",
-    "신청 기간: 상시신청"
+    "충청남도 예산군은 참전유공자 배우자복지수당을 지원합니다.",
+    "예산군에 주민등록을 두고 거주하는 참전유공자 배우자가 상시 신청할 수 있습니다.",
+    "관할 주민센터에 방문하여 신청하실 수 있습니다."
   ],
   "title": "참전유공자 배우자복지수당 지급",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

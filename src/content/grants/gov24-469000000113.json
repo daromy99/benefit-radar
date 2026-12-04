@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 정읍시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "건강검진 영수증",
+    "건강검진 결과서",
+    "예방접종 영수증등"
+  ],
   "eligibility": [
     "정읍시 가족센터에 소속된 근로계약체결 아이돌보미"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "fddf0f0941c3545a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "1순위 독감 예방접종(독감 무료 예방접종 비대상자), 2순위 전염성질환 관련 예방접종 또는 검진비용(독감 무료 예방접종 대상자), 기타 일반 건강검진비용 순으로 우선순위가 있습니다.",
+      "q": "지원 항목에 우선순위가 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "아이돌보미건강검진비지원",
   "howToApply": [
-    "방문신청"
+    "정읍시 가족센터 방문 신청"
   ],
   "id": "gov24-469000000113",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "469000000113",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 정읍시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원기준 : 아이돌보미 1인당 5만원 이내 지원",
-    "신청 기간: 상시신청"
+    "정읍시 가족센터 소속 아이돌보미를 대상으로 건강검진비를 지원합니다.",
+    "지원 금액은 아이돌보미 1인당 5만원 이내이며 급여 계좌로 지급됩니다.",
+    "독감 예방접종, 전염성질환 예방접종 및 검진비, 일반건강검진비를 지원합니다."
   ],
   "title": "아이돌보미 건강검진비 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

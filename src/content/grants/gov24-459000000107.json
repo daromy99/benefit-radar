@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 청양군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,20 +20,21 @@
   ],
   "documents": [],
   "eligibility": [
-    "부 또는 모와 자녀가 청양군에 거주하고, 0~5세 셋째이후 영유아"
+    "부 또는 모와 자녀가 청양군에 거주",
+    "0~5세 셋째 이후 영유아"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "66113e36b68b1203",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "셋째이후영유아양육비지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "읍면 주민센터 방문"
   ],
   "id": "gov24-459000000107",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +53,10 @@
   "sourceId": "459000000107",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 청양군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 0~5세 셋째이후 영유아 월 10만원 지원",
-    "신청 기간: 상시신청"
+    "충청남도 청양군에서 셋째 이후 영유아 양육비를 지원합니다.",
+    "0세부터 5세까지의 셋째 이후 영유아에게 월 10만 원을 지원합니다.",
+    "상시로 읍면 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "셋째이후 영유아 양육비 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

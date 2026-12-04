@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 정읍시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,24 +18,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "장수축하물품 지원",
-    "지원대상 : 지원일 기준 100세 도래 어르신",
-    "대상기준 : 지원일 현재 정읍시에 1년 이상 계속하여 주민등록을 두고 거주하는 장수어르신"
+  "documents": [
+    "장수축하물품 지원 신청서",
+    "(필요시)신청 위임장(위임자 및 수임자 신분증 사본)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "지원일 기준 100세 도래 어르신",
+    "지원일 현재 정읍시에 1년 이상 계속하여 주민등록을 두고 거주하는 장수어르신"
+  ],
+  "enrichedHash": "03151b2f705c8a4f",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "100세이상어르신장수축하물품지원",
   "howToApply": [
-    "방문신청"
+    "주소지 읍면동주민센터 방문 신청(거동불편시 위임신청 가능)"
   ],
   "id": "gov24-469100000027",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +56,10 @@
   "sourceId": "469100000027",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 정읍시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 장수축하물품 지원",
-    "신청 기간: 연중(100세 도래 예정 어르신은 생일달 한달 전부터 신청 가능)"
+    "정읍시는 100세 이상 어르신을 대상으로 장수축하물품을 지원합니다.",
+    "지원일 현재 정읍시에 1년 이상 계속하여 주민등록을 두고 거주하는 100세 도래 어르신이 대상입니다.",
+    "연중 신청할 수 있으며 100세 도래 예정 어르신은 생일달 한달 전부터 신청 가능합니다."
   ],
   "title": "100세 이상 어르신 장수축하물품 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

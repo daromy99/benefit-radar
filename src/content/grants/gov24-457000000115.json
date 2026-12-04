@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 부여군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,30 @@
   ],
   "documents": [],
   "eligibility": [
-    "독립유공자 및 유족"
+    "독립유공자 및 유족",
+    "애국지사 유족 중 국가유공자증 소지자(선순위자)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "96ac71883536e659",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "신청 불필요하며, 애국지사 유족 중 국가유공자증 소지자(선순위자)에 대해 지원대상자 선정 및 지원이 이루어집니다.",
+      "q": "신청 방법이 어떻게 되나요?"
+    },
+    {
+      "a": "설, 추석 명절에 10만원 현금이 지원됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "독립유공자유족명절위문금지원",
   "howToApply": [
     "신청불필요"
   ],
   "id": "gov24-457000000115",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +60,10 @@
   "sourceId": "457000000115",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 부여군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 독립유공자(유족) 명절 위문품 지원",
-    "신청 기간: 상시신청"
+    "충청남도 부여군에서 독립유공자 및 유족을 대상으로 명절 위문금을 지원합니다.",
+    "설과 추석 명절에 부여군 관내 독립유공자 및 유족에게 10만원 현금이 지원됩니다.",
+    "애국지사 유족 중 국가유공자증 소지자(선순위자)를 대상으로 하며 별도의 신청 절차는 없습니다."
   ],
   "title": "독립유공자(유족) 명절 위문금 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

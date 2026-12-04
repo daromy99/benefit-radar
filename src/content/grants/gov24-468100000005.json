@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 익산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "익산사랑신청서1부",
+    "개인정보·행정정보공동이용 동의서 각 1부"
+  ],
   "eligibility": [
     "전입신고일 기준 1년 이전부터 타 시군구에 주민등록을 두고 있다가 익산시로 전입한 익산시 소재 고등학교 및 대학교(원) 재학생"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "enrichedHash": "bc7430babe7d2a19",
+  "exclusions": [
+    "전입세대 전입장려금과 중복지원 불가"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "주소전입학생지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "거주지 읍면동 행정복지센터 방문 신청",
+    "익산시 통합예약시스템 홈페이지 신청"
   ],
   "id": "gov24-468100000005",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +56,10 @@
   "sourceId": "468100000005",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 익산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상 : 전입신고일 기준 1년 이전부터 타 시군구에 주민등록을 두고 있다가 익산시로 전입한 익산시 소재 고등학교 및 대학교(원) 재학생",
-    "신청 기간: 상시신청"
+    "익산시로 전입한 관내 고등학교 및 대학교(원) 재학생에게 지원금을 지급합니다.",
+    "최초학기 30만원, 이후 학기별 10만원씩 고등학생 최대 80만원, 대학(원)생 최대 100만원을 지원합니다.",
+    "전입일로부터 1년 이내에 신청할 수 있습니다."
   ],
   "title": "주소전입 학생 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

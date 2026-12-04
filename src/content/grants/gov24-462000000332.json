@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 태안군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,27 @@
   "eligibility": [
     "관내 주소지를 두고 있는 저소득 보훈대상자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a41abf869e23e7ea",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "언제 신청할 수 있나요?"
+    },
+    {
+      "a": "거주지 읍면사무소에 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "보훈의료카드",
   "howToApply": [
-    "방문신청"
+    "거주지 읍면사무소 주민센터 방문 신청"
   ],
   "id": "gov24-462000000332",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +59,10 @@
   "sourceId": "462000000332",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 태안군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 저소득 보훈대상자 : 연 30만원 건강생활수당 지원(보훈의료카드 제작)",
-    "신청 기간: 상시신청"
+    "태안군은 관내 거주하는 저소득 보훈대상자를 위해 보훈의료카드를 제작합니다.",
+    "연 30만 원의 건강생활수당을 지원하는 사업입니다.",
+    "거주지 읍면사무소를 방문하여 상시 신청할 수 있습니다."
   ],
   "title": "태안군 보훈의료카드",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

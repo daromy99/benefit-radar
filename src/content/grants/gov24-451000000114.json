@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 보령시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,30 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신청서",
+    "개인정보 동의서",
+    "주민등록 등초본",
+    "어업경영체 등록 확인서",
+    "통장사본",
+    "건강보험자격득실확인서"
+  ],
   "eligibility": [
     "다른 지자체 도시지역에서 1년 이상 거주 후 보령시 농어촌지역으로 전입한 세대주(어업경영체등록자)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e132910d5627c5c6",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "귀어업인정착금지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "주소지 관할 읍면동사무소 방문 신청",
+    "전입 후 1년 이내 신청"
   ],
   "id": "gov24-451000000114",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +58,10 @@
   "sourceId": "451000000114",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 보령시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 전입 후 1년 이내에 귀어세대 당 50만원 지급",
-    "신청 기간: 상시신청"
+    "보령시는 다른 지자체 도시지역에서 1년 이상 거주 후 전입한 어업경영체등록자 세대주를 대상으로 합니다.",
+    "전입 후 1년 이내에 귀어세대 당 50만원을 지원합니다.",
+    "주소지 관할 읍면동사무소를 방문하여 상시 신청할 수 있습니다."
   ],
   "title": "귀어업인 정착금 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

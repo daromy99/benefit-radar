@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 익산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,25 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "지원대상 : 익산시에 주소를 두고 우렁이 농법 실천 벼 재배 농업인"
+  "documents": [
+    "보조금교부신청서 및 사업계획서",
+    "청렴이행서약서 및 관리카드 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "익산시에 주소를 두고 우렁이 농법 실천 벼 재배 농업인"
+  ],
+  "enrichedHash": "208c1aed5ca2be6f",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "우렁이지원",
   "howToApply": [
-    "방문신청"
+    "농지소재지 관할 읍면동행정복지센터 방문 신청"
   ],
   "id": "gov24-468000000135",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "468000000135",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 익산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 신청기간: 3월중(*계획에 따라 변경될 수 있음) ",
-    "신청 기간: 상시신청"
+    "익산시에 주소를 두고 우렁이 농법을 실천하는 벼 재배 농업인을 지원합니다.",
+    "벼 제초용 우렁이 구입 비용을 지원하며, 300,000원/ha 범위 내로 초과분은 자부담입니다.",
+    "신청은 농지소재지 읍면동 행정복지센터에 방문하여 할 수 있습니다."
   ],
   "title": "우렁이 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

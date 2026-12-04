@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 논산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "산모기준 통장사본",
+    "주민등록초본",
+    "주민등록등본 또는 출생증명서"
+  ],
   "eligibility": [
     "산모신생아건강관리 서비스 이용 대상자중 서비스 종료된 산모"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4e532417a63c0139",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "산모신생아건강관리 서비스 종료 후 본인부담금 90%, 최대 40만원을 지원합니다.",
+      "q": "얼마나 지원받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "산후조리도우미본인부담금지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "관할 보건소 방문 신청"
   ],
   "id": "gov24-454000000102",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "454000000102",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 논산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 산모신생아건강관리 서비스 종료 후 본인부담금90%, 최대 40만원 지원",
-    "신청 기간: 상시신청"
+    "충청남도 논산시에서 산후조리도우미 본인부담금 지원 사업을 상시 신청받고 있습니다.",
+    "산모신생아건강관리 서비스 이용 대상자 중 서비스가 종료된 산모를 지원합니다.",
+    "서비스 종료 후 본인부담금의 90%, 최대 40만원을 지원합니다."
   ],
   "title": "산후조리도우미 본인부담금 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

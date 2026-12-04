@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 서천군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -22,18 +22,20 @@
   "eligibility": [
     "보호아동을 위탁하고 있는 가정"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "3cafa77729ebda9e",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "가정위탁아동양육보조금지원",
   "howToApply": [
-    "방문신청"
+    "아동 주소지 읍면동 행정복지센터 방문 신청",
+    "아동 주소지 읍면동 행정복지센터에서 가정위탁 상담지 접수 후 아동보호전담요원이 위탁신청 가정조사",
+    "가정위탁 신청서 작성 및 위탁가정 양성교육 이수 후 서천군 사례결정위원회 심의를 통해 가정위탁책정"
   ],
   "id": "gov24-458000000106",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +54,10 @@
   "sourceId": "458000000106",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 서천군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 가정위탁 아동에게 1인당 월 32만원 지원",
-    "신청 기간: 상시신청"
+    "충청남도 서천군에서 가정위탁 아동에게 1인당 월 32만원의 양육보조금을 지원합니다.",
+    "보호아동을 위탁하고 있는 가정이 지원 대상입니다.",
+    "가정위탁책정아동만 해당되며 별도 신청은 불요합니다."
   ],
   "title": "가정위탁아동 양육보조금 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

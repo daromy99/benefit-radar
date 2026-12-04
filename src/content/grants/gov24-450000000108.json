@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 공주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "감면신청서",
+    "수급자임을 확인할 수 있는 자료(생략가능)",
+    "신분증"
+  ],
   "eligibility": [
     "국민기초생활보장 수급자(생계, 의료)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "86435ae410450108",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "월 5,000원까지 상수도 요금이 감면됩니다.",
+      "q": "얼마나 지원받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "기초생활수급자상수도요금감면",
   "howToApply": [
-    "방문신청"
+    "신분증, 상수도요금고지서 지참",
+    "읍면동 행정복지센터 방문"
   ],
   "id": "gov24-450000000108",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "450000000108",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 공주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 기초생활수급자에게 월 5,000원까지 상수도 요금 감면",
-    "신청 기간: 상시신청"
+    "충청남도 공주시에서 기초생활수급자를 대상으로 상수도 요금을 감면합니다.",
+    "생계 및 의료 급여 수급자가 신청할 수 있으며, 월 최대 5,000원까지 감면받을 수 있습니다.",
+    "상시 신청이 가능하며 읍면동 행정복지센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "기초생활수급자 상수도요금 감면",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

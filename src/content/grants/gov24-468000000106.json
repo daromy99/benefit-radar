@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 익산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "가축전엽병 발생 등에 다른 살처분 및 페사축 발생 대상 농가"
+  "documents": [
+    "랜더링 처리 확인서",
+    "사업자등록증",
+    "전자세금계산서",
+    "랜더링처리 사진"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "가축전염병 발생 등에 따른 살처분 및 폐사축 발생 대상 농가"
+  ],
+  "enrichedHash": "bd3038dae418d113",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "소각랜더링처리비지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "가축 살처분 명령이 떨어진 후 랜더링 확인서 지참 후 시군구에 신청"
   ],
   "id": "gov24-468000000106",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +56,10 @@
   "sourceId": "468000000106",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 익산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 가축전염병 발생 등 살처분 가축 발생시 랜더링 처리비 지원",
-    "신청 기간: 상시신청"
+    "가축전염병 발생 등에 따른 살처분 및 폐사축 발생 대상 농가를 지원합니다.",
+    "가축전염병 발생 시 살처분 가축 발생에 대한 랜더링 처리비를 지원하는 사업입니다.",
+    "신청 기간은 상시 신청으로 진행됩니다."
   ],
   "title": "소각랜더링처리비 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

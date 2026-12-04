@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 전주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,25 +20,25 @@
   ],
   "documents": [],
   "eligibility": [
-    "수도요금 감면(매달6,450원감면)",
-    "국민기초생활보장법 에따른 수급자 중 생계급여, 의료급여 수급자(장애인 감면 과 중복감면불가)",
-    "장애인복지법에 따른 등록된 장애의 정도가 심한 장애인(기초생활 감면 과 중복감면불가)",
+    "국민기초생활보장법에 따른 수급자 중 생계급여, 의료급여 수급자",
+    "장애인복지법에 따른 등록된 장애의 정도가 심한 장애인",
     "전주시에 주민등록을 두고, 2명의 자녀를 둔 가정 중 1명이상의 자녀가 만19세 미만인 가정",
-    "수도요금 감면(매달12,900원감면)",
     "전주시에 주민등록을 두고, 3명 이상의 자녀를 둔 가정 중 1명 이상의 자녀가 만 19세 미만인 가정"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "enrichedHash": "2c53a39b9aff4893",
+  "exclusions": [
+    "장애인 감면과 기초생활 감면은 중복감면불가"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "수도요금감면",
   "howToApply": [
-    "방문신청"
+    "주민등록지 주민센터 방문접수(신분증지참)"
   ],
   "id": "gov24-464000000134",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -57,10 +57,10 @@
   "sourceId": "464000000134",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 전주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○수도요금 감면(매달6,450원감면)",
-    "신청 기간: 상시신청"
+    "전주시에서 대상자별로 매달 수도요금을 감면해 주는 사업입니다.",
+    "기초생활수급자, 심한 장애인, 다자녀 가정 등이 지원 대상에 포함됩니다.",
+    "주민등록지 주민센터에 신분증을 지참하여 상시 방문 접수할 수 있습니다."
   ],
   "title": "전주시 수도요금 감면",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

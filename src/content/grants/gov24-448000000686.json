@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 단양군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,34 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "통장사본"
+  ],
   "eligibility": [
     "관내 주민등록을 두고 실제 거주하는 만83세 이상 어르신",
-    "일몰제 조례개정: 1942.12.31.이전 출생자까지 지급(2026년도 적용)"
+    "1942.12.31.이전 출생자까지 지급(2026년도 적용)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "07533221cb2d21dd",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매월 20일에 지급됩니다.",
+      "q": "지원금은 언제 지급되나요?"
+    },
+    {
+      "a": "83세 이상 어르신에게는 월 30,000원, 100세 이상은 월 100,000원이 지원됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장수수당지급",
   "howToApply": [
-    "방문신청"
+    "해당 주소지 읍면사무소 방문신청"
   ],
   "id": "gov24-448000000686",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +64,10 @@
   "sourceId": "448000000686",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 단양군에서 안내하는 지원사업입니다.",
-    "지원 내용: 지급액 : 83세 이상 어르신에게 매월 20일 월 30,000원 지원(100세 이상은 월 100,000원)",
-    "신청 기간: 상시신청"
+    "충청북도 단양군에서 관내 주민등록을 두고 실제 거주하는 만 83세 이상 어르신을 대상으로 장수수당을 지급합니다.",
+    "83세 이상 어르신에게는 매월 20일 월 30,000원이 지원되며, 100세 이상은 월 100,000원이 지원됩니다.",
+    "신청은 상시 가능하며 해당 주소지 읍면사무소에 방문하여 신청할 수 있습니다."
   ],
   "title": "장수수당 지급",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

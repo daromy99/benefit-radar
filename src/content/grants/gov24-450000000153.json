@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 공주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "신청일 기준, 등본상 공주시 1년이상 거주하고 있는 임산부"
+  "documents": [
+    "주민등록초본",
+    "임신확인서 1부",
+    "기초생활수급자, 차상위계층증명서 (저소득층)",
+    "외국인등록증, 가족관계증명서 (외국인 임산부)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "신청일 기준, 등본상 공주시 1년 이상 거주하고 있는 임산부"
+  ],
+  "enrichedHash": "eac7a2cf4a6ada0a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "공주페이 지역화폐로 지급되며 의료기관과 약국에서 사용하실 수 있습니다.",
+      "q": "지원금은 어떻게 지급되나요?"
+    },
+    {
+      "a": "지급일 기준 2년이며, 미사용 집행잔액은 자동 소멸됩니다.",
+      "q": "사용 기간은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임신출산건강관리비용지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "방문 및 온라인 신청"
   ],
   "id": "gov24-450000000153",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +66,10 @@
   "sourceId": "450000000153",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 공주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 임신·출산 관련 건강관리 비용지원",
-    "신청 기간: 상시신청"
+    "충청남도 공주시는 임산부를 위한 임신·출산 건강관리 비용을 지원합니다.",
+    "의료기관과 약국에서 발생하는 본인부담금을 기초수급자 및 차상위는 100만 원, 그 외는 50만 원까지 공주페이로 지원합니다.",
+    "신청 기간은 임신일부터 분만일(출산일) 이내이며 상시 신청할 수 있습니다."
   ],
   "title": "임신·출산 건강관리 비용지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

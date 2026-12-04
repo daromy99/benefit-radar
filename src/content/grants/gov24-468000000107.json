@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 익산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,34 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "출생일부터 지원일까지 계속 익산시 거주자(부모 중 1인과 함께)"
+  "documents": [
+    "육아용품 구입 영수증"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "출생일부터 지원일까지 계속 익산시 거주자 (부모 중 1인과 함께)"
+  ],
+  "enrichedHash": "eee4bfb57d8bc791",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능하며, 출생 후 1년 이내에 신청해야 합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "다이로움 화폐로 100,000원이 지원됩니다.",
+      "q": "지원금은 어떻게 지급되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출생아첫째둘째육아용품구입비지원",
   "howToApply": [
-    "방문신청"
+    "육아용품 구입 영수증 지참",
+    "거주지 주민센터 방문 신청 (출생 후 1년 이내 신청)"
   ],
   "id": "gov24-468000000107",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +64,10 @@
   "sourceId": "468000000107",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 익산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 육아용품 구입비 100,000원 지원(다이로움 화폐)",
-    "신청 기간: 상시신청"
+    "익산시에 거주하는 출생아 부모를 대상으로 육아용품 구입비를 지원합니다.",
+    "출생아 1인당 100,000원을 다이로움 화폐로 지원합니다.",
+    "출생 후 1년 이내에 거주지 주민센터를 방문하여 신청할 수 있습니다."
   ],
   "title": "출생아(첫째,둘째) 육아용품 구입비 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 논산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신청서",
+    "국가보훈등록증 또는 국가유공자확인증",
+    "신분증",
+    "통장사본 등"
+  ],
   "eligibility": [
     "국가유공자 등 예우 및 지원에 관한 법률에 따른 전몰군경 및 순직군경의 유족, 전상군경, 공상군경, 무공수훈자, 특수임무수행자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e0b8c4ad536af22f",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "월 10만원 지급됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "보훈명예수당",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "주소지 관할 주민센터 방문 신청"
   ],
   "id": "gov24-454000000125",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "454000000125",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 논산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 전몰·순직군경유족,전상·공상군경, 무공수훈자, 특수임무수행자에게 월10만원 지급",
-    "신청 기간: 상시신청"
+    "충청남도 논산시에서 보훈명예수당을 상시신청으로 지원합니다.",
+    "전몰·순직군경유족, 전상·공상군경, 무공수훈자, 특수임무수행자에게 월 10만 원을 지급합니다.",
+    "주소지 관할 주민센터를 방문하여 신청할 수 있습니다."
   ],
   "title": "보훈명예수당",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

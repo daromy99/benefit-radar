@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 홍성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "신청일 기준 충남도 내 거주자, 소득초과(기준중위소득 180% 이상)로 정부지원에서 제외된 법률혼, 사실혼 난임부부"
+  "documents": [
+    "난임부부 시술비 확대 지원 신청서 및 개인정보동의서",
+    "난임 진단서",
+    "주민등록등본(행정정보공동이용망 확인 가능)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "신청일 기준 충남도 내 거주자",
+    "소득초과(기준중위소득 180% 이상)로 정부지원에서 제외된 법률혼, 사실혼 난임부부"
+  ],
+  "enrichedHash": "0dd2aabf172b58b9",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "난임부부시술비확대지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "방문 신청 (여성 주소지 관할 보건소)",
+    "정부24 및 e보건소 온라인 신청"
   ],
   "id": "gov24-460000000134",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +56,10 @@
   "sourceId": "460000000134",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 홍성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 신청일 기준 충남도 내 거주자로 소득초과(기준중위소득 180% 이상)로 정부지원에서 제외된 법률혼, 사실혼 난임부부의 난임 시술비 지원 ",
-    "신청 기간: 상시신청"
+    "충청남도 홍성군에서 소득기준을 초과하여 정부지원에서 제외된 난임부부의 시술비를 확대 지원합니다.",
+    "본인부담금의 90% 및 배아동결비, 착상유도제, 유산방지제 등 비급여 일부를 지원합니다.",
+    "상시 신청이 가능하며 방문 신청 또는 정부24, e보건소를 통해 접수할 수 있습니다."
   ],
   "title": "난임부부 시술비 확대 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

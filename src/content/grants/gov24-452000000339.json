@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 아산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,25 +18,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "지원대상: 신청일 기준으로 아산시에 출생신고를 하여 주민등록을 두고 출생 후 6개월이 지나지 않은 영아에 대해, 출산일 기준으로 12개월 전부터 신청일까지 계속하여 아산시에 주민등록이 되어있는 부 또는 모",
-    "선정기준",
-    "기초생활수급권자: 300만원 지원",
-    "그 밖의 지원대상: 100만원 지원"
+  "documents": [
+    "출산서비스 통합처리 신청서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "신청일 기준으로 아산시에 출생신고를 하여 주민등록을 두고 출생 후 6개월이 지나지 않은 영아",
+    "출산일 기준으로 12개월 전부터 신청일까지 계속하여 아산시에 주민등록이 되어있는 부 또는 모"
+  ],
+  "enrichedHash": "6f1cad0b87bb22d0",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "기초생활수급권자는 300만 원, 그 밖의 지원 대상은 100만 원을 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "출생일 기준 6개월 이내에 상시 신청 가능합니다.",
+      "q": "신청 기간은 언제까지인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "산후관리비지원",
   "howToApply": [
-    "방문신청"
+    "출생일 기준 6개월 이내에 읍면동 행정복지센터 방문 신청",
+    "출생신고 시 출산서비스 통합처리 신청서 제출로 한 번에 신청"
   ],
   "id": "gov24-452000000339",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -55,10 +65,10 @@
   "sourceId": "452000000339",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 아산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 산후관리비 지원",
-    "신청 기간: 상시신청"
+    "아산시는 출생 후 6개월이 지나지 않은 영아를 둔 부 또는 모를 대상으로 산후관리비를 지원합니다.",
+    "지원 금액은 기초생활수급권자 300만 원, 그 밖의 지원 대상 100만 원입니다.",
+    "신청은 출생일 기준 6개월 이내에 읍면동 행정복지센터를 방문하거나 출생신고 시 통합처리 신청서로 가능합니다."
   ],
   "title": "산후관리비 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 서천군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,34 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "서천군 주소지를 둔 만65세 이상 고혈압, 당뇨병 진단자"
+  "documents": [
+    "개인 정보동의서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "서천군 주소지를 둔 만 65세 이상 고혈압, 당뇨병 진단자"
+  ],
+  "enrichedHash": "7efbf7f9b8be8768",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "월 1회 최대 3,000원 지원되며, 조기처방으로 청구될 경우 월 2회까지 인정됩니다.",
+      "q": "지원 금액과 횟수는 어떻게 되나요?"
+    },
+    {
+      "a": "상시신청 가능하며 예산 소진 시 지원 서비스가 종료됩니다.",
+      "q": "신청은 언제 할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "고혈압당뇨병환자약제비지원",
   "howToApply": [
-    "방문신청"
+    "관내 협약 약국 중 약국을 지정하여 방문",
+    "개인 정보동의서 작성 후 본인 부담금 지원 신청"
   ],
   "id": "gov24-458000000105",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +62,10 @@
   "sourceId": "458000000105",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 서천군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 서천군 주소지를 둔 만65세 이상 고혈압, 당뇨병 환자에게 약제비 본인부담금 최대 3,000원 지원",
-    "신청 기간: 상시신청"
+    "서천군 주소지를 둔 만 65세 이상 고혈압 및 당뇨병 환자를 대상으로 약제비 본인부담금을 지원합니다.",
+    "관내 협약한 지정 약국에서 월 1회 최대 3,000원을 지원받을 수 있습니다.",
+    "신청 기간은 상시신청이며 예산 소진 시 지원 서비스가 종료됩니다."
   ],
   "title": "고혈압·당뇨병 환자 약제비 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

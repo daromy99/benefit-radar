@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 전주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "치매로 진단받지 않은 60세 이상 주민등록상 전주시민(1년 이내 검진이력이 있는 자 제외)"
+  "documents": [
+    "신분증",
+    "주민등록등본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "치매로 진단받지 않은 60세 이상 주민등록상 전주시민",
+    "1년 이내 검진이력이 있는 자 제외"
+  ],
+  "enrichedHash": "1870c4af14d2e952",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "연 1회 치매조기검진(선별검사, 진단검사, 감별검사) 시 발생하는 본인부담금을 지원하며, 감별검사의 경우 본인부담금 최대 8만원을 지원합니다.",
+      "q": "지원 내용은 무엇인가요?"
+    },
+    {
+      "a": "관내 치매검진 협약의료기관 40개소이며, 자세한 기관은 보건소 홈페이지를 참조하시기 바랍니다.",
+      "q": "검사기관은 어디인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "치매무료검진지원",
   "howToApply": [
-    "방문신청"
+    "전주시 치매검진 협약의료기관 40개소 방문 신청 (신분증, 주민등록등본 지참)"
   ],
   "id": "gov24-464000000130",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "464000000130",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 전주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 기 간: 연중",
-    "신청 기간: 상시신청"
+    "치매로 진단받지 않은 60세 이상 주민등록상 전주시민을 대상으로 합니다.",
+    "연 1회 치매조기검진 시 발생하는 본인부담금을 지원합니다.",
+    "관내 치매검진 협약의료기관 40개소에 방문하여 신청할 수 있습니다."
   ],
   "title": "치매 무료검진 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

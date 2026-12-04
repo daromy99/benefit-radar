@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 청양군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,25 +16,30 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신청서",
+    "통장사본",
+    "진단서, 입원확인서, 진료비내역서",
+    "간병확인서 또는 간병비내역서, 간병업체 사업자등록증 등"
+  ],
   "eligibility": [
     "질병, 실직, 재해 등으로 생활의 어려움을 겪고 있는 복지사각지대 저소득층",
     "일반재산: 농어촌재산기준 이하(130,000천원)",
     "금융재산: 10,000천원+기준중위소득 150%",
     "소득기준: 기준중위소득 이하"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c5cb9335b52b61de",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "복지사각지대해소지원금제공",
   "howToApply": [
-    "방문신청"
+    "주소지 읍면사무소 방문 신청"
   ],
   "id": "gov24-459000000116",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +58,10 @@
   "sourceId": "459000000116",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 청양군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 의료비 300만원 이내",
-    "신청 기간: 상시신청"
+    "충청남도 청양군에서 복지사각지대 해소를 위한 지원금을 상시 신청받습니다.",
+    "질병, 실직, 재해 등으로 생활에 어려움을 겪는 저소득층을 대상으로 합니다.",
+    "의료비, 주거환경개선비, 생계비, 간병비, 해산비 등을 지원합니다."
   ],
   "title": "복지사각지대해소 지원금 제공",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

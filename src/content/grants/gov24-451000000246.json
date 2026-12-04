@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 보령시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,22 +17,41 @@
     "cash",
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "관내 고등학교 신입생 : 1,700여명"
+  "documents": [
+    "교복구입비 지원 신청서"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "eligibility": [
+    "관내 고등학교(6개교) 신입생",
+    "학생의 부모, 보호자, 본인"
+  ],
+  "enrichedHash": "ca56eb4aa12747cf",
+  "exclusions": [
+    "기 자부담으로 구입한 학생들의 교복 구입비 보전 불가"
+  ],
+  "faq": [
+    {
+      "a": "1인 35만원 내로 지원됩니다.",
+      "q": "지원금액은 얼마인가요?"
+    },
+    {
+      "a": "학생, 학부모 개인계좌로 지급 불가하며, 지원받은 교복 구입비는 학교별 계약한 교복업체에 일괄 지급됩니다.",
+      "q": "학생이나 학부모 개인계좌로 직접 받을 수 있나요?"
+    },
+    {
+      "a": "해당 학교장에게 방문하여 신청서를 제출하면 됩니다.",
+      "q": "신청은 어디로 해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "고등학교신입생교복비지원",
   "howToApply": [
-    "방문신청"
+    "집중기간 신청 및 상시신청 가능",
+    "학교장에게 방문하여 신청서 제출"
   ],
   "id": "gov24-451000000246",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +70,10 @@
   "sourceId": "451000000246",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 보령시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 관내 고등학교 신입생 교복비 지원",
-    "신청 기간: 집중기간 신청 및 상시신청"
+    "충청남도 보령시에서 관내 고등학교 신입생을 대상으로 교복비를 지원합니다.",
+    "1인당 35만원 내의 금액을 현물로 지원하며, 교육기관에 대한 보조금 방식으로 지급됩니다.",
+    "지원받은 교복 구입비는 학교별 계약한 교복업체에 일괄 지급되며 학생이나 학부모 개인계좌로는 지급되지 않습니다."
   ],
   "title": "고등학교 신입생 교복비 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

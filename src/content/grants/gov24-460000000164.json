@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 홍성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,24 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신분증"
+  ],
   "eligibility": [
     "다른 시군구에서 홍성군으로 최초 전입한 세대의 세대주"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "cab1fe9b00405bbe",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전입세대지원",
   "howToApply": [
-    "방문신청"
+    "전입신고 후 주소지 행정복지센터 방문 수령"
   ],
   "id": "gov24-460000000164",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +52,10 @@
   "sourceId": "460000000164",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 홍성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 3만원 상품권 지원",
-    "신청 기간: 상시신청"
+    "다른 시군구에서 홍성군으로 최초 전입한 세대의 세대주를 지원합니다.",
+    "3만원 상품권과 태극기 1세트를 지원합니다.",
+    "전입신고 후 주소지 행정복지센터를 방문하여 상시 신청할 수 있습니다."
   ],
   "title": "전입 세대 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

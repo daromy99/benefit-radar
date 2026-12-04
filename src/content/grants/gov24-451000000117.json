@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 보령시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,20 +20,21 @@
   ],
   "documents": [],
   "eligibility": [
-    "건강보험료 월 부과금액이 국민건강보험법에 따라 보건복지부장관이 고시한 최저 보험료 이하인 세대에 해당하는 노인·장애인·한부모세대 등 지원"
+    "건강보험료 월 부과금액이 국민건강보험법에 따라 보건복지부 장관이 고시한 최저 보험료 이하인 세대에 해당하는 노인·장애인·한부모세대 등"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "3982617194608083",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득층국민건강보험료지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청 절차 없음",
+    "국민건강보험공단(보령서천지사)에서 지원 대상자 명단 발췌 및 관리"
   ],
   "id": "gov24-451000000117",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +53,10 @@
   "sourceId": "451000000117",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 보령시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 건강보험료 월 부과금액이 국민건강보험법에 따라 보건복지부 장관이 고시한 최저보험료 이하인 저소득층 지원",
-    "신청 기간: 상시신청"
+    "충청남도 보령시에서 저소득층을 위한 국민건강보험료 지원 사업을 상시 신청으로 운영합니다.",
+    "건강보험료 월 부과금액이 보건복지부 장관이 고시한 최저보험료 이하인 노인, 장애인, 한부모세대 등을 지원합니다.",
+    "국민건강보험공단에서 대상자를 산출하여 자동 신청하므로 개인이 따로 신청할 절차가 없습니다."
   ],
   "title": "저소득층 국민건강보험료 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 정읍시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "수학여행비 지원 신청서",
+    "수학여행비 납부영수증",
+    "재학증명서(납부영수증으로 재학여부 확인 불가 시)",
+    "통장사본"
+  ],
   "eligibility": [
     "기초생활수급자(생계, 의료) 고등학생 중 테마식 현장학습(수학여행) 참여자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "fc57d53bf9bf2e99",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "테마식현장학습수학여행비지원고등학생",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "주소지 읍면동주민센터 방문 신청"
   ],
   "id": "gov24-469000000115",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +56,10 @@
   "sourceId": "469000000115",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 정읍시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상 : 기초생활수급자(생계, 의료) 고등학생 중 수학여행 참여자",
-    "신청 기간: 상시신청"
+    "정읍시에서 고등학생을 대상으로 테마식 현장학습(수학여행)비를 지원합니다.",
+    "지원 대상은 기초생활수급자(생계, 의료) 중 수학여행 참여 고등학생입니다.",
+    "테마식 현장학습(수학여행)비 중 200,000원 이내의 자부담금을 1인당 지원합니다."
   ],
   "title": "테마식 현장학습(수학여행)비 지원(고등학생)",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

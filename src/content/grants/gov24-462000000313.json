@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 태안군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,23 +18,34 @@
     "loan",
     "housing"
   ],
-  "documents": [],
-  "eligibility": [
-    "최근 7년이내에 혼인신고한 18세 이상 45세 이하 신혼부부로서 구매또는 전세자금대출을 받은 무주택 가구",
-    "부부합산 중위소득 180% 이하자"
+  "documents": [
+    "주민등록등본",
+    "혼인관계증명서",
+    "임대차 계약서 사본",
+    "금융권발행 주택자금대출 및 이자납부내역 확인 서류",
+    "(부부)의 지방세 세목별(재산세) 과세 증명서(전국기준)",
+    "(부부) 소득확인서류 : 건강보험료 납부내역 또는 소득금액증명원 등",
+    "(부부) 건강보험자격득실확인서",
+    "통장사본 및 신분증"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "최근 7년 이내에 혼인신고한 18세 이상 45세 이하 신혼부부",
+    "구매 또는 전세자금대출을 받은 무주택 가구",
+    "부부합산 중위소득 180% 이하 자"
+  ],
+  "enrichedHash": "138f0f0757820923",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "신혼부부주택자금구매전세대출이자지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "주소지 읍면사무소 방문 접수"
   ],
   "id": "gov24-462000000313",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +64,10 @@
   "sourceId": "462000000313",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 태안군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 주택 구매 / 전세자금 대출 이자 최대 100만원 이내 지원",
-    "신청 기간: 상시신청"
+    "충청남도 태안군에서 신혼부부 주택자금 대출이자 지원사업을 상시신청으로 접수합니다.",
+    "주택 구매 또는 전세자금 대출 이자를 최대 100만원 이내로 지원합니다.",
+    "최근 7년 이내 혼인신고한 18세 이상 45세 이하 무주택 신혼부부가 대상입니다."
   ],
   "title": "신혼부부 주택자금(구매,전세) 대출이자 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 정읍시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,30 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "펫보험 가입비 지원사업 청구서",
+    "입양확인서",
+    "보험가입 증서",
+    "동물등록증 사본",
+    "신분증(주민등록증ㆍ운전면허증 등)",
+    "입금받을 통장사본",
+    "반려견 입양 전 교육 수료증"
+  ],
   "eligibility": [
     "정읍시 동물보호소 內 유실ㆍ유기동물을 입양 후 펫 보험에 가입한 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d9b997f42b1963e7",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "펫보헙가입비지원사업",
   "howToApply": [
-    "방문신청||직접입력"
+    "정읍시 농업기술센터 축산과 동물보호팀으로 방문신청 또는 등기우편 발송(정읍시 정우남로 282, 본관 2층 축산과)"
   ],
   "id": "gov24-469100000021",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +58,10 @@
   "sourceId": "469100000021",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 정읍시에서 안내하는 지원사업입니다.",
-    "지원 내용: 정읍시 동물보호소에서 보호하는 유기견을 입양하면 반려동물 펫보험 가입비 및 보험료 15만원 지원",
-    "신청 기간: 상시신청"
+    "정읍시 동물보호소 유기견 입양자를 대상으로 펫보험 가입비 및 보험료 15만원을 지원합니다.",
+    "상시신청이 가능하며, 정읍시 동물보호소에서 유실·유기동물을 입양 후 펫 보험에 가입한 자가 신청할 수 있습니다.",
+    "정읍시 농업기술센터 축산과 동물보호팀으로 방문신청 및 등기우편 발송을 통해 접수합니다."
   ],
   "title": "펫 보헙 가입비 지원사업",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

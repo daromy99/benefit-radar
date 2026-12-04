@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 전주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,24 +16,40 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "보건복지부 의사상자 심사위원회 결정에 따라 의사상자 또는 유족으로 최종 결정된 자로",
-    "전주시에 주소를 두고, 전주시 의사상자 예우 및 지원에 관한 조례에 제6조에 따라 지원 신청서를 작성하여",
-    "제출한 의사자 유족 및 의상자 본인"
+  "documents": [
+    "의사상자 수당 신청서",
+    "주민등록 등초본",
+    "가족관계증명서",
+    "의사상자 증명서",
+    "통장사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "보건복지부 의사상자 심사위원회 결정에 따라 의사상자 또는 유족으로 최종 결정된 자",
+    "전주시에 주소를 둔 자",
+    "전주시 의사상자 예우 및 지원에 관한 조례 제6조에 따라 지원 신청서를 작성하여 제출한 의사자 유족 및 의상자 본인"
+  ],
+  "enrichedHash": "c9ffc3f676aae617",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "의사자 유족은 10만 원, 의상자 1~6등급은 8만 원, 의상자 7~9등급은 4만 원이 매월 지급됩니다.",
+      "q": "수당은 얼마가 지급되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "의사상자수당",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "전주시청 복지환경국 생활복지과"
   ],
   "id": "gov24-464000000114",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +68,10 @@
   "sourceId": "464000000114",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 전주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ㅇ 의사자 유족 및 의상자 본인에게 의사상자 수당 매월 지급",
-    "신청 기간: 상시신청"
+    "전북특별자치도 전주시에서 의사상자 유족 및 의상자 본인에게 의사상자 수당을 매월 지급합니다.",
+    "보건복지부 의사상자 심사위원회에서 최종 결정되고 전주시에 주소를 둔 자가 신청할 수 있습니다.",
+    "지급 금액은 등급에 따라 의사자 유족 10만 원, 의상자 1~6등급 8만 원, 7~9등급 4만 원입니다."
   ],
   "title": "의사상자수당",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

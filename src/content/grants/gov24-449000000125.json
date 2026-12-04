@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 천안시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신청자 신분증",
+    "신청서 1부",
+    "개인정보 제공 및 활용 동의서 1부",
+    "출생증명서 1부",
+    "등 · 초본 상세 각 1부",
+    "여성장애인 본인 명의 입금 계좌 통장 사본"
+  ],
   "eligibility": [
     "신생아 출생일 기준 6개월 전부터 신청일까지 계속 천안시에 주민등록을 둔 여성장애인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f3b9aff2a226dcf4",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "심한 장애는 150만원이며, 보건복지부 여성장애인 출산비용지원사업으로 지원받은 경우 차액을 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "동남구여성중증장애인출산지원금추가지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "주소지 읍면동 주민센터 방문 신청"
   ],
   "id": "gov24-449000000125",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +68,10 @@
   "sourceId": "449000000125",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 천안시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 여성장애인 출산비용 지원",
-    "신청 기간: 상시신청"
+    "천안시는 신생아 출생일 기준 6개월 전부터 신청일까지 계속 주소를 둔 여성장애인을 대상으로 출산지원금을 추가 지원합니다.",
+    "심한 장애의 경우 150만 원을 지원하며, 보건복지부 여성장애인 출산비용지원사업으로 지원받은 경우 차액을 지원합니다.",
+    "신청은 상시 가능하며 주소지 읍면동 주민센터를 직접 방문하여 접수할 수 있습니다."
   ],
   "title": "(천안시 동남구) 여성중증장애인 출산지원금 추가 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

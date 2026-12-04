@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 서산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,25 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "가정위탁아동확인서"
+  ],
   "eligibility": [
     "가정위탁 아동"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "9ab07545152d8390",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "가정위탁보호아동양육보조금지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "가정위탁아동 책정 시 자동지급"
   ],
   "id": "gov24-453000000180",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +55,10 @@
   "sourceId": "453000000180",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 서산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 가정위탁 아동 양육수당 월 26만원",
-    "신청 기간: 상시신청"
+    "충청남도 서산시에서 가정위탁보호아동 양육보조금 지원 사업을 안내합니다.",
+    "지원 대상은 가정위탁 아동이며, 가정위탁 아동 양육수당으로 월 26만원을 지원합니다.",
+    "상시신청 가능하며, 가정위탁아동 책정 시 자동지급되므로 별도의 개인 신청 절차가 없습니다."
   ],
   "title": "가정위탁보호아동 양육보조금 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

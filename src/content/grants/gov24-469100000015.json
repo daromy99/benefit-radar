@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 정읍시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "근로능력평가 진단서 및 진료기록지",
+    "의료비 영수증",
+    "진료비 세부내역서",
+    "통장사본"
+  ],
   "eligibility": [
     "18세이상 64세이하 기초수급 신규신청자 및 기존수급자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b08fbc7c76a4b9b6",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "근로능력평가용진단의료비지원",
   "howToApply": [
-    "방문신청"
+    "읍/면/동 주민센터로 근로능력평가용 진단 의료비 지원 신청"
   ],
   "id": "gov24-469100000015",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +55,10 @@
   "sourceId": "469100000015",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 정읍시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 근로능력평가용 진단 의료비 지원",
-    "신청 기간: 상시신청"
+    "근로능력평가용 진단 의료비를 지원하여 기초수급자의 가계부담을 덜어줍니다.",
+    "18세 이상 64세 이하의 기초수급 신규신청자 및 기존수급자를 대상으로 합니다.",
+    "상시로 읍/면/동 주민센터에서 신청할 수 있습니다."
   ],
   "title": "근로능력평가용 진단의료비 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

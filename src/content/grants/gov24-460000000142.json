@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 홍성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "출생신고일 또는 전입일부터 3개월이 되는 날까지 계속하여 부,모, 자녀 모두 홍성군에 주민등록이 되어있으며",
-    "생후27개월 이하인 셋째아 이상 자녀를 양육하는 가정(지급완료 시까지 주소 유지 필요)"
+  "documents": [
+    "출산서비스 통합처리 신청서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "출생신고일 또는 전입일부터 3개월이 되는 날까지 계속하여 부, 모, 자녀 모두 홍성군에 주민등록이 되어 있는 경우",
+    "생후 27개월 이하인 셋째아 이상 자녀를 양육하는 가정",
+    "지급 완료 시까지 주소를 유지해야 함"
+  ],
+  "enrichedHash": "77f5cf7cf4863b1a",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "육아지원금지원",
   "howToApply": [
-    "방문신청"
+    "주소지 읍면 행정복지센터 방문 신청"
   ],
   "id": "gov24-460000000142",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -49,14 +52,14 @@
   ],
   "seriesKey": null,
   "source": "gov24",
-  "sourceHash": "3a11d3ed67963d2e",
+  "sourceHash": "77f5cf7cf4863b1a",
   "sourceId": "460000000142",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 홍성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 셋째아 이상 양육가정에 월 15만원씩 24회 지급",
-    "신청 기간: 상시신청"
+    "충청남도 홍성군에서 육아지원금 지원 사업을 진행합니다.",
+    "셋째아 이상 양육가정에 월 15만원씩 24회를 지급합니다.",
+    "상시로 방문 신청할 수 있습니다."
   ],
   "title": "육아지원금 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

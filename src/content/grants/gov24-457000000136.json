@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 부여군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "부여군에 주소를 둔 출산(예정) 여성 농업인"
+  "documents": [
+    "농가도우미 이용신청서",
+    "출생(예정)증빙서 등",
+    "농가도우미 지원금 청구서",
+    "통장 사본 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "부여군에 주소를 둔 출산 또는 출산예정 여성 농업인"
+  ],
+  "enrichedHash": "c0d51d1a73e2529c",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능하며, 출산(예정)일 기준으로 출산 전 90일부터 출산 후 90일까지 180일 기간 중 신청할 수 있습니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "최대 45일간 도우미를 이용할 수 있습니다.",
+      "q": "도우미 지원 일수는 최대 며칠인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "농가도우미지원",
   "howToApply": [
-    "방문신청"
+    "지원신청서 작성",
+    "주소지 읍면사무소에 방문하여 제출"
   ],
   "id": "gov24-457000000136",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +67,10 @@
   "sourceId": "457000000136",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 부여군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 사업대상 : 군내거주 출산 또는 출산예정 여성농업인",
-    "신청 기간: 상시신청"
+    "부여군에 거주하는 출산 또는 출산예정 여성농업인을 대상으로 농가 도우미를 지원합니다.",
+    "출산 전 90일부터 출산 후 90일까지의 기간 중 최대 45일간 도우미를 이용할 수 있습니다.",
+    "지원신청서를 작성하여 주소지 읍면사무소에 방문하여 신청할 수 있습니다."
   ],
   "title": "농가 도우미 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

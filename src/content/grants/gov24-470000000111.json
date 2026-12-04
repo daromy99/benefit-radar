@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 남원시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,25 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "노인, 장애인, 한부모가정, 저소득세대 중 보건복지부가 정한 최소건강보험료 이하인 세대"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "98ff9cdaf41e4e9a",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득주민국민건강보험료지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "국민건강보험공단 일괄통보 후 대상자 선별"
   ],
   "id": "gov24-470000000111",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +55,10 @@
   "sourceId": "470000000111",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 남원시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 노인, 장애인, 한부모가정, 저소득세대 중 보건복지부가 정한 최소건강보험료 이하인 세대 지원",
-    "신청 기간: 상시신청"
+    "노인, 장애인, 한부모가정, 저소득세대 중 보건복지부가 정한 최소건강보험료 이하인 세대를 지원합니다.",
+    "신청 기간은 상시신청입니다.",
+    "개인 신청 절차 없이 국민건강보험공단 일괄통보 후 대상자를 선별합니다."
   ],
   "title": "저소득주민 국민건강보험료 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

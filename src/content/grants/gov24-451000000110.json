@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 보령시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "지원신청서(최초 1회)",
+    "진단서",
+    "진료비 영수증 원본",
+    "진료비 세부내역서",
+    "본인명의 통장사본"
+  ],
   "eligibility": [
     "HIV감염인 및 에이즈 환자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "0ebbe3997437bb31",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "HIV감염인 및 에이즈 환자가 신청할 수 있습니다.",
+      "q": "누가 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "에이즈치료비지원",
   "howToApply": [
-    "방문신청"
+    "환자 본인 직접 청구 또는 진료 받은 해당 의료기관 대리 청구"
   ],
   "id": "gov24-451000000110",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +65,10 @@
   "sourceId": "451000000110",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 보령시에서 안내하는 지원사업입니다.",
-    "지원 내용: 실명 등록된 HIV 감염인 및 에이즈 환자 본인부담금 진료비 지원",
-    "신청 기간: 상시신청"
+    "보령시에서 실명 등록된 HIV 감염인 및 에이즈 환자를 대상으로 진료비 본인부담금을 지원합니다.",
+    "지원 신청은 상시로 가능하며, 환자 본인 또는 진료받은 의료기관을 통해 청구할 수 있습니다.",
+    "정확한 지원 금액과 상세 조건은 공식 공고에서 최종 확인이 필요합니다."
   ],
   "title": "에이즈 치료비 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

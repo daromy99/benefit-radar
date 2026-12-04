@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 천안시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신청인 신분증",
+    "신청인(장례를 실시한 자)의 통장사본",
+    "사망진단서",
+    "국가유공자확인원",
+    "실제 장례를 치른 증빙서(장례식장 계산서 등)"
+  ],
   "eligibility": [
     "천안시에 주소지를 두고 사망한 국가보훈대상자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c8bbd792ecc64e21",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "동남구국가보훈대상자장례비지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "국가보훈대상자 주소지 읍면동 행정복지센터 방문"
   ],
   "id": "gov24-449000000104",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +56,10 @@
   "sourceId": "449000000104",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 천안시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 국가보훈대상자 사망시 장례비 50만원 지원",
-    "신청 기간: 상시신청"
+    "천안시는 국가보훈대상자가 사망할 경우 장례비 50만 원을 지원합니다.",
+    "신청은 상시 가능하며 주소지 읍면동 행정복지센터를 방문하여 접수합니다.",
+    "타 법률로 장례비를 지원받은 경우 차액을 지원합니다."
   ],
   "title": "(천안시 동남구) 국가보훈대상자 장례비 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }

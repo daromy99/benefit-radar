@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 남원시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-05",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "관내 주소를 둔 산모, 신생아"
+  "documents": [
+    "산모신생아 건강관리사 신청서",
+    "제공기간 이용 영수증(본인부담금 기재)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "관내 주소를 둔 산모",
+    "관내 주소를 둔 신생아"
+  ],
+  "enrichedHash": "3f28783e3945127e",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "산모신생아건강관리본인부담금지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "거주지 관할 보건소 방문"
   ],
   "id": "gov24-470000000104",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-04",
+  "lastSeenAt": "2026-12-05",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +54,10 @@
   "sourceId": "470000000104",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 남원시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 산모신생아건강관리사 본인부담금 최대 90% 환급 지원(자체사업)",
-    "신청 기간: 상시신청"
+    "남원시는 관내 주소를 둔 산모와 신생아를 대상으로 지원합니다.",
+    "산모신생아건강관리사 본인부담금의 최대 90%를 환급 지원합니다.",
+    "신청은 거주지 관할 보건소에 방문하여 상시 가능합니다."
   ],
   "title": "산모·신생아 건강관리 본인부담금 지원",
-  "verifiedAt": "2026-12-04"
+  "verifiedAt": "2026-12-05"
 }
