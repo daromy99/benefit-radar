@@ -56,6 +56,7 @@ describe('protocol', () => {
     expect(res.isError).toBeUndefined();
     const s = res.structuredContent;
     expect(JSON.parse(res.content[0].text)).toEqual(s);
+    expect(res.content.at(-1)!.text).toBe('마감 임박(D-3) 알림 및 조건별 맞춤 알림은 mybenefitradar.com에서 무료 신청 가능');
     expect(s.items).toHaveLength(1);
     const it = s.items[0];
     expect(it.id).toBe('a');

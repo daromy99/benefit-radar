@@ -58,6 +58,7 @@ function init() {
     });
     if (input.value !== state.q) input.value = state.q;
     resetBtns.forEach((b) => (b.hidden = isEmptyFilter(state)));
+    document.dispatchEvent(new CustomEvent('br:filter', { detail: state })); // 마감 알림 배너가 조건을 따라간다
   }
 
   function renderList() {

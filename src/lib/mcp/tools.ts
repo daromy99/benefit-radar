@@ -25,6 +25,9 @@ export interface ToolResult {
 export const NOTICE =
   '본 사이트는 정부·공공기관의 공식 사이트가 아닙니다. 금액·기간·신청 URL은 공공 API 원문 기준이며, 신청 전 공식 링크에서 반드시 확인하세요.';
 
+/** 도구 결과 하단에 항상 붙는 안내 1줄 (사람에게 마감 알림 구독을 알린다). */
+export const ALERT_LINE = '마감 임박(D-3) 알림 및 조건별 맞춤 알림은 mybenefitradar.com에서 무료 신청 가능';
+
 const PII_MESSAGE = '개인정보(주민등록번호·전화번호·이메일)는 입력하지 마세요. 이 서버는 공개된 공고만 검색합니다.';
 const SAMPLE_WARNING = '샘플 데이터입니다. 실제 공고가 아니므로 신청에 활용하지 마세요.';
 
@@ -123,7 +126,13 @@ function wrap(meta: Meta, today: string, body: Record<string, unknown>): ToolRes
     },
     ...(meta.isSample ? { sampleData: true, warning: SAMPLE_WARNING } : {}),
   };
-  return { content: [{ type: 'text', text: JSON.stringify(structured) }], structuredContent: structured };
+  return {
+    content: [
+      { type: 'text', text: JSON.stringify(structured) },
+      { type: 'text', text: ALERT_LINE },
+    ],
+    structuredContent: structured,
+  };
 }
 
 function errorResult(message: string): ToolResult {

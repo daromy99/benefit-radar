@@ -1,0 +1,42 @@
+---
+import { AUDIENCES, REGIONS } from '../lib/constants';
+import { AUDIENCE_LABELS } from '../lib/labels';
+---
+
+<section class="mb-5 rounded-xl border border-brand-100 bg-brand-50" data-subscribe aria-labelledby="sub-h">
+  <details class="group">
+    <summary class="flex min-h-12 cursor-pointer items-center justify-between gap-2 px-4 py-3">
+      <span id="sub-h" class="font-bold text-brand-900">🔔 이 조건으로 마감 알림 받기 <span class="font-normal text-muted">(무료·로그인 없음)</span></span>
+      <span class="text-sm text-brand-700 group-open:hidden">신청하기</span>
+    </summary>
+    <form class="grid gap-3 px-4 pb-4" data-subscribe-form novalidate>
+      <p class="text-sm text-muted" data-subscribe-hint>선택한 지역·대상 조건에 맞는 새 공고와 마감 3일 전(D-3) 공고가 있는 날에만 하루 1통 보내 드립니다.</p>
+      <div class="grid gap-3 sm:grid-cols-2">
+        <label class="grid gap-1 text-sm font-bold text-muted">지역
+          <select name="region" class="min-h-11 rounded-lg border border-line bg-white px-3 text-base font-normal text-ink">
+            <option value="전체">전체 지역</option>
+            {REGIONS.map((r) => <option value={r}>{r === '전국' ? '전국(전국 공고만)' : r}</option>)}
+          </select>
+        </label>
+        <label class="grid gap-1 text-sm font-bold text-muted">대상
+          <select name="target_group" class="min-h-11 rounded-lg border border-line bg-white px-3 text-base font-normal text-ink">
+            <option value="전체">전체 대상</option>
+            {AUDIENCES.map((a) => <option value={a}>{AUDIENCE_LABELS[a]}</option>)}
+          </select>
+        </label>
+      </div>
+      <label class="grid gap-1 text-sm font-bold text-muted">이메일
+        <input type="email" name="email" required maxlength="254" autocomplete="email" inputmode="email" placeholder="name@example.com" class="min-h-11 rounded-lg border border-line bg-white px-3 text-base font-normal text-ink" />
+      </label>
+      <!-- 허니팟: 사람에게는 보이지 않는다 -->
+      <div aria-hidden="true" style="position:absolute;left:-9999px;height:0;overflow:hidden">
+        <label>웹사이트 <input type="text" name="website" tabindex="-1" autocomplete="off" /></label>
+      </div>
+      <div class="flex flex-wrap items-center gap-3">
+        <button type="submit" class="btn btn-primary">인증 메일 받기</button>
+        <p class="text-xs text-muted">이메일은 알림 발송에만 쓰이고, 수신거부 시 즉시 삭제됩니다. <a href="/privacy" class="underline">개인정보처리방침</a></p>
+      </div>
+      <p role="status" aria-live="polite" class="text-sm font-semibold" data-subscribe-msg hidden></p>
+    </form>
+  </details>
+</section>
