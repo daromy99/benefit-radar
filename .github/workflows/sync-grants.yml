@@ -111,6 +111,24 @@ jobs:
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           command: deploy
 
+      # 배포(최신 공고 반영) 이후 인증된 구독자에게 하루 1통 알림. 실패해도 sync 결과는 유지한다.
+      # BREVO_API_KEY·D1 정보가 없으면 스크립트가 알아서 건너뛴다 (docs/ALERTS.md).
+      - name: Send daily alerts
+        if: ${{ !inputs.dry_run && steps.gate.outputs.ready == 'true' }}
+        continue-on-error: true
+        env:
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+          BREVO_SENDER_EMAIL: ${{ vars.BREVO_SENDER_EMAIL || secrets.BREVO_SENDER_EMAIL }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          D1_DATABASE_ID: ${{ vars.D1_DATABASE_ID || secrets.D1_DATABASE_ID }}
+          PUBLIC_SITE_URL: ${{ vars.PUBLIC_SITE_URL || secrets.PUBLIC_SITE_URL }}
+        run: npm run notify
+
+      - name: Dry-run alerts (수동 dry_run 점검)
+        if: ${{ inputs.dry_run }}
+        run: npm run notify:dry
+
       - name: Upload run report on failure
         if: failure()
         uses: actions/upload-artifact@v4

@@ -8,8 +8,22 @@
     "directory": "./dist",
     "binding": "ASSETS",
     "not_found_handling": "404-page",
-    // /mcp 만 Worker 를 먼저 실행한다. 나머지 정적 페이지는 Worker 없이 무료·무제한으로 서빙.
-    "run_worker_first": ["/mcp"]
+    // /mcp 와 /api/* 만 Worker 를 먼저 실행한다. 나머지 정적 페이지는 Worker 없이 무료·무제한으로 서빙.
+    "run_worker_first": ["/mcp", "/api/subscribe", "/api/verify", "/api/unsubscribe"]
+  },
+  // 마감 알림 구독자 DB. database_id 는 `wrangler d1 create benefit-radar` 출력값으로 교체한다 (docs/ALERTS.md).
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "benefit-radar",
+      "database_id": "c652371a-78e7-4789-8154-e125c5ca7d1b",
+      "migrations_dir": "migrations"
+    }
+  ],
+  // 공개 값. 시크릿(BREVO_API_KEY)은 `wrangler secret put` 으로 따로 등록한다.
+  "vars": {
+    "SITE_URL": "https://mybenefitradar.com",
+    "BREVO_SENDER_EMAIL": "noreply@mybenefitradar.com"
   },
   // 요청 로그를 남기지 않는다 (검색어 등 요청 내용 비저장 원칙).
   "observability": { "enabled": false }

@@ -1,11 +1,23 @@
 // Cloudflare Worker 엔트리. 정적 사이트는 그대로 Static Assets 가 서빙하고,
-// wrangler.jsonc 의 run_worker_first 로 지정한 /mcp 만 이 스크립트를 거친다.
+// wrangler.jsonc 의 run_worker_first 로 지정한 경로(/mcp, /api/*)만 이 스크립트를 거친다.
 // (정적 요청은 Worker 를 호출하지 않으므로 무료 티어 요청 한도를 쓰지 않는다)
 import { handleMcp } from '../src/lib/mcp/http';
 import { createStore } from '../src/lib/mcp/store';
+import { createBrevoSender } from '../src/lib/subscribe/brevo';
+import { SUBSCRIBE_PATHS, handleSubscribeApi } from '../src/lib/subscribe/http';
+import { DEFAULT_SITE_URL } from '../src/lib/subscribe/mail';
+import { d1Db, type D1Like } from '../src/lib/subscribe/types';
 
 interface Env {
   ASSETS: { fetch(request: Request): Promise<Response> };
+  /** D1 (subscribers) */
+  DB?: D1Like;
+  /** 시크릿: `wrangler secret put BREVO_API_KEY` */
+  BREVO_API_KEY?: string;
+  BREVO_SENDER_EMAIL?: string;
+  SITE_URL?: string;
+  /** 선택 시크릿: IP 해시 솔트 */
+  RATE_LIMIT_SALT?: string;
 }
 
 export default {
@@ -15,6 +27,15 @@ export default {
       // 인덱스는 같은 배포의 정적 에셋(/mcp-data/*)에서 읽는다. 서브리퀘스트 없이 에셋 바인딩으로 조회.
       const store = createStore((path) => env.ASSETS.fetch(new Request(new URL(path, url))));
       return handleMcp(request, { store });
+    }
+    if ((SUBSCRIBE_PATHS as readonly string[]).includes(url.pathname)) {
+      if (!env.DB) return new Response('Service unavailable', { status: 503, headers: { 'cache-control': 'no-store' } });
+      const siteUrl = (env.SITE_URL ?? DEFAULT_SITE_URL).replace(/\/$/, '');
+      const sendMail =
+        env.BREVO_API_KEY && env.BREVO_SENDER_EMAIL
+          ? createBrevoSender({ apiKey: env.BREVO_API_KEY, senderEmail: env.BREVO_SENDER_EMAIL })
+          : null;
+      return handleSubscribeApi(request, { db: d1Db(env.DB), sendMail, siteUrl, rateSalt: env.RATE_LIMIT_SALT });
     }
     // 그 외 경로가 들어오면 기존 정적 서빙(404 페이지 포함)으로 넘긴다.
     return env.ASSETS.fetch(request);
