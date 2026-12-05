@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 무주군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "무주군에서 발생한 범죄의 피해자 또는 무주군에 거주하는 범죄피해자"
+  "documents": [
+    "전주지역범죄피해자지원센터 신청 (센터 안내사항 참조)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "무주군에서 발생한 범죄의 피해자",
+    "무주군에 거주하는 범죄피해자"
+  ],
+  "enrichedHash": "db3008887608406c",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "범죄피해자지원",
   "howToApply": [
-    "직접입력"
+    "전주지역범죄피해자지원센터 신청 (https://jjvs.kcva.or.kr/)",
+    "문의 전화: 063-277-1295"
   ],
   "id": "gov24-474100000016",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +54,10 @@
   "sourceId": "474100000016",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 무주군에서 안내하는 지원사업입니다.",
-    "지원 내용: 치료비, 심리상담비, 생계비, 주거이전비, 법률상담 등",
-    "신청 기간: 상시신청"
+    "전북특별자치도 무주군에서 범죄피해자 지원사업을 상시 신청받습니다.",
+    "지원 대상은 무주군에서 발생한 범죄의 피해자 또는 무주군에 거주하는 범죄피해자입니다.",
+    "치료비, 심리상담비, 생계비, 주거이전비, 법률상담 등을 지원합니다."
   ],
   "title": "범죄피해자 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

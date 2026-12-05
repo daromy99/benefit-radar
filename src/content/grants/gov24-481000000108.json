@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 여수시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,39 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "장애인증명서 1부.",
+    "출생증명서, 주민등록등본, 가족관계등록부, 의료기관 증명서 중 1부.",
+    "입금계좌 통장사본(여성장애인 본인명의) 1부."
+  ],
   "eligibility": [
     "신생아의 출생일을 기준으로 1년 전부터 신청일 현재까지 계속하여 여수시 관내에 주민등록을 두고 거주하는 장애인 가정",
-    "장애인가정 : 신생아의 부 또는 모가「장애인복지법」제32조에 따라 등록한 장애인으로서 주민등록을 같이하는 세대"
+    "신생아의 부 또는 모가 장애인복지법 제32조에 따라 등록한 장애인으로서 주민등록을 같이하는 세대"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "enrichedHash": "aa10488494f71891",
+  "exclusions": [
+    "당해년도 보건복지부의 여성장애인 출산비용 지원사업의 중복 지원 불가"
+  ],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "장애정도 구별없이 120만원 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인가정출산지원금지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "주민등록상 주민센터 문의 및 방문 신청"
   ],
   "id": "gov24-481000000108",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +69,10 @@
   "sourceId": "481000000108",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 여수시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 장애정도 구별없이 120만원 지원",
-    "신청 기간: 상시신청"
+    "여수시는 장애인가정을 대상으로 출산지원금을 상시 지원합니다.",
+    "장애 정도에 구별 없이 120만 원을 지원합니다.",
+    "주민등록상 주민센터를 방문하여 신청할 수 있습니다."
   ],
   "title": "장애인가정 출산지원금 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

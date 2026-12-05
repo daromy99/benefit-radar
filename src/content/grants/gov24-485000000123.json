@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 담양군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,24 +16,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "담양군 거주 등록장애인 중 이동기기 수리가 필요한 자",
-    "기초수급자 장애인 및 차상위장애인 : 연간 30만원 이내에서 수리비의 100%지원",
-    "일반장에인 : 연간 20만원이내에서 수리비의 50%지원"
+  "documents": [
+    "신청서",
+    "휠체어 수리내역서",
+    "전자세금계산서",
+    "사업자등록증",
+    "수리의뢰서",
+    "수리사진 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "담양군 거주 등록장애인 중 이동기기 수리가 필요한 자"
+  ],
+  "enrichedHash": "25123a7438b11a02",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "연간 20만원 이내에서 수리비의 50%를 지원합니다.",
+      "q": "일반장애인의 지원 금액과 비율은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인휠체어수리비지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "읍면사무소 주민센터 방문 신청"
   ],
   "id": "gov24-485000000123",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +66,10 @@
   "sourceId": "485000000123",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 담양군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 등록장애인중 수리업체를 통해 전동췰체어, 수동휠체어, 전동스쿠터 소모품 교체 및 수리 지원",
-    "신청 기간: 상시신청"
+    "담양군 거주 등록장애인을 대상으로 휠체어 등 이동기기 수리비를 지원합니다.",
+    "기초수급자 및 차상위장애인은 연간 30만원 이내에서 수리비의 100%를 지원받습니다.",
+    "일반장애인은 연간 20만원 이내에서 수리비의 50%를 지원받으며 상시 신청할 수 있습니다."
   ],
   "title": "장애인 휠체어 수리비 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

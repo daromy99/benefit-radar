@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 구례군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "기초수급자 및 자상위계층 장애인, 차상위계층 이하 장애인"
+  "documents": [
+    "장애인등록증",
+    "신청서작성"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "기초수급자 및 차상위계층 장애인",
+    "차상위계층 이하 장애인"
+  ],
+  "enrichedHash": "d1766a4287ca05f1",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "보장구 수리비는 연간 30만원 이내로 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인보장구수리비지원",
   "howToApply": [
-    "방문신청"
+    "거주지 읍ㆍ면사무소 주민생활지원팀 및 맞춤형복지팀 방문 신청"
   ],
   "id": "gov24-487000000138",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "487000000138",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 구례군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 보장구 수리비 지원",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시 구례군에서 장애인 보장구 수리비를 지원합니다.",
+    "기초수급자 및 차상위계층 이하 장애인을 대상으로 합니다.",
+    "상시 방문 신청이 가능합니다."
   ],
   "title": "장애인 보장구 수리비 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

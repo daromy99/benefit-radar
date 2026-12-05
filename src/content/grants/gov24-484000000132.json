@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 광양시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -19,20 +19,31 @@
   ],
   "documents": [],
   "eligibility": [
-    "건축연면적 130㎡이하 및 25년 이상된 노후주택 소유자"
+    "건축연면적 130㎡ 이하 및 25년 이상된 노후주택 소유자",
+    "사용검사일 기준 25년 경과한 전용면적(연면적) 130㎡ 이하의 공동주택 또는 연면적 130㎡ 이하의 단독주택"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c5cd5108779443ab",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "세대별 최대 110만원 지급입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "노후주택옥내급수시설개량공사비지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "신청서 작성 제출"
   ],
   "id": "gov24-484000000132",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +62,10 @@
   "sourceId": "484000000132",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 광양시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 사용검사일 기준 25년 경과한 전용면적(연면적) 130㎡(≒39평)이하의 공동주택 또는 연면적 130㎡이하의 단독주택에 세대별 최대 110만원 지급",
-    "신청 기간: 상시신청"
+    "노후주택 옥내급수시설 개량 공사비 지원 사업은 광양시에서 진행합니다.",
+    "사용검사일 기준 25년이 경과하고 연면적 130㎡ 이하인 주택 소유자가 대상입니다.",
+    "세대별 최대 110만 원을 지원하며 방문 신청으로 접수합니다."
   ],
   "title": "노후주택 옥내급수시설 개량 공사비 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

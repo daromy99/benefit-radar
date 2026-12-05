@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 보성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "만 65세 이하 귀농신고자(세대주)"
+  "documents": [
+    "귀농인 정착장려금 지원사업신청서",
+    "실거주확인서(이장)",
+    "현지점검보고서(담당직원)",
+    "가족관계증명서",
+    "건강보험증 사본",
+    "건강보험자격득실확인서",
+    "주민등록등본",
+    "초본(귀농구성원 모두)",
+    "농지원부 또는 경영체 등록증"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "eligibility": [
+    "만 65세 이하 귀농신고자(세대주)",
+    "귀농 신고당시 만 20세 이상 ~ 만 65세 이하 귀농인",
+    "귀농신고 후 1년 6개월 경과 후 정착장려금 1년간 귀농인원별 차등 지급 대상"
+  ],
+  "enrichedHash": "ec74fb42d5a40668",
+  "exclusions": [
+    "건강보험 직장의료보험 가입자"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "귀농인정착장려금지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터에 방문하여 구비서류를 제출합니다."
   ],
   "id": "gov24-489000000135",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "489000000135",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 보성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상 ",
-    "신청 기간: 상시신청"
+    "보성군에서 귀농인을 대상으로 정착장려금을 지원하는 사업입니다.",
+    "귀농 신고 당시 만 20세 이상부터 만 65세 이하인 세대주가 신청할 수 있습니다.",
+    "거주지 관할 읍면동 주민센터에 방문하여 상시 신청이 가능합니다."
   ],
   "title": "귀농인 정착장려금 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

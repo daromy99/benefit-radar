@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 순천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,24 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "가정위탁세대"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "2e61e2f6bdbae605",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "가정위탁세대어린이날위문격려금지급",
   "howToApply": [
-    "신청불필요"
+    "4월중 가정위탁세대 현황 조사진행 (신청불필요)"
   ],
   "id": "gov24-482000000114",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +53,10 @@
   "sourceId": "482000000114",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 순천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 대상 : 가정위탁 세대",
-    "신청 기간: 신청불필요"
+    "순천시는 가정위탁세대를 대상으로 어린이날 위문 격려금을 지급합니다.",
+    "지원 금액은 세대당 10만원입니다.",
+    "별도의 신청 기간과 신청 절차는 없으며 4월 중 현황 조사가 진행됩니다."
   ],
   "title": "가정위탁세대 어린이날 위문 격려금 지급",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 구례군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "임산부 초본",
+    "임산부 통장",
+    "신분증",
+    "임신확인서류(산모수첩)"
+  ],
   "eligibility": [
     "신청일 기준 구례군에 주민등록이 되어 있는 임신확인서를 제출한 등록 임산부"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "63605a7162b75d0d",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "1회 50만원 임신지원금이 지급됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "상시신청 가능하며, 방문 신청의 경우 임신이 확인될 때부터 출생신고 시까지 신청할 수 있습니다.",
+      "q": "신청 기한은 언제까지인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임신지원금지급",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "정부24 온라인 신청",
+    "구례군청 인구청년실 방문 신청 (신청기한: 임신이 확인될 때부터 출생신고 시까지)"
   ],
   "id": "gov24-487000000108",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +67,10 @@
   "sourceId": "487000000108",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 구례군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 신청일 기준 구례군에 주민등록이 되어 있는 임신확인서를 제출한 등록 임산부",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시 구례군에서 임신지원금 지급 사업을 상시 신청받습니다.",
+    "신청일 기준 구례군에 주민등록이 되어 있고 임신확인서를 제출한 등록 임산부에게 1회 50만원을 지원합니다.",
+    "정부24 온라인 신청 또는 구례군청 인구청년실 방문 신청이 가능합니다."
   ],
   "title": "임신지원금 지급",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

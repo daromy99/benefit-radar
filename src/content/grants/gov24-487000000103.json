@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 구례군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "구례농협조합공동사업법인, 농업회사법인 주식회사 항암식품에 출하 약정을 맺고 유기농 인증 벼를 출하 한 구례군 관내 재배 농가"
+  "documents": [
+    "읍면사무소 구비 신청서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "구례농협조합공동사업법인, 농업회사법인 주식회사 항암식품에 출하 약정을 맺고 유기농 인증 벼를 출하한 구례군 관내 재배 농가"
+  ],
+  "enrichedHash": "26f83709ba7ae92e",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "40kg 가마당 유기산물벼 6,000원, 무농약벼 5,000원을 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "친환경벼출하장려금지원",
   "howToApply": [
-    "방문신청"
+    "구례농협조합공동사업법인, 농업회사법인 주식회사 항암식품과 출하 약정 체결",
+    "출하 완료",
+    "읍면 산업팀 방문하여 장려금 신청서 작성"
   ],
   "id": "gov24-487000000103",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "487000000103",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 구례군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 가마(40kg)당 출하장려금 지원",
-    "신청 기간: 상시신청"
+    "구례군 관내에서 유기농 인증 벼를 재배하는 농가를 대상으로 출하장려금을 지원합니다.",
+    "지정된 법인과 출하 약정을 맺고 벼를 출하한 농가가 신청할 수 있습니다.",
+    "40kg 가마당 유기산물벼는 6,000원, 무농약벼는 5,000원을 지원합니다."
   ],
   "title": "친환경 벼 출하장려금 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

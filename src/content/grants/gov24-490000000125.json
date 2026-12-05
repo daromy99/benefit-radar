@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 화순군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,23 +20,24 @@
   ],
   "documents": [],
   "eligibility": [
-    "가구건강보험료가 최저보험료 이하인 세대 중",
+    "화순군 지역가입자로 가구건강보험료가 최저보험료 이하인 세대",
     "만65세 이상 노인이 있는 세대",
     "장애인복지법에 따라 등록된 장애인이 있는 세대",
     "한부모가족지원법에 따른 한부모가족"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "96365a68c3194b79",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득층주민국민건강보험료등지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "국민건강보험공단 지원대상자 발췌"
   ],
   "id": "gov24-490000000125",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -56,10 +57,10 @@
   "sourceId": "490000000125",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 화순군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 화순군 지역가입자로 최저보험료 이하인 세대 국민건강보험료 및 장기요양보험료 지원",
-    "신청 기간: 신청없음"
+    "화순군 지역가입자 중 최저보험료 이하인 세대에 국민건강보험료와 장기요양보험료를 지원합니다.",
+    "만65세 이상 노인, 등록 장애인, 한부모가족이 있는 세대가 대상입니다.",
+    "개인 신청 절차가 없으며 국민건강보험공단에서 지원대상자를 발췌합니다."
   ],
   "title": "저소득층 주민 국민건강보험료 등 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

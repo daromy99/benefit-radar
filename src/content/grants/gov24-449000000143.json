@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 천안시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,7 +18,10 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "온라인신청: 구비서류 없음",
+    "방문신청: 통장사본 (신청서 및 개인정보 동의서는 현장 작성)"
+  ],
   "eligibility": [
     "천안시 거주 18~39세 이하 미취업 청년",
     "6개월 이상 취업 및 직업훈련 참여 이력이 없는 청년",
@@ -26,18 +29,29 @@
     "청소년 쉼터 등 입·퇴소 청년",
     "북한 이탈 청년 등"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4e1862f52170b2cd",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "단기프로그램 이수 시 참여수당 50만원, 중기프로그램 이수 시 참여수당 150만원과 인센티브 20만원, 장기프로그램 이수 시 참여수당 250만원과 인센티브 50만원을 제공합니다.",
+      "q": "프로그램을 이수하면 어떤 혜택이 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청년도전지원사업",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인 신청: 고용노동부 '청년도전지원사업' 홈페이지(워크넷)를 통해 신청",
+    "구글폼 신청: 구글폼 링크 제출 시 담당자 확인 후 신청안내 전화 예정",
+    "방문 신청: 천안청년센터 이음(천안시 동남구 은행길 5-4, 천안청년몰 흥흥발전소 B1 청년도전지원팀) 방문"
   ],
   "id": "gov24-449000000143",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -56,10 +70,10 @@
   "sourceId": "449000000143",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 천안시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 청년도전 지원사업 ",
-    "신청 기간: 상시신청"
+    "충청남도 천안시에서 미취업 청년을 대상으로 사회활동 의욕 고취를 위한 청년도전 지원사업을 진행합니다.",
+    "단기, 중기, 장기 프로그램에 참여하여 이수할 경우 참여수당과 인센티브를 지원받을 수 있습니다.",
+    "온라인(워크넷, 구글폼) 또는 천안청년센터 이음 방문을 통해 상시로 신청할 수 있습니다."
   ],
   "title": "청년도전 지원사업",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

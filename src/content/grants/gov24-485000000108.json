@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 담양군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,22 +17,35 @@
     "cash",
     "housing"
   ],
-  "documents": [],
-  "eligibility": [
-    "저소득층(차상위계층 이하)"
+  "documents": [
+    "토지대장",
+    "건축물대장",
+    "견적서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "담양군 거주 차상위계층 이하 저소득층으로서 주거환경 개선이 필요한 자"
+  ],
+  "enrichedHash": "f2eeac32e4f0e131",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "실내화장실 이전설치 최대 5백만원, 노후주택개보수 최대 1,000만원 이하, 신축(개축)지원 최대 3,500만원입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득층행복나눔주택개선지원",
   "howToApply": [
-    "방문신청"
+    "읍면사무소에 전화 또는 방문하여 신청"
   ],
   "id": "gov24-485000000108",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +64,10 @@
   "sourceId": "485000000108",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 담양군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 담양군 거주 차상위계층이하 저소득층으로서 주거환경 개선이 필요한 자 중 우선순위 선정",
-    "신청 기간: 상시신청"
+    "담양군에 거주하는 차상위계층 이하 저소득층을 대상으로 주거환경 개선을 지원합니다.",
+    "실내화장실 이전설치, 노후주택 개보수, 신축 및 개축 지원을 제공합니다.",
+    "신청은 읍면사무소로 방문하여 상시 접수할 수 있습니다."
   ],
   "title": "저소득층 행복나눔 주택개선 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 진안군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,22 @@
   ],
   "documents": [],
   "eligibility": [
-    "진안군 소재지 농지에서 직접 농산물을 생산, 통합마케팅 전문조직 및 지역 농협 등을 통해 계통출하 하거나 출하약정 농업인 중 시장격리를 신청하고 이행한 농업인"
+    "진안군 소재지 농지에서 직접 농산물을 생산하는 농업인",
+    "통합마케팅 전문조직 및 지역 농협 등을 통해 계통출하 하거나 출하약정 농업인 중 시장격리를 신청하고 이행한 농업인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "3474e7abd2601a9f",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "농산물가격안정지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "거주지 관할 주민센터, 관할 군청, 통합마케팅 전문조직 및 농협에 방문하여 신청"
   ],
   "id": "gov24-473000000113",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +52,10 @@
   "sourceId": "473000000113",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 진안군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 품목별 농산물 '기준가격'을 마련, '시장가격'이 기준가격'보다 하락하였을 경우 그 차액의 일부(90% 이내)를 지원",
-    "신청 기간: 상시신청"
+    "전북특별자치도 진안군에서 농산물 가격안정 지원사업을 상시 신청받고 있습니다.",
+    "시장가격이 기준가격보다 하락 시 차액의 일부를 지원합니다.",
+    "방문 신청을 통해 접수할 수 있습니다."
   ],
   "title": "농산물 가격안정 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

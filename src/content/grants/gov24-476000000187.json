@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 임실군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,24 +16,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "산후조리비용 지원",
-    "지원 대상: 출생일 기준으로 산모가 임실군에 주민등록을 두고 실제 거주하는 가정",
-    "지원 금액: 50만원"
+  "documents": [
+    "신분증",
+    "통장사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "출생일 기준으로 산모가 임실군에 주민등록을 두고 실제 거주하는 가정"
+  ],
+  "enrichedHash": "e7e062915f43741d",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "산후조리비용지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "방문신청: 읍면사무소",
+    "온라인신청: 정부24 -> 행복출산 -> 산후조리비용지원(본인확인위해 공인인증서 필요)"
   ],
   "id": "gov24-476000000187",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +54,10 @@
   "sourceId": "476000000187",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 임실군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 산후조리비용 지원",
-    "신청 기간: 상시신청"
+    "전북특별자치도 임실군에서 산후조리비용 지원사업을 상시 신청받고 있습니다.",
+    "출생일 기준 임실군에 주민등록을 두고 실제 거주하는 산모에게 50만원을 지원합니다.",
+    "방문 신청은 읍면사무소에서, 온라인 신청은 정부24 행복출산을 통해 가능합니다."
   ],
   "title": "산후조리비용 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

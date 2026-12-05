@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 여수시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,34 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "국민기초생활수급자증명서 1부 (행정정보공동이용 동의시 미제출)",
+    "주민등록표 등본 1부 (행정정보공동이용 동의시 미제출)"
+  ],
   "eligibility": [
     "「국민기초생활 보장법」제7조제1항제1호부터 제4호까지의 어느 하나에 해당하는 급여를 받는 사람"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f0e0d08d2b44cf74",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "월 사용요금에서 가정용 5톤에 해당하는 요금을 경감하며, 사용량이 5톤 미만인 경우 실제 사용량에 해당하는 부분의 요금을 면제합니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "기초생활수급자상하수도요금감면서비스",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "방문 신청"
   ],
   "id": "gov24-481000000371",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +62,10 @@
   "sourceId": "481000000371",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 여수시에서 안내하는 지원사업입니다.",
-    "지원 내용: 월 사용요금에서 가정용 5톤에 해당하는 요금을 경감. ",
-    "신청 기간: 상시신청"
+    "여수시는 기초생활수급자를 대상으로 상하수도 요금 감면 서비스를 제공합니다.",
+    "월 사용요금에서 가정용 5톤에 해당하는 요금을 경감받을 수 있습니다.",
+    "상시 신청이 가능하며 방문을 통해 접수할 수 있습니다."
   ],
   "title": "여수시 기초생활수급자 상하수도 요금 감면 서비스",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

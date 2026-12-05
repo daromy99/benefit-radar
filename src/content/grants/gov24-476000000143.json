@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 임실군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "전자상품권 구입시 - 휴대폰 본인 인증",
+    "가맹점 신청 시 - 사업자등록증, 신분증, 통장사본"
+  ],
   "eligibility": [
     "만 19세 이상이면 누구든지 발급 가능"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d6f37378681dd575",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "지역화폐 충전 시 10% 할인되며, 할인혜택은 시도 정책에 따라 변동될 수 있습니다.",
+      "q": "할인 혜택은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역화폐임실사랑상품권",
   "howToApply": [
-    "직접입력"
+    "온라인 신청 : 지역상품권 chak 앱 회원가입 후 상품권 충전",
+    "가맹점 신청 : 관할 주소지 읍면사무소 또는 임실군청 민생경제팀 방문하여 필요 서류 지참 후 내방 신청"
   ],
   "id": "gov24-476000000143",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "476000000143",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 임실군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 소비자",
-    "신청 기간: 상시신청"
+    "임실사랑상품권은 만 19세 이상이면 누구나 발급받을 수 있는 지역화폐입니다.",
+    "지역화폐 충전 시 10% 할인 혜택을 제공합니다.",
+    "온라인 앱 또는 방문을 통해 신청할 수 있습니다."
   ],
   "title": "지역화폐(임실사랑상품권)",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

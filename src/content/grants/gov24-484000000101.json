@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 광양시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "참전유공자",
-    "(6.25전쟁 및 월남전쟁 참전자)"
+  "documents": [
+    "참전명예수당 지급신청서",
+    "참전유공자증 사본 등 관련 증빙서류",
+    "통장사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "광양시에 주민등록을 두고 거주하고 있는 65세 이상의 참전유공자 (6.25전쟁 및 월남전쟁 참전자)"
+  ],
+  "enrichedHash": "574208176602a864",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "참전명예수당",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "거주지 관할 읍면동 주민센터에 방문 신청"
   ],
   "id": "gov24-484000000101",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +54,10 @@
   "sourceId": "484000000101",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 광양시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 광양시에 주민등록을 두고 거주하고 있는 65세 이상의 참전유공자에게 매월 참전명예수당 15만원 / 참전의료비수당 3만원 지급",
-    "신청 기간: 상시신청"
+    "광양시는 65세 이상 참전유공자에게 매월 참전명예수당과 참전의료비수당을 지급합니다.",
+    "지원 금액은 참전명예수당 15만원과 참전의료비수당 3만원입니다.",
+    "신청 기간은 상시 신청이며 거주지 관할 읍면동 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "광양시 참전명예수당",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

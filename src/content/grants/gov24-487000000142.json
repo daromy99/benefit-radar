@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 구례군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "개인: 본인신분증",
+    "법인: 법인단체 증명서류"
+  ],
   "eligibility": [
     "상품권 구매자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "bc3cb11c122c27c1",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "연중 10% 할인되며, 지류와 카드 통합 월 70만 원(지류 30만 원)까지 구매할 수 있습니다.",
+      "q": "할인율과 구매 한도가 어떻게 되나요?"
+    },
+    {
+      "a": "관내 금융기관(우체국 제외)을 방문하거나 지역사랑상품권 어플리케이션(chak)에서 직접 구입할 수 있습니다.",
+      "q": "어디서 구입할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역화폐구례사랑상품권",
   "howToApply": [
-    "방문신청||직접입력"
+    "관내 금융기관(우체국 제외) 방문 구입",
+    "지역사랑상품권 어플리케이션 (chak)에서 직접 구입"
   ],
   "id": "gov24-487000000142",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +65,10 @@
   "sourceId": "487000000142",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 구례군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 구례사랑상품권 구매시 할인 혜택 ",
-    "신청 기간: 상시신청"
+    "구례사랑상품권을 구매할 때 할인 혜택을 받을 수 있습니다.",
+    "지류와 카드를 통합해 월 70만 원(지류 30만 원)까지 연중 10% 할인이 적용됩니다.",
+    "방문 구입 또는 지역사랑상품권 어플리케이션(chak)을 통해 신청할 수 있습니다."
   ],
   "title": "지역화폐(구례사랑상품권)",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

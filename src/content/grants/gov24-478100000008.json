@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 고창군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "분만일 기준 고창군에 주민등록 또는 외국인 등록을 두고 거주하는 산모로 고창군 관내 분만산부인과에서 분만한 산모"
+  "documents": [
+    "분만 진료비 영수증 및 세부내역서",
+    "주민등록등본",
+    "(산모)통장사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "분만일 기준 고창군에 주민등록 또는 외국인 등록을 두고 거주하는 산모",
+    "고창군 관내 분만산부인과에서 분만한 산모"
+  ],
+  "enrichedHash": "3323b59feb2b1207",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "분만진료비본인부담금지원",
   "howToApply": [
-    "방문신청"
+    "신분증을 지참하여 보건소 방문 신청"
   ],
   "id": "gov24-478100000008",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +55,10 @@
   "sourceId": "478100000008",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 고창군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 관내 분만산부인과에서 분만한 산모의 분만진료비 본인부담금 지원",
-    "신청 기간: 상시신청"
+    "고창군 관내 분만산부인과에서 분만한 산모에게 분만진료비 본인부담금을 지원합니다.",
+    "분만일 기준으로 고창군에 주민등록 또는 외국인 등록을 두고 거주해야 합니다.",
+    "신청은 상시 가능하며 고창군 보건소를 방문하여 신청할 수 있습니다."
   ],
   "title": "분만진료비 본인부담금 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

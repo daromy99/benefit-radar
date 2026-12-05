@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 광양시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,25 +16,31 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "지원신청서",
+    "개인정보수집·이용 및 제공동의서",
+    "활동보고서(각종 영수증 등 지출증빙자료 포함)",
+    "통장사본"
+  ],
   "eligibility": [
-    "광양시에 6개월이상 주소를 두고 실제 거주하는 다문화 가정",
-    "※지원제외대상",
-    "최근 2년이내 해당사업으로 지원받은 가구",
+    "광양시에 6개월 이상 주소를 두고 실제 거주하는 다문화 가정"
+  ],
+  "enrichedHash": "878806a600aaf859",
+  "exclusions": [
+    "최근 2년 이내 해당 사업으로 지원받은 가구",
     "400천원 미만 지출증빙 시"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "다문화가정우리가족행복문화체험비지원",
   "howToApply": [
-    "방문신청||직접입력"
+    "읍면동주민센터 방문접수",
+    "MY광양앱 신청"
   ],
   "id": "gov24-484000000122",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +59,10 @@
   "sourceId": "484000000122",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 광양시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 광양시에 6개월이상 주소를 두고 거주하는 다문화가정 50가구(선착순)",
-    "신청 기간: 상시신청"
+    "광양시는 6개월 이상 주소를 두고 거주하는 다문화가정 50가구를 선착순으로 지원합니다.",
+    "가구당 400천원의 문화체험비를 지원하며 상시신청이 가능합니다.",
+    "읍면동주민센터 방문접수 또는 MY광양앱을 통해 신청할 수 있습니다."
   ],
   "title": "다문화가정 우리가족행복 문화체험비 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

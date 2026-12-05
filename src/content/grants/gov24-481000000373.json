@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 여수시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,39 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "신청일 이전 여수시 6개월 이상 주민등록을 두고 실제 거주하는 보건소 등록 임신부",
-    "지원제외 : 부부 외국인 임신부"
+  "documents": [
+    "신분증",
+    "임신확인서(임신출산진료비지급신청서) 1부",
+    "주민등록등·초본 (주소변동내역포함) 1부",
+    "대리인 신청 시: 대리인신분증, 가족관계증명서, 위임장",
+    "외국인 신청 시: 등본 미기재 시 외국인등록사실증명서, 가족관계 증명서"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "eligibility": [
+    "신청일 이전 여수시 6개월 이상 주민등록을 두고 실제 거주하는 보건소 등록 임신부"
+  ],
+  "enrichedHash": "6c5532b4d35737d3",
+  "exclusions": [
+    "부부 외국인 임신부"
+  ],
+  "faq": [
+    {
+      "a": "온라인 신청은 불가하며 방문신청만 가능합니다.",
+      "q": "온라인으로 신청할 수 있나요?"
+    },
+    {
+      "a": "대리인은 임신부의 배우자, 친부모 및 시부모에 한합니다.",
+      "q": "대리인이 신청할 수 있는 범위는 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임신축하금지급",
   "howToApply": [
-    "방문신청"
+    "방문신청만 가능 (온라인 신청 불가)"
   ],
   "id": "gov24-481000000373",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +67,10 @@
   "sourceId": "481000000373",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 여수시에서 안내하는 지원사업입니다.",
-    "지원 내용: 여수시에 6개월 이상 주민등록을 두고 거주하는 임신부에게 임신축하금 50만원/인 , 연 1회 지급",
-    "신청 기간: 상시신청"
+    "여수시는 주민등록을 두고 거주하는 임신부에게 임신축하금을 지급합니다.",
+    "지원 금액은 50만원/인이며 연 1회 지급됩니다.",
+    "신청은 방문신청만 가능하며 상시 신청할 수 있습니다."
   ],
   "title": "여수시 임신축하금 지급",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

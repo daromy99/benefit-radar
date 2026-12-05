@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 담양군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,25 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "보험사 요청에 따라 다름"
+  ],
   "eligibility": [
     "담양군에 주민등록을 둔 모든 군민"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "3b764cee97e5f9f5",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "군민안전보험지원안내",
   "howToApply": [
-    "신청불필요"
+    "보험가입: 별도의 절차 없이 담양군 주민등록 전입 시 자동가입, 전출 시 자동해지",
+    "보험청구: 지급절차 안내에 따라 보험사에 청구서류 제출"
   ],
   "id": "gov24-485000000134",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "485000000134",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 담양군에서 안내하는 지원사업입니다.",
-    "지원 내용: - 자연재해(일사병·열사병·한파 포함) 사망한 경우(만15세 미만 제외) 2,000만원",
-    "신청 기간: 상시신청"
+    "담양군에 주민등록을 둔 모든 군민은 별도의 절차 없이 군민안전보험에 자동 가입됩니다.",
+    "자연재해, 화재, 대중교통 사고, 농기계 사고 등 다양한 사고에 대해 보장 항목별로 지원을 받을 수 있습니다.",
+    "신청 기간은 상시 신청이며, 보험 청구는 지급절차 안내에 따라 보험사에 서류를 제출하여 진행합니다."
   ],
   "title": "담양군 군민안전보험 지원 안내",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

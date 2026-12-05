@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 나주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,20 +20,22 @@
   ],
   "documents": [],
   "eligibility": [
-    "독거노인, 한부모, 장애인 세대 중 지역건강보험가입자로 매월보험료 산정금액이 최저보험료 이하인 세대"
+    "독거노인, 한부모, 장애인 세대 중 지역건강보험가입자",
+    "매월 보험료 산정금액이 최저보험료 이하인 세대"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4d7857f097fb23b2",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득취약계층국민건강보험료지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "건강보험료 기준으로 국민건강보험공단에서 대상자 추출"
   ],
   "id": "gov24-483000000116",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +54,10 @@
   "sourceId": "483000000116",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 나주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원내용 : 매월보험료 산정금액이 최저보험료 이하인 저소득층(65세 이상, 장애인, 한부모세대)에 대한 건강보험료 지원",
-    "신청 기간: 상시신청"
+    "매월 보험료 산정 금액이 최저보험료 이하인 저소득층을 대상으로 건강보험료를 지원합니다.",
+    "지원 대상은 65세 이상 독거노인, 장애인, 한부모 세대 중 지역건강보험가입자입니다.",
+    "개인 신청 절차는 없으며 국민건강보험공단에서 대상자를 직접 추출하여 지원합니다."
   ],
   "title": "저소득 취약계층 국민건강보험료 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

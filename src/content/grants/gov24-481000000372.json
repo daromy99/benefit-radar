@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 여수시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "「여수·순천 10·19사건 진상규명 및 희생자 명예회복에 관한 특별법」 제2조제2호에 따른 희생자 및 제2조제3호에 따른 유족"
+  "documents": [
+    "여순사건 희생자 및 유족 증명자료 1부",
+    "주민등록표 등본 1부 (행정정보공동이용 동의시 미제출)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "「여수·순천 10·19사건 진상규명 및 희생자 명예회복에 관한 특별법」 제2조제2호에 따른 희생자",
+    "「여수·순천 10·19사건 진상규명 및 희생자 명예회복에 관한 특별법」 제2조제3호에 따른 유족"
+  ],
+  "enrichedHash": "b02feb141d82eb8e",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "여순사건희생자및유족상하수도요금감면서비스",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "방문 신청"
   ],
   "id": "gov24-481000000372",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +54,10 @@
   "sourceId": "481000000372",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 여수시에서 안내하는 지원사업입니다.",
-    "지원 내용: 월 사용요금에서 가정용 5톤에 해당하는 요금을 경감. ",
-    "신청 기간: 상시신청"
+    "여수시는 여순사건 희생자 및 유족을 대상으로 상하수도 요금 감면 서비스를 제공합니다.",
+    "월 사용요금에서 가정용 5톤에 해당하는 요금이 경감되며 5톤 미만은 실제 사용량이 면제됩니다.",
+    "신청 기간은 상시신청이며, 방문하여 신청할 수 있습니다."
   ],
   "title": "여수시 여순사건 희생자 및 유족 상하수도 요금 감면 서비스",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

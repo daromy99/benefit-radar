@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 고흥군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -21,20 +21,22 @@
   ],
   "documents": [],
   "eligibility": [
-    "신청일 기준 18세 이상 ~ 49세 이하 청년(1년 평균 가구소득인정액 기준중위소득 180% 이하/전용면적 85㎡ 이하)"
+    "신청일 기준 18세 이상 ~ 49세 이하 청년",
+    "1년 평균 가구소득인정액 기준중위소득 180% 이하",
+    "전용면적 85㎡ 이하"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5fdfeee9cbcbdb09",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "고흥청년디딤돌주거안정지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "주소지 관할 읍면동 주민센터에 방문 신청"
   ],
   "id": "gov24-488000000133",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +55,10 @@
   "sourceId": "488000000133",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 고흥군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 신청일 직전 6개월간 월 임대료 최대 20만원 지원",
-    "신청 기간: 상시신청"
+    "고흥군 청년들을 위한 디딤돌 주거안정 지원사업입니다.",
+    "신청일 직전 6개월간 월 임대료 최대 20만원을 지원합니다.",
+    "주소지 관할 읍면동 주민센터에 방문하여 상시 신청할 수 있습니다."
   ],
   "title": "고흥 청년 디딤돌 주거안정 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

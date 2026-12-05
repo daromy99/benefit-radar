@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 고흥군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신청서",
+    "농업경영체 등록확인서",
+    "운전면허증, 초본",
+    "견적서"
+  ],
   "eligibility": [
     "전남도내에 1년(신청일 기준) 이상 거주하고, 농지를 소유 또는 임대하여 농산물을 실경작하고 있는 여성농업인 등"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "eb3019acecd5906f",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "최저 350만원~최대 400만원의 소형전기운반차 구입비의 일부를 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "소형전기운반차지원",
   "howToApply": [
-    "방문신청"
+    "읍·면사무소 주민센터 방문 신청"
   ],
   "id": "gov24-488000000114",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "488000000114",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 고흥군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 소형전기운반차 구입비의 일부 지원",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시 고흥군에서 소형 전기운반차 구입비의 일부를 지원합니다.",
+    "전남도내에 1년 이상 거주하며 농지를 소유 또는 임대해 실경작하는 여성농업인 등이 신청할 수 있습니다.",
+    "지원 금액은 최저 350만 원부터 최대 400만 원까지이며, 읍·면사무소에 방문하여 신청합니다."
   ],
   "title": "소형 전기운반차 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

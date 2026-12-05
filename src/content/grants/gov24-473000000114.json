@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 진안군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,31 +18,47 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "국가유공자증, 참전유공자증 또는 국가유공자 확인원 1부",
+    "가족관계증명서 또는 제적등본 1부",
+    "본인 통장 사본 1부"
+  ],
   "eligibility": [
     "국가보훈대상자 또는 사망시 배우자",
     "순국선열, 애국지사, 참전유공자",
     "고엽제후유의증 환자",
-    "전상군경,공상군경",
+    "전상군경, 공상군경",
     "무공수훈자, 보국수훈자",
     "5.18민주유공자",
     "특수임무유공자",
     "보훈보상대상자",
-    "국가보훈대상자의 배우자, 자녀, 부모 중 1명",
-    "전몰군경, 순직군경"
+    "국가보훈대상자의 배우자, 자녀, 부모 중 1명 (전몰군경, 순직군경)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7becca78d5cabce0",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "참전유공자 본인은 월 15만원, 참전유공자 배우자 및 기타계층은 월 13만원이 지급됩니다.",
+      "q": "수당은 얼마가 지급되나요?"
+    },
+    {
+      "a": "주소지 관할 주민센터에 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "보훈명예수당지원",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 주민센터 방문 신청"
   ],
   "id": "gov24-473000000114",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -61,10 +77,10 @@
   "sourceId": "473000000114",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 진안군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 국가보훈대상자 본인 및 유가족에게 월 13~15만원 수당 지급",
-    "신청 기간: 상시신청"
+    "국가보훈대상자 본인 및 유가족에게 월 13~15만원의 수당을 지급합니다.",
+    "전북특별자치도 진안군에 주소지를 둔 대상자가 상시 신청할 수 있습니다.",
+    "주소지 관할 주민센터를 방문하여 신청할 수 있습니다."
   ],
   "title": "보훈명예수당 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

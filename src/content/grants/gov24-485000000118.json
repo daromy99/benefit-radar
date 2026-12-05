@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 담양군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -22,18 +22,30 @@
   "eligibility": [
     "출산일로부터 1년이상(출산일~첫돌) 보호자(부 또는 모)와 아기가 함께 관내 주소를 두고 계속 거주한 가정"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "59ee0159885d01c0",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "담양사랑상품권 50% 지급",
+      "q": "출산장려금은 어떻게 지급되나요?"
+    },
+    {
+      "a": "1000만원 2년 분할 (1,2월 50만원, 3~12월 40만원)",
+      "q": "셋째 아이의 지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출산장려금지원",
   "howToApply": [
-    "방문신청||직접입력"
+    "출생신고 시 행복출산서비스를 통해 자동신청됨",
+    "방문 신청: 읍·면사무소 주민센터",
+    "온라인 신청: 정부24(www.gov.kr) 출산 서비스 통합처리 신청",
+    "출생신고 시 자동신청되므로, 별도 신청 필요없음"
   ],
   "id": "gov24-485000000118",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +64,10 @@
   "sourceId": "485000000118",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 담양군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 출산장려금 지원",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시 담양군에서 출산장려금을 지원합니다.",
+    "출산일로부터 1년 이상 보호자와 아기가 관내 주소를 두고 계속 거주한 가정이 대상입니다.",
+    "첫째 130만 원부터 여섯째 2500만 원까지 출산 순서에 따라 차등 지원됩니다."
   ],
   "title": "출산장려금 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

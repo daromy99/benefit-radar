@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 임실군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,39 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신청 시: 사업신청서",
+    "완료 시: 청구서",
+    "완료 시: 공급확인서 및 검수조서",
+    "완료 시: 세금계산서(공급업체 발행)",
+    "완료 시: 입금확인서",
+    "완료 시: 공급 사진대지",
+    "완료 시: 통장사본"
+  ],
   "eligibility": [
     "관내 감자재배농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "0114d86ee2df1106",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "감자종자, 멀칭비닐 40% 보조 지원을 받을 수 있습니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "감자재배농가자재지원",
   "howToApply": [
-    "방문신청"
+    "관할 읍/면 주민센터 방문 신청"
   ],
   "id": "gov24-476000000184",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +67,10 @@
   "sourceId": "476000000184",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 임실군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○감자재배농가 자재 지원: 관내 감자재배농가에 종자 및 멀칭비닐 보조금 지원",
-    "신청 기간: 상시신청"
+    "전북특별자치도 임실군에서 관내 감자재배농가를 대상으로 자재를 지원합니다.",
+    "감자종자와 멀칭비닐에 대해 40%의 보조금을 지원합니다.",
+    "신청기간은 상시신청이며 관할 읍/면 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "감자재배농가 자재 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

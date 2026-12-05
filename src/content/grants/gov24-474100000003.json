@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 무주군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "출생 신고한 날부터 지원 신청일까지 관내 주민등록을 두고 계속 거주한 출생아동",
-    "(출생신고 후 전입한 아동 제외)"
+  "documents": [
+    "출생아동 통장사본",
+    "신청자(보호자) 신분증"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "eligibility": [
+    "출생 신고한 날부터 지원 신청일까지 관내 주민등록을 두고 계속 거주한 출생아동"
+  ],
+  "enrichedHash": "eadf84a23a48fdbb",
+  "exclusions": [
+    "출생신고 후 전입한 아동 제외"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출생축하첫통장개설지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "구비서류 지참 후 무주군보건의료원 지역보건팀 방문"
   ],
   "id": "gov24-474100000003",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +55,10 @@
   "sourceId": "474100000003",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 무주군에서 안내하는 지원사업입니다.",
-    "지원 내용: 출생아 명의 통장개설시 축하금 지원(20만원/1회한)",
-    "신청 기간: 상시신청"
+    "출생아 명의의 통장을 개설하면 축하금을 1회 한정하여 지원합니다.",
+    "지원 금액은 20만원입니다.",
+    "상시 신청이 가능합니다."
   ],
   "title": "출생 축하 첫통장 개설 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

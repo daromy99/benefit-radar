@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 광양시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,43 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "광양시에 주소를 두고 실제 거주하면서 한국어능력시험에 응시하여 시험성적증명서를 발급받은 결혼이민자"
+  "documents": [
+    "지원신청서",
+    "개인정보수집·이용 및 제공 동의서",
+    "한국어능력시험 성적증명서",
+    "통장사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "광양시에 주소를 두고 실제 거주하는 사람",
+    "한국어능력시험에 응시하여 시험성적증명서를 발급받은 결혼이민자",
+    "시험일이 지원일 해당년도인 사람"
+  ],
+  "enrichedHash": "f041eb48a98872e3",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "인당 TOPIK Ⅰ은 40천원, TOPIK Ⅱ는 55천원 지원됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "시험일이 지원일 해당년도에 응시한 경우만 해당하여 지원불가합니다.",
+      "q": "작년 시험에 응시한 경우 올해 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "결혼이민자한국어능력시험응시료지원",
   "howToApply": [
-    "방문신청||직접입력"
+    "읍면동주민센터 방문접수",
+    "MY광양 앱 신청"
   ],
   "id": "gov24-484000000108",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +71,10 @@
   "sourceId": "484000000108",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 광양시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 결혼이민자 한국어능력시험(TOPIK) 응시료 지원",
-    "신청 기간: 상시신청"
+    "광양시는 한국어능력시험(TOPIK)에 응시하고 성적증명서를 발급받은 결혼이민자에게 응시료를 지원합니다.",
+    "시험일이 지원일 해당년도인 응시자만 해당되며, TOPIK Ⅰ은 40천원, TOPIK Ⅱ는 55천원을 지원합니다.",
+    "신청방법은 읍면동주민센터 방문접수 또는 MY광양 앱 신청으로 상시 가능합니다."
   ],
   "title": "결혼이민자 한국어능력시험 응시료 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

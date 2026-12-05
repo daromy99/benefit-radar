@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 광양시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,22 +17,34 @@
     "cash",
     "loan"
   ],
-  "documents": [],
+  "documents": [
+    "입학금 납입 고지서 1부",
+    "통장사본 1부"
+  ],
   "eligibility": [
     "기초생활생계수급자로 대학교 입학 신입생"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5a746fa30cda2232",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "학자금 100만원 1회 지원입니다.",
+      "q": "지원금액은 얼마인가요?"
+    },
+    {
+      "a": "상시신청으로 예산 소진시까지 진행됩니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "기초수급자대입학자금지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "거주지 관할 읍면동 주민센터에 방문하여 신청"
   ],
   "id": "gov24-484000000116",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +63,10 @@
   "sourceId": "484000000116",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 광양시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 기초생활수급자(생계급여)로 대학교에 입학하는 신입생에게 학자금 100만원 1회 지원",
-    "신청 기간: 상시신청"
+    "기초생활수급자 생계급여 대상인 대학교 입학 신입생에게 학자금 100만원을 1회 지원합니다.",
+    "상시신청으로 진행되며 예산 소진시까지 지원됩니다.",
+    "거주지 관할 읍면동 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "기초수급자 대입 학자금 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

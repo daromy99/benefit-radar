@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 고창군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,30 @@
   ],
   "documents": [],
   "eligibility": [
-    "고창군에 주소를 두고(실제 거주하는 농업인) 농작물의 피해를 입은 농업인"
+    "고창군에 주소를 두고 실제 거주하는 농업인",
+    "농작물의 피해를 입은 농업인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "ab8b64e1d0449d09",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "피해면적 X 피해면적내의 피해율 X 작목별 단위면적 당 소득액(농총진흥청) X 보상금 지급비율로 산정됩니다.",
+      "q": "보상금은 어떻게 산정되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "야생동물에의한농작물피해보상지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터 방문 신청"
   ],
   "id": "gov24-478000000120",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +60,10 @@
   "sourceId": "478000000120",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 고창군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 야생동물에 의한 농작물 피해 보상금 지원",
-    "신청 기간: 상시신청"
+    "고창군에 주소를 두고 실제 거주하며 농작물 피해를 입은 농업인을 대상으로 지원합니다.",
+    "야생동물에 의한 농작물 피해 보상금을 지원합니다.",
+    "거주지 관할 읍면동 주민센터에 방문하여 상시 신청할 수 있습니다."
   ],
   "title": "야생동물에 의한 농작물 피해보상 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

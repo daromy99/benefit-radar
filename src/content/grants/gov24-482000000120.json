@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 순천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,31 @@
   ],
   "documents": [],
   "eligibility": [
-    "순천시에 주소를 두고 6개월이상 실제 거주한 가구중 기초수급 중지(제외)자"
+    "순천시에 주소를 두고 6개월 이상 실제 거주한 가구",
+    "기초수급 중지(제외)자 중 기준중위소득 50% 이하(생계·의료급여를 받지 아니한 가구)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e700f4d29ea0fdaa",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "개인 신청절차는 없으며 읍면동장 추천으로 진행됩니다.",
+      "q": "개인이 직접 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "순천형생활안정비지원",
   "howToApply": [
-    "방문신청"
+    "개인 신청절차 없음",
+    "읍면동장 추천"
   ],
   "id": "gov24-482000000120",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +61,10 @@
   "sourceId": "482000000120",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 순천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 기초수급 중지(제외)자 중 기준중위소득 50% 이하(생계·의료급여를 받지 아니한 가구)에 생활안정비 지원",
-    "신청 기간: 상시신청"
+    "순천시는 기초수급 중지자 중 기준중위소득 50% 이하 가구에 생활안정비를 지원합니다.",
+    "지원 금액은 가구원수별 생계급여액의 50%이며, 최대 6개월간 지원됩니다.",
+    "개인 신청 절차는 없으며 읍면동장 추천을 통해 진행됩니다."
   ],
   "title": "순천형 생활안정비 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

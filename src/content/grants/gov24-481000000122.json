@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 여수시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,25 +16,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "명예수당 신청서",
+    "통장 사본 등"
+  ],
   "eligibility": [
     "여수시 거주 국가보훈대상자",
     "보훈명예수당 : 만65세 이상 보훈처에 등록된 국가유공자 및 유족",
     "참전명예수당 : 보훈처에 등록된 6.25 및 월남전 참전유공자",
     "미망인명예수당 : 참전유공자의 미망인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "22a13688a87e8556",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "보훈명예수당은 130,000원, 참전명예수당은 120,000원, 미망인명예수당은 100,000원이며, 국가유공자 본인 사망 시 사망위로금 300,000원이 지원됩니다.",
+      "q": "지원 금액은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국가보훈대상자수당및사망위로금지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청 진행",
+    "주소지 읍면동 주민센터 방문하여 신청"
   ],
   "id": "gov24-481000000122",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +66,10 @@
   "sourceId": "481000000122",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 여수시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 국가보훈대상자 수당 및 사망위로금 지원",
-    "신청 기간: 상시신청"
+    "여수시는 거주 중인 국가보훈대상자를 대상으로 수당 및 사망위로금을 지원합니다.",
+    "대상별로 보훈명예수당, 참전명예수당, 미망인명예수당 등이 차등 지급됩니다.",
+    "신청은 상시 가능하며 주소지 읍면동 주민센터에 방문하여 접수합니다."
   ],
   "title": "국가보훈대상자 수당 및 사망위로금 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

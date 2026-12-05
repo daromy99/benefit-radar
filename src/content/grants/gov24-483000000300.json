@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 나주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,24 +19,28 @@
     "cash",
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "신청일 기준 셋째이후자녀와 함께 나주시에 주소를 두고 부 또는 모(한부모 포함)가 관내 6개월 이상 거주하는 사람이어야 하며",
-    "나주시 소재 보육시설 다니거나, 학구문제로 타지역의 보육시설에 다니는 아동",
-    "만 4세가되는 해부터 초등학교 입학하는 해 2월 말까지 지원(지원기간: 3년 이내)"
+  "documents": [
+    "신청서",
+    "재원증명서",
+    "통장사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "신청일 기준 셋째 이후 자녀와 함께 나주시에 주소를 두고 부 또는 모(한부모 포함)가 관내 6개월 이상 거주하는 사람",
+    "나주시 소재 보육시설 다니거나, 학구문제로 타지역의 보육시설에 다니는 아동",
+    "만 4세가 되는 해부터 초등학교 입학하는 해 2월 말까지 지원 (지원기간: 3년 이내)"
+  ],
+  "enrichedHash": "0dddda308548b967",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "셋째아이후자녀보육시설교육비지원",
   "howToApply": [
-    "방문신청"
+    "주민등록 주소지 관할 읍면동 행정복지센터 방문 신청"
   ],
   "id": "gov24-483000000300",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -55,10 +59,10 @@
   "sourceId": "483000000300",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 나주시에서 안내하는 지원사업입니다.",
-    "지원 내용: 보육시설(어린이집, 유치원 등)에 재원중인 셋째이후자녀에 월 5만원 현금 지급",
-    "신청 기간: 상시신청"
+    "나주시는 보육시설에 다니는 셋째 이후 자녀에게 월 5만 원의 현금을 지원합니다.",
+    "신청일 기준 셋째 이후 자녀와 함께 나주시에 주소를 두고 부 또는 모가 관내 6개월 이상 거주해야 합니다.",
+    "주민등록 주소지 관할 읍면동 행정복지센터를 방문하여 상시 신청할 수 있습니다."
   ],
   "title": "셋째아 이후 자녀 보육시설 교육비 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

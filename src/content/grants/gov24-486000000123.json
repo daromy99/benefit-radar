@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 곡성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "참전유공자, 보훈유공자, 참전유공자의 미망인"
+  "documents": [
+    "참전유공자 및 보훈대상자 명예수당 신청시: 신청서, 국가유공자 근거 서류(참전유공자증, 보훈증, 국가유공자를 증명할수 있는 서류)",
+    "참전유공자 사망위로금 신청시: 신청서, 국가유공자 근거 서류(참전유공자증, 참전유공자를 증명할수 있는 서류), 가족관계증명서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "참전유공자",
+    "보훈유공자",
+    "참전유공자의 미망인"
+  ],
+  "enrichedHash": "dae8ba3a5b4d8e0c",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "주민등록 주소지 읍,면 주민센터에 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국가유공자지원",
   "howToApply": [
-    "방문신청"
+    "주민등록 주소지 읍,면 주민센터 방문 신청"
   ],
   "id": "gov24-486000000123",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "486000000123",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 곡성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 국가 유공자(참전유공자, 보훈대상자)수당, 사망위로금, 명절위문금 지급",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시 곡성군에서 국가유공자를 위한 지원사업을 상시 신청받습니다.",
+    "참전유공자, 보훈유공자, 참전유공자 미망인을 대상으로 수당, 사망위로금, 명절위문금을 지급합니다.",
+    "신청방법은 주민등록 주소지 읍,면 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "국가유공자 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

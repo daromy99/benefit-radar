@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 부안군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,20 +20,22 @@
   ],
   "documents": [],
   "eligibility": [
-    "국민건강보험 지역가입자 중 월최저보험료 저소득층 65세이상 노인세대, 장애인세대, 한부모세대"
+    "국민건강보험 지역가입자",
+    "부안군 거주 65세 이상 노인세대, 장애인세대, 한부모세대",
+    "국민건강보험법에 따라 산정하여 부과된 월 국민건강보험료(국민건강보험료+노인장기요양보험료)가 보건복지부 장관이 고시한 최저보험료 이하인 세대"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "78f38fd1f4aadadb",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득층국민건강보험료지원",
   "howToApply": [
-    "신청불필요"
+    "전화 신청"
   ],
   "id": "gov24-479000000118",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +54,10 @@
   "sourceId": "479000000118",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 부안군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상자 선정기준",
-    "신청 기간: 상시신청"
+    "전북특별자치도 부안군에서 저소득층 국민건강보험료를 지원합니다.",
+    "부안군에 거주하는 65세 이상 노인세대, 장애인세대, 한부모세대를 대상으로 합니다.",
+    "상시 신청이 가능하며, 자세한 신청은 전화를 통해 확인할 수 있습니다."
   ],
   "title": "저소득층 국민건강보험료 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

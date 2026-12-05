@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 담양군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,23 @@
   ],
   "documents": [],
   "eligibility": [
-    "기초수급자 및 차상위계층 등"
+    "기초수급자 및 차상위계층 등",
+    "저소득층 중 보건복지부 기준 최저보험료 이하인 자",
+    "일시적으로 생계유지가 어렵게 된 경우 응급구호가 필요한 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e18cbe7b53602433",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득층생활안정지원",
   "howToApply": [
-    "방문신청||직접입력"
+    "방문 신청",
+    "주민센터: 응급구호비지원만 시군 및 읍면사무소 신청"
   ],
   "id": "gov24-485000000112",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "485000000112",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 담양군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 저소득층 중 보건복지부 기준 최저보험료 이하인 자 지원",
-    "신청 기간: 상시신청"
+    "저소득층 생활안정 지원 사업은 기초수급자 및 차상위계층 등을 대상으로 합니다.",
+    "보건복지부 기준 최저보험료 이하인 자나 일시적으로 생계유지가 어렵게 된 경우 응급구호가 필요한 자를 지원합니다.",
+    "상시신청이 가능하며 방문 신청으로 진행됩니다."
   ],
   "title": "저소득층 생활안정 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

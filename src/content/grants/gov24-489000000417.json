@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 보성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,24 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "가정위탁세대"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "cbeea5122a9005dc",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "가정위탁세대명절제수비지원",
   "howToApply": [
-    "신청불필요"
+    "해당 서비스는 신청없이 자격대상자에게 자동적으로 제공됩니다."
   ],
   "id": "gov24-489000000417",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +52,10 @@
   "sourceId": "489000000417",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 보성군에서 안내하는 지원사업입니다.",
-    "지원 내용: 가정위탁세대 명절 제수비 지원",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시 보성군에서 가정위탁세대를 대상으로 명절 제수비를 지원합니다.",
+    "설과 추석 연 2회에 걸쳐 세대당 5만원을 지원합니다.",
+    "별도의 신청 절차 없이 자격 대상자에게 자동으로 제공됩니다."
   ],
   "title": "가정위탁세대 명절 제수비 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

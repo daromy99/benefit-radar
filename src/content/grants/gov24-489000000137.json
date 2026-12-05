@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 보성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,29 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "국가보훈대상자 중 보훈청에서 명단 통보"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f84c2803609e513b",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "전남동부보훈지청에서 별도로 명단을 통보합니다.",
+      "q": "신청 방법이 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국가유공자유족위문",
   "howToApply": [
-    "신청불필요"
+    "전남동부보훈지청에서 별도 명단 통보"
   ],
   "id": "gov24-489000000137",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +57,10 @@
   "sourceId": "489000000137",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 보성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 삼일절, 현충일, 광복절 유공자 위문",
-    "신청 기간: 상시신청"
+    "보성군은 삼일절, 현충일, 광복절에 국가유공자 유족 위문을 진행합니다.",
+    "지원대상은 국가보훈대상자 중 보훈청에서 명단을 통보받은 분들입니다.",
+    "신청기간은 상시신청이며, 전남동부보훈지청에서 별도로 명단을 통보합니다."
   ],
   "title": "국가유공자 유족위문",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

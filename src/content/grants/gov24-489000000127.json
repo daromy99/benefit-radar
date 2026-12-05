@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 보성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "화장장려금 신청서",
+    "화장장사용증명서",
+    "영수증",
+    "신분증"
+  ],
   "eligibility": [
     "사망일 기준 관내 1년 이상 주민등록을 둔 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c6965a8b00194f74",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "화장장려금지원",
   "howToApply": [
-    "방문신청"
+    "관할 읍면 주민센터 방문 신청"
   ],
   "id": "gov24-489000000127",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +55,10 @@
   "sourceId": "489000000127",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 보성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 시신 1구당 20만원 화장비 지원",
-    "신청 기간: 상시신청"
+    "보성군은 사망일 기준 관내 1년 이상 주민등록을 둔 자를 대상으로 화장장려금을 지원합니다.",
+    "시신 1구당 20만원의 화장비가 지원됩니다.",
+    "상시로 관할 읍면 주민센터를 방문하여 신청할 수 있습니다."
   ],
   "title": "화장장려금 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

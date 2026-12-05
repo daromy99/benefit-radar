@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 진안군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,29 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "보험금 청구서 및 개인정보동의서",
+    "주민등록등본(사고이후발급본)",
+    "신분증 사본 및 통장사본",
+    "초진차트(내원 시 사고상황 기재)",
+    "가족관계증명서(미성년자 청구시)",
+    "친권자의 신분증, 통장 사본(미성년자 청구시)"
+  ],
   "eligibility": [
     "지역 주민 모두"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e18d9b4dd6b179ff",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "군민안전보험상해보험",
   "howToApply": [
-    "방문신청"
+    "CSLINK앱, 메일, 팩스로 신청 가능"
   ],
   "id": "gov24-473100000005",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +57,10 @@
   "sourceId": "473100000005",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 진안군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○안전보험",
-    "신청 기간: 상시신청"
+    "진안군 군민안전보험 및 상해보험은 지역 주민 모두를 대상으로 상시 신청을 받습니다.",
+    "성폭력, 강력범죄, 농기계 사고, 자연재해, 화재 등 다양한 안전사고 피해 시 보장을 지원합니다.",
+    "CSLINK앱, 메일, 팩스를 통해 신청할 수 있으며 공식 공고에서 최종 확인이 필요합니다."
   ],
   "title": "진안군 군민안전보험/상해보험",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

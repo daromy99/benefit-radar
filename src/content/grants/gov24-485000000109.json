@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 담양군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "지급일 현재 국가보훈부에 등록된 참전유공자와 사망한 참전유공자로서 담양군에 주소를 두고 거주하는 65세 이상인 사람"
+  "documents": [
+    "참전명예수당 지급신청서",
+    "통장사본",
+    "국가유공자 확인원"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "지급일 현재 국가보훈부에 등록된 참전유공자와 사망한 참전유공자",
+    "담양군에 주소를 두고 거주하는 65세 이상인 사람"
+  ],
+  "enrichedHash": "a91efa0a9dc3e7ea",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "참전명예수당지원",
   "howToApply": [
-    "방문신청"
+    "읍면사무소 방문신청"
   ],
   "id": "gov24-485000000109",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +55,10 @@
   "sourceId": "485000000109",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 담양군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 참전유공자 명예수당 월 13만원 지급",
-    "신청 기간: 상시신청"
+    "담양군은 참전유공자 명예수당을 월 13만원 지급합니다.",
+    "신청 기간은 상시신청입니다.",
+    "자세한 사항은 공식 공고에서 최종 확인하시기 바랍니다."
   ],
   "title": "참전명예수당 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

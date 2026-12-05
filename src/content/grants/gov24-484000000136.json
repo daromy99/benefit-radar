@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 광양시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,27 @@
   "eligibility": [
     "관내 거주하는 휠체어를 사용하는 장애인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4412d8497ec9bc4d",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "기초, 차상위 장애인은 연간 30만원 이내, 그 외 장애인은 연간 20만원 이내로 지원됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인휠체어등보장구수리지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "거주지 관할 읍면동 주민센터에 방문 신청"
   ],
   "id": "gov24-484000000136",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +59,10 @@
   "sourceId": "484000000136",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 광양시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 장애인 이용 휠체어 수리비용 지원",
-    "신청 기간: 상시신청"
+    "광양시는 관내 거주하는 휠체어 사용 장애인을 대상으로 보장구 수리 비용을 지원합니다.",
+    "지원 금액은 기초 및 차상위 장애인의 경우 연간 30만 원 이내, 그 외 장애인은 연간 20만 원 이내입니다.",
+    "신청은 상시 가능하며, 거주지 관할 읍면동 주민센터에 방문하여 접수할 수 있습니다."
   ],
   "title": "장애인 휠체어 등 보장구 수리 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

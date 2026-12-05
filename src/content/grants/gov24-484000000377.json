@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 광양시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "전남광주통합특별시 보훈명예수당 지급신청서",
+    "국가유공자를 확인할 수 있는 서류",
+    "통장사본",
+    "개인정보 이용 및 제공 사전 동의서",
+    "전남광주통합특별시 보훈명예수당 지급 동의서"
+  ],
   "eligibility": [
     "전남광주통합특별시에 주민등록을 두고 거주하고 있는 전몰군경 유족 및 순직군경 유족"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "8d002196bf4561e1",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전남광주통합특별시보훈명예수당광양",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "주민등록상 주소지 읍ㆍ면ㆍ동사무소 방문 신청"
   ],
   "id": "gov24-484000000377",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +56,10 @@
   "sourceId": "484000000377",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 광양시에서 안내하는 지원사업입니다.",
-    "지원 내용: 전남광주통합특별시에 주민등록을 두고 거주하고 있는 전몰군경 유족 및 순직군경 유족에게 월 3만원 지급",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시 광양시에서 보훈명예수당을 지원합니다.",
+    "전남광주통합특별시에 주민등록을 두고 거주하는 전몰군경 유족 및 순직군경 유족이 대상입니다.",
+    "월 3만원이 지급되며 상시 신청이 가능합니다."
   ],
   "title": "전남광주통합특별시 보훈명예수당(광양)",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

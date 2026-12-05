@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 보성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,25 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "불필요(앱 가입 및 설치)"
+  ],
   "eligibility": [
     "공공배달앱 먹깨비 가입 가맹점 및 앱 이용자(보성군 관내 한정)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "eb7991945116a4ee",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "민관협력형공공배달앱먹깨비가맹점가입및이용자할인",
   "howToApply": [
-    "기타 온라인신청"
+    "가맹점주: 먹깨비 홈페이지 또는 고객센터 전화로 가입",
+    "이용자: 플레이스토어 및 앱스토어에서 '먹깨비' 설치 및 가입"
   ],
   "id": "gov24-489000000426",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +55,10 @@
   "sourceId": "489000000426",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 보성군에서 안내하는 지원사업입니다.",
-    "지원 내용: 공공배달앱 가입 시 가맹점 주 및 이용객 혜택 제공",
-    "신청 기간: 상시신청"
+    "보성군은 민관협력형 공공배달앱 먹깨비 가맹점 가입 및 이용자 할인을 지원합니다.",
+    "지원대상은 보성군 관내에 한정된 공공배달앱 먹깨비 가입 가맹점 및 앱 이용자입니다.",
+    "신청기간은 상시신청으로 진행됩니다."
   ],
   "title": "민관협력형 공공배달앱 먹깨비 가맹점 가입 및 이용자 할인",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

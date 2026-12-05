@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 고흥군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,21 +20,29 @@
   "documents": [],
   "eligibility": [
     "한부모가족자격(모자가정, 부자가정, 조손가정, 청소년한부모, 미혼한부모)",
-    "한부모가족 지정 1년 경과 장애가정 중 최근 5년 이내 생활용품을 지원받지 않았고,",
-    "국민기초생활보장법에 따른 생계 또는 의료급여를 받지 않는 가정을 대상으로 지원"
+    "한부모가족 지정 1년 경과 장애가정 중 최근 5년 이내 생활용품을 지원받지 않았고, 국민기초생활보장법에 따른 생계 또는 의료급여를 받지 않는 가정"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "ae17d4265ab9295a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "주소지 관할 읍면사무소를 방문하여 신청할 수 있습니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득한부모가족지원학자금생활용품비",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 읍면사무소 방문 신청"
   ],
   "id": "gov24-488000000132",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +61,10 @@
   "sourceId": "488000000132",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 고흥군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 한부모가족 대입자녀 신입생 학자금 지원 : 저소득 한부모가족 자녀 중 대학 신입생 1인당 최대 150만원 학자금 지원",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시 고흥군에서 저소득 한부모가족을 위한 학자금 및 생활용품비를 지원합니다.",
+    "한부모가족 대입자녀 신입생에게는 1인당 최대 150만 원의 학자금이 지원됩니다.",
+    "신청은 주소지 관할 읍면사무소에 방문하여 상시로 할 수 있습니다."
   ],
   "title": "저소득 한부모가족 지원(학자금, 생활용품비)",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 광양시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,20 +20,27 @@
   ],
   "documents": [],
   "eligibility": [
-    "65세이상 건강보험료 부과금액 최저보험료(22,340원) 이하이고 국민건강보험공단 광양시 지역가입자"
+    "65세이상 건강보험료 부과금액 최저보험료(22,340원) 이하",
+    "국민건강보험공단 광양시 지역가입자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4f9e8f1a85ed7f55",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "개인 신청절차가 없으며, 신청 불필요합니다. 국민건강보험공단으로부터 통보받은 자료를 근거로 대상자를 결정합니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득층노인세대국민건강보험료지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음 (신청불필요)",
+    "국민건강보험공단으로부터 통보 받은 자료를 근거로 대상자 결정"
   ],
   "id": "gov24-484000000135",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +59,10 @@
   "sourceId": "484000000135",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 광양시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원내용 : 건강보험료 지원",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시 광양시에서 저소득층 노인세대의 국민건강보험료를 지원합니다.",
+    "상시신청으로 진행되며 개인이 별도로 신청할 필요가 없습니다.",
+    "국민건강보험공단으로부터 통보받은 자료를 근거로 대상자를 결정하여 지원합니다."
   ],
   "title": "저소득층 노인세대 국민건강보험료 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

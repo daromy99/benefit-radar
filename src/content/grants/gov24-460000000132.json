@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 홍성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,33 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "출생신고일부터 3개월이 되는 날까지 계속하여 부,모, 자녀 모두 홍성군에 주민등록이 되어있는 출산가정(지급완료시까지 주소 유지)"
+  "documents": [
+    "출산서비스 통합처리 신청서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "출생신고일부터 3개월이 되는 날까지 계속하여 부, 모, 자녀 모두 홍성군에 주민등록이 되어있는 출산가정 (지급완료시까지 주소 유지)"
+  ],
+  "enrichedHash": "92d4d209c241deb1",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "첫째 500만원(일시금), 둘째 1,000만원(연 500만원씩 2회), 셋째 1,500만원(연 500만원씩 3회), 넷째 2,000만원(연 400만원씩 5회), 다섯째 이상 3,000만원(연 600만원씩 5회) 지원됩니다.",
+      "q": "지원금은 어떻게 지급되나요?"
+    },
+    {
+      "a": "2023년 1월 1일 출생아부터 적용됩니다.",
+      "q": "어떤 출생아부터 적용되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출산축하금지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "주소지 읍면 행정복지센터 방문 신청"
   ],
   "id": "gov24-460000000132",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +63,10 @@
   "sourceId": "460000000132",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 홍성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 관내 출산가정에 출생 순위별 출산축하금 차등 지급",
-    "신청 기간: 상시신청"
+    "충청남도 홍성군에서 관내 출산가정을 대상으로 출생 순위별 출산축하금을 지원합니다.",
+    "출생 순위에 따라 첫째 500만원부터 다섯째 이상 3,000만원까지 차등 지급됩니다.",
+    "상시신청이 가능하며, 주소지 읍면 행정복지센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "출산축하금 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

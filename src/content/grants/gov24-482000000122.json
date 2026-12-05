@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 순천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,20 @@
   "eligibility": [
     "석면피해판정위원회에서 인정을 받은 석면건강피해자(또는 유족)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "182649b95fc2dce7",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "석면피해구제급여지급",
   "howToApply": [
-    "방문신청"
+    "지자체 방문접수 (신청서 작성 및 구비서류 첨부)",
+    "한국환경산업기술원 인정신청서 접수 (청구서류 검토, 석면피해판정위원회 심의, 석면피해인정여부 및 피해등급 결정)",
+    "지자체 및 신청인 인정여부 통지"
   ],
   "id": "gov24-482000000122",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +52,10 @@
   "sourceId": "482000000122",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 순천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 석면으로 건강피해를 입은 피해자(유족)에게 구제급여 지급",
-    "신청 기간: 상시신청"
+    "석면으로 건강피해를 입은 피해자 및 유족에게 구제급여를 지급합니다.",
+    "석면피해판정위원회에서 인정을 받은 석면건강피해자 또는 유족이 신청할 수 있습니다.",
+    "상시로 지자체 방문을 통해 신청할 수 있습니다."
   ],
   "title": "석면피해 구제급여 지급",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

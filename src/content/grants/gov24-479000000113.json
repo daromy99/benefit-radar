@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 부안군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,22 @@
   ],
   "documents": [],
   "eligibility": [
-    "부안군 전입일로 5년이내, 가족이 2인이상 전입 신규 귀농귀촌인"
+    "부안군 전입일로 5년 이내인 자",
+    "가족이 2인 이상 전입한 신규 귀농귀촌인 (이사비 지원)",
+    "1인 이상 신규 귀농인 (귀농정착금 지원)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "bfcd5baae21e7e83",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "귀농귀촌인이사비및귀농정착금지원",
   "howToApply": [
-    "방문신청"
+    "관할 주민센터 방문 신청"
   ],
   "id": "gov24-479000000113",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +52,10 @@
   "sourceId": "479000000113",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 부안군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원 대상",
-    "신청 기간: 상시신청"
+    "전북특별자치도 부안군에서 귀농·귀촌인을 위한 이사비 및 귀농정착금 지원 사업을 상시 신청받습니다.",
+    "부안군 전입일 기준 5년 이내이며 가족이 2인 이상 전입한 신규 귀농·귀촌인에게 이사비 50만 원을 지원합니다.",
+    "1인 이상 신규 귀농인에게 정착자금을 1인 50만 원, 2인 100만 원(세대당 최대 100만 원) 지원합니다."
   ],
   "title": "귀농·귀촌인 이사비 및 귀농정착금 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

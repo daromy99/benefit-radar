@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 순창군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,32 @@
   "eligibility": [
     "독립유공자 유족 중 선순위자 1명"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "bdf32734031de2a8",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "3.1절, 광복절에 15만원, 설 및 추석에 20만원 지원됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "개인 신청절차가 없으며, 별도신청 필요 없이 대상자 명단이 보훈청으로 제공됩니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "독립유공자유족위문금지급",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "별도신청 필요없음(대상자 명단 보훈청 제공)"
   ],
   "id": "gov24-477000000130",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "477000000130",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 순창군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 독립유공자 유족에게 3.1절, 광복절에 15만원, 설 및 추석에 20만원 지원",
-    "신청 기간: 상시신청"
+    "전북특별자치도 순창군에서 독립유공자 유족을 대상으로 위문금을 지급합니다.",
+    "3.1절과 광복절에는 15만원, 설 및 추석에는 20만원을 지원합니다.",
+    "별도의 개인 신청 절차가 없으며 대상자 명단은 보훈청에서 제공됩니다."
   ],
   "title": "독립유공자 유족 위문금 지급",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

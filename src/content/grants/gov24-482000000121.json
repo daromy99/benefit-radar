@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 순천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,24 +16,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "국가보훈대상자(유족)임을 확인할 수 있는 증(확인서)",
+    "신청인 명의 통장계좌 사본"
+  ],
   "eligibility": [
+    "시에 1개월 이상 거주하는 만65세 이상 보훈, 참전유공자",
     "(보훈수당) 전상/공상군경(유족), 전몰군경유족, 순직군경유족, 무공수훈자(유족), 보국수훈자(유족), 특수임무유공자(유족), 5.18민주유공자(유족), 독립유공자유족",
     "(참전수당) 참전유공자 및 사망한참전유공자의 배우자",
     "무료 진료증을 보유한 독립유공자 유족"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d29117e290d7dbc5",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "1인 월 150천원 (단, 사망한 참전유공자의 배우자는 100천원)이며, 사망위로금 30만원 1회 지원 등이 있습니다.",
+      "q": "지원 금액은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국가보훈대상자지원",
   "howToApply": [
-    "방문신청"
+    "장소: 주민등록지 읍면동 행정복지센터",
+    "방법: 방문신청"
   ],
   "id": "gov24-482000000121",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +66,10 @@
   "sourceId": "482000000121",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 순천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상: 시에 1개월 이상 거주하는 만65세 이상 보훈, 참전유공자",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시 순천시에 1개월 이상 거주하는 만 65세 이상 보훈 및 참전유공자를 대상으로 합니다.",
+    "상시신청이 가능하며, 주민등록지 읍면동 행정복지센터에 방문하여 신청할 수 있습니다.",
+    "수당, 위문금, 의료비 등 다양한 지원 혜택이 제공됩니다."
   ],
   "title": "국가보훈대상자 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

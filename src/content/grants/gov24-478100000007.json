@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 고창군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "출산서비스 통합처리 신청서 (신청 시 고창사랑카드 카드번호, 카드사 필수 기재)",
+    "가족관계증명서 상세 (부 또는 모와 신생아가 주소지가 다를 경우)"
+  ],
   "eligibility": [
     "출산일 기준, 산모가 고창군에 주민등록 또는 외국인 등록을 두고 1년 이상 계속 거주하고 고창군에 출생신고를 한 출산가정",
     "거주기간이 1년 미만일 경우, 1년이 경과한 날부터 지원 대상"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "96ae8f2a30ae4797",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "출생아 1인당 200만원의 산후조리비용을 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "신생아 출생일로부터 1년 이내에 상시 신청할 수 있습니다.",
+      "q": "신청 기한은 언제까지인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "산후조리비지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청: 관할 읍·면 행정복지센터 방문 출산·통합 서비스 신청 (신생아 출생일로부터 1년 이내 신청)",
+    "온라인 신청: 정부24 출산 관련 통합 서비스 신청(행복출산) (신생아 출생일로부터 1년 이내 신청)"
   ],
   "id": "gov24-478100000007",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +66,10 @@
   "sourceId": "478100000007",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 고창군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 출생아 1인당 200만원 산후조리비용 지원",
-    "신청 기간: 상시신청"
+    "출생아 1인당 200만 원의 산후조리비용을 지원합니다.",
+    "출산일 기준 산모가 고창군에 1년 이상 계속 거주하고 출생신고를 한 출산가정이 대상입니다.",
+    "방문 또는 온라인을 통해 신생아 출생일로부터 1년 이내에 신청할 수 있습니다."
   ],
   "title": "산후조리비 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

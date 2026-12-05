@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 보성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,39 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "다른 시군구에서 우리군으로 전입한 자(2년 이내 재전입자 제외)"
+  "documents": [
+    "신분증",
+    "재학증명서 (중고등학교 재학생에 한함)"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "eligibility": [
+    "다른 시군구에서 보성군으로 전입한 자",
+    "관내 중고등학교 재학생 (중고등학생 지원 대상에 한함)"
+  ],
+  "enrichedHash": "14ad77a5cff89568",
+  "exclusions": [
+    "2년 이내 재전입자"
+  ],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "보성사랑상품권 30만원을 지원받습니다.",
+      "q": "중고등학생 전입자는 어떤 혜택을 받나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전입장려금지원",
   "howToApply": [
-    "방문신청"
+    "해당 주소지 읍면사무소 방문",
+    "전입장려금 지원신청서 작성",
+    "구비서류 제출"
   ],
   "id": "gov24-489000000131",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +67,10 @@
   "sourceId": "489000000131",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 보성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 전입 장려금 지원(일반)",
-    "신청 기간: 상시신청"
+    "보성군으로 전입한 분들을 대상으로 전입 장려금을 지원합니다.",
+    "일반 전입자에게는 율포해수녹차센터 입욕권과 쓰레기종량제봉투를 제공합니다.",
+    "관내 중고등학교에 다니는 전입생에게는 보성사랑상품권을 지급합니다."
   ],
   "title": "전입 장려금 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 순창군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "장애인보장구 수리 신청서"
+  ],
   "eligibility": [
     "순창군 관내 등록 장애인"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "enrichedHash": "c53632ac19e53b21",
+  "exclusions": [
+    "배터리 수리비용 (기초수급자는 의료급여법에 따라 지원, 일반은 배터리 구입 후 1년 6개월 이내 지원 제외)"
+  ],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "수급자 및 차상위는 연간 20만원 이내 수리비용 전액, 일반인은 연간 10만원 이내 수리비용의 1/2을 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인보장구수리비지원",
   "howToApply": [
-    "방문신청"
+    "읍면 행정복지센터 방문 신청"
   ],
   "id": "gov24-477000000109",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "477000000109",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 순창군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 수리비용 지원대상과 기준",
-    "신청 기간: 상시신청"
+    "순창군 관내 등록 장애인을 대상으로 보장구 수리비를 지원합니다.",
+    "수급자 및 차상위는 연간 20만원 이내 전액, 일반인은 연간 10만원 이내의 1/2을 지원합니다.",
+    "상시로 읍면 행정복지센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "장애인 보장구 수리비 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 담양군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,40 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "사업 신청서",
+    "지방세 납세 증명서",
+    "소득금액 증명원"
+  ],
   "eligibility": [
     "담양군 우량암소 보유 농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "2c9d132b324d0e24",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "우량암소 암송아지 생산장려금은 두당 50만원, 우량암소 등록 장려금은 두당 100만원을 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "관할 읍면사무소 산업계에 방문하여 신청할 수 있습니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "한우고급육생산장려금지원",
   "howToApply": [
-    "방문신청"
+    "관할 읍면사무소 산업계 방문"
   ],
   "id": "gov24-485000000114",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +68,10 @@
   "sourceId": "485000000114",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 담양군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상 : 담양군 우량암소 보유 농가",
-    "신청 기간: 상시신청"
+    "담양군 우량암소 보유 농가를 대상으로 한우 고급육생산 장려금을 지원합니다.",
+    "우량암소 암송아지 생산장려금은 두당 50만원, 등록 장려금은 두당 100만원을 예산 범위 내에서 보조 100%로 지원합니다.",
+    "신청기간은 상시신청이며, 관할 읍면사무소 산업계에 방문하여 신청할 수 있습니다."
   ],
   "title": "한우 고급육생산 장려금 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 진안군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "산모신생아 건강관리 서비스 이용한 관내 임산부"
+  "documents": [
+    "사회보장급여 신청서 및 개인정보 활용 동의서",
+    "주민등록등본(부부가 따로 되어있을 경우, 가족관계증명서 추가제출)",
+    "건강보험증(자격확인서) 및 건강보험료 납부확인서 각 1부(맞벌이일 경우 각각 제출)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "산모신생아 건강관리 서비스를 이용한 관내 임산부"
+  ],
+  "enrichedHash": "03f713abb974f5d4",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "산모신생아건강관리본인부담금지원",
   "howToApply": [
-    "방문신청"
+    "보건소 방문"
   ],
   "id": "gov24-473000000101",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +56,10 @@
   "sourceId": "473000000101",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 진안군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 산모신생아 건강관리 서비스 이용 시 임산부가 지불하는 본인부담금 지원",
-    "신청 기간: 상시신청"
+    "진안군은 산모·신생아 건강관리 서비스 이용 시 임산부가 지불하는 본인부담금을 지원합니다.",
+    "지원 금액은 최소 620,000원부터 최대 7,437,000원입니다.",
+    "신청은 상시 가능하며 보건소에 방문하여 접수할 수 있습니다."
   ],
   "title": "산모·신생아 건강관리 본인부담금 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

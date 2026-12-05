@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 고흥군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,20 +20,22 @@
   ],
   "documents": [],
   "eligibility": [
-    "고흥군에서 출생한 자 또는 고흥군에서 5년 이상 거주했던 자(18~49세)로 타 시군에서 1년 이상 거주 후 전입 3년 이내인 자"
+    "고흥군에서 출생한 자 또는 고흥군에서 5년 이상 거주했던 자",
+    "18~49세 연령에 해당하는 자",
+    "타 시군에서 1년 이상 거주 후 전입 3년 이내인 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "144c6bd6b9fc397f",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "귀향청년정착장려금부부지원",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 읍면동 주민센터에 방문 신청"
   ],
   "id": "gov24-488000000120",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +54,10 @@
   "sourceId": "488000000120",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 고흥군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 귀향청년 부부 관내 창업비용 지원",
-    "신청 기간: 상시신청"
+    "고흥군은 귀향청년 부부를 대상으로 관내 창업비용을 지원합니다.",
+    "지원 금액은 시설 및 장비구입 명목으로 1천5백만원입니다.",
+    "신청은 주소지 관할 읍면동 주민센터에 방문하여 상시 가능합니다."
   ],
   "title": "귀향청년 정착장려금(부부) 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

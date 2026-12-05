@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 목포시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,22 @@
   ],
   "documents": [],
   "eligibility": [
-    "만65세이상 차상위계층(소득인정액이 기준중위소득 50%이하인자)"
+    "만 65세 이상 차상위계층(소득인정액이 기준중위소득 50% 이하인 자)",
+    "보건복지부 기준 최저보험료 이하 세대"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "293f90d756bd98b5",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "차상위계층국민건강보험료등지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "목포시 국민건강보험공단에서 대상자 명단 산출"
   ],
   "id": "gov24-480000000102",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +53,10 @@
   "sourceId": "480000000102",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 목포시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 만 65세 이상 차상위계층 대상 보건복지부 기준 최저보험료 이하 세대 건강보험료 및 장기요양보험료 지원",
-    "신청 기간: 개인 신청절차 없음"
+    "만 65세 이상 차상위계층을 대상으로 건강보험료 및 장기요양보험료를 지원합니다.",
+    "보건복지부 기준 최저보험료 이하 세대가 지원 대상입니다.",
+    "개인 신청 절차 없이 목포시와 국민건강보험공단에서 대상자 명단을 산출합니다."
   ],
   "title": "차상위계층 국민건강보험료 등 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 광양시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,24 +16,29 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "저소득층 및 장애인 대상",
-    "거동이 불편한 장애인의 경우 동행 1인까지 추가 지원",
-    "※ 본 사업은 현금지원이 아닌 공모를 통하여 선정된 여행상품 운영에 따른 단체 여행활동 지원사업으로 참가자의 자부담 없음"
+  "documents": [
+    "신청서",
+    "저소득 또는 장애인 증명서",
+    "개인정보 수집 이용제공동의서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "사업공고일 기준 광양시 거주 만 6세 이상 관광 취약계층",
+    "저소득층: 기초생활수급자 또는 차상위계층 해당자",
+    "장애인: 지체·시각·발달(지적·자폐)·청각장애인 중 기초생활수급자 또는 차상위계층 해당자",
+    "거동이 불편한 장애인의 경우 동행 1인 추가 지원 가능"
+  ],
+  "enrichedHash": "76a1bf3986ac9a26",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "관광취약계층행복여행활동지원",
   "howToApply": [
-    "방문신청"
+    "사업 공고 시 읍면동사무소 방문 신청"
   ],
   "id": "gov24-484000000388",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +57,10 @@
   "sourceId": "484000000388",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 광양시에서 안내하는 지원사업입니다.",
-    "지원 내용: □ 대 상: 사업공고일 기준 광양시 거주 만 6세 이상 관광 취약계층(저소득층, 장애인)",
-    "신청 기간: 상시신청"
+    "광양시는 관광취약계층을 위한 행복여행활동 지원사업을 진행합니다.",
+    "만 6세 이상의 저소득층 및 장애인이 신청할 수 있습니다.",
+    "현금 지원이 아닌 단체 여행활동 지원사업으로 참가자 자부담은 없습니다."
   ],
   "title": "관광취약계층 행복여행활동 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

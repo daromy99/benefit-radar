@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 순천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,22 +18,32 @@
   ],
   "documents": [],
   "eligibility": [
-    "순천시 소재 대학교 재학생",
-    "다른 시군구에 6개월 이상 주소를 두고 있다가 순천시에 전입한 순천시 소재 대학교 및 대학원 재학생",
-    "※ 휴학생 제외"
+    "순천시 소재 대학교 및 대학원 재학생",
+    "다른 시군구에 6개월 이상 주소를 두고 있다가 순천시로 전입한 자"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "enrichedHash": "f746b3b435488212",
+  "exclusions": [
+    "휴학생 제외"
+  ],
+  "faq": [
+    {
+      "a": "1인당 순천사랑상품권 50만원으로, 1차 전입신고 시 20만원, 2차 1년 이상 계속 거주 시 10만원, 3차 2년 이상 계속 거주 시 20만원이 지급됩니다.",
+      "q": "지원금은 어떻게 지급되나요?"
+    },
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "대학원생전입장려금",
   "howToApply": [
-    "방문신청"
+    "전입 주소지 관할 읍면동 행정복지센터 방문"
   ],
   "id": "gov24-482000000587",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +62,10 @@
   "sourceId": "482000000587",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 순천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원금 또는 지역상품권",
-    "신청 기간: 상시신청"
+    "순천시 소재 대학교 및 대학원 재학생을 대상으로 전입장려금을 지원합니다.",
+    "다른 시군구에 6개월 이상 주소를 두었다가 순천시로 전입한 경우 신청할 수 있습니다.",
+    "총 50만원의 순천사랑상품권이 단계별로 지급됩니다."
   ],
   "title": "대학(원)생 전입장려금",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

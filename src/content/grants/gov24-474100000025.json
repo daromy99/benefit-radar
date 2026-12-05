@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 무주군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "난임진단서 또는 소견서",
+    "난임 진단 검사비 영수증 및 세부내역서",
+    "가족관계증명서(주소지 다를 경우)",
+    "신분증 및 통장사본"
+  ],
   "eligibility": [
     "무주군에 주민등록을 둔 난임부부"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e2d288918a317779",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "난임진단검사비지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 보건소 방문"
   ],
   "id": "gov24-474100000025",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +55,10 @@
   "sourceId": "474100000025",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 무주군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 난임진단검사비 부부당 최대 30만원 지원",
-    "신청 기간: 상시신청"
+    "무주군에 주민등록을 둔 난임부부를 대상으로 난임 진단 검사비를 지원합니다.",
+    "부부당 최대 30만 원까지 지원받을 수 있습니다.",
+    "거주지 관할 보건소에 방문하여 상시 신청할 수 있습니다."
   ],
   "title": "난임 진단 검사비 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

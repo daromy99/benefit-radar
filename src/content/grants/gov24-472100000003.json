@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 완주군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "전입신고일 기준 다른 시군구에 2년이상 주소를 두고 있다가 군에 전입한 세대구성 세대"
+  "documents": [
+    "세대주 신청: 신청서, 신분증, 개인정보제공동의서",
+    "대리 신청: 신청서, 신분증, 도장, 개인정보제공 동의서, 위임장"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "전입신고일 기준 다른 시군구에 2년 이상 주소를 두고 있다가 군에 전입한 세대구성 세대",
+    "2세 미만의 자녀는 다른 시군구에 2년 미만 거주했더라도 2년 이상 거주한 것으로 간주"
+  ],
+  "enrichedHash": "669888d3bf8d120f",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "세대당 로컬푸드꾸러미(5만원 상당) 및 종량제봉투(20리터) 10매를 지급합니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전입장려지원금",
   "howToApply": [
-    "방문신청"
+    "세대주 신청 원칙으로 진행",
+    "주민등록상 동일 세대원에 한하여 위임 가능"
   ],
   "id": "gov24-472100000003",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "472100000003",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 완주군에서 안내하는 지원사업입니다.",
-    "지원 내용: - 세대당 로컬푸드꾸러미(5만원 상당) 및 종량제봉투(20리터) 10매 지급",
-    "신청 기간: 상시신청"
+    "완주군으로 전입한 세대를 대상으로 전입장려 지원금을 상시 신청받습니다.",
+    "세대당 5만원 상당의 로컬푸드꾸러미와 종량제봉투 20리터 10매를 지급합니다.",
+    "자세한 내용은 공식 공고에서 최종 확인하시기 바랍니다."
   ],
   "title": "완주군 전입장려 지원금",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

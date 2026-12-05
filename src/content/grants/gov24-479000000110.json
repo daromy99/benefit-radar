@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 부안군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,32 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "출생일 기준 산모가 부안군 관내 주민등록을 둔 출산가정(단, 아이 출생신고도 부안에서 해야 함)"
+  "documents": [
+    "서비스 제공기관에서 발급한 본인부담금 지급 영수증 원본",
+    "통장사본",
+    "산모·신생아 건강관리 지원사업 이용 영수증"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "출생일 기준 산모가 부안군 관내 주민등록을 둔 출산가정",
+    "아이 출생신고도 부안에서 한 가정"
+  ],
+  "enrichedHash": "fe391249971fb9e3",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능하며, 출산 후 1년 이내 신청 시 지급 가능합니다.",
+      "q": "신청 기간은 언제까지인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "산모신생아건강관리본인부담금지원",
   "howToApply": [
-    "방문신청"
+    "보건소 방문 신청"
   ],
   "id": "gov24-479000000110",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +62,10 @@
   "sourceId": "479000000110",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 부안군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상 : 출생일 기준 산모가 부안군에 주민등록을 두고 ,아이 출생신고도 부안에서 한 출산 가정",
-    "신청 기간: 상시신청"
+    "출생일 기준 산모가 부안군에 주민등록을 두고 출생신고도 부안에서 한 출산 가정을 지원합니다.",
+    "산모·신생아 건강관리 지원사업의 본인부담금(표준형 90%, 연장형 80%)을 지원합니다.",
+    "출산 후 1년 이내에 보건소로 방문하여 상시 신청할 수 있습니다."
   ],
   "title": "산모·신생아 건강관리 본인부담금 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

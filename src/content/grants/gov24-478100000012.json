@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 고창군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,26 +19,40 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "환경기초시설의 수도사용료 전액 감면",
-    "모범업소 30% 수도사용료 감면",
-    "국민기초생활보장법에 따른 가정 20% 수도사용료 감면",
-    "19세 미만의 자녀를 2명 이상 둔 가정 20% 수도사용료 감면",
-    "누수 복구 시 약 50% 감면 등"
+  "documents": [
+    "등본",
+    "각 종 증명서",
+    "신분증",
+    "감면 신청서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "환경기초시설의 수도사용료 전액 감면 대상",
+    "모범업소 30% 수도사용료 감면 대상",
+    "국민기초생활보장법에 따른 가정 20% 수도사용료 감면 대상",
+    "19세 미만의 자녀를 2명 이상 둔 가정 20% 수도사용료 감면 대상",
+    "누수 복구 시 약 50% 감면 등 대상"
+  ],
+  "enrichedHash": "6e97ac0b3bfe6b5e",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "주민센터, 상하수도사업소에 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "상수도요금감면지원",
   "howToApply": [
-    "방문신청"
+    "주민센터 또는 상하수도사업소 방문 신청"
   ],
   "id": "gov24-478100000012",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -57,10 +71,10 @@
   "sourceId": "478100000012",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 고창군에서 안내하는 지원사업입니다.",
-    "지원 내용: - 환경기초시설의 수도사용료 전액 감면",
-    "신청 기간: 상시신청"
+    "고창군에서 상수도 요금 감면 지원 사업을 상시 신청 받고 있습니다.",
+    "지원 대상에 따라 환경기초시설, 모범업소, 국민기초생활보장법에 따른 가정, 19세 미만 자녀 2명 이상 가정, 누수 복구 시 등이 요금 감면을 받을 수 있습니다.",
+    "신청은 주민센터나 상하수도사업소에 방문하여 하실 수 있습니다."
   ],
   "title": "상수도 요금 감면 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

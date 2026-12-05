@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 부안군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,20 +20,30 @@
   ],
   "documents": [],
   "eligibility": [
-    "출생일 기준 부 또는 모 1인이 부안군 관내 주민등록을 둔 출산가정(단, 아이 출생신고도 부안에서 해야 함)"
+    "출생일 기준 부 또는 모 1인이 부안군 관내 주민등록을 둔 출산가정",
+    "아이 출생신고도 부안에서 한 가정"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d8332a647195d775",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "지원기간 중 타 지역으로 전출 시 지원이 중단됩니다.",
+      "q": "지원 기간 중 타 지역으로 이사 가면 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출생축하금지원",
   "howToApply": [
-    "방문신청"
+    "주민센터 방문 신청"
   ],
   "id": "gov24-479000000114",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +62,10 @@
   "sourceId": "479000000114",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 부안군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원 대상 : 출생일 기준 부 또는 모 1인이 부안군에 주민등록을 두고 ,아이 출생신고도 부안에서 한 출산 가정 ",
-    "신청 기간: 상시신청"
+    "출생일 기준 부 또는 모 1인이 부안군에 주민등록을 두고 아이 출생신고도 부안에서 한 출산 가정을 지원합니다.",
+    "첫째아 총 300만원, 둘째아 총 500만원, 셋째아 이상 총 1,000만원을 분할 지원합니다.",
+    "상시신청 가능하며 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "출생축하금 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

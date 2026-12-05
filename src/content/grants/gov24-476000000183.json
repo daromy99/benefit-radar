@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 임실군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,29 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "지원대상 : 임실군 관내에 주소를 두고 곶감을 생산하여 판매하는 농(임)업인, 영농조합법인, 작목반, 작목협회 등"
+  "documents": [
+    "사업신청서",
+    "작목반 관리카드",
+    "구입 견적서 등"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "eligibility": [
+    "임실 관내에 주소를 두고 곶감을 생산하여 판매하는 농(임)업인, 영농조합법인, 작목반, 작목협회 등"
+  ],
+  "enrichedHash": "b40b633a0ed82827",
+  "exclusions": [
+    "농협",
+    "주식회사"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "곶감포장세트및택배비지원",
   "howToApply": [
-    "방문신청"
+    "관할 주소지 읍·면사무소 방문 신청"
   ],
   "id": "gov24-476000000183",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +57,10 @@
   "sourceId": "476000000183",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 임실군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상 : 임실 관내에 주소를 두고 곶감을 생산하여 판매하는 농(임)업인, 영농조합법인, 작목반, 작목협회 등(농협, 주식회사 제외)",
-    "신청 기간: 상시신청"
+    "임실 관내 주소를 두고 곶감을 생산·판매하는 농(임)업인, 영농조합법인, 작목반, 작목협회 등을 대상으로 합니다.",
+    "곶감 포장세트 및 택배비 지원 사업으로 보조 40%, 자담 60%의 비율로 지원됩니다.",
+    "상시신청이 가능하며 관할 주소지 읍·면사무소에 방문하여 신청할 수 있습니다."
   ],
   "title": "곶감 포장세트 및 택배비 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

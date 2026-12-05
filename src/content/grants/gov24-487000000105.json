@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 구례군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "주거지가 아닌 지역에서 떠돌아 다니는 숙식 능력이 없는자"
+  "documents": [
+    "신분증",
+    "신청서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "행려자",
+    "주거지가 아닌 지역에서 떠돌아 다니며 숙식 능력이 없는 자",
+    "취업, 친지방문, 기타 목적으로 관내를 방문했으나 지갑 분실 등으로 곤란을 겪는 자"
+  ],
+  "enrichedHash": "8e27be785a71dbef",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "행려자귀가여비지원",
   "howToApply": [
-    "방문신청"
+    "근무시간 내: 구례군청 주민복지과 방문 신청 (신분증 지참 및 신청서 작성)",
+    "근무시간 외: 구례군청 당직실 방문 신청 (신분증 지참 및 신청서 작성)"
   ],
   "id": "gov24-487000000105",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +56,10 @@
   "sourceId": "487000000105",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 구례군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상자: 행려자",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시 구례군에서 행려자 귀가여비를 상시 지원합니다.",
+    "주거지가 아닌 지역에서 숙식 능력이 없는 행려자에게 교통비와 숙박비를 지원합니다.",
+    "구례군청 주민복지과 또는 당직실을 방문하여 신청할 수 있습니다."
   ],
   "title": "행려자 귀가여비 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

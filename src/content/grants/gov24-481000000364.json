@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 여수시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,24 +16,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "재학증명서"
+  ],
   "eligibility": [
-    "타 시군구 1년 이상 거주 후 여수시 전입 후 6개월 이상 거주 관내 소재 대학생(전남대 여수캠퍼스, 한영대)",
-    "재학생만 인정(수료, 휴학, 제적, 졸업생 신청 불가)",
+    "타 시군구 1년 이상 거주 후 여수시 전입 후 6개월 이상 거주한 자",
+    "관내 소재 대학생 (전남대 여수캠퍼스, 한영대)",
+    "재학생만 인정 (수료, 휴학, 제적, 졸업생 신청 불가)",
     "대학원생 신청 불가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "dc799cd483d0b63f",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "6개월 거주 시 20만원, 1년 거주 시 30만원 지급합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "재학생만 인정되며 휴학, 수료, 제적, 졸업생은 신청할 수 없습니다.",
+      "q": "휴학생도 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "대학생전입장려금",
   "howToApply": [
-    "방문신청"
+    "방문, 온라인 등"
   ],
   "id": "gov24-481000000364",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +64,10 @@
   "sourceId": "481000000364",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 여수시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 대학입학에 따른 여수시 거주지 이전에 따른 지원금 지급",
-    "신청 기간: 상시신청"
+    "여수시는 대학입학에 따른 거주지 이전을 한 대학생을 대상으로 전입장려금을 지원합니다.",
+    "지원 금액은 6개월 거주 시 20만 원, 1년 거주 시 30만 원입니다.",
+    "신청 기간은 상시신청이며 방문 또는 온라인 등으로 접수할 수 있습니다."
   ],
   "title": "대학생 전입장려금",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

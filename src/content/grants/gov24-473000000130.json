@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 진안군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,32 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "치매안심센터에 치매환자로 등록된 자로서 치매치료관리비 지원신청한 지역주민으로 중위소득 120% 초과자"
+  "documents": [
+    "치매치료관리비 지원 신청서",
+    "처방전",
+    "진료비 및 약제비 영수증",
+    "신분증",
+    "통장사본",
+    "가족관계증명서 (가족 대리 신청 시)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "주민등록 기준지 보건소 치매안심센터에 치매환자로 등록된 자",
+    "치매치료관리비 지원신청을 한 지역주민",
+    "중위소득 120% 초과자"
+  ],
+  "enrichedHash": "b817f34a1b9899a5",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "치매치료관리비본인부담금확대지원",
   "howToApply": [
-    "방문신청"
+    "주민등록 기준지 보건소 치매안심센터에 방문",
+    "치매치료관리비 지원신청서 및 구비서류 제출"
   ],
   "id": "gov24-473000000130",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +60,10 @@
   "sourceId": "473000000130",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 진안군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 주민등록 기준지 보건소 치매안심센터에 치매환자로 등록된 자로 중위소득 120% 초과자",
-    "신청 기간: 상시신청"
+    "진안군에서 중위소득 120% 초과 치매환자를 대상으로 치매 치료관리비 본인부담금을 지원합니다.",
+    "약제비와 처방 당일 진료비를 월 3만원 한도 내에서 지급합니다.",
+    "주민등록 기준지의 보건소 치매안심센터에 방문하여 상시 신청할 수 있습니다."
   ],
   "title": "치매 치료관리비 본인부담금 확대 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

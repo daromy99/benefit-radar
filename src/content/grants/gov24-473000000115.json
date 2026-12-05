@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 진안군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,29 @@
   ],
   "documents": [],
   "eligibility": [
-    "65세이상"
+    "65세 이상"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "2f794e98c82843d0",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시 신청이 가능합니다.",
+      "q": "신청은 언제 할 수 있나요?"
+    },
+    {
+      "a": "거주지 관할 보건소 및 보건지소에 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "공공보건의료기관진료비수수료감면",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 보건소 및 보건지소 방문 신청"
   ],
   "id": "gov24-473000000115",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +59,10 @@
   "sourceId": "473000000115",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 진안군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 65세 이상 진료비 수수료 감면",
-    "신청 기간: 상시신청"
+    "전북특별자치도 진안군에서 65세 이상 어르신을 대상으로 진료비 수수료 감면을 지원합니다.",
+    "신청 기간은 상시 신청으로 진행됩니다.",
+    "거주지 관할 보건소 및 보건지소를 방문하여 신청할 수 있습니다."
   ],
   "title": "공공보건의료기관 진료비수수료 감면",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

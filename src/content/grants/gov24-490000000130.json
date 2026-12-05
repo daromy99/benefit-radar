@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 화순군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,33 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "❍ 이용대상: 대중교통 이용이 어려운 장애인, 65세 이상, 임신부, 일시적 휠체어 이용자"
+  "documents": [
+    "특별교통수단 이용자 기본정보등록신청서",
+    "개인정보제공동의서",
+    "장애인 증명서(최근 1개월 이내 발급받은 증명서)",
+    "만 65세 이상자는 대중교통의 이용이 어렵다는 재활의학 전문의 또는 정형외과 전문의의 진단서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "대중교통 이용이 어려운 장애인",
+    "65세 이상",
+    "임신부",
+    "일시적 휠체어 이용자"
+  ],
+  "enrichedHash": "f42e4a58b497dd81",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "교통약자특별교통수단운영비지원",
   "howToApply": [
-    "방문신청||직접입력"
+    "특별교통수단 이용자 기본정보 등록 신청서 및 개인정보 수집이용 및 제공에 관한 동의서를 작성합니다.",
+    "팩스 061-287-8342 또는 이메일 18991110@jn.pass.or.kr을 이용하여 전남광역이동지원센터에 제출합니다.",
+    "장애인은 장애인증명서(장애정도추가심사결과안내문)를 함께 제출해야 합니다.",
+    "본인 신청이 어려운 경우 법정 대리인, 보호자, 사회복지시설의 장이 대리 신청할 수 있습니다."
   ],
   "id": "gov24-490000000130",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +61,10 @@
   "sourceId": "490000000130",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 화순군에서 안내하는 지원사업입니다.",
-    "지원 내용: ❍ 운영방법: 위탁운영[(사)지체장애인협회 화순군지회] ",
-    "신청 기간: 상시신청"
+    "대중교통 이용이 어려운 교통약자를 위해 특별교통수단 운영비를 지원합니다.",
+    "이용 대상은 장애인, 65세 이상, 임신부, 일시적 휠체어 이용자입니다.",
+    "신청은 상시 가능하며 구비 서류를 갖추어 전남광역이동지원센터에 제출하면 됩니다."
   ],
   "title": "교통약자 특별교통수단 운영비 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

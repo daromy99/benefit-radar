@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 구례군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,21 @@
   ],
   "documents": [],
   "eligibility": [
+    "구례군 거주 보훈대상자",
     "보훈지청에 등록된 보훈대상자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f09abc6aea807a96",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "보훈의달국가유공자유족위문지원",
   "howToApply": [
-    "신청불필요"
+    "보훈지청에서 명단이 내려오므로 신청 필요 없음"
   ],
   "id": "gov24-487000000124",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +51,10 @@
   "sourceId": "487000000124",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 구례군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 대상자: 구례군 거주 보훈대상자",
-    "신청 기간: 상시신청"
+    "구례군 거주 보훈대상자를 위한 호국보훈의 달 위문 지원 사업입니다.",
+    "보훈대상자에게 3만 원, 저소득 보훈대상자에게 10만 원을 지원합니다.",
+    "보훈지청에서 명단이 내려오므로 별도의 신청이 필요 없습니다."
   ],
   "title": "보훈의 달 국가유공자(유족) 위문 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

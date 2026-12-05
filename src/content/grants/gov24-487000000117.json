@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 구례군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,29 @@
   ],
   "documents": [],
   "eligibility": [
-    "기준 중위소득 60%이내 저소득가구 지원"
+    "기준 중위소득 60% 이내 저소득가구"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5c7143fc690069b1",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "대상자의 상황에 따라 현금, 물품지원을 가구당 1백만 원 이내로 지원합니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "어려운불우계층공공서비스지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터 주민생활지원팀 및 맞춤형복지팀 방문"
   ],
   "id": "gov24-487000000117",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +59,10 @@
   "sourceId": "487000000117",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 구례군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 공적서비스지원이 어려운 대상자의 상황에 따라 현금, 물품지원",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시 구례군에서 공적서비스지원이 어려운 저소득가구를 상시 지원합니다.",
+    "기준 중위소득 60% 이내 저소득가구를 대상으로 상황에 따라 가구당 1백만 원 이내의 현금 및 물품을 지원합니다.",
+    "거주지 관할 읍면동 주민센터 주민생활지원팀 및 맞춤형복지팀에 방문하여 신청할 수 있습니다."
   ],
   "title": "어려운 불우계층 공공서비스 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

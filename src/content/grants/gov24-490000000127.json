@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 화순군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,31 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "출생일 기준 부모1명이상과 출생아가 화순군에 주민등록을 두고 실제거주하는 가정의 출생아"
+  "documents": [
+    "출산서비스 통합처리 신청서(읍면신청)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "출생일 기준 부모 1명 이상과 출생아가 화순군에 주민등록을 두고 실제 거주하는 가정의 출생아"
+  ],
+  "enrichedHash": "bca8f5c8bd2a3d06",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "신청일이 속한 달의 다음달 15일부터 23개월간 현금으로 분할지급되며, 매달 전출입 조사 후 지급합니다.",
+      "q": "양육지원금은 어떻게 지급되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출산양육지원금지원",
   "howToApply": [
-    "신청불필요"
+    "출생신고 후 출산통합처리서비스(행복출산)를 통해 신청",
+    "방문 신청: 관할 행정복지센터 방문하여 출산통합처리신청서 작성",
+    "온라인 신청: 정부24(www.gov.kr) 행복출산 메뉴 이용"
   ],
   "id": "gov24-490000000127",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +61,10 @@
   "sourceId": "490000000127",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 화순군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 양육지원금(현금, 23개월 분할지급) - 신청일이 속한 달의 다음달 15일부터 23개월간 지급",
-    "신청 기간: 상시신청"
+    "화순군에 주민등록을 두고 실제 거주하는 가정의 출생아에게 양육지원금을 23개월 동안 분할 지급합니다.",
+    "출생 순위에 따라 첫째·둘째는 230만 원, 셋째는 690만 원, 넷째 이상은 920만 원을 지원합니다.",
+    "출생신고 시 출산통합처리서비스(행복출산)를 통해 함께 신청할 수 있습니다."
   ],
   "title": "화순군 출산양육지원금 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

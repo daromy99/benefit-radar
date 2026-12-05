@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 김제시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -21,20 +21,22 @@
   ],
   "documents": [],
   "eligibility": [
-    "신청일 기준 김제시에 주민등록을 둔 중위소득 180%이하 무주택 청년부부(만18세이상 - 만39세이하)"
+    "신청일 기준 김제시에 주민등록을 둔 자",
+    "중위소득 180% 이하 무주택 청년부부",
+    "연령이 만 18세 이상 ~ 만 39세 이하인 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "8d9cae02819e0800",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청년부부주택수당",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "거주지 관할 읍면동 주민센터 방문 신청"
   ],
   "id": "gov24-471000000113",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +55,10 @@
   "sourceId": "471000000113",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 김제시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 세대당 분기별 30만원 지급(5년간)",
-    "신청 기간: 상시신청"
+    "김제시는 청년부부주택수당으로 세대당 분기별 30만원을 5년간 지급합니다.",
+    "신청일 기준 김제시에 주민등록을 둔 중위소득 180% 이하 무주택 청년부부(만 18세 이상~만 39세 이하)가 대상입니다.",
+    "상시신청으로 거주지 관할 읍면동 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "청년부부주택수당",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 무주군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,22 +17,25 @@
     "cash",
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "축산관련 단체의 교육 계획이 포함된 교육 신청서"
+  ],
   "eligibility": [
     "관내 축산관련 단체"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "0ac18d889fc14d80",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "축산농가교육참가지원",
   "howToApply": [
-    "방문신청"
+    "교육 신청서를 작성합니다.",
+    "축산업무 담당부서에 방문하여 제출합니다."
   ],
   "id": "gov24-474000000136",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +54,10 @@
   "sourceId": "474000000136",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 무주군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 축산농가 전문교육 참가비 지원",
-    "신청 기간: 상시신청"
+    "무주군 관내 축산관련 단체를 대상으로 축산농가 전문교육 참가비를 지원합니다.",
+    "신청 기간은 상시신청이며, 방문 신청으로 접수할 수 있습니다.",
+    "제출 서류는 축산관련 단체의 교육 계획을 포함한 교육 신청서입니다."
   ],
   "title": "축산농가 교육참가 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

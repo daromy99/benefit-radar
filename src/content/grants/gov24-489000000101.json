@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 보성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,25 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "본인 및 부모가 공고일 현재 보성군에 1년이상 주소를 두고 실제 거주하고 있는 초,중,고,대학생중 초중등교육법 및 고등교육법에 따른 재학생, 관내 소재 학교 재학생"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "본인 및 부모가 공고일 현재 보성군에 1년 이상 주소를 두고 실제 거주하고 있는 초, 중, 고, 대학생",
+    "초중등교육법 및 고등교육법에 따른 재학생 및 관내 소재 학교 재학생"
+  ],
+  "enrichedHash": "4cbe251ae6ec4729",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "보성군장학재단장학생선발군정발전",
   "howToApply": [
-    "방문신청"
+    "방문 신청 (기타: 해당 초중고등학교)"
   ],
   "id": "gov24-489000000101",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "489000000101",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 보성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 군정발전유공 장학금 지원",
-    "신청 기간: 상시신청"
+    "보성군장학재단에서 군정발전유공 장학생을 선발합니다.",
+    "대학생 200만 원, 고등학생 50만 원, 중학생 30만 원을 지원합니다.",
+    "상시로 방문 신청할 수 있습니다."
   ],
   "title": "보성군장학재단 장학생 선발(군정발전)",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

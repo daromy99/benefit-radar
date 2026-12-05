@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 완주군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,27 +16,30 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "주민등록등본, 초본(주소이력포함)",
+    "농업경영체등록확인서",
+    "가족관계증명서",
+    "건강보험자격득실확인서 등"
+  ],
   "eligibility": [
     "완주군 귀농 귀촌 활성화 및 지원에 관한 조례에 의한 귀농, 귀촌인",
-    "65세이하의 세대주",
-    "완주군 이외의 지역에서 1년이상 거주하다가 가족과 함께 완주군 전입 5년이내",
-    "영농규모 농지 2,000㎡ 이상 전업농 : 귀농 지원(주택(매입, 신축, 수리비), 농지(매입, 임차비), 영농정착 장려금, 교육훈련비, 이사비)",
-    "영농규모 농지 1,000㎡ 이상 겸업농 : 귀촌 지원(영농정착 장려금, 교육훈련비, 이사비만 가능)",
-    "※ 농업경영체등록 농지가 완주군 소재여야 가능함"
+    "65세 이하의 세대주",
+    "완주군 이외의 지역에서 1년 이상 거주하다가 가족과 함께 완주군 전입 5년 이내",
+    "농업경영체등록 농지가 완주군 소재여야 가능함"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e24dca29ec264cc2",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "귀농귀촌인지원",
   "howToApply": [
-    "방문신청"
+    "주민등록 주소지 읍·면 행정복지센터 방문 신청"
   ],
   "id": "gov24-472000000124",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -55,10 +58,10 @@
   "sourceId": "472000000124",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 완주군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 주택(매입, 신축, 수리)지원 최대 500만원",
-    "신청 기간: 상시신청"
+    "완주군으로 귀농·귀촌하는 세대주를 대상으로 다양한 지원 사업이 진행됩니다.",
+    "주택, 농지, 영농정착 장려금, 교육훈련비, 이사비 등이 지원됩니다.",
+    "신청은 상시로 주민등록 주소지 읍·면 행정복지센터에 방문하여 할 수 있습니다."
   ],
   "title": "귀농귀촌인 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 나주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,25 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "주민등록등본(최근5년간 과거주소변동사항 표시)"
+  ],
   "eligibility": [
-    "아래 기준을 모두 충족하는 자",
-    "주민등록상 만 70세 이상이고",
-    "나주시에 3년이상 주소를 두고",
+    "주민등록상 만 70세 이상인 자",
+    "나주시에 3년 이상 주소를 둔 자",
     "4대 이상 함께 거주하는 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "29da9ec89cc360b0",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "지원조건에 해당하는 세대당 월 5만원이 지급됩니다.",
+      "q": "얼마를 지원받을 수 있나요?"
+    },
+    {
+      "a": "상시신청으로 진행됩니다.",
+      "q": "언제까지 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "효도수당",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "주민등록상 주소지 관할 읍ㆍ면ㆍ동 행정복지센터 방문"
   ],
   "id": "gov24-483000000110",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +63,10 @@
   "sourceId": "483000000110",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 나주시에서 안내하는 지원사업입니다.",
-    "지원 내용: 지원조건에 해당하는 세대당 월 5만원 지급",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시 나주시에서 효도수당을 상시신청으로 접수받고 있습니다.",
+    "지원조건을 모두 충족하는 세대에게 월 5만원을 지급합니다.",
+    "주민등록상 주소지 관할 읍ㆍ면ㆍ동 행정복지센터를 방문하여 신청할 수 있습니다."
   ],
   "title": "효도수당",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

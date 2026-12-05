@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 광양시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,33 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "정도가 심한 장애인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "464f42804543a5bf",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "월 20,000원을 현금으로 지원합니다.",
+      "q": "얼마나 지원받을 수 있나요?"
+    },
+    {
+      "a": "상시 신청 가능합니다.",
+      "q": "언제 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인교통비지급",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "주소지 관할 읍면동 주민센터에 방문하여 신청"
   ],
   "id": "gov24-484000000117",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +61,10 @@
   "sourceId": "484000000117",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 광양시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 심한 정도의 장애인에게 월 20,000원 현금 지원",
-    "신청 기간: 상시신청"
+    "광양시는 심한 장애인을 대상으로 교통비를 지원합니다.",
+    "월 20,000원의 현금을 지원합니다.",
+    "상시로 신청할 수 있습니다."
   ],
   "title": "장애인 교통비 지급",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

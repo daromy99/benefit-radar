@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 고흥군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,30 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "만성퇴행성관절염 진단서",
+    "통장사본 1부",
+    "건강보험증 사본 1부",
+    "진료비계산서 및 영수증 원본 1부",
+    "수술확인서 1부"
+  ],
   "eligibility": [
     "고흥관내 거주자로 수급자 또는 차상위계층 본인부담 경감대상자",
     "고흥군 관내에 1년 이상 계속해서 주소를 두고 있는 만 60세 이상인 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "59ef6a4a3015f75e",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "만성질환관리저소득농인인공관절수술비지원",
   "howToApply": [
-    "방문신청"
+    "보건(지)소 방문신청",
+    "신청서 작성"
   ],
   "id": "gov24-488000000126",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +58,10 @@
   "sourceId": "488000000126",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 고흥군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 저소득층 노인인공관절 수술비 지원",
-    "신청 기간: 상시신청"
+    "고흥군에 거주하는 저소득층 노인을 대상으로 인공관절 수술비를 지원합니다.",
+    "신청 기간은 상시신청입니다.",
+    "보건소나 보건지소에 방문하여 신청서를 작성하고 접수할 수 있습니다."
   ],
   "title": "만성질환관리 저소득농인 인공관절 수술비 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

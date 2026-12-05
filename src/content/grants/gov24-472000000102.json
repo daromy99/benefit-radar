@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 완주군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,27 @@
   "eligibility": [
     "65세 이상 차상위계층"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "39cc84349f1da348",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "별도 신청사항 없이 국민건강보험공단 전주북부지사에서 통보받은 대상자 중 완주군 적정성 검토로 직접 지원됩니다.",
+      "q": "별도로 신청해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "차상위계층국민건강보험료지원",
   "howToApply": [
-    "신청불필요"
+    "국민건강보험공단 전주북부지사에서 통보받은 대상자 중 완주군 적정성 검토로 직접 지원(별도 신청사항 없음)"
   ],
   "id": "gov24-472000000102",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +59,10 @@
   "sourceId": "472000000102",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 완주군에서 안내하는 지원사업입니다.",
-    "지원 내용: 저소득 차상위계층 건강보험료 지급",
-    "신청 기간: 상시신청"
+    "완주군은 저소득 차상위계층을 대상으로 건강보험료를 지원합니다.",
+    "지원 대상은 65세 이상 차상위계층이며 예산의 범위 내에서 이루어집니다.",
+    "별도의 신청 사항은 없으며 국민건강보험공단 전주북부지사 통보 대상자 중 완주군의 적정성 검토를 거쳐 직접 지원됩니다."
   ],
   "title": "차상위계층 국민건강보험료 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

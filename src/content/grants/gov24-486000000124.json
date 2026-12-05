@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 곡성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,29 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "대상자: 수급자, 차상위 등"
+  "documents": [
+    "취약계층 생활불편 개선서비스 신청자: 서식 3-1 우리동네복지기동대 지원신청서 및 현장확인서, 서식 3-2 개인정보제공동의서",
+    "취약계층 생활불편 개선서비스 담당자: 서식 2 우리동네복지기동대 사전등록대장(생활불편), 서식 4 우리동네복지기동대 지원 결정확인서",
+    "취약계층 생활불편 개선서비스 시공업체: 서식 5-1 우리동네 복지기동대 시공(수리)완료 및 비용청구서, 서식 5-2 우리동네 복지기동대 시공(수리) 사진대장",
+    "생활안정지원금 신청자: 서식 3-1 우리동네복지기동대 지원신청서 및 현장확인서, 서식 3-2 개인정보제공동의서, 서식 3-3 우리동네복지기동대 생활안정지원금 청구",
+    "생활안정지원금 담당자: 서식 1 우리동네복지기동대 지원 관리대장, 서식 4 우리동네복지기동대 지원 결정확인서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "수급자",
+    "차상위 등"
+  ],
+  "enrichedHash": "1e965e7ffab5f59b",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "우리동네복지기동대",
   "howToApply": [
-    "방문신청"
+    "읍면 사무소 방문신청"
   ],
   "id": "gov24-486000000124",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +57,10 @@
   "sourceId": "486000000124",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 곡성군에서 안내하는 지원사업입니다.",
-    "지원 내용: (생활불편개선) 소규모 수리수선, 주거환경 개선 등",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시 곡성군에서 '우리동네 복지기동대' 사업을 상시신청으로 운영합니다.",
+    "수급자와 차상위 등을 대상으로 소규모 수리수선, 주거환경 개선, 생활안정지원 등을 제공합니다.",
+    "신청방법은 읍면 사무소에 방문하여 신청할 수 있습니다."
   ],
   "title": "우리동네 복지기동대",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

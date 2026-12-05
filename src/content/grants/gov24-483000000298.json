@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 나주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,21 @@
   ],
   "documents": [],
   "eligibility": [
-    "나주시민(주민등록기준) 및 등록외국인(나주시 거소 등록)"
+    "나주시민(주민등록기준)",
+    "등록외국인(나주시 거소 등록)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7022ea7ec7541c00",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "시민안전보험",
   "howToApply": [
-    "직접입력"
+    "보험사 직접신청"
   ],
   "id": "gov24-483000000298",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +51,10 @@
   "sourceId": "483000000298",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 나주시에서 안내하는 지원사업입니다.",
-    "지원 내용: - 폭발, 화재 및 붕괴, 산사태,감전 상해사고 후유장해 2000",
-    "신청 기간: 상시신청"
+    "나주시민 및 등록외국인을 대상으로 하는 시민안전보험입니다.",
+    "신청기간은 상시신청입니다.",
+    "보험사를 통해 직접 신청할 수 있습니다."
   ],
   "title": "나주시 시민안전보험",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 완주군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,26 +16,43 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "치매검사비지원 신청서",
+    "행정정보공동이용 동의서",
+    "개인정보 동의서",
+    "협약병원 의뢰서",
+    "진단검사 1, 2단계 결과 (감별검사 신청 시)"
+  ],
   "eligibility": [
     "선별검사 결과가 '인지저하'인 자 또는 치매 의심증상이 뚜렷한 자로 협약병원에서 진단검사 또는 감별검사가 필요한 자",
-    "연령기준과 소득기준을 충족한 자",
     "만 60세 이상(초로기 환자도 선정 가능)",
-    "기준 중위소득 120% 이하인 경우",
-    "※ 의료수급권자인 국가유공자는 제외"
+    "기준 중위소득 120% 이하인 경우"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "enrichedHash": "826b8d7194bef4fc",
+  "exclusions": [
+    "의료수급권자인 국가유공자",
+    "기 진단자"
+  ],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "진단검사비는 상한 15만원, 감별검사비는 의원·병원·종합병원 상한 8만원, 상급종합병원 상한 11만원의 본인부담금을 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "치매검진비지원",
   "howToApply": [
-    "직접입력"
+    "신청 전 유선으로 문의 (연락처 0632-290-4381~4384)",
+    "방문 신청"
   ],
   "id": "gov24-472100000002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +71,10 @@
   "sourceId": "472100000002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 완주군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 치매검사비 지원",
-    "신청 기간: 상시신청"
+    "완주군에서 치매검진비를 지원합니다.",
+    "만 60세 이상이면서 기준 중위소득 120% 이하인 대상자가 지원 대상입니다.",
+    "상시 신청이 가능하며 신청 전 유선 문의가 필수입니다."
   ],
   "title": "치매검진비 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

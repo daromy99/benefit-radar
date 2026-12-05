@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 장흥군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,24 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "장흥군에 주민등록을 두고 거주하는 65세이상 참전유공자 및 유족(배우자에 한함)"
+  "documents": [
+    "수당지급신청서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "장흥군에 주민등록을 두고 거주하는 65세 이상 참전유공자 및 유족(배우자에 한함)"
+  ],
+  "enrichedHash": "501fbce14cfe2d23",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "참전유공자지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "주소지 행정복지센터 방문"
   ],
   "id": "gov24-491000000113",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +52,10 @@
   "sourceId": "491000000113",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 장흥군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 참전유공자 지원",
-    "신청 기간: 상시신청"
+    "장흥군은 65세 이상 참전유공자 및 유족을 대상으로 참전유공자 지원사업을 상시 신청받습니다.",
+    "참전명예수당은 월 11만 원, 유공자 사망위로금은 20만 원, 유족(배우자)수당은 월 7만 원을 지원합니다.",
+    "신청방법은 주소지 행정복지센터에 방문하여 수당지급신청서를 제출하면 됩니다."
   ],
   "title": "참전유공자 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 곡성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "근로능력평가용 진단서 발급비용 지원 신청서",
+    "진단서 발급 영수증",
+    "통장사본(압류방지 계좌 사용 불가)",
+    "신분증"
+  ],
   "eligibility": [
     "기초생활수급권자 중 근로능력평가 정기대상자 및 신규 신청자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b5718f078823f785",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "1인당 연간 2만원 이내 진단서 발급비용을 지원합니다.",
+      "q": "얼마나 지원받을 수 있나요?"
+    },
+    {
+      "a": "대상자가 병원에 선 지급 후 읍면사무소에 방문하여 신청서 및 구비서류를 제출하면 개인별 계좌로 입금됩니다.",
+      "q": "어떻게 신청하고 지급받나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "근로능력평가용진단서발급비지원",
   "howToApply": [
-    "방문신청"
+    "관할 읍면사무소 방문 신청"
   ],
   "id": "gov24-486000000101",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "486000000101",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 곡성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 필요성 : 생계급여만으로 생활하는 수급자에게 근로능력평가용 진단서 발급비용 지원으로 가계부담을 경감하고, 유효기간 만료 전 진단서 미제출로 인한 불이익을 방지하기 위함.",
-    "신청 기간: 상시신청"
+    "근로능력평가용 진단서 발급비용 지원으로 수급자의 가계부담을 경감합니다.",
+    "기초생활수급권자 중 근로능력평가 정기대상자 및 신규 신청자를 대상으로 합니다.",
+    "1인당 연간 2만원 이내의 진단서 발급비용을 지원합니다."
   ],
   "title": "근로능력평가용 진단서 발급비 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

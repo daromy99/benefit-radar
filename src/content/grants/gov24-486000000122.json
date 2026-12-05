@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 곡성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "대상 자격을 갖춘 관내 소상공인"
+  "documents": [
+    "자세한 사항은 곡성군 소상공인희망센터(061-362-8330)으로 문의바랍니다."
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "대상 자격을 갖춘 관내 소상공인",
+    "소상공인 카드수수료 지원 : 연 매출 3억 이하 관내 주소지 및 사업장을 두고있는 소상공인",
+    "소상공인 경영환경개선 지원 : 관내 6개월 이상 영업자"
+  ],
+  "enrichedHash": "fbbbea137143233a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "곡성군 소상공인희망센터(061-362-8330)로 문의바랍니다.",
+      "q": "문의처는 어디인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "소상공인지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청 : 소상공인희망센터 (주소: 곡성군 곡성읍 중앙로 98-2)"
   ],
   "id": "gov24-486000000122",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +65,10 @@
   "sourceId": "486000000122",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 곡성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 소상공인 카드수수료 지원 : 연 매출 3억 이하 관내 주소지 및 사업장을 두고있는 소상공인, 전전년도 카드매출액의 0.8% 지원",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시 곡성군에서 소상공인을 위한 다양한 지원사업을 상시 신청받고 있습니다.",
+    "카드수수료, 온라인 마케팅, 고용산재 보험료, 노란우산 장려금 등을 지원합니다.",
+    "자세한 사항은 곡성군 소상공인희망센터로 문의하시기 바랍니다."
   ],
   "title": "소상공인 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

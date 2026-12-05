@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 완주군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "사망한 참전유공자의 유공자증 사본",
+    "사망자의 가족관계등록부 및 그 밖에 사망자의 유족임을 확인 할수 있는 서류",
+    "신청인의 통장사본"
+  ],
   "eligibility": [
     "사망한 참전유공자의 유가족 중 1명"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "ffcc30d0dbcdd523",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "사망위로금 35만원이 지급됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청은 언제 할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "참전유공자사망위로금지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면 행정복지센터에 방문하여 신청"
   ],
   "id": "gov24-472000000105",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "472000000105",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 완주군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 참전유공자 사망시 유가족 1명에게 사망위로금 35만원 지급",
-    "신청 기간: 상시신청"
+    "전북특별자치도 완주군에서 참전유공자 사망 시 유가족에게 사망위로금을 지원합니다.",
+    "사망한 참전유공자의 유가족 중 1명에게 사망위로금 35만원이 지급됩니다.",
+    "신청 기간은 상시 신청이며 거주지 관할 읍면 행정복지센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "참전유공자 사망위로금 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

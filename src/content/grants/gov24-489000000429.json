@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 보성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,22 +17,34 @@
     "cash",
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "전남광역이동지원센터 등록 장애인 등 대중교통 이용이 어려운 사람(비휠체어 장애인 및 동승 보호자)"
+  "documents": [
+    "전남광역이동지원센터 등록 (장애인콜택시 이용 시 신청 불필요)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "전남광역이동지원센터 등록 장애인 등 대중교통 이용이 어려운 사람",
+    "비휠체어 장애인 및 동승 보호자"
+  ],
+  "enrichedHash": "dd35cc2f7b74d35f",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "전남광역이동지원센터 전화(061-287-8345)로 문의하시면 됩니다.",
+      "q": "어디로 문의해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "교통약자바우처택시운영",
   "howToApply": [
-    "직접입력"
+    "전남광역이동지원센터 전화문의(061-287-8345)"
   ],
   "id": "gov24-489000000429",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +63,10 @@
   "sourceId": "489000000429",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 보성군에서 안내하는 지원사업입니다.",
-    "지원 내용: 보성군 관내에서만 이용 가능한 비휠체어 장애인 전용 바우처 택시(1,000원)",
-    "신청 기간: 상시신청"
+    "보성군 교통약자 바우처택시 운영 사업은 보성군 관내에서 이용 가능한 비휠체어 장애인 전용 택시를 지원합니다.",
+    "신청 기간은 상시 신청으로 진행됩니다.",
+    "자세한 사항은 전남광역이동지원센터(061-287-8345)로 문의하시기 바랍니다."
   ],
   "title": "보성군 교통약자 바우처택시 운영",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

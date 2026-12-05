@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 순천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,32 @@
   ],
   "documents": [],
   "eligibility": [
-    "친환경농산물 재배(벼, 채소, 과수) 및 신규인증·인증상향 농가"
+    "친환경농산물 재배(벼, 채소, 과수) 농가",
+    "신규인증 농가",
+    "인증상향 농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c3a0768940963c73",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "개인 신청절차는 없으며, 친환경인증기관에 인증신청 후 인증완료되면 별도의 신청절차 없이 신청이 완료됩니다.",
+      "q": "별도의 신청 절차가 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "친환경인증농가인센티브지원",
   "howToApply": [
-    "신청불필요"
+    "친환경인증기관에 인증신청",
+    "인증완료 시 별도의 신청절차 없이 신청완료"
   ],
   "id": "gov24-482000000110",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +62,10 @@
   "sourceId": "482000000110",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 순천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 친환경농산물 재배(벼, 채소, 과수) 및 신규인증·인증상향 농가에게 인센티브(장려금) 지급",
-    "신청 기간: 상시신청"
+    "친환경 인증 농가 인센티브 지원 사업은 순천시에서 진행합니다.",
+    "친환경농산물을 재배하거나 신규인증 및 인증상향을 받은 농가가 대상입니다.",
+    "친환경인증기관에 인증신청 후 완료되면 별도의 신청절차 없이 신청이 완료됩니다."
   ],
   "title": "친환경 인증 농가 인센티브 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

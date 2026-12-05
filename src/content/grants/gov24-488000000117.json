@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 고흥군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "만65세 이상 저소득 노인가구"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "만 65세 이상 저소득 노인가구",
+    "월 건강보험료 최저보험료 이하"
+  ],
+  "enrichedHash": "0344da470dd97b30",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득노인가구국민건강보험료지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "건강보험공단에서 대상자 명단 송부 및 공단으로 보험금 지급"
   ],
   "id": "gov24-488000000117",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +56,10 @@
   "sourceId": "488000000117",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 고흥군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 대상 : 만 65세 이상 저소득 노인가구",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시 고흥군에서 저소득 노인가구를 대상으로 국민건강보험료를 지원합니다.",
+    "만 65세 이상 저소득 노인가구 중 월 건강보험료 최저보험료 이하인 가구가 대상입니다.",
+    "개인 신청 절차는 없으며 건강보험공단에서 대상자를 선정하여 명단을 통보합니다."
   ],
   "title": "저소득 노인가구 국민건강보험료 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

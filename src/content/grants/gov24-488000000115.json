@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 고흥군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,20 +20,31 @@
   ],
   "documents": [],
   "eligibility": [
-    "출생일 현재 부 또는 모가 고흥군에 주소를 둔 출산가정 중 돌맞이축하금 지급일까지 고흥군에 계속 거주하는 가정"
+    "출생일 현재 부 또는 모가 고흥군에 주소를 둔 출산가정",
+    "돌맞이축하금 지급일까지 고흥군에 계속 거주하는 가정"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "cc47c5a3ab6012df",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "돌맞이 축하금 50만원을 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "돌맞이축하금지원",
   "howToApply": [
-    "방문신청"
+    "온라인 신청: 정부24 (http://www.gov.kr)",
+    "방문 신청: 주소지 관할 읍면동 주민센터 방문 또는 출생신고 시 신청"
   ],
   "id": "gov24-488000000115",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +63,10 @@
   "sourceId": "488000000115",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 고흥군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 돌맞이 축하금 지원(50만원)",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시 고흥군은 돌맞이 축하금 50만 원을 지원합니다.",
+    "출생일 현재 부 또는 모가 고흥군에 주소를 두고 지급일까지 계속 거주하는 출산가정이 대상입니다.",
+    "정부24 누리집을 통한 온라인 신청 또는 주소지 관할 읍면동 주민센터 방문을 통해 상시 신청할 수 있습니다."
   ],
   "title": "돌맞이 축하금 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 순천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "부양의무자 기준과 소득인정액 기준이 생계급여 또는 의료급여 선정 기준을 만족하여 생계급여 또는 의료급여수급자로 선정된 사람"
+  "documents": [
+    "국민기초생활보장수급자 신청서류"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "부양의무자 기준과 소득인정액 기준이 생계급여 또는 의료급여 선정 기준을 만족하여 생계급여 또는 의료급여수급자로 선정된 사람",
+    "보장시설 수급자 선정기준(기준 중위소득 40%이하)에 따른 절차를 거쳐 수급자로 결정된 입소자",
+    "수급자는 아니나 보장시설 자체 입소기준에 따라 입소한 경우 생계급여 또는 의료급여 수급자로 선정되는 사람"
+  ],
+  "enrichedHash": "2a8bef661346322d",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "사회복지시설생계급여지급",
   "howToApply": [
-    "방문신청"
+    "읍면동 행정복지센터 방문"
   ],
   "id": "gov24-482000000117",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +54,10 @@
   "sourceId": "482000000117",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 순천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 보장시설 수급자 선정기준(기준 중위소득 40%이하)에 따른 절차를 거쳐 수급자로 결정된 입소자에 한해 생계급여를 지급합니다.",
-    "신청 기간: 상시신청"
+    "보장시설 수급자 선정기준에 따른 절차를 거쳐 수급자로 결정된 입소자에게 생계급여를 지급합니다.",
+    "부양의무자 기준과 소득인정액 기준을 만족하여 생계급여 또는 의료급여수급자로 선정된 사람이 지원대상입니다.",
+    "방문 신청을 통해 읍면동 행정복지센터에서 상시 신청할 수 있습니다."
   ],
   "title": "사회복지시설 생계급여 지급",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

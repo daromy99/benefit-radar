@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 구례군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "수당신청서",
+    "유공자증",
+    "통장사본"
+  ],
   "eligibility": [
     "구례군에 주소를 둔 국가보훈대상자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "98649220d03eee10",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "매달 5만원 지원",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국가유공자보훈명예수당",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "거주지 관할 읍면동 주민센터 주민생활지원팀 및 맞춤형복지팀 방문"
   ],
   "id": "gov24-487000000141",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "487000000141",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 구례군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 구례군에 주소를 둔 국가보훈대상자에 한해서 매달 5만원 지원",
-    "신청 기간: 상시신청"
+    "구례군에 주소를 둔 국가보훈대상자에게 매달 5만원을 지원합니다.",
+    "상시 신청이 가능하며 거주지 관할 읍면동 주민센터를 방문하여 신청할 수 있습니다.",
+    "구체적인 지원 내용 및 대상 조건은 공식 공고에서 최종 확인하시기 바랍니다."
   ],
   "title": "국가유공자 보훈명예수당",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 여수시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "농어촌이외의 지역에서 1년이상 거주하다 만3년이 지나지 않은시점에 세대주가 가족과 함께(단독세대 가능) 전입하여 실제 어업에 종사하는 자로 어촌지역 전입일 기준 3개월 이상 거주한자, 만20세 이상 65세 미만의 자로 귀어귀촌 교육을 5일(35시간)이상 이수한자"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "농어촌이외의 지역에서 1년이상 거주하다 만3년이 지나지 않은시점에 세대주가 가족과 함께(단독세대 가능) 전입하여 실제 어업에 종사하는 자",
+    "어촌지역 전입일 기준 3개월 이상 거주한자",
+    "만20세 이상 65세 미만의 자",
+    "귀어귀촌 교육을 5일(35시간)이상 이수한자"
+  ],
+  "enrichedHash": "cc003354d446a3e7",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "귀어정착금지원",
   "howToApply": [
-    "방문신청"
+    "주민센터 방문 신청 (거주지 관할 읍면동 주민센터)"
   ],
   "id": "gov24-481000000110",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +55,10 @@
   "sourceId": "481000000110",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 여수시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 세대당 1년간 최대 360만원(매월 30만원)",
-    "신청 기간: 상시신청"
+    "여수시는 귀어 정착금 지원 사업을 상시 신청받고 있습니다.",
+    "세대당 1년간 최대 360만원(매월 30만원)을 지원합니다.",
+    "거주지 관할 읍면동 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "귀어 정착금 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

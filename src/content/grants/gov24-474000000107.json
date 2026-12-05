@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 무주군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,34 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "보훈수당 신청서류(국가유공자증(유공자확인서), 국가유공자유족증 또는 유족확인원, 통장사본)",
+    "사망위로금 신청서류(사망진단서 등 사망사실을 확인할 수 있는 서류, 가족관계등록부 등 사망자의 유족임을 확인할 수 있는 서류 또는 장제를 행한 자임을 확인할 수 있는 서류, 통장사본)"
+  ],
   "eligibility": [
     "국가보훈대상자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5e3a940f9726fbd8",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "참전유공자 월 15만원, 그 외 보훈대상자 월 13만원 지급하며, 사망위로금은 30만원 지급합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국가보훈대상자보훈수당",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "읍면 행정복지센터 방문 신청"
   ],
   "id": "gov24-474000000107",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +62,10 @@
   "sourceId": "474000000107",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 무주군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 보훈수당 지급: 참전유공자 월 15만원, 그 외 보훈대상자 월 13만원 지급",
-    "신청 기간: 상시신청"
+    "무주군에서 국가보훈대상자를 대상으로 보훈수당을 상시 신청받고 있습니다.",
+    "참전유공자에게는 월 15만원, 그 외 보훈대상자에게는 월 13만원의 수당을 지급합니다.",
+    "수당지급대상자가 사망할 경우 사망위로금 30만원을 지급합니다."
   ],
   "title": "국가보훈대상자 보훈수당",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

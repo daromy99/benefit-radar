@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 장수군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,30 @@
   ],
   "documents": [],
   "eligibility": [
-    "신청일 기준 관내 1년 이상 노부모(90세이상)와 동일 주소지에 주민등록을 두고 실거주하며 생계를 같이하는 가정"
+    "신청일 기준 관내 1년 이상 노부모(90세이상)와 동일 주소지에 주민등록을 두고 실거주하며 생계를 같이하는 가정",
+    "효도대상자와 같은 주소지에 주민등록이 되고, 부양하는 직계비속 또는 직계비속의 배우자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f6099e74d04f636d",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "만 90세 이상 노부모를 모시는 부양의무자에게 월 3만원을 지원합니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "노부모모시는가정효도수당",
   "howToApply": [
-    "방문신청"
+    "관할 주민센터 방문 신청"
   ],
   "id": "gov24-475000000222",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +60,10 @@
   "sourceId": "475000000222",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 장수군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 만 90세 이상 노부모를 모시는 부양의무자에게 월 3만원 지원",
-    "신청 기간: 상시신청"
+    "전북특별자치도 장수군에서 노부모를 모시는 가정을 대상으로 효도수당을 지원합니다.",
+    "만 90세 이상 노부모를 모시는 부양의무자에게 월 3만원을 지원합니다.",
+    "신청기간은 상시신청이며, 관할 주민센터를 방문하여 신청할 수 있습니다."
   ],
   "title": "노부모 모시는 가정 효도수당",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

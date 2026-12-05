@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 무주군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,25 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "임신확인서 또는 출생증명서"
+  ],
   "eligibility": [
     "신청일 1년 전부터 관내 주민등록을 두고 있는 임산부",
-    "임신 24주~ 출산 후 1년까지 신청"
+    "임신 24주~ 출산 후 1년까지 신청 가능"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "00609be39a512aa6",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임신축하금지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "구비서류 지참 후 무주군보건의료원 지역보건팀 방문 신청"
   ],
   "id": "gov24-474100000002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +55,10 @@
   "sourceId": "474100000002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 무주군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○관내 1년 이상 주민등록을 두고 있는 임신 24주 이상 임산부에게 임신축하금 50만원을 무주사랑상품권으로 지급",
-    "신청 기간: 상시신청"
+    "전북특별자치도 무주군에서 임신축하금 지원사업을 상시신청으로 진행합니다.",
+    "신청일 1년 전부터 관내에 주민등록을 둔 임신 24주 이상 임산부부터 출산 후 1년까지 신청할 수 있습니다.",
+    "관내 1년 이상 주민등록을 두고 있는 임신 24주 이상 임산부에게 무주사랑상품권 50만원을 지급합니다."
   ],
   "title": "임신축하금 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

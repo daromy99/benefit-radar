@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 김제시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,31 @@
   ],
   "documents": [],
   "eligibility": [
+    "축산업 허가를 득한 한우 사육농가",
     "전주김제완주축협, 전북한우협동조합"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "1a0c7c7be6d48f44",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "사업단가는 8천원/두입니다.",
+      "q": "지원 금액이나 단가는 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "한우혈통등록비지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "접수처: 전주김제완주축협 김제지점, 전북한우협동조합"
   ],
   "id": "gov24-471000000118",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +61,10 @@
   "sourceId": "471000000118",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 김제시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 사업대상 : 축산업 허가를 득한 한우 사육농가",
-    "신청 기간: 상시신청"
+    "축산업 허가를 득한 한우 사육농가를 대상으로 한우 혈통등록비 및 전산관리비를 지원합니다.",
+    "지원 단가는 8천원/두입니다.",
+    "상시 신청이 가능하며 방문 신청으로 진행됩니다."
   ],
   "title": "한우 혈통 등록비 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

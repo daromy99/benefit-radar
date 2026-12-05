@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 김제시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신청자 신분증",
+    "통장사본",
+    "출생증명서(또는 가족관계증명서, 주민등록등본)"
+  ],
   "eligibility": [
     "출산일 기준 1년 전부터 신청일 현재까지 김제시에 주민등록을 두고 거주하는 장애인가정"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5c0dec2b745c6da0",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "모가 심한 장애일 경우 150만원, 심하지 않은 장애일 경우 100만원, 부가 심한 장애일 경우 100만원, 심하지 않은 장애일 경우 70만원을 지원합니다.",
+      "q": "지원 금액은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인가정출산장려금지원",
   "howToApply": [
-    "방문신청"
+    "장애인 주민등록 관할 읍면동 행정복지센터에 방문하여 신청"
   ],
   "id": "gov24-471000000117",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +65,10 @@
   "sourceId": "471000000117",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 김제시에서 안내하는 지원사업입니다.",
-    "지원 내용: 출산일 기준으로 1년 전부터 신청일 현재까지 계속하여 김제시 관내에 주민등록을 두고 거주하는 장애인 가정을 대상으로,",
-    "신청 기간: 상시신청"
+    "김제시는 장애인 가정을 대상으로 출산장려금을 지원합니다.",
+    "모 또는 부의 장애 정도에 따라 지원 금액에 차이가 있습니다.",
+    "장애인 주민등록 관할 읍면동 행정복지센터에 방문하여 상시 신청할 수 있습니다."
   ],
   "title": "장애인가정 출산장려금 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

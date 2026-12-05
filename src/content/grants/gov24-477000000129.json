@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 순창군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,20 +20,22 @@
   ],
   "documents": [],
   "eligibility": [
-    "건강.장기요양보험료 22,800원 이하의 저소득층 중 노인, 등록장애인, 한부모가구"
+    "건강·장기요양보험료 22,800원 이하의 저소득층 중 노인, 등록장애인, 한부모가구",
+    "65세 이상 노인, 장애인세대, 한부모가족"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "661cb330213ea247",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득층가구건강장기요양보험료지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "별도신청 필요없음 (대상자 명단 건강보험공단 제공)"
   ],
   "id": "gov24-477000000129",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +54,10 @@
   "sourceId": "477000000129",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 순창군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 최저 보험료(건강보험료 20,160원, 요양보험료 2,640원) 이하의 저소득층가구(65세 이상 노인, 장애인세대, 한부모가족)에게 건강.장기요양보험료 지원",
-    "신청 기간: 상시신청"
+    "전북특별자치도 순창군에서 저소득층 가구를 대상으로 건강 및 장기요양보험료를 지원합니다.",
+    "건강보험료 20,160원, 요양보험료 2,640원 이하의 최저 보험료 기준을 충족하는 노인, 장애인세대, 한부모가족이 대상입니다.",
+    "개인 신청 절차가 없으며 대상자 명단이 건강보험공단에 제공되어 별도의 신청이 필요 없습니다."
   ],
   "title": "저소득층가구 건강·장기요양보험료 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

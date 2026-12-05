@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 임실군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "타 시군구에 1년이상 주민등록을 두고 있다가 6개월 이상 임실군에 주민 등록을 두고 계속 거주하는 일반인, 학생, 군인세대(장교·부사관·군무원) 등"
+  "documents": [
+    "신청서",
+    "주민등록등(초)본",
+    "복무확인서(군인)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "타 시군구에 1년 이상 주민등록을 두고 있다가 6개월 이상 임실군에 주민 등록을 두고 계속 거주하는 일반인, 학생, 군인세대(장교·부사관·군무원) 등"
+  ],
+  "enrichedHash": "e4a69072dffc1387",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전입장려금지급",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "주소지 관할 읍·면사무소 신청"
   ],
   "id": "gov24-476100000007",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +54,10 @@
   "sourceId": "476100000007",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 임실군에서 안내하는 지원사업입니다.",
-    "지원 내용: >",
-    "신청 기간: 상시신청"
+    "타 시군구에 1년 이상 주민등록을 두었다가 임실군으로 전입한 대상에게 장려금을 지급합니다.",
+    "일반인, 전입군인세대, 전입학생, 기관 및 기업체 유공자 등이 지원 대상에 포함됩니다.",
+    "주소지 관할 읍·면사무소에 상시 신청할 수 있습니다."
   ],
   "title": "전입장려금 지급",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

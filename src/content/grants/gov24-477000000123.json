@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 순창군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,27 @@
   "eligibility": [
     "결혼이민자 중 운전면허 미취득자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b539ec58bed03dc5",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "운전면허 기본교습비 50%를 소득기준별로 차등 지원받을 수 있습니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "결혼이민자자동차운전학원교습비지원",
   "howToApply": [
-    "방문신청"
+    "군청 주민복지과 방문 신청"
   ],
   "id": "gov24-477000000123",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +59,10 @@
   "sourceId": "477000000123",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 순창군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 운전면허 기본교습비 50%",
-    "신청 기간: 상시신청"
+    "전북특별자치도 순창군에서 결혼이민자 자동차운전학원 교습비 지원 사업을 안내하고 있습니다.",
+    "결혼이민자 중 운전면허 미취득자를 대상으로 운전면허 기본교습비의 50%를 소득기준별로 차등 지원합니다.",
+    "상시로 신청할 수 있으며 군청 주민복지과를 방문하여 신청하면 됩니다."
   ],
   "title": "결혼이민자 자동차운전학원 교습비 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 임실군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,39 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "방문신청: 별도 구비서류 없음",
+    "공무원 확인가능 서류(신청인 미제출 서류): 논콩 재배 신청 명단(농업축산과 협조)",
+    "공무원 확인가능 서류(신청인 미제출 서류): 논콩 수매명단(농협 협조)"
+  ],
   "eligibility": [
     "논 타작물 재배 신청농가 중 통합마케팅 전문조직(농협포함)을 통한 계통출하 확정 농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "00feae3f1f6ef87c",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "1kg 당 600원입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "통합마케팅전문조직(농협포함), 읍면사무소입니다.",
+      "q": "약정체결처는 어디인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "논콩수매장려금지급",
   "howToApply": [
-    "신청불필요"
+    "논 타작물 재배 신청농가 중 논콩을 재배하고, 통합마케팅 전문조직(농협 포함)을 통하여 계통출하(수매) 확행 농가 대상 자동 신청"
   ],
   "id": "gov24-476000000111",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +67,10 @@
   "sourceId": "476000000111",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 임실군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원내용 : 논콩 수매장려금",
-    "신청 기간: 상시신청"
+    "임실군에서 논콩 수매장려금 지원사업을 상시신청으로 진행합니다.",
+    "논 타작물 재배 신청농가 중 통합마케팅 전문조직을 통해 계통출하 확정된 농가가 대상입니다.",
+    "지원범위는 1kg 당 600원입니다."
   ],
   "title": "논콩 수매장려금 지급",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 순천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,41 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "관내 출생신고아의 부모 모두 6개월이상 관내에 주민등록을 두고 거주중인 출산가정(관외 전출 시 지급 중단)"
+  "documents": [
+    "신분증",
+    "통장사본",
+    "주민등록등초본",
+    "필요시 가족관계증명서",
+    "재직증명서 등"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "eligibility": [
+    "관내 출생신고아의 부모 모두 6개월이상 관내에 주민등록을 두고 거주중인 출산가정"
+  ],
+  "enrichedHash": "f03e855cb2d2f3ba",
+  "exclusions": [
+    "관외 전출 시 지급 중단"
+  ],
+  "faq": [
+    {
+      "a": "가족관계등록부 및 주민등록을 기준으로 하되 순위가 일치하지 않을 경우 주민등록을 우선으로 합니다.",
+      "q": "출생 순위는 어떻게 산정되나요?"
+    },
+    {
+      "a": "출생 시 100만원 일시금, 매년 생일달에 순위별 금액으로 5회 나누어 지급됩니다.",
+      "q": "지원금은 어떻게 지급되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출산장려금지원",
   "howToApply": [
-    "방문신청||직접입력"
+    "출생신고 시, 매년 생일달마다 신청",
+    "방문 신청: 관할 읍면동 행정복지센터 방문 후 신청서 제출",
+    "온라인신청: 정부24시 출산 관련 서비스 통합처리 신청(행복출산)"
   ],
   "id": "gov24-482000000108",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +71,10 @@
   "sourceId": "482000000108",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 순천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 출산장려금 출생순위별 차등지원(출생 순위는 가족관계등록부 및 주민등록을 기준으로 하되 순위가 일치하지 않을 경우 주민등록 우선)",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시 순천시에서 관내 출산가정을 대상으로 출산장려금을 지원합니다.",
+    "출생 순위에 따라 첫째아 500만 원부터 넷째아 이상 2,000만 원까지 차등 지원합니다.",
+    "상시신청 가능하며 읍면동 행정복지센터 방문 또는 정부24시를 통해 신청할 수 있습니다."
   ],
   "title": "출산장려금 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

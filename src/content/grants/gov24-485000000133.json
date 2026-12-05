@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 담양군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "참전유공자 유족 및 관계인(사망일로부터 1년이내)"
+  "documents": [
+    "참전유공자 사망위로금 지급신청서",
+    "사망자의 가족관계등록부 그밖에 사망자의 유족임을 확인할 수 있는 서류 1부",
+    "계좌번호가 기재된 통장사본 1부",
+    "사망자의 국가유공자증"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "참전유공자 유족 및 관계인 (사망일로부터 1년 이내)"
+  ],
+  "enrichedHash": "0475aef3cb61f473",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "참전유공자사망위로금",
   "howToApply": [
-    "방문신청"
+    "정부24 온라인 신청",
+    "방문 신청 (읍면사무소)"
   ],
   "id": "gov24-485000000133",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +56,10 @@
   "sourceId": "485000000133",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 담양군에서 안내하는 지원사업입니다.",
-    "지원 내용: 참전유공자 유족 및 관계인에게 사망위로금 20만원 지급",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시 담양군에서 참전유공자 사망위로금 신청을 상시 접수합니다.",
+    "지원 대상은 참전유공자 유족 및 관계인으로 사망일로부터 1년 이내에 신청할 수 있습니다.",
+    "참전유공자 유족 및 관계인에게 사망위로금 20만원을 지급합니다."
   ],
   "title": "참전유공자 사망위로금",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

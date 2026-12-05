@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 진안군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,40 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신청서",
+    "등본",
+    "통장사본 등"
+  ],
   "eligibility": [
     "진안군에 신생아의 출생등록을 하고 1년 전부터 진안군에 주민등록을 두고 있는 출산부",
-    "(1년 미만 주민등록을 두고 있는 대상자는 전입 1년 경과 후 신청 가능)"
+    "1년 미만 주민등록을 두고 있는 대상자는 전입 1년 경과 후 신청 가능"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "92439a938882c56a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "국민기초생활보장 수급자 산모는 200만 원, 그 외 산모는 100만 원을 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "전입 1년 경과 후 신청 가능합니다.",
+      "q": "주민등록 기간이 1년 미만이면 어떻게 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출산부산후조리비용지원",
   "howToApply": [
-    "방문신청"
+    "주민센터 방문신청(출생신고 시 신청)"
   ],
   "id": "gov24-473000000372",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +70,10 @@
   "sourceId": "473000000372",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 진안군에서 안내하는 지원사업입니다.",
-    "지원 내용: 신생아의 출생등록을 하고 1년 전부터 진안군에 주민등록을 두고 있는 출산부에게 산후조리 비용 지원",
-    "신청 기간: 상시신청"
+    "진안군에 주민등록을 둔 출산부에게 산후조리 비용을 지원합니다.",
+    "국민기초생활보장 수급자 산모는 200만 원, 그 외 산모는 100만 원을 지원받을 수 있습니다.",
+    "출생신고 시 주민센터에 방문하여 상시 신청할 수 있습니다."
   ],
   "title": "출산부 산후조리 비용 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

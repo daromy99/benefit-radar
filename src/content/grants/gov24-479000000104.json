@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 부안군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,31 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "국가유공자.보훈대상자 본인 사망 시 그 유족 독립유공자 유족"
+  "documents": [
+    "호국보훈수당 지급신청서",
+    "사망위로금 지급신청서",
+    "신분증",
+    "통장사본",
+    "국가유공자(유족)확인원",
+    "가족관계증명서 또는 제적등본(유족신청시)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "국가유공자",
+    "보훈대상자",
+    "독립유공자 및 그 유족"
+  ],
+  "enrichedHash": "14607302e2b99b06",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국가유공자및유족지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "거주지 관할 읍면동 주민센터에 방문 신청"
   ],
   "id": "gov24-479000000104",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +59,10 @@
   "sourceId": "479000000104",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 부안군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 호국보훈수당 지급 대상자 사망 시 그 유족에게 사망위로금 50만원 지급(1회)",
-    "신청 기간: 상시신청"
+    "부안군에서는 국가유공자와 그 유족을 위해 다양한 보훈 수당과 위로금을 지원합니다.",
+    "호국보훈수당 대상자 사망 시 유족에게 1회에 한해 사망위로금 50만원을 지급합니다.",
+    "신청은 거주지 관할 읍면동 주민센터에 방문하여 상시로 할 수 있습니다."
   ],
   "title": "국가유공자 및 유족 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

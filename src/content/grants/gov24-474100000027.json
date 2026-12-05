@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 무주군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,22 +17,34 @@
     "cash",
     "housing"
   ],
-  "documents": [],
-  "eligibility": [
-    "주거취약계층 주거지원 업무처리지침(국토부 훈련)'에 따라 쪽방, 반지하 등에서 공공임대로 이주하도록 선정된 자 또는 민간임대로 이주 확정된 자"
+  "documents": [
+    "이사비용 지원 신청서",
+    "개인정보 수집 · 이용 및 제3자 제공동의서",
+    "공공임대 : 임대차 계약서, 주거상향 대상자 유형 확인서(공공주택사업자 발급)",
+    "민간임대 : 무이자 보증금 대출거래약정서(기금 수탁은행 발급)",
+    "주민등록등본(전입신고 후)",
+    "본인명의 통장사본",
+    "제3자 명의 통장사본(본인명의 통장 사용불가인 경우)",
+    "제3자 명의 통장 지급 청구서(인감날인)",
+    "인감증명서(제출일 기준 3개월 이내 발급분) 또는 본인서명사실확인서",
+    "신분증 사본(본인, 제3자)",
+    "현금영수증, 카드전표, 전자세금계산서(이사비, 생필품 증빙용)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "주거취약계층 주거지원 업무처리지침(국토부 훈련)에 따라 쪽방, 반지하 등에서 공공임대로 이주하도록 선정된 자 또는 민간임대로 이주 확정된 자"
+  ],
+  "enrichedHash": "778b5d610f14a2e1",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "주거취약계층이사비지원",
   "howToApply": [
-    "방문신청"
+    "연중 방문신청"
   ],
   "id": "gov24-474100000027",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +63,10 @@
   "sourceId": "474100000027",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 무주군에서 안내하는 지원사업입니다.",
-    "지원 내용: 쪽방, 반지하 등 주거취약계층의 거처 이전 지원을 강화하기 위해 정부 재원을 통해 이주비 지원",
-    "신청 기간: 상시신청"
+    "무주군에서 주거취약계층의 거처 이전을 위한 이주비를 지원합니다.",
+    "쪽방, 반지하 등에서 공공임대 또는 민간임대로 이주하는 대상자가 신청할 수 있습니다.",
+    "상시 연중 방문 신청이 가능합니다."
   ],
   "title": "주거취약계층 이사비 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

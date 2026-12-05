@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 순천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -19,20 +19,26 @@
   ],
   "documents": [],
   "eligibility": [
-    "생계, 의료수급자, 국가유공자, 5.18민주유공자, 한부모가족, 북한이탈주민"
+    "생계수급자",
+    "의료수급자",
+    "국가유공자",
+    "5.18민주유공자",
+    "한부모가족",
+    "북한이탈주민"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "dcd7f7ef0f01c411",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "영구임대주택공동전기요금지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "지자체에서 대상가구 선정"
   ],
   "id": "gov24-482000000106",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +57,10 @@
   "sourceId": "482000000106",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 순천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 생계의료수급자, 국가유공자, 5.18민주유공자, 한부모가족, 북한이탈주민에게 영구임대아파트단지내 공동전기요금 지원",
-    "신청 기간: 상시신청"
+    "순천시는 영구임대아파트단지 내 공동전기요금을 지원합니다.",
+    "생계·의료수급자, 국가유공자, 5.18민주유공자, 한부모가족, 북한이탈주민이 지원 대상입니다.",
+    "개인 신청 절차 없이 지자체에서 대상 가구를 선정합니다."
   ],
   "title": "영구임대주택 공동전기요금 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

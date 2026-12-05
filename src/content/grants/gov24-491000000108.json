@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 장흥군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,29 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "부부 모두 관내 주민등록을 두고 거주하는 법률혼 상태의 난임부부로, 난임 시술을 요하는 의사의 ‘난임진단서’를 제출한 가구"
+  "documents": [
+    "신분증",
+    "주민등록등본(행정정보공동이용 동의시 생략가능)",
+    "시술확인서, 진료비영수증, 진료비세부내역서(병원에서 보건소로 송부한 자료 활용 생략가능)",
+    "약제비 영수증(약이름 명시) 및 처방전",
+    "통장사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "부부 모두 관내 주민등록을 두고 거주하는 법률혼 상태의 난임부부",
+    "난임 시술을 요하는 의사의 ‘난임진단서’를 제출한 가구"
+  ],
+  "enrichedHash": "5b4ad4c7140d2f2e",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "난임부부시술비본인부담금지원",
   "howToApply": [
-    "방문신청"
+    "구비서류를 지참하여 인구청년정책과 방문 신청"
   ],
   "id": "gov24-491000000108",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +57,10 @@
   "sourceId": "491000000108",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 장흥군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 국민건강보험 적용 여부 및 시술횟수에 상관없이 체외수정(신선, 동결), 인공수정 시술비 중 일부본인부담금, 비급여 및 전액본인부담금의 90%를 지원",
-    "신청 기간: 상시신청"
+    "부부 모두 장흥군에 주민등록을 둔 법률혼 난임부부를 지원합니다.",
+    "체외수정과 인공수정 시술비 중 일부본인부담금, 비급여 및 전액본인부담금의 90%를 지원합니다.",
+    "상시 방문 신청이 가능합니다."
   ],
   "title": "난임부부 시술비 본인부담금 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

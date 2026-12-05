@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 광양시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신청자 복지카드 사본",
+    "신청자 통장 사본",
+    "자격증 취득 관련 증빙서류 2부(학원 및 교육기관 접수증, 최종 취득 자격증 사본)"
+  ],
   "eligibility": [
     "관내 거주 18세 이상 ~ 65세 미만 발달장애인(지적, 자폐성)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "36a7ee8fab646496",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "자격증당 15만원 한도 내에서 지원되며, 학원 및 교육기관 접수 시 5만원, 최종 자격증 취득 시 10만원이 지원됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "발달장애인자격증취득비용지원",
   "howToApply": [
-    "방문신청"
+    "방문접수(주소지 관할 읍면동 주민센터 또는 장애인복지시설 및 단체)"
   ],
   "id": "gov24-484000000152",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "484000000152",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 광양시에서 안내하는 지원사업입니다.",
-    "지원 내용: *발달장애인 자립을 위한 자격증(컴퓨터 관련, 운전면허, 바리스타 등) 취득비용 지원",
-    "신청 기간: 상시신청"
+    "광양시는 관내 거주하는 발달장애인을 대상으로 자격증 취득 비용을 상시 지원합니다.",
+    "컴퓨터 관련, 운전면허, 바리스타 등의 자격증 취득 비용을 자격증당 15만원 한도 내에서 지원합니다.",
+    "학원 및 교육기관 접수 시 5만원, 최종 자격증 취득 시 10만원이 지원됩니다."
   ],
   "title": "발달장애인 자격증 취득비용 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

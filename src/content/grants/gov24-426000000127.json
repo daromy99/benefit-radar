@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 횡성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,21 +20,31 @@
   ],
   "documents": [],
   "eligibility": [
-    "대상 : 대리양육, 친인척, 가정위탁 아동",
-    "지원연령 : 만18세 까지(단, 대학진학, 질병,장애의 사유 혹은 본인이 희망하는 경우 연장 가능)"
+    "대리양육, 친인척, 가정위탁 아동",
+    "지원연령: 만 18세 까지 (단, 대학진학, 질병, 장애의 사유 혹은 본인이 희망하는 경우 연장 가능)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7fe5548514deeaf4",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "7세 미만 300,000원, 7세 이상~13세 미만 400,000원, 13세 이상 500,000원이 가정위탁종료까지 매월 지급됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "가정위탁양육보조금지원",
   "howToApply": [
-    "방문신청"
+    "지자체에서 가정위탁책정을 먼저 받아야 함",
+    "거주지 관할 읍면동 주민센터에 방문 신청"
   ],
   "id": "gov24-426000000127",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +63,10 @@
   "sourceId": "426000000127",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 횡성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 7세 미만 300,000원",
-    "신청 기간: 상시신청"
+    "강원특별자치도 횡성군에서 가정위탁 아동을 대상으로 양육보조금을 상시 지원합니다.",
+    "지원 금액은 연령에 따라 7세 미만 300,000원, 7세 이상~13세 미만 400,000원, 13세 이상 500,000원입니다.",
+    "거주지 관할 읍면동 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "가정위탁 양육보조금 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

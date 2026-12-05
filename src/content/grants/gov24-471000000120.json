@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 김제시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "타시군구에 3년이상 주민등록을 두고 19.8.7. 이후 2명 이상 동시에 김제시로 전입한 세대"
+  "documents": [
+    "신청서",
+    "주민등록초본(세대원 각각)",
+    "이사계약서/영수증",
+    "통장사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "타시군구에 3년 이상 주민등록을 둔 자",
+    "19년 8월 7일 이후 2명 이상 동시에 김제시로 전입한 세대"
+  ],
+  "enrichedHash": "63e8e7fb339783d9",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전입이사비지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "거주지 관할 읍면동 주민센터 방문"
   ],
   "id": "gov24-471000000120",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +56,10 @@
   "sourceId": "471000000120",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 김제시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 세대당 이사비 30만원 지급",
-    "신청 기간: 상시신청"
+    "타 시군구에 3년 이상 거주하다가 2명 이상이 동시에 김제시로 전입한 세대를 지원합니다.",
+    "세대당 이사비 30만원이 지급되는 사업입니다.",
+    "상시 신청이 가능하며 거주지 관할 읍면동 주민센터를 방문하여 접수합니다."
   ],
   "title": "전입 이사비 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

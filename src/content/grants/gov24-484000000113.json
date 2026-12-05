@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 광양시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "국가보훈대상자 (순국선열, 애국지사, 전몰군경, 전상군경, 순직군경, 공상군경, 무공수훈자, 보국수훈자, 재일학도의용군인, 4.19유공자, 순직공무원, 공상공무원, 국가사회발전 특별공로순직자, 국가사회발전 특별공로상이자, 국가사회발전 특별공로자, 5.18민주유공자, 특수임무유공자 등)"
+  "documents": [
+    "국가보훈명예수당 지급신청서",
+    "국가유공자증 사본 등 관련 증빙 서류",
+    "통장사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "광양시에 주민등록을 두고 거주하고 있는 국가보훈대상자 (순국선열, 애국지사, 전몰군경, 전상군경, 순직군경, 공상군경, 무공수훈자, 보국수훈자, 재일학도의용군인, 4.19유공자, 순직공무원, 공상공무원, 국가사회발전 특별공로순직자, 국가사회발전 특별공로상이자, 국가사회발전 특별공로자, 5.18민주유공자, 특수임무유공자 등)"
+  ],
+  "enrichedHash": "63c176d0c3d11f54",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국가보훈명예수당",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "거주지 관할 읍면동 주민센터 방문 신청"
   ],
   "id": "gov24-484000000113",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +54,10 @@
   "sourceId": "484000000113",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 광양시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 광양시에 주민등록을 두고 거주하고 있는 국가보훈대상자에게 매월 보훈명예수당 15만원 / 보훈의료비수당 3만원 지급",
-    "신청 기간: 상시신청"
+    "광양시에 주민등록을 두고 거주하는 국가보훈대상자를 지원합니다.",
+    "매월 보훈명예수당 15만 원과 보훈의료비수당 3만 원을 지급합니다.",
+    "신청 기간은 상시 신청이며, 거주지 관할 읍면동 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "광양시 국가보훈명예수당",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

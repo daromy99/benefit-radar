@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 목포시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,24 @@
   ],
   "documents": [],
   "eligibility": [
-    "목포시 거주 만 65세이상 국가보훈대상자"
+    "목포시 거주 만 65세이상 국가보훈대상자",
+    "목포시 거주 독립유공자 유족",
+    "목포시 거주 4.19혁명상이자, 공로자",
+    "참전 및 보훈명예수당 지급 대상자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "240c228d16dbf87b",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국가유공자등지원",
   "howToApply": [
-    "신청불필요"
+    "별도 신청절차 없음",
+    "신청없이 자격대상자에게 자동적으로 제공됩니다."
   ],
   "id": "gov24-480000000116",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +55,10 @@
   "sourceId": "480000000116",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 목포시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 독립유공자 유족 위문(삼일절, 광복절) : 목포시 거주 독립유공자 유족에게 위로금 20만원 지원",
-    "신청 기간: 신청불요"
+    "목포시에 거주하는 국가보훈대상자와 유공자를 대상으로 다양한 위로금을 지원합니다.",
+    "독립유공자 유족, 4.19혁명기념 유공자, 저소득 국가보훈대상자, 참전 및 보훈명예수당 지급 대상자 등이 대상입니다.",
+    "별도의 신청 절차 없이 자격 대상자에게 자동적으로 제공됩니다."
   ],
   "title": "국가유공자 등 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

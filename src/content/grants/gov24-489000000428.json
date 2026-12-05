@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 보성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,33 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "지원대상: 전남광역이동지원센터 등록 장애인 등 대중교통 이용이 어려운 자(휠체어 장애인)"
+  "documents": [
+    "등록 장애인인 경우 서류 불필요"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "전남광역이동지원센터 등록 장애인 등 대중교통 이용이 어려운 자(휠체어 장애인)"
+  ],
+  "enrichedHash": "55d0567162453606",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "2km 이내 500원, 추가 1km당 100원, 최대 1,000원입니다.",
+      "q": "이용요금은 어떻게 되나요?"
+    },
+    {
+      "a": "보성군 관내, 전남광주통합특별시 및 인전 시/군입니다.",
+      "q": "운행구간은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "교통약자콜택시운영",
   "howToApply": [
-    "직접입력"
+    "보성군교통약자이동지원센터 전화 문의(061-852-4436)"
   ],
   "id": "gov24-489000000428",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +61,10 @@
   "sourceId": "489000000428",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 보성군에서 안내하는 지원사업입니다.",
-    "지원 내용: 1. 운영시간: 08시 ~ 18시(일요일, 공휴일 휴무)",
-    "신청 기간: 상시신청"
+    "보성군 교통약자 콜택시 운영 사업은 대중교통 이용이 어려운 교통약자를 지원합니다.",
+    "운영시간은 08시부터 18시까지이며 일요일과 공휴일은 휴무입니다.",
+    "신청방법은 보성군교통약자이동지원센터 전화로 문의하면 됩니다."
   ],
   "title": "보성군 교통약자 콜택시 운영",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

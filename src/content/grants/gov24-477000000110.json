@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 순창군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "출산장려금 지원신청서 1부",
+    "예금통장 사본",
+    "행정정보 공동이용 사전 동의서"
+  ],
   "eligibility": [
     "순창군 관내에 주민등록(법인주소지)을 두고 실제 거주하고 있는 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "58e1ed3481f0884c",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "각 읍면에서 출생신고 시 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출산장려금지원",
   "howToApply": [
-    "방문신청"
+    "각 읍면 주민센터에 방문하여 출생신고 시 원스톱서비스 또는 직접 신청"
   ],
   "id": "gov24-477000000110",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +65,10 @@
   "sourceId": "477000000110",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 순창군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 서비스지원금액",
-    "신청 기간: 상시신청"
+    "순창군 관내에 주민등록을 두고 실제 거주하는 자를 대상으로 출산장려금을 지원합니다.",
+    "첫째아부터 넷째아 이상까지 축하금, 양육비, 특별출산장려금 등이 차등 지급됩니다.",
+    "상시 신청이 가능하며 각 읍면에서 출생신고 시 방문하여 신청할 수 있습니다."
   ],
   "title": "출산장려금 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

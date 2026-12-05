@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 보성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,39 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "보훈청에서 발급한 유공자증"
+  ],
   "eligibility": [
-    "보성군에 주소를 둔 국가보훈대상자",
+    "보성군에 주소를 둔 국가보훈대상자"
+  ],
+  "enrichedHash": "7cffdf5af06f2900",
+  "exclusions": [
     "참전명예수당 지급대상자 제외"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "월 8만원으로 분기말에 지급됩니다.",
+      "q": "보훈명예수당은 얼마나 지원되나요?"
+    },
+    {
+      "a": "30만원이 지급됩니다.",
+      "q": "사망위로금은 얼마인가요?"
+    },
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국가보훈대상자명예수당지원",
   "howToApply": [
-    "방문신청"
+    "관할 읍면사무소 방문 신청"
   ],
   "id": "gov24-489000000123",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +67,10 @@
   "sourceId": "489000000123",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 보성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 보훈명예수당(2025년도)",
-    "신청 기간: 상시신청"
+    "보성군은 국가보훈대상자를 대상으로 보훈명예수당과 사망위로금을 지원합니다.",
+    "보훈명예수당은 월 8만원으로 분기말에 지급되며, 사망위로금은 30만원이 지급됩니다.",
+    "신청은 상시 가능하며 관할 읍면사무소에 방문하여 접수할 수 있습니다."
   ],
   "title": "국가보훈대상자 명예수당 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

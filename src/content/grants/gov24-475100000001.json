@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 장수군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,34 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "공통서류 : 보험금 청구서, 주민등록등(초)본 등",
+    "기타 필요 서류 : 보험사에 문의 바랍니다(농헙손해보험 주식회사 콜센터 1644-9666)"
+  ],
   "eligibility": [
     "지역 주민 모두"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "3506318fbc0d19cb",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "농협손해보험 주식회사 콜센터 1644-9666으로 문의 바랍니다.",
+      "q": "기타 필요 서류는 어디로 문의해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "군민안전보험",
   "howToApply": [
-    "방문신청"
+    "등기접수"
   ],
   "id": "gov24-475100000001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +62,10 @@
   "sourceId": "475100000001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 장수군에서 안내하는 지원사업입니다.",
-    "지원 내용: - 자연재해(일사병, 열사병)로 사망한 경우 3000",
-    "신청 기간: 상시신청"
+    "장수군 군민안전보험은 지역 주민 모두를 대상으로 상시신청을 받습니다.",
+    "자연재해, 화재, 대중교통 사고, 농기계 사고 등 다양한 사고에 대해 보장을 지원합니다.",
+    "신청방법은 등기접수이며, 자세한 서류는 보험사에 문의해야 합니다."
   ],
   "title": "장수군 군민안전보험",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

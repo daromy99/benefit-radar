@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 곡성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "곡성읍, 석곡면, 옥과면에 주소를 둔 만65세이상 노인, 장애의 정도가 심한 장애인, 생계·의료급여 수급자"
+  "documents": [
+    "취약계층 목욕비 지원 신청서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "곡성읍, 석곡면, 옥과면에 주소를 둔 만65세 이상 노인",
+    "장애의 정도가 심한 장애인",
+    "생계·의료급여 수급자"
+  ],
+  "enrichedHash": "f554152ac77791be",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "취약계층목욕비지원",
   "howToApply": [
-    "방문신청"
+    "주민센터(읍면) 방문 등록 및 신청"
   ],
   "id": "gov24-486000000119",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +56,10 @@
   "sourceId": "486000000119",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 곡성군에서 안내하는 지원사업입니다.",
-    "지원 내용: 만65세 이상 노인, 장애의 정도가 심한 장애인, 생계·의료급여 수급자 등 사회취약계층의 대하여 월 4회 이내 목욕비 지원",
-    "신청 기간: 상시신청"
+    "곡성군에서 사회취약계층을 대상으로 목욕비를 지원합니다.",
+    "만65세 이상 노인, 심한 장애인, 생계·의료급여 수급자 등이 대상입니다.",
+    "월 4회 이내의 목욕비를 지원하며 상시 신청할 수 있습니다."
   ],
   "title": "취약계층 목욕비 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

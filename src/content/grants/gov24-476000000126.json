@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 임실군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,22 @@
   ],
   "documents": [],
   "eligibility": [
-    "벼 재배농가 중 벼 육묘용 매트상토 및 일반상토 구입을 희망하는 농가나 생산자단체(관내 주소등록자)"
+    "관내 벼 재배농가 중 벼 육묘용 매트상토 및 일반상토 구입을 희망하는 농가나 생산자단체",
+    "관내 주소 등록자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "72e31b92dac6226c",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "벼육묘용매트일반상토보조금지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "관할 읍·면 주민센터 신청"
   ],
   "id": "gov24-476000000126",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +52,10 @@
   "sourceId": "476000000126",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 임실군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 관내 벼 재배농가중 벼 육묘용 매트, 일반상토 구입 희망하는 농가에게 지원금 지원",
-    "신청 기간: 상시신청"
+    "임실군에서 관내 벼 재배농가를 대상으로 벼 육묘용 매트 및 일반상토 구입 지원금을 제공합니다.",
+    "매트와 상토 구입 비용의 40%를 보조합니다.",
+    "상시로 관할 읍·면 주민센터를 방문하여 신청할 수 있습니다."
   ],
   "title": "벼 육묘용 매트.일반상토 보조금 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 보성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,23 @@
   ],
   "documents": [],
   "eligibility": [
-    "1인 가구, 한부모가정, 중증장애인 가정 등 안전취약가구"
+    "1인 가구",
+    "한부모가정",
+    "중증장애인 가정 등 안전취약가구"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "9a3a6ded7cec8fd8",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "여성장애인가정cctv설치지원서비스",
   "howToApply": [
-    "방문신청"
+    "방문 전 주민센터 상담",
+    "상담 후 방문 요청"
   ],
   "id": "gov24-489000000104",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "489000000104",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 보성군에서 안내하는 지원사업입니다.",
-    "지원 내용: 방범용 CCTV 설치 ",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시 보성군에서 여성장애인가정 등을 대상으로 방범용 CCTV 설치 지원서비스를 제공합니다.",
+    "1인 가구, 한부모가정, 중증장애인 가정 등 안전취약가구가 지원 대상입니다.",
+    "신청은 상시 가능하며, 방문 전 주민센터 상담이 필요합니다."
   ],
   "title": "여성장애인가정 CCTV 설치 지원서비스",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

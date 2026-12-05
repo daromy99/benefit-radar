@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 곡성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,24 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "의사 소견서 등"
+  ],
   "eligibility": [
     "지역 주민 모두"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "af66b4f05fceaa24",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "군민안전보험",
   "howToApply": [
-    "직접입력"
+    "전화 청구"
   ],
   "id": "gov24-486000000366",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +52,10 @@
   "sourceId": "486000000366",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 곡성군에서 안내하는 지원사업입니다.",
-    "지원 내용: - 곡성군민이 자연재해(일사병, 열사병포함)로 인한 사망한 경우(만15세 미만자 제외) 2000",
-    "신청 기간: 상시신청"
+    "2026년 곡성군 군민안전보험은 지역 주민 모두를 대상으로 상시 신청을 받습니다.",
+    "자연재해, 화재, 대중교통 이용 중 사고, 농기계 사고 등 다양한 사고에 대해 지원합니다.",
+    "자세한 내용은 공식 공고에서 최종 확인하시기 바랍니다."
   ],
   "title": "2026년 곡성군 군민안전보험",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

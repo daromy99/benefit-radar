@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 구례군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,23 @@
   "eligibility": [
     "구례군 거주 독립유공자 유족"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7819e61ae752ed4f",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "보훈지청 송부 명단에 따라 지급되므로 별도 신청이 필요 없습니다.",
+      "q": "신청을 해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "31절및광복절기념독립유공자위문지원",
   "howToApply": [
-    "신청불필요"
+    "신청 불필요 (보훈지청 송부 명단에 따라 지급)"
   ],
   "id": "gov24-487000000136",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +55,10 @@
   "sourceId": "487000000136",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 구례군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 구례군 거주 독립유공자 유족에 대하여 3.1절 및 광복절 위문으로 30만원 지원",
-    "신청 기간: 상시신청"
+    "구례군 거주 독립유공자 유족을 대상으로 3.1절 및 광복절 위문금이 지원됩니다.",
+    "지원 금액은 30만원입니다.",
+    "보훈지청 송부 명단에 따라 지급되므로 별도의 신청이 필요 없습니다."
   ],
   "title": "3.1절 및 광복절 기념 독립유공자 위문 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

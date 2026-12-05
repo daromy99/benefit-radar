@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 화순군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,42 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "뇌사 장기기증자 위로금 지급신청서 1부.(붙임2)",
+    "생명나눔증서 원본 1부.(장기기증사실 확인서 갈음)",
+    "가족관계증명서 각 1부.(장기기증자, 청구인)",
+    "장기기증자 주민등록등본 1부.",
+    "장기기증자 주민등록초본 1부.",
+    "청구인 본인 통장사본 및 신분증 1부.",
+    "위임장 1부.(배우자 외의 가족 또는 유족이 신청할 시)"
+  ],
   "eligibility": [
     "기증일 기준 화순군에 주소를 두고 있는 뇌사 장기기증자"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "enrichedHash": "6916106a2e85ccdd",
+  "exclusions": [
+    "사후기증 지급 제외",
+    "생체기증(가족간기증) 지급 제외"
+  ],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "예산 범위 내 1회에 한하여 100만원 지급합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장기기증장려지원",
   "howToApply": [
-    "방문신청"
+    "보건소 방문 신청"
   ],
   "id": "gov24-490000000104",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +70,10 @@
   "sourceId": "490000000104",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 화순군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 기증일 기준 화순군에 주소를 두고 있는 뇌사 장기기증자",
-    "신청 기간: 상시신청"
+    "장기기증 장려를 위해 화순군에서 지원사업을 운영합니다.",
+    "기증일 기준 화순군에 주소를 둔 뇌사 장기기증자를 대상으로 합니다.",
+    "예산 범위 내에서 1회에 한하여 100만 원을 지급합니다."
   ],
   "title": "장기기증 장려 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

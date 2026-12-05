@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 곡성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,29 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "곡성군에 주소를 둔 결혼이민자로 그 배우자가 6개월 이전부터 도내에 주소를 계속 두면서 2016. 6. 1. 이후 국적을 취득한 결혼이민자"
+  "documents": [
+    "국적취득비용 지원 신청서 1부(읍면 구비)",
+    "귀화허가 통지서 또는 국적취득사실 증명서 1부",
+    "결혼이민자 배우자의 주민등록등본(주소이력 포함) 1부",
+    "결혼이민자 통장사본 1부(배우자 또는 가족명의 계좌로 입금시 가족관계증명서 첨부)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "곡성군에 주소를 둔 결혼이민자",
+    "배우자가 6개월 이전부터 도내에 주소를 계속 두면서 2016. 6. 1. 이후 국적을 취득한 결혼이민자"
+  ],
+  "enrichedHash": "3292037cb6fe454c",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "결혼이민자국적취득비용수수료지원",
   "howToApply": [
-    "방문신청"
+    "결혼이민자 또는 배우자가 신분증 및 구비서류 지참",
+    "주소지 해당 읍면사무소 복지팀에 방문 신청"
   ],
   "id": "gov24-486000000111",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +57,10 @@
   "sourceId": "486000000111",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 곡성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 곡성군에 주소를 둔 결혼이민자가 국적취득 시 귀화허가 신청 수수료 1인당 30만원 최초 1회 지급",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시 곡성군은 결혼이민자의 국적취득 비용을 지원합니다.",
+    "귀화허가 신청 수수료로 1인당 30만원을 최초 1회 지급합니다.",
+    "상시신청이 가능하며 주소지 해당 읍면사무소 복지팀에 방문하여 신청합니다."
   ],
   "title": "결혼이민자 국적취득 비용(수수료) 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

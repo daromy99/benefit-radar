@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 순창군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "65세 이상 가구건강보험료 본인부담금이 기준중위소득 120% 이하로 신청일 기준 순창군 관내 주민등록을 두고 1년이상 거주한 자"
+  "documents": [
+    "수술 전 : 주민등록등본, 진단서(진료소견서), 건강보험 자격확인서, 건강보험료 납부확인서",
+    "수술 후 : 수술확인서, 진료비 영수증, 진료기록지 사본, 통장 사본"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "eligibility": [
+    "65세 이상",
+    "가구건강보험료 본인부담금이 기준중위소득 120% 이하",
+    "신청일 기준 순창군 관내 주민등록을 두고 1년 이상 거주한 자"
+  ],
+  "enrichedHash": "52d93b551170eeb4",
+  "exclusions": [
+    "대상자 선정 전 발생한 수술비는 지원 불가"
+  ],
+  "faq": [
+    {
+      "a": "1개당 최대 50만원 한도 내에서 50%를 2개까지 지원합니다.",
+      "q": "임플란트 수술비는 몇 개까지 지원되나요?"
+    },
+    {
+      "a": "전북특별자치도, 전라남도, 광주광역시 소재 치과 병·의원에서 수술비 지원이 가능합니다.",
+      "q": "어느 지역의 치과 병·의원을 이용할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "노인임플란트지원",
   "howToApply": [
-    "방문신청"
+    "관할 보건소 방문신청"
   ],
   "id": "gov24-477000000115",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +68,10 @@
   "sourceId": "477000000115",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 순창군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 서비스내용 : 임플란트 수술비 일부지원",
-    "신청 기간: 상시신청"
+    "전북특별자치도 순창군에서 65세 이상 어르신을 대상으로 임플란트 수술비 일부를 지원합니다.",
+    "임플란트 수술비는 1개당 최대 50만원 한도 내에서 50%를, 최대 2개까지 지원합니다.",
+    "신청은 상시 가능하며 관할 보건소를 방문하여 신청할 수 있습니다."
   ],
   "title": "노인 임플란트 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

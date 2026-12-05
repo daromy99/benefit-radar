@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 무주군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신청서",
+    "국적증서 또는 국적취득사실 증명서 사본 (원본 지참)",
+    "주민등록등본",
+    "기본증명서(상세)",
+    "신청자 통장사본"
+  ],
   "eligibility": [
     "대한민국 국적을 취득한 결혼이민자 등"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "2251c40ae8ce9572",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "결혼이민자등국적취득비용지원",
   "howToApply": [
-    "방문신청"
+    "구비서류를 지참하여 방문 신청합니다."
   ],
   "id": "gov24-474100000020",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +56,10 @@
   "sourceId": "474100000020",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 무주군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 무주군에 주소를 둔 결혼이민자가 국적취득 시 귀화허가 신청 수수료 1인당 30만원 지원",
-    "신청 기간: 상시신청"
+    "무주군에 주소를 둔 결혼이민자의 국적취득 비용을 지원합니다.",
+    "귀화허가 신청 수수료로 1인당 30만원을 지원합니다.",
+    "상시로 신청할 수 있습니다."
   ],
   "title": "결혼이민자 등 국적취득 비용 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

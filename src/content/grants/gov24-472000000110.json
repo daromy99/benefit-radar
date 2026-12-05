@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 완주군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,25 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "주민등록등본",
+    "통장사본"
+  ],
   "eligibility": [
     "완주군에 1년 이상 주소를 두고 거주한 4세대 이상이 함께 거주하고 있는 가정"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "1db3ec8c1c303975",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "4세대이상효가정지원",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 읍ㆍ면 행정복지센터 방문 신청"
   ],
   "id": "gov24-472000000110",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "472000000110",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 완주군에서 안내하는 지원사업입니다.",
-    "지원 내용: 완주군에 거주하는 4세대 이상 효가정에 가구 당 효도수당 월 5만원 지원",
-    "신청 기간: 상시신청"
+    "완주군에 1년 이상 주소를 두고 거주하는 4세대 이상 가정을 지원합니다.",
+    "가구당 월 5만원의 효도수당을 지원합니다.",
+    "상시로 방문 신청할 수 있습니다."
   ],
   "title": "완주군 4세대 이상 효가정 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }

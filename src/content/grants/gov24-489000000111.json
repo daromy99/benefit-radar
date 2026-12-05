@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 보성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-06",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,22 +19,32 @@
     "cash",
     "startup"
   ],
-  "documents": [],
-  "eligibility": [
-    "만 18세 ~ 50세 미만 청년귀농인"
+  "documents": [
+    "주민등록등본",
+    "주민등록초본",
+    "가족관계증명서",
+    "귀농교육 수료증 사본",
+    "농업경영체등록확인서",
+    "소득금액증명원",
+    "건강보험자격득실확인서(신청일 기준 3개월 이내 발급)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "만 18세 ~ 50세 미만 청년귀농인",
+    "전입일 기준 5년 이내 신청",
+    "귀농 교육 100시간 이상 이수"
+  ],
+  "enrichedHash": "18f68adae5b9f805",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청년귀농인농업창업지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터(산업계) 방문 신청"
   ],
   "id": "gov24-489000000111",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-05",
+  "lastSeenAt": "2026-12-06",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +63,10 @@
   "sourceId": "489000000111",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 보성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상 : 만 18세~만 50세 미만 청년귀농인",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시 보성군에서 청년귀농인 농업창업 지원 사업을 상시신청으로 진행합니다.",
+    "만 18세 이상 만 50세 미만의 청년귀농인을 대상으로 농업시설물 및 농기계 구입비를 지원합니다.",
+    "거주지 관할 읍면동 주민센터(산업계)에 방문하여 신청할 수 있습니다."
   ],
   "title": "청년귀농인 농업창업 지원",
-  "verifiedAt": "2026-12-05"
+  "verifiedAt": "2026-12-06"
 }
