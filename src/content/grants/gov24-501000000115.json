@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 신안군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "신안군 결혼이민자로 1년이상 주소를 계속 두고 거주하면서 2024. 1. 1. 이후 국적(2024년 기준)을 취득한 자"
+  "documents": [
+    "신청서",
+    "귀화허가통지서 또는 국적취득 사실 증명서",
+    "주민등록등본(신청방법 항목에서는 결혼이민자 배우자 주민등록등본으로 기재됨)",
+    "통장사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "신안군 결혼이민자로 1년 이상 주소를 계속 두고 거주한 자",
+    "2024. 1. 1. 이후 국적(2024년 기준)을 취득한 자"
+  ],
+  "enrichedHash": "c5cf40449810ef3c",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "국적 취득시 축하금 700,000원을 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "주소지 읍면 주민센터에 방문하여 신청서와 구비서류를 제출하면 됩니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "결혼이민자국적취득축하비지원",
   "howToApply": [
-    "방문신청"
+    "지원 신청서 작성",
+    "주소지 읍면 주민센터 방문 제출"
   ],
   "id": "gov24-501000000115",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +66,10 @@
   "sourceId": "501000000115",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 신안군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 국적 취득시 축하금 700,000원 지원",
-    "신청 기간: 상시신청"
+    "신안군은 결혼이민자의 국적 취득을 축하하기 위해 700,000원을 지원합니다.",
+    "신청 기간은 상시신청이며, 주소지 읍면 주민센터를 방문하여 신청할 수 있습니다.",
+    "지원 대상은 신안군에 1년 이상 주소를 두고 거주하며 2024년 1월 1일 이후 국적을 취득한 자입니다."
   ],
   "title": "결혼이민자 국적취득 축하비 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

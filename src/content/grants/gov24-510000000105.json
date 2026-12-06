@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 영천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "세자녀가정 증명서류",
+    "진료비영수증",
+    "통장사본 등"
+  ],
   "eligibility": [
     "세자녀 이상을 둔 가정으로 막내가 13세 미만인 가족"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "92b5f1e5c9035fc1",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청이며, 당해년도 1.1부터 12.15까지 보건소에 방문하여 신청할 수 있습니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "병·의원 이용 후 진료비 영수증 내역 중 급여부분에 일부 본인부담금 5만원을 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "셋째아이상가족진료비지원",
   "howToApply": [
-    "방문신청"
+    "관할 보건소 방문 신청 (신청기한: 당해년도 1.1~12.15.)"
   ],
   "id": "gov24-510000000105",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +65,10 @@
   "sourceId": "510000000105",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 영천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 병·의원 이용 후 진료비 영수증 내역 중 급여부분에 일부 본인부담금 5만원 지원",
-    "신청 기간: 상시신청"
+    "경상북도 영천시는 세 자녀 이상을 둔 가정으로 막내가 13세 미만인 가족을 지원합니다.",
+    "병·의원 이용 후 진료비 영수증 내역 중 급여 부분의 일부 본인부담금 5만 원을 지원합니다.",
+    "상시 신청이 가능하며, 관할 보건소에 방문하여 신청할 수 있습니다."
   ],
   "title": "셋째아이상 가족 진료비 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

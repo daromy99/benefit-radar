@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 청도군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,27 @@
   "eligibility": [
     "초중고 기초교육급여 보장 학생 중 수학여행 참가자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "86008cb35d26d6df",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "수학여행경비 본인부담분이 지원되며 중복지원은 제외됩니다.",
+      "q": "어떤 비용이 지원되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득아동수학여행경비지원",
   "howToApply": [
-    "직접입력"
+    "학교측에서 청도군으로 신청"
   ],
   "id": "gov24-519000000114",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +59,10 @@
   "sourceId": "519000000114",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 청도군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 저소득 아동의 수학여행 참가 경비 지원",
-    "신청 기간: 상시신청"
+    "경상북도 청도군에서 저소득 아동의 수학여행 참가 경비를 지원합니다.",
+    "초중고 기초교육급여 보장 학생 중 수학여행 참가자가 지원 대상입니다.",
+    "학교측에서 청도군으로 신청하는 방식으로 진행됩니다."
   ],
   "title": "저소득아동 수학여행 경비 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

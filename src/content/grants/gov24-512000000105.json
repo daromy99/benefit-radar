@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 문경시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,28 @@
   "eligibility": [
     "시설아동"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "45c61f74295384eb",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "개인 신청절차는 없으며 시설에서 관리합니다.",
+      "q": "개인이 직접 신청할 수 있나요?"
+    },
+    {
+      "a": "1인 7만원이며 체험활동 등으로 지원됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "시설아동하계수련비지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "시설에서 관리"
   ],
   "id": "gov24-512000000105",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +60,10 @@
   "sourceId": "512000000105",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 문경시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 아동양육시설아동 하계수련비 지원",
-    "신청 기간: 상시신청"
+    "경상북도 문경시에서 시설아동을 대상으로 하계수련비를 지원합니다.",
+    "아동양육시설아동에게 1인 7만원의 체험활동 등의 비용이 지원됩니다.",
+    "개인 신청 절차는 없으며 시설에서 관리합니다."
   ],
   "title": "시설아동 하계수련비 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

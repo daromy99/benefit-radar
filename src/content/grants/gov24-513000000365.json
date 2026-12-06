@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 경산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "출산일 이후 사용한 병의원 진료비 및 약제비, 산후조리원 영수증 등(산모기준)",
+    "주민등록표등본(상세) - 세대주 관계 확인",
+    "통장사본",
+    "가족관계 증명서 (산모 - 출생아 주소분리 시, 등본상 부 또는 모와 출생아의 관계 불분명 시)"
+  ],
   "eligibility": [
     "신생아 출생일 기준 부 또는 모가 경산시에 주민등록을 두고 경산시에 출생신고한 가정",
-    "※부 또는 모, 출생아 모두 경산시 주소를 두어야 함"
+    "부 또는 모, 출생아 모두 경산시 주소를 두어야 함"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "2d707912c6794c9e",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "2025년 이후 출생아 기준 100만원 이하입니다.",
+      "q": "지원금액은 얼마인가요?"
+    },
+    {
+      "a": "상시신청 가능하며, 신생아 출생일 기준 1년 이내에 신청해야 합니다.",
+      "q": "언제까지 신청해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "산후조리비지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "신생아 출생일 기준 1년 이내 관할 보건소 방문 신청",
+    "신생아 출생일 기준 1년 이내 정부24(www.gov.kr) 접속 후 공동인증서 본인인증 및 구비서류 업로드"
   ],
   "id": "gov24-513000000365",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +66,10 @@
   "sourceId": "513000000365",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 경산시에서 안내하는 지원사업입니다.",
-    "지원 내용: 신생아 출생일 기준 6개월 이내 산후조리를 목적으로 하는 진료비, 약제비, 산후조리비 등 지원",
-    "신청 기간: 상시신청"
+    "경산시는 신생아 출생일 기준 6개월 이내의 산후조리 관련 진료비, 약제비, 산후조리비 등을 지원합니다.",
+    "2025년 이후 출생아를 대상으로 100만원 이하의 금액을 지원합니다.",
+    "신청 기간은 상시 가능하며, 신생아 출생일 기준 1년 이내에 방문 또는 온라인으로 신청할 수 있습니다."
   ],
   "title": "경산시 산후조리비 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

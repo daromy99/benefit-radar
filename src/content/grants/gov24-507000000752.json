@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 안동시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "안동시 관내에 주민등록을 둔 기준중위소득 30%이하 해당하는 가구"
+  "documents": [
+    "긴급구호의견서",
+    "통장사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "안동시 관내에 주민등록을 둔 자",
+    "기준중위소득 30% 이하에 해당하는 가구"
+  ],
+  "enrichedHash": "9892db0fb10f84cb",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "긴급구호비지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터에 방문 신청"
   ],
   "id": "gov24-507000000752",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +54,10 @@
   "sourceId": "507000000752",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 안동시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 각종 재해와 경제적 어려움에 처한 저소득계층의 생계, 의료비 지원",
-    "신청 기간: 상시신청"
+    "안동시에서 각종 재해와 경제적 어려움에 처한 저소득계층을 위한 긴급 구호비를 지원합니다.",
+    "지원 대상은 안동시 관내에 주민등록을 둔 기준중위소득 30% 이하에 해당하는 가구입니다.",
+    "신청은 거주지 관할 읍면동 주민센터에 방문하여 상시로 가능합니다."
   ],
   "title": "긴급 구호비 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경상남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128254",
   "audiences": [
@@ -18,21 +18,22 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "중소기업",
+    "수산업법 및 양식산업발전법에 따른 면허나 허가를 받아 어업을 경영 중이거나 하려는 자",
+    "수산종자산업육성법에 따른 수산종자생산업 허가를 받아 어업을 경영 중이거나 하려는 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "dba8a8b6505b9290",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-12-04",
   "groupKey": "사천시해양수산보조사업신청공고인증부표보급지원추가사업비",
   "howToApply": [
-    "방문 접수",
-    "접수처 : 사천시청 해양수산과 자원조성팀"
+    "방문 접수 (접수처: 사천시청 해양수산과 자원조성팀)"
   ],
   "id": "bizinfo-PBLN_000000000128254",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +52,10 @@
   "sourceId": "PBLN_000000000128254",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128254",
   "summary3": [
-    "경상남도에서 안내하는 지원사업입니다.",
-    "지원 내용: 2026년도 우리 시 해양수산 보조사업 중「인증부표 보급지원사업」의 추가 사업비분에 대한 사업을 신청받고자 아래와 같이 공고합니다.",
-    "신청 기간: 2026-12-07 ~ 2026-12-22"
+    "사천시에서 2026년 해양수산 보조사업 중 인증부표 보급지원 추가 사업비 신청을 받습니다.",
+    "수산업법 등에 따른 면허, 허가 등을 받아 어업을 경영 중이거나 하려는 중소기업이 지원 대상입니다.",
+    "신청방법은 사천시청 해양수산과 자원조성팀으로 방문 접수하면 됩니다."
   ],
   "title": "[경남] 사천시 2026년 해양수산 보조사업 신청 공고(인증부표 보급지원 추가 사업비)",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 포항시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,21 +18,32 @@
   ],
   "documents": [],
   "eligibility": [
-    "포항시에 주민등록이 된 주민 모두",
-    "※ 상법상 만 15세 미만의 사망보험은 제외됩니다."
+    "포항시에 주민등록이 된 주민 모두"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "enrichedHash": "a33b5693eaffe20a",
+  "exclusions": [
+    "상법상 만 15세 미만의 사망보험은 제외됩니다."
+  ],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "시민안전공제 민원센터(1577-5939)로 문의하시면 됩니다.",
+      "q": "문의처는 어디인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "시민안전보험",
   "howToApply": [
-    "직접입력"
+    "1577-5939 시민안전공제 민원센터 문의",
+    "보장항목 해당시 구비서류를 등기우편 또는 이메일, 팩스로 보험사 송부"
   ],
   "id": "gov24-502000000238",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +62,10 @@
   "sourceId": "502000000238",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 포항시에서 안내하는 지원사업입니다.",
-    "지원 내용: 자연재해(일사병, 열사병, 저체온증 포함)로 사망한 경우 2000",
-    "신청 기간: 상시신청"
+    "포항시에 주민등록이 된 주민이라면 별도의 가입 절차 없이 혜택을 받을 수 있는 시민안전보험입니다.",
+    "자연재해, 폭발·화재·붕괴, 대중교통 사고, 농기계 사고 등 다양한 항목에 대해 보장합니다.",
+    "신청 기간은 상시신청이며, 시민안전공제 민원센터로 문의 후 구비서류를 우편 등으로 송부하여 접수할 수 있습니다."
   ],
   "title": "포항시 시민안전보험",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

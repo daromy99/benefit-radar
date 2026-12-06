@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 경주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,22 +17,27 @@
     "cash",
     "housing"
   ],
-  "documents": [],
-  "eligibility": [
-    "영구임대아파트 내 기초생활수급자, 국가유공자, 한부모가족 등"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "영구임대아파트 내 기초생활수급자",
+    "영구임대아파트 내 국가유공자",
+    "영구임대아파트 내 한부모가족 등"
+  ],
+  "enrichedHash": "37785064193f6cda",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "영구임대아파트공동전기요금지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "매월 지원금 청구(아파트관리소)에 의한 지급"
   ],
   "id": "gov24-505000000110",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +57,10 @@
   "sourceId": "505000000110",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 경주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 단지내 저소득층 세대의 공동전기요금 지원",
-    "신청 기간: 신청절차 없음."
+    "경상북도 경주시에서 영구임대아파트 내 저소득층 세대의 공동전기요금을 지원합니다.",
+    "지원대상은 영구임대아파트 내 기초생활수급자, 국가유공자, 한부모가족 등입니다.",
+    "개인 신청절차가 없으며 아파트관리소의 매월 지원금 청구에 의해 지급됩니다."
   ],
   "title": "영구임대아파트 공동전기요금 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

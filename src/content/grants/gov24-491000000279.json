@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 장흥군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,21 +18,31 @@
   ],
   "documents": [],
   "eligibility": [
-    "신청일 기준 장흥군에 주민등록을 두고 거주하고 있는 법률혼 부부(49세 이하) / 혼인신고일 기준 6개월이내 신청",
-    "재혼 포함 (재혼인 경우 부부 중 1명이라도 결혼장려금 수혜이력이 없을 시 지원가능)"
+    "신청일 기준 장흥군에 주민등록을 두고 거주하는 법률혼 부부(49세 이하)",
+    "혼인신고일 기준 6개월 이내 신청",
+    "재혼인 경우 부부 중 1명이라도 결혼장려금 수혜 이력이 없는 경우 지원 가능"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e19be340cc39aefc",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "결혼장려금 6백만원(3회 분할)이며, 최초 전입 시 1가구당 2백만원이 추가 지급됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "결혼장려금지원",
   "howToApply": [
-    "방문신청"
+    "주소지 읍면행정복지센터 방문 신청"
   ],
   "id": "gov24-491000000279",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +61,10 @@
   "sourceId": "491000000279",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 장흥군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 결혼장려금 : 6백만원 지원(3회 분할)",
-    "신청 기간: 상시신청"
+    "장흥군은 법률혼 부부를 대상으로 결혼장려금을 지원합니다.",
+    "결혼장려금은 6백만원을 3회에 나누어 지원합니다.",
+    "부부 중 1명이라도 장흥군에 최초 전입 시 최초전입축하금 2백만원을 추가로 지급합니다."
   ],
   "title": "결혼장려금 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

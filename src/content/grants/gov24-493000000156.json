@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 해남군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "전입일로부터 1년 이내인 65세 이하의 세대주이며, 자가 혹은 2년 이상 주택 임대차 계약을 맺은 귀농,귀촌,귀향인"
+  "documents": [
+    "사업신청서 1부",
+    "개인정보이용 동의서 1부",
+    "주민등록등본 1부",
+    "주민등록초본 1부",
+    "가족관계등록부 1부",
+    "농업경영등록체 확인서 1부",
+    "건강보험자격득실확인서 1부",
+    "주택소유 확인서류",
+    "통장사본",
+    "이사업체 견적서",
+    "이사업체 사업자등록증",
+    "세금계산서 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "해남군 전입일로부터 1년 이내인 65세 이하의 세대주",
+    "자가 혹은 2년 이상 주택 임대차 계약을 맺은 귀농,귀촌,귀향인"
+  ],
+  "enrichedHash": "49c78ccd1eba14fb",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "귀농귀촌인이사비용지원",
   "howToApply": [
-    "방문신청"
+    "주소지의 읍면사무소 방문신청"
   ],
   "id": "gov24-493000000156",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "493000000156",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 해남군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 해남군 전입일로부터 1년 이내의 귀농,귀촌,귀향인에게 이사관련 비용 지원",
-    "신청 기간: 상시신청"
+    "해남군 전입일로부터 1년 이내인 65세 이하 세대주에게 이사 비용을 지원합니다.",
+    "이사 완료 후 선 결제한 금액 중 최대 70만 원 한도 내에서 지원합니다.",
+    "주소지의 읍면사무소에 방문하여 상시 신청할 수 있습니다."
   ],
   "title": "귀농귀촌인 이사비용 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

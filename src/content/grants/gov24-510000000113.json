@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 영천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,22 +20,25 @@
   ],
   "documents": [],
   "eligibility": [
-    "가입대상: 영천에 주소를 둔 현역 군복무 청년",
-    "육·해·공군 현역, 상근예비역, 의무(해양) 경찰, 의무소방원 등",
-    "직업군인, 직업경찰, 직업소방원 제외"
+    "영천에 주소를 둔 현역 군복무 청년",
+    "육·해·공군 현역, 상근예비역, 의무(해양) 경찰, 의무소방원 등"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "enrichedHash": "985077ad34ca8646",
+  "exclusions": [
+    "직업군인",
+    "직업경찰",
+    "직업소방원"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "영천주소군장병상해보험료지원",
   "howToApply": [
-    "직접입력"
+    "보험사 청구"
   ],
   "id": "gov24-510000000113",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +57,10 @@
   "sourceId": "510000000113",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 영천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 영천주소 군장병 상해보험료 지원",
-    "신청 기간: 상시신청"
+    "영천시에 주소를 둔 현역 군복무 청년을 대상으로 상해보험료를 지원합니다.",
+    "보험기간 중 군 입대 또는 전입 시 자동 가입됩니다.",
+    "신청방법은 보험사 청구입니다."
   ],
   "title": "영천주소 군장병 상해보험료 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

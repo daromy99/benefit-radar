@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 강진군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,24 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "친환경농업인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "30d5299a6d22b1b7",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "친환경농가농작물재해보험료지원",
   "howToApply": [
-    "방문신청"
+    "농지소재지 읍면사무소 방문 신청"
   ],
   "id": "gov24-492000000118",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +52,10 @@
   "sourceId": "492000000118",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 강진군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 친환경농가 농작물 재해보험 가입시 자부담분(10%) 지원",
-    "신청 기간: 상시신청"
+    "친환경농가 농작물 재해보험 가입 시 자부담분(10%)을 지원합니다.",
+    "지원 대상은 친환경농업인입니다.",
+    "상시신청이 가능하며 농지소재지 읍면사무소에 방문하여 신청할 수 있습니다."
   ],
   "title": "친환경농가 농작물 재해보험료 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

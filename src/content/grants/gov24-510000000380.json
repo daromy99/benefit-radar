@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 영천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,24 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "「영천시 인구정책 기본 조례」 제2조제2항의 다자녀 가정"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "ce7b8e66e6dfd1e3",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "하수도요금감면다자녀가정",
   "howToApply": [
-    "방문신청"
+    "주소지 기준 해당 행정복지센터 직접 방문"
   ],
   "id": "gov24-510000000380",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +54,10 @@
   "sourceId": "510000000380",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 영천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 「영천시 인구정책 기본 조례」제2조제2항의 다자녀가정",
-    "신청 기간: 상시신청"
+    "경상북도 영천시에서 다자녀가정을 대상으로 하수도요금 감면 사업을 상시 신청받습니다.",
+    "자녀가 2명인 경우 수용가별 월 사용료에서 5톤, 3명 이상인 경우 10톤의 요금을 감면합니다.",
+    "주소지 기준 해당 행정복지센터에 직접 방문하여 신청할 수 있습니다."
   ],
   "title": "하수도요금 감면(다자녀가정)",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

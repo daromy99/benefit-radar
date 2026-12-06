@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 완도군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,39 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "완도군에 거주한 결혼이주여성"
+  "documents": [
+    "행복정착금 지원신청서",
+    "혼인관계증명서",
+    "주민등록등본",
+    "한국어능력(TOPIC) 자격증",
+    "한국어교육 이수증(완도군 가족센터 발급)",
+    "통장사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "완도군에 거주한 결혼이주여성",
+    "다문화가정 중 국적 취득자, 한국어능력시험 3급 이상 취득자, 다문화가족지원센터 한국어교육 이수자"
+  ],
+  "enrichedHash": "dfcf1c361756b133",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "1인 300만원으로 2회 분할 지급되며, 1차 1,000천원은 지원기준 확인 후, 2차 2,000천원은 1차 지급 후 6개월 이후 혼인관계 유지 확인 후 개인 계좌로 지급됩니다.",
+      "q": "지원금은 어떻게 지급되나요?"
+    },
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "결혼이주여성행복정착지원금지원",
   "howToApply": [
-    "방문신청"
+    "주민센터(읍면사무소) 방문 신청"
   ],
   "id": "gov24-499000000141",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +67,10 @@
   "sourceId": "499000000141",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 완도군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 다문화가정중 국적 취득자, 한국어능력시험 3급이상 취득자, 다문화가족지원센터 한국어교육 이수자에게 행복정착지원금 지원",
-    "신청 기간: 상시신청"
+    "완도군에 거주하는 결혼이주여성을 대상으로 행복정착지원금을 지원합니다.",
+    "국적 취득, 한국어능력시험 3급 이상, 또는 한국어교육 이수자 등이 대상입니다.",
+    "상시신청 가능하며 읍면사무소에 방문하여 신청할 수 있습니다."
   ],
   "title": "결혼이주여성 행복정착지원금 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

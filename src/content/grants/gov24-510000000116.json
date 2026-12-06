@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 영천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,23 +17,24 @@
     "cash",
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "다음의 어린이집에 재원중인 만3~5세 아동",
-    "민간, 가정, 정부미지원 사회복지법인, 협동 및 법인,단체어린이집, 공공형어린이집"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "어린이집에 재원 중인 만 3~5세 아동 (민간, 가정, 정부미지원 사회복지법인, 협동 및 법인·단체어린이집, 공공형어린이집)"
+  ],
+  "enrichedHash": "34af8782e11d94e7",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "만35세부모부담보육료지원",
   "howToApply": [
-    "신청불필요"
+    "해당 서비스는 신청없이 자격대상자에게 자동적으로 제공됩니다."
   ],
   "id": "gov24-510000000116",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +53,10 @@
   "sourceId": "510000000116",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 영천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 만3~5세 부모부담보육료 지원",
-    "신청 기간: 상시신청"
+    "경상북도 영천시에서 만 3~5세 아동을 대상으로 부모부담보육료를 지원합니다.",
+    "민간, 가정, 정부미지원 사회복지법인 등의 어린이집에 재원 중인 아동이 대상입니다.",
+    "해당 서비스는 별도의 신청 없이 자격 대상자에게 자동적으로 제공됩니다."
   ],
   "title": "만3~5세 부모부담보육료 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

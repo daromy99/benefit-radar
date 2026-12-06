@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 의성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,25 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "참전유공자 명예수당: 국가유공자증 또는 유공자확인서 사본, 등본 사본, 지급통장 사본",
+    "사망위로금: 사망진단서 사본, 가족관계증명서, 지급통장 사본, 유공자증 사본, 신청인 신분증 사본"
+  ],
   "eligibility": [
     "지급일 기준 의성군에 주소를 둔 6.25전쟁 또는 월남전쟁 참전유공자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c4af34149e99ec68",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "참전유공자명예수당및사망위로금지급",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 읍면동 찾아가는보건복지팀에 방문하여 신청"
   ],
   "id": "gov24-515000000114",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "515000000114",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 의성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 월 15만원의 수당을 매월 지급, 사망시 사망위로금 30만원/1회 지급",
-    "신청 기간: 상시신청"
+    "의성군은 참전유공자에게 월 15만원의 수당을 매월 지급하고 있습니다.",
+    "사망 시 사망위로금 30만원을 1회 지급합니다.",
+    "상시로 주소지 관할 읍면동 찾아가는보건복지팀에 방문하여 신청할 수 있습니다."
   ],
   "title": "참전유공자명예수당 및 사망위로금 지급",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

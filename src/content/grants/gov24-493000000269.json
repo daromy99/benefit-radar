@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 해남군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,11 +16,13 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신청서 등"
+  ],
   "eligibility": [
     "북한이탈주민 중 해남군 전입 후 1년이 경과한 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "9f6a773102a3893e",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
@@ -29,9 +31,9 @@
     "방문신청"
   ],
   "id": "gov24-493000000269",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +52,10 @@
   "sourceId": "493000000269",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 해남군에서 안내하는 지원사업입니다.",
-    "지원 내용: 북탄이탈주민에게 가구당 최초 해남군 전입시점에서 1년이 경과한 후부터 1회에 한하여 반기별 50만원씩 최대 4회 지원",
-    "신청 기간: 상시신청"
+    "북한이탈주민에게 가구당 최초 해남군 전입 1년 경과 후 반기별 50만 원을 최대 4회까지 지원합니다.",
+    "신청 기간은 상시 신청으로 진행됩니다.",
+    "신청 방법은 방문 신청입니다."
   ],
   "title": "북한이탈주민 정착지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

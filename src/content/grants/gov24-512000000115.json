@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 문경시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,39 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "지원대상",
-    "국가유공자 등 예우 및 지원에 관한 법률 제4조 제1호부터 제18호까지의 규정에 해당하는 국가유공자 및 그 유족으로 지급일 현재 문경시에 주소를 둔 사람"
+  "documents": [
+    "신분증",
+    "국가유공자 자격을 증빙할 수 있는 서류",
+    "통장사본",
+    "신청서",
+    "국가유공자증"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "국가유공자 등 예우 및 지원에 관한 법률 제4조 제1호부터 제18호까지의 규정에 해당하는 국가유공자 및 그 유족",
+    "지급일 현재 문경시에 주소를 둔 사람"
+  ],
+  "enrichedHash": "9f21261c3b95f5a9",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매월 15일 보훈명예수당이 지급됩니다.",
+      "q": "수당은 언제 지급되나요?"
+    },
+    {
+      "a": "사망일 기준 1년 이내 신청 가능합니다.",
+      "q": "사망위로금은 언제까지 신청해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국가유공자보훈명예수당",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "주소지 관할 읍면동 주민센터에 방문하여 신청",
+    "상시신청 가능 (사망위로금은 사망일 기준 1년 이내 신청 가능)"
   ],
   "id": "gov24-512000000115",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +67,10 @@
   "sourceId": "512000000115",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 문경시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상 : 국가유공자 등 예우 및 지원에 관한 법률 제4조 제1호부터 제18호까지의 규정에 해당하는 국가유공자 및 그 유족으로 지급일 현재 문경시에 주소를 둔 사람",
-    "신청 기간: 상시신청"
+    "국가유공자와 그 유족을 대상으로 매월 15일 보훈명예수당과 사망위로금을 지원합니다.",
+    "지급일 현재 경상북도 문경시에 주소를 두고 있는 분들이 신청할 수 있습니다.",
+    "주소지 관할 읍면동 주민센터를 방문하여 상시 신청이 가능합니다."
   ],
   "title": "국가유공자 보훈명예수당",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

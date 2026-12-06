@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 장성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,22 +17,34 @@
     "cash",
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "교육급여 수급자 중에서 초.중.고 재학생"
+  "documents": [
+    "수학여행경비 납입 영수증",
+    "통장사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "교육급여 수급자 중에서 초·중·고 재학생"
+  ],
+  "enrichedHash": "8bb960a44ed33cc4",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "소풍, 수련회, 캠프, 현장학습은 제외됩니다.",
+      "q": "어떤 활동이 지원에서 제외되나요?"
+    },
+    {
+      "a": "30만원 한도입니다.",
+      "q": "지원 한도 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "교육급여수급자수학여행경비지원",
   "howToApply": [
-    "방문신청"
+    "관할 주민센터에 방문하여 신청"
   ],
   "id": "gov24-498000000120",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +63,10 @@
   "sourceId": "498000000120",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 장성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 교육급여 수급자 중 초.중.고 재학생 수학여행 경비 지원",
-    "신청 기간: 상시신청"
+    "장성군에서 교육급여 수급자 중 초·중·고 재학생을 대상으로 수학여행 경비를 지원합니다.",
+    "지원 금액은 30만 원 한도이며, 소풍, 수련회, 캠프, 현장학습은 제외됩니다.",
+    "관할 주민센터에 방문하여 상시로 신청할 수 있습니다."
   ],
   "title": "교육급여 수급자 수학여행 경비 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

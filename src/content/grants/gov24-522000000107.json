@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 칠곡군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,29 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "수급자 자녀 또는 차상위자 자녀 중 고등학생, 대학생으로 입학 또는 직전학기 과목별 석차평균이 상위 40%이내에 해당하는 학생을 대상으로 지급하며, 신청인원이 많을 경우에는 성적순으로 선발"
+  "documents": [
+    "장학금 지급신청서",
+    "학교장 추천서",
+    "성적증명서 또는 생활기록부 사본",
+    "통장사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "수급자 자녀 또는 차상위자 자녀",
+    "고등학생, 대학생",
+    "입학 또는 직전학기 과목별 석차평균이 상위 40% 이내에 해당하는 학생"
+  ],
+  "enrichedHash": "94b93383a2f4720c",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득층자녀장학금",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 읍면동 주민센터 방문"
   ],
   "id": "gov24-522000000107",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +59,10 @@
   "sourceId": "522000000107",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 칠곡군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 자활기금의 이자수입금 범위내에서 지급",
-    "신청 기간: 상시신청"
+    "경상북도 칠곡군에서 저소득층자녀 장학금 지원사업을 상시 신청받습니다.",
+    "수급자 자녀 또는 차상위자 자녀 중 성적이 우수한 고등학생과 대학생을 대상으로 합니다.",
+    "주소지 관할 읍면동 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "저소득층자녀 장학금",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

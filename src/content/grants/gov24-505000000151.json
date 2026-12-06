@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 경주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,22 +19,39 @@
     "cash",
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "신청서(내소 작성)",
+    "출산 또는 출산예정일 증빙자료(보건소 임산부 기등록 시 생략가능)",
+    "산모 신분증",
+    "휴직증명서 1부(휴직자의 경우, 유급휴직자의 경우 급여명세서 1부 추가제출)",
+    "건강보험증 사본 및 건강보험료 납부확인서(맞벌이 부부인 경우 각각 첨부)",
+    "주민등록등본(단, 부부 별도 거주 및 외국인일 경우 가족관계증명서 제출)"
+  ],
   "eligibility": [
     "경주시 전체 출산 가정"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b0b58a7cc286364a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "출산예정일 40일 전 ~ 출산 후 60일까지입니다.",
+      "q": "신청 기한은 언제인가요?"
+    },
+    {
+      "a": "출산일로부터 90일 이내입니다(삼태아 이상 ‘연장’(40일) 이용 시 출산일로부터 100일).",
+      "q": "바우처 유효기간은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "산모신생아건강관리지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청: 주소지 관할 읍면동 주민센터에 방문 신청",
+    "온라인 신청: 복지로(www.bokjiro.go.kr) 신청"
   ],
   "id": "gov24-505000000151",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +70,10 @@
   "sourceId": "505000000151",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 경주시에서 안내하는 지원사업입니다.",
-    "지원 내용: • 신청기한 : 출산예정일 40일 전 ~ 출산 후 60일까지",
-    "신청 기간: 상시신청"
+    "경주시 전체 출산 가정을 대상으로 산모신생아 건강관리 지원 사업을 상시 신청받습니다.",
+    "신청 기한은 출산예정일 40일 전부터 출산 후 60일까지입니다.",
+    "경주시보건소, 주소지 관할 읍면동 주민센터 방문 또는 복지로 온라인을 통해 신청할 수 있습니다."
   ],
   "title": "산모신생아 건강관리 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

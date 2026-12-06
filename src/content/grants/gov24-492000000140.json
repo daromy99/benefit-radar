@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 강진군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,25 +16,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "입원별 구비서류 상이. 보건소 문의"
+  ],
   "eligibility": [
     "강진군민 중 정신질환으로 인하여 적시에 치료가 필요한 자",
     "자타해 위험이 발생하여 즉각적으로 응급,행정입원이 필요한 자",
     "정신질환의 만성화 예방 및 지속 치료 동기부여가 필요한 초발 정신질환자 및 외래치료 지원(법64조)을 받은 자",
     "정신건강의학과 전문의에게 진단받은 정신질환자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "8781d9203521a3c1",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "보건소 정신건강복지센터(연락처 061-430-5302 또는 061-430-5305~7)로 문의할 수 있습니다.",
+      "q": "문의처는 어디인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "정신질환자치료비지원사업",
   "howToApply": [
-    "방문신청"
+    "방문신청 : 강진군보건소 정신건강복지센터"
   ],
   "id": "gov24-492000000140",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +64,10 @@
   "sourceId": "492000000140",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 강진군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 정신질환자 치료비 지원사업",
-    "신청 기간: 상시신청"
+    "강진군은 정신질환자 치료비 지원사업을 상시 신청받고 있습니다.",
+    "지원 대상은 강진군민 중 적시에 치료가 필요한 정신질환자입니다.",
+    "자세한 사항은 강진군보건소 정신건강복지센터로 문의하시기 바랍니다."
   ],
   "title": "정신질환자 치료비 지원사업",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

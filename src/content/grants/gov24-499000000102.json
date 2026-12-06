@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 완도군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "주민등록등본",
+    "통장사본",
+    "진료증빙서류(진료확인서, 진료비 계산서 영수증 등)",
+    "교통비 증빙영수증(진료당일 결제 영수증에 한함)"
+  ],
   "eligibility": [
     "관내 6개월 이상 주민등록을 두고 실제 거주하는 임산부"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "697988bc7e9adddc",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임산부교통비지원",
   "howToApply": [
-    "방문신청"
+    "완도군보건의료원 모자보건실 방문 신청(출산 전까지)",
+    "읍면 보건지소 방문 신청"
   ],
   "id": "gov24-499000000102",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +58,10 @@
   "sourceId": "499000000102",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 완도군에서 안내하는 지원사업입니다.",
-    "지원 내용: 임산부에 교통비 20만원 지원",
-    "신청 기간: 상시신청"
+    "완도군에 거주하는 임산부에게 교통비 20만원을 지원합니다.",
+    "상시 신청이 가능하며 출산 전까지 신청할 수 있습니다.",
+    "완도군보건의료원 모자보건실 또는 읍면 보건지소를 방문하여 신청합니다."
   ],
   "title": "임산부 교통비 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

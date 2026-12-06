@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 영암군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신청서",
+    "유공자증명서",
+    "가족관계증명서",
+    "통장사본"
+  ],
   "eligibility": [
     "65세이상 국가유공자(상이군경, 무공수훈자) 및 유족(전몰군경유족 등)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "0b9267a0b6dbfaa3",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국가보훈대상자명예수당및사망위로금지급",
   "howToApply": [
-    "방문신청"
+    "주소지 읍면사무소 방문신청"
   ],
   "id": "gov24-494000000143",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +55,10 @@
   "sourceId": "494000000143",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 영암군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 매월 보훈명예수당 10만원 지원",
-    "신청 기간: 상시신청"
+    "영암군은 65세 이상 국가유공자와 유족을 대상으로 매월 보훈명예수당 10만원을 지원합니다.",
+    "설과 추석 명절에는 각 10만원의 위문금을 지급하며, 사망 시 사망위로금 20만원을 지원합니다.",
+    "신청은 주소지 읍면사무소에 방문하여 상시로 할 수 있습니다."
   ],
   "title": "국가보훈대상자 명예수당 및 사망위로금 지급",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

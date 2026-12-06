@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 장흥군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,40 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "장흥군에 주민등록을 두고 혼인신고한 49세 이하 신혼부부 / 이사일로부터 3개월이내 신청"
+  "documents": [
+    "신청서 및 개인정보동의서",
+    "혼인관계증명서 각 1부",
+    "주민등록초본 각 1부",
+    "재산세 세목별 과세증명서 각 1부",
+    "이사비 증빙 서류 (견적서 또는 계약서, 이사사진, 영수증 또는 계좌이체내역서 등)",
+    "주거유형별 추가서류 (매매: 등기부등본, 전세 및 월세: 임대차계약서 사본)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "장흥군에 주민등록을 두고 혼인신고한 49세 이하 신혼부부",
+    "혼인신고일로부터 부부 모두 장흥군에 주소등록 후 거주",
+    "이사일로부터 3개월 이내 신청 (최초 1회)"
+  ],
+  "enrichedHash": "f30143ae5043b7f0",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "최초 1회 이사비 최대 50만원을 장흥사랑상품권으로 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "2026. 1. ~ 12.(연중) 상시신청 가능하며, 이사일로부터 3개월 이내에 신청해야 합니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "신혼부부이사비지원",
   "howToApply": [
-    "방문신청"
+    "주소지 읍·면 행정복지센터 직접 방문"
   ],
   "id": "gov24-491000000284",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +68,10 @@
   "sourceId": "491000000284",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 장흥군에서 안내하는 지원사업입니다.",
-    "지원 내용: 신혼부부 이사비 지원",
-    "신청 기간: 상시신청"
+    "장흥군은 신혼부부의 경제적 부담 완화를 위해 이사비를 지원합니다.",
+    "최초 1회 이사비 최대 50만원을 장흥사랑상품권으로 지원합니다.",
+    "이사일로부터 3개월 이내에 주소지 읍면행정복지센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "신혼부부 이사비 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

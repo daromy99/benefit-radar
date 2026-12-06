@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 신안군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,24 +18,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "세목별과세증명서",
+    "노인 개안비용 청구서",
+    "진단서 등"
+  ],
   "eligibility": [
     "부부 1년 세목별과세 총 합산 내역이 50,000원 미만인 자",
     "신안군에 주소를 두고 거주하면서 백내장 질환 등 안과적 수술이 필요한 65세(만) 이상 저소득층 노인",
     "65세 이상 기초생활보장수급자(생계․의료․주거급여 수급자) 및 의료급여 수급자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5a0a1a30f32fe105",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "읍·면사무소에 방문하여 제출할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "안질환노인밝은세상보여드리기",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "읍·면사무소 방문"
   ],
   "id": "gov24-501000000105",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +67,10 @@
   "sourceId": "501000000105",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 신안군에서 안내하는 지원사업입니다.",
-    "지원 내용: 사업목적",
-    "신청 기간: 상시신청"
+    "신안군은 백내장 등 안과적 수술이 필요한 저소득층 노인을 대상으로 안질환 노인 밝은세상 보여드리기 사업을 상시신청 받고 있습니다.",
+    "정밀 안 검진 및 노인 개안수술비 지원을 통해 의료비 부담을 덜어주고 실명을 예방합니다.",
+    "거주지 읍·면사무소에 방문하여 신청할 수 있습니다."
   ],
   "title": "안질환 노인 밝은세상 보여드리기",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

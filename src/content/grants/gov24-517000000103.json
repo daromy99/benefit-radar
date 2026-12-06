@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 영양군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "사업신청서",
+    "보조금 교부신청서",
+    "농업경영체 (공무원 확인가능 서류)"
+  ],
   "eligibility": [
+    "관내 화훼재배 농가",
     "관내농업인(화훼재배농가)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "39f212ed1b7f34df",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "보조 50%, 자부담 50%로 지원됩니다.",
+      "q": "지원 비율은 어떻게 되나요?"
+    },
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "화훼생산지원",
   "howToApply": [
-    "방문신청"
+    "읍면동 행정복지센터 방문 신청",
+    "시군구 신청"
   ],
   "id": "gov24-517000000103",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +65,10 @@
   "sourceId": "517000000103",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 영양군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 대상 : 관내 화훼재배 농가",
-    "신청 기간: 상시신청"
+    "경상북도 영양군에서 관내 화훼재배 농가를 대상으로 화훼 종묘대 구입비를 지원합니다.",
+    "지원 조건은 보조 50%와 자부담 50%입니다.",
+    "상시 신청이 가능하며 읍면동 행정복지센터 또는 시군구에 방문하여 신청할 수 있습니다."
   ],
   "title": "화훼 생산 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

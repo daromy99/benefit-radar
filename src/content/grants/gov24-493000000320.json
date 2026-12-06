@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 해남군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,41 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "2025. 1. 1. 이후 출생아 중 해남군에 주민등록을 둔 아동"
+  "documents": [
+    "해남아이 키움수당 지원 신청서",
+    "개인정보 수집 및 이용 동의서",
+    "배우자 등 수령 동의서",
+    "본인 신분증 사본",
+    "가족관계증명서(아동), 필요 시 보호자 가족관계증명서",
+    "위임장 및 위임자 신분증 사본(대리인 신청 시)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "2025년 1월 1일 이후 출생아 중 해남군에 주민등록을 둔 아동",
+    "보호자 중 1인 이상과 출생아가 출생일부터 계속하여 해남군에 주민등록을 두고 거주",
+    "부모 등 출생아 보호자"
+  ],
+  "enrichedHash": "1a2c4da447a2de11",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "아동의 출생일로부터 1년이 되는 날의 1개월 전부터 상시 신청할 수 있습니다.",
+      "q": "언제부터 신청할 수 있나요?"
+    },
+    {
+      "a": "1세부터 7세까지 월 20만원이 모바일 해남사랑상품권으로 매월 25일에 지급됩니다.",
+      "q": "지원금은 어떻게 지급되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "해남아이키움수당지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "읍면사무소 방문 또는 정부24 온라인 신청",
+    "지역상품권(CHAK) 앱 설치"
   ],
   "id": "gov24-493000000320",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +69,10 @@
   "sourceId": "493000000320",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 해남군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상: 2025. 1. 1. 이후 출생아 중 해남군에 주민등록을 둔 아동",
-    "신청 기간: 상시신청"
+    "2025년 1월 1일 이후 출생아 중 해남군에 주민등록을 둔 아동을 지원합니다.",
+    "1세부터 7세까지 월 20만원을 모바일 해남사랑상품권으로 지원합니다.",
+    "읍면사무소 방문 또는 정부24를 통해 상시 신청할 수 있습니다."
   ],
   "title": "해남아이 키움수당 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

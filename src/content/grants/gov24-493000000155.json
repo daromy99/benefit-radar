@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 해남군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,22 +19,42 @@
     "cash",
     "loan"
   ],
-  "documents": [],
-  "eligibility": [
-    "자녀와 함께 전입한 65세 이하의 귀농귀촌인 또는 귀향인 세대주로서 해남군으로 전입한지 5년 이내이며, 자녀가 관내 초,중,고등학교에 재학중인 자"
+  "documents": [
+    "사업신청서 1부",
+    "개인정보이용 동의서 1부",
+    "주민등록등본 1부",
+    "주민등록초본 1부",
+    "가족관계등록부 1부",
+    "농업경영등록체 확인서 1부",
+    "건강보험자격득실확인서 1부",
+    "재학증명서 및 통장사본 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "자녀와 함께 전입한 65세 이하의 귀농귀촌인 또는 귀향인 세대주",
+    "해남군으로 전입한지 5년 이내인 자",
+    "자녀가 관내 초,중,고등학교에 재학중인 자"
+  ],
+  "enrichedHash": "b668b490a1be9e78",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "학자금 50만원을 연 1회, 최대 3회 지원합니다.",
+      "q": "지원 금액과 횟수는 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "귀농귀촌인자녀학자금지원",
   "howToApply": [
-    "방문신청"
+    "주소지 읍면사무소에서 방문신청"
   ],
   "id": "gov24-493000000155",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +73,10 @@
   "sourceId": "493000000155",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 해남군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 귀농,귀촌,귀향인의 관내 초,중,고에 재학중인 자녀에게 학자금 지원",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시 해남군에서 귀농귀촌인 자녀 학자금 지원 사업을 상시신청으로 받고 있습니다.",
+    "자녀와 함께 전입한 65세 이하의 귀농귀촌인 또는 귀향인 세대주로 전입한 지 5년 이내인 분들이 대상입니다.",
+    "관내 초,중,고등학교에 재학 중인 자녀에게 학자금 50만원을 연 1회, 최대 3회 지원합니다."
   ],
   "title": "귀농귀촌인 자녀 학자금 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

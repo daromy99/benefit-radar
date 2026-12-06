@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 고령군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,29 @@
   ],
   "documents": [],
   "eligibility": [
-    "농협과 양파,마늘 계약재배하고있는 농가"
+    "농협과 양파, 마늘 계약재배를 하고 있는 농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c08fc7abdfcfd1f6",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "지역 농협을 통해 방문 신청할 수 있습니다.",
+      "q": "어디서 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "채소가격안정지원양파마늘",
   "howToApply": [
-    "방문신청"
+    "방문 신청 (지역 농협)"
   ],
   "id": "gov24-520000000105",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +59,10 @@
   "sourceId": "520000000105",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 고령군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 양파, 마늘농가 중 농협과 계약재배하는 농가에 한해 가격 하락 시 가격차액을 보전해줌으로써 농업인의 소득 안정",
-    "신청 기간: 상시신청"
+    "경상북도 고령군에서 양파 및 마늘 계약재배 농가를 대상으로 채소가격안정 지원사업을 상시 신청받습니다.",
+    "농협과 양파, 마늘을 계약재배하는 농가를 대상으로 가격 하락 시 가격차액을 보전하여 농업인의 소득 안정을 도모합니다.",
+    "신청방법은 지역 농협에 방문하여 신청할 수 있습니다."
   ],
   "title": "채소가격안정 지원(양파,마늘)",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 안동시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,22 +19,25 @@
     "cash",
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "저소득한부모가족 자녀 초등4학년~고등2학년"
+  "documents": [
+    "신청 시 안내"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "저소득 한부모가족 자녀 (초등4학년~고등2학년)"
+  ],
+  "enrichedHash": "3b799c05f8a69cf7",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득한부모가족자녀교육비지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 주민센터에 방문 신청",
+    "신청서 작성"
   ],
   "id": "gov24-507000000750",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +56,10 @@
   "sourceId": "507000000750",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 안동시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 저소득 한부모가족 자녀(초등4학년~고등2학년) 1인당 6개월간 컴퓨터위탁교육비 10만원/월 지원",
-    "신청 기간: 상시신청"
+    "안동시에서 저소득 한부모가족 자녀를 대상으로 자녀교육비를 지원합니다.",
+    "초등학교 4학년부터 고등학교 2학년 자녀에게 6개월간 컴퓨터위탁교육비를 월 10만 원 지원합니다.",
+    "상시로 거주지 관할 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "저소득 한부모가족 자녀교육비 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

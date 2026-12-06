@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 경산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "경산시에 주소를 둔 참전유공자"
+  "documents": [
+    "참전유공자증 또는 국가유공자 확인서",
+    "통장사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "경산시에 주소를 둔 참전유공자",
+    "6.25참전유공자",
+    "월남전참전자"
+  ],
+  "enrichedHash": "a4686e01c2d79633",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "6.25참전유공자와 월남전참전자 모두 월 25만원(도 10, 시 20)입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "참전명예수당지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "관할 읍면동 행정복지센터 방문 신청"
   ],
   "id": "gov24-513000000354",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "513000000354",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 경산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 참전명예수당 : 경산시에 주소를 둔 참전유공자",
-    "신청 기간: 상시신청"
+    "경상북도 경산시는 참전유공자를 대상으로 참전명예수당을 지원합니다.",
+    "6.25참전유공자와 월남전참전자는 월 25만원을 지원받습니다.",
+    "상시로 관할 읍면동 행정복지센터를 방문하여 신청할 수 있습니다."
   ],
   "title": "참전명예수당 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

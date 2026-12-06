@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 상주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "저소득 한부모 및 조손가족(기준중위소득 63%이하 세대)의 관내 중·고등학교 입학 자녀"
+  "documents": [
+    "교복구입비 지원신청서",
+    "지출증빙서류(1.카드전표, 2.현금영수증, 3.세금계산서+금융거래자료 중 1부)",
+    "통장사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "저소득 한부모 및 조손가족(기준중위소득 63% 이하 세대)의 관내 중·고등학교 입학 자녀"
+  ],
+  "enrichedHash": "b263237c3e2ed928",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "한부모가족중고교입학자녀교복비지원",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 읍면동 주민센터에 방문 신청"
   ],
   "id": "gov24-511000000113",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +56,10 @@
   "sourceId": "511000000113",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 상주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 저소득 한부모가족의 중·고등학교 입학 자녀 1인당 교복(하복) 지원금 실비 20만원 지급",
-    "신청 기간: 상시신청"
+    "경상북도 상주시는 저소득 한부모가족의 중·고등학교 입학 자녀를 대상으로 교복비를 지원합니다.",
+    "지원 금액은 자녀 1인당 교복(하복) 지원금 실비 20만 원입니다.",
+    "신청 기간은 상시신청이며, 주소지 관할 읍면동 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "한부모가족 중·고교 입학자녀 교복비 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

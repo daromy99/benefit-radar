@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 고령군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "국민기초생활보장법에 의한 수급자 중 만 18세미만 아동이 실질적으로 가정을 이끌어가고 있는 세대"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "enrichedHash": "e30abfd8fdfdce46",
+  "exclusions": [
+    "국민기초생활보장법 또는 기타 다른 법령 등으로 유사지원을 받은 아동"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "소년소녀가정지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "방문 신청",
+    "군담당자에게 신청"
   ],
   "id": "gov24-520000000104",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +55,10 @@
   "sourceId": "520000000104",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 고령군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 국민기초생활보장법에 의한 수급자 중 만 18세미만 아동이 실질적으로 가정을 이끌어가고 있는 세대 중 국민기초생활보장법 또는 기타 다른 법령 등으로 유사지원을 받은 아동은 제외",
-    "신청 기간: 상시신청"
+    "경상북도 고령군에서 소년·소녀가정 지원사업을 상시 신청받고 있습니다.",
+    "국민기초생활보장법에 의한 수급자 중 만 18세미만 아동이 실질적으로 가정을 이끌어가고 있는 세대를 지원합니다.",
+    "소년소녀가정 및 가정위탁아동 방과후 학습비를 지원합니다."
   ],
   "title": "소년·소녀가정 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

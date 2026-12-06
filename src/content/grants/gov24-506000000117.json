@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 김천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,21 @@
   ],
   "documents": [],
   "eligibility": [
-    "75세 이상 존속을 부양하고, 4대가 1년 이상 김천시(한 주소지)에 거주하는 가정에 1년에 2회(상·하반기) 효행수당 지급"
+    "75세 이상 존속을 부양하는 가정",
+    "4대가 1년 이상 김천시(한 주소지)에 거주하는 가정"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4036872be3c1ffc3",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "효행수당지급",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 읍면동 주민센터 방문"
   ],
   "id": "gov24-506000000117",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +51,10 @@
   "sourceId": "506000000117",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 김천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 75세 이상 존속을 부양하고, 4대가 1년 이상 김천시(한 주소지)에 거주하는 가정에 1년에 2회(상/하반기 각 25만원씩) 효행수당 지급",
-    "신청 기간: 상시신청"
+    "경상북도 김천시에서 75세 이상 존속을 부양하는 4대 거주 가정을 대상으로 효행수당을 지급합니다.",
+    "1년 이상 김천시의 한 주소지에 거주한 4대 가정에 상·하반기 각 25만 원씩 연 2회 지급됩니다.",
+    "신청 기간은 상시 신청 가능하며, 주소지 관할 읍면동 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "효행수당 지급",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

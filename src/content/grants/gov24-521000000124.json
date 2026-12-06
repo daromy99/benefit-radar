@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 성주군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "지급일까지 관내주소 유지한 관외 전입자(1년이내 재전입자 지급 불가)"
+  "documents": [
+    "성주군 인구 시책 지원 신청서 1부"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "eligibility": [
+    "지급일까지 관내주소를 유지한 관외 전입자"
+  ],
+  "enrichedHash": "e12430d50368d21f",
+  "exclusions": [
+    "1년 이내 재전입자 지급 불가"
+  ],
+  "faq": [
+    {
+      "a": "전입 후 3개월 경과 시 10만 원, 첫 지급 후 1년 6개월 경과 시 40만 원, 첫 지급 후 3년 경과 시 50만 원이 지원됩니다.",
+      "q": "지원금은 언제 지급되나요?"
+    },
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전입정착지원사업정착지원금지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청"
   ],
   "id": "gov24-521000000124",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "521000000124",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 성주군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원내용",
-    "신청 기간: 상시신청"
+    "경상북도 성주군에서 전입정착 지원사업을 상시 신청받고 있습니다.",
+    "관외에서 전입하여 지급일까지 관내 주소를 유지한 대상에게 최대 100만 원을 지원합니다.",
+    "신청을 위해서는 성주군 인구 시책 지원 신청서 1부를 방문 제출해야 합니다."
   ],
   "title": "전입정착 지원사업(정착지원금) 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

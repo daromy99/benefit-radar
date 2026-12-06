@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 영덕군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,32 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "❍ 영덕군에 출생신고를 하고 신생아 출생일 기준 6개월 전부터 신청일까지 영덕군에 주소를 두고 출산한 산모(2025. 1.1. 이후 출산 산모 부터)"
+  "documents": [
+    "산후조리비 지원 신청서",
+    "등본",
+    "출산 후 의료 및 산후조리원 이용 등 관련 영수증",
+    "통장사본(산모 명의)"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "eligibility": [
+    "2025년 1월 1일 이후 출산 산모",
+    "영덕군에 출생신고를 한 자",
+    "신생아 출생일 기준 6개월 전부터 신청일까지 영덕군에 주소를 둔 자"
+  ],
+  "enrichedHash": "9355d7b507087cc2",
+  "exclusions": [
+    "산모신생아 건강관리 지원 사업 본인부담금"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "산후조리비지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "정부24 온라인 신청",
+    "보건소 출산지원팀 방문 신청"
   ],
   "id": "gov24-518000000129",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +62,10 @@
   "sourceId": "518000000129",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 영덕군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 산후조리비 지원(출생아 당 최대 100만원 한도)",
-    "신청 기간: 출산 3개월까지 상시 신청"
+    "경상북도 영덕군에서 출산 산모를 대상으로 산후조리비를 지원합니다.",
+    "출생아 당 최대 100만 원 한도로 진료비, 약제비, 산후조리원 이용비 등을 지원합니다.",
+    "출산 3개월까지 정부24 온라인 또는 보건소 출산지원팀에 방문하여 상시 신청할 수 있습니다."
   ],
   "title": "산후조리비 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

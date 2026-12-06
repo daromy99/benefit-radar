@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 진도군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,25 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "사망위로금 지급: 1.사망위로금 지급신청서 2.사망사실이 기재된 가족관계등록부 또는 장제를 행한 사실 확인서 3. 계좌번호가 기재된 신청인 통장사본",
+    "배우자수당: 1.배우자수당 지급신청서 2. 계좌번호가 기재된 신청인 통장사본"
+  ],
   "eligibility": [
     "진도군 거주 참전유공자 및 무공수훈자의 배우자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f482c95c8d2a0274",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "참전유공자및무공수훈자배우자수당사망위로금포함",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "읍면 주민센터 방문 신청"
   ],
   "id": "gov24-500000000122",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "500000000122",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 진도군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 참전수당 : 월 10만원 지급",
-    "신청 기간: 상시신청"
+    "진도군에 거주하는 참전유공자 및 무공수훈자의 배우자를 위한 지원사업입니다.",
+    "참전수당은 월 10만원이 지급되며, 사망위로금은 50만원이 지원됩니다.",
+    "신청은 상시 가능하며 읍면 주민센터를 방문하여 접수할 수 있습니다."
   ],
   "title": "참전유공자 및 무공수훈자 배우자수당(사망위로금 포함)",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

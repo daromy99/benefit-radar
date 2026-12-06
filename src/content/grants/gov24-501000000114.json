@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 신안군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,24 +16,40 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "어촌지역 전입일 기준으로 1년 이상 농어촌 이외의 지역에서 거주하며 어업 외 타업종에 종사하다가 신안군으로 전입한지 3년이 지나지 않은 세대주가 가족",
-    "(본인포함 2인이상)과 함께 어업을 목적으로 이주한 만 65세 이하 귀어인",
-    "사업별 자격 조건이 다르므로 확인바람"
+  "documents": [
+    "사업신청서",
+    "사업계획서",
+    "가족관계증명서",
+    "어업기반서류",
+    "교육 이수증 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "어촌지역 전입일 기준으로 1년 이상 농어촌 이외의 지역에서 거주한 자",
+    "어업 외 타업종에 종사하다가 신안군으로 전입한 지 3년이 지나지 않은 세대주",
+    "가족(본인 포함 2인 이상)과 함께 어업을 목적으로 이주한 만 65세 이하 귀어인"
+  ],
+  "enrichedHash": "6d8487496ee36073",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "거주지 관할 읍면동 주민센터에 방문하여 개인신청을 할 수 있습니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "귀어정착지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터 방문 신청",
+    "개인신청"
   ],
   "id": "gov24-501000000114",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +68,10 @@
   "sourceId": "501000000114",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 신안군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 주택수리비 지원",
-    "신청 기간: 상시신청"
+    "신안군에서 귀어 정착을 위한 주택수리비를 지원합니다.",
+    "상시 신청이 가능하며 거주지 관할 읍면동 주민센터에 방문하여 접수합니다.",
+    "사업별 자격 조건이 다르므로 상세 기준을 확인해야 합니다."
   ],
   "title": "귀어 정착 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

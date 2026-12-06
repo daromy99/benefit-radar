@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 안동시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "지급기준일 현재 안동시에 주소를 둔 사망한 참전유공자의 배우자(단, 미등록 참전유공자의 배우자인 경우 참전 확인할 수 있는 서류를 제출한 자에 한함)"
+  "documents": [
+    "참전유공자 명예수당 (배우자 복지수당 ) 지급신청서",
+    "참전유공자 확인서류(참전유공자증, 국가보훈대상자 증명서 등)",
+    "가족관계증명서 등 참전유공자의 배우자임을 확인가능한 서류",
+    "통장사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "지급기준일 현재 안동시에 주소를 둔 사망한 참전유공자의 배우자",
+    "미등록 참전유공자의 배우자인 경우 참전 확인할 수 있는 서류를 제출한 자"
+  ],
+  "enrichedHash": "16bc683d2972b96c",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "월 7만원 현금지원입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "참전유공자배우자복지수당지급",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "거주지 관할 읍면동 주민센터 방문 신청"
   ],
   "id": "gov24-507000000756",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +65,10 @@
   "sourceId": "507000000756",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 안동시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 사망한 참전유공자 배우자에게 월 7만원 현금지원",
-    "신청 기간: 상시신청"
+    "경상북도 안동시에서 사망한 참전유공자 배우자에게 복지수당을 지원합니다.",
+    "사망한 참전유공자 배우자에게 월 7만원을 현금으로 지원합니다.",
+    "상시신청으로 거주지 관할 읍면동 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "참전유공자 배우자 복지수당 지급",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

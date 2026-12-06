@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 경산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,24 +18,39 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "관내 어린이집을 이용하는 영유아(만0~5세)",
-    "어린이집을 통해 신청",
-    "※ 아동의 주민등록기준지와는 무관"
+    "아동의 주민등록기준지와는 무관"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "49d620201cebc5bb",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "18,000원(1인/월1회)입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "아동의 주민등록기준지와는 무관하게 관내 어린이집을 이용하는 영유아라면 지원 대상에 포함됩니다.",
+      "q": "아동의 주민등록기준지가 경산시가 아니어도 지원받을 수 있나요?"
+    },
+    {
+      "a": "어린이집을 통해 신청하며, 보육통합정보시스템(cpms.childcare.go.kr)을 통해 온라인으로 신청할 수 있습니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "보육아동급간식비지원",
   "howToApply": [
-    "신청불필요"
+    "어린이집을 통해 신청",
+    "보육통합정보시스템(cpms.childcare.go.kr)을 통한 온라인 신청"
   ],
   "id": "gov24-513000000110",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +69,10 @@
   "sourceId": "513000000110",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 경산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상 : 관내 어린이집을 이용하는 영유아",
-    "신청 기간: 상시신청"
+    "경상북도 경산시에서 관내 어린이집을 이용하는 영유아를 대상으로 보육아동 급간식비를 지원합니다.",
+    "만 0세에서 5세 영유아 1인당 월 1회 18,000원이 어린이집을 통해 지원됩니다.",
+    "상시 신청이 가능하며 보육통합정보시스템을 통해 어린이집에서 신청합니다."
   ],
   "title": "보육아동 급간식비 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

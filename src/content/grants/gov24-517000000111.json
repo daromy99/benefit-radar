@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 영양군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "토양개량제 지원사업 신청서",
+    "친환경농산물 인증서 사본",
+    "서약서"
+  ],
   "eligibility": [
     "관내농업인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "9d1c0051a436c0f1",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "읍면동 행정복지센터에 방문하여 신청할 수 있습니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "친환경토양개량제지원",
   "howToApply": [
-    "방문신청"
+    "읍면동 행정복지센터 방문 신청"
   ],
   "id": "gov24-517000000111",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "517000000111",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 영양군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 대상 : 관내농업인",
-    "신청 기간: 상시신청"
+    "경상북도 영양군에서 친환경 토양개량제 지원사업을 상시신청으로 진행합니다.",
+    "관내농업인을 대상으로 친환경토양개량제 구입비를 50% 보조합니다.",
+    "읍면동 행정복지센터를 방문하여 신청할 수 있습니다."
   ],
   "title": "친환경 토양개량제 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

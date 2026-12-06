@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 김천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,39 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "난임시술 확인서",
+    "처방전",
+    "약제비 상세 영수증",
+    "통장사본",
+    "신분증(방문신청 시 지참)"
+  ],
   "eligibility": [
     "경북 거주요건 미충족자로서 김천시에 주소를 두고 있는 난임부부"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "76a8a33106a7c9c7",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "시술과 직접적 관련이 있는 원외약처방을 받은 경우 일부 본인부담금 및 비급여 약제비에 대해 난임 시술비 지원 금액 한도 내에서 지급됩니다.",
+      "q": "어떤 약제비가 지원되나요?"
+    },
+    {
+      "a": "투약에 대한 시술비(주사시술 비용) 및 진료비(본인부담액)는 지원이 불가합니다.",
+      "q": "지원 제외되는 항목이 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "난임부부시술약제비지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "해당 차수 시술 종류 후 신청합니다.",
+    "보건소 모자보건실을 방문하여 신청합니다.",
+    "정부24(혜택알리미)를 통해 온라인으로 신청합니다."
   ],
   "id": "gov24-506000000142",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +67,10 @@
   "sourceId": "506000000142",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 김천시에서 안내하는 지원사업입니다.",
-    "지원 내용: 1. 서비스 정의 : 난임부부에게 체외수정(신선배아, 동결배아), 인공수정 등 건강보험 본인부담 및 비급여 일부를 지원하여 경제적 부담을 경감시킴으로써 난임부부가 희망하는 자녀를 갖도록 지원",
-    "신청 기간: 상시신청"
+    "김천시 거주 난임부부를 대상으로 시술 약제비를 지원합니다.",
+    "체외수정 및 인공수정 등과 직접 관련된 원외약처방 약제비를 지원합니다.",
+    "보건소 방문 또는 정부24를 통해 상시 신청할 수 있습니다."
   ],
   "title": "김천시 난임부부 시술 약제비 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

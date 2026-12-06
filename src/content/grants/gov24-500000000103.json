@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 진도군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,43 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "진도군 거주 만65세이상 공상군경 및 유족, 무공수훈 및 유족,보국수훈자 및 유족, 순직군경유족, 전몰군경유족, 전상군경 및 유족"
+  "documents": [
+    "명예수당: 국가보훈대상자 명예수당 지급 신청서",
+    "명예수당: 국기보훈대상자증 사본 등 관련 증빙서류",
+    "명예수당: 계좌번호가 기재된 통장사본",
+    "사망위로금: 국가보훈대상자 사망위로금 지급 신청서",
+    "사망위로금: 사망자의 국기보훈대상자증 사본 등 관련 증빙서류",
+    "사망위로금: 계좌번호가 기재된 통장사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "진도군 거주 만 65세 이상 공상군경 및 유족",
+    "무공수훈 및 유족",
+    "보국수훈자 및 유족",
+    "순직군경유족",
+    "전몰군경유족",
+    "전상군경 및 유족"
+  ],
+  "enrichedHash": "82b3a9d7e50f1c7e",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "보훈수당 월 10만원 지급 및 사망위로금 50만원이 있습니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국가보훈대상자명예수당",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "읍·면사무소 주민센터 방문"
   ],
   "id": "gov24-500000000103",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +71,10 @@
   "sourceId": "500000000103",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 진도군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 보훈수당 : 월 10만원 지급",
-    "신청 기간: 상시신청"
+    "진도군에 거주하는 만 65세 이상 국가보훈대상자 및 유족을 대상으로 합니다.",
+    "보훈수당은 월 10만원이 지급되며, 사망위로금은 50만원입니다.",
+    "읍·면사무소에 방문하여 상시로 신청할 수 있습니다."
   ],
   "title": "국가보훈대상자명예수당",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

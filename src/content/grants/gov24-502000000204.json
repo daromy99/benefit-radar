@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 포항시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,25 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "국민기초생활보장법에 의한 생계.의료급여 수급자이면서 장애인연금 대상자"
+  "documents": [
+    "해당 없음 (직권 책정)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "국민기초생활보장법에 의한 생계 및 의료급여 수급자이면서 장애인연금 대상자"
+  ],
+  "enrichedHash": "f8c190c305ab7601",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애수당",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "선정기준 적합여부를 판단하여 직권 책정"
   ],
   "id": "gov24-502000000204",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "502000000204",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 포항시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 중증장애로 인해 추가되는 비용등을 보전하고자 재가 기초생활보장수급자(생계,의료)인 중증장애인에게 월 2만원 지원",
-    "신청 기간: 상시신청"
+    "포항시에서 중증장애로 추가되는 비용을 보전하기 위해 지원합니다.",
+    "재가 기초생활보장수급자인 생계 및 의료급여 수급 중증장애인을 대상으로 합니다.",
+    "월 2만원을 지원하며 상시 신청이 가능합니다."
   ],
   "title": "포항시 장애수당",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

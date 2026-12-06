@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 진도군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "장수축하금 지급 신청서",
+    "주민등록증",
+    "통장사본"
+  ],
   "eligibility": [
     "관내에 6개월 이상 주민등록을 두고 실제 거주하고 있는 장수노인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "75dbce9054f21693",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "만 85세 10만원, 90세 30만원, 95세 50만원, 100세 100만원을 주민등록상 생일 달에 1회 지원합니다.",
+      "q": "얼마를 지원받을 수 있나요?"
+    },
+    {
+      "a": "지급대상 연령이 속한 해의 지급기준일(주민등록상 생일) 3개월전부터 해당 월까지 신청할 수 있습니다.",
+      "q": "언제까지 신청해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장수축하금지급",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "주민센터(읍 면사무소) 방문신청 또는 온라인 신청",
+    "지급대상 연령이 속한 해의 지급기준일(주민등록상 생일) 3개월전부터 해당 월까지 신청"
   ],
   "id": "gov24-500000000108",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +66,10 @@
   "sourceId": "500000000108",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 진도군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원내용 : 주민등록상 생일 달에 1회 지급. 만 85세(10만원), 90세(30만원), 95세(50만원), 100세(100만원) 지원",
-    "신청 기간: 상시신청"
+    "진도군에서 관내 거주하는 장수노인을 대상으로 장수축하금을 지급합니다.",
+    "만 85세, 90세, 95세, 100세를 대상으로 연령에 따라 각각 차등 지원됩니다.",
+    "방문 또는 온라인을 통해 상시 신청할 수 있습니다."
   ],
   "title": "장수축하금 지급",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

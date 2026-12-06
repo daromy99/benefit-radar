@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 경주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,28 +16,31 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "지원대상 ※3가지 조건 모두 충족",
-    "사업 시행일 2020년 1월 1일 이후, 경주시로 전입한 학생",
-    "전입일로부터 만 3년 이내에 주민등록상 경주시 거주 이력이 없어야 됨.",
-    "경주시 관내대학에 재학 중인 대학(원)생",
-    "제외대상 : 군 복무 및 휴학생",
-    "기 신청자 중 복학할 시 대외소통협력관에서 조건 조회 후, 자동으로 지급",
-    "대상자에 포함 됨."
+  "documents": [
+    "전입대학생 생활안정 지원금 신청서 및 행정정보 공동이용 사전동의서 및 개인정보 수집ㆍ이용ㆍ제3자 제공 동의서",
+    "재학증명서 1부",
+    "주민등록초본 1부(최근 3년 간 주소 변동 사항 반드시 포함)"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "eligibility": [
+    "사업 시행일 2020년 1월 1일 이후, 경주시로 전입한 학생",
+    "전입일로부터 만 3년 이내에 주민등록상 경주시 거주 이력이 없어야 됨",
+    "경주시 관내대학에 재학 중인 대학(원)생"
+  ],
+  "enrichedHash": "d6d0f787739a30fa",
+  "exclusions": [
+    "군 복무 및 휴학생"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "경주사랑장학금전입대학생생활안정지원금",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "온라인신청: 정부24('경주사랑 장학금' 검색)",
+    "방문 신청: 읍면동행정복지센터"
   ],
   "id": "gov24-505000000125",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -56,10 +59,10 @@
   "sourceId": "505000000125",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 경주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 사 업 명 : 경주사랑 장학금[전입 대학생 생활안정 지원금] 지원사업",
-    "신청 기간: 상시신청"
+    "경주사랑 장학금(경주시 전입대학생 생활안정 지원금)은 경주시로 전입한 관내 대학생을 지원합니다.",
+    "연 40만 원을 학기별 20만 원씩 경주페이(정책발행금)로 지급합니다.",
+    "정부24 온라인 신청 또는 읍면동행정복지센터 방문 신청이 가능합니다."
   ],
   "title": "경주사랑 장학금(경주시 전입대학생 생활안정 지원금)",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

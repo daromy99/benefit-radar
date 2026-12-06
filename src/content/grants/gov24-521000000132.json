@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 성주군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,29 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "영아의 출생신고 주소를 성주군으로 하고 신청일 기준 6개월 전부터 관내 주민등록을 두고 있는 영아의 부 또는 모"
+  "documents": [
+    "주민등록등본 1부(행정정보 공동이용 확인 동의 시 생략 가능)",
+    "통장사본(지원대상자 명의) 1부",
+    "산후조리비관련 서류(산모 이름이 기재된 본인부담금 영수증)",
+    "부모의 주민등록주소지가 다른 경우 가족관계증명서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "영아의 출생신고 주소를 성주군으로 한 경우",
+    "신청일 기준 6개월 전부터 계속하여 관내 주민등록을 두고 있는 영아의 부 또는 모"
+  ],
+  "enrichedHash": "bcede8101da7524a",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "산후조리비지원",
   "howToApply": [
-    "방문신청"
+    "온라인 신청: 정부24 (www.gov.kr)",
+    "방문 신청: 출생아 주민등록주소지 읍면행정복지센터"
   ],
   "id": "gov24-521000000132",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +57,10 @@
   "sourceId": "521000000132",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 성주군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 산후조리비 지원(2025년 출생아)",
-    "신청 기간: 상시신청"
+    "경상북도 성주군에서 2025년 출생아를 대상으로 산후조리비를 지원합니다.",
+    "출생아당 100만원 이내로 사후정산 지급됩니다.",
+    "정부24 온라인 신청 또는 주민등록주소지 읍면행정복지센터 방문 신청이 가능합니다."
   ],
   "title": "산후조리비 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

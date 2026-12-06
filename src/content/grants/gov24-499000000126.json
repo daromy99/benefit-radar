@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 완도군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "(생활불편 개선서비스) 기초생활수급자, 차상위, 장애인, 기초연금수급권자, 기타 읍면장이 인정하는 저소득 위기가구",
-    "(생활안정 지원금) 일시적 위기상황에 처한 가구 중 기준중위소득 100% 이하"
+  "documents": [
+    "우리동네 복지기동대 지원신청서",
+    "(지원종류에 따라) 최근 3개월 이내 발행된 진단서 또는 소견서, 의료비산ㄴ출내역서, 주거제공내역서 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "생활불편 개선서비스: 기초생활수급자, 차상위, 장애인, 기초연금수급권자, 기타 읍면장이 인정하는 저소득 위기가구",
+    "생활안정 지원금: 일시적 위기상황에 처한 가구 중 기준중위소득 100% 이하"
+  ],
+  "enrichedHash": "d985eb641ad70c46",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "우리동네복지기동대생활불편개선생활안정지원금지급",
   "howToApply": [
-    "방문신청"
+    "주민센터 방문 신청 (완도군청 주민복지과 및 읍면사무소 방문 신청)"
   ],
   "id": "gov24-499000000126",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +54,10 @@
   "sourceId": "499000000126",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 완도군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 갑작스럽게 위기 상황에 처한 저소득층 긴급구호",
-    "신청 기간: 상시신청"
+    "갑작스러운 위기 상황에 처한 저소득층을 위한 긴급구호를 지원합니다.",
+    "생활불편 개선서비스와 생활안정 지원금 지급 사업을 운영합니다.",
+    "상시로 신청할 수 있습니다."
   ],
   "title": "우리동네 복지기동대 생활불편 개선, 생활안정지원금 지급",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

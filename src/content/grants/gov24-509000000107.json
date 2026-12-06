@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 영주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,20 +20,33 @@
   ],
   "documents": [],
   "eligibility": [
-    "기초생계, 의료급여 수급자 자녀 중 중·고 신입생"
+    "기초생계·의료급여수급자 자녀 중 중·고등학교 입학생"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "enrichedHash": "1349c1af58fd01a0",
+  "exclusions": [
+    "특수학교(안동진명, 영명) 및 교복미착용 학교",
+    "타사업 중복지급 불가"
+  ],
+  "faq": [
+    {
+      "a": "30만원/1인(동복 20만원, 하복 10만원)입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득층사랑의교복비지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "매년 해당자격 확인 후 별도 신청없이 직접 지원"
   ],
   "id": "gov24-509000000107",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +65,10 @@
   "sourceId": "509000000107",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 영주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상 : 기초생계·의료급여수급자 자녀 중 중·고등학교 입학생",
-    "신청 기간: 상시신청"
+    "경상북도 영주시에서 저소득층 사랑의 교복비 지원 사업을 안내합니다.",
+    "기초생계 및 의료급여 수급자 자녀 중 중·고등학교 입학생을 대상으로 합니다.",
+    "개인 신청 절차 없이 매년 해당 자격 확인 후 직접 지원됩니다."
   ],
   "title": "저소득층 사랑의 교복비 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

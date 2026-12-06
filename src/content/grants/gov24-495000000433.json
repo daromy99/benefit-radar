@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 무안군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,25 +19,31 @@
     "cash",
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "저소득층 자녀 초등학교 입학선물",
-    "기초수급, 차상위, 한부모가정의 예비 초등생",
-    "수학여행비 지원",
-    "기초생계 및 기초의료수급자 가구의 중고등학생"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "초등학교 입학선물: 기초수급, 차상위, 한부모가정의 예비 초등생",
+    "수학여행비 지원: 기초생계 및 기초의료수급자 가구의 중고등학생"
+  ],
+  "enrichedHash": "9c57914b16969d6f",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득층교육경비지원",
   "howToApply": [
-    "방문신청"
+    "주민센터 방문신청",
+    "해당학교에서 일괄 신청"
   ],
   "id": "gov24-495000000433",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -56,10 +62,10 @@
   "sourceId": "495000000433",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 무안군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 저소득층 자녀 초등학교 입학선물 : 기초수급, 차상위, 한부모 가정의 초등학교 신입생에게 책가방과 학용품을 입학선물로 지원",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시 무안군에서 저소득층 교육 경비를 지원합니다.",
+    "기초수급, 차상위, 한부모 가정의 초등학교 신입생에게 책가방과 학용품 등의 입학선물을 지원합니다.",
+    "기초생계 및 기초의료수급자 가구의 중고등학생 자녀에게 수학여행비 일부를 보조합니다."
   ],
   "title": "저소득층 교육 경비 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

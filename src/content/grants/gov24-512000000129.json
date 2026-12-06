@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 문경시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,25 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "농업경영체에 등록한 관내 오미자 재배농가 및 작목반"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "9f79f7c3786bd233",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "오미자사업지원",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 읍면동 주민센터에 방문 신청",
+    "시청 농정과 문의 및 방문"
   ],
   "id": "gov24-512000000129",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "512000000129",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 문경시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 오미자 재배 농가, 작목반, 생산자 단체 등에 재배에 필요한 자재 구입비용 일부 지원",
-    "신청 기간: 상시신청"
+    "경상북도 문경시에서 오미자 재배 농가 등을 대상으로 지원사업을 진행합니다.",
+    "오미자 재배에 필요한 자재 구입비용의 일부를 지원합니다.",
+    "상시로 신청할 수 있습니다."
   ],
   "title": "오미자 사업 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

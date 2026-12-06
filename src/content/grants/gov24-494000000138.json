@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 영암군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "대학생 전입 장려금 지원 신청서(별지 제1호)",
+    "신청인(대리신청인) 신분증(주민등록증, 운전면허증, 여권 등)",
+    "대학교 재학증명서 1부",
+    "기숙사 거주확인서 (기숙사 거주시)",
+    "(읍․면행정복지센터 비치) 대학생 전입 장려금 지급 대장(별지 제2호)"
+  ],
   "eligibility": [
     "타 시군구에 거주 중인 학생이 영암군 소재의 대학교에 입학 확정이후 영암군으로 전입신고 하는 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "8e407390dbcce474",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "대학생전입장려금지원",
   "howToApply": [
-    "방문신청"
+    "주소지 읍면행정복지센터 방문신청"
   ],
   "id": "gov24-494000000138",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +56,10 @@
   "sourceId": "494000000138",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 영암군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 전입장려금 : 주소 유지 후 신청 시 최대 200만원(최대 8회차 / 회차별 25만원)",
-    "신청 기간: 상시신청"
+    "타 시군구에 거주 중인 학생이 영암군 소재 대학교에 입학 확정 후 영암군으로 전입신고하면 전입장려금을 지원합니다.",
+    "주소를 유지한 후 신청하면 최대 200만원을 최대 8회차에 걸쳐 회차별 25만원씩 지원받을 수 있습니다.",
+    "신청 기간은 상시신청이며, 주소지 읍면행정복지센터를 방문하여 신청할 수 있습니다."
   ],
   "title": "영암군 대학생 전입장려금 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

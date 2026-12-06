@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 진도군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,23 @@
   "eligibility": [
     "저소득 취약계층"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5bf0b58b34704e1d",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "개인 신청절차가 없으며, 지원대상에 포함되면 공단에서 자료를 발췌하여 조사 후 지원합니다.",
+      "q": "신청 방법이 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득주민국민건강보험료지원",
   "howToApply": [
-    "방문신청"
+    "개인 신청절차가 없으며, 지원대상 포함 시 공단에서 자료를 발췌하여 자격, 소득, 재산 및 실거주 여부 조사 후 지원됩니다."
   ],
   "id": "gov24-500000000125",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +55,10 @@
   "sourceId": "500000000125",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 진도군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원목적 : 저소득 취약계층 건강보험료 지원",
-    "신청 기간: 상시신청"
+    "진도군 저소득 주민을 위한 국민건강보험료 지원 사업입니다.",
+    "저소득 취약계층의 최저보험료 세대에 국민건강보험공단으로 매월 보험료를 지급합니다.",
+    "별도의 개인 신청 절차가 없으며 자격 조사 후 지원됩니다."
   ],
   "title": "진도군 저소득 주민 국민건강보험료 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

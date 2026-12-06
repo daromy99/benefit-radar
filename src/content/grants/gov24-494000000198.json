@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 영암군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,39 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "농산물 꾸러미 포장재 지원사업 신청서",
+    "보조금교부신청서",
+    "사업계획서",
+    "농산물 꾸러미 포장재 지원사업 정산서",
+    "보조금 청구서",
+    "자부담금 납부확인서",
+    "사진대장"
+  ],
   "eligibility": [
     "농산물 꾸러미사업 참여단체"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "88a7e244f8425929",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "2024년 3월부터 12월까지입니다.",
+      "q": "사업기간은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "꾸러미포장재제작비지원",
   "howToApply": [
-    "방문신청"
+    "읍면에 방문 후 사업신청"
   ],
   "id": "gov24-494000000198",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +67,10 @@
   "sourceId": "494000000198",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 영암군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 사업기간: 2024. 3. ~ 12.",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시 영암군에서 농산물 꾸러미사업 참여단체를 대상으로 포장재 제작비를 지원합니다.",
+    "사업기간은 2024년 3월부터 12월까지이며, 상시로 신청할 수 있습니다.",
+    "신청을 원하시는 경우 읍면에 방문하여 사업신청을 하시면 됩니다."
   ],
   "title": "꾸러미 포장재 제작비 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

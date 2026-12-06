@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 상주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "상주시에 주민등록을 둔 부부가 출산한 셋째아 이상의 출생아, 결혼이주여성의 첫째아 이상의 출생아"
+  "documents": [
+    "출산서비스 통합처리 신청서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "상주시에 주민등록을 둔 부부가 출산한 셋째아 이상의 출생아",
+    "결혼이주여성의 첫째아 이상의 출생아"
+  ],
+  "enrichedHash": "d6c7e9b38b1cdd20",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출생아건강보험금지원",
   "howToApply": [
-    "방문신청"
+    "온라인 신청: 정부24(www.gov.kr) 「행복출산」",
+    "방문 신청: 거주지 관할 읍면동 행정복지센터"
   ],
   "id": "gov24-511000000122",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +56,10 @@
   "sourceId": "511000000122",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 상주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상 : 상주시에 주민등록을 둔 부부가 출산한 셋째아 이상의 출생아, 결혼이주여성의 첫째아 이상의 출생아",
-    "신청 기간: 상시신청"
+    "상주시에 주민등록을 둔 부부가 출산한 셋째아 이상의 출생아 및 결혼이주여성의 첫째아 이상의 출생아를 지원합니다.",
+    "월 3만 원 이하의 보험금을 5년 납입, 10년 보장 조건으로 지원합니다.",
+    "정부24 행복출산 온라인 또는 거주지 관할 읍면동 행정복지센터에서 상시 신청할 수 있습니다."
   ],
   "title": "출생아 건강보험금 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

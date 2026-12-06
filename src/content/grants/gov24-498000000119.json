@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 장성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -22,18 +22,27 @@
   "eligibility": [
     "위탁가정"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "292fee50a5ab07ba",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "선정된 위탁가정에 월 34만원 현금지원",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "가정위탁양육보조금지원",
   "howToApply": [
-    "방문신청"
+    "관할 주민센터 방문 신청"
   ],
   "id": "gov24-498000000119",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +61,10 @@
   "sourceId": "498000000119",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 장성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 양육보조금 : 선정된 위탁가정에 월 34만원 현금지원",
-    "신청 기간: 상시신청"
+    "장성군에서 위탁가정을 대상으로 가정위탁 양육보조금을 지원합니다.",
+    "선정된 위탁가정에는 월 34만원의 현금이 지원됩니다.",
+    "신청은 상시 가능하며 관할 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "가정위탁 양육보조금 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

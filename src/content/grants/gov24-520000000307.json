@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 고령군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,22 +19,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "출산 또는 입양 등으로 자녀가 3명 이상인 가정 중 신청일 기준 부모와 셋째 이상 자녀 모두 고령군에 주소를 두고 있는 경우"
+  "documents": [
+    "다자녀가정 양육장려금 신청서 1부(수혜받는 자녀 수만큼)",
+    "개인정보 수집·이용 및 제3자 이용 동의서 1부"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "출산 또는 입양 등으로 자녀가 3명 이상인 가정",
+    "신청일 기준 부모와 셋째 이상 자녀 모두 고령군에 주소를 두고 있는 경우"
+  ],
+  "enrichedHash": "d5bc3a9284683930",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매달 15일까지 신청 시 해당하는 달 월말까지 지급되며, 16일 이후 신청분부터는 다음 달에 합산하여 소급 지원됩니다.",
+      "q": "언제까지 신청해야 해당 월에 받을 수 있나요?"
+    },
+    {
+      "a": "신청자 명의의 휴대폰 번호로 제로페이 또는 고령사랑상품권(모바일 카드형)으로 지급됩니다.",
+      "q": "지원금은 어떻게 지급되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "다자녀가정양육장려금지원",
   "howToApply": [
-    "방문신청"
+    "해당 읍·면사무소로 방문신청"
   ],
   "id": "gov24-520000000307",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +66,10 @@
   "sourceId": "520000000307",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 고령군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 다자녀가정 양육장려금",
-    "신청 기간: 상시신청"
+    "출산 또는 입양 등으로 자녀가 3명 이상인 고령군 거주 가정을 대상으로 양육장려금을 지원합니다.",
+    "1~6세 셋째 이상 자녀에게는 매월 20만 원, 7~18세 셋째 이상 자녀에게는 매월 15만 원을 지급합니다.",
+    "상시로 해당 읍·면사무소에 방문하여 신청할 수 있습니다."
   ],
   "title": "다자녀가정 양육장려금 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

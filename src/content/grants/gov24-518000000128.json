@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 영덕군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "진료비영수증",
+    "진료비상세내역서",
+    "통장사본",
+    "신청서 (방문 신청 시)",
+    "주민등록등본 (방문 신청 시)"
+  ],
   "eligibility": [
     "관내 주소지 임신부"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "bb6e4889df849c9a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "분만전까지 상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "기형아검사비 1회 4만원 한도, 일반초음파 검사비 3만5천원 한도, 풍진검사비 각 1회 지원됩니다.",
+      "q": "지원되는 검사비의 한도가 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임신부산전검사비지원초음파기형아풍진검사비",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "정부24 온라인 신청",
+    "관할 보건소 방문 신청"
   ],
   "id": "gov24-518000000128",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +66,10 @@
   "sourceId": "518000000128",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 영덕군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 임신부 초음파 기형아 풍진검사비 지원",
-    "신청 기간: 분만전까지 상시신청"
+    "경상북도 영덕군에서 임신부를 대상으로 산전검사비를 지원합니다.",
+    "초음파, 기형아, 풍진검사비를 지원받을 수 있습니다.",
+    "분만 전까지 상시로 신청할 수 있습니다."
   ],
   "title": "임신부 산전검사비 지원(초음파 기형아 풍진검사비 )",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

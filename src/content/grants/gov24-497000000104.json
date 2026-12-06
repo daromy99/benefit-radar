@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 영광군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,25 +16,30 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "관외 학교 신입생(1학년) 중",
-    "영광군에 주민등록상 주소를 두고",
-    "「초ㆍ중등교육법」제2조 규정에 해당하는 학교 중 교복을 입는 학교에 입학하는 학생",
-    "관내학교 : 학교 일괄 신청"
+  "documents": [
+    "교복 구입비 지원 신청서",
+    "주민등록등본",
+    "개인정보 이용 동의서",
+    "통장 사본 1부"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "관외 학교 신입생(1학년)",
+    "영광군에 주민등록상 주소를 둔 자",
+    "「초ㆍ중등교육법」제2조 규정에 해당하는 학교 중 교복을 입는 학교에 입학하는 학생"
+  ],
+  "enrichedHash": "ec1ee7c670e2618a",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "중고등학교신입생교복비지원",
   "howToApply": [
-    "방문신청||직접입력"
+    "소재지 읍·면사무소 방문 신청(관외)",
+    "학교 공동구매(관내)"
   ],
   "id": "gov24-497000000104",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +58,10 @@
   "sourceId": "497000000104",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 영광군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원금액 : 1인당 344,000원",
-    "신청 기간: 상시신청"
+    "영광군 관외 학교에 입학하는 중·고등학교 신입생에게 교복비를 지원합니다.",
+    "지원 금액은 1인당 344,000원입니다.",
+    "상시 신청이 가능하며 관외 학교 학생은 읍·면사무소에 방문하여 신청합니다."
   ],
   "title": "중·고등학교 신입생 교복비 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

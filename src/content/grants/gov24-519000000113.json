@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 청도군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,34 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "장애인 전동보장구 수리 지원 신청서",
+    "주민등록 등본"
+  ],
   "eligibility": [
     "관내 등록 장애인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "631e09f0d55e09fe",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "장애인 1인 1년 내 200,000원 한도 내에서 지원합니다. 기초수급자 및 차상위 계층은 수리비의 90%, 일반장애인은 수리비의 80%를 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인전동보장구수리비지원",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 읍면 주민센터에 방문하여 전동보장구 수리지원 신청"
   ],
   "id": "gov24-519000000113",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +62,10 @@
   "sourceId": "519000000113",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 청도군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 장애인 1인 1년내 200,000원 한도내에서 지원",
-    "신청 기간: 상시신청"
+    "경상북도 청도군에서 관내 등록 장애인을 대상으로 전동보장구 수리비를 지원합니다.",
+    "장애인 1인당 1년 내 200,000원 한도 내에서 수리비의 일부를 지원합니다.",
+    "신청은 상시 가능하며, 주소지 관할 읍면 주민센터에 방문하여 접수할 수 있습니다."
   ],
   "title": "장애인 전동보장구 수리비 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

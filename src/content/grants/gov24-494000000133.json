@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 영암군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신청서",
+    "유공자증",
+    "통장사본"
+  ],
   "eligibility": [
     "6.25 및 월남전 참전유공자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d02ff31b2011db3f",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "영암군 참전명예수당 월 15만원, 명절(설, 추석) 위로금 각 10만원, 사망위로금 20만원, 전남광주통합특별시 참전명예수당 월 5만원을 지원합니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "참전유공자명예수당및사망위로금지급",
   "howToApply": [
-    "방문신청"
+    "주소지 읍면사무소 방문 신청"
   ],
   "id": "gov24-494000000133",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "494000000133",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 영암군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 매월 영암군 참전명예수당 15만원 지원",
-    "신청 기간: 상시신청"
+    "영암군은 참전유공자를 대상으로 매월 참전명예수당과 명절 위로금 등을 지원합니다.",
+    "지원 대상은 6.25 및 월남전 참전유공자입니다.",
+    "상시로 주소지 읍면사무소에 방문하여 신청할 수 있습니다."
   ],
   "title": "참전유공자명예수당 및 사망위로금 지급",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

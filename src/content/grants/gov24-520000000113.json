@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 고령군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "지원대상 : 참전명예수당, 보훈예우수당, 미망인 복지수당 수급자가 사망하였을 경우"
+  "documents": [
+    "국가보훈대상자 등 관련 증빙서류",
+    "기본증명서",
+    "사망자의 유족임을 확인할 수 있는 서류",
+    "예금통장 사본 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "참전명예수당, 보훈예우수당, 미망인 복지수당 수급자가 사망하였을 경우"
+  ],
+  "enrichedHash": "12fdb030555ec087",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "사망위로금 30만원을 일시금으로 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "사망 후 1년 이내에 신청해야 합니다.",
+      "q": "언제까지 신청해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "보훈대상자사망위로금지원",
   "howToApply": [
-    "방문신청"
+    "주소지 읍면사무소 방문 신청",
+    "사망후 1년 이내 신청"
   ],
   "id": "gov24-520000000113",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +65,10 @@
   "sourceId": "520000000113",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 고령군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 참전명예수당, 보훈예우수당, 미망인 복지수당 수급자가 사망하였을 경우 사망위로금 30만원 지원(일시금)",
-    "신청 기간: 상시신청"
+    "참전명예수당, 보훈예우수당, 미망인 복지수당 수급자 사망 시 사망위로금을 지원합니다.",
+    "지원 금액은 30만원이며 일시금으로 지급됩니다.",
+    "사망 후 1년 이내에 주소지 읍면사무소에 방문하여 신청할 수 있습니다."
   ],
   "title": "보훈대상자 사망위로금 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

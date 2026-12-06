@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 영주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신청서",
+    "통장사본",
+    "출생증명서"
+  ],
   "eligibility": [
     "출생일 기준 부 또는 모와 출생아가 영주시 관내 주민등록을 두고 실제 거주한 출산가정"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "fc9e32712c489d9d",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출산장려금지원",
   "howToApply": [
-    "방문신청"
+    "관할 읍면동 주민센터 방문 신청",
+    "출생신고 시 동시 신청"
   ],
   "id": "gov24-509000000118",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +57,10 @@
   "sourceId": "509000000118",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 영주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 출생아 대상 출산장려금 지원",
-    "신청 기간: 상시신청"
+    "경상북도 영주시는 출생아를 둔 출산가정을 대상으로 출산장려금을 지원합니다.",
+    "출생축하금 50만 원이 일시금으로 지급되며, 출산장려금은 첫째아 240만 원, 둘째아 720만 원, 셋째아 이상 1,800만 원이 분할 지급됩니다.",
+    "신청은 상시 가능하며 관할 읍면동 주민센터 방문 또는 출생신고 시 동시에 할 수 있습니다."
   ],
   "title": "출산장려금지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

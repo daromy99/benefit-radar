@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 안동시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "출산축하금 : 출생아 출생등록시 50만원 지원(보호자가 안동시에 주민등록을 둔 경우)",
-    "출산축하금 추가(돌축하금) : 출산축하금을 받고 12개월동안 보호자와 함께 안동시에 주소를 계속 둔 경우 돌 때 50만원 추가 지원"
+  "documents": [
+    "신분증",
+    "가족관계증명서 (대리신청 또는 출생신고 완료 후 추후신청할 경우)",
+    "보호자의 통장사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "출생아 출생등록시 보호자가 안동시에 주민등록을 둔 경우",
+    "출산축하금을 받고 12개월 동안 보호자와 함께 안동시에 주소를 계속 둔 경우 (돌축하금)"
+  ],
+  "enrichedHash": "b39ec33f29822d17",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "출생등록시 50만원, 12개월 주소 유지 시 돌 때 50만원이 추가 지원됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출산축하금지원",
   "howToApply": [
-    "방문신청"
+    "정부24(www.gov.kr) 접속 후 공인인증서 본인확인 및 온라인 신청",
+    "주소지 관할 읍면동 주민센터 방문 신청"
   ],
   "id": "gov24-507000000758",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +67,10 @@
   "sourceId": "507000000758",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 안동시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 출산축하금 : 출생아 출생등록시 50만원 지원(보호자가 안동시에 주민등록을 둔 경우)",
-    "신청 기간: 상시신청"
+    "출생아 출생등록시 보호자가 안동시에 주민등록을 둔 경우 50만원을 지원합니다.",
+    "출산축하금을 받고 12개월 동안 보호자와 함께 안동시에 주소를 계속 두면 돌 때 50만원을 추가로 지원합니다.",
+    "정부24 온라인 신청 또는 주소지 관할 읍면동 주민센터 방문을 통해 상시 신청할 수 있습니다."
   ],
   "title": "출산축하금 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

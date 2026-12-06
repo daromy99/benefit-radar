@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 영천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,40 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "관내 국가보훈대상자 중 「국가유공자 등 예우 및 지원에　관한 법률」제4조제1항제3호,제4호,제7호,제10호까지에 해당하는 자",
-    "전몰군경,전상군경,무공수훈자,참전유공자"
+  "documents": [
+    "국가유공자 증 사본 또는 국가유공자 확인원 1부",
+    "기타 참전사실을 증명할 수 있는 서류 1부 (국가유공자 증 또는 확인원으로 참전사실을 확인할 수 없는 경우)",
+    "수당 수령 예금계좌 통장 사본 1부"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "관내 국가보훈대상자 중 「국가유공자 등 예우 및 지원에 관한 법률」 제4조제1항제3호, 제4호, 제7호, 제10호까지에 해당하는 자",
+    "전몰군경, 전상군경, 무공수훈자, 참전유공자 본인"
+  ],
+  "enrichedHash": "10dbeee226201307",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "참전명예수당 월 25만원을 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "주소지 관할 읍면동 주민센터에 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "참전명예수당지급",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 읍면동 주민센터에 방문하여 신청"
   ],
   "id": "gov24-510000000109",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +68,10 @@
   "sourceId": "510000000109",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 영천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 참전명예수당 월 25만원 지원(본인)",
-    "신청 기간: 상시신청"
+    "경상북도 영천시에서 참전명예수당 지급 사업을 상시 신청받고 있습니다.",
+    "관내 국가보훈대상자 중 전몰군경, 전상군경, 무공수훈자, 참전유공자 본인에게 월 25만 원을 지원합니다.",
+    "주소지 관할 읍면동 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "참전명예수당  지급",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

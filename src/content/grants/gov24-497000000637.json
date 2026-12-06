@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 영광군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,27 @@
   "eligibility": [
     "타시군구에 1년 이상 주민등록을 두고 있다가 영광군으로 전입한 후 6개월 이상 주민등록을 두고 거주한 사람"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "142e4feff08127ff",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "일반세대 10만원, 기업체 임직원 15만원, 전입학생·군장병 20만원, 국적취득자 50만원 영광사랑상품권 지급, 쓰레기종량제봉투 지급입니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전입장려금지원",
   "howToApply": [
-    "방문신청"
+    "관할 읍면동 사무소 방문신청"
   ],
   "id": "gov24-497000000637",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +59,10 @@
   "sourceId": "497000000637",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 영광군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 일반세대 10만원",
-    "신청 기간: 상시신청"
+    "영광군 전입장려금 지원사업은 타 시군구에서 1년 이상 거주하다 영광군으로 전입한 사람을 대상으로 합니다.",
+    "일반세대, 기업체 임직원, 전입학생 및 군장병, 국적취득자에게 영광사랑상품권과 쓰레기종량제봉투를 지급합니다.",
+    "상시 신청이 가능하며, 관할 읍면동 사무소를 방문하여 신청할 수 있습니다."
   ],
   "title": "영광군 전입장려금 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

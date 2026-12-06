@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 김천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,43 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "진료비 및 약제비 영수증",
+    "진료비 세부내역서",
+    "시술 의사진단서 또는 소견서",
+    "통장사본 1부(지원대상자 명의)",
+    "신분증(방문 신청 시 지참)"
+  ],
   "eligibility": [
     "정관·난관 피임시술을 한 자 중 복원 시술을 희망하는 혼인(사실혼 포함) 부부",
-    "단, 시술일 기준으로 3개월 이상 김천시에 주민등록 주소를 두고 거주하는 자"
+    "시술일 기준으로 3개월 이상 김천시에 주민등록 주소를 두고 거주하는 자"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "enrichedHash": "1aff3924ea6d5c2a",
+  "exclusions": [
+    "상급병실 입원료",
+    "식대(환자 특식, 보호자 식대)",
+    "치료와 직접 관련이 없는 비급여 진료비 및 소모품비 등"
+  ],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "1인당 100만원까지 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "정관난관복원시술비지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "방문신청 : 보건소 모자보건실 방문 신청 (구비서류 및 신분증 지참)",
+    "온라인신청 : 정부24(혜택알리미) 통한 온라인 신청"
   ],
   "id": "gov24-506000000140",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +71,10 @@
   "sourceId": "506000000140",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 김천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원내용 : 사전검사, 복원 시술비, 사후검사, 입원비, 약제비 등 정관·난관 복원 시술 관련 의료비용 지원",
-    "신청 기간: 상시신청"
+    "김천시 거주 부부를 대상으로 정관 및 난관 복원 시술 관련 의료비를 지원합니다.",
+    "사전검사, 시술비, 사후검사, 입원비, 약제비 등에 대해 1인당 100만원까지 지원합니다.",
+    "보건소 방문 또는 정부24를 통해 상시 신청할 수 있습니다."
   ],
   "title": "김천시 정관·난관 복원 시술비 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

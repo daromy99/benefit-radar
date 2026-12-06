@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 무안군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,31 @@
   "eligibility": [
     "타시군구에서 1년 이상 거주하다 전입한 세대"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5e77d11e6499c120",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "30천원 상당 상품권(세대인원별 지급)과 쓰레기봉투 40매(10L 20매, 20L 20매)를 지원받습니다.",
+      "q": "일반전입자는 어떤 지원을 받나요?"
+    },
+    {
+      "a": "무안군 내 대학교 재학 중인 대학생은 200천원 상당 상품권 또는 현금(최대 4년)을 지원받을 수 있습니다.",
+      "q": "대학생 지원은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전입환영상품권및기념품지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청: 전입 읍면 민원팀"
   ],
   "id": "gov24-495000000447",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "495000000447",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 무안군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 일반전입자 : 30천원 상당 상품권(세대인원별 지급)",
-    "신청 기간: 상시신청"
+    "무안군은 타 시·군·구에서 1년 이상 거주하다 전입한 세대를 대상으로 전입 환영 상품권 및 기념품을 지원합니다.",
+    "일반전입자, 기업체 임직원, 국군 장병, 대학생 등 대상별로 상품권 또는 현금 및 쓰레기봉투를 차등 지급합니다.",
+    "신청 기간은 상시 신청이며, 전입한 곳의 읍·면 민원팀을 방문하여 신청할 수 있습니다."
   ],
   "title": "무안군 전입 환영 상품권 및 기념품 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

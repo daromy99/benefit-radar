@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 영암군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,27 +16,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "지원대상 : 영안군 농특산물 공동브랜드 사용승인 농가(업체)",
-    "도지사품질인증업체, 기찬들영암몰 입점업체 우선지원",
-    "지원제외",
-    "최근 3년간 정부지원사업의 부당사용 사례가 있는 단체 및 농가",
-    "임산물, 수산물 지원불가(대봉감, 장어 등)",
-    "최근 3년간 지원사업에 대한 사업포기 이력이 있는 단체 및 농가는 후순위 배정"
+  "documents": [
+    "농산물 포장재 박스 지원사업 신청서",
+    "보조금교부신청서",
+    "사업계획서",
+    "농산물 포장재 박스 지원사업 정산서",
+    "보조금청구서",
+    "자부담금 납부확인서",
+    "보조금지불위임장(보조금 위임시)",
+    "세금계산서, 공급업체 사엊ㅂ자등록증 등 지출증빙서류",
+    "계약서",
+    "공급사진 2부"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "eligibility": [
+    "영안군 농특산물 공동브랜드 사용승인 농가(업체)"
+  ],
+  "enrichedHash": "c21ad2c3ded2e068",
+  "exclusions": [
+    "최근 3년간 정부지원사업의 부당사용 사례가 있는 단체 및 농가",
+    "임산물, 수산물 지원불가(대봉감, 장어 등)"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "농산물포장재박스제작비지원",
   "howToApply": [
-    "방문신청"
+    "3월, 읍면에 사업신청",
+    "4월, 읍면에 보조금 교부신청"
   ],
   "id": "gov24-494000000197",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -55,10 +65,10 @@
   "sourceId": "494000000197",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 영암군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 박스 제작비 지원(비닐, 스티로폼 제외)",
-    "신청 기간: 상시신청"
+    "영암군은 농산물 포장재 박스 제작비를 지원하는 사업을 진행합니다.",
+    "지원 대상은 영안군 농특산물 공동브랜드 사용승인 농가 및 업체입니다.",
+    "신청 기간은 상시신청이며 3월과 4월에 읍면에서 절차가 진행됩니다."
   ],
   "title": "농산물 포장재 박스 제작비 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

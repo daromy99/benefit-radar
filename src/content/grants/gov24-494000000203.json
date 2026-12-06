@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 영암군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,26 +16,29 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "사업대상자",
-    "｢전남광주통합특별시 농수특산물 통합상표 관리 조례｣에 따라 도지사품질 인증을 받은 업체",
-    "※ 전남광주통합특별시에서 발급하는 전남광주통합특별시 통합상표 사용허가서에 의거 확정",
-    "(전남광주통합특별시 홈페이지 부서별안내 > 농축산식품국 > 농식품유통과 > 자료실 확인 가능)",
-    "지원대상 : 도지사품질인증 품목"
+  "documents": [
+    "신청서",
+    "성적서",
+    "거래명세서",
+    "세금계산서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "｢전남광주통합특별시 농수특산물 통합상표 관리 조례｣에 따라 도지사품질 인증을 받은 업체",
+    "도지사품질인증 품목"
+  ],
+  "enrichedHash": "7eb1b305e1335ede",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "도지사품질인증제품자가품질검사비지원",
   "howToApply": [
-    "방문신청"
+    "도내 시험기관에서 시험검사 실시",
+    "관할 읍면에 구비서류 제출"
   ],
   "id": "gov24-494000000203",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +57,10 @@
   "sourceId": "494000000203",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 영암군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 제품 생산주기 및 인증품목 등에 따라 자가품질 검사비 지원 및 잔류농약검사, 식품안전관리인증검사, 영양성분검사, 참고용검사비 지원",
-    "신청 기간: 상시신청"
+    "영암군은 도지사 품질인증 제품의 자가품질검사비를 지원합니다.",
+    "지원 대상은 도지사품질 인증을 받은 업체와 품목입니다.",
+    "상시 신청이 가능하며 관할 읍면에 서류를 제출하여 신청합니다."
   ],
   "title": "도지사 품질인증 제품 자가품질검사비 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

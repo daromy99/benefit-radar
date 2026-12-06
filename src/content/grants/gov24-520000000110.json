@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 고령군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -21,20 +21,32 @@
   ],
   "documents": [],
   "eligibility": [
-    "영아의 출생신고를 고령군으로 하고, 신청일 현재 3개월 이상 고령군에 주소를 둔 출생아의 부 또는 모로서, 출생일로부터 6개월 이내 신청자"
+    "영아의 출생신고를 고령군으로 한 자",
+    "신청일 현재 3개월 이상 고령군에 주소를 둔 출생아의 부 또는 모",
+    "출생일로부터 6개월 이내 신청자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "2418c5e2e4131dfc",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "총 150만원(신청시 100만원, 1년 후 50만원)을 지원합니다.",
+      "q": "출산장려금은 첫째아에게 얼마를 지원하나요?"
+    },
+    {
+      "a": "출생일로부터 6개월 이내에 상시 신청할 수 있습니다.",
+      "q": "신청 기한은 언제까지인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출산장려지원",
   "howToApply": [
-    "방문신청"
+    "읍·면 민원실 출생신고 시 행복출산원스톱 통합서비스 신청",
+    "보건소 방문개별신청"
   ],
   "id": "gov24-520000000110",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +65,10 @@
   "sourceId": "520000000110",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 고령군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 출산장려금 지원",
-    "신청 기간: 상시신청"
+    "경상북도 고령군에서 출산장려지원을 상시 신청받고 있습니다.",
+    "첫째아부터 둘째아, 셋째아, 넷째아까지 출산장려금을 차등 지원합니다.",
+    "출산장려금 지원대상에게는 출생아 건강보험료도 함께 지원합니다."
   ],
   "title": "출산장려지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

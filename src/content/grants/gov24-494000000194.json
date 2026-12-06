@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 영암군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "영암군민 중 정신질환으로 인하여 치료받고 있는자"
+  "documents": [
+    "입원별 구비서류 상이 (보건소 정신건강복지센터 문의 061-470-6028)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "영암군민 중 정신질환으로 인하여 치료받고 있는 자",
+    "지원유형 및 소득기준을 충족한 자"
+  ],
+  "enrichedHash": "097e46be7d3535c3",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "치료일로부터 180일 이내에 상시 신청할 수 있습니다.",
+      "q": "신청 기간은 언제까지인가요?"
+    },
+    {
+      "a": "1인당 연간 450만원 한도 내에서 지원종류에 해당하는 치료비 발생에 따른 본인일부부담금을 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "입원별 구비서류가 상이하므로 보건소 정신건강복지센터(061-470-6028)로 문의해야 합니다.",
+      "q": "필요한 구비서류는 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "정신질환치료비지원",
   "howToApply": [
     "방문신청"
   ],
   "id": "gov24-494000000194",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +66,10 @@
   "sourceId": "494000000194",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 영암군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 정신질환 치료비 지원",
-    "신청 기간: 상시신청"
+    "영암군민 중 정신질환으로 치료받고 있는 주민을 대상으로 치료비를 지원합니다.",
+    "신청 기간은 치료일로부터 180일 이내로 상시 신청할 수 있습니다.",
+    "1인당 연간 450만 원 한도 내에서 본인일부부담금을 지원합니다."
   ],
   "title": "정신질환 치료비 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

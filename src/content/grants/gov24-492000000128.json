@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 강진군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "전입장려금 신청서 1부",
+    "개인정보동의서 (행정정보공동이용 정보이용 동의 포함) 1부"
+  ],
   "eligibility": [
     "타 시군구에서 1년 이상 거주하다 관내로 전입하고 6개월 이상 거주한 주민",
-    "※ 전입 후 1년이내 신청해야함."
+    "전입 후 1년 이내 신청해야 함 (현재날짜로부터 1년 이내 전입자만 지급대상임)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "9eb3066e13c9ac25",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "1인당 전입장려금 10만원(강진사랑상품권)을 지급합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "전입 후 1년 이내(현재날짜로부터 1년 이내 전입자만 지급대상)에 신청해야 합니다.",
+      "q": "언제까지 신청해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전입장려금지원",
   "howToApply": [
-    "방문신청"
+    "주민센터(전입지 읍·면사무소) 방문 신청"
   ],
   "id": "gov24-492000000128",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +63,10 @@
   "sourceId": "492000000128",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 강진군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 타지역에 1년이상 주민등록을 두고 거주하다가 강진군으로 전입하여 6개월 이상 거주한 주민",
-    "신청 기간: 상시신청"
+    "타 시군구에서 1년 이상 거주하다가 강진군으로 전입하여 6개월 이상 거주한 주민에게 전입장려금을 지원합니다.",
+    "1인당 10만원의 강진사랑상품권을 지급하며, 전입 후 1년 이내에 신청해야 합니다.",
+    "신청방법은 전입지 읍·면사무소에 방문하여 신청할 수 있습니다."
   ],
   "title": "전입장려금 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

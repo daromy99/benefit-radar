@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 성주군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "야생동물에 의한 농작물피해 신고서",
+    "피해를 입은 농작물 등에 대한 소유권 등 권리의 증명서(농지대장 또는 농업경영체)",
+    "현장사진"
+  ],
   "eligibility": [
     "관내에서 농작물을 수확하는 농가 중 야생동물에 의해 피해를 입은 농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4fc4e4781d3fdc60",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "농경지 소재 읍면 행정복지센터에 방문하여 신청할 수 있습니다.",
+      "q": "어디로 방문하여 신청해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "야생동물피해농작물보상금지원",
   "howToApply": [
-    "방문신청"
+    "농경지 소재 읍면 행정복지센터에 방문 신청"
   ],
   "id": "gov24-521000000120",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "521000000120",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 성주군에서 안내하는 지원사업입니다.",
-    "지원 내용: 멧돼지, 고라니, 까치 등에 의한 농작물, 과수, 특용작물 등의 직접적인 피해를 입은 농작물에 대한 보상금 지원",
-    "신청 기간: 상시신청"
+    "경상북도 성주군에서 야생동물로 인해 피해를 입은 농가를 대상으로 보상금을 지원합니다.",
+    "멧돼지, 고라니, 까치 등에 의해 농작물, 과수, 특용작물 등에 직접적인 피해를 입은 관내 농작물 수확 농가가 대상입니다.",
+    "신청 기간은 상시신청이며, 농경지 소재 읍면 행정복지센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "야생동물 피해 농작물 보상금 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

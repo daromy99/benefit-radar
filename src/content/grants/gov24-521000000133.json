@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 성주군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,42 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "주민등록등본",
+    "진료비영수증",
+    "진료비세부내역서",
+    "통장사본",
+    "검사결과지"
+  ],
   "eligibility": [
+    "성주군에 주민등록을 두고 있는 만18세 이상 예비신부 및 임신 예정자",
     "성주군 관내 주민등록을 두고 있는 20세 이상 가임기 여성 및 임신 초기 검사자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f077a341c17071cd",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "풍진항체검사 1인당 40,000원 이내 연 1회 지원합니다.",
+      "q": "지원 금액과 횟수는 어떻게 되나요?"
+    },
+    {
+      "a": "혈액검사입니다.",
+      "q": "검사 방법은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "풍진검사비지원",
   "howToApply": [
-    "방문신청"
+    "방문신청 : 성주군보건소 출산지원팀"
   ],
   "id": "gov24-521000000133",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +70,10 @@
   "sourceId": "521000000133",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 성주군에서 안내하는 지원사업입니다.",
-    "지원 내용: - 대 상 : 성주군에 주민등록을 두고 있는 만18세 이상 예비신부 및 임신 예정자",
-    "신청 기간: 상시신청"
+    "경상북도 성주군에서 풍진검사비를 지원합니다.",
+    "풍진항체검사 비용을 1인당 40,000원 이내로 연 1회 지원합니다.",
+    "방문신청을 통해 상시 신청할 수 있습니다."
   ],
   "title": "풍진검사비 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

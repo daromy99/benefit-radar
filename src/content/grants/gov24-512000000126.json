@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 문경시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,22 +17,25 @@
     "cash",
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "시설아동"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d93de3069a3b0194",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "시설아동기능교육비지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "시설에서 관리"
   ],
   "id": "gov24-512000000126",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +54,10 @@
   "sourceId": "512000000126",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 문경시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 아동양육시설아동 기능교육비 지원",
-    "신청 기간: 상시신청"
+    "경상북도 문경시에서 아동양육시설아동 기능교육비를 지원합니다.",
+    "지원 대상은 시설아동이며 1인 50만원의 컴퓨터, 요리, 제빵 교육 등을 지원합니다.",
+    "상시 신청이 가능하며 개인 신청 절차 없이 시설에서 관리합니다."
   ],
   "title": "시설아동 기능교육비 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

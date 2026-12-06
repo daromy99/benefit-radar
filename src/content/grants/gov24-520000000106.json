@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 고령군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,39 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "지원대상 : 참전유공자(6·25전쟁 및 월남전 참전유공자)의 미망인 중 고령군에 주소를 둔 65세 이상 인 자"
+  "documents": [
+    "국가보훈대상자 등 관련 증빙서류",
+    "예금통장 사본 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "참전유공자(6·25전쟁 및 월남전 참전유공자)의 미망인",
+    "고령군에 주소를 둔 65세 이상인 자"
+  ],
+  "enrichedHash": "e1fe56a8868a7020",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "월 5만원을 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "주소지 읍면사무소를 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "참전유공자미망인복지수당",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "주소지 읍면사무소 방문"
   ],
   "id": "gov24-520000000106",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +69,10 @@
   "sourceId": "520000000106",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 고령군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 참전유공자(6·25전쟁 및 월남전 참전유공자)의 미망인 중 고령군에 주소를 둔 65세 이상인 자에 대하여 참전유공자 미망인 복지수당 월 5만원 지원",
-    "신청 기간: 상시신청"
+    "경상북도 고령군에서 65세 이상의 참전유공자 미망인을 대상으로 복지수당을 지원합니다.",
+    "지원 금액은 월 5만원이며, 상시로 신청할 수 있습니다.",
+    "주소지 읍면사무소를 방문하여 신청해야 합니다."
   ],
   "title": "참전유공자 미망인 복지수당",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

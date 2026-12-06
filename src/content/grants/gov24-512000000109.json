@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 문경시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,31 @@
   ],
   "documents": [],
   "eligibility": [
-    "문경시에 주소를 둔 과수재배농업인, 농업법인, 생산자단체 등"
+    "문경시에 주소를 둔 과수재배농업인, 농업법인, 생산자단체 등",
+    "농업경영체를 등록한 농업인, 농업법인, 생산자 단체"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b9cd9342cd289aa6",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간이 어떻게 되나요?"
+    },
+    {
+      "a": "과수재배에 필요한 농기계, 포장재 등 농업용 자재 구입비용 일부를 지원합니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "과수농가지원",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 읍면동 주민센터에 방문하여 신청",
+    "시청 농정과 문의 및 방문"
   ],
   "id": "gov24-512000000109",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +61,10 @@
   "sourceId": "512000000109",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 문경시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 문경시에 주소를 두고 농업경영체를 등록한 농업인, 농업법인, 생산자 단체 등에 과수재배에 필요한 농기계, 포장재 등 농업용 자재 구입비용 일부 지원",
-    "신청 기간: 상시신청"
+    "경상북도 문경시에서 과수농가를 대상으로 농기계와 포장재 등 농업용 자재 구입비용 일부를 지원합니다.",
+    "문경시에 주소를 두고 농업경영체를 등록한 농업인, 농업법인, 생산자 단체가 신청할 수 있습니다.",
+    "신청 기간은 상시신청이며, 주소지 관할 읍면동 주민센터 또는 시청 농정과에 방문하여 신청할 수 있습니다."
   ],
   "title": "과수농가 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

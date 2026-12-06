@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 성주군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "주민등록등본 1부(전자정부법에 따른 행정정보의 공동이용을 통한 확인 동의 시 생략 가능)",
+    "통장사본(지원대상자 명의) 1부",
+    "부모의 주민등록주소지가 다른 경우 : 가족관계증명서"
+  ],
   "eligibility": [
     "영아의 출생신고 주소를 성주군으로 하고 신청일 기준 6개월 전부터 관내 주민등록을 두고 있는 영아의 부 또는 모"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c63d788de25836cd",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "정부24 온라인 신청 또는 출생아 주민등록주소지 읍면행정복지센터 방문 신청이 가능합니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출산양육지원금지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "정부24(www.gov.kr)를 통한 온라인 신청",
+    "출생아 주민등록주소지 읍면행정복지센터 방문 신청"
   ],
   "id": "gov24-521000000112",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +66,10 @@
   "sourceId": "521000000112",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 성주군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 출산양육지원금(2024년까지 출생아)",
-    "신청 기간: 상시신청"
+    "경상북도 성주군에서 출산양육지원금을 상시 신청받습니다.",
+    "2024년까지 출생아와 2025년 이후 출생아에 따라 지원 내용과 지급 기간이 다릅니다.",
+    "정부24 온라인 신청 또는 출생아 주민등록주소지 읍면행정복지센터 방문 신청이 가능합니다."
   ],
   "title": "출산양육지원금 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 상주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,40 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "「참전유공자 예우 및 단체설립에 관한 법률」 제5조에 따라 등록된 참전유공자가 사망한 경우 그 배우자로 상주시에 주소를 둔 사람",
-    "다만, 보훈명예수당 지급대상은 제외"
+  "documents": [
+    "참전유공자임을 확인할 수 있는 서류 1부 (참전유공자증 사본 또는 참전유공자 확인서-보훈처 발급)",
+    "사망자의 배우자임을 확인할 수 있는 서류 1부 (가족관계증명서 등)",
+    "대상자와의 관계를 증명할 수 있는 서류 1부 (본인이 신청하지 못하는 경우)",
+    "통장 사본 1부"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "eligibility": [
+    "「참전유공자 예우 및 단체설립에 관한 법률」 제5조에 따라 등록된 참전유공자가 사망한 경우 그 배우자",
+    "유족으로 인정을 받지 못한 배우자",
+    "상주시에 주소를 둔 사람"
+  ],
+  "enrichedHash": "e904412d21a16e12",
+  "exclusions": [
+    "보훈명예수당 지급대상은 제외"
+  ],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "월 7만원이 매월 계좌입금 방식으로 지급됩니다.",
+      "q": "지원 금액과 방법은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "사망한참전유공자의배우자복지수당",
   "howToApply": [
-    "방문신청"
+    "주소지 읍면동 주민센터 문의 및 방문 신청"
   ],
   "id": "gov24-511000000145",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +68,10 @@
   "sourceId": "511000000145",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 상주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상: 사망한 참전유공자의 배우자(유족으로 인정을 받지 못한 배우자) 로서 상주시에 주소를 둔 사람",
-    "신청 기간: 상시신청"
+    "경상북도 상주시는 사망한 참전유공자의 배우자를 위한 복지수당을 지원합니다.",
+    "상주시에 주소를 둔 사망한 참전유공자의 배우자 중 유족으로 인정받지 못한 사람이 대상입니다.",
+    "월 7만원의 금액이 매월 계좌로 지급되며 상시 신청할 수 있습니다."
   ],
   "title": "사망한 참전유공자의 배우자 복지수당",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 영암군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,42 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "관내 등록거주중인 암진단을 받은 의료급여수급권자, 국가암검진을 통해 확인된 암환자(위, 간, 대장, 자궁경부, 유방, 폐암), 소아암환자"
+  "documents": [
+    "암환자 의료비 등록 신청서",
+    "암환자 의료비 지원 신청서",
+    "개인정보 이용,제공 동의서",
+    "진료비 영수증 1부",
+    "담당 의사의 진단서 1부",
+    "입금통장 사본 1부 등",
+    "가족관계증명서(대상자 사망시)",
+    "위암장(환자 외 신청시) 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "관내 등록거주중인 암진단을 받은 의료급여수급권자",
+    "국가암검진을 통해 확인된 암환자(위, 간, 대장, 자궁경부, 유방, 폐암)",
+    "소아암환자"
+  ],
+  "enrichedHash": "35044b43efa384e0",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "의료급여수급권자 및 차상위의 경우 연간 최대 300만원, 연속 3년간 지원합니다.",
+      "q": "지원 금액과 기간은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "암환자의료비지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 보건소 방문 신청"
   ],
   "id": "gov24-494000000128",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +70,10 @@
   "sourceId": "494000000128",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 영암군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 암환자 의료비 중 의료급여수급권자, 차상위 : 최대 300만원(연간), 연속 3년간 지원",
-    "신청 기간: 상시신청"
+    "영암군은 암환자 의료비를 지원하는 사업을 운영하고 있습니다.",
+    "의료급여수급권자 및 차상위 등 대상자에게 연간 최대 300만 원씩 연속 3년간 지원합니다.",
+    "신청은 거주지 관할 보건소에 방문하여 상시 접수할 수 있습니다."
   ],
   "title": "암환자 의료비 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

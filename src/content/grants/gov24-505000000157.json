@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 경주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,24 +18,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "난청검사비 지원: 신생아 난청 외래 선별검사 또는 확진검사를 받은 영아",
-    "보청기 지원: 만 5세(만 60개월) 미만 영유아",
-    "※ 양측성 난청으로 확진 되었으나 청각장애 등급을 받지 못한 경우 지원"
+  "documents": [
+    "신청서(개인정보제공동의서 포함)",
+    "진료비영수증 및 진료비 세부내역서 각 1부",
+    "신분증 및 통장사본 각 1부",
+    "선별 또는 확진검사 결과지(사본 가능)",
+    "주민등록등본 (전자정부법에 따라 행정정보 공동이용을 통한 확인에 동의 시 생략 가능)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "난청검사비 지원: 신생아 난청 외래 선별검사 또는 확진검사를 받은 영아 (출생일로부터 1년 이내 신청)",
+    "보청기 지원: 만 5세(만 60개월) 미만 영유아 (양측성 난청으로 확진 되었으나 청각장애 등급을 받지 못한 경우)"
+  ],
+  "enrichedHash": "479b222cef089746",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "난청검사비 지원은 출생일로부터 1년 이내에 신청해야 합니다. 신청기간은 상시신청입니다.",
+      "q": "신청 기한은 언제까지인가요?"
+    },
+    {
+      "a": "전국 모든 보건소에서 신청 접수 후 관할 보건소로 이송처리 가능합니다.",
+      "q": "타 지역 보건소에서도 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "난청조기진단검사지원",
   "howToApply": [
-    "방문신청"
+    "관내 보건소 방문신청"
   ],
   "id": "gov24-505000000157",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +68,10 @@
   "sourceId": "505000000157",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 경주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ∙ 난청검사비 지원",
-    "신청 기간: 상시신청"
+    "경상북도 경주시에서 난청조기진단검사비용과 보청기를 지원합니다.",
+    "신생아 난청 검사를 받은 영아 또는 만 5세 미만 영유아가 지원 대상입니다.",
+    "관내 보건소를 방문하여 상시 신청할 수 있습니다."
   ],
   "title": "난청조기진단검사지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

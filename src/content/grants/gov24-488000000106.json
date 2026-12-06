@@ -1,9 +1,9 @@
 {
   "agency": "전남광주통합특별시 고흥군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
     "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
@@ -18,20 +18,29 @@
   ],
   "documents": [],
   "eligibility": [
-    "전입일 기준 타 시군구에서 1년 이상 주민등록을 두고 있다가 `24년 1월 이후 고흥군으로 전입하여 6개월 이상이 경과된 1인 이상 세대"
+    "전입일 기준 타 시군구에서 1년 이상 주민등록을 두고 있다가 '24년 1월 이후 고흥군으로 전입하여 6개월 이상이 경과된 1인 이상 세대"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7db1bcde417f5779",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "지방세 지원은 온라인 신청이 불가하며, 해당 주소지 읍면사무소 방문신청만 가능합니다.",
+      "q": "온라인으로 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전입세대지원금지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "해당 주소지 읍면사무소 방문 신청 (지방세 지원은 선납부 후 방문 신청)"
   ],
   "id": "gov24-488000000106",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +59,10 @@
   "sourceId": "488000000106",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 고흥군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 전입세대지원금 1인당 10만원 지원",
-    "신청 기간: 상시신청"
+    "전입세대지원금으로 1인당 10만원을 지원합니다.",
+    "전입일 기준 타 시군구에서 1년 이상 있다가 고흥군으로 전입 후 6개월이 경과된 세대가 대상입니다.",
+    "주민세 및 자동차세 등 지방세 지원도 함께 제공됩니다."
   ],
   "title": "전입세대 지원금 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

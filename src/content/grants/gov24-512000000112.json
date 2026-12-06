@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 문경시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,22 +18,31 @@
     "loan",
     "housing"
   ],
-  "documents": [],
+  "documents": [
+    "이자납입 증명서",
+    "주민등록초본(부부 각 1부-주소변경이력표시)",
+    "혼인관계증명서",
+    "대출증명서",
+    "지방세 세목별 과세증명서(부부 각 1부)",
+    "가족관계증명서",
+    "신청서"
+  ],
   "eligibility": [
     "1년이상 문경시에 주소를 둔 결혼 2년이내 부부"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "0d9a92960bb2b2e7",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "신혼부부주택자금대출이자지원",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 읍면동 주민센터에 방문하여 신청",
+    "구비서류 지참"
   ],
   "id": "gov24-512000000112",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +61,10 @@
   "sourceId": "512000000112",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 문경시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 주택구입 또는 전세자금 대출이자 연 100만원 한도 지원",
-    "신청 기간: 상시신청"
+    "경상북도 문경시에서 신혼부부 주택자금 대출이자 지원사업을 상시신청으로 진행합니다.",
+    "주택구입 또는 전세자금 대출이자를 연 100만원 한도로 지원합니다.",
+    "1년 이상 문경시 거주 및 결혼 2년 이내 부부가 대상입니다."
   ],
   "title": "신혼부부 주택자금 대출이자 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

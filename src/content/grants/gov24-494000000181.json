@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 영암군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,29 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "GAP 인증서 사본 1부",
+    "인증수수료 영수증 사본(신청 수수료, 출장비 영수증 등) 1부",
+    "입금통장 사본 1부"
+  ],
   "eligibility": [
-    "우수관리인증을 받은 농업인, 생산자단체",
+    "우수관리인증(GAP)을 받은 농업인",
+    "우수관리인증(GAP)을 받은 생산자단체",
     "개별농가보다 집단인증을 우선으로 신청하여 인증비용 절감 및 지원 사업 수혜자 확대"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "9c90483aa3affd02",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "gap인증농가신청수수료지원",
   "howToApply": [
-    "방문신청"
+    "읍/면 주민센터로 GAP 인증비용(신청수수료) 신청",
+    "수급자 계좌에 군수가 직접 입금 또는 인증기관에 직접 집행할 경우 지불 위임장 및 인감증명 징구 확인 후 지급"
   ],
   "id": "gov24-494000000181",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +57,10 @@
   "sourceId": "494000000181",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 영암군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ GAP인증 신청 수수료 지원",
-    "신청 기간: 상시신청"
+    "영암군은 GAP인증을 받은 농업인과 생산자단체를 대상으로 신청 수수료를 지원합니다.",
+    "지원 항목은 GAP인증 신청 수수료 및 출장비입니다.",
+    "신청은 상시 가능하며 읍/면 주민센터로 접수합니다."
   ],
   "title": "GAP인증농가 신청수수료 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

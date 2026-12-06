@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 경주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,24 +18,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "영유아 영양제 지원신청서(내소성)",
+    "영유아 건강검진결과통보서 사본(의료급여수급권자 가정의 자녀)",
+    "해당 증빙서류(두자녀이상 가정 및 결혼이주여성의 자녀)"
+  ],
   "eligibility": [
     "관내 영유아",
     "의료급여수급권자 가정의 영유아건강검진 수검자",
     "두자녀이상 다자녀 가구 및 결혼이주 여성의 영유아 자녀"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "538d4c76d4fec2e6",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "관내 보건소 및 보건지소에 방문하여 신청할 수 있습니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "영유아영양제지원저소득다문화다자녀",
   "howToApply": [
-    "방문신청"
+    "관내 보건소 및 보건지소 방문"
   ],
   "id": "gov24-505000000155",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +67,10 @@
   "sourceId": "505000000155",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 경주시에서 안내하는 지원사업입니다.",
-    "지원 내용: - 의료급여수급권자 가정 : 매 수검시마다 영양제 1통/인 지원",
-    "신청 기간: 상시신청"
+    "경상북도 경주시에서 관내 영유아를 대상으로 영양제를 지원합니다.",
+    "신청 기간은 상시신청입니다.",
+    "의료급여수급권자, 두자녀 이상 다자녀 가구, 결혼이주 여성의 영유아 자녀가 지원 대상입니다."
   ],
   "title": "영유아 영양제 지원(저소득, 다문화, 다자녀)",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

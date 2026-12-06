@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 영덕군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,25 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "신애리경로당(마을대표)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "ec4bf04631ad90a2",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득층생활향상지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터에 방문하여 신청",
+    "관할 군청 방문하여 신청"
   ],
   "id": "gov24-518000000109",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "518000000109",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 영덕군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 신애리 공동목욕탕 전기요금 지원",
-    "신청 기간: 상시신청"
+    "경상북도 영덕군에서 저소득층 생활향상 지원사업을 상시신청으로 진행합니다.",
+    "신애리경로당(마을대표)을 대상으로 신애리 공동목욕탕 전기요금을 지원합니다.",
+    "취약계층 청소년을 위한 교육비(교재비 등) 지원사업도 포함되어 있습니다."
   ],
   "title": "저소득층 생활향상 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 상주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "출생일 기준 부 또는 모가 관내에 주민등록을 두고 거주하는 부부가 출산한 출생아, 타 시·군·구에서 부 또는 모와 함께 전입한 생후 48개월 미만 영유아"
+  "documents": [
+    "출산서비스 통합처리 신청서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "출생일 기준 부 또는 모가 관내에 주민등록을 두고 거주하는 부부가 출산한 출생아",
+    "타 시·군·구에서 부 또는 모와 함께 전입한 생후 48개월 미만 영유아"
+  ],
+  "enrichedHash": "53b610aaac52bc58",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출산육아지원금지원",
   "howToApply": [
-    "방문신청"
+    "온라인 신청: 정부24(www.gov.kr) 「행복출산」",
+    "방문 신청: 거주지 관할 읍면동 행정복지센터"
   ],
   "id": "gov24-511000000119",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +56,10 @@
   "sourceId": "511000000119",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 상주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 출생일 기준 부 또는 모가 관내에 주민등록을 두고 거주하는 부부가 출산한 출생아, 타 시·군·구에서 부 또는 모와 함께 전입한 생후 48개월 미만 영유아",
-    "신청 기간: 상시신청"
+    "경상북도 상주시에서 출산육아지원금을 지원합니다.",
+    "출생일 기준 부 또는 모가 관내에 거주하는 부부의 출생아 등이 대상입니다.",
+    "정부24 또는 거주지 관할 읍면동 행정복지센터에서 상시 신청할 수 있습니다."
   ],
   "title": "출산육아지원금 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

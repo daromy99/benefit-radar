@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 영천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "지원대상: 전입자(전입 전 1년이상 타지역 주소)"
+  "documents": [
+    "통장사본",
+    "신청서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "전입자 (전입 전 1년 이상 타지역 주소)"
+  ],
+  "enrichedHash": "0f114935c89a98e2",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전입지원금지급",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인 신청: https://www.yc.go.kr/depart/transferSupport/write.do?mId=1002000000",
+    "방문 신청: 주소지 읍면동 행정복지센터 방문"
   ],
   "id": "gov24-510000000111",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +54,10 @@
   "sourceId": "510000000111",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 영천시에서 안내하는 지원사업입니다.",
-    "지원 내용: 가. 지원대상: 전입자(전입 전 1년이상 타지역 주소)",
-    "신청 기간: 상시신청"
+    "경상북도 영천시에서 전입지원금을 지급합니다.",
+    "전입 전 1년 이상 타지역에 주소를 두었던 전입자가 신청할 수 있습니다.",
+    "주소지 읍면동 행정복지센터 방문 또는 영천시 홈페이지에서 신청 가능합니다."
   ],
   "title": "전입지원금 지급",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

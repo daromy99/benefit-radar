@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 성주군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "성주군 관내 주소지를 둔 세자녀 이상 임부"
+  "documents": [
+    "지원신청서",
+    "주민등록등본",
+    "통장사본",
+    "진료비영수증"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "성주군 관내 주소지를 둔 세자녀 이상 임부 (태아 포함 세자녀 이상)"
+  ],
+  "enrichedHash": "6d5566e64cb31a41",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "세자녀이상임부태아초음파검사비지원",
   "howToApply": [
-    "방문신청"
+    "성주군보건소 출산지원팀에 방문하여 신청합니다.",
+    "서류 검토 후 본인 통장으로 지급됩니다."
   ],
   "id": "gov24-521000000101",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +58,10 @@
   "sourceId": "521000000101",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 성주군에서 안내하는 지원사업입니다.",
-    "지원 내용: - 지원대상 : 성주군 관내 주소지를 둔 세자녀 이상 임부",
-    "신청 기간: 상시신청"
+    "경상북도 성주군에서 세자녀 이상 임부를 대상으로 태아초음파검사비를 지원합니다.",
+    "태아 포함 세자녀 이상인 성주군 관내 주소지 임부가 대상입니다.",
+    "태아초음파 검사비 1회 4만원을 지원하며, 보건소 방문 신청 후 본인 통장으로 지급됩니다."
   ],
   "title": "세자녀 이상 임부 태아초음파검사비 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

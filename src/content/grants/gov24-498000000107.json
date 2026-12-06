@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 장성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "관내 주민등록상 주소를 두고 시간제 아이돌봄서비스를 이용하는 3개월이상 ~ 12세 이하 아동"
+  "documents": [
+    "아이돌봄서비스 본인부담금 지원신청서",
+    "통장사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "시간제 아이돌봄 서비스를 이용하는 만 3개월 이상 ~ 만 12세 이하 아동",
+    "신청일부터 보호자가 관내 주민등록상 주소를 두고 실제 아이와 함께 거주하면서 아이돌봄서비스를 이용하는 가정"
+  ],
+  "enrichedHash": "80c50a2de5fa8996",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "아이돌봄서비스본인부담금지원",
   "howToApply": [
-    "방문신청"
+    "관할 행정복지센터 방문 신청"
   ],
   "id": "gov24-498000000107",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +54,10 @@
   "sourceId": "498000000107",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 장성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 서비스 대상 : 두가지 요건을 충족하는 자",
-    "신청 기간: 상시신청"
+    "장성군 관내에 주소를 두고 시간제 아이돌봄서비스를 이용하는 아동을 지원합니다.",
+    "중위소득 기준에 따라 시간당 본인부담금을 차등 지원합니다.",
+    "방문 신청을 통해 상시로 신청할 수 있습니다."
   ],
   "title": "아이돌봄서비스 본인부담금 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

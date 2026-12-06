@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 영양군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "온라인 신청 : 별도 구비서류 없음",
+    "방문 신청 필수 : 신분증",
+    "신청인 제출서류 : 보조금교부신청서, 사업계획서, 청렴이행서약서, 관리카드",
+    "대리인인 경우 위임장(해당자)"
+  ],
   "eligibility": [
     "관내농업인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f1273e46fa5915af",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "1백만원 한도 내에서 50%를 지원합니다.",
+      "q": "지원 금액과 조건은 어떻게 되나요?"
+    },
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "가뭄대책소형양수장비지원",
   "howToApply": [
-    "방문신청"
+    "주민센터 : 읍면동 행정복지센터 방문 신청"
   ],
   "id": "gov24-517000000113",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "517000000113",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 영양군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 대상 : 관내농업인",
-    "신청 기간: 상시신청"
+    "경상북도 영양군에서 관내 농업인을 대상으로 가뭄대책 소형 양수장비 지원사업을 상시신청 받고 있습니다.",
+    "농업기계목록집에 수록된 농용양수기 구입비를 1백만원 한도 내에서 50% 지원합니다.",
+    "방문 신청 시 신분증 및 관련 서류를 지참하여 읍면동 행정복지센터에 제출해야 합니다."
   ],
   "title": "가뭄대책 소형 양수장비 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

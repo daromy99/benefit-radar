@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 해남군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,29 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "복지사각지대 위기가구 지원 요청서",
+    "해남군 복지사각지대 위기가구 및 화재피해 주민 지원 개인정보 수집 및 이용 동의서",
+    "통장사본",
+    "화재피해주민 피해지원금(구호품) 지원 신청서",
+    "화재증명원"
+  ],
   "eligibility": [
     "공적급여 지원 제외 가구 중 일시적 생계곤란가구 및 화재로 경제적 지원이 필요한 가구",
     "해남군에 주소를 두고 실제 거주하는 군민 중 주택 및 생활하는 거주시설에 화재로 인하여 직접적인 피해를 입은 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "ed30295c16588203",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득층지원",
   "howToApply": [
-    "방문신청"
+    "주소지 읍면사무소에 방문하여 상담 신청"
   ],
   "id": "gov24-493000000115",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +57,10 @@
   "sourceId": "493000000115",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 해남군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 국가의 지원을 받지 못하는 생활빈곤 계층과 화재로 피해를 입은자, 질병·사고 등으로 일시적인 생계곤란가구 지원",
-    "신청 기간: 상시신청"
+    "국가의 지원을 받지 못하는 생활빈곤 계층과 화재 피해자, 질병·사고 등으로 생계곤란을 겪는 가구를 지원합니다.",
+    "저소득층 특별구호로 현금 20만 원 및 양곡 40kg 등을 지원하며, 화재 이재민에게는 구호품과 최대 500만 원 이내의 현금 등이 지원됩니다.",
+    "해남군에 주소를 두고 실제 거주하는 군민 등을 대상으로 상시 신청을 받습니다."
   ],
   "title": "저소득층 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

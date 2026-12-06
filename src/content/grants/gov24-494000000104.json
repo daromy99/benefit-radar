@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 영암군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,20 +20,27 @@
   ],
   "documents": [],
   "eligibility": [
-    "영암군 지역가입자로써 보건복지부 기준 최저보험료 이내 미만인 세대중 만65세이상 노인세대, 등록장애인이 세대주인 세대, 한부모가정"
+    "영암군 지역가입자",
+    "보건복지부 기준 최저보험료 이내 미만인 세대",
+    "만 65세 이상 노인세대, 등록장애인이 세대주인 세대, 한부모가정"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "6999bf2d4a3d12e9",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "건강보험공단 부과자료를 기초로 대상자를 자동선정하므로 별도의 개인 신청 절차가 없습니다.",
+      "q": "개인적으로 따로 신청해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득층국민건강보험료및장기요양보험료지원",
   "howToApply": [
-    "신청불필요"
+    "건강보험공단 부과자료를 기초로 대상자를 자동선정함에 따라 개인 신청절차 없음"
   ],
   "id": "gov24-494000000104",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +59,10 @@
   "sourceId": "494000000104",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 영암군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 최저건강보험료 이하 지역가입자중 65세 이상 노인세대, 장애인세대주, 한부모가정에 건강보험료 및 장기요양보험료 지원",
-    "신청 기간: 상시신청"
+    "영암군은 최저건강보험료 이하의 지역가입자 중 특정 대상에게 건강보험료 및 장기요양보험료를 지원합니다.",
+    "지원 대상은 만65세 이상 노인세대, 장애인이 세대주인 세대, 한부모가정입니다.",
+    "건강보험공단 부과자료를 기초로 대상자를 자동 선정하여 개인 신청 절차가 없습니다."
   ],
   "title": "저소득층 국민건강보험료 및 장기요양보험료 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

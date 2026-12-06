@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 영암군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "❍ 지원대상 : 타시군구에 1년 이상 주민등록을 두고 있다가, 영암군에 전입하여 6개월 이상 계속 주민등록을 두고 거주한 전입세대"
+  "documents": [
+    "신청서",
+    "신분증",
+    "영암사랑카드"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "타시군구에 1년 이상 주민등록을 두고 있다가, 영암군에 전입하여 6개월 이상 계속 주민등록을 두고 거주한 전입세대"
+  ],
+  "enrichedHash": "f6aa5af9387d8e4a",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전입지원금지원",
   "howToApply": [
-    "방문신청"
+    "전입지원금 신청(신분증 지참)",
+    "접수(읍·면행정복지센터 민원봉사팀)",
+    "지급(군)"
   ],
   "id": "gov24-494000000176",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +56,10 @@
   "sourceId": "494000000176",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 영암군에서 안내하는 지원사업입니다.",
-    "지원 내용: ❍ 지원대상 : 타시군구에 1년 이상 주민등록을 두고 있다가, 영암군에 전입하여 6개월 이상 계속 주민등록을 두고 거주한 전입세대",
-    "신청 기간: 상시신청"
+    "타시군구에 1년 이상 주민등록을 두고 있다가 영암군에 전입하여 6개월 이상 계속 거주한 전입세대를 지원합니다.",
+    "지원 금액은 1인당 10만원으로 1회 지급됩니다.",
+    "신청 기간은 상시(연중) 가능하며 전입일 6개월부터 신청할 수 있습니다."
   ],
   "title": "영암군 전입지원금 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 영암군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "사업신청서",
+    "친환경인증서",
+    "출하내역서"
+  ],
   "eligibility": [
     "관내 주소지 및 축사를 두고 친환경 인증 축산물을 출하하는 농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5064e3cdbcc74f26",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "농가당 50만원 한도입니다.",
+      "q": "지원 한도는 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "친환경축산무항생제생산장려금지원",
   "howToApply": [
-    "방문신청"
+    "축사 주소지의 읍·면사무소에 방문하여 신청"
   ],
   "id": "gov24-494000000148",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "494000000148",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 영암군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 친환경축산물 인증 축산물을 출하하는 농가에 생산장려금 지원",
-    "신청 기간: 상시신청"
+    "영암군은 친환경축산물 인증 축산물을 출하하는 농가에 생산장려금을 지원합니다.",
+    "관내 주소지와 축사를 두고 친환경 인증 축산물을 출하하는 농가가 대상입니다.",
+    "지원금은 농가당 50만원 한도로 상시 신청할 수 있습니다."
   ],
   "title": "친환경축산(무항생제) 생산장려금 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

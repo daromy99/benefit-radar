@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 함평군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "화재피해 지원 신청서",
+    "개인정보 제공 및 고유식별 정보 처리 동의서",
+    "관할 소방서장이 발급한 화재증명원",
+    "주민등록등본",
+    "임대차 계약서(피해복구 이행 주체가 임차인인 경우)"
+  ],
   "eligibility": [
     "함평군 관내 주민등록을 둔 군민 중 주택 화재피해를 입은 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "2ffec5c6af2da603",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "화재피해주민지원",
   "howToApply": [
-    "방문신청"
+    "제출서류 지참 후, 함평군청 안전관리과 안전정책팀에 방문 신청"
   ],
   "id": "gov24-496000000121",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +56,10 @@
   "sourceId": "496000000121",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 함평군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 함평군 관내 거주지를 둔 군민 중 화재로 인해 피해를 입은 주민에게 화재 피해지원금 지원",
-    "신청 기간: 상시신청"
+    "함평군 관내에 주민등록을 둔 군민 중 주택 화재피해를 입은 자를 지원합니다.",
+    "화재로 인해 피해를 입은 주민에게 화재 피해지원금을 지원합니다.",
+    "상시신청으로 방문 신청을 통해 접수할 수 있습니다."
   ],
   "title": "화재 피해 주민 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 경산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,25 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "암환자의료비 지원사업 지원 대상자"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "암환자의료비 지원사업 지원 대상자",
+    "의료급여수급권자 및 차상위본인부담경감자"
+  ],
+  "enrichedHash": "aca8370d358a3e22",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "재가암환자관리지원",
   "howToApply": [
-    "방문신청||직접입력"
+    "유선 상담 및 신청 (경산시 보건소 전화 053-810-6172)"
   ],
   "id": "gov24-513000000111",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "513000000111",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 경산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 재가암환자관리 : 기본 건강관리서비스(혈압, 혈당검사) 제공, 영양제 및 소모품 제공",
-    "신청 기간: 상시신청"
+    "경상북도 경산시에서 재가암환자 관리 지원 사업을 상시 신청받습니다.",
+    "기본 건강관리서비스와 영양제 및 소모품을 제공합니다.",
+    "유선 상담 및 신청을 통해 접수할 수 있습니다."
   ],
   "title": "재가암환자 관리 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

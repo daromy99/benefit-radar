@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 영천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,25 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "좋은 식단제를 실천하는 일반음식점으로서 시장이 지정하는 모범업소"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "0e3e215785bc8ac5",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "하수도요금감면모범업소",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "주소지 기준 해당 행정복지센터 직접 방문"
   ],
   "id": "gov24-510000000379",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +55,10 @@
   "sourceId": "510000000379",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 영천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 좋은 식단제를 실천하는 일반음식점으로서 시장이 지정하는 모범업소: 하수도 월 사용료의 100분의 30에 대하여 경감",
-    "신청 기간: 상시신청"
+    "좋은 식단제를 실천하는 시장 지정 모범업소 일반음식점을 대상으로 합니다.",
+    "하수도 월 사용료의 100분의 30에 대하여 경감 지원을 제공합니다.",
+    "신청기간은 상시신청이며 주소지 기준 해당 행정복지센터를 직접 방문하여 신청할 수 있습니다."
   ],
   "title": "하수도요금 감면(모범업소)",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

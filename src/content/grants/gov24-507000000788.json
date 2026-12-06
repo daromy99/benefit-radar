@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 안동시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,24 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "영유아가정",
-    "출생일로부터 2년 미만인 영아를 포함한 가정의 상수도사용료 감면"
+  "documents": [
+    "상수도사용료 감면신청서(읍면동 행정복지센터)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "출생일로부터 2년 미만인 영아를 포함한 가정"
+  ],
+  "enrichedHash": "62cd2668c743c6b0",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "영유아가정상수도사용료감면",
   "howToApply": [
-    "방문신청"
+    "신분증을 지참하여 주민등록지 읍·면·동 주민센터에 방문 신청"
   ],
   "id": "gov24-507000000788",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +54,10 @@
   "sourceId": "507000000788",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 안동시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 영유아가정 상수도사용료 감면",
-    "신청 기간: 상시신청"
+    "안동시에서 출생일로부터 2년 미만인 영아를 포함한 영유아가정을 대상으로 상수도사용료를 감면합니다.",
+    "가정용 상수도 월 사용량 15㎥까지의 사용료 전액을 감면하며 2023년 7월부터 계속 시행됩니다.",
+    "주민등록지 읍·면·동 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "영유아가정 상수도사용료 감면",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

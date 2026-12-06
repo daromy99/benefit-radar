@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 영주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,41 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "업체소개서",
+    "사업계획서",
+    "홍삼간식 제품 설명서",
+    "HACCP 인증서",
+    "개인정보수집 동의서",
+    "사업자 등록증"
+  ],
   "eligibility": [
     "관내 중,고등학교 재학생 대상"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "2da50250ae20b68d",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "개인 신청절차는 없으며, 공급업체 공모 및 심의를 통해 선정된 업체를 통해 공급됩니다.",
+      "q": "개인이 직접 신청할 수 있나요?"
+    },
+    {
+      "a": "1인당 연 30회 제공됩니다.",
+      "q": "얼마나 자주 지원되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "홍삼간식지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "홍삼간식 공급업체 공모",
+    "영주시 학교급식지원 심의위원회 심의를 통해 업체 선정",
+    "선정된 공급업체(보조사업자)를 통해 홍삼간식 공급(민간경상사업보조)"
   ],
   "id": "gov24-509000000110",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +69,10 @@
   "sourceId": "509000000110",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 영주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 관내 중,고등학생 대상 홍삼간식 제공",
-    "신청 기간: 상시신청"
+    "경상북도 영주시에서 관내 중·고등학생을 대상으로 홍삼간식을 지원합니다.",
+    "관내 중·고등학교 20개교의 재학생에게 1인당 연 30회 홍삼간식을 제공합니다.",
+    "신청 기간은 상시신청이며, 개인 신청 절차는 없고 공급업체 공모 및 심의를 통해 선정된 업체를 통해 공급됩니다."
   ],
   "title": "홍삼간식 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

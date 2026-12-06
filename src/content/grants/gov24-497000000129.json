@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 영광군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "연매출 3억원 이하 관내 소상공인 중 노란우산공제 신규 가입자"
+  "documents": [
+    "사업자등록증",
+    "신분증",
+    "필요 시 행정명령이행확인서 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "연매출 3억원 이하",
+    "관내 소상공인 중 노란우산공제 신규 가입자"
+  ],
+  "enrichedHash": "6a5eb8837b251550",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "2026. 1.~12. 입니다.",
+      "q": "지원 기간은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "노란우산공제희망장려금지원",
   "howToApply": [
-    "방문신청"
+    "관내 은행 방문하여 가입 후 신청"
   ],
   "id": "gov24-497000000129",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +66,10 @@
   "sourceId": "497000000129",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 영광군에서 안내하는 지원사업입니다.",
-    "지원 내용: 노란우산공제 희망장려금 지원",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시 영광군에서 노란우산공제 희망장려금을 지원합니다.",
+    "연매출 3억원 이하의 관내 소상공인 중 노란우산공제 신규 가입자를 대상으로 합니다.",
+    "장려금 3만원을 추가 적립하며 상시 신청이 가능합니다."
   ],
   "title": "노란우산공제 희망장려금 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 해남군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,41 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "관내 출산가정에 산모신생아 건강관리지원 서비스를 제공하는 제공인력(건강관리사)"
+  "documents": [
+    "교통비 지원신청서",
+    "교통비 지원청구서",
+    "지원내역서",
+    "사업자등록증 사본",
+    "제공기관 통장사본",
+    "개인정보제공동의서",
+    "행정정보 공동이용 동의서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "관내 출산가정에 산모신생아 건강관리지원 서비스를 제공하는 제공인력(건강관리사)",
+    "이용자와 서비스 제공인력 간 이동 거리 편도 15km 이상"
+  ],
+  "enrichedHash": "c777f1e80d4709df",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "1일당 42,200원을 정액 지원합니다.",
+      "q": "교통비는 얼마를 지원받나요?"
+    },
+    {
+      "a": "청구서 접수일로부터 30일 이내에 계좌로 입금됩니다.",
+      "q": "교통비는 언제 지급되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "산모신생아건강관리사교통비지원",
   "howToApply": [
-    "방문신청"
+    "서비스 종료 후 1개월 이내 신청",
+    "보건소 방문접수 또는 우편(팩스)접수"
   ],
   "id": "gov24-493000000152",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +71,10 @@
   "sourceId": "493000000152",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 해남군에서 안내하는 지원사업입니다.",
-    "지원 내용: ❍ 산모 신생아 건강관리사 교통비 지원",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시 해남군에서 산모·신생아 건강관리사의 교통비를 지원합니다.",
+    "관내 출산가정에 서비스를 제공하는 건강관리사에게 원거리 교통비를 1일당 42,200원 정액 지원합니다.",
+    "서비스 종료 후 1개월 이내에 보건소를 방문하거나 우편 및 팩스로 신청할 수 있습니다."
   ],
   "title": "산모·신생아 건강관리사 교통비 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

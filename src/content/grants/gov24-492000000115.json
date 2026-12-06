@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 강진군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,24 @@
   ],
   "documents": [],
   "eligibility": [
-    "친환경농업인"
+    "친환경농업인",
+    "유기농 벼 인증을 받은 농업인",
+    "무농약 벼 인증을 받은 농업인",
+    "친환경 과수채소 농가",
+    "친환경인증을 받은 농업인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5cee6789383cf879",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "친환경농업농가소득지원",
   "howToApply": [
-    "방문신청"
+    "농지소재지 읍면사무소 방문 신청"
   ],
   "id": "gov24-492000000115",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +54,10 @@
   "sourceId": "492000000115",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 강진군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 논벼 재배농가 왕우렁이 피해 예방약제 지원 : 왕우렁이 피해 예방을 위하여 약제 비용의 ha당 25만원 지원(보조 80%)",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시 강진군에서 친환경농업 농가소득 지원 사업을 상시신청으로 진행합니다.",
+    "논벼 재배농가의 왕우렁이 피해 예방약제 비용과 친환경 농산물 생산장려금을 지원합니다.",
+    "친환경농산물 인증비 및 친환경농업단지 장려금도 함께 지원합니다."
   ],
   "title": "친환경농업 농가소득 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

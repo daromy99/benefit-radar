@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 완도군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -22,18 +22,27 @@
   "eligibility": [
     "주민등록상 완도군에 주소를 둔 순직,전몰군경 자녀"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f43691c90648c1f7",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매월 20일 12만원이 지급됩니다.",
+      "q": "지원금은 언제 지급되나요?"
+    },
+    {
+      "a": "읍면사무소에 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국가유공자전몰군경순직군경자녀수당지급",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "읍면사무소 방문 신청"
   ],
   "id": "gov24-499000000105",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +61,10 @@
   "sourceId": "499000000105",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 완도군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 매월 20일 12만원 지급",
-    "신청 기간: 상시신청"
+    "국가유공자인 전몰군경 및 순직군경의 자녀를 위한 수당 지급 사업입니다.",
+    "주민등록상 완도군에 주소를 둔 자녀에게 매월 20일 12만원을 지급합니다.",
+    "상시로 읍면사무소를 방문하여 신청할 수 있습니다."
   ],
   "title": "국가유공자(전몰군경, 순직군경) 자녀수당 지급",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 김천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,39 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "의사소견서",
+    "진료비영수증 및 세부내역서",
+    "난소기능검사(AMH) 결과보고서",
+    "통장사본 1부(지원대상자 명의)"
+  ],
   "eligibility": [
-    "시술일 기준 6개월 이상 김천시에 주민등록 주소를 두고 있는 여성으로 난소기능검사(AMH) 수치가 1.5ng/mL 이하인 자",
+    "시술일 기준 6개월 이상 김천시에 주민등록 주소를 두고 있는 여성",
+    "난소기능검사(AMH) 수치가 1.5ng/mL 이하인 자",
     "기준 중위소득 180% 이하인 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "af7484aca6deffce",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "난자 채취를 위한 사전 검사비 및 시술 비용의 50%를 최대 200만원 한도로 지원합니다.",
+      "q": "얼마나 지원받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "난자냉동시술비지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "방문신청 : 보건소 모자보건실 방문신청(구비서류 및 신분증 지참)",
+    "온라인신청 : 정부24(혜택알리미) 통한 온라인 신청"
   ],
   "id": "gov24-506000000141",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +67,10 @@
   "sourceId": "506000000141",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 김천시에서 안내하는 지원사업입니다.",
-    "지원 내용: 난자 채취를 위한 사전 검사비 및 시술 비용의 50% 지원(최대 200만원 한도)",
-    "신청 기간: 상시신청"
+    "김천시에서 난자 냉동 시술비를 지원하는 사업을 안내합니다.",
+    "난자 채취를 위한 사전 검사비 및 시술 비용의 50%를 최대 200만 원 한도로 지원합니다.",
+    "상시 신청이 가능하며 방문 또는 온라인으로 접수할 수 있습니다."
   ],
   "title": "김천시 난자 냉동 시술비 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

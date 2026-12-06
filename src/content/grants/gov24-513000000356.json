@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 경산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,40 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "경산시에 주소를 둔 사망한 참전유공자의 배우자",
-    "단, 보훈예우수당 수급자는 제외(중복수혜 불가)"
+  "documents": [
+    "사망한 참전유공자 배우자 복지수당 신청서",
+    "사망한 참전유공자 참전유공자증 또는 국가유공자 확인서",
+    "사망한 참전유공자의 배우자임을 확인할 수 있는 서류(혼인관계증명서, 가족관계증명서 등)",
+    "참전유공자가 사망하였음을 확인할 수 있는 서류(사망진단서, 가족관계증명서 등)",
+    "통장사본"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "eligibility": [
+    "경산시에 주소를 둔 사망한 참전유공자의 배우자"
+  ],
+  "enrichedHash": "31c9437c5d85fe18",
+  "exclusions": [
+    "보훈예우수당 수급자는 제외(중복수혜 불가)"
+  ],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "매월 10만원입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "사망한참전유공자의배우자복지수당미망인수당지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "정부24(www.gov.kr)을 통한 온라인 신청 가능",
+    "주소지 관할 읍면동 행정복지센터 방문 신청"
   ],
   "id": "gov24-513000000356",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +68,10 @@
   "sourceId": "513000000356",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 경산시에서 안내하는 지원사업입니다.",
-    "지원 내용: 사망한 참전유공자의 배우자에게 월 10만원 복지수당 지급",
-    "신청 기간: 상시신청"
+    "경상북도 경산시는 사망한 참전유공자의 배우자에게 월 10만원의 복지수당을 지원합니다.",
+    "경산시에 주소를 둔 사망한 참전유공자의 배우자가 상시 신청할 수 있습니다.",
+    "정부24를 통한 온라인 신청 또는 주소지 관할 읍면동 행정복지센터 방문 신청이 가능합니다."
   ],
   "title": "사망한 참전유공자의 배우자 복지수당(미망인수당) 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 함평군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "보조금청구서",
+    "보조금지불위임장(지불위임시)",
+    "인감증명서",
+    "통장사본",
+    "기타 보조금청구에 필요한 서류 일체"
+  ],
   "eligibility": [
     "축산농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7373464968977b16",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "축산농가소독시설지원",
   "howToApply": [
-    "방문신청"
+    "읍·면 사무소 방문신청"
   ],
   "id": "gov24-496000000125",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +56,10 @@
   "sourceId": "496000000125",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 함평군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 축산농가 농장입구 차량 소독시설 지원사업",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시 함평군에서 축산농가를 대상으로 농장입구 차량 소독시설 지원사업을 진행합니다.",
+    "신청 기간은 상시신청입니다.",
+    "방문 신청을 통해 접수할 수 있습니다."
   ],
   "title": "축산농가 소독시설 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

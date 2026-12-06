@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 무안군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,22 @@
   ],
   "documents": [],
   "eligibility": [
-    "보건복지부 기준 최저보험료 이하의 가구 중 무안군 차상위계층 건강보험료 지원 조례에 따른 대상자"
+    "65세 이상 무안군 지역 가입자",
+    "보건복지부가 정한 최저보험료 이하인 가구",
+    "무안군 차상위계층 건강보험료 지원 조례에 따른 대상자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "2f1f790b78473544",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득계층건강보험료지급",
   "howToApply": [
-    "신청불필요"
+    "별도의 신청 없음 (기준 적합 대상자에게 지급되며, 개인 신청절차 없음)"
   ],
   "id": "gov24-495000000417",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +52,10 @@
   "sourceId": "495000000417",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 무안군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 65세 이상 무안군 지역 가입자이며 보건복지부가 정한 최저보험료 이하인 가구에게 국민건강보험료 지원",
-    "신청 기간: 상시신청"
+    "보건복지부 최저보험료 이하인 무안군 지역 가입자 가구에게 국민건강보험료를 지원합니다.",
+    "지원 대상은 65세 이상 무안군 지역 가입자 중 조례에 따른 대상자입니다.",
+    "개인별 별도의 신청 절차 없이 기준 적합 대상자에게 지급됩니다."
   ],
   "title": "저소득계층 건강보험료 지급",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

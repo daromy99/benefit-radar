@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 영천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,25 +18,33 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "주민등록등본 (필요시)",
+    "가족관계증명서",
+    "통장사본"
+  ],
   "eligibility": [
-    "출산 양육 장려금",
-    "신생아 출생일 기준 부 또는 모가 영천시에 주민등록을 두고 거주하는 가정",
-    "출산가정 축하용품 지원",
     "신생아 출생일 기준 부 또는 모가 영천시에 주민등록을 두고 거주하는 가정"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7104753ff42aeb02",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "출생신고일로부터 90일 이내에 신청해야 합니다.",
+      "q": "신청 기한은 언제까지인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출산장려지원",
   "howToApply": [
-    "정부24온라인신청||기타 온라인신청||방문신청"
+    "방문 신청: 거주지 관할 행정복지센터에서 출생신고 시 같이 신청",
+    "온라인 신청: 정부24 (www.gov.kr) 신청"
   ],
   "id": "gov24-510000000108",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -55,10 +63,10 @@
   "sourceId": "510000000108",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 영천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 출산 양육 장려금",
-    "신청 기간: 상시신청"
+    "경상북도 영천시에서 출산장려 지원 사업을 상시 신청으로 진행합니다.",
+    "출산 양육 장려금은 순위에 따라 출생시 지원금과 월 지원금을 차등 지급합니다.",
+    "출산가정에는 15만 원 상당의 출산 축하용품을 지원합니다."
   ],
   "title": "출산장려 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

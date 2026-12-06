@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 김천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,31 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "만65세 이상 국민기초생활수급자 및 차상위 본인부담경감대상자, 심한장애인 1~3급(나이 제한 없음)"
+  "documents": [
+    "신분증",
+    "도장",
+    "장애인증명서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "만 65세 이상 국민기초생활수급자 및 차상위 본인부담경감대상자",
+    "심한장애인 1~3급 (나이 제한 없음)"
+  ],
+  "enrichedHash": "8438b16c68697dbe",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득층무료의치보철지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터에 방문 신청",
+    "접수 후 보건소에서 1차 구강검진 후 대상자 선정",
+    "관내 치과의원에 대상자 의뢰 및 2차 구강검진",
+    "최종 선정된 대상자 치과의원 의치 시술",
+    "청구에 의한 시술비 지급"
   ],
   "id": "gov24-506000000118",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +59,10 @@
   "sourceId": "506000000118",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 김천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 완전의치, 부분의치, 지대치, 의치유지보수비 지원 ",
-    "신청 기간: 상시신청"
+    "경상북도 김천시에서 저소득층을 대상으로 무료 의치보철 지원 사업을 상시 신청받습니다.",
+    "지원 내용에는 완전의치, 부분의치, 지대치 및 의치유지보수비 지원이 포함됩니다.",
+    "거주지 관할 읍면동 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "저소득층 무료 의치보철 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

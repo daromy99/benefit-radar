@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 영주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "공동주택에 거주하는 기초생계·의료급여 수급자(주민등록상 세대주여야 함)"
+  "documents": [
+    "공동전기요금 신청서",
+    "공동전기요금 납부영수증 사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "공동주택에 거주하는 기초생계·의료급여 수급자",
+    "주민등록상 세대주"
+  ],
+  "enrichedHash": "93b324adb960b682",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "기초생활보장수급자공동전기요금지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "주소지 관할 읍면동 행정복지센터 방문 신청"
   ],
   "id": "gov24-509000000109",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +54,10 @@
   "sourceId": "509000000109",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 영주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상 : 공동주택에 거주하는 기초생계·의료급여 수급자(주민등록상 세대주여야 함) ",
-    "신청 기간: 상시신청"
+    "경상북도 영주시에서 기초생활보장수급자를 대상으로 공동전기요금을 지원합니다.",
+    "공동주택에 거주하는 기초생계·의료급여 수급자 중 주민등록상 세대주가 신청할 수 있습니다.",
+    "보안등과 승강기 등 공동으로 사용되는 전기요금을 지원합니다."
   ],
   "title": "기초생활보장수급자 공동전기요금 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

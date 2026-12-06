@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 신안군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,31 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신안군 화장장려금 신청서",
+    "신청인의 가족관계 증명서",
+    "화장증명서",
+    "화장시설 사용료 영수증",
+    "안치를 증명하는 서류",
+    "신청인 통장사본"
+  ],
   "eligibility": [
-    "사망일 현재 신안군에 1년이상 주민등록이 되어있는 사람이 사망하였을 경우 화장을 한 연고자",
+    "사망일 현재 신안군에 1년 이상 주민등록이 되어 있는 사람이 사망하였을 경우 화장을 한 연고자",
     "군 관할구역에 설치된 분묘를 개장하여 화장을 한 연고자 등"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c0ef8947f58ba88f",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "화장장려금지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "주민센터 : 14개 읍면사무소 신청"
   ],
   "id": "gov24-501000000107",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +59,10 @@
   "sourceId": "501000000107",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 신안군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 군민의 화장비용을 지원하여 경제적 부담 경감",
-    "신청 기간: 연중(사망일로부터 6개월 이내 신청)"
+    "신안군은 군민의 화장 비용을 지원하여 경제적 부담을 덜어줍니다.",
+    "신청 기간은 연중이며, 사망일로부터 6개월 이내에 신청해야 합니다.",
+    "방문 신청은 관할 14개 읍면사무소 주민센터에서 가능합니다."
   ],
   "title": "신안군 화장장려금 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 김천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "주민등록상 신생아를 김천시로 출생신고한 가정으로 실제 출생일로부터 현재까지 부 또는 모가 김천시에 주민등록을 두고 실제 거주하는 가정 중 셋째아 이상 출산 가정"
+  "documents": [
+    "출산 서비스 통합처리 신청서에 항목 표시 기재"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "주민등록상 신생아를 김천시로 출생신고한 가정",
+    "실제 출생일로부터 현재까지 부 또는 모가 김천시에 주민등록을 두고 실제 거주하는 가정",
+    "셋째아 이상 출산 가정"
+  ],
+  "enrichedHash": "fa8d01947c530012",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "셋째이상출산가정보험료지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터에 방문하여 신청"
   ],
   "id": "gov24-506000000111",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +56,10 @@
   "sourceId": "506000000111",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 김천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 출생아 건강보험료(순수보장형 지원)",
-    "신청 기간: 상시신청"
+    "경상북도 김천시에서 셋째 이상 출산 가정을 대상으로 출생아 건강보험료를 지원합니다.",
+    "3만 원 이하, 5년 납입, 10년 만기의 순수보장형 건강보험료를 지원합니다.",
+    "상시신청이 가능하며 거주지 관할 읍면동 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "셋째이상 출산가정 보험료 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

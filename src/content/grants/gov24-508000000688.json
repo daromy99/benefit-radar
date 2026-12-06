@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 구미시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,11 +16,15 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "「국민기초생활보장법에」 의한 수급자(생계,의료) 중「장애인연금법」에 따른 중증 장애인 재가 가구"
+  "documents": [
+    "신분증",
+    "통장사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "국민기초생활보장법에 의한 수급자(생계, 의료)",
+    "장애인연금법에 따른 중증 장애인 재가 가구"
+  ],
+  "enrichedHash": "3f8a6bb5f7ddadb9",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
@@ -29,9 +33,9 @@
     "방문신청"
   ],
   "id": "gov24-508000000688",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +54,10 @@
   "sourceId": "508000000688",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 구미시에서 안내하는 지원사업입니다.",
-    "지원 내용: ∙ 지원대상 :「국민기초생활보장법에」 의한 수급자(생계,의료) 중「장애인연금법」에 따른 중증 장애인 재가 가구",
-    "신청 기간: 상시신청"
+    "경상북도 구미시에서 저소득 중증장애인 가구를 대상으로 월동난방비를 지원합니다.",
+    "지원 대상은 국민기초생활보장법에 의한 생계·의료 수급자 중 장애인연금법에 따른 중증 장애인 재가 가구입니다.",
+    "가구당 동절기 동안 월 5만 원씩 지원되며 상시 신청이 가능합니다."
   ],
   "title": "저소득 중증장애인 월동난방비 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

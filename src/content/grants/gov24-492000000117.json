@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 강진군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,25 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "가구 건강보험료 부과액 10,000원 이하"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c7dc843e1df674b0",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득층취약계층소액보험료지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "보험공단 자동연계"
   ],
   "id": "gov24-492000000117",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "492000000117",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 강진군에서 안내하는 지원사업입니다.",
-    "지원 내용: 저소득 가구에 월 10,000원 이하 소액 건강,장기 보험료 지원",
-    "신청 기간: 상시신청"
+    "저소득 가구를 대상으로 월 10,000원 이하의 소액 건강 및 장기 보험료를 지원합니다.",
+    "가구 건강보험료 부과액이 10,000원 이하인 대상자가 지원 대상입니다.",
+    "개인 신청 절차 없이 보험공단과 자동 연계됩니다."
   ],
   "title": "저소득층 취약계층 소액 보험료 지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }

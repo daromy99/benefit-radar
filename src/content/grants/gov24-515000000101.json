@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 의성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-07",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "신생아 출생일 기준으로 6개월 이전부터 의성군에 주민등록을 두고 계속 거주중인 부모 중 1인과 함께 거주하며 의성군에 출생신고(또는 입양신고) 된 영유아",
-    "2025. 6. 30. 이전 출생아: 별도 문의 필요"
+  "documents": [
+    "출생아 또는 부모 명의 통장 사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "신생아 출생일 기준으로 6개월 이전부터 의성군에 주민등록을 두고 계속 거주중인 부모 중 1인과 함께 거주하는 자",
+    "의성군에 출생신고(또는 입양신고) 된 영유아"
+  ],
+  "enrichedHash": "bb459279b32fe19e",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "출생축하금 100만원, 월 30만원×60개월 지원입니다.",
+      "q": "2025년 7월 1일 이후 출생아의 지원 내용은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출산지원",
   "howToApply": [
-    "방문신청"
+    "읍·면사무소 방문 신청",
+    "온라인(정부24) 신청"
   ],
   "id": "gov24-515000000101",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-06",
+  "lastSeenAt": "2026-12-07",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +65,10 @@
   "sourceId": "515000000101",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 의성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원내용(2025. 7. 1. 이후 출생아)",
-    "신청 기간: 상시신청"
+    "경상북도 의성군에서 출산지원을 상시 신청받습니다.",
+    "신생아 출생일 기준 6개월 이전부터 의성군에 거주한 부모 중 1인과 함께 거주하며 의성군에 출생 또는 입양 신고된 영유아가 대상입니다.",
+    "읍·면사무소 방문 또는 정부24를 통해 온라인으로 신청할 수 있습니다."
   ],
   "title": "출산지원",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-07"
 }
