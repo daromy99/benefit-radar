@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 김해시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "사업신청서 및 견적서(추진계획 알림 참조)"
+  ],
   "eligibility": [
     "관내 축산업 허가 또는 등록을 완료한 돼지 사육농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "245576d505724bb9",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "관내 축산업 허가 및 등록을 완료한 돼지사육 농가이며, 보조 50%와 자담 50%의 조건입니다.",
+      "q": "지원 조건은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "양돈농가분뇨악취저감제미생물제제지원",
   "howToApply": [
-    "방문신청"
+    "해당 읍면동 행정복지센터 방문 신청",
+    "농업기술센터 축산과 방문 신청",
+    "대한한돈협회 김해시지부 방문 신청"
   ],
   "id": "gov24-535000000187",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "535000000187",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 김해시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 축산환경 개선과 악취민원 사전 예방을 위한 양돈농가 미생물제제 구입비 지원",
-    "신청 기간: 상시신청"
+    "경상남도 김해시는 축산환경 개선과 악취민원 사전 예방을 위해 양돈농가 미생물제제 구입비를 지원합니다.",
+    "관내 축산업 허가 또는 등록을 완료한 돼지 사육농가를 대상으로 합니다.",
+    "신청은 읍면동 행정복지센터, 농업기술센터 축산과, 대한한돈협회 김해시지부에서 상시 방문 접수합니다."
   ],
   "title": "양돈농가 분뇨 악취저감제(미생물제제) 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

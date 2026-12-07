@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 울진군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "관내 축산농가"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "enrichedHash": "607652eece6e8a89",
+  "exclusions": [
+    "동일 농장(가족) 중복지원 불가"
+  ],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "진료비 정산액의 50%이며, 연간 농가당 50만원 한도입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "가축진료비지원",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 읍면동 주민센터에 방문하여 신청"
   ],
   "id": "gov24-525000000123",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "525000000123",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 울진군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 매월 진료실적을 취합/정산 후 익월 수의사에게 진료비 보조금분 정산지급",
-    "신청 기간: 상시신청"
+    "경상북도 울진군에서 관내 축산농가를 대상으로 가축진료비를 지원합니다.",
+    "진료비 정산액의 50%를 연간 농가당 50만원 한도로 지원합니다.",
+    "주소지 관할 읍면동 주민센터에 방문하여 상시 신청할 수 있습니다."
   ],
   "title": "가축진료비 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

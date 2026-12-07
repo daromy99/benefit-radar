@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 진주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "보험금청구서 및 개인정보동의서(자필서명 필수)",
+    "주민등록등본 (외국인은 외국인등록증 및 외국인등록 사실 증명서)",
+    "신분증 사본 및 통장 사본",
+    "초진기록지 또는 의무기록사본(내원 시 사고상황 기재)"
+  ],
   "eligibility": [
     "진주시에 주민등록을 둔 모든 시민"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "8b09c4be9e90ccc3",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "공통 서류를 제외한 추가 서류는 02-785-9611로 문의해야 합니다.",
+      "q": "추가 서류는 어디서 확인하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "시민안전보험",
   "howToApply": [
-    "직접입력"
+    "02-785-9611 연락처에 문의",
+    "증빙서류 첨부",
+    "보험사에 직접 청구"
   ],
   "id": "gov24-531000000647",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +66,10 @@
   "sourceId": "531000000647",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 진주시에서 안내하는 지원사업입니다.",
-    "지원 내용: 1. 상해 사망(만15세 이상 교통사고 제외) 500만원",
-    "신청 기간: 상시신청"
+    "진주시는 진주시에 주민등록을 둔 모든 시민을 대상으로 시민안전보험을 지원합니다.",
+    "상해 사망, 후유장해, 대중교통 이용 중 사고, 자연재해, 사회재난, 농기계 사고, 개 물림 사고, 성폭력범죄 위로금, 스쿨존 및 실버존 교통사고 부상치료비 등을 보장합니다.",
+    "신청 기간은 상시 신청이며, 02-785-9611 연락처에 문의 후 증빙서류를 첨부하여 보험사에 직접 청구하면 됩니다."
   ],
   "title": "진주시 시민안전보험",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

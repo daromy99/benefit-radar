@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 통영시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,33 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "보험 접수팀 안내"
+  ],
   "eligibility": [
     "통영시에 주민등록을 둔 모든 시민"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "1fbeab2bde93ad1b",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "보험 접수팀 유선(02-785-9611)으로 연락하여 안내를 받을 수 있습니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "통영시민안전보험",
   "howToApply": [
-    "직접입력"
+    "보험 접수팀 유선(02-785-9611)으로 신청"
   ],
   "id": "gov24-533000000137",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +61,10 @@
   "sourceId": "533000000137",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 통영시에서 안내하는 지원사업입니다.",
-    "지원 내용: 상해사망 및 상해후유장해 500만원",
-    "신청 기간: 상시신청"
+    "통영시에 주민등록을 둔 모든 시민을 위한 통영시민안전보험 공고입니다.",
+    "상해사망, 후유장해, 자전거사고, 대중교통 이용 중 상해 등 다양한 항목을 지원합니다.",
+    "신청 기간은 상시 신청이며, 보험 접수팀을 통해 신청할 수 있습니다."
   ],
   "title": "통영시민안전보험",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

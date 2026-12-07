@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 울릉군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,41 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "관내 장애인"
+  "documents": [
+    "신청서",
+    "장애진단서",
+    "병원 영수증",
+    "통장사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "울릉군에 주소를 두고 있는 장애인"
+  ],
+  "enrichedHash": "c356a5c40576cb0c",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청이며, 진단일로부터 60일 이내에 신청해야 합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "교통비 50만원을 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "거주지 관할 읍면동 주민센터에 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애진단수진교통비지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터에 방문 신청",
+    "진단일로부터 60일 이내 신청"
   ],
   "id": "gov24-526000000107",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +69,10 @@
   "sourceId": "526000000107",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 울릉군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 울릉군에 주소를 두고 있는 장애인들이 장애 진단 또는 재진단 받을 시 교통비 50만원 지원",
-    "신청 기간: 상시신청"
+    "경상북도 울릉군에 주소를 두고 있는 장애인을 대상으로 합니다.",
+    "장애 진단 또는 재진단 받을 시 교통비 50만원을 지원합니다.",
+    "거주지 관할 읍면동 주민센터에 방문하여 상시 신청할 수 있습니다."
   ],
   "title": "장애진단 수진교통비 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

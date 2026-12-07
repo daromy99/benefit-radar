@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 봉화군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -19,20 +19,30 @@
   ],
   "documents": [],
   "eligibility": [
-    "봉화군 외 지역에서 3년 이상 주소를 두고 농업 외 다른 분야에 종사하다가, 가족이(부부) 함께 전입해 단독세대를 구성하고 농업에 종사하는 자"
+    "봉화군 외 지역에서 3년 이상 주소를 두고 농업 외 다른 분야에 종사하던 자",
+    "가족이(부부) 함께 전입해 단독세대를 구성하고 농업에 종사하는 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "9f0ad62a40c053f3",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "등록비 최대 30만원 지원되며, 자부담 20%가 있습니다.",
+      "q": "지원 금액과 본인 부담 비율은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "귀농인교육훈련비지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터에 방문하여 신청"
   ],
   "id": "gov24-524000000119",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +61,10 @@
   "sourceId": "524000000119",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 봉화군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 봉화군 정착귀농인이 타지역·기관 귀농전문기관에 입교하는 경우 등록비 최대 30만원 지원(자부담 20%)",
-    "신청 기간: 상시신청"
+    "봉화군 정착귀농인을 대상으로 타지역 및 기관의 귀농전문기관 등록비를 지원합니다.",
+    "등록비는 최대 30만원까지 지원되며 자부담 20%가 포함됩니다.",
+    "신청은 거주지 관할 읍면동 주민센터에 방문하여 상시로 가능합니다."
   ],
   "title": "귀농인 교육훈련비 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 진주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "운전면허 취득 등록 장애인"
+  "documents": [
+    "장애인 운전면허 취득비 지원 신청서",
+    "운전학원 영수증",
+    "운전면허증 사본",
+    "통장사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "운전면허 취득 등록 장애인",
+    "진주시에 3개월 이상 거주한 장애인 중 2026년에 운전면허를 취득한 장애인"
+  ],
+  "enrichedHash": "5532a1f7b84a95e8",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인운전면허취득비지원",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 읍면동 주민센터 방문 신청"
   ],
   "id": "gov24-531000000114",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +56,10 @@
   "sourceId": "531000000114",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 진주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 진주시에 3개월 이상 거주한 장애인 중 2026년에 운전면허를 취득한 장애인에게 지원",
-    "신청 기간: 상시신청"
+    "진주시에 3개월 이상 거주한 장애인을 대상으로 운전면허 취득비를 지원합니다.",
+    "2026년에 운전면허를 취득한 장애인이 신청 대상입니다.",
+    "주소지 관할 읍면동 주민센터에 방문하여 상시 신청할 수 있습니다."
   ],
   "title": "장애인 운전면허 취득비 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

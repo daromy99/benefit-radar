@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 통영시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,41 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "공고일 현재 통영시 관할 학교를 6년 이상 다니고 주민등록상 6년 이상 통영시에 주소를 둔 청소년",
-    "사업별 지원대상은 조례 및 공고문 참고"
+  "documents": [
+    "장학급 지급 신청서",
+    "개인정보수집‧이용동의서",
+    "기초생활수급자 또는 차상위계층 증명서",
+    "재학증명서",
+    "성적증명서",
+    "생활기록부",
+    "주민등록초본",
+    "통장사본 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "공고일 현재 통영시 관할 학교를 6년 이상 다닌 청소년",
+    "공고일 현재 주민등록상 6년 이상 통영시에 주소를 둔 청소년"
+  ],
+  "enrichedHash": "3814adc56d5ca48d",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "연중 신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "공고일 현재 통영시 관할 학교를 6년 이상 다니고 주민등록상 6년 이상 통영시에 주소를 둔 청소년이며, 사업별 지원대상은 조례 및 공고문을 참고해야 합니다.",
+      "q": "지원 대상의 세부 기준이 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "인재육성기금장학금지원",
   "howToApply": [
-    "방문신청"
+    "사업별 신청방법은 공고문을 참고하여 진행합니다."
   ],
   "id": "gov24-533000000128",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +69,10 @@
   "sourceId": "533000000128",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 통영시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 재능이 우수한 인재 및 경제적인 사정으로 지속적으로 교육받기 곤란한 학생의 자립기반 형성에 도움 ",
-    "신청 기간: 연중"
+    "경상남도 통영시에서 인재육성(기금) 장학금 지원 사업을 연중 신청받습니다.",
+    "재능이 우수한 인재나 경제적으로 교육이 곤란한 학생의 자립기반 형성을 돕습니다.",
+    "지원대상, 금액, 구체적인 서류 및 방법은 개별 장학금 공고문을 참고해야 합니다."
   ],
   "title": "인재육성(기금) 장학금 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

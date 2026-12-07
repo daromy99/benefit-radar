@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 함안군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "공통서류: 보험금 청구서, 주민등록등본 등",
+    "기타서류: 보험사 문의"
+  ],
   "eligibility": [
     "함안군민"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c5410be6cc2ccb6a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "청구권은 3년간 행사하지 않으면 소멸합니다.",
+      "q": "보험금 청구권 소멸시효는 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "군민안전보험",
   "howToApply": [
-    "직접입력"
+    "2023. 6. 1. 이후 사고 시 : 한국지방재정공제회 ☎1577-5939 / FAX 0505-073-2424",
+    "2023. 6. 1. 이전 사고 시 : DB손해보험 ☎1522-3556"
   ],
   "id": "gov24-540000000593",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "540000000593",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 함안군에서 안내하는 지원사업입니다.",
-    "지원 내용: 온열질환으로 진단 확정 시 (10만원)",
-    "신청 기간: 상시신청"
+    "함안군민을 위한 군민안전보험 지원 사업입니다.",
+    "온열질환 진단 확정 시 10만 원을 지원하는 등 다양한 사고와 재해에 대한 보장을 제공합니다.",
+    "상시 신청이 가능하며, 사고 발생 시기에 따라 지정된 접수처로 문의하여 신청할 수 있습니다."
   ],
   "title": "함안군 군민안전보험",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 울릉군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,40 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "관내 국가유공자 및 배우자"
+  "documents": [
+    "국가유공자증",
+    "통장사본",
+    "신청서",
+    "수급자 통장사본",
+    "사망확인서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "관내 국가유공자 및 배우자",
+    "울릉군에 주소를 두고 있는 국가유공자",
+    "울릉군에 주소를 두고 있는 국가유공자참전수당 대상자",
+    "울릉군에 주소를 두고 있는 사망한 참전유공자 배우자"
+  ],
+  "enrichedHash": "4a15e98bec1851a2",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "거주지 관할 읍면동 주민센터에 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국가보훈대상자예우및지원울릉군형자체",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "거주지 관할 읍면동 주민센터에 방문 신청"
   ],
   "id": "gov24-526000000118",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +68,10 @@
   "sourceId": "526000000118",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 울릉군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 울릉군에 주소를 두고 있는 국가유공자 보훈수당 : 15만원",
-    "신청 기간: 상시신청"
+    "울릉군에 주소를 두고 있는 국가유공자와 배우자를 대상으로 보훈수당 등을 지원합니다.",
+    "신청 기간은 상시신청입니다.",
+    "거주지 관할 읍면동 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "국가보훈대상자 예우 및 지원(울릉군형 자체)",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

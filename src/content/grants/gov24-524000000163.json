@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 봉화군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "봉화군에 주소를 둔 친환경농산물 인증을 받은 농업인"
+  "documents": [
+    "친환경농산물인증서",
+    "사업신청서",
+    "사업완료 정산서",
+    "세금계산서 등 증빙서류"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "봉화군에 주소를 둔 농업인",
+    "친환경농산물 인증을 받은 농업인"
+  ],
+  "enrichedHash": "abfb8e38fc314016",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "친환경농자재, 상토, 점적시설 등 친환경농업 실천에 필요한 자재 구입을 지원합니다.",
+      "q": "지원 내용이 무엇인가요?"
+    },
+    {
+      "a": "주소지 관할 읍면사무소에 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "친환경인증농가확대지원",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 읍면사무소에 방문 신청 (매년 1월경, 상시신청)"
   ],
   "id": "gov24-524000000163",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +65,10 @@
   "sourceId": "524000000163",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 봉화군에서 안내하는 지원사업입니다.",
-    "지원 내용: 친환경농자재, 상토, 점적시설 등 친환경농업 실천에 필요한 자재 구입 지원",
-    "신청 기간: 상시신청"
+    "봉화군은 친환경 농가 확대를 위해 필요한 자재 구입을 지원합니다.",
+    "봉화군에 주소를 두고 친환경농산물 인증을 받은 농업인이 대상입니다.",
+    "상시 신청이 가능하며 주소지 관할 읍면사무소에 방문하여 신청할 수 있습니다."
   ],
   "title": "친환경 인증 농가 확대 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

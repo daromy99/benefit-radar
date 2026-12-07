@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 함양군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,30 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "신청일 기준으로 부부 중 1명이 6개월 이상 함양군에 주소를 두고 거주한 예비부부 및 혼인신고 3년 이내 신혼부부"
+  "documents": [
+    "예비신혼부부: 예식장 계약서 또는 청첩장",
+    "신혼부부: 혼인관계증명서 또는 등본",
+    "통장사본 1부",
+    "신분증",
+    "검진비 영수증 1부 (서비스 신청 후 제출)",
+    "검진비 세부내역 영수증 1부 (서비스 신청 후 제출)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "신청일 기준으로 부부 중 1명이 6개월 이상 함양군에 주소를 두고 거주하는 예비부부",
+    "혼인신고 3년 이내 신혼부부"
+  ],
+  "enrichedHash": "926edcd35ec843bc",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "예비신혼부부건강검진비지원",
   "howToApply": [
-    "방문신청"
+    "관할 보건소 방문 신청"
   ],
   "id": "gov24-546000000108",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +58,10 @@
   "sourceId": "546000000108",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 함양군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 신청일 기준으로 부부 중 1명이 6개월 이상 함양군에 주소를 두고 거주한 예비부부 및 혼인신고 3년 이내 신혼부부에게 건강검진비 지원",
-    "신청 기간: 상시신청"
+    "경상남도 함양군에서 예비 및 신혼부부를 위한 건강검진비를 지원합니다.",
+    "신청일 기준으로 부부 중 1명이 6개월 이상 함양군에 주소를 두고 거주해야 합니다.",
+    "지원 금액은 최대 30만원 한도 내로 여성 20만원, 남성 10만원입니다."
   ],
   "title": "예비(신혼)부부 건강검진비 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

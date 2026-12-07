@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 남해군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,20 +20,22 @@
   ],
   "documents": [],
   "eligibility": [
-    "건강보험 지역가입자로 월별보험료가 보건복지부장관 고시 월별 보험료 하한액 이하인 노인, 장애인, 한부모, 조손, 소년소녀 가장 등 저소득 주민"
+    "건강보험 지역가입자로 월별보험료가 보건복지부장관 고시 월별 보험료 하한액 이하인 노인, 장애인, 한부모, 조손, 소년소녀 가장 등 저소득 주민",
+    "월 보험료 산정금액이 22,800원(건보20,160+장기요양2,640원) 이하인 노인, 장애인세대 등 저소득주민"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "85386ad96e638eed",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득층국민건강보험료지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "국민건강보험공단에서 대상자별 지원금액 직접 요청"
   ],
   "id": "gov24-543000000111",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +54,10 @@
   "sourceId": "543000000111",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 남해군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지역가입자 중 월 보험료 산정금액이 22,800원(건보20,160+장기요양2,640원) 이하인 노인, 장애인세대 등 저소득주민",
-    "신청 기간: 상시신청"
+    "경상남도 남해군에서 저소득층 국민건강보험료를 지원합니다.",
+    "월 보험료 산정금액이 22,800원 이하인 노인 및 장애인세대 등의 저소득 주민이 대상입니다.",
+    "개인 신청 절차는 없으며 국민건강보험공단에서 직접 지원금액을 요청합니다."
   ],
   "title": "저소득층 국민건강보험료 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

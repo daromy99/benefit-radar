@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 거제시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,21 +18,29 @@
   ],
   "documents": [],
   "eligibility": [
-    "지원대상: 열린어린이집으로 선정된 정부미지원 어린이집에 해당 월 10일 현재 근무하고 있는 원장 및 담임교사",
-    "지원금액: 1인 월 30천원"
+    "열린어린이집으로 선정된 정부미지원 어린이집에 해당 월 10일 현재 근무하고 있는 원장 및 담임교사"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "465f3ca901b6368e",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "1인 월 30천원입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "열린어린이집보육교직원근무수당지원",
   "howToApply": [
-    "기타 온라인신청"
+    "보육통합정보시스템(https://cpms.childcare.go.kr/loginF2.jsp)에서 어린이집(원장) 신청"
   ],
   "id": "gov24-537000000220",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +59,10 @@
   "sourceId": "537000000220",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 거제시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○시설개방 프로그램을 실시하는 열린어린이집에 대한 인센티브 부여",
-    "신청 기간: 상시신청"
+    "경상남도 거제시에서 열린어린이집 보육교직원 근무수당을 지원합니다.",
+    "시설개방 프로그램을 실시하는 열린어린이집에 인센티브를 부여합니다.",
+    "보육통합정보시스템을 통해 상시 신청할 수 있습니다."
   ],
   "title": "열린어린이집 보육교직원 근무수당 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

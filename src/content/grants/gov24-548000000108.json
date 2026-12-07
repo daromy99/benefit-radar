@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 합천군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,29 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "관내 주소지 365안심병동 입원환자 중 65세이상, 의료급여 수급자, 차상위계층"
+  "documents": [
+    "관내 주소지(주민등록증 등)",
+    "365안심병동 입원환자 중 65세이상, 의료급여수급자 관련 증빙",
+    "지원신청서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "관내 주소지 365안심병동 입원환자 중 65세 이상",
+    "의료급여 수급자",
+    "차상위계층"
+  ],
+  "enrichedHash": "9bcbab3af4b00d63",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "365안심병동사업간병료지원",
   "howToApply": [
-    "방문신청"
+    "지원신청서 작성",
+    "365안심병동사업 병원에 입원 시 방문 제출"
   ],
   "id": "gov24-548000000108",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +57,10 @@
   "sourceId": "548000000108",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 합천군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 365안심병동사업 간병료 본인부담금 50% 지원",
-    "신청 기간: 상시신청"
+    "경상남도 합천군에서 365안심병동 사업 간병료 본인부담금 50%를 지원합니다.",
+    "상시 신청이 가능하며 방문 신청으로 진행됩니다.",
+    "자세한 사항은 공식 공고에서 최종 확인하시기 바랍니다."
   ],
   "title": "365안심병동 사업 간병료 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

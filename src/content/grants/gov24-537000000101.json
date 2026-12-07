@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 거제시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "신생아의 부 또는 모가 장애인으로 출산한 세대(산모가 신생아 출생일을 기준으로 1년 전부터 신청일 현재까지 거제시에 주민등록을 두어야 함)"
+  "documents": [
+    "장애인가정출산비원금 지원신청서",
+    "출생증명서(주민등록상 출생신고가 되어 있지 않는 경우)",
+    "통장 사본 1부"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "신생아의 부 또는 모가 장애인으로 출산한 세대",
+    "산모가 신생아 출생일을 기준으로 1년 전부터 신청일 현재까지 거제시에 주민등록을 두어야 함"
+  ],
+  "enrichedHash": "cb049030423c9c93",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "장애정도가 심한 장애 150만원, 심하지 않은 장애 1인당 100만원입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인가정출산비지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "주소지 관할 읍면동 주민센터 방문 신청"
   ],
   "id": "gov24-537000000101",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +66,10 @@
   "sourceId": "537000000101",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 거제시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 신생아의 부 또는 모가 장애인으로 출산한 세대(산모가 신생아 출생일을 기준으로 1년 전부터 신청일 현재까지 거제시에 주민등록을 두어야 함)",
-    "신청 기간: 상시신청"
+    "거제시 장애인가정 출산비 지원사업은 신생아의 부 또는 모가 장애인인 출산 세대를 대상으로 합니다.",
+    "지원 금액은 장애 정도가 심한 장애 150만원, 심하지 않은 장애 1인당 100만원입니다.",
+    "상시로 주소지 관할 읍면동 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "거제시 장애인가정 출산비 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

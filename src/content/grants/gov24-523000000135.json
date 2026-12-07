@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 예천군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "신청일 현재 예천군에 주소를 둔「국가유공자 등 예우 및 지원에 관한 법률」 제4조 제1항 제1호에서 제18호까지의 대상자 및 유족(선순위자 1명)"
+  "documents": [
+    "국가보훈대상자 증 등 증빙서류 사본 1부",
+    "대상자와의 관계를 증명할 수 있는 서류 1부 (본인이 신청하지 못하는 경우)",
+    "계좌번호가 기재된 통장사본 1부"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "신청일 현재 예천군에 주소를 둔 「국가유공자 등 예우 및 지원에 관한 법률」 제4조제1항제1호에서 제18호까지의 대상자 및 유족(선순위자 1명)"
+  ],
+  "enrichedHash": "b60aafc8550a89c9",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "신청한 날이 속하는 달부터 지급됩니다.",
+      "q": "언제부터 수당이 지급되나요?"
+    },
+    {
+      "a": "월 10만원이며 분기별 지급됩니다.",
+      "q": "얼마의 금액이 어떻게 지급되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국가보훈대상자보훈명예수당지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "주소지 관할 읍면 행정복지센터에 방문하여 신청"
   ],
   "id": "gov24-523000000135",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "523000000135",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 예천군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상자 : 신청일 현재 예천군에 주소를 둔「국가유공자 등 예우 및 지원에 관한 법률」 제4조제1항제1호에서 제18호까지의 대상자 및 유족(선순위자 1명)",
-    "신청 기간: 상시신청"
+    "경상북도 예천군은 국가보훈대상자를 위한 보훈명예수당 지원 사업을 상시신청으로 받고 있습니다.",
+    "신청일 현재 예천군에 주소를 둔 국가유공자 등 및 유족(선순위자 1명)을 지원합니다.",
+    "지원 금액은 월 10만원이며 분기별로 지급되고, 신청한 날이 속하는 달부터 지급됩니다."
   ],
   "title": "국가보훈대상자 보훈명예수당 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

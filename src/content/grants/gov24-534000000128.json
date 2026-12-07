@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 사천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,30 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "협약병원에서 진단검사 또는 감별검사가 필요한 자 중에서",
-    "소득재산 조사 중위소득 120% 이하에 해당하며 장애인의료비 지원 대상자는 검진비 지원 제외"
+  "documents": [
+    "치매검사비 지원 신청서",
+    "소득재산조사 동의서",
+    "행정정보공동이용 사전 동의서",
+    "대상자가 관할 치매안심센터에 등록되어 있지 않은 경우 주민등록 등본"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "eligibility": [
+    "협약병원에서 진단검사 또는 감별검사가 필요한 자 중에서 치매로 진단받지 않은 만 60세이상 건강보험료 중위소득 기준 120% 이하에 해당되는 자"
+  ],
+  "enrichedHash": "c3938f6b2eb83f72",
+  "exclusions": [
+    "장애인의료비 지원 대상자는 검진비 지원 제외"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "치매검사비지원",
   "howToApply": [
-    "신청불필요"
+    "협약병원에서 진단검사 또는 감별검사 시행",
+    "주소지 관할 치매안심센터에 비용청구"
   ],
   "id": "gov24-534000000128",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +58,10 @@
   "sourceId": "534000000128",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 사천시에서 안내하는 지원사업입니다.",
-    "지원 내용: 협약병원에서 진단검사 또는 감별검사가 필요한 자 중에서",
-    "신청 기간: 상시신청"
+    "경상남도 사천시에서 치매검사비지원을 상시신청으로 진행합니다.",
+    "협약병원에서 진단검사 또는 감별검사가 필요한 자 중 만 60세 이상 건강보험료 중위소득 기준 120% 이하에 해당되는 자를 대상으로 합니다.",
+    "협약병원에서 진단검사 또는 감별검사 시행 후 주소지 관할 치매안심센터에 비용을 청구합니다."
   ],
   "title": "치매검사비지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 창녕군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,30 @@
   ],
   "documents": [],
   "eligibility": [
-    "관내 학교 학생"
+    "관내 학교 학생",
+    "예·체능대회 입상자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "9837c4ae1ae240c8",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "예체능 대회입상자 1인당 50~100만원 지급입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "인재육성장학금예체능대회입상자",
   "howToApply": [
-    "방문신청"
+    "학교를 통해 방문 신청"
   ],
   "id": "gov24-541000000111",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +60,10 @@
   "sourceId": "541000000111",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 창녕군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 예체능 대회입상자 1인당 50~100만원 지급",
-    "신청 기간: 상시신청"
+    "경상남도 창녕군에서 인재육성 장학금(예·체능대회 입상자) 신청을 받습니다.",
+    "관내 학교 학생 중 예체능 대회 입상자에게 1인당 50~100만원을 지급합니다.",
+    "상시로 학교를 통해 방문 신청할 수 있습니다."
   ],
   "title": "인재육성 장학금(예·체능대회 입상자)",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 의령군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,22 +17,36 @@
     "cash",
     "housing"
   ],
-  "documents": [],
-  "eligibility": [
-    "2년 이내 귀농·귀촌, 세대원 2명이상이 전입한 세대"
+  "documents": [
+    "세대주: 주민등록 등본",
+    "세대원: 주민등록 초본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "2년 이내 귀농·귀촌",
+    "세대원 2명이상이 전입한 세대"
+  ],
+  "enrichedHash": "06d2b0f368ed460a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "최대 200만원/동 (자부담 50%)입니다.",
+      "q": "빈집개량 지원금은 얼마인가요?"
+    },
+    {
+      "a": "주택설계비 150만원을 지원하며, 관내 설계사무소 이용 시 50만원 추가 감면 협약이 있습니다.",
+      "q": "건축설계비는 얼마나 지원되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "귀농귀촌빈집개량및설계비지원",
   "howToApply": [
-    "방문신청"
+    "귀농귀촌인 빈집개량: 매년 1.1.~1.31. 해당 읍면사무소 방문 신청",
+    "귀농귀촌인 건축설계비 지원: 매년 1.1.부터 의령군청 도시재생과 선착순 방문 신청"
   ],
   "id": "gov24-539000000104",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +65,10 @@
   "sourceId": "539000000104",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 의령군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 귀농귀촌인 빈집개량",
-    "신청 기간: 상시신청"
+    "의령군에서 귀농·귀촌인을 대상으로 빈집개량 및 설계비를 지원합니다.",
+    "2년 이내 귀농·귀촌하고 세대원 2명 이상이 전입한 세대가 신청할 수 있습니다.",
+    "방문 신청을 통해 접수하며 자세한 사항은 공식 공고에서 최종 확인이 필요합니다."
   ],
   "title": "귀농·귀촌 빈집개량 및 설계비 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

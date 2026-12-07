@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 함안군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,24 +20,31 @@
   ],
   "documents": [],
   "eligibility": [
-    "3대이상 가정 효도수당 지원",
-    "주민등록 95세 이상 중 함안군 내 동일주소지 등록된 1년 이상 실제거주 2대 이상 가정",
-    "주민등록 80세 이상 중 함안군 내 동일주소지 등록된 1년 이상 실제거주 3대 이상 가정",
-    "어르신건강장려금(검진)사업",
-    "만65세 이상 의료급여수급권자 또는 차상위계층 중 희망자"
+    "주민등록 95세 이상 중 함안군 내 동일주소지 등록된 1년 이상 실제거주 2대 이상 가정 (3대이상 가정 효도수당 지원 대상)",
+    "주민등록 80세 이상 중 함안군 내 동일주소지 등록된 1년 이상 실제거주 3대 이상 가정 (3대이상 가정 효도수당 지원 대상)",
+    "만65세 이상 의료급여수급권자 또는 차상위계층 중 희망자 (어르신건강장려금(검진)사업 대상)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b15caab59a5decf2",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "읍·면 주민센터에 방문하여 신청할 수 있습니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "어르신건강장려금검진지원",
   "howToApply": [
-    "방문신청"
+    "읍·면 주민센터 방문 접수"
   ],
   "id": "gov24-540000000124",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -56,10 +63,10 @@
   "sourceId": "540000000124",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 함안군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 어르신건강장려금(검진)사업 : 보건소 내원을 통한 노인건강진단 실시",
-    "신청 기간: 상시신청"
+    "경상남도 함안군에서 어르신건강장려금(검진) 지원 사업을 상시 신청으로 진행합니다.",
+    "보건소 내원을 통해 노인건강진단 실시를 지원합니다.",
+    "읍·면 주민센터를 방문하여 신청할 수 있습니다."
   ],
   "title": "어르신건강장려금(검진) 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

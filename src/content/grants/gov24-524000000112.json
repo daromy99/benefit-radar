@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 봉화군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,34 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "지원대상임산물(표고, 오미자, 송이, 산양삼 등)재배 임가"
+  "documents": [
+    "봉화군 보조금 지원 신청서(사업계획서 포함)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "지원대상 임산물(표고, 오미자, 송이, 산양삼 등) 재배 임가"
+  ],
+  "enrichedHash": "12ea4b14e8cd91b8",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "단기소득 임산물 포장재 구입비의 50%를 지원합니다.",
+      "q": "지원 비율은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임산물포장재지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "봉화군청(산림소득자원과) 방문신청"
   ],
   "id": "gov24-524000000112",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +62,10 @@
   "sourceId": "524000000112",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 봉화군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 단기소득 임산물 포장재 구입비 50% 지원",
-    "신청 기간: 상시신청"
+    "경상북도 봉화군에서 단기소득 임산물 포장재 구입비를 지원합니다.",
+    "표고, 오미자, 송이, 산양삼 등을 재배하는 임가가 대상입니다.",
+    "포장재 구입비의 50%를 지원합니다."
   ],
   "title": "임산물 포장재 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

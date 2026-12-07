@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 창녕군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "전입일을 기준으로 2년 이전부터 다른 시․군․구에 주민등록을 하고 있다가 군내에 전입신고를 한 현역병(전환복무 포함)",
-    "※ 간부 군인, 전입정착금 지원대상자는 제외"
+  "documents": [
+    "휴가증"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "eligibility": [
+    "전입일을 기준으로 2년 이전부터 다른 시․군․구에 주민등록을 하고 있다가 군내에 전입신고를 한 현역병(전환복무 포함)"
+  ],
+  "enrichedHash": "31af81cb85346234",
+  "exclusions": [
+    "간부 군인",
+    "전입정착금 지원대상자"
+  ],
+  "faq": [
+    {
+      "a": "휴가일 기준 1년 1회 20만원이 지원됩니다.",
+      "q": "휴가비는 얼마나 지원되나요?"
+    },
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청은 언제 할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전입현역병휴가비",
   "howToApply": [
-    "방문신청"
+    "방문신청: 주소지 읍면사무소(신분증 지참)"
   ],
   "id": "gov24-541000000153",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +64,10 @@
   "sourceId": "541000000153",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 창녕군에서 안내하는 지원사업입니다.",
-    "지원 내용: 휴가비 1년 1회 20만원(휴가일 기준)",
-    "신청 기간: 상시신청"
+    "경상남도 창녕군은 전입현역병 휴가비 지원사업을 상시 신청받고 있습니다.",
+    "지원 대상은 전입일 기준 2년 이전부터 다른 시·군·구에 주민등록을 두었다가 창녕군으로 전입신고한 현역병입니다.",
+    "지원 내용으로 휴가일 기준 1년 1회 20만 원의 휴가비를 지급합니다."
   ],
   "title": "전입현역병 휴가비",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

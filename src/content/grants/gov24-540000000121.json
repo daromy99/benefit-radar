@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 함안군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,33 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신분증(주민등록증, 운전면허증, 복지카드, 여권 중 1)"
+  ],
   "eligibility": [
     "전동휠체어, 스쿠터, 수동휠체어 최종 구입일로부터 1년을 경과하여 사용 중인 관내 등록 장애인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "6fbb2730f81f7abd",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "총 수리비의 80%를 지원하며, 기초생활수급자 및 차상위계층 장애인은 1인 400천 원 이내, 일반 장애인은 1인 300천 원 이내로 지원됩니다. 출장비는 3만원 이내입니다.",
+      "q": "지원 범위와 금액은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인휠체어등보조기기수리비지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터에 방문하여 신청"
   ],
   "id": "gov24-540000000121",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +61,10 @@
   "sourceId": "540000000121",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 함안군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 1년을 경과하여 전동휠체어, 전동스쿠터, 수동휠체어를 사용하고 있는 관내 등록장애인에게 부품교체, 수리비, 출장비(3만원 이내) 지원[총 수리비의 80% 지원]",
-    "신청 기간: 상시신청"
+    "경상남도 함안군에서 장애인 휠체어 등 보조기기 수리비를 지원합니다.",
+    "전동휠체어, 전동스쿠터, 수동휠체어를 구입일로부터 1년 넘게 사용 중인 관내 등록장애인이 대상입니다.",
+    "총 수리비의 80%를 지원하며 방문 신청으로 상시 접수할 수 있습니다."
   ],
   "title": "장애인 휠체어 등 보조기기 수리비 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

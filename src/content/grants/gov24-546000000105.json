@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 함양군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -22,18 +22,19 @@
   "eligibility": [
     "「아동복지법」제3조에 의거 가정위탁 보호대상아동"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "81a61074b14f3bbc",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "가정위탁아동양육비지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "주민센터: 아동을 보호 및 양육하는 위탁가정(대리양육,친·인척, 일반)에서 해당 읍면동 방문",
+    "시군구: 함양군청 방문"
   ],
   "id": "gov24-546000000105",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +53,10 @@
   "sourceId": "546000000105",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 함양군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 가정 위탁아동 양육비 30-50만원 지원(매월)",
-    "신청 기간: 상시신청"
+    "경상남도 함양군에서 가정위탁아동 양육비를 지원합니다.",
+    "아동을 보호 및 양육하는 위탁가정에 매월 30-50만원을 지원합니다.",
+    "상시로 신청할 수 있습니다."
   ],
   "title": "가정위탁아동 양육비  지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

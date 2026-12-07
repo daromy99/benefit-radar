@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 통영시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "부 또는 모가 신생아 출생일 기준으로 6개월 전부터 신청일 현재까지 계속하여 시(市)에 주민등록이 되어 있고 실제 거주하면서 신생아의 주민등록을 시(市)에 등재한 부 또는 모"
+  "documents": [
+    "출생증명서",
+    "통장사본",
+    "주민등록 초본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "부 또는 모가 신생아 출생일 기준으로 6개월 전부터 신청일 현재까지 계속하여 시(市)에 주민등록이 되어 있고 실제 거주하는 자",
+    "신생아의 주민등록을 시(市)에 등재한 부 또는 모"
+  ],
+  "enrichedHash": "79137e34975a8ea6",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출산지원금지원",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 읍면동 주민센터 방문 신청"
   ],
   "id": "gov24-533000000110",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +57,10 @@
   "sourceId": "533000000110",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 통영시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상 : 부 또는 모가 신생아 출생일 기준으로 6개월 전부터 신청일 현재까지 계속하여 시(市)에 주민등록이 되어 있고 실제 거주하면서 신생아의 주민등록을 시(市)에 등재한 부 또는 모",
-    "신청 기간: 상시신청"
+    "경상남도 통영시에서 출산지원금을 상시 신청받습니다.",
+    "부 또는 모가 신생아 출생일 기준 6개월 전부터 신청일까지 통영시에 주민등록을 두고 거주해야 합니다.",
+    "신생아의 주민등록을 통영시에 등재한 부 또는 모가 신청할 수 있습니다."
   ],
   "title": "출산지원금 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 밀양시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "밀양시 거주 난임부부 시술비 지원 대상자 중 해당 지원회차의 정부지원 범위 외 본인부담금에 대해 90% 추가지원(26. 8. 20.일자 이후 발급된 결정통지서의 경우 비급여도 포함.)"
+  "documents": [
+    "원외약 처방전",
+    "약제비 영수증 또는 약봉투(약제명과 금액 기재, 카드전표 아님)",
+    "통장사본(본인명의)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "밀양시 거주 난임부부 시술비 지원 대상자 중 해당 지원회차의 정부지원 범위 외 본인부담금 발생 대상"
+  ],
+  "enrichedHash": "aa403a032e8228c1",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "난임부부난임시술약제비지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "시술 완료 후 관련 서류를 첨부하여 1개월 이내에 청구합니다.",
+    "온라인 신청: 정부24에서 본인인증 후 구비서류 첨부",
+    "방문 신청: 밀양시보건소 모자보건실(평일 9~18시, 12~13시 점심시간 제외)"
   ],
   "id": "gov24-536000000607",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +56,10 @@
   "sourceId": "536000000607",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 밀양시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원내용",
-    "신청 기간: 상시신청"
+    "밀양시에 거주하는 난임부부 시술비 지원 대상자에게 정부지원 범위 외 본인부담금의 90%를 추가 지원합니다.",
+    "난임시술 관련 원외약 처방을 받은 경우 정부지원금액 한도 내에서 약제비를 지원받을 수 있습니다.",
+    "신청은 상시 가능하며 시술 완료 후 1개월 이내에 온라인 또는 방문하여 청구해야 합니다."
   ],
   "title": "밀양시 난임부부 난임시술(약제비) 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

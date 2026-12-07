@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 하동군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,12 +16,16 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "전입일 기준으로 2년 이상 계속하여 다른 시ㆍ군ㆍ구에 주민등록을 두고 있다가",
-    "전입 신고 하여 3개월 이상 군에 거주하는 자 중 부모와 전입하여 군내 중ㆍ고등학교에 재학하는 학생"
+  "documents": [
+    "신청서",
+    "통장사본 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "전입일 기준으로 2년 이상 계속하여 다른 시ㆍ군ㆍ구에 주민등록을 두고 있다가 전입 신고 하여 3개월 이상 하동군에 거주하는 자",
+    "부모와 전입하여 군내 중ㆍ고등학교에 재학하는 학생",
+    "최초 1회에 한하여 지원"
+  ],
+  "enrichedHash": "340f846f9db1d803",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
@@ -30,9 +34,9 @@
     "방문신청"
   ],
   "id": "gov24-544000000130",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +55,10 @@
   "sourceId": "544000000130",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 하동군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 중학생 30만원 · 고등학생 50만원",
-    "신청 기간: 상시신청"
+    "경상남도 하동군에서 전입학생지원금을 상시 신청받습니다.",
+    "군내 중·고등학교에 재학하는 학생에게 최초 1회에 한하여 지원합니다.",
+    "중학생은 30만 원, 고등학생은 50만 원을 지원합니다."
   ],
   "title": "전입학생지원금",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

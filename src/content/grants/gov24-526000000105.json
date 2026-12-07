@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 울릉군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,30 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "울릉군에 선적항을 두고 관계법령에 의거 어업허가 또는 면허를 득한 어선어업인으로서, 외국인 선원을 고용하고 선원 거주 목적으로 울릉군 관내의 숙소를 임대한 자"
+  "documents": [
+    "개인정보 수집 이용 및 제공 동의서",
+    "외국인 선원 숙소 지원 신청서",
+    "임대차 계약서 사본",
+    "외국인선원 고용계약서 사본",
+    "임대인 통장사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "울릉군에 선적항을 둠",
+    "관계법령에 의거 어업허가 또는 면허를 득한 어선어업인",
+    "외국인 선원을 고용하고 선원 거주 목적으로 울릉군 관내의 숙소를 임대한 자"
+  ],
+  "enrichedHash": "cec7ecb24d5d9e23",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "외국인선원숙소지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청 (접수처: 울릉군 수산업협동조합)"
   ],
   "id": "gov24-526000000105",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +58,10 @@
   "sourceId": "526000000105",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 울릉군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 대상 : 울릉군에 선적항을 두고 관계법령에 의거 어업허가 또는 면허를 득한 어선어업인으로서 외국인 선원을 고용하고 선원 거주 목적으로 울릉군 관내의 숙소를 임대한 자",
-    "신청 기간: 상시신청"
+    "울릉군에 선적항을 두고 어업허가 또는 면허를 받은 어선어업인을 대상으로 합니다.",
+    "외국인 선원 고용을 위해 울릉군 관내 숙소를 임대한 경우 임대료 일부를 지원합니다.",
+    "상시 신청이 가능하며 방문을 통해 접수할 수 있습니다."
   ],
   "title": "외국인 선원 숙소 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

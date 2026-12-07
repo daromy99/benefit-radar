@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 함안군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "인공수정증명서"
+  ],
   "eligibility": [
     "인공수정사 및 수의사가 인공수정을 한 농가",
     "아시랑보리한우 브랜드 계열 참여 회원농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "2911e92c8fe78b10",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "암소 인공수정료 두당 25,000원이 지원됩니다.",
+      "q": "인공수정료는 얼마를 지원받을 수 있나요?"
+    },
+    {
+      "a": "육질 및 육량등급 1+A,B,C는 200,000원, 1++A,B,C는 300,000원의 장려금이 지원됩니다.",
+      "q": "장려금은 어떻게 지급되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "한우경쟁력강화지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터 방문 신청",
+    "함안축산농협 방문 신청"
   ],
   "id": "gov24-540000000132",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +63,10 @@
   "sourceId": "540000000132",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 함안군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 암소 인공수정료 두당 25,000원 지원",
-    "신청 기간: 상시신청"
+    "경상남도 함안군에서 한우 경쟁력 강화 지원사업을 상시 신청받습니다.",
+    "암소 인공수정료를 두당 25,000원 지원하고, 등급에 따라 장려금을 지원합니다.",
+    "거주지 관할 읍면동 주민센터 또는 함안축산농협에 방문하여 신청할 수 있습니다."
   ],
   "title": "한우 경쟁력 강화 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

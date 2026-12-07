@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 김해시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,19 @@
   "eligibility": [
     "장애인연금을 수급하는 기초생계, 의료급여 수급자 중 2급 및 3급 중복 등록장애인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e5b14b68e7a43f90",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "중증장애인급여지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "신규 대상자 미선정으로 신청받지 않음"
   ],
   "id": "gov24-535000000171",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +52,10 @@
   "sourceId": "535000000171",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 김해시에서 안내하는 지원사업입니다.",
-    "지원 내용: 2016년 이전 장애인연금을 수급하는 재가기초생활수급자 중 장애정도가 심한 장애인( 기존 2급~중복3급)에게 추가비용 지원",
-    "신청 기간: 개인 신청절차 없음"
+    "2016년 이전 장애인연금을 수급하는 재가기초생활수급자 중 장애정도가 심한 장애인에게 추가비용을 지원합니다.",
+    "장애인연금을 수급하는 기초생계 및 의료급여 수급자 중 2급 및 3급 중복 등록장애인이 지원 대상입니다.",
+    "신규 대상자 미선정으로 개인 신청 절차가 없으며 신청을 받지 않습니다."
   ],
   "title": "중증장애인 급여 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 함안군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신청자의 신분증",
+    "통장사본",
+    "태아기형아 검사결과지(1차 or 2차)"
+  ],
   "eligibility": [
     "관내 보건소 등록 임산부"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "af08c61452a3dce4",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "1회 50,000원 정액 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "태아기형아검사비지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "관할 보건소 방문 신청"
   ],
   "id": "gov24-540000000125",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +65,10 @@
   "sourceId": "540000000125",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 함안군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 1회 50,000원 정액 지원",
-    "신청 기간: 상시신청"
+    "경상남도 함안군에서 태아 기형아검사비 지원 사업을 상시신청으로 진행합니다.",
+    "관내 보건소에 등록된 임산부를 대상으로 1회 50,000원을 정액 지원합니다.",
+    "신청은 관할 보건소 방문을 통해 가능합니다."
   ],
   "title": "태아 기형아검사비 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

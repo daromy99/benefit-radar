@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 울릉군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "병원비영수증",
+    "통장사본"
+  ],
   "eligibility": [
     "기초수급자 및 차상위본인부담경감자 중 희귀난치성질환자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "cd73a206744ca627",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "희귀난치성질환자수진교통비지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "거주지 관할 주민센터에 방문",
+    "구비서류 제출"
   ],
   "id": "gov24-526000000103",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +54,10 @@
   "sourceId": "526000000103",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 울릉군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 저소득 희귀난치성질환자 병원 수진시 교통비 지원",
-    "신청 기간: 상시신청"
+    "경상북도 울릉군에서 저소득 희귀난치성질환자를 대상으로 병원 수진 시 교통비를 지원합니다.",
+    "기초수급자 및 차상위본인부담경감자 중 희귀난치성질환자가 신청할 수 있습니다.",
+    "신청기간은 상시신청이며 거주지 관할 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "희귀난치성질환자 수진 교통비 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

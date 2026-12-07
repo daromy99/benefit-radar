@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 예천군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,30 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "주민등록등본",
+    "경북다복희망카드(소지)"
+  ],
   "eligibility": [
     "다자녀 가정"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "395332c7444be691",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "골프연습장사용료감면",
   "howToApply": [
-    "방문신청"
+    "서류 지참 후 방문 신청"
   ],
   "id": "gov24-523000000568",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +60,10 @@
   "sourceId": "523000000568",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 예천군에서 안내하는 지원사업입니다.",
-    "지원 내용: 다자녀 가정의 체육시설 이용료 감면",
-    "신청 기간: 상시신청"
+    "예천군에서 다자녀 가정의 골프연습장 등 체육시설 사용료를 감면합니다.",
+    "상시 신청이 가능하며 방문하여 접수할 수 있습니다.",
+    "주민등록등본과 경북다복희망카드(소지 시) 등의 서류가 필요합니다."
   ],
   "title": "예천군 골프연습장 사용료 감면",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

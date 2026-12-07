@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 봉화군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "봉화한약우 사육농가, 참품한우 출하 농가"
+  "documents": [
+    "출하내역 확인"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "봉화한약우 사육농가",
+    "참품한우 출하 농가"
+  ],
+  "enrichedHash": "480a700a4de9d375",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "봉화한우고급육생산지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "축협 위탁사업"
   ],
   "id": "gov24-524000000167",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +54,10 @@
   "sourceId": "524000000167",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 봉화군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 한약우전용사료, 생산장려금, 한우거세시술비, 혈통등록 간접 지원",
-    "신청 기간: 상시신청"
+    "봉화한우 고급육 생산을 지원하는 사업입니다.",
+    "봉화한약우 사육농가와 참품한우 출하 농가를 대상으로 합니다.",
+    "개인 신청 절차 없이 축협 위탁사업으로 진행됩니다."
   ],
   "title": "봉화한우 고급육 생산 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

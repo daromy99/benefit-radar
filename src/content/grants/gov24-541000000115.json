@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 창녕군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,39 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "사업신청서",
+    "건축물대장",
+    "주민등록등본",
+    "주택용(주택, 일반시설), 임업 농업용, 상업용, 주민편의 사회복지용임을 확인할 수 있는 서류(주택 신축을 목적으로 건축허가 등을 받은 경우 허가 등 관련 서류로 대체 가능) 또는 거주 확인",
+    "임대인 경우, 임차인 동의 확인"
+  ],
   "eligibility": [
     "목재펠릿보일러, 난로 설치 희망하는 자(1세대 당 1대 / 1시설 당 1대)",
-    "산림청 보급대상 제품에 한하여 지원하며, 기존 화목보일러는 철거하여야 함"
+    "산림청 보급대상 제품에 한하여 지원",
+    "기존 화목보일러는 철거하여야 함"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "dd5ce427a02b3a9a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "보일러와 난로 모두 등록제품 보급단가를 기준으로 국비 30%와 지방비 40%를 지원하며, 난로는 최대 150만원까지 지원하고 그 외는 자부담입니다. 보일러는 30%가 자부담입니다.",
+      "q": "지원 비율은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "목재펠릿연소기보일러난로보급지원",
   "howToApply": [
-    "방문신청"
+    "창녕군청 산림녹지과 또는 읍면사무소 방문"
   ],
   "id": "gov24-541000000115",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +67,10 @@
   "sourceId": "541000000115",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 창녕군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○보일러: 등록제품 보급단가 기준",
-    "신청 기간: 상시신청"
+    "경상남도 창녕군에서 목재펠릿 연소기(보일러, 난로) 보급 지원 사업을 상시신청으로 진행합니다.",
+    "지원대상은 목재펠릿보일러 및 난로 설치를 희망하는 자로 1세대당 1대, 1시설당 1대 지원합니다.",
+    "신청방법은 창녕군청 산림녹지과 또는 읍면사무소에 방문하여 접수할 수 있습니다."
   ],
   "title": "목재펠릿 연소기(보일러, 난로) 보급 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 울진군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "주민등록 주소가 울진인 모든 군민(외국인 등록대장에 등록된 외국인도 포함)"
+  "documents": [
+    "청구서 및 필요서류"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "주민등록 주소가 울진인 모든 군민",
+    "외국인 등록대장에 등록된 외국인"
+  ],
+  "enrichedHash": "1a484d7c86cbe3b4",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "한국지방재정공제회(1577-5939)로 문의할 수 있습니다.",
+      "q": "문의는 어디로 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "군민안전보험",
   "howToApply": [
-    "직접입력"
+    "우편접수 (모든 담보 가능, 주소: 서울특별시 영등포구 선유로49길 23, 아이에스비즈타워2차 1206호 시민안전공제 민원센터)",
+    "이메일 또는 팩스접수 (아나필락시스 진단비, 화상수술비, 개물림사고응급실내원치료비, 개물림,부딪힘 사고 진단비, 야생동물 피해보상(치료비), 온열질환 진단비의 6개 담보에 한함 / 이메일: lofa@aoneis.com, 팩스: 0303-0945-6789)"
   ],
   "id": "gov24-525000000139",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "525000000139",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 울진군에서 안내하는 지원사업입니다.",
-    "지원 내용: 군민안전보험 담보 및 보장내용(총 36개 항목)",
-    "신청 기간: 상시신청"
+    "울진군에 주민등록 주소가 있는 모든 군민과 외국인 등록대장에 등록된 외국인이 대상입니다.",
+    "자연재해, 대중교통 이용, 농기계 사고 등 총 36개 항목의 군민안전보험 보장내용을 제공합니다.",
+    "상시신청 가능하며 한국지방재정공제회로 직접 신청할 수 있습니다."
   ],
   "title": "울진군 군민안전보험",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

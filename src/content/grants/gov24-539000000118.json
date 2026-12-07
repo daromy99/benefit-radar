@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 의령군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,30 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "관내에 6개월 이상 주민등록을 두고 관내 병원에 치매로 입원중인 의료급여 치매환자"
+  "documents": [
+    "신분증",
+    "지원신청서",
+    "주민등록등본",
+    "개인정보제공동의서",
+    "진료비영수증"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "관내에 6개월 이상 주민등록을 둔 자",
+    "관내 병원에 치매로 입원 중인 의료급여 치매환자"
+  ],
+  "enrichedHash": "f26f953181f93031",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "치매환자입원치료비지원",
   "howToApply": [
-    "방문신청"
+    "관할 보건소 치매안심센터 방문 신청",
+    "입원병원 방문 신청"
   ],
   "id": "gov24-539000000118",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +58,10 @@
   "sourceId": "539000000118",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 의령군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 관내 병원에서 입원치료 중인 의료급여 치매환자 대상으로 입원치료비 본인부담금 월10만원이내 연 3회 30만원 상한으로 지원",
-    "신청 기간: 상시신청"
+    "경상남도 의령군에서 치매환자 입원치료비 지원사업을 상시 신청받습니다.",
+    "관내 병원에서 입원치료 중인 의료급여 치매환자를 대상으로 합니다.",
+    "입원치료비 본인부담금을 월 10만 원 이내, 연 3회 30만 원 상한으로 지원합니다."
   ],
   "title": "치매환자 입원치료비 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 함양군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "주민등록상 함양군에 거주하는 75세 이상 고혈압, 당뇨병 환자(단, 혈압이나 혈당조절을 위한 약물처방이 있는경우)"
+  "documents": [
+    "신분증",
+    "통장사본",
+    "처방전",
+    "약제비영수증"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "주민등록상 함양군에 거주하는 75세 이상 고혈압, 당뇨병 환자",
+    "혈압이나 혈당조절을 위한 약물처방이 있는 경우"
+  ],
+  "enrichedHash": "c47313ad6e8e6250",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "질병당 월 5,000원 지원합니다.",
+      "q": "얼마나 지원받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "고혈압당뇨약제비지원",
   "howToApply": [
-    "방문신청"
+    "관할 보건기관(보건소, 보건지소, 보건진료소) 방문",
+    "구비서류(처방전, 약제비영수증, 신분증, 통장사본) 제출"
   ],
   "id": "gov24-546000000112",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +66,10 @@
   "sourceId": "546000000112",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 함양군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 주민등록상 함양군에 거주하는 75세 이상 고혈압·당뇨병 환자에게 약제비 일부 지원(단, 혈압이나 혈당조절을 위한 약물처방이 있는 경우)",
-    "신청 기간: 상시신청"
+    "경상남도 함양군 거주 75세 이상 고혈압·당뇨병 환자를 대상으로 약제비 일부를 지원합니다.",
+    "질병당 월 5,000원의 약제비가 지원되며, 상시 신청이 가능합니다.",
+    "관할 보건기관을 방문하여 신청할 수 있습니다."
   ],
   "title": "고혈압·당뇨 약제비 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

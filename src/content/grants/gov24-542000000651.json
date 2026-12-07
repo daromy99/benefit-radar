@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 고성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,25 +16,30 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "전입축하금 지원",
-    "전입일 기준 1년 이전부터 다른 시군구에 주민등록을 두고, 1명 이상 전입한 세대(신청 후 3개월 거주사실 확인 후 지급)",
-    "전입자 주민세, 재산세(주택분) 지원",
-    "전입일 기준 1년 이전부터 다른 시군구에 주민등록을 두고, 2명 이상 전입하여 1개월 이상 거주하고 있는 세대"
+  "documents": [
+    "인구증가시책 지원 신청서 및 개인정보 수집이용 동의서",
+    "행정정보 공동이용 동의서",
+    "주민등록등본",
+    "주민세 및 재산세(주택분) 세목별과세증명서 등 납부 확인 가능 서류(주민세 및 재산세 신청 시)",
+    "통장사본 및 신분증 사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "전입축하금 지원: 전입일 기준 1년 이전부터 다른 시군구에 주민등록을 두고, 1명 이상 전입한 세대(신청 후 3개월 거주사실 확인 후 지급)",
+    "전입자 주민세, 재산세(주택분) 지원: 전입일 기준 1년 이전부터 다른 시군구에 주민등록을 두고, 2명 이상 전입하여 1개월 이상 거주하고 있는 세대"
+  ],
+  "enrichedHash": "0d8ce3d66e7bc7e2",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전입축하금등지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "정부24 온라인 신청",
+    "해당 읍면사무소 방문"
   ],
   "id": "gov24-542000000651",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +58,10 @@
   "sourceId": "542000000651",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 고성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 전입축하금 지원",
-    "신청 기간: 상시신청"
+    "경상남도 고성군에서 전입축하금 및 전입자 주민세, 재산세(주택분) 지원 사업을 상시신청으로 운영합니다.",
+    "전입축하금은 전입일 기준 1년 이전부터 다른 시군구에 주민등록을 두고 1명 이상 전입한 세대를 대상으로 합니다.",
+    "신청은 정부24 온라인 신청 또는 해당 읍면사무소 방문을 통해 가능합니다."
   ],
   "title": "고성군 전입축하금 등 지원(경남)",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

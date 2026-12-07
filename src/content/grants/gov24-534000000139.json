@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 사천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,24 +16,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "19세~49세까지의 부부(2023.1.1.이후 혼인신고자)",
-    "혼인당사자 2명 모두 최근 6개월이상 사천시에 주민등록을 두고 실제 거주하는 자",
-    "(*단, 6개월 미만 시 6개월 경과 후 신청)"
+  "documents": [
+    "혼인관계증명서(상세) 1부",
+    "주민등록초본(주소이력 포함) 각 1부"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "19세~49세까지의 부부 (2023.1.1. 이후 혼인신고자)",
+    "혼인당사자 2명 모두 최근 6개월 이상 사천시에 주민등록을 두고 실제 거주하는 자 (단, 6개월 미만 시 6개월 경과 후 신청)"
+  ],
+  "enrichedHash": "8e44c4111ad98436",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "결혼축하금지원",
   "howToApply": [
-    "방문신청"
+    "주소지 읍면동 행정복지센터 및 시청 민원실 방문 신청"
   ],
   "id": "gov24-534000000139",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +54,10 @@
   "sourceId": "534000000139",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 사천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 결혼축하금 지원",
-    "신청 기간: 상시신청"
+    "경상남도 사천시에서 2023년 1월 1일 이후 혼인신고를 한 부부를 대상으로 결혼축하금을 지원합니다.",
+    "한 쌍당 100만 원 상당의 사천사랑상품권이 생애 1회 지급됩니다.",
+    "상시로 주소지 읍면동 행정복지센터 및 시청 민원실에서 방문 신청할 수 있습니다."
   ],
   "title": "결혼축하금 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

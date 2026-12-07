@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 봉화군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "봉화군에 부 또는 모와 함께 주민등록을 두고있는 5세 이하 출생아 및 전입아"
+  "documents": [
+    "신청서(개인정보제공 동의 포함)",
+    "통장사본",
+    "주민등록등본",
+    "가족관계증명서(주민등록등본으로 가족관계 확인이 어려울 경우)",
+    "신분증"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "봉화군에 부 또는 모와 함께 주민등록을 두고 있는 5세 이하 출생아 및 전입아"
+  ],
+  "enrichedHash": "f79b5265487fd8bf",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출산육아지원금지급",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 읍면동 주민센터에 방문 신청"
   ],
   "id": "gov24-524000000113",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +58,10 @@
   "sourceId": "524000000113",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 봉화군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 출산축하금 : 100만원",
-    "신청 기간: 상시신청"
+    "봉화군은 5세 이하 출생아 및 전입아를 대상으로 출산육아지원금을 상시 신청받습니다.",
+    "출산축하금으로 100만 원이 지급됩니다.",
+    "육아지원금은 순번에 따라 매월 10만 원에서 30만 원씩 5년간 60회 지급됩니다."
   ],
   "title": "출산육아지원금 지급",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

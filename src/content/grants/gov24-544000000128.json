@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 하동군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,12 +16,14 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "전입일 기준으로 2년 이상 계속하여 다른 시ㆍ군ㆍ구에 주민등록을 두고 있다가 전입 신고 하여 3개월 이상 군에 거주하는 사람",
-    "(단, 최초 1회에 한하여 지원하며, 2명 이상의 지원금은 동일 전입일을 기준으로 동일 세대 전입자를 기준으로한다.)"
+  "documents": [
+    "신청서",
+    "통장사본 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "전입일 기준으로 2년 이상 계속하여 다른 시ㆍ군ㆍ구에 주민등록을 두고 있다가 전입 신고 하여 3개월 이상 군에 거주하는 사람"
+  ],
+  "enrichedHash": "5be240ae2844c9b2",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
@@ -30,9 +32,9 @@
     "방문신청"
   ],
   "id": "gov24-544000000128",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +53,10 @@
   "sourceId": "544000000128",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 하동군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 전입한세대의 세대원수에 따라 지원금 지급",
-    "신청 기간: 상시신청"
+    "경상남도 하동군에서 전입세대의 세대원수에 따라 지원금을 지급합니다.",
+    "전입일 기준 2년 이상 다른 시·군·구에 있다가 전입 후 3개월 이상 거주한 사람이 신청할 수 있습니다.",
+    "신청은 방문으로 가능하며 신청서와 통장사본 등의 서류가 필요합니다."
   ],
   "title": "전입세대 지원금",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

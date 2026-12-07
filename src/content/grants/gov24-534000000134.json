@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 사천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,25 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "사천시에 출생신고한 출생아로 6개월 이상(180일 이상) 사천시에 주소를 두고 있는 부 또는 모"
+  "documents": [
+    "신분증"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "사천시에 출생신고한 출생아",
+    "출생일 기준 6개월(180일) 이상 사천시에 주소를 두고 있는 부 또는 모"
+  ],
+  "enrichedHash": "44f736e85914fb9b",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "산후조리비지원",
   "howToApply": [
-    "방문신청"
+    "출생 신고 시 읍면동 행정복지센터 방문 신청"
   ],
   "id": "gov24-534000000134",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "534000000134",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 사천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○대상: 사천시에 출생신고한 출생아로 출생일 기준 6개월(180일)이상 사천시에 주소를 두고 있는 부 또는 모",
-    "신청 기간: 상시신청"
+    "경상남도 사천시에서 산후조리비 지원 사업을 상시 신청받습니다.",
+    "사천시에 출생신고를 하고 출생일 기준 6개월 이상 주소를둔 부 또는 모가 대상입니다.",
+    "출생아당 100만 원을 지급하며 출생 신고 시 읍면동 행정복지센터에 방문하여 신청합니다."
   ],
   "title": "산후조리비 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

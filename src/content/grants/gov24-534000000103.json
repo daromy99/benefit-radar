@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 사천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,21 +18,21 @@
   ],
   "documents": [],
   "eligibility": [
-    "가정위탁 지원대상",
-    "보호자가 없거나 보호자로부터 이탈된 18세 미만의 아동으로 가정위탁 선정 절차를 거쳐 가정위탁보호 결정된 아동"
+    "보호자가 없거나 보호자로부터 이탈된 18세 미만의 아동",
+    "가정위탁 선정 기준 및 위탁가정 교육 등 선정 절차를 거쳐 가정위탁보호 결정된 아동"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a39e90435827a3e6",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "가정위탁아동지원",
   "howToApply": [
-    "방문신청"
+    "아동 거주지 관할 읍면동 주민센터 방문 신청"
   ],
   "id": "gov24-534000000103",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +51,10 @@
   "sourceId": "534000000103",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 사천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 가정위탁 대상 아동 ",
-    "신청 기간: 상시신청"
+    "보호자가 없거나 이탈된 18세 미만의 가정위탁 아동을 지원합니다.",
+    "아동 1인당 월 30만원에서 50만원의 양육보조금을 연령별로 차등 지원합니다.",
+    "신규 가정위탁보호 책정 시 최초 1회에 한해 아동용품구입비 100만원을 지원합니다."
   ],
   "title": "가정위탁아동 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 김해시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,30 @@
   ],
   "documents": [],
   "eligibility": [
-    "관내 주소를 두고 있는 단감 재배농가(참여조직에 출하실적이 있거나 김해시조합공동사업법인에 출하실적이 있는 농가)"
+    "관내 주소를 두고 있는 단감 재배농가",
+    "참여조직에 출하실적이 있거나 김해시조합공동사업법인에 출하실적이 있는 농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "65760c1a21f6f7a3",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "시 50%, 자담 50%입니다.",
+      "q": "지원 비율은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "단감생육장애개선지원",
   "howToApply": [
-    "방문신청"
+    "김해 출하농협에 문의 및 방문 신청"
   ],
   "id": "gov24-535000000157",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +60,10 @@
   "sourceId": "535000000157",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 김해시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 기상이변에 따른 단감 생산량 감소 및 단감나무 생육 부진 피해 발생에 따라 유기농자재 지원을 통해 농가 피해를 최소화하고자 함 ",
-    "신청 기간: 상시신청"
+    "경상남도 김해시에서 단감 재배농가를 대상으로 유기농자재 구입을 지원합니다.",
+    "기상이변으로 인한 단감 생산량 감소와 생육 부진 피해를 최소화하기 위한 사업입니다.",
+    "시 50%, 자담 50%의 비율로 지원되며 김해 출하농협에 방문하여 신청할 수 있습니다."
   ],
   "title": "단감 생육장애 개선 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

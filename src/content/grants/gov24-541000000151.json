@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 창녕군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "전입일을 기준으로 2년 이전부터 다른 시․군․구에 주민등록을 하고 있다가 군내에 정착하기 위하여 전입한 사람으로 전입신고를 하고 3개월 이상 실제 거주하는 사람"
+  "documents": [
+    "주민세 및 재산세: 납부 영수증",
+    "신분증"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "전입일을 기준으로 2년 이전부터 다른 시․군․구에 주민등록을 하고 있다가 군내에 정착하기 위하여 전입한 사람",
+    "전입신고를 하고 3개월 이상 실제 거주하는 사람"
+  ],
+  "enrichedHash": "b7c0b817088a7f9d",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전입정착금",
   "howToApply": [
-    "방문신청"
+    "주소지 읍면사무소에 방문하여 신청 (신분증 지참)"
   ],
   "id": "gov24-541000000151",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +54,10 @@
   "sourceId": "541000000151",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 창녕군에서 안내하는 지원사업입니다.",
-    "지원 내용: -전입자 1인당 20만원",
-    "신청 기간: 상시신청"
+    "경상남도 창녕군에서 전입정착금을 상시신청으로 지원합니다.",
+    "전입자 1인당 20만원 및 세대당 쓰레기 종량제 봉투 등이 지원됩니다.",
+    "자세한 사항은 주소지 읍면사무소에 방문하여 신청할 수 있습니다."
   ],
   "title": "전입정착금",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

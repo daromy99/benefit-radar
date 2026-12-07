@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 하동군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,29 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "하동군에 주민등록을 둔 군민(등록외국인 및 국내거소신고 외국국적동포 포함)"
+  "documents": [
+    "청구서",
+    "주민등록초본",
+    "신분증 사본",
+    "통장사본 외",
+    "보험사에서 요구하는 증빙서류"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "하동군에 주민등록을 둔 군민",
+    "등록외국인 및 국내거소신고 외국국적동포 포함"
+  ],
+  "enrichedHash": "7eabd1e3f75389a3",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "군민안전보험",
   "howToApply": [
-    "직접입력"
+    "보험사 직접 청구"
   ],
   "id": "gov24-544000000131",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +57,10 @@
   "sourceId": "544000000131",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 하동군에서 안내하는 지원사업입니다.",
-    "지원 내용: 자연재해 상해사고 사망 2,000만원",
-    "신청 기간: 상시신청"
+    "하동군에 주민등록을 둔 군민을 대상으로 상시 신청 가능한 군민안전보험을 지원합니다.",
+    "자연재해, 대중교통, 농기계, 자전거, 사회재난 등 다양한 사고와 질환에 대한 보장을 제공합니다.",
+    "지원을 원하는 경우 보험사에 직접 청구하여 필요한 서류와 함께 신청할 수 있습니다."
   ],
   "title": "하동군 군민안전보험",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

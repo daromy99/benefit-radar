@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 고성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,24 +16,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "보훈명예수당 - 국가보훈대상자 등: 유공자증 또는 국가유공자 확인원, 통장사본",
+    "보훈명예수당 - 사망한 참전유공자의 배우자: 참전유공자의 국가유공자 확인원, 사망자의 배우자임을 확인할 수 있는 서류(혼인관계증명서 또는 제적등본), 통장사본",
+    "사망위로금: 사망자의 사망확인 서류 및 그 밖에 사망자의 유족임을 확인할 수 있는 서류, 사망한 참전유공자증 사본, 독립유공자의 유공자증, 독립유공자의 유족 또는 가족 중 선순위자 유공자증 사본, 통장사본"
+  ],
   "eligibility": [
-    "지원대상",
     "보훈처 등록 국가유공자 및 유족",
     "보훈구분별 지급 금액 다름"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "155cec28226bb812",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "보훈가족및국가유공자지원",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 읍면동 주민센터에 방문 신청"
   ],
   "id": "gov24-542000000114",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +55,10 @@
   "sourceId": "542000000114",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 고성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 매월 수당 지급(6.25 33만원, 월남참전 30만원, 독립유공자유족 15~18만원, 전몰군경유족 15~18만원, 순직군경유족 15~18만원, 기타 조례 정한 보훈대상자 8~13만원)",
-    "신청 기간: 상시신청"
+    "경상남도 고성군에서 보훈가족 및 국가유공자를 지원합니다.",
+    "매월 수당을 지급하며, 요건에 따라 사망위로금을 지원합니다.",
+    "상시로 주소지 관할 읍면동 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "보훈가족 및 국가유공자 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

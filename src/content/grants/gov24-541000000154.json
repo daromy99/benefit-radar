@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 창녕군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,23 +18,36 @@
     "loan",
     "housing"
   ],
-  "documents": [],
-  "eligibility": [
-    "전입일을 기준으로 2년 이전부터 다른 시․군․구에 주민등록을 하고 있다가 군내에 정착하기 위하여 2명 이상 전입한 세대로 전입신고를 하고 1년 이상 실제 거주하는 세대",
-    "※ 군내 주택(아파트)에 거주하기 위하여 전세자금 대출을 낸 세대"
+  "documents": [
+    "대출확인서류(대출잔액, 대출용도 필수)",
+    "신분증(방문 시 지참)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "전입일을 기준으로 2년 이전부터 다른 시․군․구에 주민등록을 하고 있다가 군내에 정착하기 위하여 2명 이상 전입한 세대",
+    "전입신고를 하고 1년 이상 실제 거주하는 세대",
+    "군내 주택(아파트)에 거주하기 위하여 전세자금 대출을 낸 세대"
+  ],
+  "enrichedHash": "3638a638d1524a1e",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "전세자금 대출잔액의 2%를 연 최대 100만원, 최대 2년간 지원합니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전입세대전세자금대출이자지원",
   "howToApply": [
-    "방문신청"
+    "주소지 읍면사무소 방문신청"
   ],
   "id": "gov24-541000000154",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +66,10 @@
   "sourceId": "541000000154",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 창녕군에서 안내하는 지원사업입니다.",
-    "지원 내용: 전세자금 대출잔액의 2% 지원(연 최대 100만원, 최대 2년간)",
-    "신청 기간: 상시신청"
+    "경상남도 창녕군에서 전입세대 전세자금 대출이자 지원 사업을 상시 신청받고 있습니다.",
+    "전세자금 대출잔액의 2%를 연 최대 100만원까지 최대 2년간 지원합니다.",
+    "주소지 읍면사무소를 방문하여 신청할 수 있습니다."
   ],
   "title": "전입세대 전세자금 대출이자 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

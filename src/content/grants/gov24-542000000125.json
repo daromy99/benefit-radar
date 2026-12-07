@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 고성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,24 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "50두 미만 소 사육농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "aa7871bf15bf76c1",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "소사육농가진료비지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청 (관내 계약 동물병원 7개소: 조수의과병원, 제일가축병원, 서울동물병원, 유병국동물병원, 대성동물병원, 백호동물병원, 미소종합동물병원)"
   ],
   "id": "gov24-542000000125",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +52,10 @@
   "sourceId": "542000000125",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 고성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 소 사육농가 진료비 지원",
-    "신청 기간: 상시신청"
+    "경상남도 고성군에서 소 사육농가를 위한 진료비 지원 사업을 상시 신청받습니다.",
+    "50두 미만 소 사육농가를 대상으로 농가당 진료비의 50%를 최대 50만원 한도로 지원합니다.",
+    "관내 계약 동물병원 7개소를 통해 방문 신청할 수 있습니다."
   ],
   "title": "소사육농가 진료비 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

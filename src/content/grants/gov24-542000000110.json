@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 고성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,24 +16,44 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "국가5대 암, 폐암, 소아암 제외한 암에 대한 의료비 지원",
-    "단, 폐암의 경우 2021년 7월 이후 진단 받은 경우 지원 가능",
-    "건강보험가입자(국.도비사업과 동일 =기준중위소득 확인)"
+  "documents": [
+    "진단서 (최종진단, 상병명, 코드번호, 진단일자 포함)",
+    "진료비 영수증",
+    "건강보험료 납부확인서",
+    "통장 및 신분증 사본",
+    "지원신청서 외 서류 (보건소에서 작성)",
+    "보호자 신청시 가족관계증명서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "국가5대 암, 폐암, 소아암 제외한 암에 대한 의료비 지원 대상",
+    "폐암의 경우 2021년 7월 이후 진단 받은 경우 지원 가능",
+    "건강보험가입자 (기준중위소득 확인)"
+  ],
+  "enrichedHash": "cb4b8572b2f8fdf6",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "정액 100만원 현금 지급입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "폐암의 경우 2021년 7월 이후 진단 받은 경우 지원 가능합니다.",
+      "q": "폐암도 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "암환자의료비지원",
   "howToApply": [
-    "방문신청"
+    "관할 보건소 방문 신청"
   ],
   "id": "gov24-542000000110",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +72,10 @@
   "sourceId": "542000000110",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 고성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 국가5대 암, 폐암, 소아암 제외한 암에 대한 의료비 지원(정액 100만원 현금 지급)",
-    "신청 기간: 상시신청"
+    "경상남도 고성군에서 암환자 의료비 지원 사업을 상시 신청받고 있습니다.",
+    "국가5대 암, 폐암, 소아암을 제외한 암에 대해 정액 100만 원의 현금을 지급합니다.",
+    "신청 방법은 관할 보건소에 직접 방문하여 접수할 수 있습니다."
   ],
   "title": "암환자 의료비 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

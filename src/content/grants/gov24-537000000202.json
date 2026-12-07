@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 거제시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -22,18 +22,32 @@
     "자살시도자 및 자살 고위험군",
     "거제 시민 누구나"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "01a0cc322228f24c",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "해당없음입니다.",
+      "q": "구비 서류는 무엇인가요?"
+    },
+    {
+      "a": "정신건강 상담전화(639-6119/1577-0199) 또는 자살예방 상담전화(109)를 이용할 수 있습니다.",
+      "q": "상담 전화번호는 어디인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "정신건강사업지원",
   "howToApply": [
-    "방문신청||직접입력"
+    "방문, 전화 등을 통해 신청합니다.",
+    "정신질환자 및 정신건강고위험군, 자살시도자 등의 경우 자동연계됩니다."
   ],
   "id": "gov24-537000000202",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +66,10 @@
   "sourceId": "537000000202",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 거제시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 정신건강복지센터 운영",
-    "신청 기간: 상시신청"
+    "경상남도 거제시는 정신건강복지센터 운영을 통한 정신건강사업 지원을 시행합니다.",
+    "정신질환자 및 정신건강 고위험군, 자살시도자 및 고위험군, 거제 시민 누구나 이용할 수 있습니다.",
+    "상시신청이 가능하며 방문이나 전화 등을 통해 신청할 수 있습니다."
   ],
   "title": "정신건강사업 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

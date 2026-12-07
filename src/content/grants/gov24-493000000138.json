@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 해남군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "관내 주민등록 두고 있는 출산 가정, 미혼모 출생아, 12개월 미만 영아를 입양한 가정 등"
+  "documents": [
+    "신분증",
+    "통장사본 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "관내에 주민등록을 두고 있는 출산 가정",
+    "미혼모 출생아",
+    "12개월 미만 영아를 입양한 가정"
+  ],
+  "enrichedHash": "5538f76d930ca4b5",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "신생아양육비지원",
   "howToApply": [
-    "방문신청"
+    "온라인 신청",
+    "방문 신청 (읍·면사무소)"
   ],
   "id": "gov24-493000000138",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +58,10 @@
   "sourceId": "493000000138",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 해남군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 신생아 양육비 지원",
-    "신청 기간: 상시신청"
+    "해남군은 관내 출산 가정과 미혼모, 영아 입양 가정을 대상으로 신생아 양육비를 지원합니다.",
+    "양육비는 총 200만 원으로 일시금 50만 원과 매월 15만 원씩 10회에 걸쳐 지급됩니다.",
+    "상시 신청이 가능하며 온라인 또는 읍·면사무소를 방문하여 신청할 수 있습니다."
   ],
   "title": "신생아 양육비 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

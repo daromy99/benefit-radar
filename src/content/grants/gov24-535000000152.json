@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 김해시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,33 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "주거 서류(임대차계약서 등)",
+    "전 가구원 계좌 거래내역(최근 6개월분)",
+    "가족관계증명서(상세)",
+    "금융정보제공동의서",
+    "긴급복지 신청서류(동행정복지센터 및 시청에서 작성)",
+    "위기사유(실직, 이혼, 출소 등) 증빙 서류"
+  ],
   "eligibility": [
     "갑작스런 위기상황으로 생계유지 등이 곤란한 가구"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "fc6c0a95ef0261f1",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "위기가정긴급생계구호지원",
   "howToApply": [
-    "방문신청"
+    "지원요청",
+    "현장확인",
+    "지원결정",
+    "先지원",
+    "사후 적정성 심사"
   ],
   "id": "gov24-535000000152",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +61,10 @@
   "sourceId": "535000000152",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 김해시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 생계지원 : 1,872,700원(4인기준)",
-    "신청 기간: 상시신청"
+    "경상남도 김해시에서 위기가정 긴급 생계구호 지원 사업을 상시신청으로 진행합니다.",
+    "갑작스런 위기상황으로 생계유지 등이 곤란한 가구를 대상으로 생계, 의료, 주거 등을 지원합니다.",
+    "개인 신청절차는 없으며 지원요청, 현장확인, 지원결정을 거쳐 선지원 후 사후 적정성 심사로 진행됩니다."
   ],
   "title": "위기가정 긴급 생계구호 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

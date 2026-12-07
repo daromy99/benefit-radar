@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 함안군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,26 +16,34 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "보조사업 지원 신청서"
+  ],
   "eligibility": [
     "볏짚 등 부존자원을 소 사료로 이용하고자 하는 축산업등록농가",
-    "축산물이력제 시스템에 등록되어 있는 소 사육두수로 지원하되,",
-    "곤포사일리지 생산용 비닐 폭50㎝ : 사육두수 1두당 1롤 지원",
-    "곤포사일리지 생산용 비닐 폭75㎝ : 사육두수 1.5두당 1롤 지원",
-    "송아지는 2두당 성우 1두로 계산"
+    "축산물이력제 시스템에 등록되어 있는 소 사육두수로 지원 (곤포사일리지 생산용 비닐 폭50㎝는 사육두수 1두당 1롤 지원, 폭75㎝는 사육두수 1.5두당 1롤 지원, 송아지는 2두당 성우 1두로 계산)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "9f5fa47ff39771c1",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "함안축산업협동조합에 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "볏짚사일리지제조용비닐지원",
   "howToApply": [
-    "방문신청"
+    "함안축산업협동조합 방문 신청"
   ],
   "id": "gov24-540000000131",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +62,10 @@
   "sourceId": "540000000131",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 함안군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 구입비",
-    "신청 기간: 상시신청"
+    "경상남도 함안군에서 볏짚 사일리지 제조용 비닐 지원사업을 안내합니다.",
+    "볏짚 등 부존자원을 소 사료로 이용하고자 하는 축산업등록농가를 대상으로 합니다.",
+    "상시신청이 가능하며 함안축산업협동조합에 방문하여 신청할 수 있습니다."
   ],
   "title": "볏짚 사일리지 제조용 비닐 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

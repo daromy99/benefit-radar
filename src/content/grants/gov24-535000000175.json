@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 김해시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,20 +20,31 @@
   ],
   "documents": [],
   "eligibility": [
+    "보호자로부터 양육을 받지 못하는 아동 중 가정위탁보호 선정된 아동",
     "가정위탁보호아동 자격(조부모대리양육, 친인척위탁, 일반가정위탁)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "9ffea1bf5b64230f",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "아동 1인당 월 30만원입니다. 단, 보건복지부 지침 등에 따라 지원대상 및 지원금액은 변동될 수 있습니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "가정위탁아동양육비지원",
   "howToApply": [
-    "방문신청"
+    "아동 거주지 관할 읍면동 주민센터에 방문 신청",
+    "관할 시군구청에 방문 신청"
   ],
   "id": "gov24-535000000175",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +63,10 @@
   "sourceId": "535000000175",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 김해시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 보호자로부터 양육을 받지 못하는 아동 중 가정위탁보호 선정된 아동에게 매월 양육비 현금지원",
-    "신청 기간: 상시신청"
+    "보호자로부터 양육을 받지 못하는 가정위탁보호 아동에게 매월 양육비가 현금으로 지원됩니다.",
+    "아동 1인당 월 30만원이 지원되며 보건복지부 지침 등에 따라 변동될 수 있습니다.",
+    "아동 거주지 관할 읍면동 주민센터나 시군구청에 방문하여 상시 신청할 수 있습니다."
   ],
   "title": "가정위탁아동 양육비 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

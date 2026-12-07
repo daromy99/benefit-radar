@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 통영시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,39 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신생아 출생증명서",
+    "산후조리비용 지출 영수증",
+    "산후조리원 이용확인서",
+    "산모 통장사본",
+    "배우자와 주소를 달리하는 경우 가족관계증명서 또는 혼인관계증명서"
+  ],
   "eligibility": [
     "가구건강보험료 본인부담금 합산액이 기준 중위소득 80% 이하",
     "신청일 현재 10개월 이상 통영시 주민등록을 둔 산모"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a7f9c587d99e40a6",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "퇴원 후 60일 이내 신청하여야 합니다.",
+      "q": "신청 기한은 언제까지인가요?"
+    },
+    {
+      "a": "관내 산후조리원 1주일(6박7일) 이용요금 1인 100만원 이내로 지원합니다.",
+      "q": "얼마나 지원받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "산후조리원이용료지원",
   "howToApply": [
-    "방문신청"
+    "관할 보건소 방문 신청",
+    "퇴원 후 60일 이내 신청"
   ],
   "id": "gov24-533000000123",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +67,10 @@
   "sourceId": "533000000123",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 통영시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 신청일 현재 10개월 이상 통영시에 주민등록이 되어 있는 산모",
-    "신청 기간: 상시신청"
+    "통영시는 산후조리원 이용료 지원 사업을 상시 신청으로 받고 있습니다.",
+    "신청일 현재 10개월 이상 통영시에 주민등록이 되어 있고 기준 중위소득 80% 이하인 산모가 지원 대상입니다.",
+    "관내 산후조리원 1주일(6박7일) 이용요금을 1인 100만원 이내로 지원합니다."
   ],
   "title": "산후조리원 이용료 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

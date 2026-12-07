@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 고성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "가정위탁보호 신청인 가정조사서(시행규칙 별지2호)",
+    "접수상담지(아동보호서비스 업무 매뉴얼 서식 1호)",
+    "욕구조사표(아동보호서비스 업무 매뉴얼 서식 1호)",
+    "욕구조사표(아동보호서비스 업무 매뉴얼 서식 3호)",
+    "친부모 상황 점검표(아동보호서비스 업무 매뉴얼 서식 5호)",
+    "아동 상황 점검표(아동보호서비스 업무 매뉴얼 서식 6호)",
+    "아동카드(시행규칙 별지 4호)",
+    "범죄경력조화동의서(시행규칙 별지 9호)",
+    "가정위탁보호동의서(지침 서식 2호)",
+    "가정위탁가족동의서(지침 서식 3호)",
+    "국가아동학대정보시스템 정보 조회 동의서(지침 서식 3의 1호)"
+  ],
   "eligibility": [
     "가정위탁가정"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "9a54ac12b65f2f2e",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "가정위탁아동보호비지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터에 방문하여 신청",
+    "관할 군청에 방문하여 신청"
   ],
   "id": "gov24-542000000103",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "542000000103",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 고성군에서 안내하는 지원사업입니다.",
-    "지원 내용: 가정위탁아동 보호비 지원",
-    "신청 기간: 상시신청"
+    "경상남도 고성군에서 가정위탁아동 보호비를 지원합니다.",
+    "신청 기간은 상시신청입니다.",
+    "거주지 관할 읍면동 주민센터 또는 군청에 방문하여 신청할 수 있습니다."
   ],
   "title": "가정위탁아동 보호비 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

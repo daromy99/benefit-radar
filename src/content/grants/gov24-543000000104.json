@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 남해군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,21 @@
   ],
   "documents": [],
   "eligibility": [
-    "병원비를 지원받을수 없는 학대 피해아동 누구나"
+    "병원비를 지원받을 수 없는 학대 피해아동 누구나"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7f2d8476fa0556e1",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "학대피해아동지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "아동학대조사시 직권으로 신청 지원"
   ],
   "id": "gov24-543000000104",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +51,10 @@
   "sourceId": "543000000104",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 남해군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 18세 미만 아동중 보호자에 의한 학대 피해를 입어 응급조치를 해야할 경우 병원진료비및 심리검사비 지원",
-    "신청 기간: 상시신청"
+    "보호자에게 학대 피해를 입은 18세 미만 아동을 지원합니다.",
+    "응급조치가 필요한 경우 병원진료비와 심리검사비를 지원합니다.",
+    "아동학대 조사 시 직권으로 지원되어 별도의 개인 신청 절차가 없습니다."
   ],
   "title": "학대피해아동 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

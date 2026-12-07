@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 함양군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,22 +17,26 @@
     "cash",
     "housing"
   ],
-  "documents": [],
+  "documents": [
+    "함양군 전입장려 지원 신청서",
+    "사업계획서",
+    "주민등록등(초)본"
+  ],
   "eligibility": [
     "당해연도로부터 타 시군구에서 함양군으로 전입한지 2년이 지나지 않거나 전입할 예정인 세대"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "fbe1db124957d320",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전입세대주택설계비지원",
   "howToApply": [
-    "방문신청"
+    "관할 군청 방문 신청"
   ],
   "id": "gov24-546000000116",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +55,10 @@
   "sourceId": "546000000116",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 함양군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 당해연도로부터 전입한지 2년이 지나지 않았거나 전입예정인 세대에 주택설계비 200만원을 지원하여 이주정착 편의 도모",
-    "신청 기간: 상시신청"
+    "당해연도로부터 전입한지 2년이 지나지 않았거나 전입예정인 세대를 지원합니다.",
+    "주택설계비 200만원을 지원하여 이주정착 편의를 도모합니다.",
+    "상시신청으로 관할 군청에 방문하여 신청할 수 있습니다."
   ],
   "title": "전입세대 주택설계비 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

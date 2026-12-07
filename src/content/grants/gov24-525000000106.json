@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 울진군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "울진군의료원을 방문하는 6세 미만 아동 및 장애인 등록된 자"
+  "documents": [
+    "신청서",
+    "주민등록등본",
+    "장애인증(해당사항 시)",
+    "통장사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "울진군의료원을 방문하는 6세 미만 아동",
+    "장애인 등록된 자"
+  ],
+  "enrichedHash": "6190b850a8ae33f0",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "기초진료비지원",
   "howToApply": [
-    "방문신청"
+    "울진군의료원 방문 신청"
   ],
   "id": "gov24-525000000106",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +56,10 @@
   "sourceId": "525000000106",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 울진군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 서비스 내용 : 울진군의료원 방문자 중 6세 미만 아동 및 장애인을 대상으로 울진군의료원 외래진료시 본인부담인 기초진료비를 지원",
-    "신청 기간: 상시신청"
+    "경상북도 울진군에서 기초진료비 지원 사업을 상시 신청받습니다.",
+    "울진군의료원을 방문하는 6세 미만 아동 및 등록된 장애인을 대상으로 합니다.",
+    "울진군의료원 외래진료 시 본인부담인 기초진료비를 지원합니다."
   ],
   "title": "기초진료비 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

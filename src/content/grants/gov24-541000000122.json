@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 창녕군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,22 +19,39 @@
     "cash",
     "loan"
   ],
-  "documents": [],
+  "documents": [
+    "융자신청서",
+    "사업계획서",
+    "사업자등록증 및 법인등기부 등본, 공장등록증",
+    "수출실적 증명서(수출업체에 한함)",
+    "최근년도 결산재무제표(또는 부가가치세 신고서)",
+    "최근 3개월간 소득세 징수액 집계표(세무서장 발행)",
+    "기타 증빙서류(지방세 납세증명서 등)"
+  ],
   "eligibility": [
     "창녕군내 중소기업체"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b8e66045dd14d663",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "창녕군청 3층 일자리경제과 기업유치팀으로 방문하여 신청할 수 있습니다.",
+      "q": "어디로 신청하러 가야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "중소기업경영안정자금지원",
   "howToApply": [
-    "방문신청"
+    "창녕군청 3층 일자리경제과 기업유치팀 방문신청"
   ],
   "id": "gov24-541000000122",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +70,10 @@
   "sourceId": "541000000122",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 창녕군에서 안내하는 지원사업입니다.",
-    "지원 내용: 중소기업육성자금(금융기관으로부터 조성된 자금을 융자)에 대한 이차보전",
-    "신청 기간: 상시신청"
+    "경상남도 창녕군은 중소기업을 대상으로 경영안정자금 지원 사업을 진행합니다.",
+    "중소기업육성자금에 대한 이차보전을 지원합니다.",
+    "신청은 상시 가능하며 창녕군청 방문을 통해 접수할 수 있습니다."
   ],
   "title": "중소기업 경영안정자금 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

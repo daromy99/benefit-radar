@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 울릉군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,30 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "지원신청서",
+    "통장사본(보호자)",
+    "주민등록등본",
+    "재학증명서",
+    "무상교복 지원신청서"
+  ],
   "eligibility": [
     "울릉군에 주소지를 두고 관내·외 중·고등학교 1학년으로 입학하는 학생",
     "타 시군에서 울릉군으로 전학 온 중·고등학교 학생"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "fa34ad689cacc8e5",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "중고등학교신입생교복지원",
   "howToApply": [
-    "방문신청"
+    "울릉군청 방문 신청",
+    "우편 신청"
   ],
   "id": "gov24-526000000117",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +58,10 @@
   "sourceId": "526000000117",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 울릉군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 관내·외 중·고등학교 신입생 및 관내 중·고등학교 전학생에게 교복구입비(335천원) 현금지원",
-    "신청 기간: 상시신청"
+    "울릉군은 관내외 중·고등학교 신입생과 전학생에게 교복구입비를 지원합니다.",
+    "지원 금액은 335천원이며 현금으로 지급됩니다.",
+    "신청 기간은 상시신청이며 울릉군청 방문 또는 우편으로 신청할 수 있습니다."
   ],
   "title": "중·고등학교 신입생 교복 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

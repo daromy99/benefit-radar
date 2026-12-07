@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 거제시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,24 +16,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "1. 지원대상 : 매월 10일 기준으로 거제시 어린이집에 현재 재원중인 아동",
-    "2. 지원방법 : (어린이집) 보조금 지원 신청 → (시)검토 및 지급",
-    "3. 지원금액 : 1인당 월 15천원"
+  "documents": [
+    "보조금교부신청서 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "매월 10일 기준으로 거제시 어린이집에 현재 재원 중인 아동",
+    "거제시 내 운영 중인 어린이집"
+  ],
+  "enrichedHash": "a7155cdecf426cc0",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매월 10일 아동 현원 기준으로 1인당 월 15천원 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "보건복지부 권고기준보다 1일 급간식비 단가 500원 인상하여, 1일 영아는 2,400원, 유아는 3,000원 지출해야 하며 매일 게시판이나 SNS를 통해 급식 식단을 공개해야 합니다.",
+      "q": "어린이집의 지원 조건은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "어린이집이용아동급간식비지원",
   "howToApply": [
-    "직접입력"
+    "어린이집에서 보육정보통합시스템으로 보조금 교부신청",
+    "시에서 검토 및 지급",
+    "어린이집 년 2회 정산",
+    "시 년 2회 정산검사"
   ],
   "id": "gov24-537000000210",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +65,10 @@
   "sourceId": "537000000210",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 거제시에서 안내하는 지원사업입니다.",
-    "지원 내용: 1. 추진근거 : 영유아보육법 제36조, 같은법 시행령 제24조,",
-    "신청 기간: 상시신청"
+    "매월 10일 기준으로 거제시 어린이집에 현재 재원 중인 아동을 대상으로 합니다.",
+    "매월 10일 아동 현원 기준으로 1인당 월 15천원의 급간식비를 지원합니다.",
+    "어린이집에서 보육정보통합시스템을 통해 보조금 교부신청을 합니다."
   ],
   "title": "어린이집 이용 아동 급간식비 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

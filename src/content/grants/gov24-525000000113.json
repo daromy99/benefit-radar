@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 울진군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,33 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "기초생계, 기초의료수급자 중 자가가구"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e6d5ff94f95feb6f",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "개인 신청 절차는 없으며, 지자체 자체시스템(행복e음) 명단을 확보하여 진행됩니다.",
+      "q": "개인적으로 직접 신청해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "수급자자가가구화재보험가입지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음 (지자체 자체시스템 행복e음 명단 확보)"
   ],
   "id": "gov24-525000000113",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +61,10 @@
   "sourceId": "525000000113",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 울진군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 기초생계, 기초의료수급자 자가가구에 대해 1년간 화재보험 가입",
-    "신청 기간: 상시신청"
+    "경상북도 울진군에서 수급자 자가가구 화재보험 가입을 지원합니다.",
+    "기초생계 및 기초의료수급자 중 자가가구 대상에게 1년간 화재보험을 가입해 줍니다.",
+    "개인 신청 절차가 없으며 지자체 자체시스템(행복e음) 명단을 확보하여 진행합니다."
   ],
   "title": "수급자 자가가구 화재보험 가입 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

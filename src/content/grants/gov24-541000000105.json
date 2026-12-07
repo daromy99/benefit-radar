@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 창녕군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,27 @@
   "eligibility": [
     "관내 학교 학생 및 대학진학생"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7eb63e3d7b92ded8",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "성적우수자 대학진학시 1인당 300만원 지급",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "상시신청",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "인재육성장학금지원우수대진학생",
   "howToApply": [
-    "방문신청"
+    "방문 신청 (학교)"
   ],
   "id": "gov24-541000000105",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +59,10 @@
   "sourceId": "541000000105",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 창녕군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 성적우수자 대학진학시 1인당 300만원 지급",
-    "신청 기간: 상시신청"
+    "경상남도 창녕군에서 우수대진학생을 대상으로 인재육성 장학금을 지원합니다.",
+    "성적우수자 대학진학 시 1인당 300만 원을 지급합니다.",
+    "상시신청으로 방문 신청을 통해 접수할 수 있습니다."
   ],
   "title": "인재육성 장학금 지원(우수대진학생)",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

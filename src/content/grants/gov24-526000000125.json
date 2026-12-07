@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 울릉군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,39 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "공제금 청구서",
+    "개인(신용)정보 처리 동의서",
+    "사고자 기준 주민등록등본 또는 초본(주소변동 및 전출입 일자 표시)",
+    "외국인은 외국인등록 사실증명서(체류지변동 포함)",
+    "신분증 사본(공제금 수령인)",
+    "통장 사본(공제금 수령인)",
+    "그 외 사망, 휴유장해, 기타담보에 따른 청구서류"
+  ],
   "eligibility": [
     "지역 주민 모두"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "224d313cb66df1bf",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청이며 사고발생일로부터 3년 이내에 신청할 수 있습니다.",
+      "q": "신청 기간은 어떻게 되나요?"
+    },
+    {
+      "a": "우편 접수 방식으로 사고를 접수합니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "군민안전보험",
   "howToApply": [
-    "직접입력"
+    "우편 접수"
   ],
   "id": "gov24-526000000125",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +67,10 @@
   "sourceId": "526000000125",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 울릉군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 군민안전보험(가입금액 한도 내 보상)",
-    "신청 기간: (상시신청)사고발생일로부터 3년이내"
+    "경상북도 울릉군 주민 모두를 대상으로 하는 군민안전보험 지원 사업입니다.",
+    "상시신청이 가능하며 사고발생일로부터 3년 이내에 접수할 수 있습니다.",
+    "자연재해, 대중교통 이용, 농기계 사고 등 다양한 항목에 대해 가입금액 한도 내에서 보상합니다."
   ],
   "title": "경상북도 울릉군 군민안전보험",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

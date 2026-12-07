@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 합천군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,10 +18,15 @@
   ],
   "documents": [],
   "eligibility": [
-    "기초생계, 의료, 주거급여 수급자[* 교육급여 및 시설수급자, 6개월 이상 장기입원자, 무주택자 제외]"
+    "기초생계, 의료, 주거급여 수급자가 주거하는 주택"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "enrichedHash": "758ec0513fc16058",
+  "exclusions": [
+    "교육급여 수급자",
+    "시설수급자",
+    "6개월 이상 장기입원자",
+    "무주택자"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득층화재안심보험지원",
@@ -29,9 +34,9 @@
     "신청불필요"
   ],
   "id": "gov24-548000000105",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +55,10 @@
   "sourceId": "548000000105",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 합천군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상 : 기초생계, 의료, 주거급여 수급자가 주거하는 주택",
-    "신청 기간: 상시신청"
+    "경상남도 합천군에서 저소득층을 위한 화재안심보험 지원 사업을 진행합니다.",
+    "기초생계, 의료, 주거급여 수급자가 주거하는 주택을 대상으로 화재보험 가입을 지원합니다.",
+    "신청은 상시 가능하며 별도의 신청 절차는 필요하지 않습니다."
   ],
   "title": "저소득층 화재안심보험 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

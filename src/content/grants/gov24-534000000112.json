@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 사천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "저소득한부모가정 보장된 한부모가정"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "저소득한부모가정 보장된 한부모가정",
+    "밑반찬지원이 필요한 저소득 부자세대",
+    "기초교육급여를 받지 않는 초·중·고등학교 재학생 자녀"
+  ],
+  "enrichedHash": "e7d789ee759ce3b8",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득한부모가족지원",
   "howToApply": [
-    "신청불필요"
+    "초·중·고등학생 교육활동지원비 지원: 행복e음 대상자 추출 후 시에서 읍면동을 통해 학교 및 계좌번호 등을 확인하고 개인별 계좌입금 진행",
+    "저소득부자가정 밑반찬 지원사업: 신청 및 행복e음 대상자 추출을 통해 시에서 읍면동별 지원 세대수 지정 및 신청 안내 후 읍면동에서 자체계획 수립 및 선정",
+    "저소득 모자가정 행복나눔 행사: 기부금 결연 대상자 중 추천을 통해 모자가정어머니후원회와 읍면동에서 행사 진행 및 참여대상자 추천"
   ],
   "id": "gov24-534000000112",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +56,10 @@
   "sourceId": "534000000112",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 사천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 저소득 한부모(부자)가족 밑반찬지원 - 밑반찬지원이 필요한 저소득 부자세대에게 자원봉사단체에서 월 1회 3만원 상당의 밑반찬지원",
-    "신청 기간: 상시신청"
+    "경상남도 사천시에서 저소득 한부모가족을 위한 지원 사업을 안내합니다.",
+    "저소득 부자세대 밑반찬 지원, 모자가정 행복나눔사업, 초중고생 교육 활동 지원비 등을 포함합니다.",
+    "신청 기간은 상시신청이며, 자세한 사항은 공식 공고에서 최종 확인이 필요합니다."
   ],
   "title": "저소득 한부모가족 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 사천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,29 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "관내에 1년 이상 주민등록을 둔 100세 이상 노인 중 국민기초생활보장수급자, 차상위계층, 기초연금수급자 대상"
+  "documents": [
+    "신청서",
+    "사망자의 기본증명서",
+    "사망자와 신청인의 관계 증빙서류(가족관계증명서 등)",
+    "장제비용 관련 증빙서류(영수증 필수)",
+    "주민등록등본",
+    "통장 사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "관내에 1년 이상 주민등록을 둔 100세 이상 노인 중 국민기초생활보장수급자, 차상위계층, 기초연금수급자"
+  ],
+  "enrichedHash": "f64b2117eeee358f",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "100세이상어르신장제비지원사업",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 읍면동 행정복지센터에 방문하여 신청"
   ],
   "id": "gov24-534000000106",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +59,10 @@
   "sourceId": "534000000106",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 사천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 관내에 1년 이상 주민등록을 둔 100세 이상 노인 중 국민기초생활보장수급자, 차상위계층, 기초연금수급자를 대상으로 최대 150만원(1인 장제비) 지원",
-    "신청 기간: 상시신청"
+    "사천시는 관내에 1년 이상 주민등록을 둔 100세 이상 노인을 대상으로 장제비를 지원합니다.",
+    "국민기초생활보장수급자, 차상위계층, 기초연금수급자가 지원 대상에 해당합니다.",
+    "1인당 최대 150만 원의 장제비를 지원하며 상시 신청이 가능합니다."
   ],
   "title": "(경상남도 사천시)100세이상 어르신 장제비 지원사업",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

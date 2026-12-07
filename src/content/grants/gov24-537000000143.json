@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 거제시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,34 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "대리인이 올 경우, 납세자 본인 신분증과 대리인 신분증사본 각 1부, 총 2부 지참"
+  ],
   "eligibility": [
     "자동이체 등 신청자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "3f3b726fe62ccd0a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "금융기관, 시청, 면·동주민센터에 방문하여 신청할 수 있습니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "자동이체등납부자에대한지방세감면",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "방문(금융기관, 시청, 면 · 동주민센터)"
   ],
   "id": "gov24-537000000143",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +62,10 @@
   "sourceId": "537000000143",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 거제시에서 안내하는 지원사업입니다.",
-    "지원 내용: 제10조(자동이체 등 납부에 대한 세액공제) ",
-    "신청 기간: 상시신청"
+    "경상남도 거제시에서 자동이체 및 전자송달 납부자에 대한 지방세 감면(세액공제)을 지원합니다.",
+    "신청기간은 상시신청이며, 방문을 통해 신청할 수 있습니다.",
+    "신청 방식에 따라 고지서 1장당 일정 금액이 공제됩니다."
   ],
   "title": "자동이체 등 납부자에 대한 지방세 감면",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

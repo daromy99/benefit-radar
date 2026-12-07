@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 봉화군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,20 +20,30 @@
   "documents": [],
   "eligibility": [
     "봉화군 외 지역에서 3년 이상 주소를 두고 농업 외 다른 분야에 종사하다가, 가족이(부부) 함께 전입해 단독세대를 구성하고 농업에 종사하는 자",
-    "만20세~65세 이하인 봉화군 정착귀농인"
+    "만 20세~65세 이하인 봉화군 정착귀농인",
+    "빈집(1년 이상 비어있는 집)을 수리하여 전입하는 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "30b73b949e707b99",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "수리비 최대 300만원 지원(자부담 20%)입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "귀농인빈집수리비지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터에 방문하여 신청"
   ],
   "id": "gov24-524000000120",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +62,10 @@
   "sourceId": "524000000120",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 봉화군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 만 20세~65세 이하인 봉화군 정착귀농인이 빈집(1년 이상 비어있는 집)을 수리하여 전입시, 수리비 최대 300만원 지원(자부담 20%)",
-    "신청 기간: 상시신청"
+    "봉화군 정착귀농인을 대상으로 빈집 수리비를 지원하는 사업입니다.",
+    "만 20세부터 65세 이하인 귀농인이 1년 이상 비어있는 집을 수리하여 전입할 때 신청할 수 있습니다.",
+    "수리비는 최대 300만 원까지 지원되며 자부담 20%가 포함됩니다."
   ],
   "title": "귀농인 빈집수리비 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

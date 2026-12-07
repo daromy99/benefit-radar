@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 산청군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,20 +20,31 @@
   ],
   "documents": [],
   "eligibility": [
-    "가정위탁아동(0~ 만18세) 단 만 18세에 달한 보호대상아동이 보호조치를 연장할 의사가 있는 경우 만 25세에 달할 때까지 연장"
+    "가정위탁아동(0~ 만 18세)",
+    "만 18세에 달한 보호대상아동이 보호조치를 연장할 의사가 있는 경우 만 25세에 달할 때까지 연장"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b0291668ff23c937",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "가구당 최초 1회 100만 원의 아동용품구입비가 지원되며, 매월 34만 원~56만 원이 연령별로 차등 지급됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "가정위탁양육지원",
   "howToApply": [
-    "방문신청"
+    "위탁보호자가 신분증을 지참하여 주민등록상에 속한 읍면 복지담당자에게 가정위탁 문의",
+    "시군구의 아동보호전담요원이 위탁보호자에게 연락 및 면담 후 조사 진행 시 필요 서류 제출"
   ],
   "id": "gov24-545000000104",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +63,10 @@
   "sourceId": "545000000104",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 산청군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 만 18세 미만 가정위탁아동 신청 조사후 선정시",
-    "신청 기간: 상시신청"
+    "경상남도 산청군에서 가정위탁양육 지원 사업을 상시 신청받습니다.",
+    "만 18세 미만 가정위탁아동을 대상으로 아동용품구입비 및 연령별 차등 지원금을 지급합니다.",
+    "주민등록상 관할 읍면동 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "가정위탁양육 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

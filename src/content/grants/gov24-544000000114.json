@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 하동군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,24 +18,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "가정위탁아동",
-    "만18세 미만",
-    "단, 보호대상아동의 보호연장 의사에 따라 보호기간 연장한 만25세 미만 아동 포함"
+  "documents": [
+    "가정위탁보호 신청서",
+    "통장사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "가정위탁아동 중 만 18세 미만",
+    "보호대상아동의 보호연장 의사에 따라 보호기간 연장한 만 25세 미만 아동"
+  ],
+  "enrichedHash": "fc03674f5b038559",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "만 7세 미만은 34만원, 만 7세~13세 미만은 45만원, 만 13세 이상(만 24세까지 연장보호아동포함)은 56만원으로 차등지원됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "가정위탁아동양육보조금지원",
   "howToApply": [
-    "방문신청"
+    "하동군 읍면동 주민센터에 방문하여 신청"
   ],
   "id": "gov24-544000000114",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +65,10 @@
   "sourceId": "544000000114",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 하동군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 가정위탁아동",
-    "신청 기간: 상시신청"
+    "경상남도 하동군에서 가정위탁아동을 대상으로 양육보조금을 지원합니다.",
+    "만 18세 미만 아동과 보호기간이 연장된 만 25세 미만 아동이 지원 대상에 포함됩니다.",
+    "연령에 따라 월 34만 원에서 56만 원까지 차등 지원됩니다."
   ],
   "title": "가정위탁아동 양육보조금 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

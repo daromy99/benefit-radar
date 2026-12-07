@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 하동군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "참전유공자 본인(6.25전쟁, 월남전) 및 참전유공자 사망 시 유족, 사망한 참전유공자 배우자"
+  "documents": [
+    "참전유공자증 사본 등 관련 증빙서류",
+    "신청인 통장사본",
+    "사망한 참전유공자의 배우자 관계 확인서류"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "참전유공자 본인(6.25전쟁, 월남전)",
+    "참전유공자 사망 시 유족",
+    "사망한 참전유공자 배우자"
+  ],
+  "enrichedHash": "3c88a1986971fa60",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "거주지 관할 주민센터에 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "호국함양참전유공자등지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 주민센터에 방문하여 신청"
   ],
   "id": "gov24-544000000118",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +65,10 @@
   "sourceId": "544000000118",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 하동군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 6.25 참전유공자 참전명예수당(30만원/월)",
-    "신청 기간: 상시신청"
+    "경상남도 하동군에서 호국함양 참전유공자 등을 지원합니다.",
+    "참전유공자 본인과 유족, 배우자를 대상으로 참전명예수당 및 위로금 등을 지원합니다.",
+    "신청은 거주지 관할 주민센터를 통해 상시 가능합니다."
   ],
   "title": "호국함양 참전유공자 등 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

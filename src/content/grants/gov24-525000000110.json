@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 울진군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "의료기관(가정폭력 피해자 지정벼원 : 울진군의료원)을 이용한 가정폭력 피해자"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "울진군의료원 등 가정폭력 피해자 지정병원을 이용한 가정폭력 피해자"
+  ],
+  "enrichedHash": "6f677ee1645e859f",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "가정폭력피해자의료비지원",
   "howToApply": [
-    "신청불필요"
+    "가정폭력사건 발생 시 경찰서 사건 신고 처리 과정에서 의료기관으로 연계됨",
+    "의료기관에서 처치 후 군청으로 가정폭력진단 의료비를 청구함",
+    "개인 신청절차 없음"
   ],
   "id": "gov24-525000000110",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +54,10 @@
   "sourceId": "525000000110",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 울진군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ (지원대상 및 내용)가정폭력사건 발생시 경찰서 사건 신고 처리 사건 처리과정에서 의료기관으로 연계되며 처치 후 의료기관에서 군청으로 가정폭력진단 의료비 청구",
-    "신청 기간: 상시신청"
+    "가정폭력 피해자가 지정된 의료기관을 이용할 경우 의료비를 지원합니다.",
+    "상시 신청이 가능하며 경상북도 울진군에서 소관합니다.",
+    "개인이 직접 신청하는 절차 없이 의료기관에서 군청으로 바로 청구합니다."
   ],
   "title": "가정폭력피해자 의료비 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

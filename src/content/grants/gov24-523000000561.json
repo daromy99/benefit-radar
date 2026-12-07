@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 예천군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "공통서류: 보험금청구서, 주민등록등(초)본, 초진진료기록지, 진단서, 입퇴원확인서 등",
+    "후유장해: 장해진단서(입원 또는 치료병원), 다만 운동장해의 경우 AMA식 장해진단서",
+    "기타 필요 서류: 보험사에 문의 바랍니다."
+  ],
   "eligibility": [
     "예천군에 주민등록이 등록되어있는 모든 군민(등록외국인포함)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "fe42ecffb28a998f",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "예천군민자전거보험가입서비스",
   "howToApply": [
-    "직접입력"
+    "전화(DB손해보험: 02-475-8115)"
   ],
   "id": "gov24-523000000561",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +54,10 @@
   "sourceId": "523000000561",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 예천군에서 안내하는 지원사업입니다.",
-    "지원 내용: 자전거사고 사망 -예천군민이 자전거 교통사고로 사망한 경우(만15세미만자 제외) 타 제도와 관계업이 중복보상* -보장금액 1500만원",
-    "신청 기간: 상시신청"
+    "예천군에 주민등록이 등록되어 있는 모든 군민(등록외국인포함)을 대상으로 합니다.",
+    "자전거사고 사망, 후유장해, 진단위로금, 벌금, 변호사 선임비용, 교통사고 처리지원금을 보장합니다.",
+    "신청 기간은 상시신청이며, DB손해보험(02-475-8115)을 통해 전화로 문의 및 신청할 수 있습니다."
   ],
   "title": "예천군민 자전거보험 가입 서비스",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

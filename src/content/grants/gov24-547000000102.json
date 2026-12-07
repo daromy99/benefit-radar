@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 거창군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,30 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "취득비영수증",
+    "자격증사본",
+    "영수증사본(수강료/검정료 등)",
+    "통장사본"
+  ],
   "eligibility": [
     "결혼이민자 중 요양보호사, 운전면허증, 한국어능력시험, 컴퓨터관련자격증, 기능사자격증 등 취·창업에 필요한 자격증 취득을 원하는 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7b3e0905a6cd8d97",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "결혼이민자자격증취득지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "신청",
+    "자격증 취득",
+    "증방자료 제출",
+    "자격증 췩득비 지원"
   ],
   "id": "gov24-547000000102",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +58,10 @@
   "sourceId": "547000000102",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 거창군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 사업내용 : 결혼이민자의 능력개발을 촉진하여 기능자격증 취득을 지원",
-    "신청 기간: 상시신청"
+    "경상남도 거창군은 결혼이민자의 능력개발을 촉진하여 취·창업용 자격증 취득을 지원합니다.",
+    "수강료 영수증 금액의 80%를 지원하며 수강료가 없으면 응시료 전액을 지원합니다.",
+    "모든 지원금의 상한선은 600,000원입니다."
   ],
   "title": "결혼이민자 자격증 취득 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 예천군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "사망한 참전유공자의 유가족"
+  "documents": [
+    "사망진단서 등 사망을 확인할 수 있는 서류 1부",
+    "사망자의 유족임을 확인할 수 있는 서류 1부",
+    "사망자와 생활을 같이하고 있었음을 증명하는 서류 1부(친족 중 재산상속인이 될 자에 한함)",
+    "장제를 행한 자임을 증명할 수 있는 서류 1부(장제를 행한 자에 한함)",
+    "계좌번호가 기재된 통장사본 1부"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "사망한 참전유공자(참전명예수당 지원 대상자)의 유가족",
+    "사망일로부터 1년 이내에 신청하는 자"
+  ],
+  "enrichedHash": "756c704bec2cacd7",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "사망일로부터 1년 이내에 신청하여야 합니다.",
+      "q": "신청 기한은 언제까지인가요?"
+    },
+    {
+      "a": "주소지 관할 읍면 행정복지센터에 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "참전유공자사망위로금지급",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 읍면 행정복지센터 방문 신청"
   ],
   "id": "gov24-523000000139",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +66,10 @@
   "sourceId": "523000000139",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 예천군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 참전유공자(참전명예수당 지원 대상자) 사망 시 1회에 한하여 사망위로금 지급",
-    "신청 기간: 상시신청"
+    "참전명예수당 지원 대상자인 참전유공자 사망 시 유가족에게 사망위로금을 1회 지급합니다.",
+    "사망일로부터 1년 이내에 주소지 관할 읍면 행정복지센터에 방문하여 신청해야 합니다.",
+    "사망 확인 서류, 유족 확인 서류, 통장사본 등의 구비서류가 필요합니다."
   ],
   "title": "참전유공자 사망위로금 지급",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

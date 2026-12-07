@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 거제시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,22 +17,32 @@
     "cash",
     "housing"
   ],
-  "documents": [],
+  "documents": [
+    "지방보조금 지급 신청서",
+    "사업계획서",
+    "지방보조금 집행내용",
+    "자기부담금(일반시설분담금) 집행내용",
+    "지방보조사업자 관리카드",
+    "청렴이행서약서",
+    "통장사본",
+    "준공집계표",
+    "위임장(거제시 도시가스 공급사업 보조금 지원 조례 제5조제2항에 따라 사업자에게 권한을 위임하는 경우)"
+  ],
   "eligibility": [
     "도시가스 공급가능지역 내 희망자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "56a270d77340c993",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "단독주택도시가스공급배관설치지원",
   "howToApply": [
-    "방문신청"
+    "시·군·구청 해당부서에 방문하여 보조금 지급 신청"
   ],
   "id": "gov24-537000000124",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +61,10 @@
   "sourceId": "537000000124",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 거제시에서 안내하는 지원사업입니다.",
-    "지원 내용: 도시가스 보급 확대",
-    "신청 기간: 상시신청"
+    "거제시에서 단독주택 도시가스 공급배관 설치를 지원합니다.",
+    "신청 기간은 상시신청입니다.",
+    "도시가스 공급가능지역 내 희망자를 대상으로 합니다."
   ],
   "title": "단독주택 도시가스 공급배관 설치 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

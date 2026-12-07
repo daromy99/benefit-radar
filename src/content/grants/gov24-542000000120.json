@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 고성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,42 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "입양비 청구서",
+    "세부내역 영수증",
+    "지출 영수증 원본",
+    "병원진료 내역서(치료비, 예방접종, 미용비, 사회화 교육 훈련비 등)",
+    "통장사본"
+  ],
   "eligibility": [
     "유기동물 입양대상자 중 내장형등록 완료자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "883bd258783a793d",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "25만원 이상 사용시 15만원 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "간식, 사료, 장난감 등의 물품 구매 내역은 지원 불가능합니다.",
+      "q": "간식이나 사료 구매 비용도 지원되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "유기유실동물입양비지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터에 방문하여 신청",
+    "또는 관할 군청 방문하여 신청"
   ],
   "id": "gov24-542000000120",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +70,10 @@
   "sourceId": "542000000120",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 고성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 입양동물의 질병진단비, 치료비, 예방접종, 중성화수술, 내장형동물등록비, 훈련소 교육비, 미용비 등(※ 간식, 사료, 장난감 등의 물품 구매 내역은 지원 불가능)",
-    "신청 기간: 상시신청"
+    "경상남도 고성군에서 유기·유실동물 입양비를 지원합니다.",
+    "입양동물의 질병진단비, 치료비, 예방접종, 중성화수술, 내장형동물등록비, 훈련소 교육비, 미용비 등을 지원합니다.",
+    "유기동물 입양대상자 중 내장형등록을 완료한 사람이 신청할 수 있습니다."
   ],
   "title": "유기･유실동물 입양비 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

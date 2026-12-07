@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 창녕군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,26 +16,29 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "피해사진 등"
+  ],
   "eligibility": [
-    "농업인등이 직접 경작 또는 재배하거나 양식하는 농작물, 산림작물 등에 대하여 피해를 입은 경우",
-    "아래와 같은 대상은 제외",
+    "농업인등이 직접 경작 또는 재배하거나 양식하는 농작물, 산림작물 등에 대하여 피해를 입은 경우"
+  ],
+  "enrichedHash": "600bd56424305a93",
+  "exclusions": [
     "다른 법령 (「농어업재해보험법」에 따른 보험을 포함)에 따라 피해보상 및 지원을 받을 수 있는 경우",
     "각종 법령의 규정에 의하여 경작이 금지된 지역안에서 농작물 등을 재배한 경우",
     "피해보상을 신청한 자의 총 피해보상 산정액이 10만원 미만인 경우"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "야생동물로인한피해보상지원",
   "howToApply": [
-    "방문신청"
+    "신분증, 피해사진 등 지참하여 농경지 소재 읍면사무소 방문"
   ],
   "id": "gov24-541000000136",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +57,10 @@
   "sourceId": "541000000136",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 창녕군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○야생동물로 인한 피해보상 지원",
-    "신청 기간: 상시신청"
+    "경상남도 창녕군에서 야생동물로 인한 농작물 등 피해보상 지원사업을 상시 신청받습니다.",
+    "농업인 등이 직접 경작·재배·양식하는 농작물 및 산림작물 등이 피해를 입은 경우 지원 대상이 됩니다.",
+    "농경지 소재 읍면사무소를 방문하여 신청할 수 있습니다."
   ],
   "title": "야생동물로 인한 피해보상 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

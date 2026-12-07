@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 사천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "독립유공자 수당 지급 신청(변경신고)서 (읍면동 비치)",
+    "독립유공자확인서",
+    "통장사본"
+  ],
   "eligibility": [
     "사천시 관내 주소를 둔 독립유공자 유족"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "3810e41afbc55885",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "독립유공자 유족 수당 매월 10만원 지급 및 3.1절, 8.15 광복절 예우 보상금 25만원 2회 지원입니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "독립유공자유족수당및보상금지급",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 읍면동 행정복지센터 방문",
+    "구비서류 제출 및 신청"
   ],
   "id": "gov24-534000000120",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "534000000120",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 사천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 독립유공자 유족 수당 매월 10만원 지급",
-    "신청 기간: 상시신청"
+    "사천시는 관내 주소를 둔 독립유공자 유족에게 수당과 보상금을 지원합니다.",
+    "독립유공자 유족 수당으로 매월 10만 원을 지급합니다.",
+    "3·1절과 8·15 광복절에 각 25만 원의 예우 보상금을 지원합니다."
   ],
   "title": "독립유공자 유족 수당 및 보상금 지급",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

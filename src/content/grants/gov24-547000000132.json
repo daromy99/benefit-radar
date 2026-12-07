@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 거창군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,25 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "전입일 기준 2년이상 다른 시군구에 주민등록을 두고 있다가 3개월이상 군내에 정착하기 위하여 전입하는 세대"
+  "documents": [
+    "신분증",
+    "통장사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "전입일 기준 2년 이상 다른 시군구에 주민등록을 두고 있다가 3개월 이상 군내에 정착하기 위하여 전입하는 세대"
+  ],
+  "enrichedHash": "60c49bf788282126",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전입정착금지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터에 방문하여 신청"
   ],
   "id": "gov24-547000000132",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "547000000132",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 거창군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 전입정착금 1인당 50만원 지원",
-    "신청 기간: 상시신청"
+    "거창군으로 전입하는 세대에 1인당 50만원의 전입정착금을 지원합니다.",
+    "상시로 신청할 수 있으며, 거주지 관할 읍면동 주민센터에 방문하여 신청합니다.",
+    "정확한 지원 조건과 상세 내용은 공식 공고에서 최종 확인이 필요합니다."
   ],
   "title": "전입정착금 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

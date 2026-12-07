@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 함양군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,33 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "지원대상에 따른 관련 서류 (행려, 노숙자, 긴급대상자, 장애가족, 기초, 차상위, 다문화가족, 65세 이상 등 지원대상에 따른 관련 서류)"
+  ],
   "eligibility": [
     "안심병동 간병인 24명"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "29c8878e5a24c208",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "함양성심병원(963-4322)으로 문의할 수 있습니다.",
+      "q": "어디로 문의해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "365안심병동간병인지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청 (함양성심병원)"
   ],
   "id": "gov24-546000000102",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +61,10 @@
   "sourceId": "546000000102",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 함양군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 안심병동 입원자 간병인 인건비 지원",
-    "신청 기간: 상시신청"
+    "경상남도 함양군에서 365안심병동 간병인 지원 사업을 상시 신청받습니다.",
+    "안심병동 입원자의 간병인 인건비를 지원합니다.",
+    "신청은 방문으로 가능하며, 문의는 함양성심병원으로 할 수 있습니다."
   ],
   "title": "365안심병동 간병인 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

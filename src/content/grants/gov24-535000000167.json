@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 김해시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,33 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "수정란 이식 증명서"
+  ],
   "eligibility": [
     "축산업 등록·허가를 받은 관내 한우 사육농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "3769fd69f06dd341",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "지원단가는 300,000원/두이며, 수정란 생산비, 공란우 임대비, 호르몬처리비의 50%를 지원합니다.",
+      "q": "지원 금액은 어떻게 되나요?"
+    },
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "한우수정란이식지원",
   "howToApply": [
-    "방문신청"
+    "김해축산업협동조합 방문 신청"
   ],
   "id": "gov24-535000000167",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +61,10 @@
   "sourceId": "535000000167",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 김해시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원내용 : 한우 수정란 이식 지원",
-    "신청 기간: 상시신청"
+    "김해시에서 관내 한우 사육농가를 대상으로 한우 수정란 이식 지원 사업을 상시신청 받고 있습니다.",
+    "수정란 생산비, 공란우 임대비, 호르몬처리비의 50%를 지원하며 지원단가는 300,000원/두입니다.",
+    "김해축산업협동조합에 방문하여 신청할 수 있습니다."
   ],
   "title": "한우 수정란 이식 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

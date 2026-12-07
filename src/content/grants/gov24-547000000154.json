@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 거창군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "공사확인서 혹은 공사영수증",
+    "누수공사 사진(전,중,후)"
+  ],
   "eligibility": [
     "발견하기 어려운 지하에서 누수가 발생한 수용가"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "enrichedHash": "809e7e1cbffcaa2e",
+  "exclusions": [
+    "변기, 물탱크, 보일러 등 지상누수 부분은 제외"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "상수도요금환급",
   "howToApply": [
-    "방문신청"
+    "수도사업소 방문 신청"
   ],
   "id": "gov24-547000000154",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +55,10 @@
   "sourceId": "547000000154",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 거창군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 상수도 사용료 환급(3개월 평균치 제외한 50% 환급)",
-    "신청 기간: 상시신청"
+    "경상남도 거창군에서 상수도요금 환급 사업을 상시신청으로 진행합니다.",
+    "발견하기 어려운 지하에서 누수가 발생한 수용가를 대상으로 합니다.",
+    "3개월 평균치를 제외한 사용료의 50%를 환급해 줍니다."
   ],
   "title": "상수도요금 환급",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

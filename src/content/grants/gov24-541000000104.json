@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 창녕군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -22,18 +22,27 @@
     "관내 만 30세 이상 의료급여수급권자",
     "관내 건강보험가입자 건강보험료 기준 하위 50% 등"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "48b1328ca533e3d8",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "남성은 전립선암, 갑상선기능검사, 동맥경화도, 심전도, 골밀도 5종이며, 여성은 난소암, 갑상선기능검사, 동맥경화도, 심전도, 골밀도 5종입니다.",
+      "q": "어떤 질병 검사를 지원하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "농촌특수질병검진비지원",
   "howToApply": [
-    "방문신청||직접입력"
+    "보건소 또는 한국건강관리협회 경남지부에 방문 또는 유선 신청"
   ],
   "id": "gov24-541000000104",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +61,10 @@
   "sourceId": "541000000104",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 창녕군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 관내 의료취약계층 저소득층을 대상으로 특수질병 6종 검사시(*남여 각 5종)시 발생하는 본인부담비용 지원",
-    "신청 기간: 상시신청"
+    "경상남도 창녕군은 관내 의료취약계층 저소득층을 대상으로 특수질병 검진비를 지원합니다.",
+    "지원 대상은 관내 만 30세 이상 의료급여수급권자 및 건강보험료 하위 50% 등입니다.",
+    "신청 기간은 상시 신청이며, 보건소 또는 한국건강관리협회 경남지부로 방문 또는 유선 신청할 수 있습니다."
   ],
   "title": "농촌 특수질병 검진비 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

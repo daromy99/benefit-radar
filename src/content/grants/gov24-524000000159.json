@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 봉화군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,27 @@
   "eligibility": [
     "산양삼 생산신고 임가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "94cd76ef8de874cb",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "잔류 농약검사에 합격한 종자 구입비 50%를 지원하며 자부담 50%가 발생합니다.",
+      "q": "지원 비율은 어떻게 되나요?"
+    },
+    {
+      "a": "상시신청이 가능합니다.",
+      "q": "신청은 언제 할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "산양삼종자대지원",
   "howToApply": [
-    "방문신청"
+    "봉화군청(산림소득자원과) 방문 신청"
   ],
   "id": "gov24-524000000159",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +59,10 @@
   "sourceId": "524000000159",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 봉화군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 잔류 농약검사에 합격한 종자 구입비 50% 지원",
-    "신청 기간: 상시신청"
+    "경상북도 봉화군에서 산양삼 종자대 지원사업을 상시 신청받습니다.",
+    "잔류 농약검사에 합격한 종자 구입비의 50%를 지원합니다.",
+    "산양삼 생산신고 임가를 대상으로 하며 봉화군청 방문을 통해 신청할 수 있습니다."
   ],
   "title": "산양삼 종자대 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

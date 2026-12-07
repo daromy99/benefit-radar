@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 남해군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "보험금 청구서",
+    "주민등록등초본",
+    "신분증 사본",
+    "사고진단서",
+    "그밖의 서류는 보험사 문의"
+  ],
   "eligibility": [
     "남해군에 주민등록을 둔 모든 군민(외국인 포함)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "6bc2604aadf9996c",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "NH농협손해보험 02-6010-8790으로 문의 후 청구합니다.",
+      "q": "어디로 문의하고 청구하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "군민안전보험",
   "howToApply": [
-    "직접입력"
+    "NH농협손해보험 02-6010-8790 문의 후 청구"
   ],
   "id": "gov24-543000000222",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +65,10 @@
   "sourceId": "543000000222",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 남해군에서 안내하는 지원사업입니다.",
-    "지원 내용: 온열질환으로 진단 확정된 경우(최초 1회한) 20",
-    "신청 기간: 상시신청"
+    "남해군에 주민등록을 둔 모든 군민과 외국인을 대상으로 합니다.",
+    "상시신청으로 접수받고 있습니다.",
+    "NH농협손해보험 02-6010-8790 문의 후 청구할 수 있습니다."
   ],
   "title": "남해군 군민안전보험",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

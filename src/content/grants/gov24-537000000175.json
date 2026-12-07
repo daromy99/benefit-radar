@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 거제시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,24 +18,41 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "응급분만 이송비용지원 신청서",
+    "진료의뢰서",
+    "이송비영수증",
+    "통장사본"
+  ],
   "eligibility": [
     "관내 산과의원 응급분만 산모 또는 신생아",
     "임신을 유지하기 위한 시술이 필요한 응급상황의 임산부",
     "보건소장이 인정하는 자(3차 의료기관 이송이 필요하다는 의사 소견이 있는 산모 또는 신생아)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a6b575c09f136921",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청은 언제 할 수 있나요?"
+    },
+    {
+      "a": "거제시보건소 모자보건실 방문 신청합니다.",
+      "q": "어디서 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "응급분만이송비용지원",
   "howToApply": [
-    "방문신청"
+    "분만응급환자 발생 (산과의원에서 부산, 경남 3차 의료기관 연계 진료의뢰)",
+    "민간구급차 이송",
+    "보건소 이송비 청구 (증빙서류 제출)",
+    "지원여부 검토 및 지원결정 (보건소)"
   ],
   "id": "gov24-537000000175",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +71,10 @@
   "sourceId": "537000000175",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 거제시에서 안내하는 지원사업입니다.",
-    "지원 내용: - 관내 산과의원 분만중 응급상황 발생 시 3차 의료기관으로 진료의뢰된 산모.신생아 구급차 이송비용 지원",
-    "신청 기간: 상시신청"
+    "경상남도 거제시에서 관내 산과의원 응급분만 이송비용 지원사업을 상시 신청받습니다.",
+    "관내 산과의원에서 응급상황 발생 시 3차 의료기관으로 이송된 산모와 신생아의 구급차 이송비용을 지원합니다.",
+    "거제시보건소 모자보건실을 방문하여 신청할 수 있습니다."
   ],
   "title": "응급분만 이송비용 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

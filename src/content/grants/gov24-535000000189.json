@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 김해시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,20 +20,21 @@
   ],
   "documents": [],
   "eligibility": [
-    "김해시 거주하는 셋째아 이상 아동 중 취학전 6세 미만의 아동(아동은 보호자와 함께 김해시 관내에 주민등록상 등재 및 거주 하여야 함)"
+    "김해시 거주하는 셋째아 이상 아동 중 취학 전 6세 미만의 아동",
+    "아동은 보호자와 함께 김해시 관내에 주민등록상 등재 및 거주하여야 함"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "886ae272591330ff",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "셋째아이상양육수당지원",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 읍면동 주민센터(아동담당)에 방문하여 신청"
   ],
   "id": "gov24-535000000189",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +53,10 @@
   "sourceId": "535000000189",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 김해시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 김해시 거주하는 셋째아 이상 아동 중 취학전 6세 미만의 아동에게 월 10만원 현금 지원",
-    "신청 기간: 상시신청"
+    "경상남도 김해시에서 셋째아 이상 양육수당 지원 사업을 상시 신청받고 있습니다.",
+    "김해시에 거주하는 셋째아 이상 취학 전 6세 미만 아동에게 월 10만 원을 현금으로 지원합니다.",
+    "주소지 관할 읍면동 주민센터(아동담당)에 방문하여 신청할 수 있습니다."
   ],
   "title": "셋째아 이상 양육수당 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

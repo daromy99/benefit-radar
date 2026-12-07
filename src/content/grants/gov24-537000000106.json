@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 거제시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,26 +16,31 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "틈새지원신청서류(현장확인서, 소득재산신고서, 틈새지원대상자 소득신고서, 금융정보등제공동의서)",
+    "통장사본",
+    "진단서(의료비 신청 시)",
+    "보험 증권(의료비 신청 시)",
+    "병원 영수증(의료비 신청 시)"
+  ],
   "eligibility": [
-    "아래 선정기준을 동시에 충족하여야 함(2026년 기준)",
     "통합사례관리 대상자(장기적으로 사례관리를 통하여 사례관리사에게 관리를 받고 있는 대상자)",
     "중위소득 75%이하 (1인/1,923천원)",
     "재산기준 : 152,000천원 이하",
     "금융재산 : 8,564만원 이하(1인가구 기준)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "de2d54be66f39ced",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득틈새지원",
   "howToApply": [
-    "방문신청"
+    "거제시청 사회복지과 희망복지팀 방문 신청"
   ],
   "id": "gov24-537000000106",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +59,10 @@
   "sourceId": "537000000106",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 거제시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 통합사례관리대상자로 선정된 대상자 중 현행 법령과 제도(국민기초생활보장, 긴급복지)로 지원이 어려운 복지틈새계층에게 한시적으로 생계, 의료비 지원",
-    "신청 기간: 상시신청"
+    "경상남도 거제시에서 현행 제도로 지원이 어려운 복지틈새계층에게 한시적으로 생계 및 의료비를 지원합니다.",
+    "통합사례관리 대상자이면서 중위소득 75% 이하, 재산 152,000천원 이하, 금융재산 8,564만원 이하(1인가구 기준) 조건을 모두 충족해야 합니다.",
+    "상시로 거제시청 사회복지과 희망복지팀에 방문하여 신청할 수 있습니다."
   ],
   "title": "저소득 틈새 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

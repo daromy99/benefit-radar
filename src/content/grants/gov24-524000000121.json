@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 봉화군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -19,20 +19,32 @@
   "documents": [],
   "eligibility": [
     "봉화군 외 지역에서 3년 이상 주소를 두고 농업 외 다른 분야에 종사하다가, 가족이(부부) 함께 전입해 단독세대를 구성하고 농업에 종사하는 자",
-    "귀농 정착 3년이 경과한 자로, 3년 경과 후 1년이내 신청"
+    "귀농 정착 3년이 경과한 자로, 3년 경과 후 1년 이내 신청"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "enrichedHash": "eab0f8e094fc9d2c",
+  "exclusions": [
+    "퇴직연금 수급자",
+    "근로자"
+  ],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "480만원을 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "귀농인정착장려금지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터에 방문하여 신청"
   ],
   "id": "gov24-524000000121",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +63,10 @@
   "sourceId": "524000000121",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 봉화군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 귀농 정착 3년 경과 후 1년 이내인, 만 20세~65세이하 정착귀농인에게 480만원 지원(퇴직연금 수급자, 근로자 제외)",
-    "신청 기간: 상시신청"
+    "경상북도 봉화군에서 귀농인 정착장려금 지원 사업을 상시신청으로 받고 있습니다.",
+    "만 20세 이상 65세 이하이며 정착 3년 경과 후 1년 이내인 정착귀농인에게 480만 원을 지원합니다.",
+    "거주지 관할 읍면동 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "귀농인 정착장려금 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

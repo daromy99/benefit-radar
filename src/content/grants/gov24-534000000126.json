@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 사천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "실종위험이 있는 치매대상자 및 관내 60세 이상 어르신"
+  "documents": [
+    "장기요양등급자의 경우: 장기요양인정서, 복지용구급여확인서",
+    "장기요양미등급자의 경우: 신분증 지참"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "실종위험이 있는 치매대상자",
+    "관내 60세 이상 어르신"
+  ],
+  "enrichedHash": "71fb07969e3b8090",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "치매노인실종예방배회감지기월이용료지원",
   "howToApply": [
-    "방문신청"
+    "보호자 스마트폰과 연동하여 실종 시 스마트폰 어플을 통해 위치 조회 가능"
   ],
   "id": "gov24-534000000126",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +56,10 @@
   "sourceId": "534000000126",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 사천시에서 안내하는 지원사업입니다.",
-    "지원 내용: 실종위험이 있는 치매대상자 및 관내 60세 이상 어르신에게 배회감지기(GPS추적 탑재) 이용료 지원",
-    "신청 기간: 상시신청"
+    "실종위험이 있는 치매대상자 및 관내 60세 이상 어르신에게 배회감지기 월이용료를 지원합니다.",
+    "신청 기간은 상시신청입니다.",
+    "자세한 사항은 공식 공고에서 최종 확인하시기 바랍니다."
   ],
   "title": "치매노인 실종예방 배회감지기 월이용료 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 남해군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "전입 대학생 지원 : 군에 전입신고를 하고 3개월 이상 경과한 대학생"
+  "documents": [
+    "신청서",
+    "재학증명서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "군에 전입신고를 하고 3개월 이상 경과한 대학생",
+    "군내에 소재하는 대학에 재학하는 학생 (외국유학생 포함)"
+  ],
+  "enrichedHash": "996d438f96fe6a3b",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "연 60만원(학기별 30만원)을 지원합니다.",
+      "q": "기숙사비는 얼마를 지원받을 수 있나요?"
+    },
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청은 언제 할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전입대학생지원",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 읍면동 주민센터 방문 신청"
   ],
   "id": "gov24-543000000103",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "543000000103",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 남해군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 전입 대학생 지원",
-    "신청 기간: 상시신청"
+    "남해군으로 전입 신고 후 3개월이 지난 대학생을 지원합니다.",
+    "군내 소재 대학에 재학 중인 학생에게 연 60만 원의 기숙사비를 지원합니다.",
+    "상시로 주소지 관할 읍면동 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "전입 대학생 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

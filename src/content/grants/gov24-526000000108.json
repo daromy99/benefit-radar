@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 울릉군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,31 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "작목별 경작사실 신고서(지침 서식1), 농업경영체 등록확인서로 대체 가능",
+    "작목별 판매,수출실적 신고서(지침 서식2), 단 농협판매실적은 농협자체확인 가능",
+    "입금확인증(무통장입금확인증)"
+  ],
   "eligibility": [
     "관내 농업인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "66bd67591901ea83",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "건채생산농가유류비지원",
   "howToApply": [
-    "방문신청"
+    "울릉농업협동조합에 방문하여 신청"
   ],
   "id": "gov24-526000000108",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +59,10 @@
   "sourceId": "526000000108",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 울릉군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 유류공급업소 과세판매가격에서 공급단계별 세액 부담부분 지원",
-    "신청 기간: 상시신청"
+    "경상북도 울릉군에서 건채생산농가를 대상으로 유류비를 지원합니다.",
+    "관내 농업인을 대상으로 하며 상시 신청이 가능합니다.",
+    "유류공급업소의 과세판매가격에서 세액 부담 부분을 일부 보조합니다."
   ],
   "title": "건채생산농가 유류비 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 사천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,39 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "관내 사회복지시설(생활시설) 및 사회복지단체 등",
-    "저소득층 등 : 독립유공자, 100세 이상 어르신, 저소득층, 한센인 등"
+    "독립유공자",
+    "100세 이상 어르신",
+    "저소득층",
+    "한센인 등"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "60f50da709ee28b4",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "개인 신청절차는 없으며, 사회복지시설 및 단체 등은 해당 실과소, 저소득계층은 읍면동 및 해당 실과소로 명단이 제출됩니다.",
+      "q": "개인이 직접 신청할 수 있나요?"
+    },
+    {
+      "a": "사회복지시설 및 단체에는 위문품을 지원하며, 독립유공자, 100세 어르신, 저소득계층 등에는 현금(계좌입금)을 지원합니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "명절설추석어려운시민위문",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "사회복지시설 및 단체 등: 해당 실과소 명단 제출",
+    "저소득계층: 읍면동 및 해당 실과소 명단 제출"
   ],
   "id": "gov24-534000000107",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +69,10 @@
   "sourceId": "534000000107",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 사천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 명절(설,추석)때 사회복지시설 및 단체, 저소득 계층에게 명절 위문금품 지원",
-    "신청 기간: 상시신청"
+    "경상남도 사천시에서 명절(설, 추석)을 맞아 사회복지시설 및 단체, 저소득 계층에게 위문금품을 지원합니다.",
+    "관내 사회복지시설과 단체에는 위문품을, 독립유공자, 100세 이상 어르신, 저소득층 등에는 현금을 계좌입금합니다.",
+    "개인 신청 절차는 없으며, 관련 기관 및 읍면동을 통해 명단이 제출되어 진행됩니다."
   ],
   "title": "명절(설,추석) 어려운 시민 위문",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

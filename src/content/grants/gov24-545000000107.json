@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 산청군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,42 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "부모(부모가 없는 경우 자녀 1명이상)가 신청일 현재 관내에 6개월이상 주민등록을 둔 2자녀이상 세대의 만30세이하 미혼인 대학교 재학생"
+  "documents": [
+    "지원신청서(개인정보 등 동의서)",
+    "재학증명서(반드시 학년 기재)",
+    "가족관계증명서(상세): 부모기준(2자녀 이상 확인용), 대상자 본인기준(혼인여부 확인)",
+    "통장사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "부모(부모가 없는 경우 자녀 1명 이상)가 신청일 현재 관내에 6개월 이상 주민등록을 둔 2자녀 이상 세대",
+    "만 30세 이하 미혼인 대학교 재학생"
+  ],
+  "enrichedHash": "c13fb177cad3cf9f",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "신청일로부터 다음달 말일 전후 지급됩니다.",
+      "q": "지원금은 언제 지급되나요?"
+    },
+    {
+      "a": "학생 1인당 최대 4회 지원됩니다.",
+      "q": "최대 몇 회까지 지원받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "2자녀이상세대대학생지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "방문 신청: 주민등록지 읍면사무소 방문 신청",
+    "온라인 신청: 정부24"
   ],
   "id": "gov24-545000000107",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +72,10 @@
   "sourceId": "545000000107",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 산청군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 대학교 재학생 1인 학년별 1회 30만원 지원",
-    "신청 기간: 상시신청"
+    "경상남도 산청군에서 2자녀 이상 세대의 대학교 재학생을 지원합니다.",
+    "대학교 재학생 1인당 학년별 1회 30만 원을 지원하며, 최대 4회까지 지원받을 수 있습니다.",
+    "신청은 상시 가능하며 주민등록지 읍면사무소 방문 또는 정부24를 통해 할 수 있습니다."
   ],
   "title": "2자녀이상 세대 대학생 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

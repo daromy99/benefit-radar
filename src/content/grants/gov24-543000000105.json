@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 남해군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "자격증",
+    "통장사본",
+    "자격취득 확인서류(수강증, 수강료 납부영수증, 출석부 등)"
+  ],
   "eligibility": [
     "자격 및 국적취득을 한 관내 여성결혼이민자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "28e4a7f5b5e149ca",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "여성결혼이민자지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "접수처 1: 남해군 가족센터(남해군 남해읍 화전로96번길 40 남해군 꿈나눔센터)",
+    "접수처 2: 각 주소지 읍면 행정복지센터"
   ],
   "id": "gov24-543000000105",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +56,10 @@
   "sourceId": "543000000105",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 남해군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상 : 관내 여성결혼이민자",
-    "신청 기간: 상시신청"
+    "경상남도 남해군에서 관내 여성결혼이민자를 대상으로 지원사업을 상시 신청받습니다.",
+    "운전면허 및 자격취득은 최대 425,000원, 국적취득은 최대 500,000원을 지원합니다.",
+    "방문 신청은 남해군 가족센터 또는 각 주소지 읍면 행정복지센터에서 가능합니다."
   ],
   "title": "여성결혼이민자 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

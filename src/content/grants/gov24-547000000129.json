@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 거창군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,25 +16,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "상품권 구매자",
-    "(종이형) 19세 이상(거창군민이 아니어도 구매 가능)",
-    "(카드형) 19세 이상(거창군민이 아니어도 구매 가능)",
-    "(모바일) 14세 이상(거창군민이 아니어도 구매 가능)"
+  "documents": [
+    "종이형: 신분증, 본인인증을 위한 본인명의의 휴대전화나 신용카드"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "종이형: 19세 이상(거창군민이 아니어도 구매 가능)",
+    "카드형: 19세 이상(거창군민이 아니어도 구매 가능)",
+    "모바일: 14세 이상(거창군민이 아니어도 구매 가능)"
+  ],
+  "enrichedHash": "03c3dd8a7a792081",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역화폐거창사랑상품권",
   "howToApply": [
-    "신청불필요"
+    "종이상품권: 거창사랑상품권 판매대행점 13개 은행 본인직접 방문하여 구매",
+    "카드형상품권: 모바일 앱(chak) 가입·신청 또는 판매대행점 방문 즉시 발급",
+    "모바일상품권: 모바일상품권 앱 설치 후 본인인증하여 구매"
   ],
   "id": "gov24-547000000129",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +56,10 @@
   "sourceId": "547000000129",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 거창군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 거창사랑상품권 구매 지원서비스",
-    "신청 기간: 상시신청"
+    "거창사랑상품권 구매 지원서비스로 상시 할인 혜택을 제공합니다.",
+    "종이형 및 카드형은 19세 이상, 모바일은 14세 이상이면 거창군민이 아니어도 구매할 수 있습니다.",
+    "종이형은 판매대행점 방문, 카드형과 모바일은 앱 신청 또는 판매대행점을 통해 상시 또는 지정 일자에 신청할 수 있습니다."
   ],
   "title": "지역화폐(거창사랑상품권)",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

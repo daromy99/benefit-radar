@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 통영시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "의사자의 유족 및 의사상자"
+  "documents": [
+    "사망진단서 또는 장해진단서, 상해진단서(병원급 이상 발행)",
+    "경찰관서 또는 소방관서의 사건사고 확인서류 등 자신의 구조행위를 입증할 수 있는 서류",
+    "신청인과 구조행위자의 관계를 증명할 수 있는 서류 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "의사자의 유족",
+    "의상자"
+  ],
+  "enrichedHash": "4d05b7b5187407ed",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "관할 시청 방문을 통해 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "의사상자특별위로금지원",
   "howToApply": [
-    "방문신청"
+    "관할 시청 방문 (방문 신청)"
   ],
   "id": "gov24-533000000119",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "533000000119",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 통영시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 의사자의 유족 및 의상자에게 법에 따른 국가보상금 외에 예산의 범위 내 특별위로금 지급",
-    "신청 기간: 상시신청"
+    "경상남도 통영시에서 의사자의 유족 및 의상자에게 특별위로금을 지원합니다.",
+    "법에 따른 국가보상금 외에 예산의 범위 내에서 지급됩니다.",
+    "신청 기간은 상시신청이며 관할 시청을 방문하여 신청할 수 있습니다."
   ],
   "title": "의사상자 특별위로금 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

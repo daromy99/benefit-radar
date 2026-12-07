@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 양산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "기준중위소득63% 이하 한부모가족의 초6·중2·고2 재학 자녀"
+  "documents": [
+    "수학여행비 신청서",
+    "증빙서류(납입영수증) 등"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "eligibility": [
+    "기준중위소득 63% 이하 한부모가족의 초6·중2·고2 재학 자녀"
+  ],
+  "enrichedHash": "0d0d7c03f6b37298",
+  "exclusions": [
+    "교육청 지원금 제외",
+    "기초생계 또는 기초의료 수급자 제외"
+  ],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "초6·중2 재학 자녀는 1인당 연 100,000원 이내, 고2 재학 자녀는 1인당 연 200,000원 이내 지원됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득한부모가족자녀지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "수학여행비 신청서 작성",
+    "구비서류와 함께 거주지 관할 읍면동 행정복지센터(주민생활지원팀)에 방문 신청"
   ],
   "id": "gov24-538000000112",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +68,10 @@
   "sourceId": "538000000112",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 양산시에서 안내하는 지원사업입니다.",
-    "지원 내용: 초6·중2 재학 자녀 수학여행비 : 1인당 연 100,000원 이내 지원",
-    "신청 기간: 상시신청"
+    "기준중위소득 63% 이하 한부모가족의 초·중·고 재학 자녀를 대상으로 수학여행비를 지원합니다.",
+    "초등학교 6학년 및 중학교 2학년 자녀에게는 1인당 연 100,000원 이내, 고등학교 2학년 자녀에게는 1인당 연 200,000원 이내로 지원합니다.",
+    "신청은 상시 가능하며 거주지 관할 읍면동 행정복지센터에 방문하여 접수할 수 있습니다."
   ],
   "title": "저소득 한부모가족 자녀 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 창녕군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,22 +17,24 @@
     "cash",
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "탄소중립포인트제 회원가입 신청서(가정, 상가)"
+  ],
   "eligibility": [
     "탄소중립포인트제 회원가입 후 에너지 절감 세대"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c65fe9af8c25456e",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "탄소중립포인트제회원가입가구인센티브지급",
   "howToApply": [
-    "방문신청"
+    "인터넷 직접 회원가입 또는 읍면사무소 방문 신청서 작성"
   ],
   "id": "gov24-541000000130",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +53,10 @@
   "sourceId": "541000000130",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 창녕군에서 안내하는 지원사업입니다.",
-    "지원 내용: 탄소중립포인트제 회원가입 후 → 가정, 상업, 아파트 단지 등의 전기, 상수도, 도시가스 등의 사용량 절감 → 에너지 절감에 따른 온실가스 감축률에 따라",
-    "신청 기간: 상시신청"
+    "탄소중립포인트제 회원가입 후 전기, 상수도, 도시가스 등의 사용량을 절감하면 인센티브가 제공됩니다.",
+    "경상남도 창녕군에서 상시로 신청할 수 있습니다.",
+    "인터넷을 통해 직접 가입하거나 읍면사무소를 방문하여 신청할 수 있습니다."
   ],
   "title": "탄소중립포인트제 회원가입가구 인센티브 지급",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

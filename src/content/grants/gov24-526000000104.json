@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 울릉군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,30 @@
   ],
   "documents": [],
   "eligibility": [
-    "기초수급자, 차상위 등 저소득층"
+    "기초수급자",
+    "차상위 등 저소득층"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e91f627c2d921250",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "개인 신청절차가 없는 비신청 사업입니다.",
+      "q": "어떻게 신청하나요?"
+    },
+    {
+      "a": "가구당 10만원이며, 연 2회(1월, 6월) 지원됩니다.",
+      "q": "지원 금액과 시기는 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "취약계층냉난방비지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음 (비신청사업, 하절기·동절기 지원)"
   ],
   "id": "gov24-526000000104",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +61,10 @@
   "sourceId": "526000000104",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 울릉군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 저소득층에게 냉·난방비 지원 (년2회: 1월 6월/가구당 10만원)",
-    "신청 기간: 개인신청절차없음"
+    "경상북도 울릉군에서 취약계층을 위한 냉난방비를 지원합니다.",
+    "기초수급자 및 차상위 등 저소득층을 대상으로 합니다.",
+    "개인 신청 절차가 없는 비신청 사업입니다."
   ],
   "title": "취약계층 냉난방비 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

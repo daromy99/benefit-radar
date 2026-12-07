@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128163",
   "audiences": [
@@ -18,21 +18,24 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "중소기업",
+    "수협",
+    "어업인 단체(어업법인, 어촌계 등)",
+    "어업경영체",
+    "어업인 등"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d70b1c923315fc3e",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전남광주진도군해양수산사업모집공고",
   "howToApply": [
-    "방문 접수",
-    "접수처 : 진도군 수산지원과, 읍ㆍ면"
+    "방문 접수 (접수처 : 진도군 수산지원과, 읍ㆍ면)"
   ],
   "id": "bizinfo-PBLN_000000000128163",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +55,10 @@
   "sourceId": "PBLN_000000000128163",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128163",
   "summary3": [
-    "전남광주통합특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: 해양수산부 국고보조금 관리에 관한 규정 제12조에 따라 2027년 해양수산사업에 대하여 다음과 같이 모집 공고합니다.",
-    "신청 기간: 2026-12-08 ~ 2026-12-17"
+    "진도군이 2027년 해양수산사업 참여자를 모집합니다.",
+    "신청 기간은 2026-12-08부터 2026-12-17까지입니다.",
+    "수협, 어업인 단체, 어업경영체, 어업인 등이 신청할 수 있습니다."
   ],
   "title": "[전남광주] 진도군 2027년 해양수산사업 모집 공고",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

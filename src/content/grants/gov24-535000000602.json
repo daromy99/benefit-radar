@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 김해시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,24 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "2023년~2025년 김해시에서 출생한 둘째아가 만1세(12개월)가 된 가정의 부 또는 모"
+  "documents": [
+    "둘째아 출산축하금 신청서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "2023년~2025년 김해시에서 출생한 둘째아가 만 1세(12개월)가 된 가정의 부 또는 모"
+  ],
+  "enrichedHash": "ebf71c7d520557ae",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "둘째아축하상품권지원",
   "howToApply": [
-    "방문신청"
+    "주소지 주민센터 방문신청"
   ],
   "id": "gov24-535000000602",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +52,10 @@
   "sourceId": "535000000602",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 김해시에서 안내하는 지원사업입니다.",
-    "지원 내용: 2023년~2025년 김해시에서 출생한 둘째아가 만 1세(12개월)가 된 가정의 부 또는 모에게 김해사랑상품권 50만원 지급",
-    "신청 기간: 상시신청"
+    "2023년~2025년 김해시에서 출생한 둘째아가 만 1세가 된 가정의 부 또는 모를 지원합니다.",
+    "김해사랑상품권 50만원을 지급합니다.",
+    "상시신청 가능하며 주소지 주민센터를 방문하여 신청할 수 있습니다."
   ],
   "title": "(경남 김해시)둘째아 축하상품권 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

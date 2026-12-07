@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 밀양시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,39 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "밀양시 거주, 12세 이하 양육공백이 발생하여 아이돌봄서비스를 이용하는 가정"
+  "documents": [
+    "신분증",
+    "통장",
+    "양육공백 입증 서류",
+    "소득 증빙 서류 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "밀양시 거주",
+    "12세 이하 양육공백이 발생하여 아이돌봄서비스를 이용하는 가정"
+  ],
+  "enrichedHash": "fd8654f176a42069",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "첫째아 최대 50%, 둘째아 최대 70%, 셋째아 이상 최대 100%까지 본인부담금이 차등 지원됩니다.",
+      "q": "지원 비율은 어떻게 되나요?"
+    },
+    {
+      "a": "상시 신청이 가능합니다.",
+      "q": "언제 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "아이돌봄서비스본인부담금지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "거주지 관할 읍면동 주민센터(행정복지센터) 방문 신청",
+    "시에서 대상자 확인",
+    "서비스제공기관에서 서비스 제공 및 본인부담금 지원"
   ],
   "id": "gov24-536000000112",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +69,10 @@
   "sourceId": "536000000112",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 밀양시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 맞벌이 등 양육공백 가정의 자녀가 아이돌봄서비스를 이용할 경우, 본인부담금 차등지원 - 첫째아 최대 50% 둘째아 최대 70%, 셋째아 이상 최대 100%",
-    "신청 기간: 상시신청"
+    "밀양시에 거주하는 양육공백 가정의 아이돌봄서비스 본인부담금을 차등 지원합니다.",
+    "지원 비율은 첫째아 최대 50%, 둘째아 최대 70%, 셋째아 이상 최대 100%입니다.",
+    "상시 신청이 가능하며 거주지 관할 읍면동 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "아이돌봄서비스 본인부담금 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

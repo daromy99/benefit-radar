@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 봉화군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,39 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "봉화군에 주민등록을 둔 둘째 이상 자녀를 임신한 사람, 둘째 이상 출생아"
+  "documents": [
+    "신청서",
+    "신분증",
+    "임신확인서(태아보험가입시 필요)",
+    "주민등록등본(개인정보제공 동의시 생략)",
+    "가족관계증명서(태아보험에서 출생아보험으로 변경시 보험사 제출 필요)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "봉화군에 주민등록을 둔 둘째 이상 자녀를 임신한 사람",
+    "봉화군에 주민등록을 둔 둘째 이상 출생아"
+  ],
+  "enrichedHash": "b30e675034896adf",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "월 5만원 이하의 보험료를 5년간 지원합니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "태아출생아건강보험지원",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 읍면동 주민센터 또는 보건소 방문",
+    "구비서류 지참하여 신청"
   ],
   "id": "gov24-524000000170",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +69,10 @@
   "sourceId": "524000000170",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 봉화군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 월 5만원 이하의 보험료 5년간 지원",
-    "신청 기간: 상시신청"
+    "봉화군은 둘째 이상 자녀를 임신한 사람과 둘째 이상 출생아를 대상으로 태아·출생아 건강보험을 지원합니다.",
+    "월 5만원 이하의 보험료를 5년간 지원받을 수 있습니다.",
+    "상시로 주소지 관할 읍면동 주민센터나 보건소를 방문하여 신청할 수 있습니다."
   ],
   "title": "태아·출생아 건강보험 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 봉화군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,27 +16,32 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "지원대상: 18~29세 경북 거주 신혼부부",
-    "(연령) 혼인신고일 기준, 남녀 모두 18 ~ 29세 이하",
-    "(혼인) 2025. 1. 1. 이후 혼인신고를 한 부부 *생애 1회 지급",
-    "(거주) 부부 중 1명만 혼인신고일을 포함하여 신청일까지 계속해서 6개월 이상 경북에 주민등록을 두고 거주한 자",
-    "(단, 신청일 기준 부부 모두 경북에 주민등록을 두고 있어야 함)",
-    "(신청기간) 혼인신고일로부터 1년 이내"
+  "documents": [
+    "가전가구 구입 영수증",
+    "부부 각각 주민등록초본",
+    "혼인관계증명서 상세",
+    "통장사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "혼인신고일 기준 남녀 모두 18~29세 이하인 신혼부부",
+    "2025년 1월 1일 이후 혼인신고를 한 부부 (생애 1회 지급)",
+    "부부 중 1명만 혼인신고일을 포함하여 신청일까지 계속해서 6개월 이상 경북에 주민등록을 두고 거주한 자",
+    "신청일 기준 부부 모두 경북에 주민등록을 두고 있어야 함",
+    "혼인신고일로부터 1년 이내 신청"
+  ],
+  "enrichedHash": "b39c1b8b28e6c441",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "20대결혼축하혼수비용지원",
   "howToApply": [
-    "방문신청"
+    "읍/면사무소로 방문 신청",
+    "신청일로부터 1개월 이내 신청인 계좌 입금"
   ],
   "id": "gov24-524000000192",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -55,10 +60,10 @@
   "sourceId": "524000000192",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 봉화군에서 안내하는 지원사업입니다.",
-    "지원 내용: 결혼 가구당 가전․가구 구입비용 100만원 지원",
-    "신청 기간: 상시신청"
+    "경상북도 봉화군에서 20대 신혼부부를 대상으로 결혼축하 혼수비용을 지원합니다.",
+    "결혼 가구당 가전 및 가구 구입 비용 100만 원을 지원합니다.",
+    "상시 신청이 가능하며 읍·면사무소로 방문하여 신청할 수 있습니다."
   ],
   "title": "20대 결혼축하 혼수비용 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

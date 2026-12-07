@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 거제시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,34 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "장애인복지카드 또는 장애인증명서",
+    "보호자가 신청하는 경우 보호자 신분증"
+  ],
   "eligibility": [
     "거제시 거주 등록 장애인 중 보장구를 사용하는 장애인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "0518ce4d4269a8bb",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "기초생활수급자와 차상위계층은 연간 40만원 이내, 일반은 연간 20만원 이내입니다.",
+      "q": "보장구 수리비 지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인보장구수리지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청 (문의: 거제시 장애인자립생활지원센터 ☎ 055-634-1533)"
   ],
   "id": "gov24-537000000112",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +62,10 @@
   "sourceId": "537000000112",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 거제시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 장애인 보조기기 수리, 보장구대여, 스팀세척 서비스 지원",
-    "신청 기간: 상시신청"
+    "경상남도 거제시는 거주 등록 장애인을 대상으로 보장구 수리 및 대여, 스팀세척 서비스를 지원합니다.",
+    "전동휠체어, 스쿠터, 수동휠체어 등 보장구 수리비를 지원하며 대상에 따라 연간 한도가 다릅니다.",
+    "신청은 상시 가능하며 거제시 장애인자립생활지원센터로 방문하여 접수할 수 있습니다."
   ],
   "title": "장애인 보장구 수리 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 통영시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "보조금 지원신청서 1부",
+    "개인정보동의서 1부",
+    "사업계획서 1부",
+    "GAP 인증 증빙서류 1부",
+    "경영체등록확인서 1부"
+  ],
   "eligibility": [
     "관내 농업인 중 GAP 인증농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "693de26ebe467988",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "보조 80%, 자부담 20%입니다.",
+      "q": "지원 비율은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "gap인증농가포장재지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터에 방문 신청",
+    "또는 관할 시청 방문"
   ],
   "id": "gov24-533000000125",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +66,10 @@
   "sourceId": "533000000125",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 통영시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원내용 : GAP 인증 농산물 포장재 지원",
-    "신청 기간: 상시신청"
+    "통영시는 GAP 인증 농가를 대상으로 농산물 포장재를 지원합니다.",
+    "보조 80%, 자부담 20%의 비율로 지원됩니다.",
+    "신청은 상시로 거주지 관할 읍면동 주민센터나 시청에 방문하여 할 수 있습니다."
   ],
   "title": "GAP 인증농가 포장재 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

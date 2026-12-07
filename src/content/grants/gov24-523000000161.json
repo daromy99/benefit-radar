@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 예천군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "신청일 현재 예천군에 주소를 둔「참전유공자 예우 및 단체설립에 관한 법률」 제5조에 따라 참전유공자로 등록된 사람"
+  "documents": [
+    "참전유공자증 사본 1부.",
+    "대상자와의 관계를 증명할 수 있는 서류 1부.(본인이 신청하지 못하는 경우)",
+    "계좌번호가 기재된 통장사본 1부."
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "신청일 현재 예천군에 주소를 둔 사람",
+    "「참전유공자 예우 및 단체설립에 관한 법률」 제5조에 따라 참전유공자로 등록된 사람",
+    "만65세 이상"
+  ],
+  "enrichedHash": "53ad15493f1c2355",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "참전유공자명예수당지급",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "주소지 관할 읍면 행정복지센터 방문"
   ],
   "id": "gov24-523000000161",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +56,10 @@
   "sourceId": "523000000161",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 예천군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상자",
-    "신청 기간: 상시신청"
+    "경상북도 예천군에서 참전유공자 명예수당을 상시 신청받습니다.",
+    "신청일 현재 예천군에 주소를 둔 참전유공자로 등록된 사람이 대상입니다.",
+    "주소지 관할 읍면 행정복지센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "참전유공자 명예수당 지급",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

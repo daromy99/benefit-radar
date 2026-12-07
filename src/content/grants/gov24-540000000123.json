@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 함안군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,27 +18,24 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "소년소녀 가정 및 가정위탁아동 (일반(친인척/대리/일반), 전문가정위탁)",
-    "아동 1인당 양육보조금 월340천원~560천원 연령별 차등지급",
-    "8세미만(83개월까지): 월340천원, 14세미만(~155개월): 월450천원, 14세 이상: 월560천원 이상",
-    "지급일: 매월 20일",
-    "지급방법: 위탁가정 소재지에서 가정위탁보호 결정일이 포함된 달부터 매월 전액 지급",
-    "종결 및 중지사유가 발생한 달까지 지급"
+  "documents": [
+    "가정위탁보호 신규 책정시 시군구 보조금 수급 자격 책정"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "소년소녀 가정 및 가정위탁아동 (일반(친인척/대리/일반), 전문가정위탁)"
+  ],
+  "enrichedHash": "aed003a477f56e0d",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "소년소녀가정및가정위탁아동양육비지원",
   "howToApply": [
-    "신청불필요"
+    "해당 서비스는 신청없이 자격대상자에게 자동적으로 제공됩니다."
   ],
   "id": "gov24-540000000123",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -57,10 +54,10 @@
   "sourceId": "540000000123",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 함안군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 가정위탁 보호 아동들의 양육을 지원하기 위해 보조금 지급",
-    "신청 기간: 상시신청"
+    "경상남도 함안군에서 소년소녀가정 및 가정위탁아동을 대상으로 양육비를 지원합니다.",
+    "아동 연령에 따라 월 340천원에서 560천원까지 차등 지급됩니다.",
+    "해당 서비스는 신청 없이 자격대상자에게 자동적으로 제공됩니다."
   ],
   "title": "소년·소녀가정 및 가정위탁아동 양육비 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

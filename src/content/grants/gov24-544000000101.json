@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 하동군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,21 @@
   ],
   "documents": [],
   "eligibility": [
-    "기초생활수급자, 차상위계층"
+    "기초생활수급자",
+    "차상위계층"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "0640a9e86fd2e86a",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "불우세대명절설추석위문",
   "howToApply": [
-    "신청불필요"
+    "읍면 추천을 통해 선정"
   ],
   "id": "gov24-544000000101",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +51,10 @@
   "sourceId": "544000000101",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 하동군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 어려운 군민 및 사회복지시설에 대한 위문 및 격려",
-    "신청 기간: 상시신청"
+    "어려운 군민 및 사회복지시설에 대한 위문 및 격려를 지원합니다.",
+    "지원대상은 기초생활수급자 및 차상위계층입니다.",
+    "신청은 상시신청 가능하며 읍면 추천을 통해 선정됩니다."
   ],
   "title": "불우세대 명절(설,추석) 위문",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

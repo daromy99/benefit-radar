@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 밀양시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "밀양시에 주민등록을 둔 모든 시민(등록외국인 포함)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f829d2057a57cd03",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "밀양시에 주민등록을 둔 모든 시민(등록외국인 포함)이 대상입니다.",
+      "q": "누가 지원 대상에 해당하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "시민안전보험",
   "howToApply": [
-    "방문신청||직접입력"
+    "1. 개별신청: 한국지방재정공제회(1577-5939) 문의",
+    "2. 방문신청 및 안내 : 읍면동행정복지센터, 밀양시청 안전재난과(055-359-5514)",
+    "사고발생 후 시민안전 공제 콜센터(1577-5939)에 사고접수 문의",
+    "청구서류제출(청구서 및 기타서류)을 통해 보험금 청구"
   ],
   "id": "gov24-536000000603",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "536000000603",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 밀양시에서 안내하는 지원사업입니다.",
-    "지원 내용: 시민이 자연재해(일사병, 열사병, 저체온증 포함)로 사망한 경우(만 15세미만자 제외) 2000만원",
-    "신청 기간: 상시신청"
+    "밀양시에 주민등록을 둔 모든 시민과 등록외국인을 대상으로 하는 시민안전보험 공고입니다.",
+    "자연재해, 화재, 대중교통 사고, 농기계 사고 등 다양한 사고로 인한 사망 및 상해후유장해 등을 보장합니다.",
+    "신청 기간은 상시신청이며, 한국지방재정공제회 또는 읍면동행정복지센터 및 밀양시청 안전재난과를 통해 안내 및 신청할 수 있습니다."
   ],
   "title": "밀양시 시민안전보험",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

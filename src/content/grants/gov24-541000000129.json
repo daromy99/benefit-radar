@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 창녕군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,31 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "창녕군 관내 전입 신고하여 거주하고 있는 군민"
+  "documents": [
+    "급수신청자 신분증",
+    "주소전입확인 서류"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "eligibility": [
+    "창녕군 관내 전입 신고하여 거주하고 있는 군민",
+    "신청인이 전입한 세대로 전입 신고를 하고 주택으로 건축물대장 상에 표기되어 있는 경우",
+    "신축허가를 받은 경우"
+  ],
+  "enrichedHash": "89b6e91c0dcceb59",
+  "exclusions": [
+    "한 필지 내에 다른 건축물이 있는 경우",
+    "복합건물일 경우"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "신규급수공사비지원",
   "howToApply": [
-    "방문신청"
+    "방문 접수",
+    "인근 읍·면사무소 및 창녕군 수도과 방문 신청"
   ],
   "id": "gov24-541000000129",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +59,10 @@
   "sourceId": "541000000129",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 창녕군에서 안내하는 지원사업입니다.",
-    "지원 내용: 창녕군 수도급수조례 제 9조(공사비 부담 및 급수설비 관리)에 따른 개인별 가정급수 공사 신청 시 신청인이 전입한 세대로 전입 신고를 하고 주택으로 건축물대장 상에 표기되어 있는 경우 및 신축허가를 받은 경우 공사비 부담액의 40퍼센트 감면을 지원하…",
-    "신청 기간: 상시신청"
+    "창녕군 관내 전입 신고를 하고 거주하는 군민을 대상으로 합니다.",
+    "개인별 가정급수 공사 신청 시 공사비 부담액의 40퍼센트를 감면합니다.",
+    "지원 한도액은 최대 4백만원까지이며 상시 신청할 수 있습니다."
   ],
   "title": "신규 급수공사비 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

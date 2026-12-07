@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 거제시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,41 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "위임장",
+    "진단서",
+    "진료비세부명세서",
+    "입퇴원확인서",
+    "약제비영수증",
+    "자원봉사활동확인서",
+    "보험금 청구서(신규청구)",
+    "개인정보활용 동의서"
+  ],
   "eligibility": [
     "1365 자원봉사포털에 등록된 자원봉사자로서 보험가입 동의가 되어 있는 사람"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "553367db78e09d5d",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "현년도. 5. 1. ~ 익년도. 4. 30. 입니다.",
+      "q": "보험 계약기간은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "자원봉사보험가입서비스지원",
   "howToApply": [
-    "기타 온라인신청"
+    "자원봉사종합보험 관리시스템(https://direct.samsungfire.com/moi1365/index.html)을 통한 온라인신청",
+    "자원봉사센터 접수"
   ],
   "id": "gov24-537000000135",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +69,10 @@
   "sourceId": "537000000135",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 거제시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 자원봉사종합보험 통합계약",
-    "신청 기간: 상시신청"
+    "거제시는 1365 자원봉사포털에 등록된 자원봉사자를 대상으로 자원봉사보험 가입 서비스를 상시 지원합니다.",
+    "계약기간은 현년도 5월 1일부터 익년도 4월 30일까지이며, 자원봉사 활동 중 상해 등이 발생했을 때 보험을 지원합니다.",
+    "신청은 자원봉사종합보험 관리시스템을 통해 온라인으로 할 수 있습니다."
   ],
   "title": "거제시 자원봉사보험 가입 서비스 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 창녕군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "정부 지원 산모신생아 건강관리 서비스를 사용한 산모 중 출산일 기준 3개월 이전부터 신청일 현재까지 창녕군에 주소를 둔 산모"
+  "documents": [
+    "신청서",
+    "신분증",
+    "등본",
+    "본인부담금 영수증",
+    "산모통장사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "정부 지원 산모신생아 건강관리 서비스를 사용한 산모",
+    "출산일 기준 3개월 이전부터 신청일 현재까지 창녕군에 주소를 둔 산모"
+  ],
+  "enrichedHash": "72a66eb14b2c7c5f",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "서비스 종료 후 90일 이내에 상시신청이 가능합니다.",
+      "q": "신청 기간은 언제까지인가요?"
+    },
+    {
+      "a": "관할 보건소에 방문하여 신청할 수 있습니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "산모신생아건강관리본인부담금지원",
   "howToApply": [
-    "방문신청"
+    "서비스 종료 후 90일 이내에 관할 보건소 방문 신청"
   ],
   "id": "gov24-541000000101",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +68,10 @@
   "sourceId": "541000000101",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 창녕군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 산모 신생아 건강관리 본인부담금 지원",
-    "신청 기간: 상시신청"
+    "경상남도 창녕군은 정부 지원 산모신생아 건강관리 서비스를 사용한 산모를 대상으로 본인부담금을 지원합니다.",
+    "출산일 기준 3개월 이전부터 신청일 현재까지 창녕군에 주소를 둔 산모가 신청할 수 있습니다.",
+    "유형에 따라 본인부담금을 70만원 한도로 지원하며 서비스 종료 후 90일 이내에 신청해야 합니다."
   ],
   "title": "산모 신생아 건강관리 본인부담금 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 울릉군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "가맹점: 사업자등록증, 통장사본, 신분증, 직전년도 매출액 증명서(부가가치세 과세 증명)",
+    "구매자: 신분증"
+  ],
   "eligibility": [
     "만 19세 이상이면 누구든지 구매 가능"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "1f432f00a6549de3",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "구입 시 12% 할인 및 연말정산 시 소득공제 30혜택이 있습니다.",
+      "q": "구매자 지원 혜택은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역화폐울릉사랑상품권",
   "howToApply": [
-    "방문신청"
+    "종이형 상품권: 울릉군 소재 농협, 수협, 새마을금고를 방문하여 신청·구매",
+    "모바일형 상품권: 스마트폰에서 'chak' 앱을 다운로드 한 후, 회원가입 진행, 절차에 따라 '상품권구매'"
   ],
   "id": "gov24-526000000119",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "526000000119",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 울릉군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 소비자",
-    "신청 기간: 상시신청"
+    "경상북도 울릉군에서 지역화폐인 울릉사랑상품권을 상시 운영합니다.",
+    "만 19세 이상이면 누구나 구입 시 12% 할인과 연말정산 소득공제 30% 혜택을 받을 수 있습니다.",
+    "종이형은 방문 신청, 모바일형은 'chak' 앱을 통해 신청 및 구매가 가능합니다."
   ],
   "title": "지역화폐(울릉사랑상품권)",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 하동군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "지류 특별할인 판매시 신청인(개인) 농협에서 작성(비치)하는 신청서",
+    "본인 신분증"
+  ],
   "eligibility": [
     "하동사랑상품권 구매자"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "enrichedHash": "6db707f40068d593",
+  "exclusions": [
+    "법인은 특별할인 판매 시 구매 불가"
+  ],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "하동사랑상품권 구매자에게 구매 시 12% 할인 지원을 합니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역화페하동사랑상품권",
   "howToApply": [
-    "방문신청||직접입력"
+    "방문 신청 : 농협(지류)",
+    "모바일 신청 : 구매대행점(모바일 어플)"
   ],
   "id": "gov24-544000000122",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +65,10 @@
   "sourceId": "544000000122",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 하동군에서 안내하는 지원사업입니다.",
-    "지원 내용: 하동사랑상품권 구매자에게 구매시 12% 할인 지원",
-    "신청 기간: 상시신청"
+    "하동사랑상품권 구매자에게 구매 시 12% 할인을 지원합니다.",
+    "모바일은 매월 상시 신청이 가능하며, 지류는 특별할인판매 시 신청할 수 있습니다.",
+    "지류는 농협 방문을 통해, 모바일은 구매대행점 어플을 통해 신청할 수 있습니다."
   ],
   "title": "지역화페(하동사랑상품권)",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

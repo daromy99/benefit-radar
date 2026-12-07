@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 함양군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,39 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "귀농 5년이내, 만65세 이하 영농을 전업으로 하는 자(세대주)"
+  "documents": [
+    "농어촌공사 임대계약 사본, 1년 임대료 약정서 사본 각 1부",
+    "농업경영체등록 확인서 1부",
+    "주민등록등본, 초본(주소이력 포함), 건강보험자격득실확인서, 귀농교육수료증 각 1부",
+    "통장사본 1부",
+    "임대료 납입확인증 각 필지별"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "귀농 5년 이내인 자",
+    "만 65세 이하인 자",
+    "영농을 전업으로 하는 자 (세대주)"
+  ],
+  "enrichedHash": "272fdbfb8e65d076",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "함양군청 인구정책과에 방문하여 신청할 수 있습니다.",
+      "q": "어디에서 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "귀농인농지임대료지원",
   "howToApply": [
-    "방문신청"
+    "함양군청 인구정책과 방문 신청"
   ],
   "id": "gov24-546000000119",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +67,10 @@
   "sourceId": "546000000119",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 함양군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 농어촌 공사를 통해 임대차 계약 체결된 농지 임차료의 80% 지원",
-    "신청 기간: 상시신청"
+    "경상남도 함양군에서 귀농인을 대상으로 농지 임대료의 80%를 지원합니다.",
+    "농어촌공사를 통해 임대차 계약을 체결한 귀농 5년 이내, 만 65세 이하 영농 전업 세대주가 대상입니다.",
+    "상시로 함양군청 인구정책과에 방문하여 신청할 수 있습니다."
   ],
   "title": "귀농인 농지임대료 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

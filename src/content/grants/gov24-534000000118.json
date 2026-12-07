@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 사천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,34 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "사천시정신건강복지센터 등록 정신질환자"
+  "documents": [
+    "주민등록증, 운전면허증 또는 주민등록등본 (최근3개월이내 발급)",
+    "질병코드가 기재된 진단서 또는 소견서",
+    "진료비 또는 약제비 영수증 원본 (약제비의 경우 처방전 첨부)",
+    "신청인 명의의 통장 사본",
+    "사천시 정신건강복지센터 등록 및 사례관리 동의서",
+    "개인정보 수집·이용 및 제공 동의서",
+    "의료급여증 또는 차상위 본인부담경감증명서 (의료급여 수급권자 및 차상위계층에 한함)",
+    "가족관계증명서 사본 (셋째자녀 이상 가정 및 다문화가정에 한함)",
+    "건강보험료 납부 확인서 (건강보험료 부과기준 중위 100% 이하 가구에 한함)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "사천시정신건강복지센터 등록 정신질환자",
+    "사천시에 주소를 둔 국민기초생활수급자, 의료급여 수급권자, 차상위계층, 건강보험 가입자 중 기준 중위소득 120% 이하",
+    "소득(건강보험료 부과 기준 중위 120% 이하) 및 질환기준(진단코드 F20~29, F30~39, F40~F99) 모두 충족자"
+  ],
+  "enrichedHash": "da50facbcc84bfad",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "정신질환자의료비지원",
   "howToApply": [
-    "방문신청"
+    "관할 정신건강복지센터 방문"
   ],
   "id": "gov24-534000000118",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +62,10 @@
   "sourceId": "534000000118",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 사천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 정신질환자 치료비 지원사업 ",
-    "신청 기간: 상시신청"
+    "경상남도 사천시에서 정신질환자 의료비 지원사업을 상시 신청받습니다.",
+    "사천시정신건강복지센터에 등록된 정신질환자 중 소득 및 질환 기준을 충족하는 대상자를 지원합니다.",
+    "진료비와 약제비 등의 본인일부부담금을 연간 한도 내에서 지원합니다."
   ],
   "title": "정신질환자 의료비 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 창녕군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,43 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "숙박비 지원금 신청서",
+    "주민등록표 등초본(관내 청년)",
+    "나도창청인증 사본(나도창청인)",
+    "숙박비 지급 증빙서류(카드결제 영수증, 계좌이체 내역 등)",
+    "예약문자 또는 예약내역 캡처"
+  ],
   "eligibility": [
     "창녕군에 주민등록한 청년 또는 나도창청인",
-    "19세 이상 49세 이하(「창녕군 청년 기본 조례」)"
+    "19세 이상 49세 이하"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4615ff745d5f8244",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "관내 숙박시설 이용 시 숙박비 50%(5만 원 이내, 연 2회)를 지원합니다.",
+      "q": "숙박비는 얼마나 지원되나요?"
+    },
+    {
+      "a": "월 1회 신청자 취합하여 계좌입금 방식으로 지급됩니다.",
+      "q": "숙박비는 언제 지급되나요?"
+    },
+    {
+      "a": "관내 숙박업 및 야영장업 등록된 시설에 한합니다.",
+      "q": "어떤 시설을 이용해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "창녕청년층숙박비지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "온라인 신청(정부24(혜택알리미)) 또는 읍면사무소 방문 신청",
+    "창녕군 대표 누리집 사업 공고문 참조"
   ],
   "id": "gov24-541000000253",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +73,10 @@
   "sourceId": "541000000253",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 창녕군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원 규모: 30명(2026년 기준)",
-    "신청 기간: 상시신청"
+    "창녕군에 주민등록한 청년 또는 나도창청인을 대상으로 숙박비를 지원합니다.",
+    "관내 숙박시설 이용 시 숙박비 50%를 5만 원 이내로 연 2회 지원합니다.",
+    "정부24 온라인 신청 또는 읍면사무소 방문을 통해 상시 신청할 수 있습니다."
   ],
   "title": "창녕 청년층 숙박비 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

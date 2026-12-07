@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 함안군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,27 @@
   "eligibility": [
     "송아지생산안정 사업 참여를 희망하는 한우 암소 사육 농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "cfe35036bcc85bef",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "보전금은 계약암소 1두당 10,000원이며, 검사비는 1조당 40,000원입니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "송아지생산안정지원",
   "howToApply": [
-    "방문신청"
+    "함안축산농협 방문 신청"
   ],
   "id": "gov24-540000000130",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +59,10 @@
   "sourceId": "540000000130",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 함안군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 보전금 : 계약암소 1두당 10,000원",
-    "신청 기간: 상시신청"
+    "경상남도 함안군에서 송아지 생산안정 지원사업을 상시 신청받습니다.",
+    "지원 내용은 계약암소 1두당 10,000원의 보전금과 1조당 40,000원의 검사비입니다.",
+    "신청방법은 함안축산농협 방문 신청입니다."
   ],
   "title": "송아지 생산안정 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }

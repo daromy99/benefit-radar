@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 칠곡군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-08",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,26 +16,33 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "국가보훈등록증 등 보훈 자격 확인이 가능한 서류",
+    "통장사본(압류방지통장 제외)",
+    "사망일자 확인 가능한 서류(사망진단서 등 - 사망위로금 신청 시)",
+    "가족관계증명서 (사망위로금, 독립유공자 및 유족 의료비 신청 시)",
+    "병의원 영수증(비급여 제외, 본인부담금 확인 가능한 증빙서류 - 독립유공자 및 유족 의료비 신청 시)"
+  ],
   "eligibility": [
     "관내 주소를 둔 참전유공자",
-    "관내 주소를 둔 「국가유공자 등 예우 및 지원에 관한 법률」제4조제1항 각 호의 어느 하나에 해당하는 사람 및 특수임무유공자, 5.18 민주유공자",
+    "관내 주소를 둔 국가유공자 등 예우 및 지원에 관한 법률 제4조제1항 각 호의 어느 하나에 해당하는 사람 및 특수임무유공자, 5.18 민주유공자",
     "관내 주소를 둔 사망한 참전유공자의 배우자",
     "참전 및 보훈명예수당대상자 중 사망한 자",
     "독립유공자 및 유족"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "86cce8dbb8cd90f9",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "참전보훈명예수당및사망위로금지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "방문신청: 거주지 관할 읍면사무소에 방문 신청",
+    "온라인신청: 정부24(혜택알리미) 신청"
   ],
   "id": "gov24-522000000123",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-08",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +61,10 @@
   "sourceId": "522000000123",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 칠곡군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 참전명예수당 ",
-    "신청 기간: 상시신청"
+    "경상북도 칠곡군에서 참전유공자, 보훈대상자 및 그 유족을 위한 수당과 지원금을 상시 접수합니다.",
+    "참전명예수당, 보훈명예수당, 배우자복지수당, 사망위로금, 독립유공자 및 유족 의료비 등을 지원합니다.",
+    "거주지 관할 읍면사무소 방문 또는 정부24(혜택알리미)를 통해 신청할 수 있습니다."
   ],
   "title": "참전·보훈명예수당 및 사망위로금 지원",
-  "verifiedAt": "2026-12-07"
+  "verifiedAt": "2026-12-08"
 }
