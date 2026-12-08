@@ -1,0 +1,120 @@
+---
+import { getCollection, render } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import Disclaimer from '../../components/Disclaimer.astro';
+import AdSlot from '../../components/AdSlot.astro';
+import ShareButton from '../../components/ShareButton.astro';
+import GrantCard from '../../components/GrantCard.astro';
+import { articleLd, breadcrumbLd, faqLd } from '../../lib/jsonld';
+import { matchByKeywords, relatedGuides } from '../../lib/guides';
+import { todayKST } from '../../lib/date';
+import { sortGrants } from '../../lib/filter';
+import { isListed, loadAllGrants, toIndexItem } from '../../lib/grants';
+import { absoluteUrl } from '../../lib/site';
+
+export async function getStaticPaths() {
+  const guides = await getCollection('guides');
+  return guides.map((entry) => ({ params: { slug: entry.id }, props: { entry, all: guides } }));
+}
+
+const { entry, all } = Astro.props;
+const g = entry.data;
+const { Content } = await render(entry);
+const path = `/guides/${entry.id}`;
+const crumbs = [{ name: '홈', href: '/' }, { name: '지원금 가이드', href: '/guides' }, { name: g.title }];
+
+const today = todayKST();
+const listed = (await loadAllGrants()).filter(isListed).map(toIndexItem);
+const grantCards = sortGrants(matchByKeywords(listed, g.grantKeywords), today).slice(0, 4);
+const more = relatedGuides(all, entry, 3);
+---
+
+<BaseLayout
+  title={g.title}
+  description={g.description}
+  path={path}
+  ogType="article"
+  jsonLd={[
+    breadcrumbLd(crumbs.map((c) => ({ name: c.name, path: c.href ?? path }))),
+    articleLd({ title: g.title, description: g.description, path, publishedAt: g.publishedAt, updatedAt: g.updatedAt }),
+    faqLd(g.faq),
+  ]}
+>
+  <Breadcrumbs items={crumbs} />
+  <main data-grant-page class="container-x py-6">
+    <article class="prose-kr">
+      <header>
+        <p class="text-sm font-bold text-brand-700">{g.category}</p>
+        <h1 class="!mb-2">{g.title}</h1>
+        <p class="text-sm text-muted">
+          <time datetime={g.updatedAt}>{g.updatedAt.replaceAll('-', '.')} 업데이트</time> · 혜택레이더 편집팀
+        </p>
+        <p class="mt-3">{g.description}</p>
+        <div class="mt-3"><ShareButton title={g.title} url={absoluteUrl(path)} /></div>
+      </header>
+
+      <section aria-labelledby="summary" class="mt-6 rounded-xl border border-brand-100 bg-brand-50 p-4">
+        <h2 id="summary" class="!mt-0">한눈에 보는 핵심 요약</h2>
+        <ul>{g.keyPoints.map((p) => <li>{p}</li>)}</ul>
+      </section>
+
+      <div class="mt-4"><Content /></div>
+
+      <AdSlot variant="detail" slot="guide-1" />
+
+      <section aria-labelledby="faq">
+        <h2 id="faq">자주 묻는 질문 (FAQ)</h2>
+        {
+          g.faq.map((f) => (
+            <details class="my-2 rounded-lg border border-line px-4 py-2">
+              <summary class="cursor-pointer font-bold">{f.q}</summary>
+              <p class="mt-2">{f.a}</p>
+            </details>
+          ))
+        }
+      </section>
+
+      {
+        g.related.length > 0 && (
+          <section aria-labelledby="related">
+            <h2 id="related">함께 보면 좋은 페이지</h2>
+            <ul>{g.related.map((r) => <li><a href={r.href}>{r.label}</a></li>)}</ul>
+          </section>
+        )
+      }
+    </article>
+
+    {
+      grantCards.length > 0 && (
+        <section class="mt-8" aria-labelledby="grants">
+          <h2 id="grants" class="section-title">지금 확인할 수 있는 관련 지원사업</h2>
+          <div class="grant-list">{grantCards.map((it) => <GrantCard item={it} today={today} />)}</div>
+          <p class="mt-3 text-sm"><a href="/">전체 지원사업 목록에서 더 찾아보기 →</a></p>
+        </section>
+      )
+    }
+
+    <section class="mt-8" aria-labelledby="more">
+      <h2 id="more" class="section-title">다른 가이드 읽기</h2>
+      <ul class="grid gap-3 sm:grid-cols-3">
+        {
+          more.map((m) => (
+            <li class="relative rounded-xl border border-line p-4">
+              <p class="text-xs font-bold text-brand-700">{m.data.category}</p>
+              <h3 class="mt-1 text-base font-extrabold leading-snug">
+                <a href={`/guides/${m.id}`} class="text-ink no-underline after:absolute after:inset-0 after:content-['']">{m.data.title}</a>
+              </h3>
+            </li>
+          ))
+        }
+      </ul>
+      <p class="mt-3 text-sm"><a href="/guides">가이드 전체 보기 →</a></p>
+    </section>
+
+    <div class="mt-8"><Disclaimer verifiedAt={g.updatedAt} /></div>
+  </main>
+  <script>
+    import '../../scripts/grant-page';
+  </script>
+</BaseLayout>

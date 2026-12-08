@@ -89,3 +89,25 @@ export const RefundSchema = z.object({
   order: z.number(),
 });
 export type Refund = z.infer<typeof RefundSchema>;
+
+export const GUIDE_CATEGORIES = ['출산·육아', '청년', '1인가구', '소상공인·자영업', '근로·고용', '가족·다자녀', '세금·환급', '어르신·돌봄', '복지·주거'] as const;
+export type GuideCategory = (typeof GUIDE_CATEGORIES)[number];
+
+/** 지원금 가이드(/guides) 프런트매터. 본문(Markdown)은 함정·체크리스트·적용 예시를 담는다. */
+export const GuideSchema = z.object({
+  title: z.string().min(5),
+  description: z.string().min(40).max(170),
+  category: z.enum(GUIDE_CATEGORIES),
+  publishedAt: ymd,
+  updatedAt: ymd,
+  order: z.number().int(),
+  /** ① 한눈에 보는 핵심 요약 (불릿 3~5개) */
+  keyPoints: z.array(z.string().min(5)).min(3).max(5),
+  /** ⑤ 자주 묻는 질문 — 정확히 3개 (FAQPage JSON-LD 로도 쓰인다) */
+  faq: z.array(z.object({ q: z.string().min(5), a: z.string().min(20) })).length(3),
+  /** 관련 내부 링크 (/refunds/..., /guides/..., / 등 사이트 내부 경로만) */
+  related: z.array(z.object({ label: z.string().min(2), href: z.string().regex(/^\//, '내부 경로(/로 시작)여야 합니다') })).max(6).default([]),
+  /** 이 키워드가 제목에 들어간 접수 가능 공고를 글 하단에 자동 연결한다 */
+  grantKeywords: z.array(z.string().min(1)).max(8).default([]),
+});
+export type Guide = z.infer<typeof GuideSchema>;

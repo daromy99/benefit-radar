@@ -19,6 +19,8 @@ export const ADSENSE_SLOT_LIST = env('PUBLIC_ADSENSE_SLOT_LIST') ?? null;
 // 사이트를 옮기거나 토큰을 교체할 때만 PUBLIC_CF_ANALYTICS_TOKEN 로 덮어쓴다.
 export const CF_ANALYTICS_TOKEN = env('PUBLIC_CF_ANALYTICS_TOKEN') ?? '91a566e1c9414221ae8de7d3f495e595';
 export const CONTACT_EMAIL = env('PUBLIC_CONTACT_EMAIL') ?? 'contact@example.com';
+export const OPERATOR_NAME = '도도 주식회사';
+export const OPERATOR_NAME_EN = 'DODO INC';
 export const NOT_OFFICIAL_NOTICE = '본 사이트는 정부·공공기관의 공식 사이트가 아닙니다';
 
 export function absoluteUrl(path: string): string {
@@ -28,6 +30,7 @@ export function absoluteUrl(path: string): string {
 export const NAV_LINKS = [
   { href: '/', label: '지원금 찾기' },
   { href: '/refunds', label: '숨은 환급금' },
+  { href: '/guides', label: '지원금 가이드' },
   { href: '/saved', label: '관심 공고' },
-  { href: '/about', label: '서비스 소개' },
+  { href: '/about', label: '사이트 소개' },
 ] as const;
