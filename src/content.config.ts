@@ -1,6 +1,6 @@
 import { defineCollection } from 'astro:content';
 import { glob } from 'astro/loaders';
-import { GrantSchema, RefundSchema } from './lib/schema';
+import { GrantSchema, GuideSchema, RefundSchema } from './lib/schema';
 
 const grants = defineCollection({
   loader: glob({ pattern: '*.json', base: './src/content/grants' }),
@@ -12,4 +12,9 @@ const refunds = defineCollection({
   schema: RefundSchema,
 });
 
-export const collections = { grants, refunds };
+const guides = defineCollection({
+  loader: glob({ pattern: '*.md', base: './src/content/guides' }),
+  schema: GuideSchema,
+});
+
+export const collections = { grants, refunds, guides };

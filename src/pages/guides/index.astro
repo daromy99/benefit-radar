@@ -1,0 +1,57 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import Disclaimer from '../../components/Disclaimer.astro';
+import { breadcrumbLd } from '../../lib/jsonld';
+import { sortGuides } from '../../lib/guides';
+import { GUIDE_CATEGORIES } from '../../lib/schema';
+import { absoluteUrl } from '../../lib/site';
+
+const guides = sortGuides(await getCollection('guides'));
+const groups = GUIDE_CATEGORIES.map((c) => ({ category: c, items: guides.filter((g) => g.data.category === c) })).filter((g) => g.items.length > 0);
+const crumbs = [{ name: '홈', href: '/' }, { name: '지원금 가이드' }];
+const itemList = {
+  '@context': 'https://schema.org',
+  '@type': 'ItemList',
+  itemListElement: guides.map((g, i) => ({ '@type': 'ListItem', position: i + 1, name: g.data.title, url: absoluteUrl(`/guides/${g.id}`) })),
+};
+---
+
+<BaseLayout
+  title="지원금 가이드"
+  description="신혼·출산·청년·1인가구·소상공인·프리랜서까지, 지원금을 신청하기 전에 알아야 할 자격 함정과 서류 체크리스트를 실제 사례와 함께 정리한 가이드 모음입니다."
+  path="/guides"
+  jsonLd={[breadcrumbLd([{ name: '홈', path: '/' }, { name: '지원금 가이드', path: '/guides' }]), itemList]}
+>
+  <Breadcrumbs items={crumbs} />
+  <main class="container-x py-6">
+    <h1 class="text-2xl sm:text-3xl font-extrabold">지원금 가이드</h1>
+    <p class="mt-2 text-muted">
+      공고문만 읽어서는 알기 어려운 탈락 사유, 신청 전 준비 서류, 실제 적용 사례를 생활 주제별로 풀어 썼습니다. 글마다 관련 지원사업과 공식 조회처로 바로 이동할 수 있습니다.
+    </p>
+
+    {
+      groups.map((g) => (
+        <section class="mt-8" aria-labelledby={`cat-${g.category}`}>
+          <h2 id={`cat-${g.category}`} class="section-title">{g.category}</h2>
+          <ul class="grid gap-3 sm:grid-cols-2">
+            {g.items.map((it) => (
+              <li class="relative rounded-xl border border-line p-4">
+                <h3 class="text-lg font-extrabold leading-snug">
+                  <a href={`/guides/${it.id}`} class="text-ink no-underline after:absolute after:inset-0 after:content-['']">{it.data.title}</a>
+                </h3>
+                <p class="mt-1 text-sm">{it.data.description}</p>
+                <p class="mt-2 text-xs text-muted">
+                  <time datetime={it.data.updatedAt}>{it.data.updatedAt.replaceAll('-', '.')} 업데이트</time>
+                </p>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))
+    }
+
+    <div class="mt-10"><Disclaimer /></div>
+  </main>
+</BaseLayout>

@@ -1,7 +1,8 @@
 ---
-import { NOT_OFFICIAL_NOTICE, SITE_NAME } from '../lib/site';
+import { CONTACT_EMAIL, NOT_OFFICIAL_NOTICE, OPERATOR_NAME, OPERATOR_NAME_EN, SITE_NAME } from '../lib/site';
 const links = [
-  { href: '/about', label: '서비스 소개' },
+  { href: '/about', label: '사이트 소개' },
+  { href: '/guides', label: '지원금 가이드' },
   { href: '/contact', label: '문의' },
   { href: '/privacy', label: '개인정보처리방침' },
   { href: '/terms', label: '이용약관·면책' },
@@ -33,6 +34,9 @@ const links = [
       {SITE_NAME}는 공공데이터와 공개된 안내를 정리해 소개하는 민간 정보 서비스입니다. 신청 자격·금액·일정 등은 반드시 해당
       기관의 공식 공고에서 확인하세요.
     </p>
-    <p class="mt-3">© {new Date().getFullYear()} {SITE_NAME}</p>
+    <p class="mt-3">
+      운영: {OPERATOR_NAME}({OPERATOR_NAME_EN}) · 문의 <a href={`mailto:${CONTACT_EMAIL}`} class="underline underline-offset-2 hover:text-brand-700">{CONTACT_EMAIL}</a>
+    </p>
+    <p class="mt-1">© {new Date().getFullYear()} {OPERATOR_NAME} ({OPERATOR_NAME_EN}). All rights reserved.</p>
   </div>
 </footer>

@@ -5,6 +5,8 @@ import GrantCard from '../components/GrantCard.astro';
 import AdSlot from '../components/AdSlot.astro';
 import AiHint from '../components/AiHint.astro';
 import SubscribeBanner from '../components/SubscribeBanner.astro';
+import { getCollection } from 'astro:content';
+import { sortGuides } from '../lib/guides';
 import { todayKST } from '../lib/date';
 import { sortGrants } from '../lib/filter';
 import { isListed, loadAllGrants, toIndexItem } from '../lib/grants';
@@ -16,6 +18,7 @@ const today = todayKST();
 const all = (await loadAllGrants()).filter(isListed).map(toIndexItem);
 const sorted = sortGrants(all, today);
 const initial = sorted.slice(0, PAGE);
+const featuredGuides = sortGuides(await getCollection('guides')).slice(0, 6);
 ---
 
 <BaseLayout title={SITE_TAGLINE} description={SITE_DESCRIPTION} path="/" isHome jsonLd={[organizationLd()]}>
@@ -82,6 +85,29 @@ const initial = sorted.slice(0, PAGE);
 
       <template id="ad-tpl"><AdSlot variant="list" slot="list-dynamic" /></template>
     </section>
+
+    {
+      featuredGuides.length > 0 && (
+        <section class="container-x pb-6" aria-labelledby="guides-h">
+          <div class="mb-3 flex flex-wrap items-end justify-between gap-2">
+            <h2 id="guides-h" class="section-title !mb-0">지원금 가이드</h2>
+            <a href="/guides" class="text-sm font-semibold">가이드 전체 보기 →</a>
+          </div>
+          <p class="mb-3 text-sm text-muted">신청 전에 알아야 할 자격 함정과 서류 체크리스트를 실제 사례로 풀어 썼습니다.</p>
+          <ul class="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+            {featuredGuides.map((g) => (
+              <li class="relative rounded-xl border border-line p-4">
+                <p class="text-xs font-bold text-brand-700">{g.data.category}</p>
+                <h3 class="mt-1 text-base font-extrabold leading-snug">
+                  <a href={`/guides/${g.id}`} class="text-ink no-underline after:absolute after:inset-0 after:content-['']">{g.data.title}</a>
+                </h3>
+                <p class="mt-1 text-sm text-muted">{g.data.description}</p>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )
+    }
 
     <section class="container-x pb-4">
       <a href="/refunds" class="block rounded-xl border border-brand-100 bg-brand-50 p-5 no-underline">

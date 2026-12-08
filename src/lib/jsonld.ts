@@ -138,3 +138,18 @@ export function faqLd(faq: Array<{ q: string; a: string }>): Json | null {
     })),
   };
 }
+
+export function articleLd(opts: { title: string; description: string; path: string; publishedAt: string; updatedAt: string }): Json {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: opts.title,
+    description: opts.description,
+    inLanguage: 'ko-KR',
+    datePublished: opts.publishedAt,
+    dateModified: opts.updatedAt,
+    mainEntityOfPage: absoluteUrl(opts.path),
+    author: { '@type': 'Organization', name: SITE_NAME, url: SITE_URL },
+    publisher: { '@type': 'Organization', name: SITE_NAME, url: SITE_URL },
+  };
+}
