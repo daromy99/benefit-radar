@@ -1,10 +1,10 @@
 {
   "agency": "세종특별자치시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -22,18 +22,32 @@
   "eligibility": [
     "가정위탁아동"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e82483afa20aff6b",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "7세 미만 30만원, 7세 ~ 12세 미만 40만원, 13세 이상 50만원입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "개인 신청절차가 없으며, 가정위탁아동 책정이 되면 행복e음 시스템에서 양육보조금이 자동 생성되어 지급됩니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "가정위탁아동양육보조금지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "가정위탁아동 책정이 되면 행복e음 시스템에서 양육보조금 자동생성 되어 지급됨"
   ],
   "id": "gov24-569000000347",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +66,10 @@
   "sourceId": "569000000347",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "세종특별자치시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 가정위탁아동 양육보조금 지원",
-    "신청 기간: 상시신청"
+    "세종특별자치시에서 가정위탁아동을 대상으로 양육보조금을 지원합니다.",
+    "연령에 따라 7세 미만 30만 원, 7세~12세 미만 40만 원, 13세 이상 50만 원이 지원됩니다.",
+    "가정위탁아동으로 책정되면 별도의 개인 신청 없이 행복e음 시스템을 통해 자동 생성되어 지급됩니다."
   ],
   "title": "가정위탁아동 양육보조금 지원",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

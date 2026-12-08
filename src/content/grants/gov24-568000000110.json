@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 당진시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,28 @@
   "eligibility": [
     "학대피해아동"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "1ffe703af51bf45b",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "학대피해아동 긴급의료비 및 생활용품 지원입니다.",
+      "q": "지원 내용이 무엇인가요?"
+    },
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "피해아동의료비및물품지원비지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "분리보호 조치 아동 및 요보호아동 지원"
   ],
   "id": "gov24-568000000110",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +60,10 @@
   "sourceId": "568000000110",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 당진시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 학대피해아동 긴급의료비 및 생활용품 지원",
-    "신청 기간: 상시신청"
+    "충청남도 당진시에서 학대피해아동을 위한 의료비 및 물품지원비를 지원합니다.",
+    "신청 기간은 상시신청입니다.",
+    "개인 신청절차가 없으며, 공식 공고에서 최종 확인이 필요합니다."
   ],
   "title": "피해아동 의료비 및 물품지원비 지원",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "18세 미만의 가정위탁아동",
-    "18세 이상이지만 고등학교에 재학중인 가정위탁보호아동 및 연장보호아동도 지원"
+    "18세 이상이지만 고등학교에 재학 중인 가정위탁보호아동 및 연장보호아동"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "1f0b686c0c1d8768",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "7세 미만은 월 34만원, 7세 이상 ~ 13세 미만은 월 45만원, 13세 이상은 월 56만원을 지원합니다.",
+      "q": "연령별 양육비 지원 금액이 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "가정위탁아동양육비지원",
   "howToApply": [
-    "방문신청"
+    "위탁가정 소재지 군구 행정복지센터에서 방문 신청",
+    "위탁아동 발생 소재지와 위탁부모 소재지가 다른 경우 위탁아동 발생 소재지 군구에서 최초 양육보조금 신청(책정) 수행 후 위탁부모 소재지로 이관"
   ],
   "id": "gov24-628000000168",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +65,10 @@
   "sourceId": "628000000168",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 가정위탁아동 양육비 지원",
-    "신청 기간: 상시신청"
+    "인천광역시에서 가정위탁아동을 대상으로 양육비를 지원합니다.",
+    "지원 금액은 아동의 연령에 따라 월 34만 원부터 월 56만 원까지 차등 지원됩니다.",
+    "상시 신청이 가능하며 위탁가정 소재지 군구 행정복지센터를 방문하여 신청할 수 있습니다."
   ],
   "title": "가정위탁아동 양육비 지원",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

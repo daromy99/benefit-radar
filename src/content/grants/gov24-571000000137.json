@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 청주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "청구서",
+    "축산물품질평가원 등급판정결과 또는 축산물이력제 도축개체현황"
+  ],
   "eligibility": [
     "가축사육업 허가, 등록자",
     "축산물품질평가원의 등급 판정을 받은 육우거세우"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "eb52721f6d6bea54",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "육우품질고급화장려금지원",
   "howToApply": [
-    "방문신청"
+    "관할 읍·면·동 행정복지센터 방문 신청"
   ],
   "id": "gov24-571000000137",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +54,10 @@
   "sourceId": "571000000137",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 청주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 육우 거세우의 출하등급이 1, 2등급 이상 시 장려금 지급",
-    "신청 기간: 상시신청"
+    "청주시는 육우 거세우의 출하등급이 1, 2등급 이상일 때 장려금을 지급합니다.",
+    "가축사육업 허가 및 등록자이자 축산물품질평가원의 등급 판정을 받은 육우거세우가 지원 대상입니다.",
+    "상시로 관할 읍·면·동 행정복지센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "육우 품질고급화 장려금 지원",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

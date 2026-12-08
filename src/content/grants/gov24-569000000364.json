@@ -1,10 +1,10 @@
 {
   "agency": "세종특별자치시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,39 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "1개월 이상 세종시 거주시민으로 가구의 소득인정액이 기준 중위소득 44%이하 및 부양의무자 기준 동시 충족하는 가구",
-    "※ 생계‧의료‧주거급여, 긴급복지 중복 지원 불가"
+  "documents": [
+    "사회보장급여 신청(변경)서",
+    "금융정보 등 제공 동의서",
+    "급여통장사본 등"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "eligibility": [
+    "1개월 이상 세종시 거주시민",
+    "가구의 소득인정액이 기준 중위소득 44%이하",
+    "부양의무자 기준 동시 충족하는 가구"
+  ],
+  "enrichedHash": "5e68a2cbc66d73bc",
+  "exclusions": [
+    "생계‧의료‧주거급여, 긴급복지 중복 지원 불가"
+  ],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "거주지 관할 행정복지센터에 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "기초생계지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 행정복지센터에 방문 신청"
   ],
   "id": "gov24-569000000364",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +67,10 @@
   "sourceId": "569000000364",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "세종특별자치시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 실제 생활이 어려우나 부양의무자 기준, 재산기준 등 법정요건이 맞지 않아 정부 보호를 받지 못하는 비수급 저소득층에게 세종형 기초생계급여 지원",
-    "신청 기간: 상시신청"
+    "법정 요건 미충족으로 정부 보호를 받지 못하는 비수급 저소득층에게 세종형 기초생계급여를 지원합니다.",
+    "1개월 이상 세종시에 거주하며 소득인정액이 기준 중위소득 44% 이하 및 부양의무자 기준을 동시에 충족하는 가구를 대상으로 합니다.",
+    "거주지 관할 행정복지센터에 방문하여 상시로 신청할 수 있습니다."
   ],
   "title": "세종형 기초생계지원",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

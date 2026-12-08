@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신청서",
+    "친환경농산물인증서 사본",
+    "인증수수료 및 검사비 영수증(사본)",
+    "검사증명서(사본)",
+    "친환경인증사업자 의무교육이수확인서(지급후 제출가능)",
+    "통장(사본)"
+  ],
   "eligibility": [
     "서울시에 주소지를 두고 서울시에 위치한 농지소재지에서 농업에 종사하면서 친환경농산물 인증을 받은 생산자(단체)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "ae70d834a8f3b043",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "60만원 이내 인증에 소요되는 비용을 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "친환경농산물인증비지원",
   "howToApply": [
-    "방문신청"
+    "농지소재 자치구에 방문하여 신청"
   ],
   "id": "gov24-611000000142",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +66,10 @@
   "sourceId": "611000000142",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 친환경농산물 인증을 받은 생산자(단체)에게 60만원 이내 인증에 소요되는 비용 지원",
-    "신청 기간: 상시신청"
+    "친환경농산물 인증을 받은 생산자 및 단체에게 인증 비용을 60만원 이내로 지원합니다.",
+    "서울시에 주소지를 두고 서울시 내 농지소재지에서 농업에 종사하는 인증자가 신청할 수 있습니다.",
+    "신청 기간은 상시신청이며 농지소재 자치구에 방문하여 신청합니다."
   ],
   "title": "친환경 농산물 인증비 지원",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

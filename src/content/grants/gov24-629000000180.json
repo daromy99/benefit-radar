@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,26 +16,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "사업대상 : 법정지원을 받지 못하는 위기가정",
-    "선정기준",
-    "(소득) 기준중위소득 85% 이하",
-    "(일반재산) 261백만원 이하",
-    "(금융재산) 800만원 이하(생계비, 위기사례지원) /1,000만원 이하(주거비)"
+  "documents": [
+    "진료비영수증(필수)",
+    "진료병원 사업자등록증(선택)",
+    "통장사본(선택)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "법정지원을 받지 못하는 위기가정",
+    "소득: 기준중위소득 85% 이하",
+    "일반재산: 261백만원 이하",
+    "금융재산: 800만원 이하(생계비, 위기사례지원) 또는 1,000만원 이하(주거비)"
+  ],
+  "enrichedHash": "2caffd67c66083ff",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "최대 3개월 지원 가능합니다.",
+      "q": "지원 기간은 얼마나 되나요?"
+    },
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "복지사각지대노랑호루라기지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터(구청 및 행정동복지센터)에 방문 신청"
   ],
   "id": "gov24-629000000180",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -55,10 +67,10 @@
   "sourceId": "629000000180",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 법정지원을 받지 못하는 위기가구에 생계급여, 주거급여, 위기사례(의료비 등) 지원을 통해 복지사각지대 해소 지원 ",
-    "신청 기간: 상시신청"
+    "법정지원을 받지 못하는 위기가구의 복지사각지대 해소를 지원합니다.",
+    "생계급여, 주거급여, 위기사례(의료비 등)를 최대 3개월 지원합니다.",
+    "상시로 거주지 관할 읍면동 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "복지사각지대노랑호루라기지원",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경기도 광주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,11 +16,13 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "보조금 교부신청서 및 완료정산서 등"
+  ],
   "eligibility": [
     "관내 축산농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "28f6042a4e035025",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
@@ -29,9 +31,9 @@
     "방문신청"
   ],
   "id": "gov24-554000000165",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +52,10 @@
   "sourceId": "554000000165",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 광주시에서 안내하는 지원사업입니다.",
-    "지원 내용: 축산농가 가축분뇨 수분조절재(톱밥 등) 지원을 통한 가축분뇨 적정처리",
-    "신청 기간: 상시신청"
+    "경기도 광주시에서 관내 축산농가를 대상으로 가축분뇨 수분조절재(톱밥 등) 지원사업을 진행합니다.",
+    "상시신청으로 방문 접수를 통해 참여할 수 있습니다.",
+    "필요 서류는 보조금 교부신청서 및 완료정산서 등이 있습니다."
   ],
   "title": "가축분뇨 수분조절재(톱밥 등) 지원사업",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "자립정착금: 사용계획서, 지원신청서 등",
+    "대학등록금: 지원신청서, 학자금 중복지원방지 동의서 등"
+  ],
   "eligibility": [
     "만 18세 이상 아동복지시설 보호종료아동"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "40441d96b02eb276",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "관할 군청 등 시군구에 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "보호아동자립정착금및대학등록금지원",
   "howToApply": [
-    "방문신청"
+    "관할 군청 방문",
+    "구비서류를 갖추어 구·군 신청"
   ],
   "id": "gov24-626000000116",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "626000000116",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 만 18세 이상 아동복지시설 보호종료아동 자립정착금, 대학등록금 지원",
-    "신청 기간: 상시신청"
+    "부산광역시에서 만 18세 이상 아동복지시설 보호종료아동을 대상으로 자립정착금 및 대학등록금을 지원합니다.",
+    "신청 기간은 상시신청입니다.",
+    "관할 군청 등 시군구에 방문하여 신청할 수 있습니다."
   ],
   "title": "보호아동자립정착금및대학등록금지원",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

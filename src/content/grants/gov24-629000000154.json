@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,22 +17,37 @@
     "cash",
     "housing"
   ],
-  "documents": [],
+  "documents": [
+    "광주동구가족센터 문의(062-419-1965)"
+  ],
   "eligibility": [
     "자립의지가 있는 저소득 한부모가족"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d77705479d442590",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "저소득 한부모가족에 매입 임대주택 보증금을 지원하며(LH, 광주도시공사 임대주택), 월세 및 관리비는 본인부담입니다.",
+      "q": "지원 내용이 무엇인가요?"
+    },
+    {
+      "a": "광주동구가족센터(062-419-1965)로 문의하시면 됩니다.",
+      "q": "문의처가 어디인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "한부모가족주거지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청 (접수처: 동구 가족센터)"
   ],
   "id": "gov24-629000000154",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +67,10 @@
   "sourceId": "629000000154",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 저소득 한부모가족에 매입 임대주택 보증금 지원",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시에서 저소득 한부모가족을 대상으로 매입 임대주택 보증금을 지원합니다.",
+    "LH 및 광주도시공사 임대주택의 보증금을 지원하며 월세와 관리비는 본인이 부담합니다.",
+    "신청은 상시 가능하며 방문 신청으로 진행됩니다."
   ],
   "title": "한부모가족 주거지원",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

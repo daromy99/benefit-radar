@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,32 @@
   "eligibility": [
     "기초생계·의료급여 수급자 가구"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4cf20ad981cb2b83",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "명절위문비(설날,추석), 중·고등학생교통비(분기별), 월동대책비(11월)를 지원합니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    },
+    {
+      "a": "개인 신청절차가 없으며, 별도신청없이 주민등록상 주소지 구청에서 자격보유자에게 지원합니다.",
+      "q": "어떻게 신청해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득시민부가급여지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "별도신청없이 주민등록상 주소지 구청에서 기초생계, 의료급여 자격보유자에게 지원"
   ],
   "id": "gov24-611000000137",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "611000000137",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 기초생계· 의료급여 수급자 가구에 서울시에서 부가적으로 명절위문비(설날,추석), 중·고등학생교통비(분기별), 월동대책비(11월) 지원",
-    "신청 기간: 상시신청"
+    "기초생계 및 의료급여 수급자 가구를 대상으로 서울시에서 부가급여를 지원합니다.",
+    "명절위문비, 중·고등학생 교통비, 월동대책비 등이 지원 항목에 포함됩니다.",
+    "별도의 개인 신청 절차 없이 주민등록상 주소지 구청에서 자격 보유자에게 지원합니다."
   ],
   "title": "저소득시민 부가급여 지원",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

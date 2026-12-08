@@ -1,10 +1,10 @@
 {
   "agency": "경기도 화성시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "화성시에 주소지를 1년 이상 두고 실제 거주하고 있는 85세 이상 어르신 (기초연금 미수급자)"
+  "documents": [
+    "신분증",
+    "통장사본",
+    "초본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "신청일 현재 화성시에 주소지를 1년 이상 두고 실제 거주하고 있는 85세 이상 어르신",
+    "기초연금 미수급자"
+  ],
+  "enrichedHash": "3e03a5fcddddc6a5",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장수수당",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 읍·면·동 주민센터 방문"
   ],
   "id": "gov24-553000000115",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +57,10 @@
   "sourceId": "553000000115",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 화성시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 신청일 현재 화성시에 주소지를 1년 이상 두고 실제 거주하고 있는 85세 이상 어르신(기초연금 미수급자)에게 월 3만원 장수수당 지급",
-    "신청 기간: 상시신청"
+    "경기도 화성시는 85세 이상 어르신을 대상으로 장수수당 지원 사업을 운영합니다.",
+    "신청일 현재 화성시에 1년 이상 주소를 두고 실제 거주하는 기초연금 미수급자가 대상입니다.",
+    "지원 대상자로 선정되면 월 3만원의 장수수당을 받을 수 있습니다."
   ],
   "title": "장수수당",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

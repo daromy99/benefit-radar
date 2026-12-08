@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -22,18 +22,27 @@
   "eligibility": [
     "가정위탁보호아동을 보호하는 위탁부모"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "8d5c4b2819ffe30c",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매월 20일에 지급되며, 토요일이나 공휴일인 경우에는 그 전일에 지급됩니다.",
+      "q": "수당은 언제 지급되나요?"
+    },
+    {
+      "a": "아동의 계좌로 지급받는 것이 원칙이며, 아동 명의 계좌 개설이 어려울 경우 위탁부모의 계좌로 입금 가능합니다.",
+      "q": "어느 계좌로 입금되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "가정위탁양육수당",
   "howToApply": [
-    "신청불필요"
+    "가정위탁책정아동만 해당되며 별도 신청 불요"
   ],
   "id": "gov24-626000000114",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +61,10 @@
   "sourceId": "626000000114",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원내용(2026년 기준)",
-    "신청 기간: 상시신청"
+    "부산광역시에서 가정위탁보호아동을 보호하는 위탁부모를 대상으로 가정위탁양육수당을 지원합니다.",
+    "지원 금액은 위탁 유형에 따라 월 30만 원, 월 100만 원, 또는 일 3만 원으로 다릅니다.",
+    "가정위탁책정아동만 해당되므로 개인 신청 절차 없이 별도로 신청할 필요가 없습니다."
   ],
   "title": "가정위탁양육수당",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

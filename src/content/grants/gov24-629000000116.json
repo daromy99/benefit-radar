@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,22 +17,33 @@
     "cash",
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "어린이집 이용아동(만3~5세),어린이집,보육교사"
+  "documents": [
+    "취학유예 증명서 또는 취학유예 확인서 (발급처 : 학교 - 만6세 자녀의 누리과정보육료(3~5세) 신청 시, 누리(3~5세 장애아) 서비스 신청 시, 취학유예 아동의 경우 필요 시)",
+    "연장보육형 신청 사유서 (연장보육형 신청 시 필요 시)",
+    "연장보육형 요청 자기기술서 (연장보육형 신청 시 필요 시)",
+    "고용(근로)확인서 (연장보육형 신청 시 필요 시)",
+    "복직예정신청서 (복직 1개월전 신청 가능 시 필요 시)",
+    "건강보험, 고용보험 가입여부 (연장보육형 신청 시 필요 시)",
+    "사회복지서비스 및 급여제공(변경) 신청서 (방문신청 시)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "어린이집 이용아동(만3~5세)",
+    "어린이집",
+    "보육교사"
+  ],
+  "enrichedHash": "a33dfb4685de1e93",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "누리과정보육료지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인 신청 (대상 아동의 부모만 신청 가능, 기본 보육 신청 시 별도 서류 없음)",
+    "방문신청 (부모 또는 보호자 신청, 신분증 지참, 기본 보육 신청 시 별도 서류 없음)"
   ],
   "id": "gov24-629000000116",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +63,10 @@
   "sourceId": "629000000116",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원내역",
-    "신청 기간: 상시신청"
+    "어린이집 이용아동(만3~5세), 어린이집, 보육교사를 대상으로 합니다.",
+    "어린이집 아동 1인당 보육료 35만원(보육료 28만+운영지원비 7만) 및 운영지원비 8,140원, 보육교사 처우개선비 24~36만원 등을 지원합니다.",
+    "상시신청 가능하며 온라인 또는 방문을 통해 신청할 수 있습니다."
   ],
   "title": "누리과정 보육료 지원",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경기도 포천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,39 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "보험금 청구서",
+    "개인(신용)정보처리동의서",
+    "초진기록지(병원초진차트, 응급기록지 등 사고 내용 기재된 자료)",
+    "진단서(진단주수 기간표시): 4주이상 의사의 진료를 요하는 진단 필요",
+    "주민등록초본 전체페이지(사고일 이후 발급, 주소변동 및 주민번호 13자리 표시)",
+    "사고자가 미성년자일 경우 가족관계증명서 추가 첨부"
+  ],
   "eligibility": [
     "지역 주민 모두"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7bf2e467dd574f6e",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "지역 주민 모두입니다.",
+      "q": "누가 지원받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "시민안전보험",
   "howToApply": [
-    "방문신청"
+    "보험사 팩스 접수 (0507-774-0662)",
+    "보험사 이메일 접수 (simin@siminins.co.kr)"
   ],
   "id": "gov24-560000000140",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +67,10 @@
   "sourceId": "560000000140",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 포천시에서 안내하는 지원사업입니다.",
-    "지원 내용: 폭발·화재·붕괴·산사태·감전 상해사망",
-    "신청 기간: 상시신청"
+    "포천시 지역 주민 모두를 대상으로 하는 시민안전보험 제도가 운영 중입니다.",
+    "신청 기간은 상시신청으로 안내되어 있습니다.",
+    "폭발, 화재, 대중교통 사고 등 다양한 일상생활 속 사고에 대해 보장 항목이 마련되어 있습니다."
   ],
   "title": "포천시 시민안전보험",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

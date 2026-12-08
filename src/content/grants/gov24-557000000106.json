@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 증평군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,25 +16,39 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신청서",
+    "개인정보 수집 및 이용 동의서",
+    "국가유공자증",
+    "통장 사본 등"
+  ],
   "eligibility": [
     "만65세 이상의 전상군경, 공상군경, 무공수훈자 본인",
-    "위의 유공자가 사망한 경우 배우자",
+    "유공자가 사망한 경우 배우자",
     "순직군경 유족",
     "만65세 이상의 보국수훈자 본인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "cac1ded02b989b90",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "읍,면사무소 주민복지팀에 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "보훈예우수당",
   "howToApply": [
-    "방문신청"
+    "읍,면사무소 주민복지팀 방문 신청"
   ],
   "id": "gov24-557000000106",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +67,10 @@
   "sourceId": "557000000106",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 증평군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 국가에 공헌하고 헌신한 국가보훈대상자의 예우 및 지원",
-    "신청 기간: 상시신청"
+    "충청북도 증평군에서 국가보훈대상자를 위한 보훈예우수당을 상시 신청받습니다.",
+    "만 65세 이상의 전상군경·공상군경·무공수훈자·보국수훈자 본인과 유족 등이 대상입니다.",
+    "신청은 읍·면사무소 주민복지팀에 방문하여 접수할 수 있습니다."
   ],
   "title": "보훈예우수당",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

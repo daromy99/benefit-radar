@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 청주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,24 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "가정위탁보호중인 아동"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "가정위탁보호 중인 아동"
+  ],
+  "enrichedHash": "33dcc99c74986c7a",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "가정위탁양육보조금지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음 (별도 신청 불필요)"
   ],
   "id": "gov24-571000000123",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +55,10 @@
   "sourceId": "571000000123",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 청주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 가정위탁아동에 양육보조금 지원하여 양육에 안정을 도모함",
-    "신청 기간: 신청불필요"
+    "가정위탁아동에게 양육보조금을 지원하여 양육 안정을 도모합니다.",
+    "만 7세 미만은 월 34만 원, 만 7세 이상은 월 45만 원을 아동 1인당 계좌로 지급합니다.",
+    "별도의 개인 신청 절차 없이 가정위탁보호 결정 시 보호결정월부터 지급됩니다."
   ],
   "title": "가정위탁 양육보조금 지원",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "세종특별자치시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,24 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "화재피해지원 신청서"
+  ],
   "eligibility": [
     "세종시에 주소를 두고, 시에서 발생한 주택 화재로 인하여 직접적인 피해를 입은 시민"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c00924c4dfd077a8",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "화재피해주민지원",
   "howToApply": [
-    "신청불필요"
+    "해당 서비스는 신청없이 자격대상자에게 자동적으로 제공됩니다."
   ],
   "id": "gov24-569000000396",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +52,10 @@
   "sourceId": "569000000396",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "세종특별자치시에서 안내하는 지원사업입니다.",
-    "지원 내용: 1. 주거안정지원사업",
-    "신청 기간: 상시신청"
+    "세종시는 관내에서 주택 화재 피해를 입은 주민을 대상으로 지원 사업을 운영합니다.",
+    "지원 내용에는 긴급 임시주택, 임시거처비, 저소득층 생활안정 자금, 재난심리회복 및 복구 지원 등이 포함됩니다.",
+    "해당 서비스는 별도의 신청 없이 자격 대상자에게 자동적으로 제공됩니다."
   ],
   "title": "화재피해 주민 지원",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

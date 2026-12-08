@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 창원시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "위로금 지급 신청서",
+    "신분증",
+    "통장사본",
+    "진단서",
+    "사건사고 확인서류 사본 등"
+  ],
   "eligibility": [
     "의사상자 등 예우 및 지원에 관한 법률에 의거 의사상자로 결정된 자",
     "창원시에 주소를 두고 거주하는 의사상자 또는 시에 주소를 두지는 않았으나 구조행위지가 시의 관할구역에 속하는 의사상자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "1d7109896b694045",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "의사상자로 통보받은 날부터 3년 이내에 신청해야 합니다.",
+      "q": "신청 기한이 어떻게 되나요?"
+    },
+    {
+      "a": "의사자 유족 2천만원 이내, 의상자 등급별 2백만원~7백만원 이내입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "의사상자지원",
   "howToApply": [
-    "방문신청"
+    "관할 시청 사회복지과 방문"
   ],
   "id": "gov24-567000000115",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +66,10 @@
   "sourceId": "567000000115",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 창원시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 창원시 의사상자 등 예우 및 지원 조례 (위로금 지원)",
-    "신청 기간: 상시신청"
+    "창원시는 의사상자 등 예우 및 지원 조례에 따라 위로금을 지원합니다.",
+    "창원에 주소를 두었거나 구조행위지가 창원인 의사상자 등이 신청할 수 있습니다.",
+    "의사상자로 통보받은 날부터 3년 이내에 관할 시청 사회복지과를 방문하여 신청해야 합니다."
   ],
   "title": "창원시 의사상자 지원",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

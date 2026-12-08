@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 청주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -21,20 +21,31 @@
   ],
   "documents": [],
   "eligibility": [
-    "만18세 ~ 만39세 이하 청주시 거주 구직단념 청년"
+    "만18세 ~ 만39세 이하 청주시 거주 구직단념 청년",
+    "6개월 이상 취업 및 교육·직업훈련 참여 이력이 없는 청년"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "ff9e1ddcb20e76b9",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "285명 지원입니다.",
+      "q": "지원 규모는 얼마나 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청년도전지원사업",
   "howToApply": [
-    "기타 온라인신청"
+    "네이버폼 접속 후 신청",
+    "고용24 신청"
   ],
   "id": "gov24-571000000196",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +64,10 @@
   "sourceId": "571000000196",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 청주시에서 안내하는 지원사업입니다.",
-    "지원 내용: 사업기간 : 2026. 1. ~ 12.",
-    "신청 기간: 상시신청"
+    "충청북도 청주시에서 구직단념 청년을 위한 청년도전지원사업을 진행합니다.",
+    "만 18세부터 만 39세 이하의 청주시 거주 구직단념 청년 285명을 지원합니다.",
+    "맞춤형 프로그램 제공 및 이수·취업 시 다양한 후속 지원이 연계됩니다."
   ],
   "title": "청년도전지원사업",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

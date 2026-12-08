@@ -1,10 +1,10 @@
 {
   "agency": "경기도 화성시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,25 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "「대일항쟁기 강제동원 피해조사 및 국외 강제동원 희생자 등 지원위원회」의 심사결과 피해자로 결정된 자 중, 경기도에 주민등록을 두고 계속 1년 이상 거주한 자"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "「대일항쟁기 강제동원 피해조사 및 국외 강제동원 희생자 등 지원위원회」의 심사결과 피해자로 결정된 자",
+    "경기도에 주민등록을 두고 계속 1년 이상 거주한 자"
+  ],
+  "enrichedHash": "fff33d06e66c9c63",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "대일항쟁기강제동원피해자지원",
   "howToApply": [
-    "방문신청"
+    "시군구 방문 신청"
   ],
   "id": "gov24-553000000110",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "553000000110",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 화성시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상 : 「대일항쟁기 강제동원 피해조사 및 국외 강제동원 희생자 등 지원위원회」의 심사결과 피해자로 결정된 자 중, 경기도에 주민등록을 두고 계속 1년 이상 거주한 자",
-    "신청 기간: 상시신청"
+    "대일항쟁기 강제동원 피해자로 결정된 경기도 거주자에게 지원을 제공합니다.",
+    "생활보조비, 건강관리비, 사망시 장제비 등을 지원합니다.",
+    "상시로 시군구 방문 신청이 가능합니다."
   ],
   "title": "대일항쟁기 강제동원 피해자 지원",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

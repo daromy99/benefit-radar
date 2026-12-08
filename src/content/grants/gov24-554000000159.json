@@ -1,10 +1,10 @@
 {
   "agency": "경기도 광주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,23 @@
   "eligibility": [
     "자연채 인증 생산자단체 또는 개인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b339b76ce9a1ea8e",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "홈쇼핑 방송 송출료 지원(15백만원 한도)입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "홈쇼핑판로지원사업",
   "howToApply": [
-    "방문신청"
+    "사업신청서를 작성하여 광주시 농업정책과로 제출"
   ],
   "id": "gov24-554000000159",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +55,10 @@
   "sourceId": "554000000159",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 광주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 홈쇼핑 판로지원 사업",
-    "신청 기간: 상시신청"
+    "경기도 광주시에서 홈쇼핑 판로지원 사업을 상시신청으로 진행합니다.",
+    "자연채 인증 생산자단체 또는 개인을 대상으로 합니다.",
+    "홈쇼핑 방송 송출료를 지원합니다."
   ],
   "title": "홈쇼핑 판로지원 사업",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

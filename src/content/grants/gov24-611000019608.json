@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "장애인등록증(복지카드)",
+    "수급자증명서"
+  ],
   "eligibility": [
     "「국민기초생활보장법」에 따른 수급권자",
     "「장애인복지법」에 따른 장애의 정도가 심한 장애인(구 장애등급 1~3등급)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d30c91a9771da1d7",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "수도요금감면",
   "howToApply": [
-    "기타 온라인신청||직접입력"
+    "주민센터 또는 관할 수도사업소에 방문신청(신분증 지참)",
+    "아리수사이버고객센터(https://i121.seoul.go.kr)를 통한 온라인신청"
   ],
   "id": "gov24-611000019608",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +55,10 @@
   "sourceId": "611000019608",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 세대당 월 사용량 중 최대 10세제곱미터 이내에서 실제 사용량에 대한 수도요금 감면(사용량이 10톤 미만인 경우 기본요금만 부과)",
-    "신청 기간: 상시신청"
+    "서울특별시에서 수도요금 감면 사업을 상시신청으로 진행합니다.",
+    "기초생활수급권자와 장애의 정도가 심한 장애인이 지원대상입니다.",
+    "세대당 월 사용량 중 최대 10세제곱미터 이내에서 실제 사용량에 대한 수도요금을 감면합니다."
   ],
   "title": "서울특별시 수도요금 감면",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경기도 광주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,29 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "신청일 기준 부모가 1년 이상 광주시에 계속 거주하고, 입양기관을 통해 아동을 입양한 가정으로서, 입양아동이 광주시에 주민등록을 두고 초등학교에 입학하는 경우"
+  "documents": [
+    "입양아동 입학지원금 신청서 1부",
+    "재학증명서 등 입학을 확인할 수 있는 서류 1부",
+    "신청인 명의 예금통장 사본 1부"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "신청일 기준 부모가 1년 이상 광주시에 계속 거주",
+    "입양기관을 통해 아동을 입양한 가정",
+    "입양아동이 광주시에 주민등록을 두고 초등학교에 입학하는 경우"
+  ],
+  "enrichedHash": "69d9f901bb248c0e",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "입양아동입학지원금지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "입학월로부터 6개월 내에 신청합니다.",
+    "온라인(정부 24신청) 또는 방문 신청(주민등록지 읍면동 행정복지센터 및 광주시청 아동보육과)을 통해 신청서 작성 및 구비자료를 제출합니다."
   ],
   "id": "gov24-554000000189",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +57,10 @@
   "sourceId": "554000000189",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 광주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 입양아동 대상으로 입학준비금 30만원 이내 지원(1인/1회)",
-    "신청 기간: 상시신청"
+    "경기도 광주시는 입양아동을 대상으로 입학준비금을 지원합니다.",
+    "지원금은 30만원 이내로 1인당 1회 지급됩니다.",
+    "신청은 입학월로부터 6개월 내에 방문 또는 온라인으로 할 수 있습니다."
   ],
   "title": "입양아동 입학지원금 지원",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

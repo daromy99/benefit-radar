@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "(보건복지부) 의사상자로 등 예우 및 지원에 관한 법률에 따라 의사상자로 결정된 사람",
-    "(시 사회복지위원회) 의로운 행위를 하다가 사망이나 부상을 입어 조례에 따라 의로운 시민으로 인정한 사람"
+  "documents": [
+    "의사상자 인정 신청서",
+    "병원급 이상 의료기관에서 발행한 구조행위자의 사망 진단서 또는 장해진단서, 상해진단서",
+    "구조행위를 증명할 수 있는 경찰관서·소방관서 등의 사건사고 확인서류",
+    "신청인과 구조행위자의 관계를 증명할 수 있는 서류 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "보건복지부 의사상자 등 예우 및 지원에 관한 법률에 따라 의사상자로 결정된 사람",
+    "시 사회복지위원회에서 의로운 행위를 하다가 사망이나 부상을 입어 조례에 따라 의로운 시민으로 인정한 사람"
+  ],
+  "enrichedHash": "35c924ab14d333c9",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "사망자 2,000만 원, 부상자 100만 원~1,500만 원(1~9급)을 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "의로운시민지원",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 구청 방문 신청"
   ],
   "id": "gov24-629000000169",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +66,10 @@
   "sourceId": "629000000169",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 대상요건 ",
-    "신청 기간: 상시신청"
+    "의로운 시민지원은 전남광주통합특별시에서 상시 신청할 수 있는 사업입니다.",
+    "의사상자로 결정된 사람 또는 조례에 따라 의로운 시민으로 인정한 사람을 대상으로 합니다.",
+    "사망자에게는 2,000만 원, 부상자에게는 1~9급에 따라 100만 원에서 1,500만 원의 특별위로금을 지원합니다."
   ],
   "title": "의로운 시민지원",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

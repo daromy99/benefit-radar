@@ -1,10 +1,10 @@
 {
   "agency": "세종특별자치시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,24 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "기초생활수급자 또는 차상위계층 중 부부장애인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "18b49651267b99f5",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "부부장애수당",
   "howToApply": [
-    "방문신청"
+    "관할 주민센터 방문 신청"
   ],
   "id": "gov24-569000000333",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +52,10 @@
   "sourceId": "569000000333",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "세종특별자치시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상 : 기초생활수급자 또는 차상위계층 중 부부장애인",
-    "신청 기간: 상시신청"
+    "세종특별자치시에서 부부장애수당 신청을 상시 접수합니다.",
+    "기초생활수급자 또는 차상위계층 중 부부장애인이 지원 대상입니다.",
+    "지원 금액은 월 5만원이며 관할 주민센터를 방문하여 신청할 수 있습니다."
   ],
   "title": "부부장애수당",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

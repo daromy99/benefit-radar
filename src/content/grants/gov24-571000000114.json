@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 청주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,21 @@
   ],
   "documents": [],
   "eligibility": [
-    "1930. 12. 31. 이전 출생자, 2015. 1. 1.이전부터 청주시에 주민등록을 두고 거주한 자"
+    "1930년 12월 31일 이전 출생자",
+    "2015년 1월 1일 이전부터 청주시에 주민등록을 두고 거주한 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c1d5026b0b2d7317",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장수수당",
   "howToApply": [
-    "방문신청"
+    "관할 읍·면·동 행정복지센터 방문 신청"
   ],
   "id": "gov24-571000000114",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +51,10 @@
   "sourceId": "571000000114",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 청주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 2015년 1월 1일 이전부터 청주시에 주민등록을 두고 계속하여 거주하고 있는 1930년 12월 31일 이전에 태어난 장수노인에 월 4만원 현금 지원",
-    "신청 기간: 상시신청"
+    "충청북도 청주시에서 장수노인을 대상으로 월 4만원의 현금을 지원합니다.",
+    "1930년 12월 31일 이전에 태어나고 2015년 1월 1일 이전부터 청주시에 주민등록을 두고 계속 거주한 분이 대상입니다.",
+    "상시로 관할 읍·면·동 행정복지센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "장수수당",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

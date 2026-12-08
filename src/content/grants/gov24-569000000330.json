@@ -1,10 +1,10 @@
 {
   "agency": "세종특별자치시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "2022.12.31.이전부터 계속하여 세종시에 주민등록을 두고 거주하고 있는 1937.12.31.이전 출생하신 어르신"
+  "documents": [
+    "입금 통장 사본 (지원대상자 본인 명의 원칙)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "2022.12.31. 이전부터 계속하여 세종특별자치시에 주민등록을 두고 거주하는 분",
+    "1937.12.31. 이전 출생하신 어르신"
+  ],
+  "enrichedHash": "3f00d83932c8c41a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "매월 5만원이 지급됩니다.",
+      "q": "얼마를 지원받을 수 있나요?"
+    },
+    {
+      "a": "관할 읍면동 주민센터에 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "사회활동장려금지원",
   "howToApply": [
-    "방문신청"
+    "관할 읍면동 주민센터 방문 신청"
   ],
   "id": "gov24-569000000330",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +68,10 @@
   "sourceId": "569000000330",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "세종특별자치시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 2022.12.31.이전부터 계속하여 세종특별자치시에 주민등록을 두고 거주하는 1937.12.31.이전 출생하신 어르신에게 매월 5만원 지급",
-    "신청 기간: 상시신청"
+    "세종특별자치시는 사회활동장려금 지원 사업을 상시 신청 받고 있습니다.",
+    "2022년 12월 31일 이전부터 세종시에 거주하며 1937년 12월 31일 이전 출생한 어르신이 대상입니다.",
+    "조건에 해당하는 분에게는 매월 5만 원이 지급됩니다."
   ],
   "title": "사회활동장려금 지원",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

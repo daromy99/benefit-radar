@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 당진시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,21 @@
   ],
   "documents": [],
   "eligibility": [
-    "18세 미만 정도가 심한 장애아동(월30,000원)"
+    "18세 미만 장애정도가 심한 장애아동"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "517984320ef528b5",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "중증장애아동건강지원",
   "howToApply": [
-    "신청불필요"
+    "신청 불필요",
+    "주소지 관할 읍면동행정복지센터 담당자가 직접 대상자 관리 및 지원"
   ],
   "id": "gov24-568000000105",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +51,10 @@
   "sourceId": "568000000105",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 당진시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 18세 미만 장애정도가 심한 장애아동에 월 30,000원 지원",
-    "신청 기간: 상시신청"
+    "충청남도 당진시에서 18세 미만 장애정도가 심한 장애아동을 대상으로 지원합니다.",
+    "대상자에게는 월 30,000원이 지원됩니다.",
+    "신청은 상시 가능하며 별도의 신청 절차는 필요하지 않습니다."
   ],
   "title": "중증장애아동 건강 지원",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

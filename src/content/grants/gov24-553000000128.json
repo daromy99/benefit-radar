@@ -1,10 +1,10 @@
 {
   "agency": "경기도 화성시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "65세 이상 어르신은 G-PASS카드 발급(농협) 후 신청가능"
+  ],
   "eligibility": [
     "6~23세 및 65세 이상 화성시민"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "enrichedHash": "32743f6edc5d3d0a",
+  "exclusions": [
+    "좌석, 광역, 시외, 공항버스 및 GTX",
+    "중앙부처 및 타 지방자치단체 등 타 공공기관에서 교통비를 지원 받은 경우 중복지원 불가"
+  ],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "매월 25일, 전월 사용한 교통비를 회원가입 시 등록한 본인 명의 계좌로 입금합니다.",
+      "q": "지원금은 어떻게 지급되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "무상교통",
   "howToApply": [
-    "기타 온라인신청"
+    "화성시 무상교통 홈페이지(savebus.hscity.go.kr) 접속하여 온라인 신청"
   ],
   "id": "gov24-553000000128",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "553000000128",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 화성시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원내용: 관내 통행을 목적으로 이용한 시내, 마을버스 요금 지원(승차 및 하차가 관내 정류장에서 이루어진 경우)",
-    "신청 기간: 상시신청"
+    "화성시민 중 6~23세 및 65세 이상을 대상으로 관내 시내 및 마을버스 요금을 지원합니다.",
+    "승차와 하차가 모두 관내 정류장에서 이루어진 통행에 대해 요금이 지원됩니다.",
+    "신청은 상시 가능하며 화성시 무상교통 홈페이지를 통해 온라인으로 진행할 수 있습니다."
   ],
   "title": "화성시 무상교통",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

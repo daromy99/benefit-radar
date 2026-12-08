@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 청주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -21,21 +21,24 @@
   "documents": [],
   "eligibility": [
     "시간제보육 관리기관, 제공기관 인건비 지원",
-    "(주간반)6~36개월 미만 영아 양육수당, 부모급여(현금) 수급가구 보육료 지원",
-    "(야간반)6~7세 미만 가구 보육료 지원"
+    "(주간반) 6~36개월 미만 영아 양육수당, 부모급여(현금) 수급가구 보육료 지원",
+    "(야간반) 6~7세 미만 가구 보육료 지원"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "1e13ef1f2ecaf784",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "시간제보육지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "서비스 이용 전 온라인 신청(http://cjtimecare.cjkids.or.kr/)",
+    "서비스 이용 전 방문등록(청주시육아종합지원센터/시간제보육 제공기관 지정 어린이집)",
+    "서비스 이용 시 온라인 신청(http://cjtimecare.cjkids.or.kr/)",
+    "서비스 이용 시 전화신청(043-222-6660)"
   ],
   "id": "gov24-571000000142",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +57,10 @@
   "sourceId": "571000000142",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 청주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 09:00~ 18:00 =6~36개월 미만 양육수당 수급가구 영아 돌봄서비스",
-    "신청 기간: 상시신청"
+    "청주시에서 시간제보육 지원 사업을 상시 신청으로 운영합니다.",
+    "양육수당 및 부모급여 수급 가구 등을 대상으로 영아 돌봄서비스를 지원합니다.",
+    "온라인, 방문, 전화 등을 통해 신청 및 이용할 수 있습니다."
   ],
   "title": "청주시 시간제보육 지원",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

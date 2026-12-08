@@ -1,10 +1,10 @@
 {
   "agency": "경기도 양주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "입양아동 양육보조금 등 신청서(입양특례법 시행규칙 별제 제15호 서식)",
+    "입양 확정증명원(가정법원 발급)",
+    "통장사본"
+  ],
   "eligibility": [
     "입양특례법 제20조에 따른 입양기관 등에서 아동을 입양한 양주시민",
-    "(입양특례법 상 허가를 받은 입양기관에 의해 아동을 국내 입양한 가정 중에서, 가정법원 입양확정일이 2022년 1월 1일 이후인 가정)"
+    "입양특례법 상 허가를 받은 입양기관에 의해 아동을 국내 입양한 가정",
+    "가정법원 입양확정일이 2022년 1월 1일 이후인 가정"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e24a70a40e8a4aca",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "입양아동 1명당 200만원을 1회 지급합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "언제까지 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "입양아동축하금지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청"
   ],
   "id": "gov24-559000000105",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +65,10 @@
   "sourceId": "559000000105",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 양주시에서 안내하는 지원사업입니다.",
-    "지원 내용: 입양아동 1명당 200만원 1회 지급",
-    "신청 기간: 상시신청"
+    "경기도 양주시는 입양아동을 둔 가정에 축하금을 지원합니다.",
+    "입양아동 1명당 200만 원을 1회 지급합니다.",
+    "상시로 신청할 수 있습니다."
   ],
   "title": "입양아동 축하금 지원",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

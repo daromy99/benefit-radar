@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 당진시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "가정위탁보호 신청서",
+    "개인정보제공동의서",
+    "아동학대시스템정보조회동의서",
+    "가정위탁가족동의서",
+    "범죄경력 조회 동의서"
+  ],
   "eligibility": [
     "가정위탁아동"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "bd38d3b6ce14499e",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "가정위탁아동양육보조금지원",
   "howToApply": [
-    "방문신청"
+    "주소지 읍면동 행정복지센터 방문 신청"
   ],
   "id": "gov24-568000000111",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +58,10 @@
   "sourceId": "568000000111",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 당진시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 부모로부터 양육보호를 받지 못하는 아동을 위탁보호키로 결정된 가정에 대하여 양육보조금 지급",
-    "신청 기간: 상시신청"
+    "부모로부터 양육보호를 받지 못하는 아동을 위탁보호키로 결정된 가정에 대하여 양육보조금을 지급합니다.",
+    "충청남도 당진시에서 지원하는 사업입니다.",
+    "상시신청이 가능하며 주소지 읍면동 행정복지센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "가정위탁아동 양육보조금 지원",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

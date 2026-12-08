@@ -1,10 +1,10 @@
 {
   "agency": "세종특별자치시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,22 +17,25 @@
     "cash",
     "housing"
   ],
-  "documents": [],
+  "documents": [
+    "국민기초생활 보장법 제2조제2호에 따른 수급자 가구임을 증명하는 서류"
+  ],
   "eligibility": [
     "국민임대주택에 거주하는 수급자 가구"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "0732eb70dea50b38",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국민임대주택공동전기료지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청 불요",
+    "국민임대주택 관리사무소에서 공문으로 별도 요청"
   ],
   "id": "gov24-569000000350",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +54,10 @@
   "sourceId": "569000000350",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "세종특별자치시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 국민임대주택에 거주하는 수급자 가구에 공동전기료 지원",
-    "신청 기간: 상시신청"
+    "세종특별자치시는 국민임대주택에 거주하는 수급자 가구를 대상으로 공동전기료를 지원합니다.",
+    "신청 기간은 상시 신청입니다.",
+    "개인 신청은 필요하지 않으며, 국민임대주택 관리사무소에서 공문으로 별도 요청합니다."
   ],
   "title": "국민임대주택 공동전기료 지원",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경기도 광주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "국가유공자(장기복무제대군인 제외)"
+  "documents": [
+    "신청서 (관할행정복지센터 비치)",
+    "국가유공자증",
+    "대상자 통장사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "국가유공자 (장기복무제대군인 제외)"
+  ],
+  "enrichedHash": "38fbefe18477d0bc",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "월 150,000원 (분기별 450,000원)이 지급됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "언제까지 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "보훈명예수당",
   "howToApply": [
-    "방문신청"
+    "주민센터 방문 후 신청"
   ],
   "id": "gov24-554000000195",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "554000000195",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 광주시에서 안내하는 지원사업입니다.",
-    "지원 내용: 국가보훈대상자 및 참전유공자의 희생과 공헌에 대한 보상금 지급",
-    "신청 기간: 상시신청"
+    "국가보훈대상자와 참전유공자의 희생과 공헌에 대한 보상금을 지급합니다.",
+    "지원 금액은 월 150,000원이며 분기별 450,000원으로 지급됩니다.",
+    "주민센터를 통해 상시 신청할 수 있습니다."
   ],
   "title": "보훈명예수당",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

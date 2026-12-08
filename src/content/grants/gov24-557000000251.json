@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 증평군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "1) 다른 시·군·구에 주민등록을 두고 있다가 군으로 최초 전입한 세대",
-    "2) 전입축하금을 받은 후 다른 시군으로 전출하고 2년 후 다시 전입하는 세대"
+  "documents": [
+    "신분증",
+    "전입축하금 신청서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "다른 시·군·구에 주민등록을 두고 있다가 군으로 최초 전입한 세대",
+    "전입축하금을 받은 후 다른 시군으로 전출하고 2년 후 다시 전입하는 세대"
+  ],
+  "enrichedHash": "e446ec909202c9f8",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전입세대지원",
   "howToApply": [
-    "방문신청"
+    "전입신고 후 1년 이내 읍면사무소 방문 신청"
   ],
   "id": "gov24-557000000251",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +54,10 @@
   "sourceId": "557000000251",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 증평군에서 안내하는 지원사업입니다.",
-    "지원 내용: 전입축하금(지역상품권 10만원/1인)",
-    "신청 기간: 상시신청"
+    "충청북도 증평군에서 전입세대를 위한 지원사업을 상시 신청받습니다.",
+    "지원 내용으로 전입축하금과 관내 시설 이용쿠폰을 제공합니다.",
+    "전입신고 후 1년 이내에 읍면사무소에 방문하여 신청할 수 있습니다."
   ],
   "title": "전입세대 지원",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

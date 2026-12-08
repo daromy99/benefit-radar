@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,24 +16,33 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "등록장애인 중 휠체어 등 보장구 수리 희망자",
-    "기초수급자, 차상위 : 수리비용 전액(연간 30만원 이내)",
-    "일반 장애인 : 수리비용의 1/2(연간 20만원 이내)"
+  "documents": [
+    "장애인 보장구 수리 신청서(필수)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "등록장애인 중 휠체어 등 보장구 수리 희망자"
+  ],
+  "enrichedHash": "3b30d2494960e595",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "수리비용 전액을 연간 30만원 이내로 지원받을 수 있습니다.",
+      "q": "기초생활수급자는 얼마까지 지원받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인보장구수리지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "거주지 관할 읍면동 주민센터에 방문하여 신청"
   ],
   "id": "gov24-629000000126",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +62,10 @@
   "sourceId": "629000000126",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 보장구(전동휠체어, 스쿠터, 수동휠체어) 소모품 교환, 수리",
-    "신청 기간: 상시신청"
+    "장애인보장구수리지원 사업은 전동휠체어, 스쿠터, 수동휠체어의 소모품 교환 및 수리를 지원합니다.",
+    "기초수급자와 차상위계층은 수리비용 전액을 연간 30만원 이내로 지원받을 수 있습니다.",
+    "일반 장애인은 수리비용의 1/2을 연간 20만원 이내로 지원받을 수 있습니다."
   ],
   "title": "장애인보장구수리지원",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

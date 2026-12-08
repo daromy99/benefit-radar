@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "기준중위소득 100%이하 대구시 거주 위기 다문화가족"
+  "documents": [
+    "신청서",
+    "위기상황 증빙서류",
+    "건강보험료 납부확인서",
+    "통장사본 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "기준중위소득 100% 이하",
+    "대구시 거주 위기 다문화가족"
+  ],
+  "enrichedHash": "3aa9c2f7e4a5b1cd",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "위기다문화가족지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 행정복지센터에 방문 신청"
   ],
   "id": "gov24-627000000111",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +56,10 @@
   "sourceId": "627000000111",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: 실직, 질병, 이혼 등의 위기상황 : 가구당 최대 180만원 이내 현금 지원(가구원 수 별 차등지급)",
-    "신청 기간: 연중(예산 한도내)"
+    "대구광역시는 실직, 질병, 이혼 등의 위기상황을 겪는 다문화가족을 지원합니다.",
+    "위기상황에 따라 가구당 최대 180만 원 이내 현금 또는 최대 100만 원 내 현물을 지원합니다.",
+    "연중 예산 한도 내에서 거주지 관할 행정복지센터를 통해 방문 신청할 수 있습니다."
   ],
   "title": "위기 다문화가족 지원",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,32 @@
   ],
   "documents": [],
   "eligibility": [
-    "위기가구, 취약계층 등 요보호 가구 및 복지사각지대 대상자"
+    "위기가구",
+    "취약계층 등 요보호 가구",
+    "복지사각지대 대상자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "ddc3ecafee80c810",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "거주지 관할 읍면동 주민센터 또는 구군청에 방문하여 신청할 수 있습니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "달구벌희망복지기동대운영지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터에 방문하여 신청",
+    "구군청을 통한 복지기동대 운영 및 사업수행"
   ],
   "id": "gov24-627000000132",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +62,10 @@
   "sourceId": "627000000132",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 달구벌 희망급여 : 질병 및 사고, 재난, 부채로 인한 생계곤란, 실직, 기타 요구호자 등에게 어려움에 따라 20 ~ 100만원 지급",
-    "신청 기간: 상시신청"
+    "대구광역시에서 달구벌 희망복지기동대 운영 지원 사업을 상시신청으로 진행합니다.",
+    "위기가구, 취약계층, 복지사각지대 대상자를 지원합니다.",
+    "거주지 관할 읍면동 주민센터 또는 구군청에 방문하여 신청할 수 있습니다."
   ],
   "title": "달구벌 희망복지기동대 운영 지원",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

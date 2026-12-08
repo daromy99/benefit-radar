@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 계룡시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,34 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "가정위탁아동양육보조금 신청서",
+    "가정위탁보호확인서"
+  ],
   "eligibility": [
     "보호대상아동 중 가정위탁보호(일반가정위탁, 전문가정위탁, 일시가정위탁) 중인 아동"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "acde4388d229317a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "7세 미만은 월 280,000원, 7세 이상 ~ 13세 미만은 월 300,000원, 13세 이상은 월 320,000원이 지원됩니다.",
+      "q": "지원금은 연령별로 얼마인가요?"
+    },
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "가정위탁아동양육비지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "면,동 방문신청"
   ],
   "id": "gov24-558000000103",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +64,10 @@
   "sourceId": "558000000103",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 계룡시에서 안내하는 지원사업입니다.",
-    "지원 내용: - 7세 미만 : 월 280,000원 지원",
-    "신청 기간: 상시신청"
+    "충청남도 계룡시에서 가정위탁아동 양육비를 상시 신청받습니다.",
+    "보호대상아동 중 가정위탁보호 중인 아동을 대상으로 연령에 따라 월 지원금이 다르게 지급됩니다.",
+    "가정위탁아동양육보조금 신청서와 가정위탁보호확인서를 지참해 면·동을 방문하여 신청할 수 있습니다."
   ],
   "title": "가정위탁아동 양육비 지원",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

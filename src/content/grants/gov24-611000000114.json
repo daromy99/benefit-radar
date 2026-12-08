@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -21,20 +21,22 @@
   "documents": [],
   "eligibility": [
     "국가보훈부 생활지원금 수급 대상",
-    "독립유공자 (손)자녀 중 기초생활수급자 및 중위소득 70%이하인 자 및 기초연금수급자"
+    "독립유공자 (손)자녀 중 기초생활수급자",
+    "독립유공자 (손)자녀 중 중위소득 70% 이하인 자",
+    "독립유공자 (손)자녀 중 기초연금수급자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "bda3735db9b872b3",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "독립유공생활지원수당",
   "howToApply": [
-    "신청불필요"
+    "직권지급"
   ],
   "id": "gov24-611000000114",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +56,10 @@
   "sourceId": "611000000114",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 저소득 독립유공자 후손에게 수당 지급",
-    "신청 기간: 직권지급"
+    "서울특별시에서 저소득 독립유공자 후손에게 독립유공생활지원수당을 지급합니다.",
+    "국가보훈부 생활지원금 수급 대상인 독립유공자 (손)자녀 중 기초생활수급자, 중위소득 70% 이하인 자, 기초연금수급자가 지원 대상입니다.",
+    "직권지급 방식으로 진행되어 별도의 구비서류나 신청 절차가 없습니다."
   ],
   "title": "독립유공생활지원수당",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

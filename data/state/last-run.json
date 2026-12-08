@@ -1,34 +1,34 @@
 {
   "active": {
-    "after": 11412,
-    "before": 11388
+    "after": 11428,
+    "before": 11408
   },
   "ai": {
-    "candidates": 8083,
-    "deferred": 7733,
-    "detailCalls": 324,
+    "candidates": 7764,
+    "deferred": 7430,
+    "detailCalls": 314,
     "failed": 6,
-    "processed": 344,
+    "processed": 328,
     "provider": "gemini:gemini-3.5-flash-lite",
     "rateLimited": 0,
-    "stoppedReason": null,
-    "ungrounded": 5
+    "stoppedReason": "time",
+    "ungrounded": 6
   },
   "counts": {
-    "changed": 13,
-    "missed": 25,
-    "new": 26,
-    "prunedClosed": 6002,
+    "changed": 10,
+    "missed": 42,
+    "new": 21,
+    "prunedClosed": 6003,
     "purgedSamples": 0,
-    "reactivated": 1,
-    "removed": 3,
-    "unchanged": 11351
+    "reactivated": 0,
+    "removed": 1,
+    "unchanged": 11356
   },
   "dryRun": false,
   "failureReason": null,
   "guard": {
-    "after": 11412,
-    "before": 11388,
+    "after": 11428,
+    "before": 11408,
     "dropRatio": 0,
     "ok": true,
     "threshold": 0.3
@@ -36,7 +36,7 @@
   "mode": "real",
   "ok": true,
   "retentionDays": 30,
-  "runAt": "2026-12-07T21:56:39.090Z",
+  "runAt": "2026-12-08T21:55:16.595Z",
   "sources": {
     "bizinfo": {
       "apiCalls": 1,
@@ -45,7 +45,7 @@
     },
     "gov24": {
       "apiCalls": 22,
-      "fetched": 10892,
+      "fetched": 10890,
       "status": "ok"
     },
     "kstartup": {
@@ -54,5 +54,5 @@
       "status": "ok"
     }
   },
-  "today": "2026-12-08"
+  "today": "2026-12-09"
 }

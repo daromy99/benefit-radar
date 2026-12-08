@@ -1,10 +1,10 @@
 {
   "agency": "세종특별자치시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,27 @@
   "eligibility": [
     "장루요루장애인(저소득 우선)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "54070cd519584029",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "1인 20만원 이내입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "언제 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장루요루장애인의료케어제품구입비지원",
   "howToApply": [
-    "방문신청"
+    "관할 주민센터에 방문하여 신청"
   ],
   "id": "gov24-569000000342",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +59,10 @@
   "sourceId": "569000000342",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "세종특별자치시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상 : 장루요루장애인(저소득 우선)",
-    "신청 기간: 상시신청"
+    "세종특별자치시는 장루요루장애인을 위한 의료케어제품 구입비 지원 사업을 진행합니다.",
+    "지원 금액은 1인당 20만원 이내이며, 저소득층을 우선하여 지원합니다.",
+    "상시로 관할 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "장루요루장애인 의료케어제품 구입비 지원",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

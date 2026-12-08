@@ -1,10 +1,10 @@
 {
   "agency": "세종특별자치시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,24 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "지원대상자 본인 명의 통장 사본"
+  ],
   "eligibility": [
     "세종시에 주민등록이 된 만 100세가 되는 어르신"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e17d3b5e7d30c841",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장수축하금지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "관할 읍면동 주민센터 방문 신청"
   ],
   "id": "gov24-569000000370",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +54,10 @@
   "sourceId": "569000000370",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "세종특별자치시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 만 100세가 되는 어르신에게 1회로 한정 30만원 지급",
-    "신청 기간: 상시신청"
+    "세종특별자치시는 만 100세가 되는 어르신에게 장수축하금을 지원합니다.",
+    "지원 금액은 30만 원이며, 1회에 한하여 지급됩니다.",
+    "상시로 신청할 수 있으며, 관할 읍면동 주민센터에 방문하여 접수합니다."
   ],
   "title": "장수축하금 지원",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

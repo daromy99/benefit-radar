@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,27 @@
   "eligibility": [
     "어업인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d895fbdf38bb1f53",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "방문 신청(수협)을 통해 진행합니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "어선재해보상보험료지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청 (수협)"
   ],
   "id": "gov24-626000000124",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +59,10 @@
   "sourceId": "626000000124",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 사업목적 : 재난대비 가입한 어선 재해보상보험료 중 어업인이 부담한 보험료 일부를 지원하여 경제적 부담 경감 및 생활안정 도모",
-    "신청 기간: 상시신청"
+    "부산광역시에서 어선재해보상보험료의 일부를 지원합니다.",
+    "어업인이 부담한 보험료의 (35%~1.5%)를 지원합니다.",
+    "상시 방문 신청이 가능합니다."
   ],
   "title": "어선재해보상보험료지원",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

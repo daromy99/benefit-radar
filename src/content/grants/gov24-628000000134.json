@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,21 @@
   ],
   "documents": [],
   "eligibility": [
-    "인천광역시 단독주택 거주자"
+    "인천광역시 단독주택 거주자",
+    "신재생에너지(태양광, 태양열, 지열 등) 설치하려는 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "025bd7272fc70a79",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "신재생에너지설비지원",
   "howToApply": [
-    "방문신청"
+    "한국에너지공단 온라인 접수 시스템을 통해 신청서 접수"
   ],
   "id": "gov24-628000000134",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +51,10 @@
   "sourceId": "628000000134",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 신재생에너지(태양광, 태양열, 지열 등) 설치하려는 자에게 설치비 지원",
-    "신청 기간: 상시신청"
+    "인천광역시에서 신재생에너지 설비를 설치하려는 자에게 설치비를 지원합니다.",
+    "인천광역시 단독주택 거주자를 대상으로 합니다.",
+    "상시 신청이 가능하며 한국에너지공단 온라인 접수 시스템을 통해 신청할 수 있습니다."
   ],
   "title": "신재생에너지 설비 지원",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

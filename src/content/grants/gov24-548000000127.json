@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 합천군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "인공수정 정액대 지원신청서",
+    "보조금 교부신청 및 청구서",
+    "개인정보동의서",
+    "청렴이행서약서"
+  ],
   "eligibility": [
     "관내 한우 사육 농가에 한우 보증씨수소로 등록된 정액을 사용하여 인공수정을 실시한 수정사, 수의사"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "enrichedHash": "98bef4581afb10e8",
+  "exclusions": [
+    "자가수정농가 및 수정사 본인 소유 소의 인공수정 실적"
+  ],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "4종 정액 사용 실적에 의거 1스트로 당 5천원 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "한우인공수정정액대지원",
   "howToApply": [
-    "방문신청"
+    "합천축협에 방문하여 한우 인공수정 정액대 지원 신청서 작성 및 제출"
   ],
   "id": "gov24-548000000127",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +66,10 @@
   "sourceId": "548000000127",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 합천군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 사업내용 : 관내 한우 사육 농가에 인공수정한 인공수정사 정액대 지원",
-    "신청 기간: 상시신청"
+    "합천군은 관내 한우 농가에 인공수정을 실시한 수정사와 수의사를 대상으로 정액대를 지원합니다.",
+    "4종 정액 사용 실적에 따라 1스트로당 5천원이 지원되며, 지원단가는 1스트로당 10,000원입니다.",
+    "신청기간은 상시신청이며, 합천축협에 방문하여 신청서를 작성 및 제출하면 됩니다."
   ],
   "title": "한우 인공수정 정액대 지원",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

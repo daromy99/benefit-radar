@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,31 @@
   ],
   "documents": [],
   "eligibility": [
-    "위기상황에 처한 중위소득 100%이하 서울시민 재산 409백만원 이하, 금융재산 10백만원 이하"
+    "위기상황에 처한 중위소득 100%이하 서울시민",
+    "재산 409백만원 이하",
+    "금융재산 10백만원 이하"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "72e5befaf0e6b09a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "거주지 관할 주민센터에 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "서울형긴급복지지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 주민센터 방문 신청"
   ],
   "id": "gov24-611000000149",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +61,10 @@
   "sourceId": "611000000149",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 긴급한 위기상황으로 어려움으로 겪는 취약계층 시민에게 생계비, 의료비, 주거비 등을 신속하게 지원",
-    "신청 기간: 상시신청"
+    "서울형긴급복지지원은 긴급한 위기상황으로 어려움을 겪는 취약계층 시민에게 생계비, 의료비, 주거비 등을 신속하게 지원합니다.",
+    "지원대상은 위기상황에 처한 중위소득 100% 이하 서울시민이며, 재산 409백만원 이하, 금융재산 10백만원 이하 기준을 충족해야 합니다.",
+    "신청은 거주지 관할 주민센터에 방문하여 상시로 할 수 있습니다."
   ],
   "title": "서울형긴급복지지원",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

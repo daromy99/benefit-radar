@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,29 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "성인 : 18세이상 재가 중증장애인 중 기초(생계, 의료)",
-    "아동 : 18세미만 재가 중증장애인 중 기초(생계, 의료, 주거, 급여) 및 차상위"
+  "documents": [
+    "사회보장급여 신청(변경)서",
+    "소득 ·재산 신고서",
+    "소득 ·재산 확인서류(해당자에 한함)",
+    "신청자의 신분증(주민등록증, 운전면허증, 장애인등록증, 여권 등)",
+    "대리 신청시 : 중중장애인 본인의 위임장, 대리인의 신분증"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "18세 이상 재가 중증장애인 중 기초생계, 의료급여 수급자",
+    "18세 미만 재가 중증장애아동 중 기초 및 차상위계층"
+  ],
+  "enrichedHash": "33c7d209129cbb3b",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애수당시비특별지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 주민센터에 방문하여 신청"
   ],
   "id": "gov24-627000000112",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +57,10 @@
   "sourceId": "627000000112",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상 ",
-    "신청 기간: 상시신청"
+    "대구광역시에서 시행하는 장애수당(시비특별지원) 사업입니다.",
+    "상시 신청이 가능하며 조건에 따라 월 3만원을 지원합니다.",
+    "거주지 관할 주민센터를 방문하여 신청할 수 있습니다."
   ],
   "title": "장애수당(시비특별지원)",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

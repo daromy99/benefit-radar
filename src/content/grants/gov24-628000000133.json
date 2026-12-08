@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "인천시 거주 국가보훈대상자(국가보훈부 등록 국가유공자 본인 및 유족)"
+  "documents": [
+    "위문금 지급계좌 변경(대리수령) 신청서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "인천시 거주 국가보훈대상자 (국가보훈부 등록 국가유공자 본인 및 유족)"
+  ],
+  "enrichedHash": "834fddef3d7ad7ae",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "별도 신청 불필요하며, 국가보훈부 등록 명단을 바탕으로 지자체에서 확인 후 일괄 지급됩니다.",
+      "q": "위문금을 받기 위해 직접 신청해야 하나요?"
+    },
+    {
+      "a": "1회 100천원입니다.",
+      "q": "위문금 지급 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국가보훈대상자위문금지원",
   "howToApply": [
-    "신청불필요"
+    "별도 신청 불필요(직권 지급): 국가보훈부 등록 명단을 바탕으로 지자체에서 확인 후 일괄 지급",
+    "계좌 미보유자 별도 안내: 계좌 정보가 없거나 압류방지계좌만 등록된 대상자는 개별 안내 후 수령 가능 계좌 별도 파악",
+    "유선 신청(계좌변경): 기존 수급 계좌 외에 다른 본인 명의 계좌로 변경을 원하는 경우 위문금 지급 전 담당부서로 전화 문의"
   ],
   "id": "gov24-628000000133",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "628000000133",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지급 대상",
-    "신청 기간: 상시신청"
+    "인천시에 거주하는 국가보훈대상자 본인 및 유족에게 위문금을 지원합니다.",
+    "국가보훈부 등록 명단을 바탕으로 지자체에서 확인 후 직권으로 일괄 지급합니다.",
+    "독립유공자, 4·19혁명유공자 등 대상별 기념일 전후로 개인별 계좌에 입금됩니다."
   ],
   "title": "국가보훈대상자 위문금 지원",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

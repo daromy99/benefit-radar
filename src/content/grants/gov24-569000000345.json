@@ -1,10 +1,10 @@
 {
   "agency": "세종특별자치시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "세종시 주소 및 실거주, 관내 농지에서 친환경농산물 인증을 받은 경영체 등록 농가"
+  "documents": [
+    "친환경생태보전 직불금 신청서",
+    "친환경 인증 확인서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "세종시 주소 및 실거주 농가",
+    "관내 농지에서 친환경농산물 인증을 받은 경영체 등록 농가"
+  ],
+  "enrichedHash": "8deb495a3346a7e1",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "해당 읍면사무소 주민센터에 방문하여 신청서 등을 제출하면 됩니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "친환경생태보전직불금",
   "howToApply": [
-    "방문신청"
+    "해당 읍면사무소 주민센터에 방문 신청"
   ],
   "id": "gov24-569000000345",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "569000000345",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "세종특별자치시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 생태보전직불금 : 세종시 주소 및 실거주, 관내 농지에서 친환경농산물 인증을 받은 경영체 등록 농가 지원(지원기준 : 600천원/ha, 상한 3ha)",
-    "신청 기간: 상시신청"
+    "세종시는 관내 농지에서 친환경농산물 인증을 받은 경영체 등록 농가를 대상으로 친환경생태보전직불금을 지원합니다.",
+    "지원 기준은 600천원/ha이며, 상한은 3ha입니다.",
+    "신청 기간은 상시신청이며, 해당 읍면사무소 주민센터에 방문하여 신청서를 제출하면 됩니다."
   ],
   "title": "친환경생태보전직불금",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

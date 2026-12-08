@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "인천시에 주민등록을 두고 거주하는 65세 이상 국가보훈대상자 및 사망한 참전유공자의 배우자 수당 지원",
-    "(국가보훈부 발급 국가보훈등록증 소지자)"
+  "documents": [
+    "국가보훈대상자 수당: 국가보훈등록증 사본 1부, 통장사본(신청인 명의) 1부, 신청인 주민등록증 지참",
+    "사망한 참전유공자 배우자수당: 사망한 참전유공자의 국가보훈등록증(참전유공자증) 사본 또는 참전유공자 확인원 1부, 사망자의 배우자임을 확인할 수 있는 서류(가족관계증명서 또는 혼인관계증명서) 1부, 통장사본(신청인 명의) 1부, 신청인 주민등록증 지참"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "인천시에 주민등록을 두고 거주하는 65세 이상 국가보훈대상자 및 사망한 참전유공자의 배우자",
+    "국가보훈부 발급 국가보훈등록증 소지자"
+  ],
+  "enrichedHash": "e4d02de8733dff9b",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국가보훈대상자수당지원",
   "howToApply": [
-    "방문신청"
+    "해당 거주지 행정복지센터 방문신청"
   ],
   "id": "gov24-628000000153",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +54,10 @@
   "sourceId": "628000000153",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 인천시에 주민등록을 두고 거주하는 65세 이상 국가보훈대상자 및 사망한 참전유공자의 배우자 수당 지원",
-    "신청 기간: 상시신청"
+    "인천시에 주민등록을 두고 거주하는 65세 이상 국가보훈대상자 및 사망한 참전유공자의 배우자를 지원합니다.",
+    "국가보훈부에서 발급한 국가보훈등록증 소지자가 신청 대상에 해당합니다.",
+    "신청은 상시 가능하며 거주지 행정복지센터를 방문하여 접수할 수 있습니다."
   ],
   "title": "국가보훈대상자 수당 지원",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

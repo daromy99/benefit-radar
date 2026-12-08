@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,29 @@
   ],
   "documents": [],
   "eligibility": [
-    "기초(생계, 의료, 주거, 교육), 차상위, 일반까지 전동휠체어 등 장애인이동보조기기 소지 장애인"
+    "전동휠체어 등 장애인이동보조기기 소지 장애인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "01b7a6226cc5ce22",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "기초 및 차상위는 연 30만 원 내, 일반은 연 20만 원 내로 지원됩니다.",
+      "q": "지원금액은 얼마인가요?"
+    },
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인보조기기수리지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 주민센터에 방문하여 신청"
   ],
   "id": "gov24-627000000118",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +59,10 @@
   "sourceId": "627000000118",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 대상 : 전동휠체어 등 장애인이동보조기기 소지 장애인",
-    "신청 기간: 상시신청"
+    "대구광역시에서 장애인 이동보조기기 수리비를 지원합니다.",
+    "기초 및 차상위는 연 30만 원 내, 일반은 연 20만 원 내로 수리비를 지원합니다.",
+    "상시로 거주지 관할 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "장애인 보조기기 수리 지원",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

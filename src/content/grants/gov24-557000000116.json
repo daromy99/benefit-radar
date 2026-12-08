@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 증평군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,31 @@
   ],
   "documents": [],
   "eligibility": [
-    "인삼의무자조금을 납부한 농업경영체 등록 농업인, 농업법인, 생산자단체"
+    "인삼의무자조금을 납부한 농업경영체 등록 농업인",
+    "인삼의무자조금을 납부한 농업법인",
+    "인삼의무자조금을 납부한 생산자단체"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "ec77771964061bb8",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "철재 해가림시설, 무인방제시설, 점적관수시설, 방풍망시설, 야생동물방지시설, 도난방지시설, 인삼 이식기, 파종기, 수확기, 인삼밭쟁기, 두둑형성기 등을 지원합니다.",
+      "q": "어떤 장비와 시설을 지원받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "인삼생산시설현대화지원",
   "howToApply": [
-    "방문신청"
+    "농지소재지 읍면사무소에 방문하여 신청"
   ],
   "id": "gov24-557000000116",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +61,10 @@
   "sourceId": "557000000116",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 증평군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 고품질 인삼 생산에 필요한 시설 및 장비 지원",
-    "신청 기간: 상시신청"
+    "충청북도 증평군에서 인삼 생산 시설 현대화 지원사업을 상시 신청받습니다.",
+    "인삼의무자조금을 납부한 농업경영체 등록 농업인, 농업법인, 생산자단체가 지원 대상입니다.",
+    "철재 해가림시설, 무인방제시설, 파종기 및 수확기 등 고품질 인삼 생산 장비를 지원합니다."
   ],
   "title": "인삼 생산 시설 현대화 지원",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,25 +18,25 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "자녀교통비 지원",
-    "생계‧의료급여수급자 중‧ 고등 자녀",
-    "월동대책비 지원",
-    "차상위자활대상자, 차상위확인서발급대상자"
+  "documents": [
+    "저소득주민 시비특별지원사업(자녀교통비, 월동대책비) 신청서 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "자녀교통비 지원: 생계·의료급여수급자 중·고등 자녀",
+    "월동대책비 지원: 차상위자활대상자, 차상위확인서발급대상자"
+  ],
+  "enrichedHash": "e7f96ba1ba987609",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득주민특별지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터 방문 신청"
   ],
   "id": "gov24-626000000140",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -55,10 +55,10 @@
   "sourceId": "626000000140",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 자녀교통비 : 중·고등학생 연 30.4만원",
-    "신청 기간: 상시신청"
+    "부산광역시에서 저소득주민을 위한 특별지원 사업을 상시 신청받습니다.",
+    "중·고등학생 자녀를 둔 생계·의료급여수급자에게 연 30.4만 원의 자녀교통비를 지원합니다.",
+    "차상위자활대상자와 차상위확인서발급대상자에게는 연 1회 10만 원의 월동대책비를 지원합니다."
   ],
   "title": "저소득주민특별지원",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

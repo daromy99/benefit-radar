@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,19 @@
   "eligibility": [
     "생계·의료급여 수급자인 장애인연금법상 중증장애인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "95b0612ec1e5da76",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인재활수당지급",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "지급조건 충족시 직권 신청"
   ],
   "id": "gov24-626000000130",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +51,10 @@
   "sourceId": "626000000130",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 생계·의료급여 수급자인 장애인연금법상 중증장애인 대상 재활수당 월 3만원 지급",
-    "신청 기간: 상시신청"
+    "생계·의료급여 수급자인 장애인연금법상 중증장애인을 대상으로 합니다.",
+    "재활수당으로 월 3만원을 지급합니다.",
+    "상시신청 가능하며 별도의 개인 신청절차 없이 지급조건 충족 시 직권 신청됩니다."
   ],
   "title": "장애인재활수당 지급",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

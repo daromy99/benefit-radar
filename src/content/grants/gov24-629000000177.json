@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,24 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "지원대상 : 만18세 미만의 가정위탁보호 아동(연장보호아동 포함)"
+  "documents": [
+    "위탁가정소재지 전입절차를 진행하여 위탁가정 소재에서 양육보조금 지급"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "만 18세 미만의 가정위탁보호 아동 (연장보호아동 포함)"
+  ],
+  "enrichedHash": "85fbb41400016c2c",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "가정위탁아동양육보조지원",
   "howToApply": [
-    "방문신청"
+    "가정위탁보호결정시 양육보조금 지급"
   ],
   "id": "gov24-629000000177",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +55,10 @@
   "sourceId": "629000000177",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 만 18세 미만의 가정위탁보호 아동 1인당 양육보조금 지원",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시에서 만 18세 미만의 가정위탁보호 아동을 대상으로 양육보조금을 지원합니다.",
+    "아동 1인당 월 36만원의 양육비 및 학용품 등 생활필수품 구입비가 지급됩니다.",
+    "신청 기간은 상시신청이며, 가정위탁보호 결정 시 양육보조금이 지급됩니다."
   ],
   "title": "가정위탁아동 양육보조지원",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

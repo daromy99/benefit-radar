@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,26 +16,33 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "ㅇ동료상담 참여자 : 중증장애인",
-    "(정신적 장애) 장애인복지법에 따른 \"정신장애\", \"지적장애\", \"자폐성장애\"를 의미",
-    "(신체적 장애) \"정신적 장애\"를 제외한 장애인복지법에 따른 장애유형",
-    "ㅇ참여자 수당 : 수행기관을 통해 참여자에게 지원",
-    "참여자 1인당 1회 5,000원(최대 15회)"
+  "documents": [
+    "중증장애인 동료상담 사업 참여자 신청서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "지역사회 자립 준비 중이거나 지역사회 자립 중인 장애인 중 사회참여가 없는 중증장애인"
+  ],
+  "enrichedHash": "53c93c2b53e6827f",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "방문하여 신청할 수 있습니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "중증장애인동료상담서비스",
   "howToApply": [
-    "방문신청"
+    "방문 신청"
   ],
   "id": "gov24-627000000741",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +61,10 @@
   "sourceId": "627000000741",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ㅇ지역사회 자립 준비 중이거나 지역사회 자립중인 장애인 중 사회참여가 없는 중증장애인 대상으로 서비스 제공",
-    "신청 기간: 상시신청"
+    "대구광역시에서 중증장애인을 위한 동료상담 서비스를 제공합니다.",
+    "지역사회 자립 준비 중이거나 자립 중이며 사회참여가 없는 중증장애인이 대상입니다.",
+    "상시로 방문 신청이 가능하며, 참여자에게는 수당이 지원됩니다."
   ],
   "title": "중증장애인 동료상담 서비스",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

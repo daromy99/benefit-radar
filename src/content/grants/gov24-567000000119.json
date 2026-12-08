@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 창원시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,41 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "관내 거주 18세 미만 알레르기질환자중 기초생활수급권자, 차상위계층"
+  "documents": [
+    "필수구비서류 : 진단서 또는 진료확인서, 의료비(약제비)영수증, 세부내역서, 통장사본, 주민등록등본",
+    "해당구비서류: 기초생활수급자 및 차상위계층 확인서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "관내 거주 18세 미만 알레르기질환자 중 기초생활수급권자, 차상위계층",
+    "2026년 아토피천식안심학교(유치원 및 초, 중, 고등학교) 및 안심학교 학생"
+  ],
+  "enrichedHash": "13e9324f8693f63b",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "확진검사비 및 진료비 1인 20만원 이내입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "아토피피부염, 천식, 알레르기비염입니다.",
+      "q": "지원 대상 질환은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "아토피천식예방관리",
   "howToApply": [
-    "방문신청"
+    "구비서류 지참",
+    "관할 보건소에 직접 방문 신청",
+    "담당자 검토 후 지원대상자 계좌로 직접 입금"
   ],
   "id": "gov24-567000000119",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +69,10 @@
   "sourceId": "567000000119",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 창원시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 2026년 아토피천식안심학교 선정(15개교)",
-    "신청 기간: 상시신청"
+    "경상남도 창원에서 18세 미만 알레르기질환자를 대상으로 아토피 천식 예방관리 사업을 상시 신청받습니다.",
+    "안심학교 학생 및 18세 미만 기초생활수급자, 차상위계층에게 확진검사비 및 진료비를 1인 20만원 이내로 지원합니다.",
+    "구비서류를 지참하여 관할 보건소에 직접 방문하여 신청할 수 있습니다."
   ],
   "title": "아토피 천식 예방관리",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

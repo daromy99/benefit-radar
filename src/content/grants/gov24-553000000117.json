@@ -1,10 +1,10 @@
 {
   "agency": "경기도 화성시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "가족관계증명서 1부",
+    "초본 각1부",
+    "통장 사본 1부",
+    "등본 1부"
+  ],
   "eligibility": [
     "효도대상자(80세 이상)와 효도자가 화성시 관내 5년 이상 주소를 두고 실제 거주하는 3대 가정"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "463d2548d6538f8d",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "분기별 10만원이며, 부부일 경우 20만원을 지급합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "효도수당",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 읍·면·동 주민센터 방문 신청"
   ],
   "id": "gov24-553000000117",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +65,10 @@
   "sourceId": "553000000117",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 화성시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 효도대상자(80세 이상)와 효도자가 화성시 관내 5년 이상 주소를 두고 실제 거주하는 3대 가정에게 분기별 10만원(부부일 경우 20만원) 효도수당 지급",
-    "신청 기간: 상시신청"
+    "효도대상자 80세 이상과 효도자가 화성시 관내 5년 이상 주소를 두고 실제 거주하는 3대 가정을 지원합니다.",
+    "분기별 10만원, 부부일 경우 20만원의 효도수당을 지급합니다.",
+    "상시신청이 가능하며, 주소지 관할 읍·면·동 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "효도수당",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

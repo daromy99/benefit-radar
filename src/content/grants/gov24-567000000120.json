@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 창원시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,29 @@
   ],
   "documents": [],
   "eligibility": [
-    "일제하 일본군 '위안부' 피해자 중 생존자로 「위안부피해자법」에 따라 생활안정지원대상자로 등록 및 결정된 사람"
+    "일제하 일본군 위안부 피해자 중 생존자로 「위안부피해자법」에 따라 생활안정지원대상자로 등록 및 결정된 사람"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "549b2c35b4bc363c",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "생활보조비 월 700,000원, 위문금 연 3회(설, 추석, 어버이날) 회당 150,000원, 사망 시 조의금 500,000원 및 장제비 1,000,000원을 지원합니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "일제하일본군위안부피해자지원",
   "howToApply": [
-    "방문신청"
+    "관할 시청 방문 (방문 신청)"
   ],
   "id": "gov24-567000000120",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +59,10 @@
   "sourceId": "567000000120",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 창원시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 일제하 일본군 '위안부' 피해자 지원",
-    "신청 기간: 상시신청"
+    "경상남도 창원시는 일제하 일본군 위안부 피해자 지원 사업을 상시 신청받고 있습니다.",
+    "지원 대상은 위안부 피해자 중 생존자로 관련 법에 따라 생활안정지원대상자로 등록 및 결정된 사람입니다.",
+    "생활보조비, 위문금, 조의금, 장제비 등이 지원되며 관할 시청에 방문하여 신청할 수 있습니다."
   ],
   "title": "일제하 일본군 위안부피해자 지원",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

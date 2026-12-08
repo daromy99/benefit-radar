@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,24 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "부산광역시 거주 원폭 피해자 1세대"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "862690a753ac75cc",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "원폭피해자생활보조비지원",
   "howToApply": [
-    "방문신청"
+    "관할 보건소 방문 신청"
   ],
   "id": "gov24-626000000132",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +52,10 @@
   "sourceId": "626000000132",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 원폭 피해자 1세대에 생활보조비(월 5만원)를 지원하여 경제적 안정 도모",
-    "신청 기간: 상시신청"
+    "부산광역시 거주 원폭 피해자 1세대를 대상으로 생활보조비를 지원합니다.",
+    "지원 금액은 월 5만원이며 경제적 안정을 도모하기 위한 사업입니다.",
+    "상시로 신청할 수 있으며 관할 보건소에 방문하여 신청하면 됩니다."
   ],
   "title": "원폭피해자생활보조비지원",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

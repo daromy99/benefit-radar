@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,24 +18,29 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "부산시에 주민등록을 한 모든 임산부(임산부 탑승 필수)",
-    "※ 마마콜에 등록된 임산부가 아닌 타인만 탑승으로 적발시 1개월 이용정지 등 이용이 제한",
-    "※ 부정사용으로 재적발 시 공공재정 환수법에 따라 부정이익 등 환수+최대 5배 제재 부가금 부과+명단공표"
+  "documents": [
+    "주민등록번호 뒤 7자리를 가린 신분증사본(주민등록증, 운전면허증, 국내 여권 중 하나)",
+    "개인정보동의서(회원가입 시 제출)",
+    "임신 시: 주민등록번호 뒤 7자리 가린 임신확인서(산부인과 발행), 1개월 이내 등본",
+    "출산 시: 1개월 이내 주민등록등본(필수), 가족관계증명서(주민등록등본에 자녀 미 등재시)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "부산시에 주민등록을 한 모든 임산부(임산부 탑승 필수)"
+  ],
+  "enrichedHash": "77ba9cb1b0f3abb7",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임산부콜택시마마콜",
   "howToApply": [
-    "기타 온라인신청||직접입력"
+    "두리발 앱 및 홈페이지 회원가입",
+    "접수일로부터 3일 이내 승인",
+    "두리발 앱 마마콜 접수"
   ],
   "id": "gov24-626000000654",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +59,10 @@
   "sourceId": "626000000654",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 운행 요금 : 택시 이용요금의 35%이내 ",
-    "신청 기간: 상시신청"
+    "부산광역시는 부산시에 주민등록을 한 모든 임산부를 대상으로 마마콜 지원사업을 상시 신청받습니다.",
+    "택시 이용요금의 35% 이내, 월 4만 원 할인(횟수 무제한) 혜택을 제공합니다.",
+    "두리발 앱 및 홈페이지를 통해 회원가입 후 신청할 수 있습니다."
   ],
   "title": "임산부 콜택시 마마콜",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 광산구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "광산구 주민등록, 생후 3개월 이상 ~ 12세 이하 아동을 둔 가정으로, 보호자의 근로·질병·부재 등으로 긴급한 양육공백이 발생한 경우"
+  "documents": [
+    "진료·검사·처방이 확인되는 영수증 또는 진료확인서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "광산구 주민등록 가정",
+    "생후 3개월 이상 ~ 12세 이하 아동을 둔 가정",
+    "보호자의 근로·질병·부재 등으로 긴급한 양육공백이 발생한 경우"
+  ],
+  "enrichedHash": "174e3eacba9f00a0",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "1일 최대 6시간, 연간 5회 한도로 아이돌봄서비스 본인부담금을 지원합니다.",
+      "q": "지원되는 금액의 한도가 어떻게 되나요?"
+    },
+    {
+      "a": "병원비·약제비·교통비 등은 제외됩니다.",
+      "q": "병원비나 약제비도 지원에 포함되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "아픈아이긴급병원동행서비스",
   "howToApply": [
-    "정부24온라인신청||기타 온라인신청"
+    "아이돌봄제공기관 유선 신청(062-942-9332)",
+    "필요시 아이돌봄서비스 홈페이지 이용",
+    "상시신청"
   ],
   "id": "gov24-582500000002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +67,10 @@
   "sourceId": "582500000002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 광산구에서 안내하는 지원사업입니다.",
-    "지원 내용: o 지원내용: 긴급진료 등 병원방문을 필요로 하는 아동의 병원동행 지원",
-    "신청 기간: 상시신청"
+    "광산구는 긴급한 양육공백이 발생한 아동을 위해 아픈아이긴급병원동행서비스를 지원합니다.",
+    "아동의 병원 진료 시 발생한 아이돌봄서비스 본인부담금을 1일 최대 6시간, 연간 5회 한도 내에서 지원합니다.",
+    "진료·검사·처방이 확인되는 영수증 또는 진료확인서를 구비하여 아이돌봄제공기관으로 유선 신청합니다."
   ],
   "title": "아픈아이긴급병원동행서비스",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

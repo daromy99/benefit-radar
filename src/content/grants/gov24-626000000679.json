@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "시술확인서",
+    "처방전",
+    "약제비 영수증 등 제출"
+  ],
   "eligibility": [
     "난임부부 시술비 지원사업 대상자중 원외약제비청구"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "26e816de8479758f",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "난임부부시술약제비지원",
   "howToApply": [
-    "정부24온라인신청||직접입력"
+    "온라인 신청",
+    "보건소 방문접수"
   ],
   "id": "gov24-626000000679",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +55,10 @@
   "sourceId": "626000000679",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: 난임부부 시술비 지원사업 대상자중 원외약제비청구",
-    "신청 기간: 상시신청"
+    "부산시에서 난임부부 시술비 지원사업 대상자 중 원외약제비청구를 지원합니다.",
+    "신청 기간은 상시신청입니다.",
+    "온라인 신청 또는 보건소 방문접수를 통해 신청할 수 있습니다."
   ],
   "title": "(부산)난임부부시술 약제비 지원",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

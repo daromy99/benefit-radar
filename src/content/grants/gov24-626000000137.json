@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,23 @@
   "eligibility": [
     "부산시에 거주하고 부산시 내 농경지에서 벼 재배하는 농업인(법인)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "644698effaac37d9",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "쌀생산농가경쟁력향상지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터에 방문하여 신청"
   ],
   "id": "gov24-626000000137",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +55,10 @@
   "sourceId": "626000000137",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 맞춤형 비료 구입비 지원, 벼 육묘용 상토공급 지원, 수도작 병해충 방제 지원",
-    "신청 기간: 상시신청"
+    "부산시에서 쌀 생산 농가의 경쟁력을 높이기 위한 지원사업을 안내합니다.",
+    "맞춤형 비료, 벼 육묘용 상토, 수도작 병해충 방제 비용을 지원합니다.",
+    "부산시에 거주하며 시내 농경지에서 벼를 재배하는 농업인 및 법인이 신청할 수 있습니다."
   ],
   "title": "쌀생산농가경쟁력향상지원",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

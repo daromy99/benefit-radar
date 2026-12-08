@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 창원시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,12 +16,19 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "한센병환자(요치료자), 한센서비스대상자(치료종결자)",
-    "재가한센인 생계비 지원 : 한센사업대상자 중 생계급여와 의료급여에서 제외된 자로서 중위소득 60%이하인 사람"
+  "documents": [
+    "생계비지원신청서",
+    "개인정보제공 동의서",
+    "소득재산정보제공 동의서",
+    "주민등본",
+    "통장사본 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "한센병환자(요치료자)",
+    "한센서비스대상자(치료종결자)",
+    "재가한센인 생계비 지원: 한센사업대상자 중 생계급여와 의료급여에서 제외된 자로서 중위소득 60% 이하인 사람"
+  ],
+  "enrichedHash": "86caa849ade095e2",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
@@ -30,9 +37,9 @@
     "방문신청"
   ],
   "id": "gov24-567000000121",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +58,10 @@
   "sourceId": "567000000121",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 창원시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 한센환자 진료 및 치료, 검사 관리, 생계비지원",
-    "신청 기간: 상시신청"
+    "한센환자를 대상으로 진료, 치료, 검사 관리 및 생계비를 지원합니다.",
+    "상시 신청이 가능하며 경상남도 창원시 소관의 사업입니다.",
+    "방문 신청을 통해 접수할 수 있습니다."
   ],
   "title": "한센병 관리 지원",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 합천군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "신생아 출생일 기준 6개월 전부터 출생신고일까지 계속해서 산모가 합천군에 주민등록을 두고 있으면서 신생아의 주민등록을 합천군에 등재한 가정"
+  "documents": [
+    "신생아 출생증명서 1부(주민등록 등재한 경우 생략)",
+    "주민등록초본 1부",
+    "산후조리비 지출 증빙 서류",
+    "신청인 통장 사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "신생아 출생일 기준 6개월 전부터 출생신고일까지 계속해서 산모가 합천군에 주민등록을 둔 가정",
+    "신생아의 주민등록을 합천군에 등재한 가정"
+  ],
+  "enrichedHash": "d0e28f24c798dbf6",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "출산 1회당 300만원 이내 (실비의 범위 내에서 최대 150만원을 최초신청일과 신생아 출생일로부터 1년이 경과한 후 각각 분할 지급)",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "산후조리비지원사업",
   "howToApply": [
-    "방문신청"
+    "합천군보건소 방문신청 (보건지소 불가함)"
   ],
   "id": "gov24-548000000131",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +65,10 @@
   "sourceId": "548000000131",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 합천군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 산후조리비 지원 사업(합천군)",
-    "신청 기간: 상시신청"
+    "경상남도 합천군에서 산후조리비 지원 사업을 상시 신청받습니다.",
+    "신생아 출생 1회당 300만원 이내로 지원합니다.",
+    "합천군보건소로 방문하여 신청할 수 있습니다."
   ],
   "title": "산후조리비 지원 사업",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

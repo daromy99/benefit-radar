@@ -1,10 +1,10 @@
 {
   "agency": "경기도 화성시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,21 +18,24 @@
   ],
   "documents": [],
   "eligibility": [
-    "저소득 한부모가족 중 중위소득 63%이하인 가구. 단, 맞춤형 급여 및 긴급지원가구 제외.",
-    "저소득 한부모 가족에게 동절기(11월~3월) 가구당 월 5만원 지원"
+    "저소득 한부모가족 중 중위소득 63% 이하인 가구"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "enrichedHash": "602e6e91ebea66f4",
+  "exclusions": [
+    "맞춤형 급여 가구",
+    "긴급지원가구"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득한부모가족난방비지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "저소득 한부모가족 책정 시 지원"
   ],
   "id": "gov24-553000000112",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +54,10 @@
   "sourceId": "553000000112",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 화성시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 저소득 난방 시 한부모가족 난방비 지급",
-    "신청 기간: 상시신청"
+    "경기도 화성시에서 저소득 한부모가족을 위한 난방비 지원 사업을 안내합니다.",
+    "동절기(11월~3월) 동안 가구당 월 5만 원의 난방비를 지원합니다.",
+    "개인 신청 절차는 없으며, 저소득 한부모가족 책정 시 지원됩니다."
   ],
   "title": "저소득 한부모가족 난방비 지원",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

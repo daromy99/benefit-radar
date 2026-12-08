@@ -1,10 +1,10 @@
 {
   "agency": "세종특별자치시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,24 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "상수도 요금 고지서(필요시 수용가번호 확인)"
+  ],
   "eligibility": [
     "3명 이상 자녀를 둔 가구 중 1명 이상의 19세 미만 자녀가 있는 가구"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "9328c9eb3440042f",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "3자녀이상세대상수도요금감면",
   "howToApply": [
-    "정부24온라인신청||방문신청||직접입력"
+    "상시신청"
   ],
   "id": "gov24-569000000387",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +54,10 @@
   "sourceId": "569000000387",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "세종특별자치시에서 안내하는 지원사업입니다.",
-    "지원 내용: 3명 이상 자녀를 둔 가구 중 1명 이상의 19세 미만 자녀가 있는 가구에 상수도요금 월2천원 감면",
-    "신청 기간: 상시신청"
+    "세종특별자치시는 3자녀 이상 세대를 대상으로 상수도 요금을 감면합니다.",
+    "3명 이상 자녀를 둔 가구 중 1명 이상의 19세 미만 자녀가 있는 가구가 대상입니다.",
+    "상수도요금 월 2천원이 감면되며, 상시 신청이 가능합니다."
   ],
   "title": "3자녀 이상 세대 상수도 요금 감면",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,22 @@
   ],
   "documents": [],
   "eligibility": [
-    "장애인연금법상 중증장애인(종전 1급, 2급, 3급(중복)) 중 기초생활수급자 및 차상위계층"
+    "전남광주통합특별시(구, 광주광역시)에 거주하는 자",
+    "장애인연금법상 중증장애인(종전 1급, 2급, 3급(중복))",
+    "기초생활수급자 및 차상위계층"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "15104bc5c4ee8737",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인생활지원금지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음 (신청불필요, 지급요건 충족시 공무원 직권 신청)"
   ],
   "id": "gov24-629000000192",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +53,10 @@
   "sourceId": "629000000192",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 전남광주통합특별시(구, 광주광역시)에 거주하는 장애인연금법상 중증장애인(종전 1급, 2급, 3급(중복)) 중 기초생활수급자 및 차상위계층에게 월 2만원 지원",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시(구, 광주광역시)에 거주하는 중증장애인 중 기초생활수급자 및 차상위계층을 지원합니다.",
+    "장애인연금법상 중증장애인(종전 1급, 2급, 3급(중복))에게 월 2만원을 지원합니다.",
+    "지급요건 충족 시 공무원이 직권 신청하므로 개인의 별도 신청 절차는 없습니다."
   ],
   "title": "장애인생활지원금지원",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

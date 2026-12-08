@@ -1,10 +1,10 @@
 {
   "agency": "세종특별자치시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,20 +20,24 @@
   ],
   "documents": [],
   "eligibility": [
-    "노인세대, 등록장애인세대주, 한부모가족, 국가유공자 세대"
+    "노인세대",
+    "등록장애인세대주",
+    "한부모가족",
+    "국가유공자 세대"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a8de323b10d8d10f",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득층국민건강보험료지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "건강보험공단 명단에서 명단 추출"
   ],
   "id": "gov24-569000000335",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +56,10 @@
   "sourceId": "569000000335",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "세종특별자치시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 건강보험료 지원",
-    "신청 기간: 상시신청"
+    "세종특별자치시에서 저소득층을 대상으로 국민건강보험료를 지원하는 사업입니다.",
+    "지원 대상은 노인세대, 등록장애인세대주, 한부모가족, 국가유공자 세대입니다.",
+    "개인 신청 절차 없이 건강보험공단 명단에서 추출하여 상시로 진행됩니다."
   ],
   "title": "저소득층 국민건강보험료 지원",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

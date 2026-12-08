@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,30 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "부마민주항쟁 및 민주화운동 관련자와 유족으로 인정된 사람 중 신청일 현재 부산시에 주민등록을 둔 자"
+  "documents": [
+    "위로금 신청: 위로금 지급신청서, 개인정보 수집 및 이용 동의서, 부마민주항쟁 및 민주화운동 관련자 증서 사본(증서분실시 확인서 첨부), 신분증 사본, 예금 통장 사본",
+    "유족 신청 시 추가서류: 유족 신분증 사본, 유족 증빙자료(가족관계증명서 등), 선순위 유족 지정협의서",
+    "대리인 신청 시 추가서류: 위임장, 위임인의 인감증명서(또는 본인서명사실확인서), 위임인 및 대리인 신분증 사본",
+    "장제비 신청: 장제비 지급신청서, 개인정보 수집 및 이용 동의서, 부마민주항쟁 및 민주화운동 관련자 증서 사본(증서분실시 확인서 첨부), 사망진단서(또는 사망자 기본증명서), 유족 증빙자료(가족관계증명서 등), 신분증 사본, 예금 통장 사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "부마민주항쟁 및 민주화운동 관련자와 유족으로 인정된 사람",
+    "신청일 현재 부산시에 주민등록을 둔 자"
+  ],
+  "enrichedHash": "d98310ec851e3e37",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "민주항쟁관련자위로금지급",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "방문접수: 부산광역시 자치행정과(부산시청 10층)",
+    "우편접수: (47545) 부산광역시 연제구 중앙대로 1001, 자치행정과(부산시청 10층)",
+    "온라인접수: 홈페이지(https://www.busan.go.kr/depart/consolation02) (※ 홈페이지 신청은 위로금에 한해 관련자 본인이 직접 신청하는 경우만 가능)"
   ],
   "id": "gov24-626000000614",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +58,10 @@
   "sourceId": "626000000614",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 부산 민주항쟁 관련자 위로금 및 장제비 지원",
-    "신청 기간: 상시신청"
+    "부산 민주항쟁 관련자와 유족에게 위로금 및 장제비를 지원합니다.",
+    "신청일 현재 부산시에 주민등록을 둔 사람이 대상입니다.",
+    "상시로 방문, 우편, 또는 홈페이지를 통해 신청할 수 있습니다."
   ],
   "title": "부산 민주항쟁 관련자 위로금 지급",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

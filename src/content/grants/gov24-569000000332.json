@@ -1,10 +1,10 @@
 {
   "agency": "세종특별자치시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,34 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "3세대 이상의 가족이 85세 이상의 부모 등을 부양하는 경우 부양자"
+  "documents": [
+    "입금 통장 사본(부양자 통장 원칙)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "3세대 이상의 가족이 세종특별자치시 안의 동일한 주소지에 주민등록을 두고 거주하는 경우",
+    "85세 이상의 부모 등을 부양하는 부양자"
+  ],
+  "enrichedHash": "d49912fe9e61cc29",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "가구당 월 10만원 지급됩니다.",
+      "q": "지원금액은 얼마인가요?"
+    },
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청은 언제 할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "효행장려금지원",
   "howToApply": [
-    "방문신청"
+    "관할 읍면동 주민센터 방문 신청"
   ],
   "id": "gov24-569000000332",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +62,10 @@
   "sourceId": "569000000332",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "세종특별자치시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 3세대 이상의 가족이 세종특별자치시 안의 동일한 주소지에 주민등록을 두고 거주하며 85세 이상의 부모 등을 부양하는 경우 부양자에게 월 10만원 지급(가구당지급)",
-    "신청 기간: 상시신청"
+    "세종특별자치시는 3세대 이상 가족이 동일 주소지에 거주하며 85세 이상 부모를 부양하는 경우 효행장려금을 지원합니다.",
+    "부양자에게는 가구당 월 10만원이 지급됩니다.",
+    "신청 기간은 상시신청이며 관할 읍면동 주민센터를 방문하여 신청할 수 있습니다."
   ],
   "title": "효행장려금 지원",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

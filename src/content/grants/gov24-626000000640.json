@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "소득무관 부산시 거주 난임부부(법률혼 및 사실혼)"
+  "documents": [
+    "난임부부 시술비 지원신청서",
+    "난임진단서",
+    "부부 모두의 건강보험증 사본 또는 건강보험자격확인서 1부",
+    "주민등록증"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "소득무관 부산시 거주 난임부부 (법률혼 및 사실혼)"
+  ],
+  "enrichedHash": "d103d302688ab042",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "출산당 최대 25회, 1회 최대 110만원 한도(일부) 본인부담금을 지원합니다.",
+      "q": "지원 금액은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "난임부부시술비지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "해당 회차 시술 완료 후 관련 서류를 첨부하여 '1개월 이내'에 관할 보건소로 청구",
+    "온라인 신청: 정부24",
+    "방문 신청: 지원결정통지서 발급 받았던 관할 보건소 방문 신청 (여성 주소지 기준)"
   ],
   "id": "gov24-626000000640",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +66,10 @@
   "sourceId": "626000000640",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: 출산당 최대 25회, 1회 최대 110만원 한도(일부) 본인부담금 지원(체외수정, 인공수정)",
-    "신청 기간: 상시신청"
+    "부산광역시에서 소득과 관계없이 거주하는 난임부부를 대상으로 시술비를 지원합니다.",
+    "출산당 최대 25회, 1회 최대 110만원 한도 내에서 체외수정 및 인공수정 본인부담금을 지원합니다.",
+    "신청은 상시 가능하며 시술 완료 후 1개월 이내에 관할 보건소로 청구하면 됩니다."
   ],
   "title": "난임부부 시술비 지원",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

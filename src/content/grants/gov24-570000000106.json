@@ -1,10 +1,10 @@
 {
   "agency": "경기도 여주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,27 @@
   "eligibility": [
     "관내 등록 장애인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f10feae488798040",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "수급자와 차상위 계층은 연간 20만 원 이내 수리비용 전액 지원, 일반 대상자는 연간 10만 원 이내 수리비용의 1/2을 지원합니다.",
+      "q": "지원받을 수 있는 보장구 수리비용은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인보장구수리비용지원",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 읍·면·동 주민센터 방문 신청"
   ],
   "id": "gov24-570000000106",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +59,10 @@
   "sourceId": "570000000106",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 여주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 관내 등록장애인에게 수동휠체어, 전동휠체어, 전동스쿠터 수리비용 소득별 차등 지급 ",
-    "신청 기간: 상시신청"
+    "경기도 여주시에서 관내 등록장애인을 대상으로 보장구 수리비용을 소득별로 차등 지원합니다.",
+    "수급자 및 차상위 계층은 연간 20만 원 이내 수리비용 전액을, 일반 대상자는 연간 10만 원 이내 수리비용의 1/2을 지원받습니다.",
+    "신청 기간은 상시 신청이며, 주소지 관할 읍·면·동 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "장애인 보장구 수리비용 지원",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

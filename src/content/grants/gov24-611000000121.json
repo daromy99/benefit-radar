@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,22 +17,25 @@
     "cash",
     "housing"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "서울시 소재 영구임대주택 단지"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7b814713901c3dfd",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "영구임대주택공동관리비지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "각 자치구에서 영구임대단지로 일괄 교부"
   ],
   "id": "gov24-611000000121",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +54,10 @@
   "sourceId": "611000000121",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 영구임대주택 공동전기료 및 공동수도료 지원",
-    "신청 기간: 상시신청"
+    "서울시 소재 영구임대주택 단지를 대상으로 공동전기료 및 공동수도료를 지원합니다.",
+    "상시 신청이 가능하며 별도의 개인 신청 절차가 없습니다.",
+    "각 자치구에서 영구임대단지로 일괄 교부합니다."
   ],
   "title": "영구임대주택 공동관리비 지원",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

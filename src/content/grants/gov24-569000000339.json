@@ -1,10 +1,10 @@
 {
   "agency": "세종특별자치시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "농가별 사업물량, 구서방제 추진업체 등 내용을 포함한 붙임서식의 신청서",
+    "지출증빙서류 (사업완료신고서, 보조금청구서, (전자)세금계산서, 자부담 입금확인내역서, 공급확인서, 필요 시 공급 후 사진 등)",
+    "입금확인내역서 (체크카드 전표 및 통장사본(원본대조필))",
+    "보조금관리 통장 및 체크카드 개설 관련 서류"
+  ],
   "eligibility": [
     "양돈, 양계농가",
-    "농어업경영체 육성 및 지원에 관한 법률에 따라, 농어업 경영체로 등록한 자"
+    "농어업경영체 육성 및 지원에 관한 법률에 따라 농어업 경영체로 등록한 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "66bf2cd2e2eac8a0",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "농가당 사업비 1,600천원 중 50%를 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "축사구서방제지원",
   "howToApply": [
-    "방문신청"
+    "농지 소재지 읍·면사무소 주민센터 방문 신청"
   ],
   "id": "gov24-569000000339",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +65,10 @@
   "sourceId": "569000000339",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "세종특별자치시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 가축전염병 차단을 위한 축사 구서(해충, 쥐 등) 위생관리 지원",
-    "신청 기간: 상시신청"
+    "세종특별자치시는 가축전염병 차단을 위한 축사 구서방제 지원사업을 진행합니다.",
+    "양돈 및 양계농가를 대상으로 농가당 사업비 1,600천원의 50%를 지원합니다.",
+    "신청은 상시 가능하며 농지 소재지 읍·면사무소에 방문하여 접수할 수 있습니다."
   ],
   "title": "축사 구서방제 지원",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

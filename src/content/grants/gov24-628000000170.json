@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "인천시 소재 연매출액 3억원 이하 소상공인 사업자('19년 가입장려금 지원사업 시행일 이후 노란우산 신규가입자)"
+  "documents": [
+    "신청서 및 매출액 증빙서류"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "인천시 소재 연매출액 3억원 이하 소상공인 사업자",
+    "'19년 가입장려금 지원사업 시행일 이후 노란우산 신규가입자"
+  ],
+  "enrichedHash": "47c40d068e861f4d",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "소상공인전용노란우산공제가입장려금지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "금융기관(기업, KEB하나, 농협, 국민, 신한, 제주, 광주, 부산, 경남, 전북, 우정사업본주, 새마을금고중앙회, 수협중앙회, 아이엠뱅크, 토스뱅크)을 통해 신청합니다.",
+    "기타채널(중소기업중앙회, 공제상담사, 콜센터 1666-9988)을 통해 신청합니다.",
+    "온라인 노란우산 홈페이지(http://www.8899.or.kr) 또는 스마트폰 앱을 통해 신청합니다."
   ],
   "id": "gov24-628000000170",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +57,10 @@
   "sourceId": "628000000170",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: (지원대상) 인천광역시 소재 연매출액 3억원 이하 소상공인 사업자 ",
-    "신청 기간: 상시신청"
+    "인천광역시 소재 연매출액 3억원 이하 소상공인 사업자를 대상으로 노란우산공제 가입장려금을 지원합니다.",
+    "매월 공제부금 납입 시 월 2만원씩 최대 12회를 지원합니다.",
+    "상시 신청이 가능하며 금융기관, 기타채널, 온라인을 통해 신청할 수 있습니다."
   ],
   "title": "소상공인전용 노란우산공제 가입장려금 지원",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

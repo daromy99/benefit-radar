@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 합천군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "산모 신생아 건강관리서비스 본인부담금 영수증 1부",
+    "통장 사본 1부",
+    "주민등록 등 · 초본 1부"
+  ],
   "eligibility": [
     "합천군에 출생신고를 한 신생아의 출생일 기준 6개월 전부터 신청일 현재까지 부 또는 모가 합천군에 주민등록 주소를 두고 있는 출산가정"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "aff5603e1ab040d9",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "산모신생아 건강관리사 교통비 지원과 산모신생아 건강관리 본인부담금 90% (100만원 이내) 지원을 받을 수 있습니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "산모신생아건강관리본인부담금지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "보건소 방문 신청: 산모신생아건강관리서비스 후 영수증 첨부하여 관할 보건소 방문신청",
+    "교통비 지원 신청: 산모신생아건강관리서비스 제공 후 제공기관에서 매월 교통비 청구 및 제공기관 계좌로 입금"
   ],
   "id": "gov24-548000000126",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +66,10 @@
   "sourceId": "548000000126",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 합천군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 산모신생아 건강관리사 교통비 지원",
-    "신청 기간: 상시신청"
+    "경상남도 합천군에서 산모와 신생아 건강관리를 위한 본인부담금과 교통비를 지원합니다.",
+    "합천군에 출생신고를 하고 기준 기간 동안 주민등록을 둔 출산가정이 지원 대상입니다.",
+    "상시 신청이 가능하며 관할 보건소 방문 등을 통해 절차를 진행할 수 있습니다."
   ],
   "title": "산모·신생아 건강관리 본인부담금지원",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

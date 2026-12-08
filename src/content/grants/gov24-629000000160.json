@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,41 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "손자녀가족돌보미 신청서",
+    "손자녀가족돌보미 서약서",
+    "건강보험카드 사본",
+    "주민등록등본",
+    "가족관계 증명서",
+    "소득 증명 자료 등"
+  ],
   "eligibility": [
     "쌍둥이 또는 2자녀 이상인 맞벌이가정·한부모가정으로 영유아 가구 기준중위소득(건강보험료 기준) 150% 이하",
     "6세 이하(미취학아동) 손자녀를 돌보는 70세 이하 (외) 조부모 또는 4촌이내 친인척"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7f826c7be185ee5d",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "1일 4시간 이상 월 20만원입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "손자녀가족돌보미지원",
   "howToApply": [
-    "방문신청||직접입력"
+    "방문 신청 (접수처: 전남광주통합특별시 여성단체협의회)",
+    "우편 및 팩스 신청",
+    "문의 전화: 062-363-9401"
   ],
   "id": "gov24-629000000160",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +72,10 @@
   "sourceId": "629000000160",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 사업내용",
-    "신청 기간: 상시신청"
+    "쌍둥이 또는 2자녀 이상인 맞벌이 및 한부모 가정을 위한 손자녀가족돌보미 지원사업입니다.",
+    "기준중위소득 150% 이하 가구의 6세 이하 손자녀를 돌보는 친인척 등을 지원합니다.",
+    "1일 4시간 이상 활동 시 월 20만 원이 지원되며 상시 신청이 가능합니다."
   ],
   "title": "손자녀가족돌보미 지원",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

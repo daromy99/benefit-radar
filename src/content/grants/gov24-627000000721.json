@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,23 +20,38 @@
     "loan",
     "housing"
   ],
-  "documents": [],
+  "documents": [
+    "주민등록 등본 (주민등록번호의 생년월일 제외하고 뒷자리 삭제하여 제출)",
+    "통장사본",
+    "금융거래확인서 (대출용도 : 주택전세자금)",
+    "주택자금상황 등 증명서 (대출계좌표기)"
+  ],
   "eligibility": [
     "대구형 청년희망주택의 대학생·청년·신혼부부 등 청년계층 입주자 중 전세자금 대출자",
-    "청년희망주택 계약자, 전세자금 대출자, 이자지원 신청자가 동일해야함"
+    "청년희망주택 계약자, 전세자금 대출자, 이자지원 신청자가 동일한 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "41571ab4f5fc0d62",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "전세자금 대출자를 대상으로 표준임대보증금 범위내에서 대출이자 50%를 지원합니다.",
+      "q": "대출이자 지원 비율은 어떻게 되나요?"
+    },
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청년희망주택대출이자지원",
   "howToApply": [
-    "직접입력"
+    "온라인 「대구安방」(https://anbang.daegu.go.kr/) 접속",
+    "지원신청 사업 - 청년 희망주택 대출이자 지원 사업 - 이자지원 신청 메뉴 이용"
   ],
   "id": "gov24-627000000721",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -55,10 +70,10 @@
   "sourceId": "627000000721",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 전세자금 대출자를 대상으로 표준임대보증금 범위내에서 대출이자 50% 지원",
-    "신청 기간: 상시신청"
+    "대구형 청년희망주택 입주자 중 전세자금 대출자를 대상으로 대출이자의 50%를 지원합니다.",
+    "신청 기간은 상시신청이며, 온라인 '대구安방' 홈페이지를 통해 신청할 수 있습니다.",
+    "정부의 버팀목 전세자금 대출금리가 적용되며, 버팀목 외 대출자는 전세자금 대출금리와 버팀목 최대금리 중 낮은 금리가 적용됩니다."
   ],
   "title": "청년 희망주택 대출이자 지원",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

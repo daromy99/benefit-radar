@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,33 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "지급신청서",
+    "진실규명 결정통지서 사본",
+    "신분증 사본",
+    "예금통장 사본",
+    "유족 신분증 사본 (유족 신청 시)",
+    "유족 증빙자료(가족관계증명서 등) (유족 신청 시)",
+    "선순위 유족 지정협의서 (유족 신청 시)",
+    "위임장 (대리 신청 시)",
+    "위임인의 인감증명서 또는 본인서명사실확인서 (대리 신청 시)",
+    "위임인, 대리인 신분증 사본 (대리 신청 시)"
+  ],
   "eligibility": [
     "진실·화해를위한과거사정리위원회 형제복지원 사건 등 피해 결정자와 그 유족 중 부산시에 주민등록을 둔 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b1027d2251c4168c",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "형제복지원사건등피해자위로및생활안정지원",
   "howToApply": [
-    "방문신청||직접입력"
+    "방문 또는 우편접수"
   ],
   "id": "gov24-626000000615",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +61,10 @@
   "sourceId": "626000000615",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 형제복지원 사건 등(형제복지원, 영화숙·재생원, 덕성원 등) 피해자(부산시 주민등록자에 한함) 및 유족(부산시 주민등록자에 한함) 지원",
-    "신청 기간: 상시신청"
+    "부산시는 형제복지원 사건 등 피해자와 유족을 대상으로 위로 및 생활안정지원을 제공합니다.",
+    "피해자 본인 및 유족 위로금과 피해자 생활안정지원금, 의료지원 등이 포함됩니다.",
+    "신청은 상시 접수 가능하며 방문 또는 우편으로 할 수 있습니다."
   ],
   "title": "형제복지원 사건 등 피해자 위로 및 생활안정지원",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

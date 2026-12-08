@@ -1,10 +1,10 @@
 {
   "agency": "세종특별자치시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,29 @@
   ],
   "documents": [],
   "eligibility": [
-    "기초생활수급자 및 차상위계층 중 중증장애인 가구"
+    "기초생활수급자 또는 차상위계층 중 중증장애인 가구"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d574d8b3387a3fd4",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "연 14만원(상하반기 각 7만원)입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "지자체에서 확인 지원하므로 별도 신청은 불필요합니다.",
+      "q": "별도의 신청 절차가 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "중증장애인가구월동비지급",
   "howToApply": [
-    "신청불필요"
+    "지자체에서 확인 지원하며 별도 신청은 불필요합니다."
   ],
   "id": "gov24-569000000357",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +60,10 @@
   "sourceId": "569000000357",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "세종특별자치시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상 : 기초생활수급자 또는 차상위계층 중 중증장애인가구",
-    "신청 기간: 지자체에서 확인 지원 (별도 신청 불필요)"
+    "세종특별자치시에서 중증장애인가구를 위한 월동비를 지원합니다.",
+    "기초생활수급자 또는 차상위계층 중 중증장애인 가구가 대상입니다.",
+    "연 14만원이 지원되며 상하반기 각 7만원씩 지급됩니다."
   ],
   "title": "중증장애인가구 월동비 지급",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

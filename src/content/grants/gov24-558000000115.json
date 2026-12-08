@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 계룡시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "농업경영을 목적으로 주민등록을 관내로 이전하여 전입일 기준 1년 전·후로 주택을 신축 및 구입 또는 임대한 세대.",
-    "※ 단, 귀농신고 당시 70세 이하이며, 관내 소재의 경작지에서 농업에 종사하는 사람, 전입일 기준 1년 이내 신청"
+  "documents": [
+    "계룡시 인구증가 시책 지원 조례 별지 제4호 서식의 신청서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "농업경영을 목적으로 주민등록을 관내로 이전하여 전입일 기준 1년 전·후로 주택을 신축 및 구입 또는 임대한 세대",
+    "귀농신고 당시 70세 이하이며, 관내 소재의 경작지에서 농업에 종사하는 사람",
+    "전입일 기준 1년 이내 신청"
+  ],
+  "enrichedHash": "46fd41d46c6e7ef5",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "귀농신고일로부터 2년 후 영농현황 확인 후 100만원씩 2년 지급됩니다.",
+      "q": "지원금은 언제 지급되나요?"
+    },
+    {
+      "a": "귀농인 정착지원금 200만원입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "귀농인정착지원",
   "howToApply": [
-    "방문신청"
+    "농업기술센터 방문 신청"
   ],
   "id": "gov24-558000000115",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +63,10 @@
   "sourceId": "558000000115",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 계룡시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 귀농인 정착지원금 : 200만원",
-    "신청 기간: 상시신청"
+    "충청남도 계룡시에서 귀농인 정착 지원사업을 상시신청으로 진행합니다.",
+    "농업경영을 목적으로 계룡시에 전입하여 주택을 마련한 세대에게 정착지원금을 지원합니다.",
+    "귀농신고일로부터 2년 후 영농현황 확인 후 100만원씩 2년 지급합니다."
   ],
   "title": "귀농인 정착 지원",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

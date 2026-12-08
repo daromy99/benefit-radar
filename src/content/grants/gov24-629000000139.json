@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,41 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "중위소득 65%이하 한부모가족(청소년한부모는 중위소득 72%이하)"
+  "documents": [
+    "사회보장급여 신청(변경)서",
+    "소득재산 신고서",
+    "금융정보 등 제공 동의서",
+    "청소년한부모 자립지원 제공 신청서(청소년한부모의 경우)",
+    "가족관계기록에 관한 증명서",
+    "임대차계약서(해당자에 한하여 제출)",
+    "외국인등록사실증명서(해당자에 한하여 제출) 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "중위소득 65% 이하 한부모가족",
+    "청소년한부모는 중위소득 72% 이하",
+    "고등학교 재학(고3 12월까지) 중인 경우 만 22세 미만 자녀"
+  ],
+  "enrichedHash": "bce9f5fbd658ac5c",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "한부모가족 아동양육비 지원(18세미만 자녀 1인당 월 23만원) 등입니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "한부모가족아동양육비등지원",
   "howToApply": [
-    "방문신청"
+    "주소지 동 행정복지센터 방문신청"
   ],
   "id": "gov24-629000000139",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +72,10 @@
   "sourceId": "629000000139",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 한부모가족 아동양육비 지원(18세미만 자녀 1인당 월 23만원) 등",
-    "신청 기간: 상시신청"
+    "중위소득 65% 이하 한부모가족 등을 대상으로 아동양육비 등을 지원합니다.",
+    "지원 금액은 18세 미만 자녀 1인당 월 23만 원입니다.",
+    "주소지 동 행정복지센터를 통해 상시 신청할 수 있습니다."
   ],
   "title": "한부모가족 아동양육비 등 지원",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

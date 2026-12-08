@@ -1,10 +1,10 @@
 {
   "agency": "경기도 포천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,25 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "관내 거주하는 기초생활보장 생계 또는 의료급여 일반수급자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "41b8dcc668d9dff2",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "명절이웃돕기지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "읍면동 복지담당자 직접 명단 제출"
   ],
   "id": "gov24-560000000126",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +54,10 @@
   "sourceId": "560000000126",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 포천시에서 안내하는 지원사업입니다.",
-    "지원 내용: 명절 위문금품 지원: 의료생계 수급자 5,300가구x50,000원x2회(설,추석)",
-    "신청 기간: 신청 불필요(설/추석 명절 지원)"
+    "포천시에서 설과 추석 명절을 맞아 이웃돕기 위문금품을 지원합니다.",
+    "관내 거주하는 기초생활보장 생계 또는 의료급여 일반수급자가 대상입니다.",
+    "개인별 별도의 신청 절차 없이 읍면동 복지담당자가 직접 명단을 제출합니다."
   ],
   "title": "명절 이웃돕기 지원",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,31 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "사업자등록증 (온라인 신청 시 생략 가능)",
+    "지원사업 신청서 및 동의서 (온라인 신청 시 생략 가능)",
+    "고용보험 가입증명원",
+    "소상공인확인서 (2026년 3월 이후 발급 이력이 있는 경우 간소화 신청으로 생략 가능)",
+    "부가가치세과세표준증명원 또는 면세사업자 수입금액증명원 (최근 3년, 간소화 신청으로 생략 가능, 소상공인확인서가 없는 경우)",
+    "건강보험자격득실확인서 (소상공인확인서가 없고 상시근로자가 없는 경우)",
+    "건강보험 월별 사업장 가입자별 부과현황 또는 개인별 건강보험 고지산출내역 또는 4대사회보험 사업장 가입자명부 (소상공인확인서가 없고 상시근로자가 있는 경우)"
+  ],
   "eligibility": [
     "자영업자 고용보험에 가입한 서울특별시에 사업장을 둔 모든 소상공인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "bb27893dfd6ceb7e",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "소상공인고용보험가입지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인 신청: 서울시 자영업지원센터 누리집(http://www.seoulsbdc.or.kr/) 이용",
+    "오프라인 신청: 자영업지원센터 또는 서울신용보증재단 25개 지점 방문 신청"
   ],
   "id": "gov24-611000000134",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +61,10 @@
   "sourceId": "611000000134",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 자영업자 고용보험에 가입한 서울특별시에 사업장을 둔 소상공인에게 고용보험료 일부 지원(월별 환급)",
-    "신청 기간: 상시신청"
+    "자영업자 고용보험에 가입한 서울시 소재 소상공인에게 고용보험료 일부를 지원합니다.",
+    "최대 5년간 보험료 납부액의 20%를 월별 환급 형태로 지원합니다.",
+    "신청은 상시 가능하며 서울시 자영업지원센터 누리집 또는 방문을 통해 접수할 수 있습니다."
   ],
   "title": "소상공인 고용보험 가입 지원",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

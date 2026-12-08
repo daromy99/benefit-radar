@@ -1,10 +1,10 @@
 {
   "agency": "경기도 포천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "관내 축산농가(폐의약품 수거서비스 지원) 및 약품처리전문업체(수거처리비 지급)"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "관내 축산농가",
+    "약품처리전문업체"
+  ],
+  "enrichedHash": "acc452cf99ed1588",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "축산농가폐의약품처리지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "농가에서는 지정장소에 폐의약품 수시 배출"
   ],
   "id": "gov24-560000000120",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +54,10 @@
   "sourceId": "560000000120",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 포천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 축산농가에 발생되는 주사기, 백신공병 등 농장발생 폐의약품 처리에 소요되는 처리비용 지원",
-    "신청 기간: 상시신청"
+    "경기도 포천시에서 축산농가의 폐의약품 처리 비용을 지원합니다.",
+    "주사기와 백신공병 등 농장에서 발생하는 폐의약품 처리를 돕습니다.",
+    "개인별 별도 신청 절차 없이 지정된 장소에 수시로 배출하면 됩니다."
   ],
   "title": "축산농가 폐의약품 처리 지원",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

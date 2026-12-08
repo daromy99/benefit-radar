@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,29 @@
   ],
   "documents": [],
   "eligibility": [
-    "장애인 거주시설(자립생활주택 포함) 거주기간 합산 1년이상 된 만18세 이상 퇴소 장애인"
+    "장애인 거주시설(자립생활주택 포함) 거주기간 합산 1년 이상 된 만 18세 이상 퇴소 장애인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b3fee605ad827932",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "자립(예정) 주소지 구군에 방문하여 신청합니다.",
+      "q": "어디서 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "탈시설장애인자립정착금지원",
   "howToApply": [
-    "방문신청"
+    "자립(예정) 주소지 구군 방문 신청"
   ],
   "id": "gov24-627000000110",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +59,10 @@
   "sourceId": "627000000110",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 장애인 거주시설 장애인중 결혼, 취업 등 지역사회 자립사유로 퇴소하는 경우 자립정착금을 지원하여 자립의욕 고취 및 경제적 부담을 경감",
-    "신청 기간: 상시신청"
+    "대구광역시에서 탈시설장애인을 위한 자립정착금 지원 사업을 상시 신청받습니다.",
+    "결혼이나 취업 등 지역사회 자립 사유로 퇴소하는 장애인의 경제적 부담을 경감합니다.",
+    "자립(예정) 주소지의 구군에 방문하여 신청할 수 있습니다."
   ],
   "title": "탈시설장애인 자립정착금 지원",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "대구시에 주민등록을 두고 거주하고, 자녀가 2명 이상인 가정(자녀 중 1명 이상은 19세 미만)"
+  "documents": [
+    "어린이용 카드 발급: 주민등록 등본(주소가 다른 자녀 있는 경우 가족관계증명 추가 필요), 신청 부모의 신분증",
+    "청소년용 및 부모용 카드 발급: 은행 콜센터 1566-5050 문의 후 지참 서류 확인"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "대구시에 주민등록을 두고 거주하고, 자녀가 2명 이상인 가정 (자녀 중 1명 이상은 19세 미만)"
+  ],
+  "enrichedHash": "4b815b364431655a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "본 카드로 도시철도 이용 시 타인 또는 가족원 간 양도 및 대여가 불가하며, 자격 이외의 자가 이용 시 도시철도 운임의 30배가 부과됩니다.",
+      "q": "도시철도 이용 시 주의할 점은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "아이조아카드다자녀가정우대안내",
   "howToApply": [
-    "방문신청"
+    "어린이용 카드(자녀 3명 이상 가정의 6세~12세 자녀): 주소지 보건소 방문 신청",
+    "청소년용 카드(자녀 3명 이상 가정의 13세~18세 자녀) 및 부모용 카드: iM뱅크 영업점 방문 신청"
   ],
   "id": "gov24-627000000754",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +65,10 @@
   "sourceId": "627000000754",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 발급대상 ",
-    "신청 기간: 상시신청"
+    "대구광역시는 자녀가 2명 이상인 가정을 대상으로 아이조아카드 발급을 상시 지원합니다.",
+    "발급 대상에 따라 시 산하시설 이용료 감면, 카드 가맹점 할인, 연회비 면제 등의 혜택을 제공합니다.",
+    "자녀 3명 이상 가정의 경우 대구 도시철도 이용료 100% 감면 무임혜택을 지원합니다."
   ],
   "title": "대구 아이조아카드(다자녀가정 우대) 안내",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

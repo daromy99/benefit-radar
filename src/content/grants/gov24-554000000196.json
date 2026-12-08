@@ -1,10 +1,10 @@
 {
   "agency": "경기도 광주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "지급신청서(행정복지센터 비치)",
+    "국가유공자증 또는 참전유공자증 사본",
+    "신청인의 통장 사본"
+  ],
   "eligibility": [
     "참전유공자 예우 및 단체설립에 관한 법률에 의한 참전유공자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "1b45a211c03256de",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "월 150,000원 (분기별 450,000원)입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "참전명예수당",
   "howToApply": [
-    "방문신청"
+    "관할 읍면동 행정복지센터 방문 후 신청"
   ],
   "id": "gov24-554000000196",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "554000000196",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 광주시에서 안내하는 지원사업입니다.",
-    "지원 내용: 국가보훈대상자 및 참전유공자의 희생과 공헌에 대한 보상금 지급",
-    "신청 기간: 상시신청"
+    "경기도 광주시에서 참전유공자를 대상으로 참전명예수당을 지원합니다.",
+    "지원대상은 참전유공자 예우 및 단체설립에 관한 법률에 의한 참전유공자입니다.",
+    "월 150,000원이 분기별 450,000원으로 지급됩니다."
   ],
   "title": "참전명예수당",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

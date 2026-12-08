@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 증평군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,22 +17,42 @@
     "cash",
     "loan"
   ],
-  "documents": [],
-  "eligibility": [
-    "「귀농어·귀촌 활성화 및 지원에 관한 법률」 제2조제3호에 따른 귀농업인 중 증평군으로 주민등록을 전입신고 후 5년 이내인 사람"
+  "documents": [
+    "신청서",
+    "주민등록초본",
+    "주민등록등본",
+    "농업경영체등록확인서",
+    "건강보험자격득실확인서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "「귀농어·귀촌 활성화 및 지원에 관한 법률」 제2조제3호에 따른 귀농업인",
+    "증평군으로 주민등록을 전입신고 후 5년 이내인 사람"
+  ],
+  "enrichedHash": "3d7affae12352e0a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청으로 진행됩니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "해당 주소지 읍·면주민센터 산업팀을 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "귀농인정착자금지원",
   "howToApply": [
-    "방문신청"
+    "해당 주소지 읍·면주민센터 산업팀 방문 신청",
+    "신청서 및 구비서류 제출",
+    "신청서 적격심사 및 현장확인",
+    "대상자 통보",
+    "지원금 청구 및 지급"
   ],
   "id": "gov24-557000000117",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +71,10 @@
   "sourceId": "557000000117",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 증평군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 귀농 인구 유입 장려 및 귀농인의 안정적 정착을 위한 지원정책",
-    "신청 기간: 상시신청"
+    "충청북도 증평군은 귀농인의 안정적인 정착을 위해 귀농인 정착자금 지원사업을 운영합니다.",
+    "증평군으로 주민등록을 전입신고한 지 5년 이내인 귀농업인이 신청할 수 있습니다.",
+    "상시 신청이 가능하며, 해당 주소지의 읍·면주민센터 산업팀을 방문하여 접수할 수 있습니다."
   ],
   "title": "귀농인 정착자금 지원",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

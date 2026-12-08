@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -19,21 +19,25 @@
   "documents": [],
   "eligibility": [
     "장애인 통합복지카드를 소지한 인천시 등록 장애인 본인 또는 주민등록표 상 함께 등재된 보호자의 명의로 등록된 차량",
-    "한국도로공사 지원기준에 따른 지원 대상 차량 소지자",
-    "지원대상 차량 : ▲장애인 자동차 표지가 부착된 배기량 2,000cc 이하 승용자동차, ▲7~10인승 승용자동차, ▲12인승 이하 승합차, ▲1톤 이하 화물자동차, ▲전기자동차, ▲연료전지 자동차 (경차, 영업용 차량(노란색 번호판), 대여사업용 차량 제외)"
+    "한국도로공사 지원기준에 따른 지원 대상 차량 소지자"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "enrichedHash": "17037387a38ae611",
+  "exclusions": [
+    "경차",
+    "영업용 차량(노란색 번호판)",
+    "대여사업용 차량"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인하이패스감면단말기무상지원",
   "howToApply": [
-    "방문신청||직접입력"
+    "방문 신청 : 인천 톨게이트(032-718-2190), 남인천 톨게이트(032-718-2191)",
+    "방문 및 전화 신청 : 하이원(1899-6804)"
   ],
   "id": "gov24-628000000143",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +56,10 @@
   "sourceId": "628000000143",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 감면단말기 구입비용 중 자부담 부분(39,000원) 전액 시군구비 지원",
-    "신청 기간: 상시신청"
+    "인천광역시는 장애인 하이패스 감면 단말기 구입비 중 자부담 39,000원을 전액 지원합니다.",
+    "인천시 등록 장애인 본인 또는 주민등록표 상 함께 등재된 보호자의 명의로 등록된 차량이 대상입니다.",
+    "신청은 상시 가능하며 방문 및 전화로 접수할 수 있습니다."
   ],
   "title": "장애인 하이패스 감면 단말기 무상 지원",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

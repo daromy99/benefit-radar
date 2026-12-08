@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 창원시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "신청일 현재 창원시에 거주하고 있는 19세~39세 이하 미취업 청년으로 취업면접 참여자"
+  "documents": [
+    "면접확인서",
+    "채용공고문",
+    "건강보험자격득실확인서",
+    "사실증명"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "신청일 현재 창원시에 거주하고 있는 19세~39세 이하 미취업 청년",
+    "취업면접 참여자"
+  ],
+  "enrichedHash": "472d9ac4ec337047",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청년면접수당지원사업",
   "howToApply": [
-    "기타 온라인신청"
+    "창원청년플랫폼(https://www.changwon.go.kr/youth/youth.web)을 통해 신청"
   ],
   "id": "gov24-567000000758",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +58,10 @@
   "sourceId": "567000000758",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 창원시에서 안내하는 지원사업입니다.",
-    "지원 내용: 1회 5만원(1인 연간 최대 2회 10만원)",
-    "신청 기간: 상시신청"
+    "경상남도 창원시는 청년 면접수당 지원사업 참여자를 상시신청 받고 있습니다.",
+    "창원시에 거주하는 19세에서 39세 이하 미취업 청년 중 취업면접 참여자가 대상입니다.",
+    "1회 5만원으로 1인 연간 최대 2회 총 10만원을 지원합니다."
   ],
   "title": "청년 면접수당 지원사업",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

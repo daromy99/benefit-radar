@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,23 +17,25 @@
     "cash",
     "loan"
   ],
-  "documents": [],
+  "documents": [
+    "주민등록초본 1부(과거주소이력포함)"
+  ],
   "eligibility": [
     "공고일 기준 전남광주통합특별시 주민등록을 둔 자",
     "한국장학재단 학자금대출 상환의무자 중 장기연체로 인해 신용도 판단정보 등록된 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "3b3c4feb3368dbbb",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "학자금대출신용유의자신용회복지원",
   "howToApply": [
-    "직접입력"
+    "광주청년통합플랫폼 온라인 접수 (https://youth.gwangju.go.kr)"
   ],
   "id": "gov24-629000000108",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +55,10 @@
   "sourceId": "629000000108",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상 : 한국장학재단 학자금대출 장기연체로 신용도판단정보 등록된 자(공고일 기준 전남광주통합특별시 주민등록)",
-    "신청 기간: 상시신청"
+    "한국장학재단 학자금대출 장기연체로 신용도판단정보가 등록된 자를 지원합니다.",
+    "한국장학재단 학자금대출 분할상환약정 체결 및 초입금을 지원합니다.",
+    "상시 신청이 가능하며 광주청년통합플랫폼을 통해 온라인으로 접수할 수 있습니다."
   ],
   "title": "학자금대출 신용유의자 신용회복 지원",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

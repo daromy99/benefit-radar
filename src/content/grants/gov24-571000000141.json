@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 청주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,23 +17,34 @@
     "cash",
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "소득인정액이 기준 중위소득 65%이하 저소득 한부모가족 세대주",
-    "2차로 나누어 지급(교육신청 1차, 수료 2차)"
+  "documents": [
+    "1차신청(교육신청 후): 신청서, 개인정보등 동의, 수강신청 증빙자료, 훈련비 지급 영수증, 신분증, 통장사본",
+    "2차신청(교육수료 후): 신청서, 수료확인 증빙자료, 신분증, 통장사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "소득인정액이 기준 중위소득 65% 이하 저소득 한부모가족 세대주"
+  ],
+  "enrichedHash": "a830cc48fc82683d",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "교육신청 1차, 수료 2차로 나누어 지급됩니다.",
+      "q": "직업훈련비는 언제 지급되나요?"
+    },
+    {
+      "a": "1인 최대 200만원입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "한부모가족세대주직업훈련비지원",
   "howToApply": [
-    "방문신청"
+    "관할 행정복지센터 방문 상담 및 신청"
   ],
   "id": "gov24-571000000141",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +63,10 @@
   "sourceId": "571000000141",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 청주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 법정 저소득 한부모가족 세대주에게 직업훈련비 지원",
-    "신청 기간: 상시신청"
+    "충청북도 청주시에서 법정 저소득 한부모가족 세대주를 대상으로 직업훈련비를 지원합니다.",
+    "지원 금액은 1인 최대 200만원이며, 교육신청과 수료 2차로 나누어 지급됩니다.",
+    "관할 행정복지센터를 방문하여 상담 및 신청할 수 있습니다."
   ],
   "title": "한부모가족 세대주 직업훈련비 지원",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

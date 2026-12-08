@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,29 @@
   "eligibility": [
     "만 6세~만 12세 어린이(외국인 포함)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "63381904b0a915a9",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "부산 등록 시내·마을버스, 도시철도에서 적용되며 2000번 버스, 동해선은 제외됩니다.",
+      "q": "어떤 대중교통에서 무료 혜택이 적용되나요?"
+    },
+    {
+      "a": "현금 이용 시에는 요금을 지불해야 합니다.",
+      "q": "현금으로 이용할 때도 무료인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "어린이대중교통요금무료화",
   "howToApply": [
-    "방문신청||직접입력"
+    "편의점에서 구매 후 직원에게 생년월일 등록 요청",
+    "이동의 즐거움 앱 설치 후 NFC 기능으로 카드 등록",
+    "앱의 '더 보기' 메뉴에서 어린이/청소년 할인 등록 및 생년월일 입력"
   ],
   "id": "gov24-626000000651",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +61,10 @@
   "sourceId": "626000000651",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 만 6세~만 12세 어린이 부산 대중교통 무료",
-    "신청 기간: 상시신청"
+    "만 6세부터 만 12세까지의 어린이를 대상으로 부산 대중교통을 무료로 이용할 수 있도록 지원합니다.",
+    "교통카드를 이용할 때 0원 처리되며, 현금을 이용할 경우에는 요금을 지불해야 합니다.",
+    "편의점 방문 또는 이동의 즐거움 앱을 통해 어린이 할인 등록을 할 수 있습니다."
   ],
   "title": "어린이 대중교통 요금 무료화",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

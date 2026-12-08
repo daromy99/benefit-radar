@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,43 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "지원대상 : 서울 소재 연매출 3억원이하 소상공인 공제 신규 가입자"
+  "documents": [
+    "청약서",
+    "사업자등록증 사본",
+    "원천징수이행상황신고서",
+    "매출액 확인서류(재무제표, 부가세과세표준증명원 등)",
+    "법인등기부등본(법인의 경우)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "사업장이 서울에 소재한 연매출액 3억원 이하 소상공인",
+    "공제가입일로부터 30일 이내 서울시 희망장려금 신청자"
+  ],
+  "enrichedHash": "238a1fe90e7e2a11",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매월 공제부금 납입 시 월 2만원을 1년간 지원합니다.",
+      "q": "지원 금액과 기간은 어떻게 되나요?"
+    },
+    {
+      "a": "상시신청으로 진행됩니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "콜센터(☎1666-9988)로 문의하실 수 있습니다.",
+      "q": "문의할 수 있는 연락처가 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "소상공인전용노란우산공제가입지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인신청 ( https://www.8899.or.kr ) 또는 노란우산 앱을 통해 신청",
+    "농협은행 등 14개 금융기관, 우체국 지점, 중소기업중앙회(지역본부 포함)를 통해 방문신청"
   ],
   "id": "gov24-611000000164",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +73,10 @@
   "sourceId": "611000000164",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 사업기간 : 2016~계속 ",
-    "신청 기간: 상시신청"
+    "서울 소재 연매출 3억원 이하 소상공인 중 노란우산 공제 신규 가입자를 지원합니다.",
+    "매월 공제부금 납입 시 월 2만원을 1년간 지원합니다.",
+    "상시 신청이 가능하며 온라인, 방문 등으로 접수할 수 있습니다."
   ],
   "title": "소상공인 전용 노란우산 공제 가입 지원",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

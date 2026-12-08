@@ -1,10 +1,10 @@
 {
   "agency": "경기도 포천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "전입대학생 : 포천시 소재 대학의 재학생 중 타 시군구에 주민등록을 1년 이상 두고 있다가 포천시에 전입한 사람",
-    "제대군인 : 5년 이상 현역으로 복무한 장교 또는 부사관으로 타 시군구에 주민등록을 1년 이상 두고 있다가 포천시에 전입한 사람"
+  "documents": [
+    "공통: 신분증, 본인명의 통장사본",
+    "전입대학생: 재학증명서",
+    "군인: 전역증"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "포천시 소재 대학의 재학생 중 타 시군구에 주민등록을 1년 이상 두고 있다가 포천시에 전입한 사람",
+    "5년 이상 현역으로 복무한 장교 또는 부사관으로 타 시군구에 주민등록을 1년 이상 두고 있다가 포천시에 전입한 사람"
+  ],
+  "enrichedHash": "01d5d4fd2105c201",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "전입대학생은 1인당 최대 30만원(1회에 한함), 제대군인은 1인당 최대 50만원(1회에 한함)을 지원합니다.",
+      "q": "얼마나 지원받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전입대학생및제대군인지원금",
   "howToApply": [
-    "방문신청"
+    "주소지 읍면동 행정복지센터 방문신청"
   ],
   "id": "gov24-560000000141",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +64,10 @@
   "sourceId": "560000000141",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 포천시에서 안내하는 지원사업입니다.",
-    "지원 내용: *전입 대학생 생활안정 장학금",
-    "신청 기간: 상시신청"
+    "포천시 소재 대학의 재학생 또는 5년 이상 현역 복무한 제대군인을 대상으로 지원금을 지급합니다.",
+    "타 시군구에 1년 이상 주민등록을 두었다가 포천시로 전입한 사람이 신청할 수 있습니다.",
+    "신청은 주소지 읍면동 행정복지센터 방문을 통해 상시로 가능합니다."
   ],
   "title": "포천시 전입대학생 및 제대군인 지원금",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

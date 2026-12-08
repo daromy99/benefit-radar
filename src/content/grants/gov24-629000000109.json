@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,23 +18,29 @@
   ],
   "documents": [],
   "eligibility": [
-    "지원대상",
-    "전남광주통합특별시에 주민등록을 두고 거주하는 65세 이상의 참전유공로자로",
-    "전상군경, 고업제후유의증, 공상군경, 재일학도의용군인, 재해부상군경 : 8만원",
-    "일반참전유공자( 6.25 및 월남참전자) : 65세 이상~79세 13만원, 80세 이상 18만원"
+    "전남광주통합특별시에 주민등록을 두고 거주하는 65세 이상의 참전유공로자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e41ab47ef563dc18",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "전상군경, 고업제후유의증, 공상군경, 재일학도의용군인, 재해부상군경은 8만원이며, 일반참전유공자(6.25 및 월남참전자)는 65세 이상~79세 13만원, 80세 이상 18만원입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "참전유공자명예수당",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 읍면동 주민센터에 방문하여 신청"
   ],
   "id": "gov24-629000000109",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +60,10 @@
   "sourceId": "629000000109",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상 및 내용",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시에 거주하는 65세 이상 참전유공자를 대상으로 합니다.",
+    "유공자 유형과 연령에 따라 수당 금액이 다르게 지원됩니다.",
+    "주소지 관할 읍면동 주민센터에 방문하여 상시 신청할 수 있습니다."
   ],
   "title": "참전유공자명예수당",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

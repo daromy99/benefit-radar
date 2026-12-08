@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 청주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,34 @@
   ],
   "documents": [],
   "eligibility": [
-    "65세 이상의 직계존속(효도대상자)과 직계비속이 청주시 같은 주소지에 1년이상 주민등록이 되어 있고, 실제 거주하는 4대 이상 가정의 효도대상자"
+    "65세 이상의 직계존속(효도대상자)과 직계비속이 청주시 같은 주소지에 1년 이상 주민등록이 되어 있는 사람",
+    "실제 거주하는 4대 이상 가정의 효도대상자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "af85e29aea41f817",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "효도대상자 1인당 월 5만원 현금지원입니다.",
+      "q": "얼마나 지원받을 수 있나요?"
+    },
+    {
+      "a": "관할 읍·면·동 행정복지센터를 방문하여 신청할 수 있습니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "효도수당",
   "howToApply": [
-    "방문신청"
+    "관할 읍·면·동 행정복지센터 방문 신청"
   ],
   "id": "gov24-571000000118",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "571000000118",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 청주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 65세 이상의 직계존속(효도대상자)과 직계비속이 청주시 같은 주소지에 1년 이상 주민등록이 되어 있고, 실제 거주하는 4대 이상 가정의 효도대상자 1인당 월 5만원 현금지원",
-    "신청 기간: 상시신청"
+    "충청북도 청주시에서 4대 이상 가정의 65세 이상 효도대상자에게 효도수당을 지원합니다.",
+    "직계존속과 직계비속이 청주시에 1년 이상 주민등록을 두고 실제 거주해야 합니다.",
+    "효도대상자 1인당 월 5만원을 현금으로 지원하며 상시 신청이 가능합니다."
   ],
   "title": "효도수당",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

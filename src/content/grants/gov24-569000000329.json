@@ -1,10 +1,10 @@
 {
   "agency": "세종특별자치시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,40 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "GAP 인증을 받은 자 또는 받기 위해 안전성 검사를 실시하고 그 비용을 부담한 자(농업경영체)"
+  "documents": [
+    "지원신청서",
+    "GAP 인증서 사본",
+    "검사(분석) 증명서 또는 성적서(사본)",
+    "영수증(세금계산서 등)",
+    "입금통장 사본(농가 또는 작목반 대표 통장)",
+    "청구서(농가 또는 작목반 대표)",
+    "지출내역"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "GAP 인증을 받은 자",
+    "GAP 인증을 받기 위해 안전성 검사를 실시하고 그 비용을 부담한 자(농업경영체)"
+  ],
+  "enrichedHash": "eaf6c06cfe472bf7",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "원문에 금액이 기재되어 있지 않습니다.",
+      "q": "지원금액은 얼마인가요?"
+    },
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "gap안전성검사비지급",
   "howToApply": [
-    "방문신청"
+    "주민등록 소재지 읍면동사무소에 방문하여 인증서류 및 신청서를 작성하여 연중 제출합니다."
   ],
   "id": "gov24-569000000329",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +68,10 @@
   "sourceId": "569000000329",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "세종특별자치시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ GAP 인증에 필요한 토양, 용수, 잔류농약, 중금속 검사비 지원",
-    "신청 기간: 상시신청"
+    "세종특별자치시에서 GAP 인증 안전성 검사비를 지원합니다.",
+    "GAP 인증을 받았거나 받기 위해 검사비를 부담한 농업경영체가 신청할 수 있습니다.",
+    "상시 방문 신청이 가능합니다."
   ],
   "title": "GAP 안전성 검사비 지급",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

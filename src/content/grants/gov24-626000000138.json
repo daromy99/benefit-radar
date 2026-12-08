@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "만15~87세 영농에 종사하는 농업인중 재해보험에 가입을 희망하는 농업인"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "만 15~87세 영농에 종사하는 농업인",
+    "재해보험에 가입을 희망하는 농업인"
+  ],
+  "enrichedHash": "d351627a94613363",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "농가소득안정보험료지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "거주지 지역 농협 방문"
   ],
   "id": "gov24-626000000138",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +54,10 @@
   "sourceId": "626000000138",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 농작물을 경작하는 농업인에게 재해보험료 일부(30%) 지원",
-    "신청 기간: 상시신청"
+    "부산시에서 농가소득 안정을 위한 농작물 재해보험료 지원사업을 안내합니다.",
+    "만 15~87세 영농에 종사하며 재해보험 가입을 희망하는 농업인을 대상으로 합니다.",
+    "농작물을 경작하는 농업인에게 재해보험료 일부(30%)를 지원합니다."
   ],
   "title": "농가소득 안정보험료 지원",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

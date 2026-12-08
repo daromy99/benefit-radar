@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "대일항쟁기 군수공장 강제동원 여성 근로자"
+  "documents": [
+    "대일항쟁기강제동원피해 심의·결정통지서",
+    "입금통장 사본(본인 명의)",
+    "생활보조비 등 지급신청서",
+    "진료비 영수증 등",
+    "사망진단서 또는 말소자 등본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "인천광역시에 주민등록을 두고 거주하는 대일항쟁기 강제동원 피해 여성 근로자"
+  ],
+  "enrichedHash": "e79c4ea69f68c8fd",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "생활보조비 월 30만원(정액), 의료비 월 20만원 이내(진료비 영수증 등 증빙서류 제출 시), 장제비 100만원(사망 시 장제를 치르는 사람에게 1회 지급)을 지원합니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "대일항쟁기강제동원피해여성지원",
   "howToApply": [
-    "방문신청"
+    "거주지 구청 시군구 방문 접수 신청"
   ],
   "id": "gov24-628000000121",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +67,10 @@
   "sourceId": "628000000121",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상",
-    "신청 기간: 상시신청"
+    "인천광역시에 거주하는 대일항쟁기 강제동원 피해 여성 근로자를 지원합니다.",
+    "생활보조비, 의료비, 장제비를 지원하며 상시 신청이 가능합니다.",
+    "거주지 구청에 방문하여 신청할 수 있습니다."
   ],
   "title": "대일항쟁기 강제동원 피해여성 지원",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

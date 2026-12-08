@@ -1,10 +1,10 @@
 {
   "agency": "경기도 광주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,30 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "보험금청구서 및 개인(신용)정보처리동의서",
+    "주민등록등(초)본",
+    "신분증 사본",
+    "통장사본 등",
+    "기타필요서류 : 보장항목 별 상이(상담접수센터로 문의)"
+  ],
   "eligibility": [
     "지역 주민 모두"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "042c6b94095a322d",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "시민안전보험",
   "howToApply": [
-    "직접입력"
+    "청구사유 발생시 보험사(상담접수센터)에 문의",
+    "팩스 신청 (0507-774-0662)",
+    "이메일 신청 (simin@siminins.co.kr)"
   ],
   "id": "gov24-554000000186",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +58,10 @@
   "sourceId": "554000000186",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 광주시에서 안내하는 지원사업입니다.",
-    "지원 내용: 2026년 3월 1일부터 2027년 2월 28일까지(보장기간별 상이)",
-    "신청 기간: 상시신청"
+    "경기도 광주시 지역 주민 모두를 대상으로 하는 시민안전보험입니다.",
+    "신청기간은 상시신청이며, 팩스 또는 이메일로 접수할 수 있습니다.",
+    "보장기간은 2026년 3월 1일부터 2027년 2월 28일까지입니다."
   ],
   "title": "경기도 광주시 시민안전보험",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

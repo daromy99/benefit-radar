@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128095",
   "audiences": [
@@ -20,21 +20,30 @@
   ],
   "documents": [],
   "eligibility": [
-    "창업벤처"
+    "사업 시행연도 기준 만 18세 이상 ~ 만 40세 미만 (1987. 1. 1. ~ 2009. 12. 31. 출생자)",
+    "수산업 경영기반 해당 시(순천시)에 실제 거주(주민등록 포함)",
+    "어업 및 양식업 경력 3년 이하 독립경영(독립경영 예정자 포함)",
+    "수산물 가공ㆍ유통업 경력 3년 이하 독립경영(예정자 포함)",
+    "해양레저관광업 경력 3년 이하 독립경영"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d0a52ab86902f249",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "1년차(2026.1.1.이후 등록자~2027년 예정자)는 월 110만원, 2년차(2025.1.1.~12.31. 등록자)는 월 100만원, 3년차(2024.1.1.~12.31. 등록자)는 월 90만원이 지원됩니다.",
+      "q": "지원금은 경력에 따라 어떻게 차등 지원되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전남광주순천시청년어촌정착지원사업신청자모집공고",
   "howToApply": [
     "방문 접수",
-    "순천시 순천만길 513-25, 자연생태관 1층 순천시 해양수산과"
+    "접수처: 순천시 순천만길 513-25, 자연생태관 1층 순천시 해양수산과"
   ],
   "id": "bizinfo-PBLN_000000000128095",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +63,10 @@
   "sourceId": "PBLN_000000000128095",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128095",
   "summary3": [
-    "전남광주통합특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: 2027년 청년어촌정착지원 사업 신청자 모집 계획을 다음과 같이 공고하니, 사업을 희망하는 자는 신청 기간 내 신청하여 주시기 바랍니다.",
-    "신청 기간: 2026-12-09 ~ 2026-12-15"
+    "순천시는 2027년 청년어촌정착지원사업 신청자를 모집합니다.",
+    "신청 기간은 2026-12-09부터 2026-12-15까지입니다.",
+    "만 18세 이상 만 40세 미만의 청년어업인을 대상으로 지원합니다."
   ],
   "title": "[전남광주] 순천시 2027년 청년어촌정착지원사업 신청자 모집 공고",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

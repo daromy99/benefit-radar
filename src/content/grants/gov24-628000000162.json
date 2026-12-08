@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,33 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "‘한부모가족’ 소득인정액 기준은 ‘기준 중위소득 65%이하 한부모 및 조손가족’ 입니다."
+  "documents": [
+    "제출 불필요"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "기준 중위소득 65% 이하 한부모 및 조손가족",
+    "자녀교육비: 지원대상자로 결정된 저소득 한부모가구의 초·중·고 아동 중 국민기초생활보장법에 의한 교육급여 비대상자",
+    "고교생 입학금 및 수업료: 지원대상자로 결정된 저소득 한부모가구의 무상교육에서 제외된 고등학교 재학중인 자녀",
+    "동절기 생활안정: 지원대상자로 결정된 저소득 한부모가구 중 국민기초생활보장법에 의한 생계․의료급여 비대상자"
+  ],
+  "enrichedHash": "139bce8eeedc77d4",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "신청은 불필요하며, 지자체에서 대상 자격을 확인하고 지원합니다.",
+      "q": "신청은 어떻게 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득한부모가족지원",
   "howToApply": [
-    "신청불필요"
+    "신청 불필요",
+    "군·구에서 대상 자격 확인 및 지원"
   ],
   "id": "gov24-628000000162",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +62,10 @@
   "sourceId": "628000000162",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ ‘한부모가족 지원’ 서비스별 지원대상은 다음과 같습니다",
-    "신청 기간: 신청 불필요"
+    "인천광역시에서 저소득 한부모가족을 위한 다양한 지원 사업을 안내합니다.",
+    "소득인정액 기준 중위소득 65% 이하의 한부모 및 조손가족이 지원 대상입니다.",
+    "신청이 불필요하며 군·구에서 대상 자격을 확인하고 지원합니다."
   ],
   "title": "저소득 한부모가족 지원",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

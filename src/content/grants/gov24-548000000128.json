@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 합천군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "한우 조기 임신 진단 지원사업 신청서(합천축협에 제출)"
+  ],
   "eligibility": [
     "관내 축산업 등록(허가)를 득한 번식우 사육 농가",
     "개체식별(소 귀표번호 12자리)이 가능한 관내 사육 중인 번식우"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b7ff45acc6df28a3",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "합천축협에 방문하여 신청할 수 있습니다.",
+      "q": "어디에 신청해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "한우조기임신진단지원",
   "howToApply": [
-    "방문신청"
+    "합천축협에 방문",
+    "한우 임신 진단 지원사업 신청서 작성 및 제출"
   ],
   "id": "gov24-548000000128",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +63,10 @@
   "sourceId": "548000000128",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 합천군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 사업내용 : 번식우 임신진단비 지원",
-    "신청 기간: 상시신청"
+    "경상남도 합천군에서 번식우 사육 농가를 대상으로 한우 조기 임신 진단 지원사업을 상시 신청받습니다.",
+    "번식우 임신진단비를 지원하며, 한우 임신 진단 키트 및 채혈·진단비를 지원합니다.",
+    "합천축협에 방문하여 신청서를 작성하고 제출하면 됩니다."
   ],
   "title": "한우 조기 임신 진단 지원",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

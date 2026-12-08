@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-09",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,24 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "요양등급 인정자중 수급자(기초생활 · 의료급여 · 기타)"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "장기요양 등급인정자 중 수급자 (기초생활, 의료급여, 기타)"
+  ],
+  "enrichedHash": "2065b67cacb8d6b6",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "노인장기요양급여비지원",
   "howToApply": [
-    "방문신청"
+    "국민건강보험공단을 통해 신청"
   ],
   "id": "gov24-627000000122",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-08",
+  "lastSeenAt": "2026-12-09",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +54,10 @@
   "sourceId": "627000000122",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 장기요양 등급인정자 중 수급자(기초생활 · 의료 급여 · 기타)의 요양급 여비(시설급여 및 재가급여) 지원",
-    "신청 기간: 상시신청"
+    "대구광역시에서 노인 장기요양급여비를 지원합니다.",
+    "장기요양 등급인정자 중 기초생활수급자, 의료급여수급자, 기타 수급자를 대상으로 합니다.",
+    "시설급여 및 재가급여 비용을 지원합니다."
   ],
   "title": "노인 장기요양급여비 지원",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }
