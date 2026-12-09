@@ -135,14 +135,15 @@ export function digestMail(p: {
         };
       });
     const more = total > items.length ? `외 ${total - items.length}건은 사이트에서 확인하세요.` : '';
-    const guide = '제목을 누르면 자격 조건·필요 서류를 혜택레이더에서 바로 볼 수 있습니다.';
     return {
-      html: `<h2 style="font-size:16px;margin:20px 0 8px">${escapeHtml(title)} (${total})</h2><ul style="padding-left:18px;margin:0">${li.map((x) => x.h).join('')}</ul>${more ? `<p style="font-size:13px;color:#6b7280">${more}</p>` : ''}<p style="font-size:12px;color:#9ca3af">${guide}</p>`,
-      text: `\n■ ${title} (${total})\n${li.map((x) => x.t).join('\n')}\n${more ? more + '\n' : ''}${guide}\n`,
+      html: `<h2 style="font-size:16px;margin:20px 0 8px">${escapeHtml(title)} (${total})</h2><ul style="padding-left:18px;margin:0">${li.map((x) => x.h).join('')}</ul>${more ? `<p style="font-size:13px;color:#6b7280">${more}</p>` : ''}`,
+      text: `\n■ ${title} (${total})\n${li.map((x) => x.t).join('\n')}\n${more ? more + '\n' : ''}`,
     };
   };
   const closing = section('마감 D-3 공고', d.closingItems, d.closingTotal, true);
   const fresh = section('새로 등록된 공고', d.newItems, d.newTotal, false);
+  const guideHtml = '<p style="font-size:12px;color:#9ca3af;margin:6px 0 0">제목을 누르면 자격 조건·필요 서류를 혜택레이더에서 바로 볼 수 있습니다.</p>';
+  const guideText = '제목을 누르면 자격 조건·필요 서류를 혜택레이더에서 바로 볼 수 있습니다.\n';
   const cond = conditionText(p.region, p.target, p.benefitTypes);
   const extra = `수신 조건 — ${cond}${p.consentDate ? ` (수신 동의일 ${p.consentDate})` : ''}<br>`;
   const extraText = `수신 조건 — ${cond}${p.consentDate ? ` (수신 동의일 ${p.consentDate})` : ''}\n`;
@@ -150,10 +151,10 @@ export function digestMail(p: {
     to: p.to,
     subject: digestSubject(d, p.today),
     html: `<div style="font-family:system-ui,sans-serif;max-width:560px;margin:0 auto;color:#111827">
-<h1 style="font-size:20px">오늘의 혜택 알림</h1>${closing.html}${fresh.html}
+<h1 style="font-size:20px">오늘의 혜택 알림</h1>${closing.html}${fresh.html}${guideHtml}
 ${siteCtaHtml(p.siteUrl)}
 ${footerHtml(p.siteUrl, p.unsubToken, extra)}</div>`,
-    text: `오늘의 혜택 알림\n${closing.text}${fresh.text}${siteCtaText(p.siteUrl)}\n${footerText(p.siteUrl, p.unsubToken, extraText)}`,
+    text: `오늘의 혜택 알림\n${closing.text}${fresh.text}${guideText}${siteCtaText(p.siteUrl)}\n${footerText(p.siteUrl, p.unsubToken, extraText)}`,
     headers: unsubHeaders(p.siteUrl, p.unsubToken),
   };
 }
