@@ -1,10 +1,10 @@
 {
   "agency": "충청남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,24 +16,42 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "한방난임치료비 지원신청서 1부",
+    "개인정보동의서 1부",
+    "난임진단서 1부",
+    "기초검사(식전검사 1부) - 일반 혈액검사 (AST, ALT, r-GTP, CHOLESTEROL, Triglyceride, GLUCOSE, BUN, Creatinine, WBC, RBC, Hemoglobin, Hematocrit, platelet), 최근 3개월 이내 시행한 동일 혈액검사의 결과지를 소지한 경우 해당 결과지 제출로 대체 가능",
+    "주민등록등본 또는 초본 1부",
+    "세대분리 및 다문화가정: 가족관계증명서 및 주민등록등초본 각1부",
+    "건강보험자격확인서 1부"
+  ],
   "eligibility": [
     "난임부부(사실혼 포함) 중 6개월 이상 도내 주민등록거주자",
     "(여성) 지난 1년 이상 정상적인 부부생활에도 불구하고 임신이 되지 않은 여성",
-    "(남성) 난임진단서 상 남성요인 또는 원인불명 사유가 포함된 남성"
+    "(남성) 난임진단서 상 남성요인 또는 원인불명 사유가 포함된 남성",
+    "난임 진단을 받은 부부(사실혼 포함)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e2307e7486134146",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "실치료기간 3개월 및 관찰기간 1개월이며, 실 치료기간 및 관찰기간 동안 양방 보조생식술은 금지됩니다.",
+      "q": "치료기간은 어떻게 되나요?"
+    },
+    {
+      "a": "여성 150만원, 남성 100만원 범위 내 지원됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "난임부부한방치료비지원",
   "howToApply": [
-    "방문신청"
+    "보건소 방문 신청"
   ],
   "id": "gov24-644000000175",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +70,10 @@
   "sourceId": "644000000175",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 난임부부에게 침, 뜸 등 임신에 필요한 한방 의료서비스 제공 및 한약치료비 지원",
-    "신청 기간: 상시신청"
+    "충청남도는 난임부부에게 침, 뜸 등 한방 의료서비스와 한약치료비를 지원합니다.",
+    "지원 금액은 여성 150만원, 남성 100만원 범위 내입니다.",
+    "신청 기간은 상시신청이며, 보건소를 방문하여 신청할 수 있습니다."
   ],
   "title": "난임부부 한방치료비 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

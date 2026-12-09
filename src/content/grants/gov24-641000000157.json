@@ -1,10 +1,10 @@
 {
   "agency": "경기도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,22 +19,29 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "근로자를 고용하지 않은 1인 소상공인 중 자영업자 고용보험에 가입한 자"
+  "documents": [
+    "소상공인 고용보험료 지원신청서",
+    "개인정보 수집·이용 및 제공동의서",
+    "본인명의 통장사본",
+    "사업자등록증 사본 또는 사업자등록증명원",
+    "건강보험자격득실확인서(신청일 기준 1개월 이내 발급)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "근로자를 고용하지 않은 1인 소상공인",
+    "자영업자 고용보험에 가입한 자"
+  ],
+  "enrichedHash": "e24aa0e5f6ced6af",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "1인소상공인고용보험료지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "경기도시장상권진흥원 홈페이지(https://gmr.or.kr/) 또는 경기바로 홈페이지(https://ggbaro.kr/)를 통한 온라인 신청"
   ],
   "id": "gov24-641000000157",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +60,10 @@
   "sourceId": "641000000157",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 근로자가 없는 1인 소상공인이 가입 후 납입한 자영업자 고용보험료의 20~30%, 분기별 지원(최대 5년)",
-    "신청 기간: 상시신청"
+    "근로자가 없는 1인 소상공인의 자영업자 고용보험료를 지원합니다.",
+    "납입한 고용보험료의 20~30%를 분기별로 최대 5년까지 지원합니다.",
+    "상시 신청이 가능하며 온라인으로 접수할 수 있습니다."
   ],
   "title": "1인 소상공인 고용보험료 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

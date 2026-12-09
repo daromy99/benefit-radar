@@ -1,10 +1,10 @@
 {
   "agency": "울산광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,23 @@
   ],
   "documents": [],
   "eligibility": [
-    "만18세이상 생계급여 또는 의료급여 수급자로서 장애인연금법상 장애의 정도가 심한 재가 장애인"
+    "만 18세 이상",
+    "생계급여 또는 의료급여 수급자",
+    "장애인연금법상 장애의 정도가 심한 재가 장애인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "3009480704fd68ee",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득중증장애인장애수당",
   "howToApply": [
-    "방문신청"
+    "개인 신청절차 없음",
+    "직권신청"
   ],
   "id": "gov24-631000000128",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "631000000128",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "울산광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 만 18세 이상 생계급여 또는 의료급여 수급자로서 장애인연금법상 장애의 정도가 심한 재가 장애인에게 월 5만원의 장애수당 지급",
-    "신청 기간: 상시신청"
+    "만 18세 이상 생계급여 또는 의료급여 수급자 중 장애의 정도가 심한 재가 장애인에게 장애수당을 지급합니다.",
+    "월 5만원의 장애수당이 지원됩니다.",
+    "개인 신청 절차가 없으며 직권신청으로 진행됩니다."
   ],
   "title": "저소득 중증장애인 장애수당",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

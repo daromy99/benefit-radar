@@ -1,10 +1,10 @@
 {
   "agency": "농림축산식품부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "보험대상 농기계(18종)를 소유 또는 관리하며 농업경영체에 등록된 19세 이상의 농업인(또는 농업법인)"
+  "documents": [
+    "신청(청약)서",
+    "보험목적물 증빙자료",
+    "농업경영체 등록(농업인확인) 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "보험대상 농기계(18종)를 소유 또는 관리하는 자",
+    "농업경영체에 등록된 19세 이상의 농업인 또는 농업법인",
+    "대인배상·대물배상·자기신체사고 Ⅰ 또는 Ⅱ(필수), 농기계손해·적재농산물(선택)에 보험기간을 모두 1년으로 가입하는 경우"
+  ],
+  "enrichedHash": "6cc0b13a9b82c96d",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "농기계종합보험보험료지원",
   "howToApply": [
-    "방문신청"
+    "지역농협에 방문하여 신청"
   ],
   "id": "gov24-642000000386",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +56,10 @@
   "sourceId": "642000000386",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "농림축산식품부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 보험료의 100분의 50이상(일반농 50%, 영세농 70%)을 국고에서 지원",
-    "신청 기간: 상시신청"
+    "농기계종합보험 보험료를 국고에서 지원합니다.",
+    "일반농은 50%, 영세농은 70% 이상을 지원합니다.",
+    "상시 신청이 가능하며 지역농협에 방문하여 신청합니다."
   ],
   "title": "농기계종합보험 보험료 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

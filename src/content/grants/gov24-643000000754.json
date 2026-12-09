@@ -1,10 +1,10 @@
 {
   "agency": "충청북도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,24 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "재학증명서 등"
+  ],
   "eligibility": [
     "양육시설 및 공동생활가정 입소 초중고등학생"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "60c486c9645373a9",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "아동복지시설생활아동문화활동비지원",
   "howToApply": [
-    "신청불필요"
+    "신청없이 자격대상자에게 자동적으로 제공됩니다."
   ],
   "id": "gov24-643000000754",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +54,10 @@
   "sourceId": "643000000754",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도에서 안내하는 지원사업입니다.",
-    "지원 내용: 초등학생 30천원(1인/월)",
-    "신청 기간: 상시신청"
+    "충청북도에서 아동복지시설 생활아동을 대상으로 문화활동비를 지원합니다.",
+    "초등학생은 월 30천원, 중학생은 월 50천원, 고등학생은 월 80천원을 지원합니다.",
+    "해당 서비스는 별도의 신청 없이 자격대상자에게 자동적으로 제공됩니다."
   ],
   "title": "아동복지시설 생활아동 문화활동비 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경상북도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "아동의 주민등록상 주소지가 경상북도인 가정으로 양육공백이 발생하여 아이돌봄서비스를 이용하는 가정"
+  "documents": [
+    "신분증",
+    "신청서 (도 홈페이지 알림마당에서 다운로드 가능)",
+    "양육공백입증서류",
+    "통장사본 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "아동의 주민등록상 주소지가 경상북도인 가정",
+    "양육공백이 발생하여 아이돌봄서비스를 이용하는 가정"
+  ],
+  "enrichedHash": "3959b9fe7d4f567a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "중위소득 75% 이하는 전액지원(무료), 중위소득 75% 초과는 본인부담금 90%를 지원합니다.",
+      "q": "지원 금액은 어떻게 되나요?"
+    },
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "아이돌봄본인부담금지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "아동의 주민등록상 주소지 관할 읍면동 주민센터에 방문하여 신청합니다."
   ],
   "id": "gov24-647000000159",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +67,10 @@
   "sourceId": "647000000159",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 맞벌이 등 양육공백 가정의 자녀가 아이돌봄서비스를 이용할 경우, 가구 소득수준에 따라 본인부담금 차등 지원",
-    "신청 기간: 상시신청"
+    "경상북도는 맞벌이 등 양육공백 가정의 아이돌봄서비스 본인부담금을 차등 지원합니다.",
+    "중위소득 75% 이하는 전액 지원하며, 75% 초과 가구는 본인부담금의 90%를 지원받습니다.",
+    "아동의 주민등록상 주소지 관할 읍면동 주민센터에 방문하여 상시 신청할 수 있습니다."
   ],
   "title": "경상북도 아이돌봄 본인부담금 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "제주특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,31 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "대학입학준비금: 대학입학등록금 영수증 또는 재학증명서 등 입학 확인서류",
+    "학습비: 수강확인증, 사업자등록증 또는 학원설립·운영등록증",
+    "참고서 구입비: 참고서 및 부교재 구입비 영수증",
+    "정서교육비: 행사운영 등 영수증",
+    "심리정서치료비: 치료비 지원 대상아동 선정 자료",
+    "건강진단비: 건강검진 내역서",
+    "간병비: 입퇴원확인서, 간병인 인적사항 등"
+  ],
   "eligibility": [
     "아동복지시설 9개소"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f54925e1b9ec0bc7",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "아동복지시설보호아동지원금",
   "howToApply": [
-    "기타 온라인신청"
+    "보건복지부 사회복지시설정보시스템 및 희망e음(온라인) 신청",
+    "아동복지시설 보호아동지원금 보조금 교부신청"
   ],
   "id": "gov24-650000000238",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +59,10 @@
   "sourceId": "650000000238",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "제주특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 아동복지시설 보호아동 지원금",
-    "신청 기간: 상시신청"
+    "제주특별자치도에서 아동복지시설 보호아동지원금을 상시 신청받습니다.",
+    "지원대상은 아동복지시설 9개소에 보호 중인 입소 아동입니다.",
+    "대학입학준비금, 학습비, 참고서 구입비, 정서교육비, 심리정서치료비, 교통비, 건강검진비, 간식비, 명절부식비, 간병비, 문화활동비를 지원합니다."
   ],
   "title": "아동복지시설 보호아동지원금",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

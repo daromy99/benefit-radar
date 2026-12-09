@@ -1,10 +1,10 @@
 {
   "agency": "경상북도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,22 +19,33 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "경북도내 중소,중견기업에 근무 중인 19세 ~ 39세 미혼 청년"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "경북도내 중소, 중견기업에 근무 중인 19세 ~ 39세 미혼 청년"
+  ],
+  "enrichedHash": "68a40529afb73839",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "청년근로자 자산형성 지원으로 2년 만기예금, 1,080만 원+이자가 지원됩니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청년근로자사랑채움",
   "howToApply": [
-    "기타 온라인신청"
+    "경북일자리센터 온라인 신청 (http://사랑채움.kr)"
   ],
   "id": "gov24-647000000123",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +64,10 @@
   "sourceId": "647000000123",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원내용 : 청년근로자 자산형성 지원(2년 만기예금, 1,080만원+이자)",
-    "신청 기간: 상시신청"
+    "경상북도에서 청년근로자의 자산형성을 지원하는 사업을 진행합니다.",
+    "2년 만기예금 형태로 총 1,080만 원과이자가 지원됩니다.",
+    "경상북도 내 중소·중견기업에 근무하는 19세에서 39세 사이의 미혼 청년이 대상입니다."
   ],
   "title": "청년근로자 사랑채움",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

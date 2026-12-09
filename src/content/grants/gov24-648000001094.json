@@ -1,10 +1,10 @@
 {
   "agency": "경상남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,21 +18,21 @@
   ],
   "documents": [],
   "eligibility": [
-    "독립유공자 유족 1인",
-    "(2명 이상일 경우 독립유공자예우에 관한 법률 제12조에 따른 선순위자 1명에 한함)"
+    "독립유공자 유족 1인 (2명 이상일 경우 독립유공자예우에 관한 법률 제12조에 따른 선순위자 1명에 한함)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b05075c7ed8413a5",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "독립유공자유족보훈예우수당",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터 방문 신청",
+    "관할 시청 및 군청 방문"
   ],
   "id": "gov24-648000001094",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +51,10 @@
   "sourceId": "648000001094",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도에서 안내하는 지원사업입니다.",
-    "지원 내용: 독립유공자 유족 보훈예우수당 지급",
-    "신청 기간: 상시신청"
+    "경상남도에서 독립유공자 유족을 위한 보훈예우수당을 상시 신청받습니다.",
+    "지원대상은 독립유공자 유족 1인이며, 2명 이상일 경우 선순위자 1명에게 한합니다.",
+    "거주지 관할 읍면동 주민센터 또는 시청 및 군청을 방문하여 신청할 수 있습니다."
   ],
   "title": "독립유공자 유족 보훈예우수당",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

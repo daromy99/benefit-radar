@@ -1,10 +1,10 @@
 {
   "agency": "경상북도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,27 @@
   "eligibility": [
     "일본군위안부피해자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b4ae3b3db18c41af",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "일본군위안부피해자에게 매월 100만 원 생활보조비를 현금 지원합니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "일본군위안부피해자생활보조비등지원",
   "howToApply": [
-    "방문신청"
+    "전국 읍면동 주민센터에 방문하여 신청"
   ],
   "id": "gov24-647000000115",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +59,10 @@
   "sourceId": "647000000115",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 일본군위안부피해자에게 매월 100만원 생활보조비 현금 지원",
-    "신청 기간: 상시신청"
+    "경상북도에서 일본군위안부피해자를 대상으로 지원하는 사업입니다.",
+    "매월 100만 원의 생활보조비를 현금으로 지원합니다.",
+    "상시로 신청이 가능합니다."
   ],
   "title": "일본군위안부피해자생활보조비등지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

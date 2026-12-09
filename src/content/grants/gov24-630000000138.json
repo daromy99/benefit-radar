@@ -1,10 +1,10 @@
 {
   "agency": "대전광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "사업신청서",
+    "사업계획서",
+    "전자세금계산서",
+    "통장사본 등"
+  ],
   "eligibility": [
     "가축사육농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5f1f5c592e65cbc0",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "자치구 축산부서에 방문하여 신청서를 제출하면 됩니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "친환경축산업육성지원",
   "howToApply": [
-    "방문신청"
+    "자치구 축산부서 방문하여 신청서 제출"
   ],
   "id": "gov24-630000000138",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "630000000138",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대전광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 가축사육농가 한우등록지원, 가축정액지원, 미생물발효제 공급지원, 가축분뇨처리용 톱밥지원 등 지원에 필요한 비용 일부 지원",
-    "신청 기간: 상시신청"
+    "대전광역시는 친환경 축산업 육성 지원사업을 상시로 신청받고 있습니다.",
+    "가축사육농가를 대상으로 한우등록, 가축정액, 미생물발효제, 가축분뇨처리용 톱밥 등 지원에 필요한 비용 일부를 지원합니다.",
+    "신청방법은 자치구 축산부서에 방문하여 신청서를 제출하면 됩니다."
   ],
   "title": "친환경 축산업 육성 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

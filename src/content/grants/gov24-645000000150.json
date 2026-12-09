@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "어업인 안전보험 가입 신청서"
+  ],
   "eligibility": [
     "어업인 안전보험에 가입하는 어업인",
-    "※ 지원제외 : 산업재해보험 및 어선원보험 가입자, 수산관계법령 위반으로 신청일 이전 1년 이내 어업의 면허, 허가 취소 또는 어업정지 60일 이상 처분을 받은 경우에는(특별사면 받은 경우 제외) 행정처분 효력 만료일(행정처분 종료일) 로부터 1년간 지원 제외"
+    "15세~90세의 어업인"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "enrichedHash": "a92557093b9390cc",
+  "exclusions": [
+    "산업재해보험 및 어선원보험 가입자",
+    "수산관계법령 위반으로 신청일 이전 1년 이내 어업의 면허, 허가 취소 또는 어업정지 60일 이상 처분을 받은 경우(행정처분 효력 만료일로부터 1년간, 특별사면 받은 경우 제외)"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "어업인안전보험료지원",
   "howToApply": [
-    "방문신청"
+    "지역 수협 방문 신청"
   ],
   "id": "gov24-645000000150",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +56,10 @@
   "sourceId": "645000000150",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 어업인안전공제보험에 가입한 15세~90세의 어업인에게 가입한 총보험료의 30% 지원",
-    "신청 기간: 상시신청"
+    "어업인안전공제보험에 가입한 15세부터 90세까지의 어업인을 지원합니다.",
+    "가입한 총보험료의 30%를 지원하며, 2026년 1월부터 12월까지 납부한 보험료가 기준입니다.",
+    "상시로 지역 수협을 방문하여 신청할 수 있습니다."
   ],
   "title": "어업인 안전보험료 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

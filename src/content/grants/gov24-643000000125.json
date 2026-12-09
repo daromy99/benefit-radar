@@ -1,10 +1,10 @@
 {
   "agency": "충청북도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,27 @@
   "eligibility": [
     "보험가입 대상 농기계를 보유하고 보험에 가입한 농업인 또는 법인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "2416b1620c324011",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "경운기, 트랙터, 베일러, 콤바인, 승용관리기, 승용이앙기, ss분무기, 광역방제기, 농용굴삭기, 농용동력운반차, 농용로우더, 항공방제기 총 12종입니다.",
+      "q": "대상 기종은 무엇인가요?"
+    },
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "농기계종합보험지원",
   "howToApply": [
-    "방문신청"
+    "지역 농협 방문 신청"
   ],
   "id": "gov24-643000000125",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +59,10 @@
   "sourceId": "643000000125",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 해당 기종을 보유한 농업인에게 농기계 종합보험 가입 비용(80%) 지원",
-    "신청 기간: 상시신청"
+    "충청북도에서 농기계 종합보험 가입 비용의 80%를 지원합니다.",
+    "보험가입 대상 농기계를 보유하고 보험에 가입한 농업인 또는 법인이 신청할 수 있습니다.",
+    "상시신청 가능하며 지역 농협에 방문하여 신청할 수 있습니다."
   ],
   "title": "농기계 종합보험 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

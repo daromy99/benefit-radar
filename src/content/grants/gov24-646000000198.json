@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "5.18유공자 본인이 사망한 가구를 대상으로 유가족에게 지급하되, 유가족 외에 실제로 장례를 치른 사람이 있는 경우 그 사람에게 지급"
+  "documents": [
+    "전남광주통합특별시 5.18민주유공자 민주명예수당 및 생활지원금 지급에 관한 조례 별지 제1호 서식의 신청서",
+    "사망진단서",
+    "그밖에 장제비 지급을 위한 증명자료(유가족 이외에 실제로 장례를 치른 사람이 신청하는 경우만 해당)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "5.18유공자 본인이 사망한 가구를 대상으로 유가족에게 지급",
+    "유가족 외에 실제로 장례를 치른 사람이 있는 경우 그 사람에게 지급"
+  ],
+  "enrichedHash": "a925d4b17e1cc64e",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "518민주유공자장제비지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터 방문 신청"
   ],
   "id": "gov24-646000000198",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +56,10 @@
   "sourceId": "646000000198",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 5.18민주유공자 사망 시 1백만원의 장제비 지급",
-    "신청 기간: 상시신청"
+    "5.18민주유공자 사망 시 1백만원의 장제비를 지원합니다.",
+    "신청 기간은 상시신청입니다.",
+    "거주지 관할 읍면동 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "5.18민주유공자 장제비 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

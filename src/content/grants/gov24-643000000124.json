@@ -1,10 +1,10 @@
 {
   "agency": "충청북도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,21 +20,28 @@
   ],
   "documents": [],
   "eligibility": [
-    "공고일 현재 1년 이상 주소를 둔 도민 및 도민의 자녀 (초등,중등,고등,대학생 / 휴학생제외) 중 예체능 분야 전국대회 3등이상 입상자(필수조건)",
-    "선발기준 : 수상실적70%+소득수준30%"
+    "공고일 현재 1년 이상 주소를 둔 도민 및 도민의 자녀 (초등, 중등, 고등, 대학생)",
+    "예체능 분야 전국대회 3등 이상 입상자 (필수조건)",
+    "정부, 공공기관, 민간단체가 주최, 주관한 전국규모 이상 대회에서 3위 이상 수상 실적",
+    "아시아대회, 세계대회는 1~8위 신청 가능",
+    "체육분야 단체종목 수상의 경우 전국 1강~8강 신청 가능",
+    "기능분야 : 2024년 전국기능대회 금, 은, 동 수상자 / 영농축제 및 상업경진대회 금상 이상 수상자"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "enrichedHash": "27618e970ce67e71",
+  "exclusions": [
+    "휴학생제외"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "충북인재장학금지원특기",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "방문 신청",
+    "충북인재평생교육진흥원 홈페이지 온라인 신청 (http://www.chrdf.or.kr/home/main.do)"
   ],
   "id": "gov24-643000000124",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +60,10 @@
   "sourceId": "643000000124",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 장학금 지급 : 초 50만원, 중 70만원, 고 100만원, 대 200만원",
-    "신청 기간: 상시신청"
+    "충청북도에서 예체능 분야 등의 특기 장학생을 지원합니다.",
+    "초등, 중등, 고등, 대학생을 대상으로 장학금을 지급합니다.",
+    "신청 기간은 상시신청이며 방문 또는 온라인으로 신청할 수 있습니다."
   ],
   "title": "충북인재 장학금 지원(특기)",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "충청북도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "ㅇ 도시농부 : 20~75세의 농업을 경영하지 유휴인력",
-    "ㅇ 인력지원대상 : 충청북도에 거주하는 농업인, 농업법인, 농산물 생산자 단체"
+  "documents": [
+    "지원신청서",
+    "기본교육 수료증",
+    "개인정보수집 및 제공 동의서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "도시농부 : 20~75세의 농업을 경영하지 않는 유휴인력",
+    "인력지원대상 : 충청북도에 거주하는 농업인, 농업법인, 농산물 생산자 단체"
+  ],
+  "enrichedHash": "9e78678db0d5b408",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "농업인에게 도시농부 활용시 인건비의 40%를 지원하며, 4시간 근무시 인건비 6만원 중 2.4만원을 지원합니다.",
+      "q": "인건비는 얼마나 지원되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "도시농부육성사업",
   "howToApply": [
-    "직접입력"
+    "시군청 및 도시농부중개센터로 전화 신청"
   ],
   "id": "gov24-643000000748",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +64,10 @@
   "sourceId": "643000000748",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도에서 안내하는 지원사업입니다.",
-    "지원 내용: ㅇ 인력이 부족한 농업인에게 도시농부 인력 지원",
-    "신청 기간: 상시신청"
+    "인력이 부족한 농업인과 일손이 필요한 도시민을 연결하여 일자리를 지원합니다.",
+    "농업인에게는 도시농부 활용 시 인건비의 40%를 지원합니다.",
+    "도시농부에게는 교통비, 교육 실비, 상해보험료를 지원합니다."
   ],
   "title": "충북형 도시농부 육성 사업",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

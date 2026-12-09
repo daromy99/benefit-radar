@@ -1,10 +1,10 @@
 {
   "agency": "울산광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,22 +20,35 @@
   ],
   "documents": [],
   "eligibility": [
-    "1순위 : 저소득 독거노인",
-    "2순위 : 기초생활보장 수급자",
-    "3순위 : 읍면동장 추천"
+    "만 65세 이상 저소득 노인가장세대",
+    "1순위: 저소득 독거노인",
+    "2순위: 기초생활보장 수급자",
+    "3순위: 읍면동장 추천"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "enrichedHash": "6de811bd2865dfc8",
+  "exclusions": [
+    "에너지바우처 대상자 제외"
+  ],
+  "faq": [
+    {
+      "a": "개인 신청절차는 없으며, 지자체에서 자체 선정합니다.",
+      "q": "신청 방법이 어떻게 되나요?"
+    },
+    {
+      "a": "냉방비 세대별 5만원, 난방비 세대별 10만원을 연간 1회 지원합니다.",
+      "q": "얼마를 지원받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "노인가장세대냉난방비지원",
   "howToApply": [
-    "방문신청"
+    "개인 신청절차 없음",
+    "지자체 자체 선정"
   ],
   "id": "gov24-631000000115",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +67,10 @@
   "sourceId": "631000000115",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "울산광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 만 65세 이상 저소득 노인가장세대(단 에너지바우처 대상자 제외)에 냉난방비 연간 1회 지원",
-    "신청 기간: 상시신청"
+    "울산광역시에서 만 65세 이상 저소득 노인가장세대를 대상으로 냉난방비를 연간 1회 지원합니다.",
+    "지원 금액은 냉방비 세대별 5만원, 난방비 세대별 10만원입니다.",
+    "개인 신청 절차는 없으며 지자체 자체 선정 방식으로 진행됩니다."
   ],
   "title": "노인가장세대 냉난방비 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

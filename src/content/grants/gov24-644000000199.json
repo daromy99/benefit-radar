@@ -1,10 +1,10 @@
 {
   "agency": "충청남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "휴유증상서비스카드 또는 진폐의증 판정확인서 1부",
+    "혼인관계증명서 1부 (배우자가 있을 경우)",
+    "주민등록 등본 1부",
+    "신청자가 대리인(직계존비속 및 배우자)일 경우 관련 증빙서류 1부"
+  ],
   "eligibility": [
     "충청남도에 거주하고 보건소에 등록된 재가진폐환자(의증환자) 및 그 배우자(보호자)",
     "산업재해보상보험법 시행령〔별표 11의2〕의 진폐병형과 심폐기능의 정도의 판정기준, 진폐장해등급 기준에 해당하는 도민"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f679659e7b361a8c",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "1인당 연간 48만원 한도 내에서 진료기관의 외래 진료비 및 약제비의 본인부담액을 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "재가진폐환자의료비등지원",
   "howToApply": [
-    "방문신청"
+    "근로복지공단에서 발급한 후유증상서비스카드 등을 준비합니다.",
+    "해당 시·군 보건소에 방문하여 신청합니다."
   ],
   "id": "gov24-644000000199",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +66,10 @@
   "sourceId": "644000000199",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 충청남도에 거주하고 보건소에 등록된 재가진폐환자(의증환자) 및 그 배우자(보호자) 대상",
-    "신청 기간: 상시신청"
+    "충청남도에 거주하며 보건소에 등록된 재가진폐환자와 그 배우자를 대상으로 의료비를 지원합니다.",
+    "1인당 연간 48만원 한도 내에서 외래 진료비 및 약제비의 본인부담액을 지원합니다.",
+    "상시로 해당 시·군 보건소에 방문하여 신청할 수 있습니다."
   ],
   "title": "재가 진폐환자 의료비 등 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

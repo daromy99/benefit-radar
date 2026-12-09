@@ -1,10 +1,10 @@
 {
   "agency": "경상남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "도내 중위소득 75%초과 ~ 90%이하 위기가구 지원"
+  "documents": [
+    "가구원 확인 서류 (직권말소 또는 거주불명 등록된 주민등록표, 가출확인서, 행방불명 신고접수증, 출생신고서 등)",
+    "소득, 취업, 퇴직 확인 서류 (월급명세서, 고용·임금확인서, 건강보험자격득실확인서, 퇴직증명서 등)",
+    "사업소득 확인 서류 (소득금액증명원, 휴·폐업 확인서 등)",
+    "기타 서류 (진단서·의료비 영수증, 입학금·수업료 납입고지서 등)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "도내 중위소득 75%초과 ~ 90%이하 위기가구"
+  ],
+  "enrichedHash": "cc76c82bfb9d89e3",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "거주지 관할 읍면동 주민센터에 방문하여 신청할 수 있습니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "희망지원금",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터에 방문하여 신청"
   ],
   "id": "gov24-648000001132",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "648000001132",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도에서 안내하는 지원사업입니다.",
-    "지원 내용: 위기상황에 처한 자에게 일시적으로 신속하게 지원",
-    "신청 기간: 상시신청"
+    "경상남도에서 위기상황에 처한 도내 중위소득 75%초과 ~ 90%이하 위기가구를 지원합니다.",
+    "생계, 의료, 교육, 주거, 연료비 등을 일시적으로 신속하게 지원합니다.",
+    "상시로 거주지 관할 읍면동 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "희망지원금",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

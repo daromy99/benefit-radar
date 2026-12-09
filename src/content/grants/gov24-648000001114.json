@@ -1,10 +1,10 @@
 {
   "agency": "경상남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "도내 등록 장애인 및 가족"
+  "documents": [
+    "장애인등록증 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "도내 주소지를 둔 등록장애인",
+    "동반 가족"
+  ],
+  "enrichedHash": "3693ae2a692e94bf",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "소노캄거제, 한화리조트 거제 벨버디어, 거제삼성호텔, 금호통영마리나리조트, 호텔 아리나, 더반호텔, 베니키아 양산호텔, 웰니스호텔 인산가 총 8개소입니다.",
+      "q": "어떤 기관에서 이용료 할인을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인리조트이용료할인",
   "howToApply": [
-    "방문신청||직접입력"
+    "리조트 유선 신청",
+    "방문 시 장애인등록증 구비"
   ],
   "id": "gov24-648000001114",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "648000001114",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도에서 안내하는 지원사업입니다.",
-    "지원 내용: 도내 등록 장애인 협약 리조트 이용 시 이용료 할인 지원 ",
-    "신청 기간: 상시신청"
+    "도내 등록 장애인과 가족을 대상으로 협약 리조트 이용료 할인을 지원합니다.",
+    "거제, 통영, 밀양, 양산, 함양 등에 위치한 총 8개소의 대상기관에서 혜택을 받을 수 있습니다.",
+    "신청 기간은 상시 신청이며, 리조트를 통해 유선으로 신청하면 됩니다."
   ],
   "title": "장애인 리조트 이용료 할인",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

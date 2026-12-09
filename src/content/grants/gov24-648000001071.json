@@ -1,10 +1,10 @@
 {
   "agency": "경상남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,39 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "도내 거주하는 난임부부",
-    "※ 난임 : 부부가 피임을 하지 아니한 상태에서 부부간 정상적인 성생활을 하고 있음에도 불구하고 1년이 지나도 임신이 되지 아니하는 상태를 말함.(모자보건법 제2조제11항)"
+  "documents": [
+    "난임 시술 지원신청서",
+    "주민등록등본",
+    "가족관계증명서(부부 주소가 다를 경우)",
+    "건강보험증",
+    "신분증",
+    "개인정보제공동의서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "도내 거주하는 난임부부(사실혼 포함)",
+    "부부가 피임을 하지 아니한 상태에서 부부간 정상적인 성생활을 하고 있음에도 불구하고 1년이 지나도 임신이 되지 아니하는 상태"
+  ],
+  "enrichedHash": "73750687dc965344",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "부부 난임 진단검진비 20만원 이내로 지원합니다.",
+      "q": "지원금액은 얼마인가요?"
+    },
+    {
+      "a": "부부 당 1회 지원합니다.",
+      "q": "지원횟수는 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "난임부부진단검진비지원",
   "howToApply": [
-    "방문신청"
+    "부인 주소지 관할 시·군 보건소 방문 신청"
   ],
   "id": "gov24-648000001071",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +67,10 @@
   "sourceId": "648000001071",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 난임부부 난임진단비 지원 ",
-    "신청 기간: 상시신청"
+    "경상남도에서 도내 거주하는 난임부부를 대상으로 난임 진단검진비를 지원합니다.",
+    "호르몬검사 등 난임 진단검진비를 부부 당 1회, 20만원 이내로 지원합니다.",
+    "신청기간은 상시신청이며 부인 주소지 관할 시·군 보건소에 방문하여 신청할 수 있습니다."
   ],
   "title": "난임부부 진단검진비 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

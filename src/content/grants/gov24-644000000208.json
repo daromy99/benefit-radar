@@ -1,10 +1,10 @@
 {
   "agency": "충청남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,30 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "기준중위소득 150%이하 출산가정 및 둘째 아 이상 출산가정"
+  "documents": [
+    "본인부담금 지원신청서",
+    "신분증",
+    "주민등록등본 또는 가족관계증명서(세대분리 경우)",
+    "서비스 이용 영수증(제공기관 발급)",
+    "신청자 명의 통장사본",
+    "위임장(대리 신청의 경우)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "기준중위소득 150%이하 출산가정",
+    "둘째 아 이상 출산가정"
+  ],
+  "enrichedHash": "3603e058364a7c5d",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "산후조리도우미본인부담금지원",
   "howToApply": [
-    "방문신청"
+    "시군 보건소 방문신청"
   ],
   "id": "gov24-644000000208",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +60,10 @@
   "sourceId": "644000000208",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 가정방문 산후조리서비스 제공",
-    "신청 기간: 상시신청"
+    "충청남도에서 산후조리도우미 본인부담금 지원사업을 상시 신청받습니다.",
+    "기준중위소득 150% 이하 출산가정 및 둘째 아 이상 출산가정을 지원합니다.",
+    "산모신생아 건강관리 지원사업 본인부담금의 90%를 최대 40만원 한도로 지원합니다."
   ],
   "title": "산후조리도우미 본인부담금 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

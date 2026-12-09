@@ -1,10 +1,10 @@
 {
   "agency": "경상북도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,25 +16,40 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "지원대상 : 경상북도 주민등록 6개월, 모든 난임부부(소득불문)",
-    "지원기준",
-    "경북형 난임부부지원 : 신청일 기준 경상북도 내 6개월 이상 주민등록 난임 부부 *기준 : 여성",
-    "정부지원형 난임부부지원 : 신청일 기준 경상북도주민등록 주소 난임부부"
+  "documents": [
+    "본인 신분증",
+    "난임시술 확인서",
+    "처방전",
+    "약제비 상세 영수증",
+    "통장사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "신청일 기준 경상북도 내 6개월 이상 주민등록 난임 부부 (경북형 난임부부지원, 기준 여성)",
+    "신청일 기준 경상북도 주민등록 주소 난임부부 (정부지원형 난임부부지원)",
+    "모든 난임부부 (소득불문)"
+  ],
+  "enrichedHash": "ee26ba926dc0fe9b",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "시술과 직접적 관련이 있는 원외약처방을 받은 경우, 일부 본인부담금 및 비급여(전액본인부담금 포함) 약제비에 대해 지원 가능합니다.",
+      "q": "어떤 약제비가 지원되나요?"
+    },
+    {
+      "a": "투약에 대한 시술비(주사시술 비용) 및 진료비(본인부담액)에 대해서는 지원이 불가합니다.",
+      "q": "모든 투약 및 진료비가 지원되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "난임부부시술약제비지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "주소지 관할 보건소 방문 신청",
+    "온라인 신청: 정부24(혜택알리미)"
   ],
   "id": "gov24-647000000172",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +68,10 @@
   "sourceId": "647000000172",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 난임부부 시술비 중 약제비 일부 지원",
-    "신청 기간: 상시신청"
+    "경상북도가 난임부부의 시술비 중 약제비 일부를 지원합니다.",
+    "소득에 관계없이 신청일 기준 경상북도에 6개월 이상 주민등록을 둔 난임 부부 등이 대상입니다.",
+    "주소지 관할 보건소에 방문하거나 정부24를 통해 신청할 수 있습니다."
   ],
   "title": "경상북도 난임부부 시술 약제비 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

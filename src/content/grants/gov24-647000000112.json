@@ -1,10 +1,10 @@
 {
   "agency": "경상북도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,40 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "생계급여, 의료급여, 주거급여, 교육급여 수급자, 차상위계층"
+  "documents": [
+    "장학금 신청서",
+    "학교장 확인서",
+    "추천서",
+    "성적증명서 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "생계급여, 의료급여, 주거급여, 교육급여 수급자",
+    "차상위계층",
+    "저소득주민자녀 중 학업성적이 우수한 고등/대학생"
+  ],
+  "enrichedHash": "745ada265f99b747",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "1인당 고등학생 50만원, 대학생 100만원이 지급됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "거주지 관할 읍면동 주민센터나 시군청에 방문하여 신청할 수 있습니다. 시·군별 접수방법이 다를 수 있으므로 사전 확인이 필요합니다.",
+      "q": "신청은 어떻게 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득주민자녀장학금지급",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터에 방문 신청",
+    "또는 관할 시군청 방문 신청",
+    "시·군별 접수방법이 다를 수 있으므로 사전확인 필요"
   ],
   "id": "gov24-647000000112",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +70,10 @@
   "sourceId": "647000000112",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 저소득주민자녀 중 학업성적이 우수한 고등/대학생에게 장학금 지급",
-    "신청 기간: 상시신청"
+    "경상북도에서 저소득주민자녀 중 학업성적이 우수한 고등학생과 대학생에게 장학금을 지급합니다.",
+    "지원 금액은 1인당 고등학생 50만원, 대학생 100만원입니다.",
+    "신청 기간은 상시신청이며, 거주지 관할 읍면동 주민센터 또는 시군청에 방문하여 신청할 수 있습니다."
   ],
   "title": "저소득주민자녀장학금지급",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

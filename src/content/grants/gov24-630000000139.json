@@ -1,10 +1,10 @@
 {
   "agency": "대전광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -21,18 +21,19 @@
     "법정 저소득층",
     "장애아 및 방과후 장애아동 보육료 지원 아동"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e9545e9eb051edf8",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득층아동입소료및현장학습비지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "어린이집 원장이 보육통합정보시스템을 통해 매월 어린이집 운영 보조금 신청"
   ],
   "id": "gov24-630000000139",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +52,10 @@
   "sourceId": "630000000139",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대전광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원금액 : 입소료 95,000원(연1회), 현장학습비 70,000원(분기)",
-    "신청 기간: 상시신청"
+    "대전광역시에서 저소득층 아동을 대상으로 입소료 및 현장학습비를 지원합니다.",
+    "입소료는 연 1회 95,000원, 현장학습비는 분기별 70,000원이 지원됩니다.",
+    "개인 신청 절차는 없으며 어린이집 원장이 보육통합정보시스템을 통해 신청합니다."
   ],
   "title": "저소득층 아동입소료 및 현장학습비 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

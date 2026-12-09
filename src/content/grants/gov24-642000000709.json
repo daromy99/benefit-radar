@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "보호자가 6개월 이상 도 관내에 주민등록을 두고 지급일까지 계속 거주하고 있는 둘째아 이상인 대학생 중 신청일 현재 24세 이하인 자",
-    "(둘째아의 경우 2025년 신입생부터 지원)"
+  "documents": [
+    "해당학기 대학등록금 납부필증 또는 온라인 입금 시 해당 대학에서 발급하는 납입증명(확인)서",
+    "통장사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "보호자가 6개월 이상 도 관내에 주민등록을 두고 지급일까지 계속 거주하고 있는 자",
+    "둘째아 이상인 대학생",
+    "신청일 현재 24세 이하인 자",
+    "둘째아의 경우 2025년 신입생"
+  ],
+  "enrichedHash": "b3ac11745fb2a43a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "1인 100만원 내에서 생애 1회 지원합니다.",
+      "q": "지원 금액과 횟수가 어떻게 되나요?"
+    },
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "다자녀가정대학등록금지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 행정복지센터에 방문 신청"
   ],
   "id": "gov24-642000000709",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +67,10 @@
   "sourceId": "642000000709",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: 둘째아 이상 다자녀가정에 1인 100만원 내 대학등록금 지원(생애 1회, 둘째아의 경우 2025년 신입생부터 지원)",
-    "신청 기간: 상시신청"
+    "강원특별자치도에서 둘째아 이상 다자녀가정에 대학등록금을 지원합니다.",
+    "1인 100만원 내로 생애 1회 지원하며, 둘째아는 2025년 신입생부터 지원합니다.",
+    "상시신청 가능하며 거주지 관할 읍면동 행정복지센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "다자녀가정 대학등록금 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

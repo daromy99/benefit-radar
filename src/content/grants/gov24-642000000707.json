@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,30 @@
   ],
   "documents": [],
   "eligibility": [
-    "도내 허가‧등록된 축산농가, 축산물작업장(도축장, 집유장, 사료제조공장, 축산물가공장, 식용란선별포장장, 식육포장처리장, 축산물판매장 등)"
+    "도내 허가‧등록된 축산농가",
+    "도내 허가‧등록된 축산물작업장(도축장, 집유장, 사료제조공장, 축산물가공장, 식용란선별포장장, 식육포장처리장, 축산물판매장 등)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "aadb85cd990c8a22",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "HACCP 인증 및 유지를 위한 시설·장비 설치 비용과 전문 컨설팅 비용을 지원합니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "축산농가haccp인증유지지원",
   "howToApply": [
-    "방문신청"
+    "해당 시군구 동물방역(축산물위생관리)부서 문의 및 방문 신청"
   ],
   "id": "gov24-642000000707",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +60,10 @@
   "sourceId": "642000000707",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 축산농가 및 축산물작업장에 HACCP 인증·유지를 위한 시설 설치 및 전문 컨설팅 비용 지원",
-    "신청 기간: 상시신청"
+    "강원특별자치도에서 축산농가와 축산물작업장을 대상으로 HACCP 인증 및 유지 비용을 지원합니다.",
+    "HACCP 시설·장비 설치비 및 전문 컨설팅 비용을 지원하며, 분야별 자부담 비율이 적용됩니다.",
+    "신청은 상시 가능하며 해당 시군구 동물방역 또는 축산물위생관리 부서에 방문하여 신청할 수 있습니다."
   ],
   "title": "축산농가 HACCP 인증·유지 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

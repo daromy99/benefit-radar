@@ -1,10 +1,10 @@
 {
   "agency": "대전광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,24 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "작목반, 지역농협, 마을단위 등 농기계 공동이용조직"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "자기의 계산과 책임으로 농업을 경영하는 농가들로 구성된 작목반, 지역농협, 마을단위 등 농기계 공동이용조직"
+  ],
+  "enrichedHash": "4c1d17ddb58b2646",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "공동이용농기계지원",
   "howToApply": [
-    "방문신청"
+    "소재지 자치구 농정부서 문의 및 방문을 통한 방문 신청"
   ],
   "id": "gov24-630000000145",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +52,10 @@
   "sourceId": "630000000145",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대전광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 사업내용 : 농기계 구입비 일부 지원",
-    "신청 기간: 상시신청"
+    "대전광역시에서 작목반, 지역농협, 마을단위 등 농기계 공동이용조직을 대상으로 농기계 구입비 일부를 지원합니다.",
+    "신청 기간은 상시신청으로 진행됩니다.",
+    "신청 방법은 소재지 자치구 농정부서로 방문하여 신청할 수 있습니다."
   ],
   "title": "공동이용농기계지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

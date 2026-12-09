@@ -1,10 +1,10 @@
 {
   "agency": "경기도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "가축분뇨 공공처리시설 보유 시군 대상 내 가축분뇨배출시설 신고규모 이하 축산농가(돼지 1,000㎡미만, 한우‧젖소 900㎡미만)",
-    "※ 지원제외대상 : 가축분뇨 저장시설이 없는 농가"
+  "documents": [
+    "지원대상 시군의 담당자와 협의"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "eligibility": [
+    "가축분뇨 공공처리시설 보유 시군 내 가축분뇨배출시설 신고규모 이하 축산농가 (돼지 1,000㎡미만, 한우‧젖소 900㎡미만)"
+  ],
+  "enrichedHash": "c1a4150f8e583f1a",
+  "exclusions": [
+    "가축분뇨 저장시설이 없는 농가"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "가축분뇨수거운반비지원",
   "howToApply": [
-    "방문신청"
+    "관할 시군구청 문의 및 방문"
   ],
   "id": "gov24-641000000150",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +54,10 @@
   "sourceId": "641000000150",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 사업대상 : 가축분뇨 공공처리시설 보유 시군 내 가축분뇨배출시설 신고규모 이하 축산농가",
-    "신청 기간: 상시신청"
+    "경기도에서 가축분뇨 공공처리시설을 보유한 시군의 신고규모 이하 축산농가를 대상으로 가축분뇨 수거운반비를 지원합니다.",
+    "신청 기간은 상시 신청이며, 관할 시군구청을 방문하여 문의 및 신청할 수 있습니다.",
+    "가축분뇨 저장시설이 없는 농가는 지원에서 제외됩니다."
   ],
   "title": "가축분뇨 수거운반비 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

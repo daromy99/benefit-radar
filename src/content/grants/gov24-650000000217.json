@@ -1,10 +1,10 @@
 {
   "agency": "제주특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "국민기초생활보장법에 의한 생계급여 또는 의료급여 수급자 중 65세 이상 노인(생일이 도래한 달부터 지급)"
+  "documents": [
+    "공무원 확인가능 서류 (신청인 미제출 서류)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "국민기초생활보장법에 의한 생계급여 또는 의료급여 수급자",
+    "65세 이상 노인 (생일이 도래한 달부터 지급)"
+  ],
+  "enrichedHash": "4e1edd17afa04a47",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "1인당 월 11,000원이 지원됩니다 (이·미용료 월 5,000원, 목욕료 월 6,000원).",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "국민기초생활보장수급자로 결정된 달부터 지급되며, 기 책정된 기초수급자 중 65세인 자는 생일이 도래한 달부터 지급됩니다.",
+      "q": "언제부터 지급되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "어르신이미용료및목욕료지원",
   "howToApply": [
-    "신청불필요"
+    "상시 신청",
+    "대상자 명의 금융 계좌로 매월 20일 입금"
   ],
   "id": "gov24-650000000217",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +65,10 @@
   "sourceId": "650000000217",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "제주특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 1인 월 11,000원 지원 ",
-    "신청 기간: 상시신청"
+    "제주특별자치도에서 65세 이상 어르신 중 기초생활보장 수급자를 대상으로 이·미용료 및 목욕료를 지원합니다.",
+    "지원 금액은 1인당 월 11,000원으로 매월 20일에 대상자 명의 금융 계좌로 입금됩니다.",
+    "상시 신청이 가능하며, 구비 서류는 공무원 확인 가능 서류로 신청인이 별도로 제출하지 않습니다."
   ],
   "title": "어르신 이·미용료 및 목욕료 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

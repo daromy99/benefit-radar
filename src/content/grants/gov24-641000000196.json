@@ -1,10 +1,10 @@
 {
   "agency": "경기도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,34 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "지원신청서",
+    "피해사례 진술서",
+    "피해 입증자료",
+    "본인명의 통장사본",
+    "신분증 사본",
+    "위임장(대리신청의 경우)",
+    "진료비 영수증(의료비 신청 시)",
+    "진료비 세부내역서(의료비 신청 시)",
+    "진단서(의료비 신청 시)",
+    "처방전(약제비 신청 시)",
+    "약제비 영수증(약제비 신청 시)"
+  ],
   "eligibility": [
     "주민등록상 경기도에 거주하는 선감학원 사건 피해자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c5c9ecf2e80dbbc8",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "선감학원사건피해자지원",
   "howToApply": [
-    "방문신청||직접입력"
+    "구비서류를 갖추어 경기도 인권담당관 방문 및 우편접수"
   ],
   "id": "gov24-641000000196",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +62,10 @@
   "sourceId": "641000000196",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도에서 안내하는 지원사업입니다.",
-    "지원 내용: □ 선감학원 사건 피해자 지원사업",
-    "신청 기간: 상시신청"
+    "주민등록상 경기도에 거주하는 선감학원 사건 피해자를 대상으로 지원사업이 진행됩니다.",
+    "생활안정지원금, 위로금, 의료비 및 약제비 지원 등이 제공됩니다.",
+    "구비서류를 갖추어 경기도 인권담당관에게 방문 또는 우편으로 신청할 수 있습니다."
   ],
   "title": "선감학원 사건 피해자 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

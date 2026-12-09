@@ -1,10 +1,10 @@
 {
   "agency": "경상남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,26 @@
   ],
   "documents": [],
   "eligibility": [
-    "도내 연안, 내수면 허가를 득한 10톤 미만 동력어선(최근 2년 이내 면세유 부정유통자, 행정처분 기간 중인 어선, 낚시어선, 수산관계법령 위반에 따른 과태료 또는 과징금 체납자 등 제외)"
+    "도내 연안, 내수면 허가를 득한 10톤 미만 동력어선(어장관리선 포함)"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "enrichedHash": "ecfd5f78880ec657",
+  "exclusions": [
+    "최근 2년 이내 면세유 부정유통자",
+    "행정처분 기간 중인 어선",
+    "낚시어선",
+    "수산관계법령 위반에 따른 과태료 또는 과징금 체납자"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "소형어선어업용유류비지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "별도 신청 없음"
   ],
   "id": "gov24-648000001081",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +56,10 @@
   "sourceId": "648000001081",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 경남 연안, 내수면 허가를 득한 10톤미만 동력어선(어장관리선 포함)의 어업용 면세유(경유) 일부를 지원",
-    "신청 기간: 상시신청"
+    "경상남도는 10톤 미만 동력어선의 어업용 면세유 일부를 지원합니다.",
+    "도내 연안 및 내수면 허가를 득한 동력어선(어장관리선 포함)이 대상입니다.",
+    "개인 신청 절차 없이 별도의 신청이 없습니다."
   ],
   "title": "소형어선 어업용 유류비 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

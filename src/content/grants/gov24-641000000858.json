@@ -1,10 +1,10 @@
 {
   "agency": "경기도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -22,18 +22,20 @@
   "eligibility": [
     "K-패스 가입 경기도민 중 35세~39세 청년"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "67ec5647c66f57a6",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "the경기패스",
   "howToApply": [
-    "기타 온라인신청"
+    "K-패스 카드 발급",
+    "K-패스 App 또는 홈페이지(https://korea-pass.kr/) 회원가입",
+    "카드 등록"
   ],
   "id": "gov24-641000000858",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +54,10 @@
   "sourceId": "641000000858",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도에서 안내하는 지원사업입니다.",
-    "지원 내용: K-패스 가입 경기도민의 청년 연령 확대(19~34세 → 19~39세)",
-    "신청 기간: 상시신청"
+    "K-패스 가입 경기도민의 청년 연령이 19~34세에서 19~39세로 확대됩니다.",
+    "신청 기간은 상시신청입니다.",
+    "K-패스 카드 발급 후 App 또는 홈페이지에서 회원가입 및 카드등록을 진행합니다."
   ],
   "title": "The 경기패스",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

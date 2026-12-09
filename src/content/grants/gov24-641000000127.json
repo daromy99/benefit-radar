@@ -1,10 +1,10 @@
 {
   "agency": "경기도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,39 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "학교밖지원센터 청소년 등록",
+    "자립계획서 작성"
+  ],
   "eligibility": [
-    "경기도에 주소를 두고 있고 도 내 학교밖청소년지원센터에 등록한 15세 이상 24세 이하 학교 밖 청소년 중 자립계획을 수립하고 자립훈련에 참여한 자",
+    "경기도에 주소를 둔 자",
+    "도 내 학교밖청소년지원센터에 등록한 자",
+    "15세 이상 24세 이하의 학교 밖 청소년",
+    "자립계획을 수립하고 자립훈련에 참여한 자",
     "자격증 취득자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f391a75d2c8462af",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "문화상품권, 지역화폐 또는 꿈울림카드 등으로 지급됩니다.",
+      "q": "수당은 어떻게 지급되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "학교밖청소년자립지원수당지원",
   "howToApply": [
-    "방문신청"
+    "자립훈련참여수당: 센터 등록 → 자립계획서 수립 → 자립훈련과정 참여 → 과정 이수 후 센터에 수당 신청",
+    "자립자격취득수당: 센터 등록 → 자립계획서 수립 → 자격증 취득 → 취득 후 센터에 수당 신청"
   ],
   "id": "gov24-641000000127",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +67,10 @@
   "sourceId": "641000000127",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 자립훈련 참여수당 : 지원대상에게 연 1회 자립훈련 참여수당을 지원(문화상품권 또는 지역화폐 등으로 지급)",
-    "신청 기간: 상시신청"
+    "경기도는 학교 밖 청소년을 대상으로 자립지원수당을 지원합니다.",
+    "자립훈련 참여수당과 자격취득 수당을 연 1회 지급합니다.",
+    "신청은 상시 가능하며 도 내 학교밖청소년지원센터를 통해 진행합니다."
   ],
   "title": "학교 밖 청소년 자립지원수당 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

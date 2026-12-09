@@ -1,10 +1,10 @@
 {
   "agency": "경기도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "생활보조비 등 지급신청서 1부.",
+    "피해증명자료(대일항쟁기 강제동원 피해조사 등 지원위원회 심의·결정 통지서) 1부.",
+    "사망진단서 또는 말소자 등본(해당자에 한함) 1부.",
+    "입금통장 사본 1부."
+  ],
   "eligibility": [
     "대일항쟁기 강제동원 피해여성근로자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c0b5c21f1a0b31af",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "대일항쟁기강제동원피해여성근로자지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "주민등록지 관할 시·군청 또는 읍면동 주민센터(민원실) 방문 신청"
   ],
   "id": "gov24-641000000145",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +57,10 @@
   "sourceId": "641000000145",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 생활지원금 매월 30만원 및 건강관리비 매월 30만원 이내 지원, 사망시 장제비 100만원 지원",
-    "신청 기간: 상시신청"
+    "경기도에서 대일항쟁기 강제동원 피해여성근로자를 지원합니다.",
+    "생활지원금 매월 30만원 및 건강관리비 매월 30만원 이내를 지원하고 사망 시 장제비 100만원을 지원합니다.",
+    "신청기간은 상시신청이며 주민등록지 관할 시·군청 또는 읍면동 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "대일항쟁기 강제동원 피해여성근로자 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

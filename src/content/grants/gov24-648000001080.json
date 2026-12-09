@@ -1,10 +1,10 @@
 {
   "agency": "경상남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,24 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "지방자치단체를 당사자로 하는 계약에 관한 법률, 지방자치단체 입찰 및 계약집행기준 등 관련 법령에 의거 폐기물처리업체 계약체결"
+  ],
   "eligibility": [
     "축산업등록(허가)농장 및 랜더링 처리업체 등"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "ea1b0add58c398ac",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "축산농가감염성폐기물처리지원",
   "howToApply": [
-    "방문신청"
+    "해당 시군 동물방역부서 문의 방문 신청"
   ],
   "id": "gov24-648000001080",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +52,10 @@
   "sourceId": "648000001080",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 축산농장 내 발생하는 감염성 폐기물 처리 지원",
-    "신청 기간: 상시신청"
+    "경상남도에서 축산농가를 대상으로 감염성 폐기물 처리를 지원합니다.",
+    "주사기와 공병 등 감염성 폐기물 처리비용 및 전염병 감염축 등 폐사체 랜더링 처리비용을 지원합니다.",
+    "상시 신청이 가능하며 해당 시군 동물방역부서에 방문하여 신청할 수 있습니다."
   ],
   "title": "축산농가 감염성 폐기물 처리 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

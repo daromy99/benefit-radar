@@ -1,10 +1,10 @@
 {
   "agency": "대전광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,24 +16,40 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "학업성적 증빙서류",
+    "한국어능력시험 증빙서류",
+    "학교(총)장 추천서"
+  ],
   "eligibility": [
-    "학업성적이 우수하고 모범적인 외국인유학생",
-    "성적 : B0 이상, 한국어능력시험, 및 담당교수 추천 항목 평가 반영",
+    "공고일 기준 대전 소재 대학 정규 학부과정에 재학 중인 외국인 유학생",
+    "학교(총)장의 추천을 받은 학생",
+    "직전학기까지의 전체 평균평점 B0 이상인 학생",
+    "성적(60%), 한국어능력시험(30%), 추천서(10%) 평가 반영",
     "대전광역시 자매·우호협력 도시 출신 유학생 우선 선발"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b88eca430251b661",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청으로 진행됩니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "공고일 기준 대전 소재 대학 정규 학부과정에 재학 중이며, 직전학기까지의 전체 평균평점이 B0 이상이고 학교(총)장의 추천을 받은 외국인 유학생이 대상입니다.",
+      "q": "어떤 자격이 필요한가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "외국인유학생장학생선발",
   "howToApply": [
-    "기타 온라인신청"
+    "대전청년내일재단(www.dhrdf.or.kr)에서 온라인 신청",
+    "온라인 신청 후 재단에 증빙서류 우편 제출"
   ],
   "id": "gov24-630000000122",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +68,10 @@
   "sourceId": "630000000122",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대전광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 학업성적이 우수하고 모범적인 외국인 유학생(대학교)",
-    "신청 기간: 상시신청"
+    "대전광역시에서 학업성적이 우수하고 모범적인 외국인 유학생을 대상으로 장학생을 선발합니다.",
+    "신청 기간은 상시신청으로 진행됩니다.",
+    "대전청년내일재단 홈페이지에서 온라인 신청 후 증빙서류를 우편 제출해야 합니다."
   ],
   "title": "외국인유학생 장학생 선발",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

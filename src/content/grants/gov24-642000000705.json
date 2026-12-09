@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,21 +18,22 @@
   ],
   "documents": [],
   "eligibility": [
-    "도내 가축사육업 허가‧등록된 축산농가 (소규모 영세 우선 지원 : 소·사슴 100두 미만, 염소 300두 미만, 돼지 1,000두 미만 등)",
-    "※ 지원제외 : 구제역·AI·ASF 등 방역규정 위반 과태료 처분 농가"
+    "도내 가축사육업 허가‧등록된 축산농가 (소규모 영세 우선 지원 : 소·사슴 100두 미만, 염소 300두 미만, 돼지 1,000두 미만 등)"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "enrichedHash": "32496c1604bc91d1",
+  "exclusions": [
+    "구제역·AI·ASF 등 방역규정 위반 과태료 처분 농가"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "가축진료지원",
   "howToApply": [
-    "방문신청"
+    "해당 시군 동물방역부서 문의 및 방문 신청"
   ],
   "id": "gov24-642000000705",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +52,10 @@
   "sourceId": "642000000705",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 축산농가 가축의 수의사 진료비용 지원(자부담 50%)",
-    "신청 기간: 상시신청"
+    "도내 가축사육업 허가 및 등록된 축산농가를 대상으로 수의사 진료비용을 지원합니다.",
+    "소규모 영세 농가를 우선하여 지원하며, 진료비용의 자부담률은 50%입니다.",
+    "신청은 상시 가능하며 해당 시군 동물방역부서에 방문하여 신청할 수 있습니다."
   ],
   "title": "가축진료 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

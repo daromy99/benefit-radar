@@ -1,10 +1,10 @@
 {
   "agency": "경상남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "관할 시군 읍면동 행정복지센터 문의"
+  ],
   "eligibility": [
     "소득인정액 기준 중위소득 65%이하 한부모가족"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "enrichedHash": "1e65974f374abdf6",
+  "exclusions": [
+    "생활자립금의 경우 최근 5년 이내 지원자 제외"
+  ],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "창업(사업자 등록 및 영업신고) 후 90일 이내 신청해야 합니다.",
+      "q": "생활자립금은 언제까지 신청해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "한부모가족자립지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 행정복지센터에 방문 신청",
+    "관할 시군구 방문",
+    "생활자립금 지원은 창업(사업자 등록 및 영업신고) 후 90일 이내 신청해야 함"
   ],
   "id": "gov24-648000001077",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +65,10 @@
   "sourceId": "648000001077",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 생활자립금 : 세대당 창업자금 및 사업정착금 3백만원이내(최근 5년이내 지원자 제외)",
-    "신청 기간: 상시신청"
+    "경상남도에서 소득인정액 기준 중위소득 65% 이하 한부모가족을 위한 자립지원 사업을 상시 신청받습니다.",
+    "생활자립금, 난방연료비, 건강관리비, 방과 후 자녀학습비 등을 지원합니다.",
+    "거주지 관할 읍면동 행정복지센터 또는 시군구에 방문하여 신청할 수 있습니다."
   ],
   "title": "한부모가족 자립지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

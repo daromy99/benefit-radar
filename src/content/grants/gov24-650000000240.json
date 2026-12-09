@@ -1,10 +1,10 @@
 {
   "agency": "제주특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,24 +16,39 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "검진 및 상담비 청구서 1부",
+    "검진 및 상담비 청구명단 1부",
+    "검진 상담비 영수증 사본",
+    "개인정보제공 동의서"
+  ],
   "eligibility": [
     "제주도민",
-    "1년 이내 정신건건강의학과 진료경력이 없는자(정신건강의학과 초진 환자)",
-    "사업제외대상 : 정신건강의학과 치료중이거나 1년 이내 사업 참여경험자"
+    "1년 이내 정신건건강의학과 진료경력이 없는자(정신건강의학과 초진 환자)"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "enrichedHash": "30b5a36c96967876",
+  "exclusions": [
+    "정신건강의학과 치료중이거나 1년 이내 사업 참여경험자"
+  ],
+  "faq": [
+    {
+      "a": "1인당 최대 57,900원으로 방문횟수에 따라 차등지원됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "제주도민이면서 1년 이내 정신건강의학과 진료 경력이 없는 정신건강의학과 초진 환자가 대상입니다.",
+      "q": "누가 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "정신건강검진비지원",
   "howToApply": [
-    "방문신청"
+    "정신건강검진을 받고 싶은 대상자는 관내 지정 정신건강의학과에 가서 검진비 지원 사업 신청"
   ],
   "id": "gov24-650000000240",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +67,10 @@
   "sourceId": "650000000240",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "제주특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 정신건강검진 및 상담 ",
-    "신청 기간: 상시신청"
+    "제주특별자치도에서 정신건강 검진비 지원 사업을 상시 신청받습니다.",
+    "정신건강검진 및 상담을 지원하며, 1인당 최대 57,900원까지 방문횟수에 따라 차등 지원합니다.",
+    "정신건강검진을 원하는 대상자는 관내 지정 정신건강의학과에 방문하여 신청할 수 있습니다."
   ],
   "title": "정신건강 검진비 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

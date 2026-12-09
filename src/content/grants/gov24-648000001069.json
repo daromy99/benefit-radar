@@ -1,10 +1,10 @@
 {
   "agency": "경상남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,29 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "축산업허가증 사본 또는 축산업 등록증 사본",
+    "건축물 대장 또는 가설건축물 대장(축사 특약 가입 시)",
+    "사업자등록증 및 인감증명서(법인가입자)",
+    "가축재해보험 가입 청약서(보험사 문의)"
+  ],
   "eligibility": [
     "도내 축산업 허가(등록)농가 중 보험에 가입한 농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "ec7ff5a23e1c3641",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "가축재해보험지원",
   "howToApply": [
-    "방문신청"
+    "농가 : 농협 등 가축재해보험 취급 기관 방문, 청약서 작성 및 보험료 수납",
+    "보험 취급기관 : 농가별 보험료 산정 및 보험료 보조금 정산 요청",
+    "시군 : 보험 취급기관 요청에 따라 보험료 보조금 지급"
   ],
   "id": "gov24-648000001069",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +57,10 @@
   "sourceId": "648000001069",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 가축재해보험료 일부 지원",
-    "신청 기간: 상시신청"
+    "경상남도에서 도내 축산업 허가 및 등록 농가를 대상으로 가축재해보험료 일부를 지원합니다.",
+    "상시 신청이 가능하며, 농협 등 가축재해보험 취급 기관을 방문하여 청약서 작성 및 보험료를 수납하면 됩니다.",
+    "축산업허가증 또는 등록증 사본 등 필요한 서류를 준비하여 신청하시기 바랍니다."
   ],
   "title": "가축 재해보험 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

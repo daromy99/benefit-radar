@@ -1,10 +1,10 @@
 {
   "agency": "경기도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,32 @@
   ],
   "documents": [],
   "eligibility": [
-    "국가보훈대상자"
+    "국가보훈대상자",
+    "생활보조보훈수당: 차상위계층(중위소득 50% 이하) 이하 국가보훈대상자",
+    "독립유공자 의료비 지원: 독립유공자 및 수권자유족 및 그 배우자",
+    "독립유공자 묘지관리비 지원: 보훈처에 등록된 경기도내 독립유공자 묘지"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c07be894644a3233",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "거주지 관할 읍면동 주민센터에 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국가유공자생활보조보훈수당및서비스",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "거주지 관할 읍면동 주민센터 방문 신청"
   ],
   "id": "gov24-641000000181",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +62,10 @@
   "sourceId": "641000000181",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 국가보훈대상자에게 생활보조보훈수당 및 서비스(의료비, 묘지관리비) 지원",
-    "신청 기간: 상시신청"
+    "국가보훈대상자에게 생활보조보훈수당 및 의료비, 묘지관리비 서비스를 지원합니다.",
+    "상시 신청이 가능하며 거주지 관할 읍면동 주민센터에 방문하여 신청할 수 있습니다.",
+    "구비서류는 해당 없음으로 안내되어 있습니다."
   ],
   "title": "국가유공자 생활보조보훈수당 및 서비스",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "울산광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,24 +18,23 @@
   ],
   "documents": [],
   "eligibility": [
-    "긴급한 위기사유가 발생한 가구 중",
-    "정부형 긴급복지 기준 미달 가구",
+    "긴급한 위기사유가 발생한 가구 중 정부형 긴급복지 기준 미달 가구",
     "중위소득 80%이하 가구",
     "재산 241백만원 이하(주거용재산 공제한도액: 69백만원)",
     "금융재산 2,000만원 이하(주거비 지원시 3,000만원 이하)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "13eacd877e25d12c",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "긴급복지지원",
   "howToApply": [
-    "방문신청"
+    "주민등록 주소지 행정복지센터 방문 신청"
   ],
   "id": "gov24-631000000124",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +53,10 @@
   "sourceId": "631000000124",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "울산광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 근거법률 : 긴급복지지원법 제4조, 울산광역시 저소득주민의 생활안정 지원에 관한 조례 제3조 ",
-    "신청 기간: 상시신청"
+    "울산형 긴급복지 지원사업은 긴급한 위기사유가 발생한 저소득 가구를 대상으로 상시 신청을 받습니다.",
+    "정부형 긴급복지 기준 미달 가구 중 중위소득 80% 이하, 재산 및 금융재산 기준을 충족하는 가구를 지원합니다.",
+    "생계, 의료, 주거 지원이 이루어지며 주민등록 주소지 행정복지센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "울산형 긴급복지 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경기도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,20 +20,22 @@
   ],
   "documents": [],
   "eligibility": [
-    "경기도 내 기초생활수급자(생계+의료급여 대상)이면서 중위소득 40%이하 가구로서 만65세 이상 노인 개별가구"
+    "경기도 내 기초생활보장수급자(생계+의료급여 대상)이면서 중위소득 40% 이하 가구",
+    "만 65세 이상 노인 개별가구"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "22a4821ff6d9d24f",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "노인월동난방비등지원",
   "howToApply": [
-    "신청불필요"
+    "신청불필요",
+    "관할 동 행정복지센터에서 지원 대상자 선정"
   ],
   "id": "gov24-641000000663",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +55,10 @@
   "sourceId": "641000000663",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도에서 안내하는 지원사업입니다.",
-    "지원 내용: 기초생활보장수급자(생계+의료급여 대상)이면서 중위소득 40% 이하 가구로서 만65세 이상 노인 개별가구에",
-    "신청 기간: 신청불필요"
+    "경기도 내 기초생활보장수급자 중 만 65세 이상 노인 개별가구를 지원합니다.",
+    "연간 5개월(11월~3월)간 가구당 월 50천원을 지원합니다.",
+    "신청은 불필요하며 관할 동 행정복지센터에서 지원 대상자를 선정합니다."
   ],
   "title": "노인월동난방비 등 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경상북도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,47 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "도내 거주하고 있는 재가진폐환자(의증 포함) 및 배우자"
+  "documents": [
+    "재가진폐환자 의료비 지원 신청서",
+    "청구명세서",
+    "외래처방전(사본) 1부",
+    "외래 진료비 및 약제비 영수증",
+    "가족관계증명서 1부(배우자가 있을 경우)",
+    "주민등록등본 1부",
+    "신분증 사본 1부",
+    "환자 본인 통장 사본 1부(심사통과 시)"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "eligibility": [
+    "안동, 영주, 상주, 문경, 영덕, 예천 6개 시군 내 거주하고 있는 도내 재가진폐환자(의증 포함) 및 배우자",
+    "사)전국진폐재해자협회에서 발행한 회원증 소지자 또는 근로복지공단 진폐재해자 판정자"
+  ],
+  "enrichedHash": "f99ec0aac8e49b57",
+  "exclusions": [
+    "진폐 입원환자(입원기간 동안 타 기관 외래 의료비 지원 제외)",
+    "등록 재가진폐환자 본인 사망 시 배우자",
+    "의료급여 1종",
+    "제외항목: MRI, CT, 각종 초음파검사, 물리치료, 치과, 한방, 신경내과, 신장내과, 비뇨기과, 혈액종양내과, 알레르기내과"
+  ],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "1인당 연간 25만원 내에서 지원합니다.",
+      "q": "얼마나 지원받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "재가진폐환자의료비지원",
   "howToApply": [
-    "방문신청"
+    "보건소에 관련 서류 신청",
+    "보건소에서 대상자 확인 및 심사, 지급"
   ],
   "id": "gov24-647000000111",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +75,10 @@
   "sourceId": "647000000111",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도에서 안내하는 지원사업입니다.",
-    "지원 내용: - 사업대상 : 6개 시군(안동, 영주, 상주, 문경, 영덕, 예천)",
-    "신청 기간: 상시신청"
+    "경상북도 내 거주하는 재가진폐환자와 배우자를 위한 의료비 지원 사업입니다.",
+    "순환기, 호흡기, 소화기 등 내과 외래진료, B형간염 및 독감예방접종 본인부담금을 지원합니다.",
+    "1인당 연간 25만원 내에서 지원하며 상시 신청이 가능합니다."
   ],
   "title": "재가진폐환자 의료비 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

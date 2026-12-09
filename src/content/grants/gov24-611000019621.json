@@ -1,9 +1,9 @@
 {
   "agency": "서울특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
     "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
@@ -16,25 +16,39 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "지원대상 : '24.1.1. 이후 출생한 서울시 주민등록 다태아(쌍둥이)",
-    "서울시 주민등록 시 자동가입(보험료 전액 지원)",
-    "타 시도에서 출생한 다태아 서울시 전입시 자동가입, 서울시에서 출생한 다태아 타 시도 전출시 자동해지",
-    "타 보험과 관계없이 중복 보장 가능"
+  "documents": [
+    "보험금 청구서",
+    "주민등록등본",
+    "출생증명서",
+    "진료비영수증",
+    "통장사본 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "24.1.1. 이후 출생한 서울시 주민등록 다태아(쌍둥이)",
+    "서울시 주민등록 시 자동가입(보험료 전액 지원)",
+    "타 시도에서 출생한 다태아 서울시 전입시 자동가입"
+  ],
+  "enrichedHash": "ae472ef8cd936fc4",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "출생일로부터 2년입니다.",
+      "q": "보장 기간은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "다태아안심보험지원",
   "howToApply": [
-    "기타 온라인신청"
+    "다태아 안심보험 청구센터(https://mbi.seoul.insboon.com/)에서 청구"
   ],
   "id": "gov24-611000019621",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +67,10 @@
   "sourceId": "611000019621",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상 : '24.1.1. 이후 출생한 서울시 주민등록 다태아(쌍둥이)",
-    "신청 기간: 상시신청"
+    "24년 1월 1일 이후 출생한 서울시 주민등록 다태아를 대상으로 보험료를 전액 지원합니다.",
+    "서울시 주민등록 시 자동 가입되며 출생일로부터 2년 동안 보장받을 수 있습니다.",
+    "신청방법은 다태아 안심보험 청구센터에서 청구할 수 있습니다."
   ],
   "title": "서울시 다태아 안심보험 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

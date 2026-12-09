@@ -1,10 +1,10 @@
 {
   "agency": "충청남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "의로운 도민(가족)"
+  "documents": [
+    "의로운 도민 선정 신청서",
+    "사실 확인 조사서",
+    "위로금 지급신청서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "의로운 행위를 하다가 사망, 부상 또는 피해를 입은 충청남도 도민(가족)"
+  ],
+  "enrichedHash": "d94d002dc7bf705e",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "의로운 행위자 신청 시 도 사회복지심의위원회 심의 후 의로운 행위 인정 결정 시 위로금이 지원됩니다.",
+      "q": "위로금은 어떻게 지원되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "의로운도민위로금지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청"
   ],
   "id": "gov24-644000000228",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "644000000228",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 의로운 행위를 하다가 사망, 부상 또는 피해를 입은 충청남도 도민에 대한 지원",
-    "신청 기간: 상시신청"
+    "충청남도에서 의로운 행위를 하다가 사망, 부상 또는 피해를 입은 도민과 가족을 지원합니다.",
+    "상시 신청이 가능하며 방문을 통해 접수할 수 있습니다.",
+    "의로운 행위자 신청 후 도 사회복지심의위원회 심의를 거쳐 인정되면 위로금이 지원됩니다."
   ],
   "title": "의로운 도민 위로금 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

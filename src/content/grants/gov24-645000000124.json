@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "전북특별자치도내 연매출 3억원 이하의 소상공인",
-    "카드수수료 0.4%(최대 30만원 지원)"
+  "documents": [
+    "신청서",
+    "개인정보제공동의서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "전북특별자치도내 연매출 3억원 이하의 소상공인"
+  ],
+  "enrichedHash": "6609208a8747423f",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "카드매출액의 0.4%를 지원하며 최대 30만원까지 지원됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "각 시군 지자체 공고를 확인한 후 방문 신청하시면 됩니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "영세소상공인카드수수료지원",
   "howToApply": [
-    "방문신청||직접입력"
+    "각 시군 지자체 공고 확인",
+    "방문 신청"
   ],
   "id": "gov24-645000000124",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +65,10 @@
   "sourceId": "645000000124",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 전북특별자치도내 연매출 3억원 이하의 소상공인 카드매출액의 0.4% 지원(최대 30만원)",
-    "신청 기간: 시군 공고 후 상시신청"
+    "전북특별자치도 내 연매출 3억 원 이하 소상공인을 대상으로 카드수수료를 지원합니다.",
+    "카드매출액의 0.4%를 최대 30만 원까지 지원받을 수 있습니다.",
+    "신청기간은 시군 공고 후 상시신청 가능합니다."
   ],
   "title": "영세소상공인 카드수수료 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

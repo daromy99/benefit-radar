@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,24 +18,30 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "필수: 신분증",
+    "자립정착금지원: 지원 신청서, 자립지원계획서, 자립정착금 사용계획서, 아동명의 통장사본, 개인정보 수집ㆍ이용ㆍ제공 동의서, 자립정착금 관련 의무교육 수료 확인서",
+    "능력개발비 지원: 지원 신청서, 능력개발 활동 증명 서류(수강증, 영수증 등), 통장사본",
+    "대학생활안정금 지원: 지원 신청서, 증명서류(재학 및 성적 증명서), 통장사본"
+  ],
   "eligibility": [
     "자립정착금: 18세 이상 ~ 보호종료 5년 이내인 자립준비청년",
     "능력개발비: 아동복지시설 입소 아동, 가정위탁아동",
     "대학생활안정금: 18세 이상 ~ 보호종료 5년 이내의 아동 중 대학 진학 아동"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "ae9ff93fda4aeae7",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "보호아동생활안정지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍/면/동 행정복지센터에 방문 신청",
+    "정부24 온라인 신청 (거주지 시군 가능 여부 문의)"
   ],
   "id": "gov24-642000000682",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +60,10 @@
   "sourceId": "642000000682",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 자립정착금: 1,000만원(2회 분할지급)",
-    "신청 기간: 상시신청"
+    "강원특별자치도에서 보호아동 및 자립준비청년을 대상으로 생활안정 지원사업을 운영합니다.",
+    "자립정착금, 능력개발비, 대학생활안정금 등의 지원을 제공합니다.",
+    "거주지 관할 읍·면·동 행정복지센터 방문 또는 정부24를 통해 신청할 수 있습니다."
   ],
   "title": "보호아동 생활안정 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

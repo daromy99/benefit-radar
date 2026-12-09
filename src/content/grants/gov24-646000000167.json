@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "전남도에 거주하고 진폐단체(전남광주통합특별시에 사무실을 두고 법인으로 설립된 전국 단위 진폐협회 또는 지회 등)에 소속된 진폐장해인 및 그 배우자"
+  "documents": [
+    "진폐장해인 의료비 지원 신청서(별첨1)",
+    "진료비 및 약제비 본인부담금 확인할 수 있는 영수증",
+    "본인 입금 통장 사본",
+    "부부세대임을 확인할 수 있는 등본, 가족관계 증명서 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "전남도에 거주하고 진폐단체에 소속된 진폐장해인 및 그 배우자"
+  ],
+  "enrichedHash": "ab91832d0bc19792",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "진폐장해인의료비지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "진폐 단체 신청 ((사)광산진폐권익연대광주전남지부 또는 (사)전국진폐재해자협회전남광주통합특별시지회)"
   ],
   "id": "gov24-646000000167",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +57,10 @@
   "sourceId": "646000000167",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 전남광주통합특별시 거주 진폐장해인 및 그 배우자 의료기관 외래 진료비 및 약제비 중 본인부담금 지원",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시 거주 진폐장해인 및 그 배우자를 대상으로 의료비가 지원됩니다.",
+    "의료기관 외래 진료비 및 약제비 중 본인부담금을 지원합니다.",
+    "신청은 상시로 가능합니다."
   ],
   "title": "진폐장해인 의료비 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

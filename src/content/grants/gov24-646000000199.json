@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,22 +17,26 @@
     "cash",
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "학교 밖 청소년 지원센터에 등록 후 월 6회 이상 센터 프로그램에 참여한 만9세~24세 학교 밖 청소년"
+  "documents": [
+    "학교 밖 청소년 교육참여수당 신청서 및 개인정보 수집.이용 동의서(지역별 학교밖청소년지원센터 구비)",
+    "신분증(청소년증)",
+    "주민등록등본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "학교 밖 청소년 지원센터에 등록 후 월 6회 이상 센터 프로그램에 참여한 만 9세~24세 학교 밖 청소년"
+  ],
+  "enrichedHash": "0db832e1617a314e",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "학교밖청소년교육참여수당",
   "howToApply": [
-    "방문신청"
+    "학교밖청소년지원센터 방문 신청"
   ],
   "id": "gov24-646000000199",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +56,10 @@
   "sourceId": "646000000199",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상 : 학교 밖 청소년 지원센터에 등록 후 월 6회 이상 센터 프로그램에 참여한 만 9세~24세 학교 밖 청소년",
-    "신청 기간: 상시신청"
+    "학교 밖 청소년 지원센터에 등록하고 프로그램에 참여하는 청소년을 지원합니다.",
+    "연령에 따라 월 5만원에서 20만원까지 계좌이체로 지급됩니다.",
+    "신청은 상시로 학교밖청소년지원센터에 방문하여 가능합니다."
   ],
   "title": "학교밖청소년 교육참여수당",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,28 @@
   "eligibility": [
     "농산물우수관리(GAP)인증을 받은 자 또는 받고자 하는 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "46cc378c9cf9a80a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "건당 25만원 한도로 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "gap인증심사비지원",
   "howToApply": [
-    "방문신청"
+    "시군구 해당 시군 농림부서 문의",
+    "읍면동 방문 신청"
   ],
   "id": "gov24-645000000117",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +60,10 @@
   "sourceId": "645000000117",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ GAP 인증심사비 지원사업",
-    "신청 기간: 상시신청"
+    "GAP 인증을 받았거나 받으려는 분들을 위한 심사비 지원 사업입니다.",
+    "인증 심사에 필요한 수수료와 출장 및 사후 관리비를 건당 25만원 한도로 지원합니다.",
+    "상시 신청이 가능하며 읍면동 주민센터를 방문하여 신청할 수 있습니다."
   ],
   "title": "GAP 인증 심사비 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

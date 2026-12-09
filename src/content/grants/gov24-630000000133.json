@@ -1,10 +1,10 @@
 {
   "agency": "대전광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,21 +18,21 @@
   ],
   "documents": [],
   "eligibility": [
-    "(농업인 안전재해보험) 보험가입일 현재 대전광역시에 주소를 두고, 관할 농협에 농업인재해 관련 보험을 가입한 농업인",
-    "(농작물 재해보험) 대전광역시에 소재한 농지에서 보험가입대상 농작물을 재배하는 실경작 농가로써 관할농협에 농작물 재해보험을 가입한 농가"
+    "보험가입일 현재 대전광역시에 주소를 두고, 관할 농협에 농업인재해 관련 보험을 가입한 농업인 (농업인 안전재해보험)",
+    "대전광역시에 소재한 농지에서 보험가입대상 농작물을 재배하는 실경작 농가로써 관할농협에 농작물 재해보험을 가입한 농가 (농작물 재해보험)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "87a105dc974c99e4",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "농업재해보험료지원",
   "howToApply": [
-    "방문신청"
+    "재해보험사업자와 판매 위탁계약을 체결한 지역 농협에 방문"
   ],
   "id": "gov24-630000000133",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +51,10 @@
   "sourceId": "630000000133",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대전광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 사업내용 : 농가가 납부해야 할 보험료의 60~100%를 지방비로 지원 ",
-    "신청 기간: 상시신청"
+    "대전광역시에서 농가가 납부해야 할 보험료의 60~100%를 지방비로 지원합니다.",
+    "농업인 안전재해보험과 농작물 재해보험을 대상으로 합니다.",
+    "상시신청이 가능하며, 지역 농협에 방문하여 가입할 수 있습니다."
   ],
   "title": "농업 재해보험료 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

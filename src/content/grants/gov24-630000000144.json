@@ -1,10 +1,10 @@
 {
   "agency": "대전광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,25 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "노인장기요양등급 인정자 중 기초, 의료급여수급권자"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "노인장기요양 등급 인정자 중 기초수급권자",
+    "노인장기요양 등급 인정자 중 기타 의료급여수급권자"
+  ],
+  "enrichedHash": "f6bf5c58aa55f911",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "노인장기요양의료급여부담금지원",
   "howToApply": [
-    "신청불필요"
+    "해당 서비스는 신청 없이 자격대상자에게 자동적으로 제공됩니다."
   ],
   "id": "gov24-630000000144",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +55,10 @@
   "sourceId": "630000000144",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대전광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 노인장기요양 등급 인정자 중 기초수급권자 및 기타 의료급여수급권자에 대한 장기요양의료급여부담금을 건강보험공단에 예탁하여 장기요양급여 제공",
-    "신청 기간: 상시신청"
+    "노인장기요양 등급을 받은 기초수급권자 및 기타 의료급여수급권자를 지원합니다.",
+    "장기요양의료급여부담금을 건강보험공단에 예탁하여 장기요양급여를 제공합니다.",
+    "상시 신청이 가능하며 별도의 신청 없이 자격대상자에게 자동 제공됩니다."
   ],
   "title": "노인장기요양 의료급여부담금 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

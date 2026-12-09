@@ -1,10 +1,10 @@
 {
   "agency": "대전광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,45 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "대전광역시에 주소를 두고 거주하는 독립유공자(유족), 전몰순직군경유족, 특수임무유공자, 5.18유공자, 4.19유공자, 무공수훈자, 보국수훈자, 전상군경, 공상군경, 순직공무원 유족, 공상공무원"
+  "documents": [
+    "신분증",
+    "통장사본",
+    "국가유공자증 또는 국가유공자유족확인원 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "대전광역시에 주소를 두고 거주하는 독립유공자(유족)",
+    "전몰순직군경유족",
+    "특수임무유공자",
+    "5.18유공자",
+    "4.19유공자",
+    "무공수훈자",
+    "보국수훈자",
+    "전상군경",
+    "공상군경",
+    "순직공무원 유족",
+    "공상공무원"
+  ],
+  "enrichedHash": "2adf8dcf51a19654",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "대상자 월 8만원 지급(시비 5만원, 구비 3만원)됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "보훈예우수당",
   "howToApply": [
-    "방문신청"
+    "거주지 동행정복지센터 방문"
   ],
   "id": "gov24-630000000119",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +73,10 @@
   "sourceId": "630000000119",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대전광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 보훈예우수당 : 대상자 월 8만원 지급(시비 5만원, 구비 3만원)",
-    "신청 기간: 상시신청"
+    "대전광역시는 보훈예우수당 대상자에게 월 8만원을 지급합니다.",
+    "대전광역시에 주소를 두고 거주하는 유공자 및 유족 등이 신청할 수 있습니다.",
+    "상시신청이 가능하며 거주지 동행정복지센터를 방문하여 접수할 수 있습니다."
   ],
   "title": "보훈예우수당",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

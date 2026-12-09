@@ -1,10 +1,10 @@
 {
   "agency": "경기도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,25 @@
   ],
   "documents": [],
   "eligibility": [
-    "소득인정액이 기준중위소득 65% 이하인 한부모 및 조손 한부모가족"
+    "18세 미만 아동을 양육하는 저소득 한부모가족 (조손한부모가족 포함)",
+    "소득인정액이 기준중위소득 65% 이하인 한부모 및 조손 한부모가족",
+    "고등학교 재학(고3 12월까지) 중인 경우, 22세 미만 자녀"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "enrichedHash": "308993be6570ff91",
+  "exclusions": [
+    "18세 미만으로 아동양육비(국비사업)를 지원받는 대상자"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "한부모가족학습재료비등지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "관할 행정복지센터 방문 신청",
+    "온라인 복지로 신청 (http://online.bokjiro.go.kr)"
   ],
   "id": "gov24-641000000155",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +55,10 @@
   "sourceId": "641000000155",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 공통대상 : 18세 미만 아동을 양육하는 저소득 한부모가족(조손한부모가족 포함)",
-    "신청 기간: 상시신청"
+    "경기도에서 저소득 한부모가족 및 조손한부모가족을 대상으로 학습재료비 등을 지원합니다.",
+    "학습재료비, 생필품비, 교육비, 양육비, 대학 입학 및 준비금 등을 지원합니다.",
+    "관할 행정복지센터를 방문하거나 복지로 홈페이지를 통해 상시 신청할 수 있습니다."
   ],
   "title": "한부모가족 학습재료비 등 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

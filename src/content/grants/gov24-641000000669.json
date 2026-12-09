@@ -1,10 +1,10 @@
 {
   "agency": "경기도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,22 +19,34 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "도내 19세~39세 청년 및 중소기업"
+  "documents": [
+    "사업참여 시 안내"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "도내 19세~39세 청년",
+    "중소기업"
+  ],
+  "enrichedHash": "d5f1824080c4bf19",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "수시 또는 정기 접수(4~9월 중 2회)이며, 사업시행 전 공고 예정입니다.",
+      "q": "신청기간은 언제인가요?"
+    },
+    {
+      "a": "잡아바 홈페이지 또는 경기도 일자리재단 문의를 통해 확인할 수 있습니다.",
+      "q": "자세한 사항은 어디서 확인할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "경기청년일자리매치업플러스",
   "howToApply": [
-    "기타 온라인신청"
+    "온라인 신청 : 잡아바 등"
   ],
   "id": "gov24-641000000669",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +65,10 @@
   "sourceId": "641000000669",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 근무 여건이 좋은 중소기업과 일 경험을 희망하는 청년을 매칭하여 일자리 미스매치 해소 및 취업률 향상과 양질의 일자리 창출",
-    "신청 기간: 수시 또는 정기 접수(4~9월 중 2회)"
+    "근무 여건이 좋은 중소기업과 청년을 매칭해 일자리 미스매치를 해소하는 사업입니다.",
+    "도내 19세~39세 청년 및 중소기업을 지원대상으로 합니다.",
+    "청년에게는 일경험 3개월과 컨설팅 등을, 기업에는 구인 서비스 및 인건비 등을 지원합니다."
   ],
   "title": "경기청년 일자리 매치업 플러스",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

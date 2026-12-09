@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,42 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "주민등록표 등본",
+    "독립유공자임을 확인할 수 있는 서류",
+    "건강보험자격득실확인서",
+    "독립유공자 유족의 배우자인 경우: 배우자 신분증, 등본, 가족관계증명서"
+  ],
   "eligibility": [
     "광주 거주 독립유공자(국가보훈부 등록 선순위 유족) 및 배우자 중 건강보험 가입자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "1e2ef7897c06b110",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "1인당 연간 외래진료비, 약제비 구분 없이 총 100만원 이내(본인부담금 급여부분)입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "전남광주통합특별시청 민주보훈과에서 발급받을 수 있습니다.",
+      "q": "무료진료증은 어디서 발급받나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "독립유공자의료비본인부담금지원",
   "howToApply": [
-    "방문신청"
+    "전남광주통합특별시청 민주보훈과에서 무료진료증을 발급받습니다.",
+    "지정의료기관에서 '무료진료증'을 제시하여 진료비 및 약제비(본인부담금 급여부분)를 면제받습니다."
   ],
   "id": "gov24-629000000798",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +71,10 @@
   "sourceId": "629000000798",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: ⚫ 지원대상 : 광주 거주 독립유공자(국가보훈부 등록 선순위 유족) 및 배우자 중 건강보험 가입자 ",
-    "신청 기간: 상시신청"
+    "광주 거주 독립유공자와 그 배우자 중 건강보험 가입자를 대상으로 의료비를 지원합니다.",
+    "1인당 연간 외래진료비와 약제비의 본인부담금 급여부분을 총 100만원 이내로 지원합니다.",
+    "지정된 의료기관에 무료진료증을 제시하여 진료비 및 약제비 본인부담금을 면제받는 방식으로 신청합니다."
   ],
   "title": "독립유공자 의료비 본인부담금 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

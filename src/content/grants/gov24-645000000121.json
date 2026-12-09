@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,33 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "도내 거주 북한이탈주민 누구나(사업별 조건 상이)"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "도내 거주 북한이탈주민 누구나 (사업별 조건 상이)"
+  ],
+  "enrichedHash": "64e6cbd66e002b6c",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "도내 북한이탈주민 사례관리자 건강검진비 지원, 도내 전입 탈북민 정착지원금 지원 등이 있습니다.",
+      "q": "어떤 내용을 지원하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "북한이탈주민정착지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청 (기타 문의: 전북하나센터 063-227-7789)"
   ],
   "id": "gov24-645000000121",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +61,10 @@
   "sourceId": "645000000121",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 도내 북한이탈주민 사례관리자 건강검진비 지원, 도내 전입 탈북민 정착지원금 지원 등",
-    "신청 기간: 상시신청"
+    "전북특별자치도에서 북한이탈주민을 대상으로 정착 지원 사업을 상시 접수합니다.",
+    "도내 거주 북한이탈주민 누구나 신청할 수 있으며 사업별로 조건이 다릅니다.",
+    "도내 북한이탈주민 사례관리자 건강검진비와 전입 탈북민 정착지원금 등을 지원합니다."
   ],
   "title": "북한이탈주민 정착 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

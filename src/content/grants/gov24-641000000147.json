@@ -1,10 +1,10 @@
 {
   "agency": "경기도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "지급신청서(서식)",
+    "영수증(의료비 명세서)",
+    "입퇴원확인서",
+    "건강보험료 납입액 자료 등"
+  ],
   "eligibility": [
     "가구건강보험료 본인부담금 납입액이 기준중위소득 80% 이하 등록 장애인"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "enrichedHash": "0ef7e848d061dae7",
+  "exclusions": [
+    "의료급여법에 의하여 기 지원을 받고 있는 자"
+  ],
+  "faq": [
+    {
+      "a": "입원기간 내에 발생한 국민건강보험 급여 적용 의료비 중 본인부담금을 지원합니다. (식대 및 제증명 비용, 비급여 항목 제외)",
+      "q": "지원되는 의료비의 범위는 어떻게 되나요?"
+    },
+    {
+      "a": "연 150만원/인, 연속된 입원기간 1회 한정으로 지원됩니다.",
+      "q": "지원 금액과 한도는 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득장애인의료비지원",
   "howToApply": [
-    "방문신청"
+    "퇴원일로부터 1년 이내 주소지 관할 읍면동 행정복지센터에 방문 신청"
   ],
   "id": "gov24-641000000147",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +66,10 @@
   "sourceId": "641000000147",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상",
-    "신청 기간: 상시신청"
+    "경기도의 저소득장애인 의료비 지원 사업은 상시신청이 가능합니다.",
+    "기준중위소득 80% 이하 등록 장애인을 대상으로 입원기간 내 건강보험 급여 적용 의료비 중 본인부담금을 지원합니다.",
+    "주소지 관할 읍면동 행정복지센터를 방문하여 신청할 수 있습니다."
   ],
   "title": "저소득장애인 의료비 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경상남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,24 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "내 기준중위소득 180% 이하 출산가정(최대 15일 한도)"
+  "documents": [
+    "본인부담금 지원신청서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "기준중위소득 180% 이하 출산가정"
+  ],
+  "enrichedHash": "130e8df9a2ca6112",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "산모신생아건강관리지원확대구산후조리비",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 보건소 방문 신청"
   ],
   "id": "gov24-648000001154",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +54,10 @@
   "sourceId": "648000001154",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도에서 안내하는 지원사업입니다.",
-    "지원 내용: 후회복과 신생아 양육지원을 희망하는 도내 출산가정에 산모신생아 건강관리사 서비스 이용 본인부담 산후조리비 지원",
-    "신청 기간: 상시신청"
+    "경상남도에서 도내 출산가정을 대상으로 산모신생아 건강관리사 서비스 이용 본인부담 산후조리비를 지원합니다.",
+    "신청 기간은 상시신청이며 주소지 관할 보건소를 방문하여 신청할 수 있습니다.",
+    "지원 대상은 기준중위소득 180% 이하 출산가정입니다."
   ],
   "title": "산모신생아 건강관리 지원 확대(구 산후조리비)",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경상북도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,23 @@
   "eligibility": [
     "도내 광역한우브랜드 참여 한우농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "89fe197893e55fa0",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "신청불필요 사업입니다.",
+      "q": "신청 방법이 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "광역한우브랜드지원",
   "howToApply": [
     "신청불필요"
   ],
   "id": "gov24-647000000103",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +56,10 @@
   "sourceId": "647000000103",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 광역한우브랜드활성화",
-    "신청 기간: 신청불필요"
+    "경상북도에서 도내 광역한우브랜드 참여 한우농가를 지원합니다.",
+    "광역한우브랜드활성화 및 한우무항생제출하장려금을 지원합니다.",
+    "별도의 신청 기간과 절차가 필요 없습니다."
   ],
   "title": "광역 한우 브랜드 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

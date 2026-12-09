@@ -1,10 +1,10 @@
 {
   "agency": "울산광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "3(손)자녀이상 가정 상·하수도요금 감면",
-    "대 상 : 울산에 주민등록을 둔 18세 미만 (손)자녀가 3명 이상인 가정"
+  "documents": [
+    "신청서",
+    "신분증 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "울산에 주민등록을 둔 18세 미만 (손)자녀가 3명 이상인 가정",
+    "자녀 모두 만18세 미만인 가정에 한함"
+  ],
+  "enrichedHash": "ccb24ced722c3842",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "월 사용량 15㎥에 해당하는 상·하수도 요금을 감면받을 수 있습니다.",
+      "q": "어떤 혜택을 받을 수 있나요?"
+    },
+    {
+      "a": "거주지 관할 읍면동 행정복지센터에 방문하여 신청하실 수 있습니다.",
+      "q": "신청은 어디서 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "3손자녀이상가정상하수도요금감면",
   "howToApply": [
-    "방문신청||직접입력"
+    "거주지 관할 읍면동 행정복지센터 방문 신청 및 유선 문의"
   ],
   "id": "gov24-631000000728",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +65,10 @@
   "sourceId": "631000000728",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "울산광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 3(손)자녀이상 가정 상·하수도요금 감면",
-    "신청 기간: 상시신청"
+    "울산광역시에 주민등록을 둔 18세 미만 (손)자녀가 3명 이상인 가정을 대상으로 상·하수도요금을 감면해 드립니다.",
+    "월 사용량 15㎥에 해당하는 상·하수도 요금을 감면하며, 자녀 모두 만 18세 미만인 가정에 한합니다.",
+    "상시신청이 가능하며 거주지 관할 읍면동 행정복지센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "3(손)자녀 이상 가정 상･하수도요금 감면",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

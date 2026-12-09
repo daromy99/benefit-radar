@@ -1,10 +1,10 @@
 {
   "agency": "울산광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "울산에 거주하는 6.25/월남전 참전자"
+  "documents": [
+    "신청서",
+    "국가유공자증 또는 확인서",
+    "통장사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "울산에 거주하는 6.25 참전자",
+    "울산에 거주하는 월남전 참전자"
+  ],
+  "enrichedHash": "8d6d85cfe034602f",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "80세 미만 월남전 참전자는 월 17만원, 80세 이상 월남전 참전자는 월 22만원, 6.25전쟁 참전자는 월 25만원을 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "참전명예수당",
   "howToApply": [
-    "방문신청"
+    "방문 신청(신청서 접수)"
   ],
   "id": "gov24-631000000130",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "631000000130",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "울산광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 80세 미만 월남전 참전자 : 월 17만원 지원",
-    "신청 기간: 상시신청"
+    "울산에 거주하는 6.25 및 월남전 참전자를 위한 참전명예수당 지원 사업입니다.",
+    "대상에 따라 월 17만 원에서 월 25만 원까지 차등 지원됩니다.",
+    "방문 신청을 통해 상시로 접수할 수 있습니다."
   ],
   "title": "참전명예수당",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

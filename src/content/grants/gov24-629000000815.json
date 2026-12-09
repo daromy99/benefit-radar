@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,41 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "2026 삼삼오오 이웃돌봄 지원 신청서",
+    "2026 삼삼오오 이웃돌봄 참여자 명단",
+    "2026 삼삼오오 이웃돌봄 활동계획서",
+    "삼삼오오 이웃돌봄 개인정보처리(수집, 이용, 제공) 동의서",
+    "가구별 주민등록등본",
+    "장애아동확인서류, 발달지연 소견서 등 (해당자에 한함)",
+    "남성육아휴직 확인서 (해당자에 한함)"
+  ],
   "eligibility": [
     "영유아 및 초등 돌봄 아동을 둔 3~5가구의 자조모임"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a7c395990f0c6a6c",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "총 40개 내외 모임별 최대 100만원 지원(아동수에 따라 차등)합니다.",
+      "q": "지원 규모와 금액은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "삼삼오오이웃돌봄",
   "howToApply": [
-    "방문신청||직접입력"
+    "방문접수 또는 이메일(y0690@nate.com) 접수",
+    "방문접수처: 전남광주통합특별시 남구 중앙로 107번길15(광주시민회관 4층) 평일 09:00~18:00(토·일·공휴일 제외)",
+    "제출 후 전화 확인(062-670-0571) 요망"
   ],
   "id": "gov24-629000000815",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +72,10 @@
   "sourceId": "629000000815",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원규모 : 총 40개 내외, 모임별 최대 100만원 지원 ",
-    "신청 기간: 상시신청"
+    "영유아 및 초등 돌봄 아동을 둔 3~5가구의 자조모임을 지원합니다.",
+    "모임별 최대 100만원을 지원하며, 총 40개 내외 규모입니다.",
+    "상시신청으로 방문 또는 이메일 접수가 가능합니다."
   ],
   "title": "삼삼오오 이웃돌봄",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

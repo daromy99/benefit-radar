@@ -1,10 +1,10 @@
 {
   "agency": "대전광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -22,18 +22,27 @@
   "eligibility": [
     "만 65세 이상 의료급여 수급권자 중 노인건강진단 희망자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "8aa2f50d64c6e25b",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "만 65세 이상 의료급여 수급권자 중 노인건강진단 희망자가 신청할 수 있습니다.",
+      "q": "누가 신청할 수 있나요?"
+    },
+    {
+      "a": "주소지 관할 읍면동 주민센터에 방문하여 신청할 수 있습니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "노인건강진단비지원",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 읍면동 주민센터에 방문하여 신청"
   ],
   "id": "gov24-630000000157",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +61,10 @@
   "sourceId": "630000000157",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대전광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 만 65세 이상 의료급여 수급권자 중 노인건강진단 희망자에게 건강진단비 지원",
-    "신청 기간: 상시신청"
+    "대전광역시에서 노인건강진단비를 지원합니다.",
+    "상시 신청이 가능합니다.",
+    "주민센터를 방문하여 신청할 수 있습니다."
   ],
   "title": "노인건강진단비지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

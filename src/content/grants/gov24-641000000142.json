@@ -1,10 +1,10 @@
 {
   "agency": "경기도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,24 +16,32 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "농업인경영체 서류"
+  ],
   "eligibility": [
-    "농업인안전보험 : 만15세~87세 영농에 종사하는 농업인 등",
-    "농기계종합보험 : 보험대상 농기계(12종)를 소유 또는 관리하는 만19세이상 농업인과 농업법인 등",
+    "농업인안전보험: 만15세~87세 영농에 종사하는 농업인 등",
+    "농기계종합보험: 보험대상 농기계(12종)를 소유 또는 관리하는 만19세이상 농업인과 농업법인 등",
     "농어업경영체 육성 및 지원에 관한 법률에 따라 농업경영체 등록된 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "0a09dee407917440",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "농업인안전재해보험가입지원",
   "howToApply": [
-    "방문신청"
+    "시군구: 관할 군청 방문",
+    "농협에 보험 가입신청 및 자부담 수납"
   ],
   "id": "gov24-641000000142",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +60,10 @@
   "sourceId": "641000000142",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 농업인의 농업인안전보험 및 농기계종합보험 가입 지원",
-    "신청 기간: 상시신청"
+    "경기도에서 농업인안전보험과 농기계종합보험 가입을 지원합니다.",
+    "만 15세부터 87세까지 영농에 종사하는 농업인 등이 대상입니다.",
+    "관할 군청 또는 농협을 통해 방문 신청할 수 있습니다."
   ],
   "title": "농업인안전재해보험 가입 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

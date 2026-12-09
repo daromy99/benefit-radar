@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "국가보훈처에 5.18민주유공자 및 유가족으로 등록된 사람으로서 신청일 기준으로 도에 주민등록을 두고 실제로 거주하며, 전년도 도시노동자 가구당 월평균 소득액의 130%이하인 가구"
+  "documents": [
+    "전남광주통합특별시 5.18민주유공자 민주명예수당 및 생활지원금 지급에 관한 조례 별지 제1호 서식의 신청서 (이장·통장의 확인을 받아 제출)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "국가보훈처에 5.18민주유공자 및 유가족으로 등록된 사람",
+    "신청일 기준으로 도에 주민등록을 두고 실제로 거주하는 사람",
+    "전년도 도시노동자 가구당 월평균 소득액의 130% 이하인 가구"
+  ],
+  "enrichedHash": "35f3df1045d9f94b",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "518민주유공자생활지원금",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터 방문 신청"
   ],
   "id": "gov24-646000000164",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +55,10 @@
   "sourceId": "646000000164",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 5.18민주유공자와 그 유가족 중 월평균 소득액이 일정기준 이하인 경우 매월 7만원을 지급",
-    "신청 기간: 상시신청"
+    "5.18민주유공자와 유가족을 위한 생활지원금 지원 사업입니다.",
+    "소득 기준을 충족하는 대상에게 매월 7만원을 지급합니다.",
+    "거주지 관할 읍면동 주민센터에 방문하여 상시 신청할 수 있습니다."
   ],
   "title": "5.18민주유공자 생활지원금",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

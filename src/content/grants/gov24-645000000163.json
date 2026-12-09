@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,21 @@
   ],
   "documents": [],
   "eligibility": [
-    "보험 대상 농기계(18종)를 소유 또는 관리하며 농업경영체에 등록된 만 19세 이상의 농업인 또는 농업법인"
+    "보험 대상 농기계(18종)를 소유 또는 관리하는 자",
+    "농업경영체에 등록된 만 19세 이상의 농업인 또는 농업법인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "ed1e3bb005f78e27",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "농기계종합보험지원",
   "howToApply": [
-    "방문신청"
+    "농협·축협에 방문하여 신청"
   ],
   "id": "gov24-645000000163",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +51,10 @@
   "sourceId": "645000000163",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 농기계 종합보험 농가부담 경감을 위해 자부담 일부 지원",
-    "신청 기간: 상시신청"
+    "농기계 종합보험 농가부담 경감을 위해 자부담 일부를 지원합니다.",
+    "보험 대상 농기계(18종)를 소유 또는 관리하는 농업인 또는 농업법인이 대상입니다.",
+    "농협 및 축협에 방문하여 상시 신청할 수 있습니다."
   ],
   "title": "농기계 종합보험 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

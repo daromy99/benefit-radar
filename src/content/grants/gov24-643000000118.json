@@ -1,10 +1,10 @@
 {
   "agency": "충청북도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,24 +16,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "기준 중위소득 65%이하 한부모가족 세대(조손가족 포함)",
-    "에너지바우처와 중복지원 불가",
-    "생계, 의료, 주거, 교육급여 대상자 및 한부모가족복지시설 입소자 지원 제외"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "eligibility": [
+    "기준 중위소득 65% 이하 한부모가족 세대 (조손가족 포함)"
+  ],
+  "enrichedHash": "b94b303fa89dd7d6",
+  "exclusions": [
+    "에너지바우처와 중복지원 불가",
+    "생계, 의료, 주거, 교육급여 대상자 지원 제외",
+    "한부모가족복지시설 입소자 지원 제외"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "한부모가족난방비지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음"
   ],
   "id": "gov24-643000000118",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +56,10 @@
   "sourceId": "643000000118",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 기준 중위소득 63%이하 한부모가족(조손가족 포함)에게 월동기 난방비 지원(상반기 1~2월, 하반기 11~12월)",
-    "신청 기간: 상시신청"
+    "충청북도에서 한부모가족을 대상으로 월동기 난방비를 지원합니다.",
+    "상반기는 1월부터 2월까지, 하반기는 11월부터 12월까지 지원이 이루어집니다.",
+    "신청기간은 상시신청이며 개인 신청절차는 없습니다."
   ],
   "title": "한부모가족 난방비 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

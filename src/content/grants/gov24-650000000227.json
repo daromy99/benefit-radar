@@ -1,10 +1,10 @@
 {
   "agency": "제주특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,25 +16,29 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "심한장애인",
-    "제외대상 : 차량소유자*, 보장시설수급자**",
-    "차량소유자 : 장애당사자 명의의 차량 소유 장애인(공동명의 소유 포함)",
-    "보장시설수급자 : 국민기초생활보장법 제32조에 따른 보장시설 수급자"
+  "documents": [
+    "중증장애인 교통비 지원 신청서",
+    "통장사본 (대상자 외 통장 제출시, 입증 서류 필요)"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "eligibility": [
+    "심한장애인"
+  ],
+  "enrichedHash": "6b8f4454cfd10110",
+  "exclusions": [
+    "차량소유자 (장애당사자 명의의 차량 소유 장애인, 공동명의 소유 포함)",
+    "보장시설수급자 (국민기초생활보장법 제32조에 따른 보장시설 수급자)"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "중증장애인교통비지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "주소지 읍면동 주민센터 방문",
+    "신청서 작성 및 통장사본 제출"
   ],
   "id": "gov24-650000000227",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +57,10 @@
   "sourceId": "650000000227",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "제주특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 1인 월 25,000원 지원",
-    "신청 기간: 상시신청"
+    "제주특별자치도에서 중증장애인을 대상으로 교통비를 지원합니다.",
+    "심한장애인에게 1인 월 25,000원이 지원됩니다.",
+    "지원금은 분기별 본인 통장으로 입금됩니다."
   ],
   "title": "중증장애인 교통비 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

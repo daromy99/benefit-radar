@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,24 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "5.18유공자와 유가족 중 장애로 거동이 불편한 사람"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "19fa99d5e5a24329",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "518민주유공자가사도우미및이동지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터에 방문 신청"
   ],
   "id": "gov24-646000000174",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +53,10 @@
   "sourceId": "646000000174",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 가사도우미 : 5.18민주유공자와 유가족 중 장애로 인해 거동이 불편한 가구를 대상으로, 청소, 빨래, 밑반찬 등을 제공하는 가사도우미 이용 실비 지원",
-    "신청 기간: 상시신청"
+    "5.18민주유공자와 유가족 중 장애로 거동이 불편한 가구를 지원합니다.",
+    "청소, 빨래, 밑반찬 등을 제공하는 가사도우미 이용 실비를 지원합니다.",
+    "병원 치료 등 이동 필요 시 교통 편의를 위한 실비를 지원합니다."
   ],
   "title": "5.18민주유공자 가사도우미 및 이동지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

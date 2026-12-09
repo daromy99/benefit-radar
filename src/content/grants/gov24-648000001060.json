@@ -1,10 +1,10 @@
 {
   "agency": "경상남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "공단에서 송부한 무료 암검진 대상자임을 증명하는 건강검진표",
+    "신분증"
+  ],
   "eligibility": [
     "의료급여수급권자 중 암 검진 대상자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "594f521a9686fb5f",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "의료급여수급권자암검진비급여비용지원",
   "howToApply": [
-    "신청불필요"
+    "대상자는 건강검진표와 신분증을 지참하고 검진기관에 방문하여 검진 실시",
+    "검진기관에서 보건소로 검진비 청구"
   ],
   "id": "gov24-648000001060",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +54,10 @@
   "sourceId": "648000001060",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 저소득층에게 위, 대장, 유방암 비급여 검진비 지원",
-    "신청 기간: 상시신청"
+    "경상남도에서 의료급여수급권자를 대상으로 위, 대장, 유방암 비급여 검진비를 지원합니다.",
+    "상시신청으로 진행되며, 자세한 금액은 원문에 기재되어 있지 않습니다.",
+    "공단에서 보낸 건강검진표와 신분증을 지참하여 검진기관에 방문해 검진을 받으면 됩니다."
   ],
   "title": "의료급여수급권자 암검진 비급여 비용 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

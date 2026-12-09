@@ -1,10 +1,10 @@
 {
   "agency": "울산광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,29 +18,30 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "NEW울산다자녀 사랑카드 운영",
-    "대 상 : 울산광역시 거주 미성년자인 자녀 1명을 포함한 2명 이상, 자녀의 부 또는 모가 울산 거주",
-    "다둥이 행복렌터카 지원",
-    "대 상 : 울산광역시에 주소를 둔 2자녀 이상(미성년 자녀 1명 포함) 가정",
-    "다태아 안심보험 지원",
-    "대 상 : 2026년도 출생한 울산광역시 거주(주민등록) 다태아",
-    "다자녀가정 가사지원서비스",
-    "대 상 : 울산광역시 거주 5자녀 이상(모두18세이하) 가정"
+  "documents": [
+    "신청서",
+    "신분증 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "NEW울산다자녀 사랑카드: 울산광역시 거주 미성년자인 자녀 1명을 포함한 2명 이상 자녀의 부 또는 모가 울산 거주",
+    "다둥이 행복렌터카 지원: 울산광역시에 주소를 둔 2자녀 이상(미성년 자녀 1명 포함) 가정",
+    "다태아 안심보험 지원: 2026년도 출생한 울산광역시 거주(주민등록) 다태아",
+    "다자녀가정 가사지원서비스: 울산광역시 거주 5자녀 이상(모두18세이하) 가정"
+  ],
+  "enrichedHash": "6a27e9a777c3ae23",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "다자녀가정우대지원",
   "howToApply": [
-    "방문신청||직접입력"
+    "NEW울산다자녀 사랑카드: BNK경남은행 방문 신청",
+    "다둥이 행복렌터카 지원, 다태아 안심보험 지원, 다자녀가정 가사서비스: 저출생대응과 유선문의",
+    "NEW울산다자녀 사랑카드 신청 문의: BNK경남은행 유선문의"
   ],
   "id": "gov24-631000000716",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -59,10 +60,10 @@
   "sourceId": "631000000716",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "울산광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ NEW울산다자녀 사랑카드 운영",
-    "신청 기간: 상시신청"
+    "울산광역시는 다자녀가정을 위해 NEW울산다자녀 사랑카드, 다둥이 행복렌터카 등 우대지원을 운영합니다.",
+    "지원 대상은 울산광역시 거주 기준으로 2자녀 이상 가정, 다태아, 5자녀 이상 가정 등 사업별로 다릅니다.",
+    "신청은 방문 신청 또는 유선문의를 통해 가능하며, 상세 내용은 공식 공고에서 최종 확인이 필요합니다."
   ],
   "title": "다자녀가정 우대지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "충청북도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,23 +17,41 @@
     "cash",
     "loan"
   ],
-  "documents": [],
+  "documents": [
+    "의료비후불제 융자 지원 사업 신청서",
+    "개인정보 수집·이용 및 제3자 정보제공 동의서(환자용, 융자대상자용)",
+    "신용정보조회 확인서(조회표) 1부 또는 신용정보확인 신청서",
+    "가족관계증명서 1부",
+    "후견인등기사항증명서 1부"
+  ],
   "eligibility": [
-    "충청북도 내 모든 산모",
     "신청일 현재 대한민국 국적을 가지고 충청북도에 거주하는 모든 산모"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "890885bc59c15204",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "산부인과 질환(분만비 및 산후조리비) 치료비 최대 500만원 융자 지원입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "환자는 의료비후불제 대출 실행 후 최대 4년 동안 무이자 분할 상환하며, 도에서는 이자를 지원합니다.",
+      "q": "상환 조건은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "의료비후불제산부인과질환확대",
   "howToApply": [
-    "방문신청"
+    "의료비후불제 협약 의료기관에 신청서 작성 및 제출"
   ],
   "id": "gov24-643000000758",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +70,10 @@
   "sourceId": "643000000758",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 의료비후불제 산부인과 질환 확대",
-    "신청 기간: 상시신청"
+    "충청북도 내 모든 산모를 대상으로 의료비후불제 산부인과 질환 지원이 확대됩니다.",
+    "산부인과 질환인 분만비 및 산후조리비 치료비를 최대 500만 원까지 융자 지원합니다.",
+    "환자는 대출 실행 후 최대 4년 동안 무이자 분할 상환이 가능합니다."
   ],
   "title": "의료비후불제  산부인과 질환 확대",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경상남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,24 +16,40 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신분증(카드발급시)"
+  ],
   "eligibility": [
     "만 19세 이상 경남도민(주민등록 기준)",
-    "월 15회 이상 대중교통 이용",
-    "(75세 이상 이용횟수 조건없음)"
+    "월 15회 이상 대중교통 이용 (75세 이상은 이용횟수 조건 없음)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4ba5cd7b6545b7a9",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "카드발급시 신분증이 필요합니다.",
+      "q": "어떤 서류가 필요한가요?"
+    },
+    {
+      "a": "K-패스 카드로 대중교통 이용 시 이용 다음달 카드에 연결된 계좌로 자동 환급됩니다.",
+      "q": "환급은 어떻게 이루어지나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "대중교통비지원경남패스",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "카드발급(은행 방문 또는 온라인 신청)",
+    "K-패스 앱 또는 홈페이지에서 회원가입(필수절차)",
+    "K-패스 카드로 대중교통 이용 후 이용 다음달 카드에 연결된 계좌로 자동 환급"
   ],
   "id": "gov24-648000001131",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +68,10 @@
   "sourceId": "648000001131",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 월 15회(어르신 1회) 이상 대중교통 이용시 이용금액의 일정비율 환급",
-    "신청 기간: 상시신청"
+    "월 15회 이상 대중교통을 이용하는 만 19세 이상 경남도민을 대상으로 이용금액의 일정 비율을 환급합니다.",
+    "신청 기간은 상시신청이며, K-패스 카드 발급 및 회원가입 후 대중교통을 이용하면 다음 달에 자동 환급됩니다.",
+    "청년, 일반, 어르신, 저소득층 등 대상별로 환급률과 혜택이 다르게 적용됩니다."
   ],
   "title": "경남형 대중교통비 지원(경남패스)",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

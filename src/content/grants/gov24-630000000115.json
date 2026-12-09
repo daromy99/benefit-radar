@@ -1,10 +1,10 @@
 {
   "agency": "대전광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,24 +16,29 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "사업신청서",
+    "사업계획서",
+    "전자세금계산서",
+    "통장사본 등"
+  ],
   "eligibility": [
     "(`22년도) 대전광역시민 중 양봉등록농가",
-    "(`23년도) 양봉등록지 기준 지원 / 다만, 자치구별 여건에 맞게 지원",
+    "(`23년도) 양봉등록지 기준 지원 (단, 자치구별 여건에 맞게 지원)",
     "(`24년도~) 양봉등록지 기준으로만 지원"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5b36d7b3496da53d",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "양봉농가경영안정및장비지원",
   "howToApply": [
-    "방문신청"
+    "관할 자치구 축산부서에 방문하여 신청서 제출"
   ],
   "id": "gov24-630000000115",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +57,10 @@
   "sourceId": "630000000115",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대전광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 양봉사육농가 화분, 사료(설탕), 개량벌통 구입 비용 일부 지원",
-    "신청 기간: 상시신청"
+    "양봉사육농가를 대상으로 화분, 사료(설탕), 개량벌통 구입 비용 일부를 지원합니다.",
+    "지원 비율은 시 30%, 구 30%, 자담 40%로 구성됩니다.",
+    "관할 자치구 축산부서에 방문하여 상시 신청할 수 있습니다."
   ],
   "title": "양봉농가 경영안정 및 장비 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

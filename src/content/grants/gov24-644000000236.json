@@ -1,10 +1,10 @@
 {
   "agency": "충청남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,34 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "곤충 사육농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c3dd0296893d568f",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "곤충용 먹이(발효톱밥, 젤리 등), 식용곤충 안전성 검사비, 곤충농가 기자재(곤충사료배합기, 온습도조절기 및 선별기, 건조기, 저온저장고)를 지원합니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "곤충산업육성지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터에 방문 신청",
+    "해당 시군 축산부서 문의 및 방문 신청"
   ],
   "id": "gov24-644000000236",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +62,10 @@
   "sourceId": "644000000236",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 곤충농가 육성지원 : 곤충용 먹이(발효톱밥, 젤리 등), 식용곤충 안전성 검사비 지원",
-    "신청 기간: 상시신청"
+    "충청남도는 곤충산업 육성 지원 사업을 상시 신청으로 받고 있습니다.",
+    "곤충농가를 대상으로 먹이, 안전성 검사비, 각종 기자재를 지원합니다.",
+    "거주지 관할 읍면동 주민센터 또는 시군 축산부서에 방문하여 신청할 수 있습니다."
   ],
   "title": "곤충산업 육성 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

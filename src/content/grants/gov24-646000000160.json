@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,27 @@
   "eligibility": [
     "전남광주통합특별시 내 주소를 두고 양봉등록을 완료한 농가·법인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "805e4bc1bcf3cf3a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "보조 50%, 자담 50%로 지원됩니다.",
+      "q": "지원 비율은 어떻게 되나요?"
+    },
+    {
+      "a": "농가당 총사업비 1천만원 이내(기자재 구입 및 토종벌 입식비)입니다.",
+      "q": "지원한도는 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "한봉사육기자재지원",
   "howToApply": [
-    "방문신청"
+    "해당 시군 축산부서 문의 및 방문 신청"
   ],
   "id": "gov24-646000000160",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +60,10 @@
   "sourceId": "646000000160",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 한봉 사육 위한 기자재 및 질병 저항성 토종벌 구입 지원(보조 50%, 자담 50%)",
-    "신청 기간: 상시신청"
+    "한봉 사육 기자재 및 질병 저항성 토종벌 구입을 지원합니다.",
+    "전남광주통합특별시 내 주소를 두고 양봉등록을 완료한 농가 및 법인을 대상으로 합니다.",
+    "상시신청이 가능하며 방문하여 신청할 수 있습니다."
   ],
   "title": "한봉 사육 기자재 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

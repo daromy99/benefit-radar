@@ -1,10 +1,10 @@
 {
   "agency": "경상북도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,23 +18,34 @@
   ],
   "documents": [],
   "eligibility": [
-    "독립유공자 및 유족 의료비 지원",
     "도내 독립유공자 본인 및 선순위 유족(각 배우자 포함)",
-    "참전유공자 및 유족 명예수당",
     "도내 6.25전쟁 및 월남전 참전유공자, 전몰군경유족(선순위 1명)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a455c17fc95d3acc",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "가구당 연간 400만원 이내 지원합니다.",
+      "q": "의료비 지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "1인당 5만원/월입니다.",
+      "q": "참전유공자 및 유족 명예수당은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국가보훈대상자예우및지원",
   "howToApply": [
-    "방문신청"
+    "관할 읍면동 주민센터에 신청"
   ],
   "id": "gov24-647000000157",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +64,10 @@
   "sourceId": "647000000157",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 서비스내용",
-    "신청 기간: 상시신청"
+    "경상북도에서 국가보훈대상자를 위한 예우 및 지원 사업을 상시 신청받고 있습니다.",
+    "독립유공자 본인 및 선순위 유족(배우자 포함)에게 가구당 연간 400만원 이내의 의료비를 지원합니다.",
+    "도내 6.25전쟁 및 월남전 참전유공자, 전몰군경유족(선순위 1명)에게 1인당 월 5만원의 명예수당을 지급합니다."
   ],
   "title": "국가보훈대상자예우및지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

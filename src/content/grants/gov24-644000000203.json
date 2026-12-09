@@ -1,10 +1,10 @@
 {
   "agency": "충청남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신청서",
+    "인삼경작신고확인증",
+    "농업경영체등록증 등"
+  ],
   "eligibility": [
     "충남 인삼생산 농가, 생산자단체, 인삼농협 등"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d00a7a506d8ebc9d",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "시장유통인삼컬러박스및포장재지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "소재지 읍면동 행정복지센터 방문 신청"
   ],
   "id": "gov24-644000000203",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +54,10 @@
   "sourceId": "644000000203",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 사업내용 : 수삼 컬러박스 및 수매용 포장재 지원",
-    "신청 기간: 상시신청"
+    "충청남도에서 시장유통 인삼 컬러박스 및 포장재 지원사업을 상시신청으로 진행합니다.",
+    "충남 인삼생산 농가, 생산자단체, 인삼농협 등을 대상으로 수삼 컬러박스 및 수매용 포장재를 지원합니다.",
+    "지원 비율은 보조 70%와 자부담 30%로 구성됩니다."
   ],
   "title": "시장유통 인삼 컬러박스 및 포장재 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

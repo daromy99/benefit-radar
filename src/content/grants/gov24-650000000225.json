@@ -1,10 +1,10 @@
 {
   "agency": "제주특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,26 +18,44 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "틀니 시술 전: 어르신 틀니 시술 지원 신청서",
+    "틀니 시술 후: 어르신 틀니 시술완료 확인서 (신분증, 통장사본, 영수증 등 포함)",
+    "보청기 시술 전: 어르신 보청기 구입비 지원 신청서, 보청기 처방전",
+    "보청기 시술 후: 보청기 검수확인서 (신분증, 통장사본, 영수증 등 포함)"
+  ],
   "eligibility": [
-    "기초연금 수급자 중 틀니 75세 이상, 보청기 70세 이상 노인",
-    "지원 제외",
+    "기초연금 수급자 중 틀니 75세 이상, 보청기 70세 이상 노인"
+  ],
+  "enrichedHash": "5f556027a732e805",
+  "exclusions": [
     "틀니: 의료급여 수급자 및 차상위본인부담경감 대상자",
     "보청기: 청각장애인",
-    "7년이내 중복수혜 금지"
+    "7년 이내 중복 수혜 금지"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "건강보험 급여 적용 후 본인부담금의 50%를 지원하며 악당 25만원 이내, 최대 50만원까지 지원합니다.",
+      "q": "틀니 지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "34만원 범위 내 실구입비를 지원합니다.",
+      "q": "보청기 지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "어르신틀니보청기지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "주소지 읍면동 주민센터 방문 신청"
   ],
   "id": "gov24-650000000225",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -56,10 +74,10 @@
   "sourceId": "650000000225",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "제주특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○틀니",
-    "신청 기간: 상시신청"
+    "제주특별자치도에서 어르신을 대상으로 틀니 및 보청기 지원 사업을 상시 신청받고 있습니다.",
+    "기초연금 수급자 중 75세 이상은 틀니, 70세 이상은 보청기 지원을 신청할 수 있습니다.",
+    "주소지 읍면동 주민센터를 방문하여 신청할 수 있습니다."
   ],
   "title": "어르신 틀니·보청기 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

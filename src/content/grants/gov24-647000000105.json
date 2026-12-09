@@ -1,10 +1,10 @@
 {
   "agency": "경상북도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,23 @@
   ],
   "documents": [],
   "eligibility": [
-    "기준 중위소득 65%이하 저소득 한부모가족"
+    "기준 중위소득 65%이하 저소득 한부모가족",
+    "한부모시설 2년이상 거주후 퇴소하는 세대",
+    "초·중·고등학생 입학 자녀",
+    "청년한부모(만35~39세 이하) 및 만18세 미만 아동"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "6eb382fc407e5a0a",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "한부모가족지원",
   "howToApply": [
-    "방문신청"
+    "전국 읍면동 주민센터 방문 신청"
   ],
   "id": "gov24-647000000105",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "647000000105",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 월동연료비(겨울철 난방비 월 10만원, 연 4회 현금 지원)",
-    "신청 기간: 상시신청"
+    "경상북도에서 저소득 한부모가족을 대상으로 월동연료비, 자립정착금, 교복비, 청년한부모 자녀양육비를 지원합니다.",
+    "신청 기간은 상시신청입니다.",
+    "전국 읍면동 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "한부모가족 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

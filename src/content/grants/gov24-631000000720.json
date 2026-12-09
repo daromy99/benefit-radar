@@ -1,10 +1,10 @@
 {
   "agency": "울산광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "별도 서류 제출 없음"
+  ],
   "eligibility": [
     "임업·산림 공익직불지불금 전년도 수령자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b5fc5ba3a621ec8c",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "연 600천원/임가당(지역화폐 지급)입니다.",
+      "q": "지원금액은 얼마인가요?"
+    },
+    {
+      "a": "신청 없이 자격대상자에게 자동적으로 제공됩니다.",
+      "q": "어떻게 신청하나요?"
+    },
+    {
+      "a": "2026. 1월~12월입니다.",
+      "q": "사업기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임업인수당",
   "howToApply": [
-    "신청불필요"
+    "신청 없이 자격대상자에게 자동적으로 제공됩니다."
   ],
   "id": "gov24-631000000720",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +65,10 @@
   "sourceId": "631000000720",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "울산광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 임업인 수당 지급",
-    "신청 기간: 상시신청"
+    "임업인 수당은 임업·산림 공익직불지불금 전년도 수령자를 대상으로 합니다.",
+    "지원금액은 연 600천원이며 지역화폐로 임가당 지급됩니다.",
+    "별도의 서류 제출이나 신청 없이 자격대상자에게 자동으로 제공됩니다."
   ],
   "title": "임업인 수당",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

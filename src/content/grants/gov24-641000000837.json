@@ -1,10 +1,10 @@
 {
   "agency": "경기도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,22 +19,24 @@
     "cash",
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "경기도 누리집 공고상 필요한 지원서류 구비"
+  ],
   "eligibility": [
     "경기도 중소기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "39b0cc441c013af7",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "중소기업제품디자인지원",
   "howToApply": [
-    "기타 온라인신청"
+    "고시 공고에 신청서류 참고"
   ],
   "id": "gov24-641000000837",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +55,10 @@
   "sourceId": "641000000837",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도에서 안내하는 지원사업입니다.",
-    "지원 내용: 디자인 개발 : 산학연 협력을 통한 제품·시각·포장 디자인 개발 지원",
-    "신청 기간: 상시신청"
+    "경기도 중소기업을 대상으로 제품디자인 지원 사업을 진행합니다.",
+    "산학연 협력을 통해 제품, 시각, 포장 디자인 개발을 지원합니다.",
+    "신청 기간은 상시신청으로 진행됩니다."
   ],
   "title": "중소기업 제품디자인 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

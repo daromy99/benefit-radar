@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,29 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "청약서",
+    "사업체 사업자등록증(무등록 소상공인의 경우 사업소득원천징수 확인서류)",
+    "매출액 확인서류(사업체 재무제표, 부가세과세표준증명원 등)",
+    "법인등기부등본(법인만 해당)"
+  ],
   "eligibility": [
     "전남광주통합특별시 소재 연매출 3억원 이하 소상공인 사업자 중 노란우산공제 신규가입자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d2210ddf37690c0c",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "노란우산공제가입장려금지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "인터넷 가입(노란우산 사이트)",
+    "방문신청(중소기업중앙회, 은행)",
+    "은행 모바일앱"
   ],
   "id": "gov24-629000000196",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +60,10 @@
   "sourceId": "629000000196",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: 노란우산공제 신규가입연도 및 차기연도에 걸쳐 1년간 월 2만원씩, 최대 12회 적립 지원(최대 24만원)",
-    "신청 기간: 상시 신청(2026년 접수 마감)"
+    "노란우산공제 신규가입자를 대상으로 가입장려금을 지원합니다.",
+    "1년간 월 2만원씩 최대 12회, 최대 24만원을 적립 지원합니다.",
+    "상시 신청 가능하며 2026년에 접수가 마감됩니다."
   ],
   "title": "노란우산공제 가입장려금 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

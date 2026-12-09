@@ -1,10 +1,10 @@
 {
   "agency": "경상남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,31 @@
   ],
   "documents": [],
   "eligibility": [
-    "경남내 거주하며 잠수병 관련 질환으로 진료를 받은 도내 등록 잠수어업인"
+    "경남내 거주하는 도내 등록 잠수어업인",
+    "잠수병 관련 질환으로 진료를 받은 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c51e758dadad8410",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "월 4회까지 무상이며, 5회부터는 50%를 예산의 범위 내에서 지원합니다.",
+      "q": "진료비는 어떻게 지원되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "잠수어업인진료비지원",
   "howToApply": [
-    "방문신청"
+    "해당 연안시군 나잠어업 신고 및 잠수어업인증 발급",
+    "잠수어업인 진료기관 방문 및 진료"
   ],
   "id": "gov24-648000001056",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +61,10 @@
   "sourceId": "648000001056",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 국민건강보험법」,「의료급여법」에 따른 요양급여 대상자 중 외래진료에 따른 본인부담금을 예산의 범위 내에서 지원",
-    "신청 기간: 상시신청"
+    "경상남도 거주 및 등록된 잠수어업인을 대상으로 진료비를 지원합니다.",
+    "국민건강보험법 및 의료급여법에 따른 요양급여 대상자의 외래진료 본인부담금을 예산 범위 내에서 지원합니다.",
+    "지원금액은 월 4회까지 무상이며, 5회부터는 50%를 지원합니다."
   ],
   "title": "잠수어업인 진료비 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

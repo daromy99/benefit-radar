@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,24 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "관내거주 농업경영체등록 농업인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "732268d79f12e47c",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "농업인안전보험농가부담금지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청 (지역 농·축협)"
   ],
   "id": "gov24-645000000149",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +52,10 @@
   "sourceId": "645000000149",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 농업인안전보험 보험료 80% 지원",
-    "신청 기간: 상시신청"
+    "전북특별자치도에서 농업인안전보험 보험료의 80%를 지원합니다.",
+    "관내에 거주하며 농업경영체에 등록된 농업인이 신청할 수 있습니다.",
+    "상시로 지역 농·축협을 방문하여 신청할 수 있습니다."
   ],
   "title": "농업인 안전보험 농가부담금 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

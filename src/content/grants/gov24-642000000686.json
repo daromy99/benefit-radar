@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,25 +20,27 @@
   ],
   "documents": [],
   "eligibility": [
-    "강원특별자치도에 주소를 두고 어린이집에 신규 입소한 아동으로서,",
+    "강원특별자치도에 주소를 두고 어린이집에 신규 입소한 아동",
     "법정 저소득층 아동",
     "다문화보육료 지원아동",
     "장애아보육료 지원아동",
     "자녀가 2명 이상인 가구의 둘째 아 이상 아동",
     "부모 중 1명 이상이 장애인인 아동"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "3152259600b01839",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "어린이집입학준비금지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "시군구: 관할 시군청 문의",
+    "기타: 해당 어린이집"
   ],
   "id": "gov24-642000000686",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -57,10 +59,10 @@
   "sourceId": "642000000686",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 저소득층, 다자녀 가정의 둘째아 이상, 다문화 가정 아동, 장애아 입학준비금 지원",
-    "신청 기간: 상시신청"
+    "강원특별자치도에서 어린이집에 신규 입소하는 아동을 대상으로 입학준비금을 지원합니다.",
+    "지원 대상은 저소득층, 다자녀 가정 둘째아 이상, 다문화 가정, 장애아동 등입니다.",
+    "신청 기간은 상시신청이며, 관할 시군청 또는 해당 어린이집으로 방문하여 신청할 수 있습니다."
   ],
   "title": "어린이집 입학준비금 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

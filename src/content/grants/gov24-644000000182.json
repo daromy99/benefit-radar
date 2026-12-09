@@ -1,10 +1,10 @@
 {
   "agency": "충청남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,25 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "한우 사육농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d5a8f87ecd7754da",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "한우산업육성지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "시군 사정에 따라 읍면동 주민센터에서도 가능"
   ],
   "id": "gov24-644000000182",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "644000000182",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 한우 핵군우 농가 육성 : 한우 핵군우 농가에 IoT기반 발정·분만 관리시스템, 핵군우 생체촬영 및 판독비, 저능력 암소 조기도태 및 한우 맞춤형 우수정액 공급",
-    "신청 기간: 상시신청"
+    "충청남도는 한우산업 육성 지원사업을 상시 신청으로 받고 있습니다.",
+    "지원 대상은 한우 사육농가 등입니다.",
+    "방문 신청으로 접수하며, 시군 사정에 따라 읍면동 주민센터에서도 가능합니다."
   ],
   "title": "한우산업 육성 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

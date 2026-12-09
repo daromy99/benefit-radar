@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,24 @@
   ],
   "documents": [],
   "eligibility": [
-    "전남광주통합특별시에 새로 전입하는 북한이탈주민 및 생계위기 북한이탈주민"
+    "전남광주통합특별시에 새로 전입하는 북한이탈주민",
+    "생계위기 북한이탈주민",
+    "하나원퇴소 전남 초기 진입 북한이탈주민",
+    "타지역 거주 후 전남 신규진입 북한이탈주민",
+    "위기발생 취약계층"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "52ba678b227bd461",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "북한이탈주민정착지원금지급",
   "howToApply": [
-    "방문신청"
+    "전남하나센터 방문 신청"
   ],
   "id": "gov24-646000000129",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +55,10 @@
   "sourceId": "646000000129",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 전남광주통합특별시에 새로 전입하는 북한이탈주민에게 필수 전자제품 등 생계물품 지원",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시에 새로 전입하는 북한이탈주민에게 필수 전자제품 등 생계물품을 지원합니다.",
+    "하나원 퇴소 후 전남 초기 진입자, 타지역 거주 후 전남 신규 진입자, 위기발생 취약계층 등을 대상으로 합니다.",
+    "상시 신청이 가능하며 전남하나센터를 통해 방문 신청할 수 있습니다."
   ],
   "title": "북한이탈주민 전남 정착지원금 지급",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

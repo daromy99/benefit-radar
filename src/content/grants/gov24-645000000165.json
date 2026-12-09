@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,31 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "친환경농산물(유기, 무농약), 유기·무농약원료 가공식품, 취급자, 저탄소 인증을 받은 농업경영체 및 사업자"
+  "documents": [
+    "사업신청서",
+    "친환경 농산물 인증서 사본",
+    "저탄소 농축산물 인증서 사본",
+    "농업재배시설 인증의 경우 농업경영체등록확인서 첨부(별지 참조)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "친환경농산물(유기, 무농약) 인증을 받은 농업경영체 및 사업자",
+    "유기·무농약원료 가공식품 인증을 받은 농업경영체 및 사업자",
+    "취급자 인증을 받은 농업경영체 및 사업자",
+    "저탄소 인증을 받은 농업경영체 및 사업자"
+  ],
+  "enrichedHash": "9e127a29426528f4",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "친환경농산물등인증비용지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터 방문",
+    "신청서 및 구비서류 제출"
   ],
   "id": "gov24-645000000165",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +61,10 @@
   "sourceId": "645000000165",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: 친환경농산물, 유기·무농약 원료 가공식품, 취급자, 저탄소 인증을 받은 농가 및 단체에게 친환경농산물 등 인증 심사비 지원",
-    "신청 기간: 상시신청"
+    "전북특별자치도에서 친환경농산물 등 인증비용 지원 사업을 진행합니다.",
+    "친환경농산물, 유기·무농약 원료 가공식품, 취급자, 저탄소 인증을 받은 농가 및 단체에게 인증 심사비를 지원합니다.",
+    "신청기간은 상시신청이며, 거주지 관할 읍면동 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "친환경농산물 등 인증비용 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "신청일 기준 부부 모두 6개월 이상 옛 전남내 주민등록을 둔 두자녀 이상 가정",
-    "(옛 전남 22개 시군 대상 사업으로, 2026년 12월 31일 사업종료됨을 알려드립니다.(예산 소진시 조기 종료))"
+  "documents": [
+    "다둥이가정 육아용품 구입비 지원사업 신청서",
+    "신청인 신분증",
+    "주민등록등본",
+    "가족관계증명서(대리신청 또는 출생 신고 이후 별도 신청시)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "신청일 기준 부부 모두 6개월 이상 옛 전남 내 주민등록을 둔 두 자녀 이상 가정"
+  ],
+  "enrichedHash": "fd14608b75ca8c0f",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "두 자녀는 20만 원, 세 자녀 이상은 50만 원을 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "상시신청이며, 2026년 12월 31일 사업종료됩니다(예산 소진시 조기 종료).",
+      "q": "언제까지 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "다둥이가정육아용품구입비지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "거주지 관할 읍면동 주민센터에 방문하여 신청",
+    "정부 24 행복출산 원스톱 서비스를 통해 온라인 신청"
   ],
   "id": "gov24-646000000118",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +68,10 @@
   "sourceId": "646000000118",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 다둥이 가정(2자녀 이상) 육아용품 구입비 지원(두자녀 20만원, 세자녀 이상 50만원)",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시에서 다둥이 가정(2자녀 이상)을 대상으로 육아용품 구입비를 지원합니다.",
+    "지원금액은 두 자녀 가정은 20만 원, 세 자녀 이상 가정은 50만 원입니다.",
+    "상시 신청이 가능하며 2026년 12월 31일에 사업이 종료됩니다."
   ],
   "title": "다둥이가정 육아용품 구입비 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

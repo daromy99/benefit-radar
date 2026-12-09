@@ -1,10 +1,10 @@
 {
   "agency": "충청북도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,39 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "※ 2023년 1월 1일 이후 출생아 중 충청북도에 주민등록상 거주 중인 부 또는 모와 주소를 함께 둔 출생 아동"
+  "documents": [
+    "신분증",
+    "서비스 신청서 (대리인 신청의 경우 위임장 필요)",
+    "통장사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "2023년 1월 1일 이후 출생한 아동",
+    "충청북도에 주민등록상 거주 중인 부 또는 모와 주소를 함께 둔 출생 아동",
+    "출생 아동의 출생일에 도내 거주 중인 부 또는 모"
+  ],
+  "enrichedHash": "85992baa0f4f1dd3",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청으로 언제든지 신청 가능하나, 신청일 이전 회차는 지급하지 않습니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "총 1천만원이며, 연도별 출생 아동에 따라 회차별 지급 금액이 다릅니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출산육아수당지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "신청자격을 가진 보호자가 아동의 주민등록상 주소지 읍·면·동 행정복지센터에 방문합니다.",
+    "정부24 행복출산 통합신청서를 통해 아동수당, 첫만남이용권, 부모급여 등과 함께 신청할 수 있습니다.",
+    "부득이한 경우 보호자의 대리인이 위임장을 지참하여 신청할 수 있습니다."
   ],
   "id": "gov24-643000000156",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +69,10 @@
   "sourceId": "643000000156",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도에서 안내하는 지원사업입니다.",
-    "지원 내용: 1.신청대상 : 2023. 1. 1. 이후 출생한 아동 ",
-    "신청 기간: 상시신청"
+    "충청북도에서 2023년 1월 1일 이후 출생한 아동을 대상으로 출산육아수당을 지원합니다.",
+    "지원 금액은 총 1천만원이며, 연도별 출생 시기에 따라 지급 회차와 금액이 다릅니다.",
+    "신청 자격을 가진 보호자가 아동의 주민등록상 읍면동 행정복지센터에 방문하여 상시 신청할 수 있습니다."
   ],
   "title": "충청북도 출산육아수당 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

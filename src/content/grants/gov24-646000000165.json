@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,27 @@
   "eligibility": [
     "축산업 허가(등록)된 가금류 사육농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "528c596968c61e2d",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "보조 80%, 자담 20%입니다.",
+      "q": "지원 비율은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "가금류칼슘첨가제지원",
   "howToApply": [
-    "방문신청"
+    "해당 시군 축산부서 문의 및 방문 신청"
   ],
   "id": "gov24-646000000165",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +60,10 @@
   "sourceId": "646000000165",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 가금류 사료에 첨가하여 급여할 수 있는 칼슘첨가제 지원(보조 80%, 자담 20%)",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시에서 가금류 사육농가를 대상으로 칼슘첨가제를 지원합니다.",
+    "지원 비율은 보조 80%, 자담 20%로 구성됩니다.",
+    "신청은 상시 가능하며 시군 축산부서에 방문하여 신청할 수 있습니다."
   ],
   "title": "가금류 칼슘첨가제 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

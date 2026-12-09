@@ -1,10 +1,10 @@
 {
   "agency": "경기도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "신청일 기준 주민등록 상 주소지가 경기도인 만6~18세 어린이와 청소년"
+  "documents": [
+    "공인인증서 등록 혹은 간편인증을 통한 거주지 확인",
+    "실제 사용 중인 본인 교통카드 정보",
+    "환급받을 지역화폐 정보"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "신청일 기준 주민등록 상 주소지가 경기도인 만 6~18세 어린이와 청소년"
+  ],
+  "enrichedHash": "3f90699c4f3128a0",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "수시 접수입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "연 24만 원(분기별 6만 원) 한도로 지역화폐로 환급됩니다.",
+      "q": "얼마까지 지원받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "어린이청소년교통비지원",
   "howToApply": [
-    "기타 온라인신청"
+    "경기도 어린이 청소년 교통비 지원 포털(https://www.gbuspb.kr/childUserMain.do) 접속 후 온라인 신청"
   ],
   "id": "gov24-641000000139",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "641000000139",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 경기도에 거주하는 만6~18세 어린이와 청소년 중 본인명의의 교통카드를 이용한 수도권 대중교통(경기, 서울, 인천 버스 및 지하철) 실 사용액을 연 24만원(분기별 6만원) 한도 지역화폐로 환급 ",
-    "신청 기간: 수시 접수"
+    "경기도에 거주하는 만 6~18세 어린이와 청소년을 대상으로 교통비를 지원합니다.",
+    "수도권 대중교통 실사용액을 연 24만 원(분기별 6만 원) 한도 내에서 지역화폐로 환급합니다.",
+    "신청은 경기도 어린이 청소년 교통비 지원 포털을 통해 수시로 가능합니다."
   ],
   "title": "경기도 어린이청소년 교통비 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "대전광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "아동이 시에 주민등록 되어있고 친권자(부 또는 모)가 출생일기준 6개월 이상 시에 주민등록 되어 있을 것"
+  "documents": [
+    "신분증",
+    "가족관계증명서(필요시)",
+    "친권자 명의 통장사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "아동이 대전시에 주민등록이 되어 있을 것",
+    "친권자(부 또는 모)가 출생일 기준 6개월 이상 대전시에 주민등록이 되어 있을 것"
+  ],
+  "enrichedHash": "7aebee2efc10695d",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "거주지 관할 읍면동 주민센터에 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    },
+    {
+      "a": "0세~1세는 매월 15만 원, 2세는 매월 30만 원이 지급됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출산장려지원양육기본수당",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터에 방문하여 신청서 제출"
   ],
   "id": "gov24-630000000124",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +66,10 @@
   "sourceId": "630000000124",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대전광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ◎ 대전형 양육기본수당 지원 ",
-    "신청 기간: 상시신청"
+    "대전형 양육기본수당 지원 사업은 대전시 거주 0세부터 2세 영유아의 친권자를 대상으로 합니다.",
+    "0세에서 1세는 매월 15만 원, 2세는 매월 30만 원을 지급합니다.",
+    "거주지 관할 읍면동 주민센터에 방문하여 상시 신청할 수 있습니다."
   ],
   "title": "출산장려 지원(대전형 양육기본수당)",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

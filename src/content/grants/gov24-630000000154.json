@@ -1,10 +1,10 @@
 {
   "agency": "대전광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "무농약․유기농산물 인증농가로서, 1천㎡이상의 농지를 경작하는 자 또는 농업경영을 통한 농산물의 연간 판매액이 120만원 이상인 자"
+  "documents": [
+    "친환경농산물 인증농가 지원사업 신청서 1부.",
+    "국립농산물품질관리원장 또는 민간인증기관의장이 교부한 친환경농산물 인증서 사본 1부.",
+    "인증 수수료 납부 영수증 1부."
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "무농약·유기농산물 인증농가로서 1천㎡ 이상의 농지를 경작하는 자",
+    "또는 농업경영을 통한 농산물의 연간 판매액이 120만원 이상인 자",
+    "수경(양액)재배, 버섯, 콩나물 재배 등의 인증농가"
+  ],
+  "enrichedHash": "6d3ff5bb7c9e172e",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "친환경농산물 인증농가에 대한 인증수수료 및 토양·수질 검사비의 실 소요금액 전액을 지원하며, 유기가공품 품질인증 수수료 비용도 지원 가능합니다.",
+      "q": "어떤 비용을 지원받을 수 있나요?"
+    },
+    {
+      "a": "상시신청이 가능합니다.",
+      "q": "신청은 언제 할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "친환경농산물인증농가지원",
   "howToApply": [
-    "방문신청"
+    "주소지 자치구 농정부서에 방문하여 신청"
   ],
   "id": "gov24-630000000154",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +65,10 @@
   "sourceId": "630000000154",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대전광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 사업내용 : 친환경농산물 인증농가에 대한 인증수수료 및 토양·수질 검사비 지원",
-    "신청 기간: 상시신청"
+    "대전광역시에서 친환경 농산물 인증 농가를 대상으로 인증수수료와 토양·수질 검사비를 지원합니다.",
+    "무농약·유기농산물 인증을 받고 일정 기준을 충족하는 농가 등이 지원 대상에 해당합니다.",
+    "신청 기간은 상시 신청이며, 주소지 자치구 농정부서에 방문하여 신청할 수 있습니다."
   ],
   "title": "친환경 농산물 인증 농가 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

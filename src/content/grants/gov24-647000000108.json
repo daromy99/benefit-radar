@@ -1,10 +1,10 @@
 {
   "agency": "경상북도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,21 +20,30 @@
   ],
   "documents": [],
   "eligibility": [
-    "세자녀 이상 가족 진료비 지원",
-    "도내 주소지를 둔 세자녀 이상 가족 중 막내가 13세미만의 자녀가 있는 가족 전원"
+    "도내 주소지를 둔 세자녀 이상 가족",
+    "막내가 13세 미만의 자녀가 있는 가족 전원"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "95e55244bfa00590",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "의료기관 이용 시 진료비 본인부담금을 1가구 연간 5만원 이내로 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "경상북도세자녀이상가족진료비지원모자보건",
   "howToApply": [
-    "방문신청"
+    "주소지 보건소 방문 신청"
   ],
   "id": "gov24-647000000108",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +62,10 @@
   "sourceId": "647000000108",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 세자녀 이상 가족 진료비 지원",
-    "신청 기간: 상시신청"
+    "경상북도에 주소지를 둔 세자녀 이상 가족을 대상으로 진료비를 지원합니다.",
+    "막내가 13세 미만인 자녀가 있는 가족 전원이 지원 대상에 해당합니다.",
+    "의료기관 이용 시 진료비 본인부담금을 1가구 연간 5만원 이내로 지원합니다."
   ],
   "title": "경상북도세자녀이상가족진료비지원(모자보건)",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

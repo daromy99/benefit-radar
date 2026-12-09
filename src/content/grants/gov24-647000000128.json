@@ -1,10 +1,10 @@
 {
   "agency": "경상북도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,33 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "친환경인증 농산물, 유기가공식품, 무농약원료가공식품 생산 농업인, 농업법인"
+  "documents": [
+    "사업신청서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "친환경인증 농산물, 유기가공식품, 무농약원료가공식품 생산 농업인 및 농업법인"
+  ],
+  "enrichedHash": "0f1170b60f4652fc",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "건당 5,000원 한도입니다.",
+      "q": "지원 기준이 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "친환경농산물판로확대지원",
   "howToApply": [
-    "방문신청"
+    "관할 군청 또는 읍면동사무소 방문 신청"
   ],
   "id": "gov24-647000000128",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +61,10 @@
   "sourceId": "647000000128",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상: 친환경인증 농산물, 유기가공식품, 무농약원료가공식품 생산 농업인 및 농업법인",
-    "신청 기간: 상시신청"
+    "친환경 농산물 판로 확대 지원 사업은 경상북도에서 주관합니다.",
+    "친환경인증 농산물 등의 직거래 택배비 일부를 지원합니다.",
+    "상시신청으로 진행되며 관할 군청이나 읍면동사무소에 방문하여 신청할 수 있습니다."
   ],
   "title": "친환경 농산물 판로 확대 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

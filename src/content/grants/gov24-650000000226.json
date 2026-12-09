@@ -1,10 +1,10 @@
 {
   "agency": "제주특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,24 +16,42 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "취업자립촉진비 신청서 1부",
+    "해당년도 진단서 1부",
+    "의료급여증 또는 건강보험증 사본 1부",
+    "재직증명서 1부",
+    "본인 통장사본 1부",
+    "주민등록등본 1부",
+    "개인정보제공동의서 1부"
+  ],
   "eligibility": [
     "정신건강복지센터, 중독관리통합지원센터에 등록된 자",
-    "해당년도 기준 중위 소득 150%이하인 자",
-    "정신장애인 등급을 받은자, 조현병, 분열 및 망상장애,기분장애를 가진 정신질환자"
+    "해당년도 기준 중위 소득 150% 이하인 자",
+    "정신장애인 등급을 받은 자, 조현병, 분열 및 망상장애, 기분장애를 가진 정신질환자",
+    "3개월 이상 취업을 유지한 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "90c11fcdf533dc08",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "월 225,000원씩 연 최대 6개월간 지급합니다.",
+      "q": "지원 금액과 기간은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "정신질환자취업자립촉진비지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 보건소 방문 신청"
   ],
   "id": "gov24-650000000226",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +70,10 @@
   "sourceId": "650000000226",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "제주특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 정신장애인 등급을 받은 자 및 조현병, 분열 및 망상장애, 기분(정동)장애를 가진 정신질환자 중 3개월 이상 취업을 유지한자 ",
-    "신청 기간: 상시신청"
+    "제주특별자치도에서 정신질환자의 취업자립촉진비를 지원합니다.",
+    "3개월 이상 취업을 유지한 대상자에게 월 225,000원씩 연 최대 6개월간 지급합니다.",
+    "거주지 관할 보건소에 방문하여 상시 신청할 수 있습니다."
   ],
   "title": "정신질환자 취업자립촉진비 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

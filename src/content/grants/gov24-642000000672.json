@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "도내 18개 시군에서 면허를 받아 영업중인 택시(법인/개인)운송사업자"
+  "documents": [
+    "지급청구서 (개인택시 춘천시 지부, 법인택시 업체)",
+    "운행대수 현황 (개인택시 춘천시 지부, 법인택시 업체)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "도내 18개 시군에서 면허를 받아 영업 중인 택시(법인/개인)운송사업자"
+  ],
+  "enrichedHash": "571deb6f075c0911",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "택시 1대당 월 14천원 지급(도비 기준)되며, 시군재정 여건에 따라 상향될 수 있습니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "택시요금카드수수료지원",
   "howToApply": [
-    "방문신청"
+    "관할 시군 교통부서에 보조금 교부신청서 제출 (방문 신청)",
+    "법인택시 회사 또는 개인택시조합을 통해 신청"
   ],
   "id": "gov24-642000000672",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +65,10 @@
   "sourceId": "642000000672",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원내용 : 도내에서 영업중인 택시(법인/개인)운송사업자에게 승객의 택시요금 카드결제에 따른 카드수수료 일부 지원",
-    "신청 기간: 상시신청"
+    "강원특별자치도는 도내에서 영업 중인 택시운송사업자를 대상으로 카드수수료 일부를 지원합니다.",
+    "택시 1대당 월 14천원을 지급하며, 지원기준은 시군재정 여건에 따라 상향될 수 있습니다.",
+    "상시 신청이 가능하며, 관할 시군 교통부서에 방문하여 보조금 교부신청서를 제출하면 됩니다."
   ],
   "title": "택시요금 카드수수료 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

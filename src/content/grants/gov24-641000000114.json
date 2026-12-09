@@ -1,10 +1,10 @@
 {
   "agency": "경기도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,29 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "기초생활수급자 및 기타의료급여자"
+  "documents": [
+    "장기요양인정신청서",
+    "의사소견서",
+    "본인신분증(본인인 경우)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "기초생활수급자 및 기타의료급여자 중 장기요양 등급자"
+  ],
+  "enrichedHash": "a043c31a8a5af900",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "노인장기요양재가급여지원",
   "howToApply": [
-    "방문신청"
+    "건강보험공단 관할 지사 방문 신청",
+    "우편 신청",
+    "팩스 신청",
+    "인터넷 신청(www.longtermcare.or.kr)"
   ],
   "id": "gov24-641000000114",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +59,10 @@
   "sourceId": "641000000114",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 기초생활수급자 및 기타의료급여수급자 중 장기요양 등급자에게 재가서비스 이용비 지원",
-    "신청 기간: 상시신청"
+    "경기도에서 기초생활수급자 및 기타의료급여수급자 중 장기요양 등급자에게 재가서비스 이용비를 지원합니다.",
+    "신청 기간은 상시신청입니다.",
+    "건강보험공단 관할 지사 방문, 우편, 팩스, 인터넷을 통해 신청할 수 있습니다."
   ],
   "title": "노인장기요양 재가급여 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

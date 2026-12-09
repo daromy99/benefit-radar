@@ -1,10 +1,10 @@
 {
   "agency": "대전광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,24 +16,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "성적 증명서",
+    "자격증 및 어학 증빙자료",
+    "자기소개서"
+  ],
   "eligibility": [
     "대전광역시에 소재 학교에 재학하며 학교장 추천을 받은 학생",
-    "고등학생 : 2~3학년, 직전 1년 종합내신성적 평균 2등급 이내",
-    "대학생 : 2학년 이상 학생, 3.5이상(4.5만점), 3.3이상(4.3만점) 또는 백분위 87점 이상"
+    "고등학생: 2~3학년, 직전 1년 종합내신성적 평균 2등급 이내",
+    "대학생: 2학년 이상 학생, 3.5이상(4.5만점), 3.3이상(4.3만점) 또는 백분위 87점 이상"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "82244986e5e895f5",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "대전청년내일재단 홈페이지(www.dhrdf.or.kr)에서 온라인 신청 후 재단에 증빙서류를 우편 제출해야 합니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "성취장학금장학생선발",
   "howToApply": [
-    "기타 온라인신청||직접입력"
+    "온라인 신청 (대전청년내일재단 : www.dhrdf.or.kr)",
+    "온라인 신청 후 재단에 증빙서류 우편 제출"
   ],
   "id": "gov24-630000000116",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +66,10 @@
   "sourceId": "630000000116",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대전광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 학업 성취도가 높고 발전 의지를 갖춘 학생(고등학생, 대학생)",
-    "신청 기간: 상시신청"
+    "대전광역시는 학업 성취도가 높고 발전 의지를 갖춘 고등학생 및 대학생을 대상으로 성취 장학금 장학생을 선발합니다.",
+    "신청 기간은 상시신청이며, 온라인 신청 후 재단에 증빙서류를 우편 제출해야 합니다.",
+    "지원 대상은 대전광역시 소재 학교에 재학하며 학교장 추천을 받은 학생입니다."
   ],
   "title": "성취 장학금 장학생 선발",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

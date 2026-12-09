@@ -1,10 +1,10 @@
 {
   "agency": "경기도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,20 @@
   "eligibility": [
     "택시 카드결제기를 부착하고 택시요금을 카드로 지불하는 법인 및 개인택시"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7bc115d87fcc1871",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "택시카드결제수수료지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "시군구: 관할 군청 방문",
+    "기타: 법인 및 개인택시 조합"
   ],
   "id": "gov24-641000000121",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +52,10 @@
   "sourceId": "641000000121",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 소액결제액(15천원 이하) 수수료 지원",
-    "신청 기간: 상시신청"
+    "경기도에서 택시 카드결제 수수료를 지원하는 사업입니다.",
+    "택시 카드결제기를 부착하고 요금을 카드로 지불하는 법인 및 개인택시가 대상입니다.",
+    "소액결제액(15천원 이하)의 수수료를 지원합니다."
   ],
   "title": "택시 카드결제 수수료 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

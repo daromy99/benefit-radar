@@ -1,10 +1,10 @@
 {
   "agency": "경기도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,22 +17,42 @@
     "cash",
     "housing"
   ],
-  "documents": [],
-  "eligibility": [
-    "경기도에 주민등록을 두고 주택법 제2조(정의) 제2호의‘단독주택’및 제3호 ‘공동주택’에 거주 중인 기초생활보장수급자와 차상위계층"
+  "documents": [
+    "보험금청구서",
+    "신분증",
+    "기초생활수급자, 차상위계층 확인 서류",
+    "소방서 사고추산액 자료"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "경기도에 주민등록을 둔 자",
+    "주택법 제2조(정의) 제2호의 '단독주택' 및 제3호 '공동주택'에 거주 중인 자",
+    "기초생활보장수급자 및 차상위계층"
+  ],
+  "enrichedHash": "9276aca3c443de52",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "'25. 12. 18. ~ ’26. 12. 17. / 1년간입니다.",
+      "q": "보험 가입 기간은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "취약계층주택화재안심보험지원",
   "howToApply": [
-    "직접입력"
+    "주택화재 안심보험 사고접수센터를 통해 개인별로 접수합니다.",
+    "TEL. 1660-1039",
+    "FAX. 02-6455-4833",
+    "e-mail : plan24@plan24ins.co.kr",
+    "카카오채널 : 플랜이십사"
   ],
   "id": "gov24-641000000852",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +71,10 @@
   "sourceId": "641000000852",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도에서 안내하는 지원사업입니다.",
-    "지원 내용: - 가입기간 : ’25. 12. 18. ~ ’26. 12. 17. / 1년간 ",
-    "신청 기간: 상시신청"
+    "경기도는 취약계층 주택화재 안심보험 지원사업을 상시신청으로 운영합니다.",
+    "경기도에 주민등록을 두고 단독주택이나 공동주택에 거주하는 기초생활보장수급자와 차상위계층이 지원대상입니다.",
+    "화재가구 최대 3,000만원, 가재도구 최대 700만원 등의 보장내용이 포함되어 있습니다."
   ],
   "title": "경기도 취약계층 주택화재 안심보험 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

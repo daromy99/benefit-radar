@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,21 +18,28 @@
   ],
   "documents": [],
   "eligibility": [
-    "도내 허가‧등록된 축산관련시설, 축산단지, 종축장, 부화장, 규모이상 축산농가(소 50두, 돼지 1천두, 닭·오리 3천수 이상), 소규모 농장",
-    "※ 지원제외 : 구제역·AI·ASF 등 방역규정 위반 과태료 처분 농가"
+    "도내 허가‧등록된 축산관련시설",
+    "축산단지",
+    "종축장",
+    "부화장",
+    "규모이상 축산농가 (소 50두, 돼지 1천두, 닭·오리 3천수 이상)",
+    "소규모 농장"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "enrichedHash": "cc4ab274eea967b7",
+  "exclusions": [
+    "구제역·AI·ASF 등 방역규정 위반 과태료 처분 농가"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "농가차단방역용소독시설장비지원",
   "howToApply": [
-    "방문신청"
+    "해당 시군 동물방역부서 문의",
+    "방문 신청"
   ],
   "id": "gov24-642000000727",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +58,10 @@
   "sourceId": "642000000727",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 차량·출입자 소독시설, 출입구 차단시설 등 방역시설 및 방역장비 지원(자부담 50%)",
-    "신청 기간: 상시신청"
+    "강원특별자치도에서 농가 차단방역용 소독시설 장비 지원 사업을 진행합니다.",
+    "차량·출입자 소독시설 및 출입구 차단시설 등의 방역시설과 장비를 지원하며 자부담은 50%입니다.",
+    "상시신청이 가능하며 해당 시군 동물방역부서에 방문하여 신청할 수 있습니다."
   ],
   "title": "농가 차단방역용 소독시설 장비 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

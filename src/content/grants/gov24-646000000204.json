@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "(지원대상) 연매출 3억원 이하 구 전라남도 소상공인 중 노란우산 공제 신규 가입자"
+  "documents": [
+    "노란우산공제 청약서",
+    "사업자등록증 사본",
+    "법인등기부등본(법인의 경우)",
+    "사업체 재무제표 또는 부가세과세표준증명원 등 매출액을 확인할 수 있는 서류"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "연매출 3억원 이하 구 전라남도 지역 소상공인 중 노란우산 공제 신규 가입자"
+  ],
+  "enrichedHash": "2a23ef66a8ab9236",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "공제부금 납입시 월 3만원, 최대 36만원이 추가 적립됩니다.",
+      "q": "장려금은 얼마동안, 얼마씩 지원되나요?"
+    },
+    {
+      "a": "상시신청이며, 매년 1월부터 신규가입자 대상으로 연말까지 지원합니다. 단, 시군별 사업비 소진 시 연중 조기 마감될 수 있습니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "소상공인공제노란우산공제가입희망장려금지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "노란우산공제 가입 시 지원신청서 함께 작성 제출",
+    "온라인 신청: https://www.8899.or.kr/",
+    "방문 신청: 중소기업중앙회 지역본부 또는 시중 은행"
   ],
   "id": "gov24-646000000204",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +69,10 @@
   "sourceId": "646000000204",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: 전남광주통합특별시(구 전라남도) 노란우산 가입장려금",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시(구 전라남도)의 노란우산 공제 신규 가입 소상공인에게 가입장려금을 지원합니다.",
+    "연매출 3억원 이하의 조건에 해당하는 신규 가입자는 공제부금 납입 시 월 3만원씩 최대 36만원의 장려금을 추가로 적립받을 수 있습니다.",
+    "상시신청이 가능하며, 중소기업중앙회 지역본부, 시중 은행 또는 온라인을 통해 신청할 수 있습니다."
   ],
   "title": "소상공인공제(노란우산공제) 가입(희망)장려금 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

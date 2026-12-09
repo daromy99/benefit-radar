@@ -1,10 +1,10 @@
 {
   "agency": "경기도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,21 @@
   ],
   "documents": [],
   "eligibility": [
-    "논이용사료작물 재배지원 : 겨울철 조사료 생산에 동의한 임차 농경지(논)를 확보 하고 조사료 사용자(축산농가 등)와 공급계약을 체결한 조사료 생산농가"
+    "겨울철 조사료 생산에 동의한 임차 농경지(논)를 확보한 조사료 생산농가",
+    "조사료 사용자(축산농가 등)와 공급계약을 체결한 조사료 생산농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "6941f0862704618d",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "논이용사료작물재배지원사업",
   "howToApply": [
-    "방문신청"
+    "수요조사 기간에 시군구 방문 신청"
   ],
   "id": "gov24-641000000133",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +51,10 @@
   "sourceId": "641000000133",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도에서 안내하는 지원사업입니다.",
-    "지원 내용: 국내산 조사료 생산확대를 위해 논을 활용한 사료작물 재배 시 장려금 지원",
-    "신청 기간: 상시신청"
+    "국내산 조사료 생산을 확대하기 위해 논을 활용해 사료작물을 재배하는 농가에 장려금을 지원합니다.",
+    "겨울철 조사료 생산에 동의한 임차 농경지(논)를 확보하고 공급계약을 체결한 조사료 생산농가가 대상입니다.",
+    "신청 기간은 상시 신청이며, 수요조사 기간에 시군구에 방문하여 신청할 수 있습니다."
   ],
   "title": "논이용 사료작물 재배지원사업",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "충청남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "주민등록초본 1부",
+    "개인정보 수집 이용동의서 1부",
+    "국민행복카드 임신출산 진료비 소진 확인서 1부",
+    "진료비 및 약제비 등 진료확인서, 영수증 등 증빙서류",
+    "신청자 명의 통장사본 1부"
+  ],
   "eligibility": [
     "신청일 기준 6개월 이상 충청남도 주민등록 거주 중인 2자녀 이상 출산(유산·사산 포함) 산모"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f6a4dfc5e6952da2",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "다자녀맘산후건강관리지원",
   "howToApply": [
-    "방문신청"
+    "보건소 방문 신청 (출산 후 1년 이내 신청 및 진료, 분만당일 제외)"
   ],
   "id": "gov24-644000000187",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +58,10 @@
   "sourceId": "644000000187",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 산후 모든 진료비 및 약제치료재료 구입비 본인부담금 지원(최대 20만원)",
-    "신청 기간: 상시신청"
+    "충청남도는 다자녀 맘 산후 건강관리 지원 사업을 상시 신청 받고 있습니다.",
+    "신청일 기준 6개월 이상 충청남도에 거주한 2자녀 이상 출산 산모가 대상입니다.",
+    "산후 진료비 및 약제치료재료 구입비 본인부담금을 최대 20만 원까지 지원합니다."
   ],
   "title": "다자녀 맘 산후 건강관리 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

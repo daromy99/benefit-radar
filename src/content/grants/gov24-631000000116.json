@@ -1,10 +1,10 @@
 {
   "agency": "울산광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "수련회 실시 확인서",
+    "대학교 등록금 영수증",
+    "통장사본 등"
+  ],
   "eligibility": [
     "보호대상아동(보호연장아동 포함) 중 가정위탁보호 결정을 받은 아동"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "289144c5b567d266",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "주소지 읍면동 행정복지센터에 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "가정위탁아동보호지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "주소지 읍면동 행정복지센터 방문신청"
   ],
   "id": "gov24-631000000116",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "631000000116",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "울산광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 양육보조금 : 1인당 월 42만원 지원",
-    "신청 기간: 상시신청"
+    "울산광역시에서 가정위탁아동 보호를 위한 지원사업을 상시 신청받고 있습니다.",
+    "양육보조금, 수련회경비, 학습보조비, 자립정착금, 학비, 아동용품구입비 등을 지원합니다.",
+    "지원 희망자는 주소지 읍면동 행정복지센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "가정위탁아동 보호 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

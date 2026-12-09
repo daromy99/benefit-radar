@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,25 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신청서",
+    "긴급 위기 사유 증명 서류"
+  ],
   "eligibility": [
     "소득기준(기준중위소득 75% 이하) 초과로 긴급복지 지원사업(국고) 지원을 받지 못하는 기준중위소득 85% 이하의 위기가구"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "9fb6e94bf9e4be4c",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "차상위긴급복지지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터에 방문 신청"
   ],
   "id": "gov24-642000000691",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "642000000691",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 위기가구에 생계비, 의료비, 주거비 등 일시 지원",
-    "신청 기간: 상시신청"
+    "소득기준 초과로 국고 긴급복지 지원을 받지 못하는 기준중위소득 85% 이하의 위기가구를 지원합니다.",
+    "생계비, 의료비, 주거비 등을 일시적으로 지원합니다.",
+    "거주지 관할 읍면동 주민센터에 방문하여 상시로 신청할 수 있습니다."
   ],
   "title": "강원특별자치도 차상위 긴급복지지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

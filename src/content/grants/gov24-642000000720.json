@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,33 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "축산농가 도우미 이용 신청서"
+  ],
   "eligibility": [
     "축산업 등록농가(한우, 낙농, 양돈, 양계 등)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "07b77afaf2e5f0ec",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "도비 15%, 시군비 35%, 자부담 50%의 조건이며, 축산농가 도우미 이용 시 인건비 50%가 보조됩니다.",
+      "q": "지원 조건과 보조 비율은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "축산농가전문도우미지원",
   "howToApply": [
-    "방문신청"
+    "축종별 협회 또는 작목반 및 축산업협동조합에 방문 신청"
   ],
   "id": "gov24-642000000720",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +61,10 @@
   "sourceId": "642000000720",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 축산농가에 전문도우미 지원을 통한 축산농가 복지 증진 및 축산후계자 양성",
-    "신청 기간: 상시신청"
+    "강원특별자치도에서 축산농가 복지 증진 및 축산후계자 양성을 위한 축산농가 전문도우미 지원사업을 진행합니다.",
+    "축산업 등록농가(한우, 낙농, 양돈, 양계 등)를 대상으로 축산농가 도우미 이용 시 인건비 50%를 보조합니다.",
+    "상시로 신청할 수 있으며, 축종별 협회 또는 작목반 및 축산업협동조합에 방문하여 신청하면 됩니다."
   ],
   "title": "축산농가 전문도우미 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

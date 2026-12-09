@@ -1,10 +1,10 @@
 {
   "agency": "울산광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "연매출액 3억원 이하 신규․무등록* 소상공인"
+  "documents": [
+    "지원신청서",
+    "재무제표 부가가치세과세표준증명원 등 최근 1년 매출액 서류"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "연매출액 3억원 이하 신규 및 무등록 소상공인"
+  ],
+  "enrichedHash": "fec2dc570a95b97b",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "연매출액 3억원 이하 소상공인에 대해 매월 공제부금 납입시마다 1만원씩 장려금 적립을 지원합니다.",
+      "q": "지원 내용은 무엇인가요?"
+    },
+    {
+      "a": "052-283-4323(내선번호 2391)로 문의할 수 있습니다.",
+      "q": "문의처는 어디인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "노란우산공제희망장려금지원",
   "howToApply": [
-    "방문신청"
+    "중소기업중앙회 울산공제사업센터 방문신청 (울산 북구 산업로 915 울산경제진흥원 5층)"
   ],
   "id": "gov24-631000000137",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +68,10 @@
   "sourceId": "631000000137",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "울산광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: 연매출액 3억원 이하 소상공인에 대해 매월 공제부금 납입시마다 1만원씩 장려금 적립 지원",
-    "신청 기간: 상시신청"
+    "연매출액 3억원 이하 소상공인을 대상으로 노란우산공제 희망장려금을 지원합니다.",
+    "매월 공제부금 납입 시마다 1만원씩 장려금 적립을 지원합니다.",
+    "신청은 상시 가능하며 중소기업중앙회 울산공제사업센터로 방문하여 접수할 수 있습니다."
   ],
   "title": "노란우산공제 희망장려금 지원",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

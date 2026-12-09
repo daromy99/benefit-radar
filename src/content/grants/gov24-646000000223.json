@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,31 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "장애인(중증, 경증), 다자녀가정(미성년자녀 2명이상), 국가보훈대상자(1급~7급), 기초생활수급자",
-    "평일 비수기 5인실에 한하여 숙박시설 사용료 감면"
+  "documents": [
+    "장애인등록증",
+    "복지카드",
+    "가족관계증명서",
+    "신분증 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "장애인(중증, 경증)",
+    "다자녀가정(미성년자녀 2명이상)",
+    "국가보훈대상자(1급~7급)",
+    "기초생활수급자",
+    "평일 비수기 5인실에 한하여 숙박시설 사용료 감면 대상"
+  ],
+  "enrichedHash": "82f8460e94ba4135",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "완도자연휴양림숙박시설숲속의집이용료감면",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "숲나들e 누리집 또는 완도자연휴양림 관리실 방문을 통해 숙박시설 예약 및 감면 신청"
   ],
   "id": "gov24-646000000223",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +62,10 @@
   "sourceId": "646000000223",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 완도자연휴양림 숙박시설(숲속의 집) 사용료 감면 (장애인(중증, 경증), 다자녀가정(미성년자녀 2명이상), 국가보훈대상자(1급~7급), 기초생활수급자)",
-    "신청 기간: 상시신청"
+    "완도자연휴양림 숙박시설(숲속의 집) 이용료 감면 사업입니다.",
+    "평일 비수기 숲속의 집 5인실에 한하여 사용료가 감면됩니다.",
+    "상시신청으로 진행되며 공식 공고에서 최종 확인이 필요합니다."
   ],
   "title": "완도자연휴양림 숙박시설(숲속의 집) 이용료 감면",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

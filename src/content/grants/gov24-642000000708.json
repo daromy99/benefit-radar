@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "해난어업인"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "해난어업인",
+    "지원 당해연도 1월 1일 현재 사망 또는 실종된지 만 30년이 경과되지 아니한 유가족",
+    "강원도 내에 1년 이상 거주하고 생계를 같이하는 유가족 중 1세대"
+  ],
+  "enrichedHash": "4ef35cf458799d8d",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "해난어업인생활안정비지급",
   "howToApply": [
-    "방문신청"
+    "관할 시군청 해양수산과 문의 방문"
   ],
   "id": "gov24-642000000708",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +54,10 @@
   "sourceId": "642000000708",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 해난어업인 유가족 생활안정비(500천원) 지급",
-    "신청 기간: 상시신청"
+    "강원특별자치도에서 해난어업인 유가족 생활안정비 500천원을 지급합니다.",
+    "신청 기간은 상시신청입니다.",
+    "관할 시군청 해양수산과로 방문하여 신청할 수 있습니다."
   ],
   "title": "해난어업인 생활안정비 지급",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

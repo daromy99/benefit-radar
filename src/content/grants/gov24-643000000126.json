@@ -1,10 +1,10 @@
 {
   "agency": "충청북도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-10",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,24 +20,25 @@
   ],
   "documents": [],
   "eligibility": [
-    "공고일 현재 1년 이상 주소를 둔 도민 및 도민의 자녀 중 장애학생(초등,중등,고등,대학생 / 휴학생 제외)",
+    "공고일 현재 1년 이상 주소를 둔 도민 및 도민의 자녀 중 장애학생 (초등, 중등, 고등, 대학생)",
+    "휴학생 제외",
     "성적(실적)50%+소득수준50%",
-    "학업분야 : 고등, 대학 재학생",
-    "예체능 분야 : 도대회 이상 입상자(필수)",
-    "기타분야 : 특정분야에서 뛰어난 능력을 지닌 자(발명, 특허 등)"
+    "학업분야: 고등, 대학 재학생",
+    "예체능 분야: 도대회 이상 입상자(필수)",
+    "기타분야: 특정분야에서 뛰어난 능력을 지닌 자(발명, 특허 등)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "32289ff2043d37a3",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "충북인재장학금지원곰두리",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "충북인재평생교육진흥원 홈페이지 온라인 신청 (http://www.chrdf.or.kr/home/main.do)"
   ],
   "id": "gov24-643000000126",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-09",
+  "lastSeenAt": "2026-12-10",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -56,10 +57,10 @@
   "sourceId": "643000000126",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 장학금 지급 : 초 50만원, 중 70만원, 고 100만원, 대 200만원",
-    "신청 기간: 상시신청"
+    "충북인재평생교육진흥원에서 충북인재 장학금 지원(곰두리) 사업의 상시신청을 받고 있습니다.",
+    "공고일 현재 1년 이상 주소를 둔 도민 및 도민의 자녀 중 장애학생(휴학생 제외)을 대상으로 합니다.",
+    "장학금은 초등학생 50만원, 중학생 70만원, 고등학생 100만원, 대학생 200만원이 지급됩니다."
   ],
   "title": "충북인재 장학금 지원(곰두리)",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }
