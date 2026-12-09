@@ -18,6 +18,8 @@ export interface Subscriber {
   email: string;
   region: string;
   target_group: string;
+  /** 0002 마이그레이션에서 추가. '전체' 또는 BENEFIT_TYPES 쉼표 구분 값. 구버전 행은 없을 수 있다. */
+  benefit_types?: string | null;
   verified: number;
   verify_token: string;
   unsubscribe_token: string;

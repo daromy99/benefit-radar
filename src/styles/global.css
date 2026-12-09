@@ -115,6 +115,41 @@
   color: #fff;
 }
 
+/* 구독 폼: 체크박스 칩 (대상·혜택 유형 다중 선택). 체크박스는 그대로 보여 접근성을 유지한다. */
+.chip-check {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 2.75rem;
+  padding: 0.35rem 0.9rem;
+  border-radius: 999px;
+  border: 1px solid var(--color-line);
+  background: #fff;
+  color: var(--color-ink);
+  font-size: 0.92rem;
+  font-weight: 600;
+  cursor: pointer;
+  user-select: none;
+}
+.chip-check:hover {
+  border-color: var(--color-brand-500);
+}
+.chip-check input[type="checkbox"] {
+  width: 1rem;
+  height: 1rem;
+  margin: 0;
+  accent-color: var(--color-brand-600);
+}
+.chip-check:has(input:checked) {
+  background: var(--color-brand-50);
+  border-color: var(--color-brand-600);
+  color: var(--color-brand-900);
+}
+.chip-check:has(input:focus-visible) {
+  outline: 2px solid var(--color-brand-500);
+  outline-offset: 2px;
+}
+
 /* ---------- 상태 배지 (색 + 텍스트로 구분) ---------- */
 .status-badge {
   display: inline-flex;

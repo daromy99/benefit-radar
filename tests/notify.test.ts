@@ -10,7 +10,7 @@ const D3 = '2026-12-08';
 
 function subscriber(over: Partial<Subscriber> = {}): Subscriber {
   return {
-    id: 1, email: 'a@example.com', region: '서울', target_group: 'youth', verified: 1,
+    id: 1, email: 'a@example.com', region: '서울', target_group: 'youth', benefit_types: '전체', verified: 1,
     verify_token: 'v'.repeat(64), unsubscribe_token: 'u'.repeat(64),
     created_at: '2026-12-01T00:00:00.000Z', verified_at: '2026-12-01T00:00:00.000Z',
     last_sent_at: null, last_notified_on: null, ...over,
@@ -26,6 +26,23 @@ describe('matchesSubscriber', () => {
     expect(matchesSubscriber(seoul, '부산', 'youth')).toBe(false);
     expect(matchesSubscriber(seoul, '전체', '전체')).toBe(true);
     expect(matchesSubscriber(seoul, '서울', 'senior')).toBe(false);
+  });
+
+  it('다중 대상: 고른 대상 중 하나라도 공고에 있으면 통과', () => {
+    const g = grant({ audiences: ['worker', 'parent'] });
+    expect(matchesSubscriber(g, '전체', 'parent,senior')).toBe(true);
+    expect(matchesSubscriber(g, '전체', 'worker,parent')).toBe(true);
+    expect(matchesSubscriber(g, '전체', 'senior,youth')).toBe(false);
+    expect(matchesSubscriber(g, '전체', '전체')).toBe(true);
+  });
+
+  it('다중 혜택 유형: 교집합이 있어야 통과, 전체는 통과, 공고에 유형이 없으면 제외', () => {
+    const g = grant({ benefitTypes: ['housing', 'loan'] });
+    expect(matchesSubscriber(g, '전체', '전체', 'cash,housing')).toBe(true);
+    expect(matchesSubscriber(g, '전체', '전체', 'loan')).toBe(true);
+    expect(matchesSubscriber(g, '전체', '전체', 'cash,voucher')).toBe(false);
+    expect(matchesSubscriber(g, '전체', '전체', '전체')).toBe(true);
+    expect(matchesSubscriber(grant({ benefitTypes: [] }), '전체', '전체', 'cash')).toBe(false);
   });
 });
 
@@ -59,6 +76,19 @@ describe('buildDigest', () => {
     expect(d.newItems).toHaveLength(10);
     expect(d.newTotal).toBe(13);
   });
+
+  it('저장된 혜택 유형(benefit_types)으로도 거른다', () => {
+    const g = [
+      grant({ id: 'cash', firstSeenAt: TODAY, benefitTypes: ['cash'] }),
+      grant({ id: 'housing', firstSeenAt: TODAY, benefitTypes: ['housing'] }),
+    ];
+    const d = buildDigest(subscriber({ benefit_types: 'housing,loan' }), g, TODAY)!;
+    expect(d.newItems.map((i) => i.id)).toEqual(['housing']);
+    // 구버전 행(benefit_types 없음)은 전체로 본다
+    expect(buildDigest(subscriber(), g, TODAY)!.newItems).toHaveLength(2);
+    // 대상·혜택 유형을 함께 걸어도 동작
+    expect(buildDigest(subscriber({ benefit_types: 'cash', target_group: 'senior' }), g, TODAY)).toBeNull();
+  });
 });
 
 describe('runNotify', () => {
@@ -70,8 +100,8 @@ describe('runNotify', () => {
     for (const s of subs) {
       const v = subscriber(s);
       db.raw
-        .prepare('INSERT INTO subscribers (email, region, target_group, verified, verify_token, unsubscribe_token, created_at, verified_at, last_notified_on) VALUES (?,?,?,?,?,?,?,?,?)')
-        .run(v.email, v.region, v.target_group, v.verified, `v${s.email}`.padEnd(64, '0'), `u${s.email}`.padEnd(64, '0'), v.created_at, v.verified_at, v.last_notified_on);
+        .prepare('INSERT INTO subscribers (email, region, target_group, benefit_types, verified, verify_token, unsubscribe_token, created_at, verified_at, last_notified_on) VALUES (?,?,?,?,?,?,?,?,?,?)')
+        .run(v.email, v.region, v.target_group, v.benefit_types ?? '전체', v.verified, `v${s.email}`.padEnd(64, '0'), `u${s.email}`.padEnd(64, '0'), v.created_at, v.verified_at, v.last_notified_on);
     }
     return db;
   }

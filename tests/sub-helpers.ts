@@ -1,12 +1,13 @@
 import { DatabaseSync } from 'node:sqlite';
-import { readFileSync } from 'node:fs';
+import { readFileSync, readdirSync } from 'node:fs';
 import type { Grant } from '../src/lib/schema';
 import type { MailMessage, SubDb } from '../src/lib/subscribe/types';
 
-/** 실제 마이그레이션 SQL 을 적용한 인메모리 SQLite (D1 과 같은 방언). */
-export function memDb(): SubDb & { raw: DatabaseSync } {
+/** 실제 마이그레이션 SQL 을 모두 적용한 인메모리 SQLite (D1 과 같은 방언). */
+export function memDb(opts: { migrations?: string[] } = {}): SubDb & { raw: DatabaseSync } {
   const raw = new DatabaseSync(':memory:');
-  raw.exec(readFileSync('migrations/0001_subscribers.sql', 'utf8'));
+  const files = opts.migrations ?? readdirSync('migrations').filter((f) => f.endsWith('.sql')).sort();
+  for (const f of files) raw.exec(readFileSync(`migrations/${f}`, 'utf8'));
   return {
     raw,
     async all<T>(sql: string, params: unknown[] = []) {
@@ -16,6 +17,11 @@ export function memDb(): SubDb & { raw: DatabaseSync } {
       return { changes: Number(raw.prepare(sql).run(...(params as never[])).changes) };
     },
   };
+}
+
+/** 0002 이전 스키마(혜택 유형 칼럼 없음) — 마이그레이션 누락 상황 재현용. */
+export function legacyDb() {
+  return memDb({ migrations: ['0001_subscribers.sql'] });
 }
 
 export function mailbox() {

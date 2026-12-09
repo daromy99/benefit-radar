@@ -2,10 +2,9 @@ import { describe, expect, it } from 'vitest';
 import { LIMITS, handleSubscribeApi, type SubscribeDeps } from '../src/lib/subscribe/http';
 import { normalizeEmail } from '../src/lib/subscribe/validate';
 import type { Subscriber } from '../src/lib/subscribe/types';
-import { SITE, mailbox, memDb, req } from './sub-helpers';
+import { SITE, legacyDb, mailbox, memDb, req } from './sub-helpers';
 
-function setup(over: Partial<SubscribeDeps> = {}) {
-  const db = memDb();
+function setup(over: Partial<SubscribeDeps> = {}, db: ReturnType<typeof memDb> = memDb()) {
   const mb = mailbox();
   let t = Date.UTC(2026, 11, 5, 0, 0, 0);
   const deps: SubscribeDeps = { db, sendMail: mb.send, siteUrl: SITE, now: () => t, ...over };
@@ -150,5 +149,71 @@ describe('verify / unsubscribe', () => {
     const again = await s.call(req(url));
     expect(again.status).toBe(200);
     expect((await s.call(req('/api/unsubscribe?token=bad'))).status).toBe(400);
+  });
+});
+
+describe('다중 대상 · 다중 혜택 유형', () => {
+  it('배열·쉼표 문자열을 AUDIENCES 순서로 정규화해 저장하고, 인증 메일에 한국어 라벨을 보여 준다', async () => {
+    const s = setup();
+    const res = await s.call(sub('multi@example.com', { target_group: ['parent', 'worker'], benefit_types: ['housing', 'cash'] }));
+    expect(res.status).toBe(200);
+    expect(s.rows()[0]).toMatchObject({ target_group: 'worker,parent', benefit_types: 'cash,housing' });
+    const m = s.mb.sent[0];
+    expect(m.text).toContain('대상: 직장인 · 육아·학부모');
+    expect(m.text).toContain('혜택: 현금·환급 · 주거');
+  });
+
+  it('쉼표 문자열도 같은 결과, 다중 선택 시 조건 표시가 함께 바뀐다', async () => {
+    const s = setup();
+    await s.call(sub('comma@example.com', { target_group: 'senior,founder', benefit_types: 'loan' }));
+    expect(s.rows()[0]).toMatchObject({ target_group: 'founder,senior', benefit_types: 'loan' });
+    expect(s.mb.sent[0].html).toContain('예비창업자 · 시니어');
+  });
+
+  it('아무것도 고르지 않으면(빈 배열) 전체로 저장', async () => {
+    const s = setup();
+    await s.call(sub('empty@example.com', { target_group: [], benefit_types: [] }));
+    expect(s.rows()[0]).toMatchObject({ target_group: '전체', benefit_types: '전체' });
+  });
+
+  it('대상 6개·혜택 5개를 모두 고르면 전체로 정규화', async () => {
+    const s = setup();
+    await s.call(
+      sub('all@example.com', {
+        target_group: ['worker', 'business', 'founder', 'parent', 'youth', 'senior'],
+        benefit_types: ['cash', 'voucher', 'loan', 'housing', 'startup'],
+      }),
+    );
+    expect(s.rows()[0]).toMatchObject({ target_group: '전체', benefit_types: '전체' });
+  });
+
+  it('허용되지 않은 대상·혜택 유형은 400 으로 거부', async () => {
+    const s = setup();
+    expect((await s.call(sub('bad1@example.com', { target_group: ['worker', 'nope'] }))).status).toBe(400);
+    expect((await s.call(sub('bad2@example.com', { target_group: 'worker,nope' }))).status).toBe(400);
+    expect((await s.call(sub('bad3@example.com', { benefit_types: ['cash', 'nope'] }))).status).toBe(400);
+    expect((await s.call(sub('bad4@example.com', { target_group: { worker: true } }))).status).toBe(400);
+    expect(s.rows()).toHaveLength(0);
+    expect(s.mb.sent).toHaveLength(0);
+  });
+
+  it('미인증 재신청이면 저장된 대상·혜택 유형을 새 조건으로 갱신', async () => {
+    const s = setup();
+    await s.call(sub('upd@example.com', { target_group: 'worker', benefit_types: 'cash' }));
+    s.advance(LIMITS.resendCooldownMs + 1);
+    await s.call(sub('upd@example.com', { target_group: ['youth', 'parent'], benefit_types: ['housing'] }));
+    expect(s.rows()[0]).toMatchObject({ target_group: 'parent,youth', benefit_types: 'housing' });
+    expect(s.mb.sent).toHaveLength(2);
+  });
+
+  it('benefit_types 컬럼이 없는 DB(마이그레이션 전)에서도 신청은 처리되고 대상은 저장된다', async () => {
+    const s = setup({}, legacyDb());
+    const res = await s.call(sub('legacy@example.com', { target_group: ['worker', 'parent'], benefit_types: 'cash' }));
+    expect(res.status).toBe(200);
+    const row = s.rows()[0];
+    expect(row.target_group).toBe('worker,parent');
+    expect(row.benefit_types).toBeUndefined(); // 컬럼 자체가 없다
+    expect(s.mb.sent).toHaveLength(1);
+    expect(s.mb.sent[0].text).not.toContain('혜택:'); // 저장되지 않았으므로 조건 표시에서 생략
   });
 });

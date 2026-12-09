@@ -1,19 +1,32 @@
 // 메일 본문 템플릿. 모든 메일 하단에 원클릭 수신거부 링크를 넣는다.
+import { AUDIENCES, BENEFIT_TYPES } from '../constants';
 import { formatDotted } from '../date';
-import { AUDIENCE_LABELS } from '../labels';
-import type { Audience } from '../constants';
-import { ANY, escapeHtml } from './validate';
+import { AUDIENCE_LABELS, BENEFIT_LABELS } from '../labels';
+import { ANY, selectionLabels } from './selection';
+import { escapeHtml } from './validate';
 import type { MailMessage } from './types';
 
 export const DEFAULT_SITE_URL = 'https://mybenefitradar.com';
 
-export function conditionText(region: string, target: string): string {
-  const t = target === ANY ? '전체 대상' : (AUDIENCE_LABELS[target as Audience] ?? target);
-  return `지역: ${region === ANY ? '전체' : region} · 대상: ${t}`;
+/** '지역: 서울 · 대상: 직장인 · 육아·학부모 · 혜택: 현금·환급' — 혜택 유형은 줄 때만 붙인다. */
+export function conditionText(region: string, target: string, benefitTypes?: string | null): string {
+  const parts = [
+    `지역: ${region === ANY ? '전체' : region}`,
+    `대상: ${selectionLabels(target, AUDIENCES, AUDIENCE_LABELS)}`,
+  ];
+  if (benefitTypes !== undefined && benefitTypes !== null) {
+    parts.push(`혜택: ${selectionLabels(benefitTypes, BENEFIT_TYPES, BENEFIT_LABELS)}`);
+  }
+  return parts.join(' · ');
 }
 
 export function unsubscribeUrl(siteUrl: string, token: string): string {
   return `${siteUrl}/api/unsubscribe?token=${token}`;
+}
+
+/** 알림 조건을 바꾸는 곳(홈의 신청 폼). 조건 변경은 수신거부 후 재신청이다. */
+export function conditionsUrl(siteUrl: string): string {
+  return `${siteUrl}/#subscribe`;
 }
 
 function unsubHeaders(siteUrl: string, token: string): Record<string, string> {
@@ -35,6 +48,16 @@ function footerText(siteUrl: string, unsubToken: string, extra: string): string 
   return `\n---\n${extra}${NOT_OFFICIAL}\n수신거부(원클릭): ${unsubscribeUrl(siteUrl, unsubToken)}\n`;
 }
 
+/** 사이트 재유입용 CTA — 전체 공고 보기 + 알림 조건 바꾸기. */
+function siteCtaHtml(siteUrl: string): string {
+  return `<p style="margin:22px 0 0"><a href="${siteUrl}/" style="display:inline-block;background:#1d4ed8;color:#fff;padding:11px 18px;border-radius:8px;text-decoration:none;font-weight:700">이번 주 전체 공고 보기</a></p>
+<p style="font-size:13px;color:#6b7280;margin:10px 0 0">조건이 맞지 않나요? <a href="${conditionsUrl(siteUrl)}" style="color:#1d4ed8;font-weight:700">알림 조건 바꾸기</a> — 지금 알림을 수신거부한 뒤 같은 화면에서 새 조건으로 다시 신청하면 됩니다.</p>`;
+}
+
+function siteCtaText(siteUrl: string): string {
+  return `\n이번 주 전체 공고 보기: ${siteUrl}/\n알림 조건 바꾸기: ${conditionsUrl(siteUrl)} (기존 알림 수신거부 후 새 조건으로 다시 신청)\n`;
+}
+
 export function verificationMail(p: {
   to: string;
   siteUrl: string;
@@ -42,9 +65,11 @@ export function verificationMail(p: {
   unsubToken: string;
   region: string;
   target: string;
+  /** 다중 선택된 혜택 유형(저장값). 없으면 조건 표시에서 생략한다. */
+  benefitTypes?: string | null;
 }): MailMessage {
   const link = `${p.siteUrl}/api/verify?token=${p.verifyToken}`;
-  const cond = conditionText(p.region, p.target);
+  const cond = conditionText(p.region, p.target, p.benefitTypes);
   const extra = '본인이 신청하지 않았다면 이 메일을 무시하시면 됩니다. 인증 전에는 알림이 발송되지 않습니다.<br>';
   return {
     to: p.to,
@@ -90,11 +115,14 @@ export function digestMail(p: {
   unsubToken: string;
   region: string;
   target: string;
+  /** 다중 선택된 혜택 유형(저장값). */
+  benefitTypes?: string | null;
   digest: Digest;
   today: string;
   consentDate: string | null;
 }): MailMessage {
   const { digest: d } = p;
+  // 항목은 제목·기관·마감일만. 원문(정부24 등) 대신 사이트 상세(/grants/{id})로 보내 자격 조건·서류를 보게 한다.
   const section = (title: string, items: DigestItem[], total: number, withDate: boolean) => {
     if (!items.length) return { html: '', text: '' };
     const li = items
@@ -107,14 +135,15 @@ export function digestMail(p: {
         };
       });
     const more = total > items.length ? `외 ${total - items.length}건은 사이트에서 확인하세요.` : '';
+    const guide = '제목을 누르면 자격 조건·필요 서류를 혜택레이더에서 바로 볼 수 있습니다.';
     return {
-      html: `<h2 style="font-size:16px;margin:20px 0 8px">${escapeHtml(title)} (${total})</h2><ul style="padding-left:18px;margin:0">${li.map((x) => x.h).join('')}</ul>${more ? `<p style="font-size:13px;color:#6b7280">${more}</p>` : ''}`,
-      text: `\n■ ${title} (${total})\n${li.map((x) => x.t).join('\n')}\n${more}`,
+      html: `<h2 style="font-size:16px;margin:20px 0 8px">${escapeHtml(title)} (${total})</h2><ul style="padding-left:18px;margin:0">${li.map((x) => x.h).join('')}</ul>${more ? `<p style="font-size:13px;color:#6b7280">${more}</p>` : ''}<p style="font-size:12px;color:#9ca3af">${guide}</p>`,
+      text: `\n■ ${title} (${total})\n${li.map((x) => x.t).join('\n')}\n${more ? more + '\n' : ''}${guide}\n`,
     };
   };
   const closing = section('마감 D-3 공고', d.closingItems, d.closingTotal, true);
   const fresh = section('새로 등록된 공고', d.newItems, d.newTotal, false);
-  const cond = conditionText(p.region, p.target);
+  const cond = conditionText(p.region, p.target, p.benefitTypes);
   const extra = `수신 조건 — ${cond}${p.consentDate ? ` (수신 동의일 ${p.consentDate})` : ''}<br>`;
   const extraText = `수신 조건 — ${cond}${p.consentDate ? ` (수신 동의일 ${p.consentDate})` : ''}\n`;
   return {
@@ -122,9 +151,9 @@ export function digestMail(p: {
     subject: digestSubject(d, p.today),
     html: `<div style="font-family:system-ui,sans-serif;max-width:560px;margin:0 auto;color:#111827">
 <h1 style="font-size:20px">오늘의 혜택 알림</h1>${closing.html}${fresh.html}
-<p style="margin-top:20px"><a href="${p.siteUrl}/">혜택레이더에서 전체 보기 →</a></p>
+${siteCtaHtml(p.siteUrl)}
 ${footerHtml(p.siteUrl, p.unsubToken, extra)}</div>`,
-    text: `오늘의 혜택 알림\n${closing.text}${fresh.text}\n\n전체 보기: ${p.siteUrl}/\n${footerText(p.siteUrl, p.unsubToken, extraText)}`,
+    text: `오늘의 혜택 알림\n${closing.text}${fresh.text}${siteCtaText(p.siteUrl)}\n${footerText(p.siteUrl, p.unsubToken, extraText)}`,
     headers: unsubHeaders(p.siteUrl, p.unsubToken),
   };
 }

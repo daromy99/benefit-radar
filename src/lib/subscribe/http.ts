@@ -2,8 +2,9 @@
 import { digestMailFooterNote } from './notes';
 import { verificationMail } from './mail';
 import { allow } from './ratelimit';
+import { ANY } from './selection';
 import type { MailSender, SubDb, Subscriber } from './types';
-import { escapeHtml, isToken, newToken, normalizeEmail, parseRegion, parseTarget, sha256Hex } from './validate';
+import { escapeHtml, isToken, newToken, normalizeEmail, parseBenefits, parseRegion, parseTarget, sha256Hex } from './validate';
 
 export const SUBSCRIBE_PATHS = ['/api/subscribe', '/api/verify', '/api/unsubscribe'] as const;
 
@@ -27,6 +28,27 @@ export const LIMITS = {
 };
 
 const NO_STORE = { 'cache-control': 'no-store' };
+
+/**
+ * 0002 마이그레이션(benefit_types)이 아직 적용되지 않은 DB 에서도 신청이 500 으로 깨지지 않게 방어한다.
+ * 한 번 확인한 결과는 DB 객체별로 기억한다. (같은 DB 면 매 요청마다 조회하지 않는다)
+ */
+const benefitColumnCache = new WeakMap<object, boolean>();
+
+async function hasBenefitTypesColumn(db: SubDb): Promise<boolean> {
+  const cached = benefitColumnCache.get(db);
+  if (cached !== undefined) return cached;
+  let ok = true;
+  try {
+    await db.all('SELECT benefit_types FROM subscribers LIMIT 1');
+  } catch {
+    ok = false;
+    // 배포 로그에 남겨 마이그레이션 누락을 알아채게 한다 (요청은 계속 처리).
+    console.warn('[subscribe] subscribers.benefit_types 컬럼이 없어 혜택 유형 조건을 저장하지 않습니다. migrations/0002_subscriber_benefit_types.sql 을 적용하세요.');
+  }
+  benefitColumnCache.set(db, ok);
+  return ok;
+}
 
 function json(status: number, body: Record<string, unknown>, extra: Record<string, string> = {}): Response {
   return new Response(JSON.stringify(body), {
@@ -85,9 +107,12 @@ export async function handleSubscribe(request: Request, deps: SubscribeDeps): Pr
 
   const email = normalizeEmail(body.email);
   const region = parseRegion(body.region);
+  // 대상·혜택 유형은 배열(string[])·쉼표 문자열·'전체' 어느 형태로 와도 된다.
   const target = parseTarget(body.target_group);
+  const benefits = parseBenefits(body.benefit_types);
   if (!email) return json(400, { ok: false, error: '이메일 주소를 확인해 주세요.' });
   if (!region || !target) return json(400, { ok: false, error: '지역·대상 값이 올바르지 않습니다.' });
+  if (!benefits) return json(400, { ok: false, error: '혜택 유형 값이 올바르지 않습니다.' });
 
   const now = (deps.now ?? Date.now)();
   const key = await clientKey(request, deps.rateSalt ?? '');
@@ -99,6 +124,9 @@ export async function handleSubscribe(request: Request, deps: SubscribeDeps): Pr
 
   const iso = new Date(now).toISOString();
   const existing = (await deps.db.all<Subscriber>('SELECT * FROM subscribers WHERE email = ?', [email]))[0];
+  // 컬럼이 없으면(마이그레이션 전) 혜택 유형은 저장하지 않고 '전체'로 다룬다.
+  const withBenefits = await hasBenefitTypesColumn(deps.db);
+  const savedBenefits = withBenefits ? benefits : ANY;
 
   if (existing?.verified) return json(200, { ok: true, message: GENERIC_OK }); // 존재 여부 비노출, 메일 미발송
 
@@ -113,15 +141,29 @@ export async function handleSubscribe(request: Request, deps: SubscribeDeps): Pr
   let sub: Subscriber;
   let created = false;
   if (existing) {
-    await deps.db.run('UPDATE subscribers SET region = ?, target_group = ? WHERE id = ?', [region, target, existing.id]);
-    sub = { ...existing, region, target_group: target };
+    if (withBenefits) {
+      await deps.db.run('UPDATE subscribers SET region = ?, target_group = ?, benefit_types = ? WHERE id = ?', [
+        region,
+        target,
+        savedBenefits,
+        existing.id,
+      ]);
+    } else {
+      await deps.db.run('UPDATE subscribers SET region = ?, target_group = ? WHERE id = ?', [region, target, existing.id]);
+    }
+    sub = { ...existing, region, target_group: target, benefit_types: savedBenefits };
   } else {
     const verifyToken = newToken();
     const unsubToken = newToken();
-    const r = await deps.db.run(
-      'INSERT OR IGNORE INTO subscribers (email, region, target_group, verified, verify_token, unsubscribe_token, created_at) VALUES (?, ?, ?, 0, ?, ?, ?)',
-      [email, region, target, verifyToken, unsubToken, iso],
-    );
+    const r = withBenefits
+      ? await deps.db.run(
+          'INSERT OR IGNORE INTO subscribers (email, region, target_group, benefit_types, verified, verify_token, unsubscribe_token, created_at) VALUES (?, ?, ?, ?, 0, ?, ?, ?)',
+          [email, region, target, savedBenefits, verifyToken, unsubToken, iso],
+        )
+      : await deps.db.run(
+          'INSERT OR IGNORE INTO subscribers (email, region, target_group, verified, verify_token, unsubscribe_token, created_at) VALUES (?, ?, ?, 0, ?, ?, ?)',
+          [email, region, target, verifyToken, unsubToken, iso],
+        );
     if (r.changes === 0) return json(200, { ok: true, message: GENERIC_OK }); // 동시 중복 신청
     created = true;
     sub = (await deps.db.all<Subscriber>('SELECT * FROM subscribers WHERE email = ?', [email]))[0]!;
@@ -136,6 +178,7 @@ export async function handleSubscribe(request: Request, deps: SubscribeDeps): Pr
         unsubToken: sub.unsubscribe_token,
         region,
         target,
+        benefitTypes: withBenefits ? savedBenefits : undefined,
       }),
     );
   } catch {
