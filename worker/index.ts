@@ -3,6 +3,7 @@
 // (정적 요청은 Worker 를 호출하지 않으므로 무료 티어 요청 한도를 쓰지 않는다)
 import { handleMcp } from '../src/lib/mcp/http';
 import { createStore } from '../src/lib/mcp/store';
+import { STATS_PATH, handleStatsApi } from '../src/lib/stats/http';
 import { createBrevoSender } from '../src/lib/subscribe/brevo';
 import { SUBSCRIBE_PATHS, handleSubscribeApi } from '../src/lib/subscribe/http';
 import { DEFAULT_SITE_URL } from '../src/lib/subscribe/mail';
@@ -18,6 +19,8 @@ interface Env {
   SITE_URL?: string;
   /** 선택 시크릿: IP 해시 솔트 */
   RATE_LIMIT_SALT?: string;
+  /** 시크릿: 일별 통계 API 토큰 (`wrangler secret put STATS_TOKEN`). 없으면 /api/stats/daily 는 503 */
+  STATS_TOKEN?: string;
 }
 
 export default {
@@ -27,6 +30,11 @@ export default {
       // 인덱스는 같은 배포의 정적 에셋(/mcp-data/*)에서 읽는다. 서브리퀘스트 없이 에셋 바인딩으로 조회.
       const store = createStore((path) => env.ASSETS.fetch(new Request(new URL(path, url))));
       return handleMcp(request, { store });
+    }
+    if (url.pathname === STATS_PATH) {
+      // 읽기 전용 통계. STATS_TOKEN 이 없으면 핸들러가 503 으로 끈다.
+      if (!env.DB) return new Response('Service unavailable', { status: 503, headers: { 'cache-control': 'no-store' } });
+      return handleStatsApi(request, { db: d1Db(env.DB), token: env.STATS_TOKEN });
     }
     if ((SUBSCRIBE_PATHS as readonly string[]).includes(url.pathname)) {
       if (!env.DB) return new Response('Service unavailable', { status: 503, headers: { 'cache-control': 'no-store' } });
