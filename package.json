@@ -17,6 +17,7 @@
     "notify:dry": "tsx scripts/notify.ts --dry-run",
     "check": "astro check",
     "deploy": "wrangler deploy",
+    "draft:guides": "tsx scripts/draft-guides.ts",
     "og": "tsx scripts/make-og.ts",
     "bench:mcp": "tsx scripts/bench-mcp.ts"
   },

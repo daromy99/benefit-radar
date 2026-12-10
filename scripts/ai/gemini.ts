@@ -93,14 +93,19 @@ export class GeminiProvider implements AiProvider {
   }
 
   async enrich(input: AiInput): Promise<unknown> {
+    return this.generateJson(SYSTEM_PROMPT, buildUserPrompt(input), 2048);
+  }
+
+  /** 시스템·사용자 프롬프트를 보내고 JSON 모드 응답을 파싱해 돌려준다 (재시도·호출 간격 포함). */
+  async generateJson(system: string, user: string, maxOutputTokens: number): Promise<unknown> {
     const path = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(this.model)}:generateContent`;
     const init: RequestInit = {
       method: 'POST',
       headers: { 'content-type': 'application/json', 'x-goog-api-key': this.apiKey },
       body: JSON.stringify({
-        systemInstruction: { parts: [{ text: SYSTEM_PROMPT }] },
-        contents: [{ role: 'user', parts: [{ text: buildUserPrompt(input) }] }],
-        generationConfig: { responseMimeType: 'application/json', temperature: 0.2, maxOutputTokens: 2048 },
+        systemInstruction: { parts: [{ text: system }] },
+        contents: [{ role: 'user', parts: [{ text: user }] }],
+        generationConfig: { responseMimeType: 'application/json', temperature: 0.2, maxOutputTokens },
       }),
     };
     this.calls++;

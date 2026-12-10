@@ -54,3 +54,14 @@
 7. 3번 커밋 후 머지 → 배포. 이후 Actions 에서 `sync-grants` 를 dry_run 으로 한 번 돌려 `Dry-run alerts` 단계를 확인합니다.
 
 `database_id` 를 바꾸기 전에 머지하면 배포 시 D1 바인딩 오류가 날 수 있으니 3번을 먼저 하세요.
+
+## 관리자 페이지 (`/admin`)
+
+- 구독자 요약(전체·인증·미인증·최근 7일 신규·최근 알림 수신)·대상/혜택 유형 분포·구독자 목록을 보여주는 읽기 전용 페이지.
+- 토큰: `npx wrangler secret put ADMIN_TOKEN` (없으면 `STATS_TOKEN` 폴백, 둘 다 없으면 503). `Authorization: Bearer` 또는 로그인 폼(HttpOnly 서명 쿠키, 8시간).
+- 이메일은 기본 마스킹이며 `?full=1` 일 때만 전체 표시. 모든 응답은 `noindex`·`no-store`. 발송 이력 테이블은 없어 `last_notified_on` 기준으로 집계한다.
+
+## 가이드 자동 초안 (`.github/workflows/draft-guides.yml`)
+
+- 매월 1일·15일 09:00 KST + 수동 실행. `GEMINI_API_KEY` 가 없으면 건너뛴다. 초안은 draft PR(`bot/draft-guides`)로만 올라가며 사람이 사실관계를 검토 후 머지한다.
+- 저장소 설정 *Settings → Actions → General → Allow GitHub Actions to create and approve pull requests* 를 켜야 PR 이 만들어진다.

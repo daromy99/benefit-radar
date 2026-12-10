@@ -1,0 +1,73 @@
+name: draft-guides
+
+# 매월 1일·15일 09:00 KST(= 같은 날 00:00 UTC) 에 가이드 초안을 만들어 PR 로 올린다.
+# (KST 08시 이전은 UTC 로 전날이라 '1일·15일' 이 어긋나므로 09:00 KST 로 맞췄다.)
+on:
+  schedule:
+    - cron: '0 0 1,15 * *' # 09:00 KST
+  workflow_dispatch:
+    inputs:
+      max:
+        description: '이번 실행에서 만들 최대 초안 수 (1~5)'
+        default: '2'
+      dry_run:
+        description: '파일 저장·PR 생성 없이 점검만'
+        type: boolean
+        default: false
+
+# sync-grants 와 별개의 그룹. sync-grants 가 master 에 푸시해도 이 워크플로는 PR 브랜치만 만든다.
+concurrency:
+  group: draft-guides
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  draft:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: master
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      # GEMINI_API_KEY 가 없으면 스크립트가 아무것도 쓰지 않고 정상 종료 → PR 도 만들어지지 않는다.
+      - name: Draft guides
+        id: draft
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || secrets.GEMINI_MODEL }}
+          GEMINI_RPM: ${{ vars.GEMINI_RPM || secrets.GEMINI_RPM || '15' }}
+          DRAFT_MAX: ${{ inputs.max || '2' }}
+          DRY_RUN: ${{ inputs.dry_run }}
+        run: |
+          FLAGS="--report=$RUNNER_TEMP/draft-report.md"
+          if [ "$DRY_RUN" = "true" ]; then FLAGS="$FLAGS --dry-run"; fi
+          npm run draft:guides -- $FLAGS
+
+      # 초안이 사이트 검증(스키마·글자수·링크)을 통과하는지 PR 전에 확인한다.
+      - name: Test
+        if: ${{ steps.draft.outputs.drafted != '0' && !inputs.dry_run }}
+        run: npm test
+
+      - name: Open pull request
+        if: ${{ steps.draft.outputs.drafted != '0' && !inputs.dry_run }}
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: bot/draft-guides
+          base: master
+          add-paths: src/content/guides/
+          commit-message: 'docs(guides): 자동 초안 추가 (검토 필요)'
+          title: 'docs(guides): 가이드 자동 초안 (검토 필요)'
+          body-path: ${{ runner.temp }}/draft-report.md
+          draft: true
+          delete-branch: true
