@@ -1,10 +1,10 @@
 {
   "agency": "경기도교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -19,18 +19,29 @@
   ],
   "documents": [],
   "eligibility": [
-    "사회통합전형 합격 후 기숙자에 입소한 기회균등전형자 및 재학생 중 기회균등전형자와 동일한 소득 수준의 학생"
+    "사회통합전형 합격 후 기숙자에 입소한 기회균등전형자",
+    "재학생 중 기회균등전형자와 동일한 소득 수준의 학생"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "714a6bb1441d90ac",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "개인 신청 불필요하며, 주민센터에서 소득기준에 따라 학교로 자료를 전송합니다.",
+      "q": "개인이 직접 신청해야 하나요?"
+    },
+    {
+      "a": "법정대상자는 전액, 비법정대상자는 반액이 지원됩니다.",
+      "q": "지원 금액은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "사회통합전형대상자기숙사비지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청 불필요",
+    "주민센터에서 소득기준에 따라 학교로 자료 전송"
   ],
   "id": "gov24-753000000217",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -52,9 +63,9 @@
   "sourceId": "753000000217",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 외고 국제고 자사고 사회통합전형대상자 기숙사비 지원",
-    "신청 기간: 별도의 신청절차가 없음"
+    "외고, 국제고, 자사고의 사회통합전형대상자 중 기숙사에 입소한 학생을 대상으로 기숙사비를 지원합니다.",
+    "소득 수준에 따라 법정대상자는 전액, 비법정대상자는 반액의 기숙사비가 지원됩니다.",
+    "주민센터에서 소득기준에 따라 학교로 자료를 전송하므로 개인이 별도로 신청할 필요가 없습니다."
   ],
   "title": "사회통합전형대상자 기숙사비 지원",
   "verifiedAt": "2026-12-11"

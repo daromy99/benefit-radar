@@ -1,10 +1,10 @@
 {
   "agency": "한국중부발전(주)",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,18 +18,25 @@
   ],
   "documents": [],
   "eligibility": [
-    "충남 보령시 오천면, 주교면, 천북면, 주포면의 주택용 및 산업용 전력고객"
+    "충남 보령시 오천면, 주교면, 천북면, 주포면의 주택용 및 산업용 전력고객",
+    "전기공급약관에 의한 한국전력공사와 전력수급계약이 체결된 고객"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7597cf9f829241b1",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "개인 신청은 불필요하며 한국전력공사에서 전기요금을 일괄 처리합니다.",
+      "q": "개인이 직접 신청해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "발전소주변지역전기요금지원보령발전본부",
   "howToApply": [
-    "신청불필요"
+    "개인 신청 불필요",
+    "한국전력공사 전기요금 일괄 처리"
   ],
   "id": "gov24-B55252100001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -51,9 +58,9 @@
   "sourceId": "B55252100001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국중부발전(주)에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 전기공급약관에 의한 한국전력공사와 전력수급계약이 체결된 주택용 및 산업용 전력고객 전기요금 일정액 감면",
-    "신청 기간: 개인 신청 불필요"
+    "보령발전본부 발전소주변지역 전기요금 지원사업입니다.",
+    "충남 보령시 오천면, 주교면, 천북면, 주포면의 주택용 및 산업용 전력고객을 대상으로 합니다.",
+    "개인 신청이 불필요하며 한국전력공사에서 전기요금을 일괄 처리합니다."
   ],
   "title": "발전소주변지역 전기요금지원(보령발전본부)",
   "verifiedAt": "2026-12-11"

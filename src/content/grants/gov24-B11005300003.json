@@ -1,10 +1,10 @@
 {
   "agency": "한국방송공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,21 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "면제대상 (TV수상기 소지자에 한하며, 영업을 목적으로 한 공간에 설치한 수상기는 제외)",
-    "국민기초생활 보장법 제7조제1항제1호에 따른 생계급여의 수급자 또는 같은 항 제3호에 따른 의료급여 수급자"
+  "documents": [
+    "면제자격을 증명할 수 있는 증빙서류"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "eligibility": [
+    "TV수상기를 소지한 국민기초생활 보장법 제7조제1항제1호에 따른 생계급여 수급자",
+    "TV수상기를 소지한 국민기초생활 보장법 제7조제1항제3호에 따른 의료급여 수급자"
+  ],
+  "enrichedHash": "f08faedb7e810f7b",
+  "exclusions": [
+    "영업을 목적으로 한 공간에 설치한 수상기"
+  ],
+  "faq": [
+    {
+      "a": "접수기관에 TV수신료 면제를 신청한 달부터 면제가 적용되며, 자격취득일부터 적용되는 것이 아닙니다.",
+      "q": "면제 혜택은 언제부터 적용되나요?"
+    },
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "기초생활생계의료수급자tv수신료면제",
   "howToApply": [
-    "방문신청||직접입력"
+    "KBS수신료콜센터(1588-1801)에 면제 자격 증빙자료를 지참하여 전화 신청",
+    "전국 주민센터 방문 신청"
   ],
   "id": "gov24-B11005300003",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -51,9 +65,9 @@
   "sourceId": "B11005300003",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국방송공사에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ TV수신료 면제 ",
-    "신청 기간: 상시신청"
+    "국민기초생활보장법에 따른 생계급여 또는 의료급여 수급자를 대상으로 TV수신료가 면제됩니다.",
+    "TV수신료는 월 2,500원이 면제되며, 면제를 신청한 달부터 적용됩니다.",
+    "KBS수신료콜센터 전화 또는 전국 주민센터 방문을 통해 상시 신청할 수 있습니다."
   ],
   "title": "기초생활(생계·의료)수급자 TV수신료 면제",
   "verifiedAt": "2026-12-11"

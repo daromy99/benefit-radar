@@ -1,10 +1,10 @@
 {
   "agency": "한국사회복지협의회",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,21 +16,34 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "펀드 지원영역",
-    "복지 소외계층 대상자"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "복지 소외계층 대상자",
+    "펀드 지원영역"
+  ],
+  "enrichedHash": "8f583ab9463b6e83",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "1계좌당 5,000원 또는 10,000원으로 후원자가 직접 결정하여 후원할 수 있습니다.",
+      "q": "후원 금액은 얼마인가요?"
+    },
+    {
+      "a": "꿈나무 펀드, 행복한 동행 펀드, 은빛노을 펀드, 첫걸음 펀드, 희망나눔 펀드, 고향사랑 펀드가 있습니다.",
+      "q": "어떤 펀드 지원영역이 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "사랑나눔실천1인1나눔계좌갖기",
   "howToApply": [
-    "기타 온라인신청||직접입력"
+    "사랑나눔 홈페이지(www.thenanum.net) 접속 또는 모바일 이용",
+    "'정기후원신청' 클릭 후 신청서 작성하기",
+    "주변 동료에게 사랑나눔 1인 1나눔 계좌 갖기 알려주기"
   ],
   "id": "gov24-B46001400002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -51,9 +64,9 @@
   "sourceId": "B46001400002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국사회복지협의회에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 사랑나눔 1인 1나눔 계좌 갖기 소개",
-    "신청 기간: 상시신청"
+    "보건복지부가 총괄 주관하고 한국사회복지협의회가 위탁 운영하는 사랑나눔 1인 1나눔 계좌 갖기 사업입니다.",
+    "후원자가 원하는 대상과 금액을 직접 결정하여 복지 소외계층을 후원할 수 있습니다.",
+    "신청 기간은 상시신청이며, 사랑나눔 홈페이지를 통해 온라인으로 신청할 수 있습니다."
   ],
   "title": "사랑나눔실천 1인1나눔 계좌갖기",
   "verifiedAt": "2026-12-11"

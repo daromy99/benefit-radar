@@ -1,10 +1,10 @@
 {
   "agency": "농업정책보험금융원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,40 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "전자세금계산서 및 입금확인증 또는 카드전표 (선택)",
+    "견적서 또는 거래명세서(거래내역서) (선택)",
+    "컨설팅 업체 사업자등록증",
+    "컨설팅 결과물",
+    "전자세금계산서(중개사 발행)",
+    "정산내역서(중개사 발행)"
+  ],
   "eligibility": [
     "농업경영체 (농업인 및 법인)",
     "식품사업자",
     "농림 식품의 소재 또는 그 생산설비의 제조를 주된 사업으로 영위하는 기업",
-    "농림 식품 관련 산업 종사자\u001e"
+    "농림 식품 관련 산업 종사자",
+    "농식품 분야 창업 7년 이내 업체"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "929beb9731f71dd7",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능하며, 선착순 지원으로 예산 소진 시까지 접수할 수 있습니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "펀딩 프로젝트 오픈을 위한 법률 및 회계자문, 기업 제품 홍보 컨텐츠 제작 비용 지원과 펀딩 성공 시 플랫폼사에 지급하는 광고 및 중개수수료 비용을 지원합니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "농식품크라우드펀딩지원",
   "howToApply": [
-    "기타 온라인신청"
+    "온라인 신청 (https://assist.apfs.kr/usr/inform/bbs/openInvestGuide.do)"
   ],
   "id": "gov24-B55344100002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -55,9 +72,9 @@
   "sourceId": "B55344100002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "농업정책보험금융원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 농식품 크라우드펀딩 활성화 지원 ",
-    "신청 기간: 상시신청"
+    "농업정책보험금융원에서 농식품 크라우드펀딩 지원사업 참여자를 상시 모집합니다.",
+    "농식품 분야 창업 7년 이내 업체를 대상으로 펀딩 전 자문·컨텐츠 제작 및 펀딩 후 수수료 등을 지원합니다.",
+    "온라인을 통해 수시로 신청할 수 있으며 선착순으로 예산 소진 시까지 접수됩니다."
   ],
   "title": "농식품 크라우드펀딩 지원",
   "verifiedAt": "2026-12-11"

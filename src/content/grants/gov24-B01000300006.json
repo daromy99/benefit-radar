@@ -1,10 +1,10 @@
 {
   "agency": "한국자산관리공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -19,18 +19,27 @@
   ],
   "documents": [],
   "eligibility": [
-    "ㅇ 13년 2월말 기준 6개월 이상 연체된 한국장학재단 학자금 대출 채무 중 14년 9월말 국민행복기금으로 채권이 매각되어 관리중인 채무자"
+    "13년 2월말 기준 6개월 이상 연체된 한국장학재단 학자금 대출 채무 중 14년 9월말 국민행복기금으로 채권이 매각되어 관리중인 채무자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "aa3a0512226ac30e",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "한국자산관리공사 콜센터 1588-3570으로 전화 상담을 하시면 됩니다.",
+      "q": "어디로 문의해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국민행복기금학자금대출채무조정",
   "howToApply": [
-    "직접입력"
+    "한국자산관리공사 콜센터(1588-3570)를 통한 전화 상담"
   ],
   "id": "gov24-B01000300006",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -51,9 +60,9 @@
   "sourceId": "B01000300006",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국자산관리공사에서 안내하는 지원사업입니다.",
-    "지원 내용: ㅇ 국민행복기금이 한국장학재단에서 매입한 채권을 상환능력에 따라 채무감면 및 분할상환 등 신용회복을 지원",
-    "신청 기간: 상시신청"
+    "국민행복기금이 한국장학재단에서 매입한 학자금 대출 채권을 대상으로 채무조정을 지원합니다.",
+    "상환능력에 따라 채무감면 및 분할상환 등 신용회복을 지원합니다.",
+    "상시 신청이 가능하며, 한국자산관리공사 콜센터를 통해 전화 상담을 진행할 수 있습니다."
   ],
   "title": "국민행복기금 학자금 대출 채무조정",
   "verifiedAt": "2026-12-11"

@@ -1,10 +1,10 @@
 {
   "agency": "경기도교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -26,16 +26,19 @@
     "법무부장관이 추천한 난민인정자 또는 그자녀",
     "고등학교 무상교육 제외교에 재학중인 12ㆍ29여객기참사 피해구제 및 지원 등을 위한 특별법에 따른 피해자(유가족)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e419c1350c944e48",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득층고교교과서구입지원",
   "howToApply": [
-    "신청불필요"
+    "모든 지원 대상자는 행복e음(http://www.ssis.or.kr/index.do)을 통해 교육비 신청을 반드시 선행해야 합니다.",
+    "시, 군, 구(행복e음)에서 소득 및 재산 조사를 진행합니다.",
+    "교육청 및 학교에서 대상자를 결정(나이스)합니다.",
+    "도교육청으로 에듀파인 공문을 통한 대상자 교과서 지원비 신청이 이루어집니다."
   ],
   "id": "gov24-753000000219",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -57,9 +60,9 @@
   "sourceId": "753000000219",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 학교별 교과서 구입비 실비 지원",
-    "신청 기간: 개인이 하는 신청절차가 없음"
+    "경기도교육청에서 저소득층 고교생을 대상으로 교과서 구입비를 실비 지원합니다.",
+    "개인이 직접 신청하는 절차가 없으며 교육비 신청이 선행되어야 합니다.",
+    "정확한 대상자 결정 및 지원 여부는 공식 공고에서 최종 확인이 필요합니다."
   ],
   "title": "저소득층 고교 교과서 구입 지원",
   "verifiedAt": "2026-12-11"

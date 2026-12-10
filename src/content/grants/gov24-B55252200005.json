@@ -1,10 +1,10 @@
 {
   "agency": "한국서부발전(주)",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,16 +20,21 @@
   "eligibility": [
     "발전소 주변지역(발전기 설치지점 반경 5km 이내의 육지 및 섬지역이 속하는 읍, 면, 동 지역)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "1e5b2d47fb76e77d",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "별도의 신청절차가 없으며 개인 신청이 불필요합니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "발전소주변지역육영사업지원태안발전본부",
   "howToApply": [
-    "신청불필요"
+    "개인 신청불필요 : 별도의 신청행위를 하지 않음"
   ],
   "id": "gov24-B55252200005",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -51,9 +56,9 @@
   "sourceId": "B55252200005",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국서부발전(주)에서 안내하는 지원사업입니다.",
-    "지원 내용: 육영사업(장학사업, 교육기자재등 주변지역학교 교육 지원사업, 지역 문화체육행사 지원사업)",
-    "신청 기간: 별도의 신청절차가 없음"
+    "한국서부발전(주) 태안발전본부에서 발전소 주변지역 육영사업을 지원합니다.",
+    "장학사업, 학교 교육 지원사업, 지역 문화체육행사 지원사업 등이 포함됩니다.",
+    "개인 신청 절차가 없어 별도로 신청할 필요가 없습니다."
   ],
   "title": "발전소 주변지역 육영사업 지원(태안발전본부)",
   "verifiedAt": "2026-12-11"

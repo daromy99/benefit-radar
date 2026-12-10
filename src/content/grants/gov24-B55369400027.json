@@ -1,10 +1,10 @@
 {
   "agency": "기술보증기금",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -22,16 +22,26 @@
   "eligibility": [
     "소셜벤처기업 판별기준에 따른 사회성 및 혁신성장성 판별표에 의한 평가점수가 각각 70점 이상인 기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "274a04400daa9808",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "보증비율 100% 우대 및 보증료율 0.5%p 감면을 지원합니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "소셜벤처임팩트보증",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인 신청: 디지털지점(kibo.or.kr/dbranch) 회원가입 후 신청·접수",
+    "방문 신청: 기술보증기금 전국 영업점 방문 신청·접수"
   ],
   "id": "gov24-B55369400027",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -52,9 +62,9 @@
   "sourceId": "B55369400027",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "기술보증기금에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 보증비율 우대: 100%",
-    "신청 기간: 상시신청"
+    "기술보증기금에서 소셜벤처기업을 대상으로 소셜벤처임팩트보증을 상시 신청받습니다.",
+    "보증비율 100% 우대 및 보증료율 0.5%p 감면 혜택을 지원합니다.",
+    "온라인 디지털지점 또는 전국 영업점 방문을 통해 신청할 수 있습니다."
   ],
   "title": "소셜벤처임팩트보증",
   "verifiedAt": "2026-12-11"

@@ -1,10 +1,10 @@
 {
   "agency": "경상북도교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,25 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "「유아교육법」 제2조제2호에 따른 유치원",
-    "「초중등교육법」 제2조에 따른 학교",
-    "「평생교육법」 제31조에 따른 학교형태의 학력이 인정되는 평생교육시설에 재학 중이면서 학비감면을 지원받지 않는 셋째 이상의 다자녀 학생"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "유아교육법 제2조제2호에 따른 유치원에 재학 중이면서 학비감면을 지원받지 않는 셋째 이상의 다자녀 학생",
+    "초중등교육법 제2조에 따른 학교에 재학 중이면서 학비감면을 지원받지 않는 셋째 이상의 다자녀 학생",
+    "평생교육법 제31조에 따른 학교형태의 학력이 인정되는 평생교육시설에 재학 중이면서 학비감면을 지원받지 않는 셋째 이상의 다자녀 학생"
+  ],
+  "enrichedHash": "b11b5810ddc8e4d8",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "다자녀학생학비지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청 불필요",
+    "학교에서 신청하여 개인이 신청하지 않아도 됨"
   ],
   "id": "gov24-875000000002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -55,9 +58,9 @@
   "sourceId": "875000000002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: 무상교육 제외학교 학생 중 저소득층 학비감면 등의 지원을 받지 않는 셋째 이상 자녀에게 수업료를 지원",
-    "신청 기간: 별도의 신청절차가 없음"
+    "무상교육 제외학교에 다니는 저소득층 학비감면 등 지원을 받지 않는 셋째 이상 자녀에게 수업료를 지원합니다.",
+    "별도의 개인 신청 절차가 없으며 학교에서 신청합니다.",
+    "경상북도교육청에서 주관합니다."
   ],
   "title": "다자녀 학생 학비 지원",
   "verifiedAt": "2026-12-11"

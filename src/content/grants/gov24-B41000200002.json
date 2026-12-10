@@ -1,10 +1,10 @@
 {
   "agency": "한국전력공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,16 +20,16 @@
   "eligibility": [
     "한전에서 심야전력기기로 인정한 축냉설비를 설치한 고객"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b21b34a32e6e9576",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "심야축냉설비지원",
   "howToApply": [
-    "방문신청||직접입력"
+    "지역별 관할지사 방문 서류제출 또는 팩스, 우편 서류제출을 통해 방문 신청합니다."
   ],
   "id": "gov24-B41000200002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -50,9 +50,9 @@
   "sourceId": "B41000200002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국전력공사에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 동하계 주간시간대의 냉난방 전력수요를 심야시간대로 부하를 이전하여 최대수요전력 억제를 통한 전력수요 안정에 기여",
-    "신청 기간: 상시신청"
+    "한전에서 심야전력기기로 인정한 축냉설비를 설치한 고객을 대상으로 지원합니다.",
+    "동하계 주간 냉난방 전력수요를 심야로 이전하여 최대수요전력을 억제합니다.",
+    "신청기간은 상시신청으로 진행됩니다."
   ],
   "title": "심야 축냉설비 지원",
   "verifiedAt": "2026-12-11"

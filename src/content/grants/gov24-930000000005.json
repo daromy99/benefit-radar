@@ -1,10 +1,10 @@
 {
   "agency": "세종특별자치시교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,18 +18,29 @@
   ],
   "documents": [],
   "eligibility": [
-    "국민기초생활수급자, 한부모가족대상자, 법정차상위대상자"
+    "초1~고3 학생 중 국민기초생활수급자",
+    "초1~고3 학생 중 한부모가족보호대상자",
+    "초1~고3 학생 중 법정차상위대상자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "55b2a1b04be43c3c",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "가구당 1회선 통신비 월 19,250원을 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "별도의 신청은 불필요하며 교육청에서 일괄 심사 및 선정합니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득층인터넷통신비지원",
   "howToApply": [
-    "신청불필요"
+    "신청불필요 (교육청에서 일괄 심사 및 선정)"
   ],
   "id": "gov24-930000000005",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -50,9 +61,9 @@
   "sourceId": "930000000005",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "세종특별자치시교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 저소득층 교육정보화 지원",
-    "신청 기간: 상시신청"
+    "세종특별자치시교육청에서 저소득층 교육정보화 지원 사업을 진행합니다.",
+    "초등학교 1학년부터 고등학교 3학년 학생 중 지원 대상에게 가구당 월 19,250원의 인터넷 통신비를 지원합니다.",
+    "별도의 신청이 필요 없으며 교육청에서 일괄 심사 및 선정합니다."
   ],
   "title": "저소득층 인터넷통신비 지원",
   "verifiedAt": "2026-12-11"

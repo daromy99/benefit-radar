@@ -1,10 +1,10 @@
 {
   "agency": "경상남도교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,21 +17,23 @@
     "cash",
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "각급학교(유치원 제외) 1학년 신입생 및 전입생",
-    "※ 각급학교 : 초·중등교육법 제2조에 따른 학교 및 평생교육법 제31조제2항에 따른 학교"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "각급학교(유치원 제외) 1학년 신입생 및 전입생"
+  ],
+  "enrichedHash": "0b2d238cef70b8be",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "경상남도교육청신입생체육복구입비지원",
   "howToApply": [
-    "신청불필요"
+    "별도의 신청 절차가 없음",
+    "개인 신청 불필요 (별도의 신청행위를 하지 않음)"
   ],
   "id": "gov24-901000000004",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -53,9 +55,9 @@
   "sourceId": "901000000004",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 신입생 체육복 구입비 지원",
-    "신청 기간: 별도의 신청절차가 없음"
+    "경상남도교육청에서 신입생 체육복 구입비를 지원합니다.",
+    "초등학교 5만원, 중학교 7만원, 고등학교 및 특수학교 등은 8만원을 지원합니다.",
+    "별도의 신청 절차가 없으며 개인 신청이 불필요합니다."
   ],
   "title": "경상남도교육청 신입생 체육복 구입비 지원",
   "verifiedAt": "2026-12-11"

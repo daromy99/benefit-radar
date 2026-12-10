@@ -1,10 +1,10 @@
 {
   "agency": "충청남도교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,21 +18,33 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "다자녀학생 교육비 신청서",
+    "증빙 자료(다자녀학생임을 증빙할 수 있는 서류, 주민등록표등본, 가족관계증명서 등)"
+  ],
   "eligibility": [
     "초·중·고·특수·각종학교의 다자녀학생",
-    "다자녀학생 : 출산 또는 입양으로 셋 이상 자녀를 양육하는 가정의 자녀 중 셋째 이후학생"
+    "출산 또는 입양으로 셋 이상 자녀를 양육하는 가정의 자녀 중 셋째 이후학생(셋째부터 지원)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "410d0950b7283416",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "학교에 신청서와 증빙자료를 방문 제출하면 됩니다.",
+      "q": "어디에 신청해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "다자녀학생수련활동비지원",
   "howToApply": [
-    "방문신청"
+    "학교에 신청서와 증빙자료 제출"
   ],
   "id": "gov24-814000000010",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -53,9 +65,9 @@
   "sourceId": "814000000010",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 다자녀학생 수련활동 참가비 지원",
-    "신청 기간: 상시신청"
+    "충청남도교육청에서 다자녀학생을 대상으로 수련활동비를 지원합니다.",
+    "출산 또는 입양으로 셋 이상 자녀를 양육하는 가정의 셋째 이후 학생이 대상입니다.",
+    "상시 신청이 가능하며 학교에 방문하여 신청할 수 있습니다."
   ],
   "title": "다자녀학생 수련활동비 지원",
   "verifiedAt": "2026-12-11"

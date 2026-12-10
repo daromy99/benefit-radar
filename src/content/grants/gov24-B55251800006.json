@@ -1,10 +1,10 @@
 {
   "agency": "한국환경산업기술원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,16 +20,27 @@
   "eligibility": [
     "독성이 판명된 화학물질을 함유한 가습기살균제의 사용으로 인하여 생명 또는 건강상 피해를 본 피해자 및 그 유족"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "0a4115cca609b492",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "구제급여, 법률지원, 건강관리 밀착상담, 군 행정 지원, 학사 행정지원, 힐링캠프, 독감 및 폐렴구균 백신 지원, 인터넷강의 수강권 지원 등을 받을 수 있습니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "가습기살균제피해구제",
   "howToApply": [
-    "기타 온라인신청||방문신청||직접입력"
+    "온라인 신청: 가습기살균제 피해지원 종합포털(www.healthrelief.or.kr) 이용",
+    "방문 신청: 서울특별시 은평구 진흥로 215 한국환경산업기술원 가습기살균제 피해종합지원센터(별관2층)",
+    "기타 접수 방법: 우편, 이메일(relief@keiti.re.kr), 팩스(02-2284-1460~2)"
   ],
   "id": "gov24-B55251800006",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -50,9 +61,9 @@
   "sourceId": "B55251800006",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국환경산업기술원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 「가습기살균제 피해구제를 위한 특별법」에 따라 독성이 판명된 화학물질을 함유한 가습기살균제의 사용으로 인하여 생명 또는 건강상 피해를 입은 피해자 및 그 유족을 신속하고 공정하게 구제하기 위한 제도",
-    "신청 기간: 상시신청"
+    "독성이 판명된 가습기살균제로 인해 생명 또는 건강상 피해를 입은 피해자 및 유족을 구제하는 제도입니다.",
+    "구제급여, 법률지원, 건강관리 밀착상담, 백신 지원, 인터넷강의 수강권 등 다양한 지원을 제공합니다.",
+    "상시 신청이 가능하며 온라인, 방문, 우편, 이메일, 팩스를 통해 접수할 수 있습니다."
   ],
   "title": "가습기살균제 피해구제",
   "verifiedAt": "2026-12-11"

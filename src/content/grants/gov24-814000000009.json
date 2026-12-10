@@ -1,10 +1,10 @@
 {
   "agency": "충청남도교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -29,16 +29,26 @@
     "기타 저소득층(중위소득 60%이하 등)",
     "기타 가정형편상 도움이 필요한 학생"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "115a60e0d3af42dd",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "별도의 신청절차가 없으며, 학교장이 해당 지역 교육지원청으로 학생을 추천 및 공문신청합니다.",
+      "q": "개인이 직접 신청할 수 있나요?"
+    },
+    {
+      "a": "유치원 30만원, 초등 50만원, 중등 70만원, 고등 100만원으로 학생 급별 장학금을 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "교육사랑재단장학금",
   "howToApply": [
-    "신청불필요"
+    "개인 신청 불필요",
+    "학교장이 해당 지역 교육지원청으로 학생 추천 및 공문신청"
   ],
   "id": "gov24-814000000009",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -60,9 +70,9 @@
   "sourceId": "814000000009",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 장학금지원",
-    "신청 기간: 별도의 신청절차가 없음"
+    "충청남도교육청에서 교육사랑재단 장학금을 지원합니다.",
+    "유치원, 초등, 중등, 고등학생 급별로 장학금을 차등 지원합니다.",
+    "별도의 개인 신청 절차가 없으며 학교장의 학생 추천으로 진행됩니다."
   ],
   "title": "교육사랑재단 장학금",
   "verifiedAt": "2026-12-11"

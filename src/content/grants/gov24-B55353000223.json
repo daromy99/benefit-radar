@@ -1,10 +1,10 @@
 {
   "agency": "한국에너지공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,19 +18,20 @@
   ],
   "documents": [],
   "eligibility": [
-    "설치보조금 : 지역냉방설비를 신(증)설 한 자",
-    "설계보조금 : 지역냉방설비를 건축설계에 반영한 설비사무소 대상"
+    "설치보조금: 지역냉방설비를 신(증)설 한 자",
+    "설계보조금: 지역냉방설비를 건축설계에 반영한 설비사무소 대상"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4547b0677ef235c4",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역냉방보조금지원",
   "howToApply": [
-    "기타 온라인신청"
+    "한국에너지공단 홈페이지(www.energy.or.kr) 접속",
+    "온라인 신청"
   ],
   "id": "gov24-B55353000223",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -51,9 +52,9 @@
   "sourceId": "B55353000223",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국에너지공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지역냉방설비에 대한 보조금 지원",
-    "신청 기간: 상시신청"
+    "한국에너지공단에서 지역냉방 보조금을 상시 지원합니다.",
+    "설치보조금은 지역냉방설비를 신증설한 자, 설계보조금은 건축설계에 반영한 설비사무소가 대상입니다.",
+    "한국에너지공단 홈페이지를 통해 온라인으로 신청할 수 있습니다."
   ],
   "title": "지역냉방 보조금 지원",
   "verifiedAt": "2026-12-11"

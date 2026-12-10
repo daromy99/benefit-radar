@@ -1,10 +1,10 @@
 {
   "agency": "울산광역시교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,20 +17,28 @@
     "cash",
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "초·중·고·특수학교에 재학중인 특수교육대상자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5102a7084ccf549b",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "개인 신청은 불필요하며, 단위학교에서 지원 학생 선정 후 신청양식을 작성·제출합니다.",
+      "q": "개인이 직접 신청해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "특수교육대상자방과후교육지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청불필요",
+    "단위학교에서 지원 학생 선정 후 신청양식 작성·제출"
   ],
   "id": "gov24-748000000211",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -52,9 +60,9 @@
   "sourceId": "748000000211",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "울산광역시교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: 체육활동, 과학활동, 사회적응활동 등 특수교육대상자가 방과후에 수강할 수 있는 종목에서 학생 1인당 월 최대 120,000원까지 실제교육비 지원",
-    "신청 기간: 별도의 신청절차가 없음"
+    "초·중·고·특수학교에 재학 중인 특수교육대상자에게 방과후 교육비를 지원합니다.",
+    "체육, 과학, 사회적응활동 등의 수강 종목에 대해 학생 1인당 월 최대 120,000원까지 실제 교육비를 지원합니다.",
+    "개인 신청 절차는 없으며, 단위학교에서 지원 학생 선정 후 신청양식을 작성하여 제출합니다."
   ],
   "title": "특수교육대상자 방과후교육 지원",
   "verifiedAt": "2026-12-11"

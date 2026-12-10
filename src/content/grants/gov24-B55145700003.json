@@ -1,10 +1,10 @@
 {
   "agency": "한국철도공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "국가유공자(독립유공자, 상이등급 1~2급 유공자는 보호자 포함)"
+  "documents": [
+    "보훈증"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "국가유공자",
+    "독립유공자 (동반보호자 1명 포함)",
+    "상이등급 1~2급 유공자 (동반보호자 1명 포함)"
+  ],
+  "enrichedHash": "21b5873139a805b1",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "6회 무임은 해당 연도의 승차일 기준으로 적용됩니다.",
+      "q": "무임 이용 횟수는 언제까지 적용되나요?"
+    },
+    {
+      "a": "6회 초과 시부터는 운임의 50%가 할인됩니다.",
+      "q": "6회를 초과하여 이용할 경우 할인이 적용되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "철도공공할인서비스국가유공자",
   "howToApply": [
-    "기타 온라인신청||방문신청||직접입력"
+    "온라인: 한국철도공사 홈페이지",
+    "온라인: 코레일+(앱)",
+    "오프라인: 역창구"
   ],
   "id": "gov24-B55145700003",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -50,9 +65,9 @@
   "sourceId": "B55145700003",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국철도공사에서 안내하는 지원사업입니다.",
-    "지원 내용: 1. 할인율",
-    "신청 기간: 상시신청"
+    "한국철도공사에서 국가유공자를 위한 철도 공공할인 서비스를 상시 신청받습니다.",
+    "연간 6회까지 무임 이용이 가능하며, 6회 초과 시 운임의 50%를 할인받을 수 있습니다.",
+    "신청은 한국철도공사 홈페이지, 코레일+ 앱 또는 역창구를 통해 가능합니다."
   ],
   "title": "철도 공공할인 서비스(국가유공자)",
   "verifiedAt": "2026-12-11"

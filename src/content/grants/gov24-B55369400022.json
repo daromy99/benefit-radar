@@ -1,10 +1,10 @@
 {
   "agency": "기술보증기금",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -23,16 +23,26 @@
     "녹색산업 영위기업 및 신재생에너지 발전기업",
     "우수환경기업, 미세먼지 저감기업, 물산업 영위기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "253d54015916e07b",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "기술보증기금 디지털지점(www.kibo.or.kr)을 통한 온라인 신청 또는 각 영업점 방문을 통한 현장 신청이 가능합니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "기후환경보증",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인 신청: 기술보증기금 디지털지점(www.kibo.or.kr) 회원가입 후 신청·접수",
+    "방문 신청: 기술보증기금 각 영업점을 통한 현장 신청·접수"
   ],
   "id": "gov24-B55369400022",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -53,9 +63,9 @@
   "sourceId": "B55369400022",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "기술보증기금에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 기후테크·환경산업 등 영위기업에 대한 보증지원",
-    "신청 기간: 상시신청"
+    "기술보증기금에서 기후테크 및 환경산업 등을 영위하는 기업을 대상으로 보증을 지원합니다.",
+    "상시로 신청할 수 있으며, 온라인 또는 방문을 통해 접수 가능합니다.",
+    "자세한 지원 내용과 조건은 공식 공고에서 최종 확인하시기 바랍니다."
   ],
   "title": "기후환경보증",
   "verifiedAt": "2026-12-11"

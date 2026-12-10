@@ -1,10 +1,10 @@
 {
   "agency": "제주특별자치도교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -19,22 +19,22 @@
   "documents": [],
   "eligibility": [
     "도내 유치원에 재원 중인 난치병 유아",
-    "도내 초·중·고·특수학교에 재적 중인 난치병 학생(질병 치료 등의 사유로 유예·휴학 중인 학생 포함)",
-    "※ 난치병의 범위",
-    "암 또는 중증의 심·뇌혈관계 질환, 소아당뇨 질환으로 1년 이상의 치료 및 요양을 요하는 질환",
-    "보건복지부가 고시한 의료비 지원 희귀질환",
-    "질환코드가 없을 시 희귀질환으로 판단된다는 의사의 소견이 있는 질환"
+    "도내 초·중·고·특수학교에 재적 중인 난치병 학생(질병 치료 등의 사유로 유예·휴학 중인 학생 포함)"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "enrichedHash": "ff89c524b1e1890f",
+  "exclusions": [
+    "법령이나 다른 조례, 그 밖의 방법으로 지원이 가능하거나 받고 있는 경우 지원 제외(중복사업 지원 불가)"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "난치병학생지원",
   "howToApply": [
-    "방문신청||직접입력"
+    "제주특별자치도교육청 직접방문",
+    "메일(carejejuedu@korea.kr) 제출",
+    "우편 제출"
   ],
   "id": "gov24-929000000216",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -55,9 +55,9 @@
   "sourceId": "929000000216",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "제주특별자치도교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 연 300만원 한도의 학습권 및 건강권 지원(유,초,중,고 재적 기간 중 상한액 총 1,500만원)",
-    "신청 기간: 상시신청"
+    "제주특별자치도교육청에서 난치병 학생을 대상으로 상시 신청을 받고 있습니다.",
+    "연 300만 원 한도의 학습권 및 건강권 지원이 이루어집니다.",
+    "방문, 메일, 우편을 통해 신청할 수 있습니다."
   ],
   "title": "난치병학생 지원",
   "verifiedAt": "2026-12-11"

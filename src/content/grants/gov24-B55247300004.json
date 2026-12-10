@@ -1,10 +1,10 @@
 {
   "agency": "신용보증재단중앙회",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,20 +19,24 @@
     "cash",
     "loan"
   ],
-  "documents": [],
-  "eligibility": [
-    "재해로 인하여 피해를 입은 중소기업 및 소상공인 중 정부, 지자체로부터 “재해중소기업 확인증” 또는 “피해사실 확인서” 등을 발급받은 기업"
+  "documents": [
+    "재해중소기업 확인증",
+    "피해사실 확인서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "재해로 인하여 피해를 입은 중소기업 및 소상공인",
+    "정부, 지자체로부터 \"재해중소기업 확인증\" 또는 \"피해사실 확인서\" 등을 발급받은 기업"
+  ],
+  "enrichedHash": "14ea29d946c4120c",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "재해중소기업특례보증",
   "howToApply": [
-    "방문신청"
+    "재단 및 취급은행 방문 신청"
   ],
   "id": "gov24-B55247300004",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -53,9 +57,9 @@
   "sourceId": "B55247300004",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "신용보증재단중앙회에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 보증한도 ",
-    "신청 기간: 상시신청"
+    "재해로 피해를 입은 중소기업과 소상공인을 위한 특례보증 지원 사업입니다.",
+    "정부나 지자체로부터 확인증 등을 발급받은 기업이 신청할 수 있습니다.",
+    "상시 신청이 가능하며 재단 및 취급은행을 통해 방문 신청할 수 있습니다."
   ],
   "title": "재해중소기업 특례보증",
   "verifiedAt": "2026-12-11"

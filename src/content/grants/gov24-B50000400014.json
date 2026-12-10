@@ -1,10 +1,10 @@
 {
   "agency": "한국도로공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,16 +20,18 @@
   "eligibility": [
     "경차 이용 고객"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "cc4ba1ef6e6744fb",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "고속도로경차통행료할인",
   "howToApply": [
-    "신청불필요"
+    "별도의 신청 절차가 없음",
+    "개인 신청불필요",
+    "별도의 신청행위를 하지 않음"
   ],
   "id": "gov24-B50000400014",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -51,9 +53,9 @@
   "sourceId": "B50000400014",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국도로공사에서 안내하는 지원사업입니다.",
-    "지원 내용: 경차할인(50% 할인)",
-    "신청 기간: 별도의 신청절차가 없음"
+    "경차 이용 고객을 대상으로 고속도로 통행료가 50% 할인됩니다.",
+    "별도의 신청 절차가 없어 개인이 따로 신청할 필요가 없습니다.",
+    "소관기관은 한국도로공사입니다."
   ],
   "title": "고속도로 경차 통행료 할인",
   "verifiedAt": "2026-12-11"

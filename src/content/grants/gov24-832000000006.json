@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,16 +20,25 @@
   "eligibility": [
     "전북특별자치도 내 초·중·고·특수학교 수학여행 실시 학생 전원(학교급별 1회만 지원)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a518e80fdf416f5b",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "초등 20만, 중등 25만, 고등 35만 원으로 학교급별 1회 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "초중고현장체험학습비지원",
   "howToApply": [
-    "신청불필요"
+    "수학여행 참여 학생의 참가 비용을 학교에서 업체계약 후 집행 및 대금지급"
   ],
   "id": "gov24-832000000006",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -50,9 +59,9 @@
   "sourceId": "832000000006",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 전북특별자치도 내 초‧중‧고‧특수학교 수학여행 실시학생 전체에 수학여행비 지원",
-    "신청 기간: 상시신청"
+    "전북특별자치도 내 초·중·고·특수학교 수학여행 실시 학생 전원에게 수학여행비를 지원합니다.",
+    "초등 20만, 중등 25만, 고등 35만 원으로 학교급별 1회 지원합니다.",
+    "상시신청으로 진행되며, 수학여행 참여 학생의 참가 비용을 학교에서 업체계약 후 집행 및 대금지급합니다."
   ],
   "title": "초중고 현장체험학습비 지원",
   "verifiedAt": "2026-12-11"

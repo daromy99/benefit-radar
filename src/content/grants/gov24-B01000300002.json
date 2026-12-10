@@ -1,10 +1,10 @@
 {
   "agency": "한국자산관리공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,21 +17,32 @@
     "cash",
     "loan"
   ],
-  "documents": [],
-  "eligibility": [
-    "ㅇ 국민행복기금 또는 한국자산관리공사에서 채무조정 약정을 체결하고 6개월 이상 성실상환 중이거나 완제 후 3년 이내인 사람",
-    "ㅇ 개인회생절차 변제계획을 12개월 이상 이행 중이거나 이행 완료 후 3년 이내인 사람"
+  "documents": [
+    "주민등록표",
+    "신분증",
+    "소득확인서류",
+    "변제수행납입증명원(면책결정문) 등 (개인회생 성실상환자 및 완제자의 경우)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "국민행복기금 또는 한국자산관리공사에서 채무조정 약정을 체결하고 6개월 이상 성실상환 중이거나 완제 후 3년 이내인 사람",
+    "개인회생절차 변제계획을 12개월 이상 이행 중이거나 이행 완료 후 3년 이내인 사람"
+  ],
+  "enrichedHash": "f5e68ff7ecc22edf",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "국민행복기금 홈페이지(www.happyfund.or.kr) 또는 한국자산관리공사 고객지원센터(1588-3570)를 통해 대상자격을 확인하실 수 있습니다.",
+      "q": "어디서 대상자격을 확인할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국민행복기금소액대출",
   "howToApply": [
-    "기타 온라인신청||방문신청||직접입력"
+    "온라인 신청: 국민행복기금 홈페이지(www.happyfund.or.kr)에서 대상자격 확인 후 접수",
+    "방문 신청: 사전 전화를 통한 대상 확인 후 방문"
   ],
   "id": "gov24-B01000300002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -52,9 +63,9 @@
   "sourceId": "B01000300002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국자산관리공사에서 안내하는 지원사업입니다.",
-    "지원 내용: ㅇ 채무성실상환자에게 긴급생활자금 용도의 소액대출 지원하여 약정탈락 방지",
-    "신청 기간: 상시신청"
+    "국민행복기금 소액대출은 채무성실상환자에게 긴급생활자금을 지원하여 약정탈락을 방지하는 사업입니다.",
+    "한국자산관리공사가 소관하며 상시로 신청할 수 있습니다.",
+    "온라인 또는 방문을 통해 신청할 수 있습니다."
   ],
   "title": "국민행복기금 소액대출",
   "verifiedAt": "2026-12-11"

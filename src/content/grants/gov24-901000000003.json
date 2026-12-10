@@ -1,10 +1,10 @@
 {
   "agency": "경상남도교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -19,19 +19,29 @@
   ],
   "documents": [],
   "eligibility": [
-    "각급학교(초등학교 6학년, 중학교 2학년, 고등학교 2학년)",
-    "※ 각급학교 : 초·중등교육법 제2조에 따른 학교 및 평생교육법 제31조제2항에 따른 학교"
+    "초등학교 6학년 학생",
+    "중학교 2학년 학생",
+    "고등학교 2학년 학생"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c88718480ef655ed",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "개인 신청 불필요하며 별도의 신청행위를 하지 않습니다.",
+      "q": "개인으로 직접 신청해야 하나요?"
+    },
+    {
+      "a": "초등학교와 중학교는 1인당 20만 원, 고등학교, 특수학교, 학력인정평생교육시설은 1인당 30만 원을 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "경상남도교육청수학여행비지원",
   "howToApply": [
-    "신청불필요"
+    "별도의 신청 절차가 없으므로 개인 신청이 불필요합니다."
   ],
   "id": "gov24-901000000003",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -53,9 +63,9 @@
   "sourceId": "901000000003",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 수학여행비 지원",
-    "신청 기간: 별도의 신청절차가 없음"
+    "경상남도교육청에서 수학여행비를 지원합니다.",
+    "초등학교와 중학교는 1인당 20만 원, 고등학교·특수학교·학력인정평생교육시설은 1인당 30만 원을 지원합니다.",
+    "개인 신청 절차 없이 학교를 통해 진행됩니다."
   ],
   "title": "경상남도교육청 수학여행비 지원",
   "verifiedAt": "2026-12-11"

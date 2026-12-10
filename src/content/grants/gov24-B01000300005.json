@@ -1,10 +1,10 @@
 {
   "agency": "한국자산관리공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,18 +18,27 @@
   ],
   "documents": [],
   "eligibility": [
-    "국민행복기금이 보유중인 연체채권 채무자"
+    "국민행복기금이 보유 중인 연체채권 채무자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "297fb27cce029be2",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청이 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "한국자산관리공사 콜센터 1588-3570으로 전화 상담을 하시면 됩니다.",
+      "q": "어디로 문의해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국민행복기금채무조정",
   "howToApply": [
-    "직접입력"
+    "한국자산관리공사 콜센터 1588-3570 전화 상담"
   ],
   "id": "gov24-B01000300005",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -50,9 +59,9 @@
   "sourceId": "B01000300005",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국자산관리공사에서 안내하는 지원사업입니다.",
-    "지원 내용: ㅇ 국민행복기금에서 금융회사로부터 매입한 장기연체채권을 상환능력에 따라 채무감면 및 분할상환을 통해 신용회복을 지원",
-    "신청 기간: 상시신청"
+    "국민행복기금이 매입한 장기연체채권 채무자의 신용회복을 지원합니다.",
+    "상환능력에 따라 채무감면 및 분할상환 혜택을 제공합니다.",
+    "상시 신청이 가능하며 전화 상담을 통해 안내받을 수 있습니다."
   ],
   "title": "국민행복기금 채무조정",
   "verifiedAt": "2026-12-11"

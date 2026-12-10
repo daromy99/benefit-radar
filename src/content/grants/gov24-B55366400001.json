@@ -1,10 +1,10 @@
 {
   "agency": "한국승강기안전공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "아동복지시설 신고증"
+  ],
   "eligibility": [
     "『아동복지법』 제52조 제1항 제1호에 따른 아동양육시설"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "90edb8bdce8e320c",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "정기검사수수료 100% 감면 혜택이 있습니다.",
+      "q": "어떤 혜택을 받을 수 있나요?"
+    },
+    {
+      "a": "승강기민원24 홈페이지(minwon.koelsa.or.kr)에서 온라인으로 신청할 수 있습니다.",
+      "q": "어디서 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "승강기검사수수료감면아동양육시설",
   "howToApply": [
-    "기타 온라인신청"
+    "승강기민원24 홈페이지 접속 (minwon.koelsa.or.kr)",
+    "민원신청 메뉴 선택",
+    "승강기검사신청 및 정기검사 선택",
+    "수수료감면 선택 후 신청"
   ],
   "id": "gov24-B55366400001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -52,9 +70,9 @@
   "sourceId": "B55366400001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국승강기안전공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 아동 복지시설에 대한 검사수수료 감면을 통한 사회복지 향상에 기여",
-    "신청 기간: 상시신청"
+    "한국승강기안전공단에서 아동양육시설을 대상으로 승강기검사수수료를 감면합니다.",
+    "아동복지법 제52조 제1항 제1호에 따른 아동양육시설은 정기검사수수료 100% 감면 혜택을 받을 수 있습니다.",
+    "상시신청이 가능하며 승강기민원24 홈페이지를 통해 온라인으로 신청할 수 있습니다."
   ],
   "title": "승강기검사수수료 감면(아동양육시설)",
   "verifiedAt": "2026-12-11"

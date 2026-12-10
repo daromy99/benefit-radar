@@ -1,10 +1,10 @@
 {
   "agency": "경상북도교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,16 +20,26 @@
   "eligibility": [
     "특성화고 재학생"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "cd1693a307cb64d1",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "별도의 신청절차가 없으며 학교에서 재학생 현황을 제출합니다.",
+      "q": "개인이 직접 신청해야 하나요?"
+    },
+    {
+      "a": "특성화고 재학생 1인당 연간 72만원을 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "특성화고장학금지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청 불필요",
+    "학교에서 재학생 현황 제출"
   ],
   "id": "gov24-875000000015",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -51,9 +61,9 @@
   "sourceId": "875000000015",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 특성화고 재학생 1인당 연간 72만원 장학금 지원",
-    "신청 기간: 별도의 신청절차가 없음"
+    "경상북도교육청에서 특성화고 재학생을 대상으로 장학금을 지원합니다.",
+    "특성화고 재학생 1인당 연간 72만원의 장학금이 지원됩니다.",
+    "별도의 개인 신청 절차가 없으며 학교에서 재학생 현황을 제출하여 진행됩니다."
   ],
   "title": "특성화고 장학금 지원",
   "verifiedAt": "2026-12-11"

@@ -1,10 +1,10 @@
 {
   "agency": "국민건강보험공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,25 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "본인 신청 시: 본인부담상한액 초과금 지급신청서",
+    "가족 또는 제3자 지급 시: 지급 신청서, 위임장, 위임인과 수임인의 신분증 사본, 가족관계증명서"
+  ],
   "eligibility": [
     "건강보험 가입자 및 피부양자 중 본인부담상한액기준 초과자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "92628e469221ce31",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "건강보험본인부담상한액초과금지원",
   "howToApply": [
-    "기타 온라인신청||방문신청||직접입력"
+    "온라인 신청: 국민건강보험공단 홈페이지(www.nhis.or.kr) 또는 건강보험25시(모바일 앱)",
+    "방문 신청: 전국 국민건강보험공단 지사",
+    "기타 신청: 전국 국민건강보험공단 지사로 팩스 또는 우편 신청"
   ],
   "id": "gov24-B55092800002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -50,9 +55,9 @@
   "sourceId": "B55092800002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "국민건강보험공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 본인부담상한액 초과금 지급",
-    "신청 기간: 상시신청"
+    "국민건강보험공단에서 건강보험 본인부담상한액 초과금을 지원합니다.",
+    "연간 건강보험 본인일부부담금 총액이 본인부담상한액을 넘는 경우 초과금액을 공단에서 부담합니다.",
+    "온라인, 방문, 팩스, 우편을 통해 상시 신청할 수 있습니다."
   ],
   "title": "건강보험 본인부담상한액 초과금 지원",
   "verifiedAt": "2026-12-11"

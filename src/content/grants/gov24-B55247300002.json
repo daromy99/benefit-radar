@@ -1,10 +1,10 @@
 {
   "agency": "신용보증재단중앙회",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -21,26 +21,23 @@
   ],
   "documents": [],
   "eligibility": [
-    "사회적 기업",
-    "고용노동부 인증 사회적 기업",
-    "영리사회적기업 : 중소기업기본법 제2조에 의한 중소기업",
-    "비영리사회적기업 : 중소기업기본법시행령 제3조제2항에 의한 중소기업",
+    "고용노동부 인증 사회적 기업 (영리사회적기업은 중소기업기본법 제2조에 의한 중소기업, 비영리사회적기업은 중소기업기본법시행령 제3조제2항에 의한 중소기업)",
     "지자체 및 정부부처 지정 예비사회적 기업(영리사업자에 한함)",
     "협동조합기본법 제2조에 의한 협동조합, 협동조합연합회, 사회적협동조합, 사회적 협동조합연합회, 이종협동조합연합회",
     "행정안전부 장관 또는 시 · 도지사가 지정한 (예비)마을기업(영리사업자에 한함)",
     "국민기초생활보장법에 의한 자활기업(영리사업자에 한함)",
     "소비자생활협동조합법 제2조에 의한 소비자생활협동조합, 소비자협동조합연합회, 소비자생활협동조합 전국연합회"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "529c1dbfd331cf9f",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "사회적경제기업특례보증",
   "howToApply": [
-    "방문신청"
+    "재단 및 취급은행 방문 신청"
   ],
   "id": "gov24-B55247300002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -61,9 +58,9 @@
   "sourceId": "B55247300002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "신용보증재단중앙회에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 보증한도 ",
-    "신청 기간: 상시신청"
+    "사회적 경제기업을 대상으로 특례보증을 지원합니다.",
+    "신청기간은 상시신청입니다.",
+    "소관기관은 신용보증재단중앙회입니다."
   ],
   "title": "사회적 경제기업 특례보증",
   "verifiedAt": "2026-12-11"

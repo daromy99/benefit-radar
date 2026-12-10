@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,34 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "자해 잔여흔 치료 지원 신청서",
+    "치료비 지원 동의, 개인정보 수집․이용 및 제공동의서",
+    "자해 잔여흔 증빙서류(예, 피부과 및 성형외과 의사소견서 등)"
+  ],
   "eligibility": [
     "자해 잔여흔(자해흔적) 제거 치료비가 필요한 전북특별자치도 내 초·중·고·특수학교 학생"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d52d8e806a25b9d2",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "학교를 통해 신청하며, 재학 중인 학교로 전화하여 신청 방법을 문의한 후 학교를 통하여 신청서를 제출합니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "자해잔여흔치료비지원",
   "howToApply": [
-    "직접입력"
+    "재학 중인 학교로 전화하여 신청 방법 문의",
+    "학교를 통해 신청서 제출"
   ],
   "id": "gov24-832000000002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -50,9 +64,9 @@
   "sourceId": "832000000002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: 전북특별자치도 내 초‧중‧고‧특수학교 자살(해) 위기학생 자해잔여흔적 치료비 지원",
-    "신청 기간: 상시신청"
+    "전북특별자치도 내 초·중·고·특수학교 학생을 대상으로 자해잔여흔적 치료비를 지원합니다.",
+    "피부과 혹은 성형외과 전문의가 있는 병·의원에서의 자해 잔여 흔적 제거를 위한 치료비입니다.",
+    "신청은 상시 가능하며 재학 중인 학교를 통하여 신청서를 제출해야 합니다."
   ],
   "title": "자해잔여흔 치료비 지원",
   "verifiedAt": "2026-12-11"

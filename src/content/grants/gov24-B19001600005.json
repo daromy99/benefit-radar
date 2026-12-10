@@ -1,10 +1,10 @@
 {
   "agency": "신용보증기금",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,20 +17,23 @@
     "cash",
     "loan"
   ],
-  "documents": [],
+  "documents": [
+    "홈페이지 참조"
+  ],
   "eligibility": [
     "중소, 중견기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d9fb20951bd6dc1b",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "투융자복합금융지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "이용절차는 상품별 상이하며 홈페이지 참조"
   ],
   "id": "gov24-B19001600005",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -51,9 +54,9 @@
   "sourceId": "B19001600005",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "신용보증기금에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 가치창출능력과 미래성장 가능성이 높은 중소기업에 금융·비금융 복합지원을 통해 기업가치 제고",
-    "신청 기간: 상시신청"
+    "가치창출능력과 미래성장 가능성이 높은 중소기업에 금융 및 비금융 복합지원을 제공합니다.",
+    "보증연계투자, 투자옵션부보증, M&A보증 등 다양한 상품을 통해 자금조달과 재무구조 개선을 돕습니다.",
+    "신청기간은 상시신청이며, 방문을 통해 신청할 수 있습니다."
   ],
   "title": "투·융자복합금융 지원",
   "verifiedAt": "2026-12-11"

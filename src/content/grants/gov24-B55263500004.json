@@ -1,10 +1,10 @@
 {
   "agency": "사립학교교직원연금공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -21,18 +21,22 @@
   ],
   "documents": [],
   "eligibility": [
-    "사립학교교직원 및 사학연금수급자(단, 재직기간 1년 이상)"
+    "사립학교교직원 및 사학연금수급자",
+    "재직기간 1년 이상"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "9088b7ecb9fa17be",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "사립학교교직원생활자금대여",
   "howToApply": [
-    "기타 온라인신청||방문신청||직접입력"
+    "온라인 신청: 사학연금 홈페이지(www.tp.or.kr)에서 로그인 후 연금서비스 > 생활자금대여신청 메뉴에서 신청서 작성 및 전자서명(*구비서류 첨부)",
+    "모바일앱 신청: 모바일앱 로그인 후 [생활자금대여신청] 메뉴 클릭, 대여신청서 및 구비서류 첨부 후 전자서명",
+    "방문 신청: 사립학교교직원연금공단 본부 및 센터 내방(*신분증, 구비서류 지참)",
+    "우편 신청: 신청서식(학교기관 직인날인) 작성 후 대여사업팀(본부)로 우편발송"
   ],
   "id": "gov24-B55263500004",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -53,9 +57,9 @@
   "sourceId": "B55263500004",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "사립학교교직원연금공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 사립학교교직원 및 연금수급자의 생활안정을 위해 필요한 자금 대여",
-    "신청 기간: 상시신청"
+    "사립학교교직원 및 연금수급자의 생활안정을 위해 필요한 자금을 대여합니다.",
+    "신청기간은 상시신청입니다.",
+    "온라인, 모바일앱, 방문, 우편을 통해 신청할 수 있습니다."
   ],
   "title": "사립학교 교직원 생활자금 대여",
   "verifiedAt": "2026-12-11"

@@ -1,10 +1,10 @@
 {
   "agency": "세종특별자치시교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,22 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "세종시 관내 중·고·특수 신입생 및 1~3학년 전편입생"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "교복을 착용하는 세종시 관내 중·고·특수학교 신입생 및 1~3학년 전·편입생"
+  ],
+  "enrichedHash": "9bf19b00e8fa2ef4",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "중고특수무상교복지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청 불필요 (학교별 대상자를 학교에서 확정하여 지원)"
   ],
   "id": "gov24-930000000002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -51,9 +53,9 @@
   "sourceId": "930000000002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "세종특별자치시교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 중·고·특수학교 무상교복 지원",
-    "신청 기간: 별도의 신청절차가 없음"
+    "세종시 관내 중·고·특수학교 신입생 및 1~3학년 전편입생에게 무상교복을 지원합니다.",
+    "동·하복 1벌을 지원하며, 2026학년도 교복 권고 상한가 344,550원 이내로 학교별 계약 단가에 따라 지원합니다.",
+    "별도의 개인 신청 절차가 없으며 학교에서 대상자를 확정하여 지원합니다."
   ],
   "title": "중·고·특수 무상교복 지원",
   "verifiedAt": "2026-12-11"

@@ -1,10 +1,10 @@
 {
   "agency": "국립중앙의료원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,40 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "국가유공자, 참전유공자"
+  "documents": [
+    "국가보훈처에서 발급된 유공자증"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "eligibility": [
+    "국가유공자",
+    "참전유공자",
+    "6.25 참전유공자, 월남전 참전유공자",
+    "전상군경 중 참전유공자 (전쟁에 참여하여 상해를 입은 군인이나 경찰)",
+    "참전고엽제",
+    "국가보훈처에서 발급된 유공자증 소지자"
+  ],
+  "enrichedHash": "b97a8d4a5a6d1080",
+  "exclusions": [
+    "입원비 제외",
+    "00협회 등은 해당사항 없음",
+    "국가유공자유족등 해당사항 없음"
+  ],
+  "faq": [
+    {
+      "a": "입원비는 감면 대상에서 제외됩니다.",
+      "q": "입원비도 감면받을 수 있나요?"
+    },
+    {
+      "a": "국립중앙의료원 원무팀에 유공자증을 지참하고 직접 방문하여 신청할 수 있습니다.",
+      "q": "신청은 어떻게 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "참전용사진료비감면",
   "howToApply": [
-    "방문신청"
+    "국립중앙의료원 원무팀(접수, 수납)에 유공자증 지참 후 직접 방문"
   ],
   "id": "gov24-B55265700001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -50,9 +70,9 @@
   "sourceId": "B55265700001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "국립중앙의료원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 참전용사 진료비 감면(외래 20%)",
-    "신청 기간: 상시신청"
+    "참전용사 진료비 감면 사업은 국립중앙의료원에서 상시 신청할 수 있습니다.",
+    "국가유공자증 소지자를 대상으로 외래 진료비 20%를 감면해 드립니다.",
+    "국립중앙의료원 원무팀에 유공자증을 지참하여 직접 방문하면 됩니다."
   ],
   "title": "참전용사 진료비 감면",
   "verifiedAt": "2026-12-11"

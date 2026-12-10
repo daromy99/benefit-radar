@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -19,18 +19,20 @@
   ],
   "documents": [],
   "eligibility": [
-    "특수교육대상자"
+    "특수교육대상자",
+    "「장애인 등에 대한 특수교육법」에 의한 특수교육대상자 교육서비스"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "614d181261af591f",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "특수교육대상자통학비및숙식비지원",
   "howToApply": [
+    "학교 : 학년초 지원대상자 선정시 신청서류를 작성하여 해당 학교에 제출",
     "방문신청"
   ],
   "id": "gov24-780000000003",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -51,9 +53,9 @@
   "sourceId": "780000000003",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 통학비 및 숙식비 지원",
-    "신청 기간: 상시신청"
+    "강원특별자치도교육청에서 특수교육대상자 통학비 및 숙식비를 지원합니다.",
+    "지원 대상은 「장애인 등에 대한 특수교육법」에 의한 특수교육대상자 교육서비스입니다.",
+    "신청은 상시 가능하며 학년초 지원대상자 선정 시 학교에 방문하여 신청할 수 있습니다."
   ],
   "title": "특수교육대상자 통학비 및 숙식비 지원",
   "verifiedAt": "2026-12-11"

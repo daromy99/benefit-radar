@@ -1,10 +1,10 @@
 {
   "agency": "한국언론진흥재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,21 @@
   ],
   "documents": [],
   "eligibility": [
-    "(전국일간신문) 연매출액 200억 원 이상, 주 5회 이상 발행 유료 일간신문",
-    "(지역일간신문) 연매출액 20억 원 이상 또는 지역신문발전기금 우선지원대상사",
+    "전국일간신문: 연매출액 200억 원 이상, 주 5회 이상 발행 유료 일간신문",
+    "지역일간신문: 연매출액 20억 원 이상 또는 지역신문발전기금 우선지원대상사",
     "당해연도 언론진흥기금 공모사업 지원 자격 충족"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "cc1b5a93a2f01c5c",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "신문우송비지원",
   "howToApply": [
-    "기타 온라인신청"
+    "온라인 신청",
+    "e나라도움 공모신청 : www.gosims.go.kr"
   ],
   "id": "gov24-B55264800005",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -52,9 +53,9 @@
   "sourceId": "B55264800005",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국언론진흥재단에서 안내하는 지원사업입니다.",
-    "지원 내용: 배달비 부담으로 신문사나 지국의 직접 배달이 어려운 배달 사각(오지․벽지)지역 지역민의 신문구독을 위한 우송비용 지원",
-    "신청 기간: 상시신청"
+    "배달 사각지역 지역민의 신문 구독을 위한 우송비용을 지원합니다.",
+    "소관기관은 한국언론진흥재단이며, 신청 기간은 상시신청입니다.",
+    "전국일간신문과 지역일간신문을 대상으로 지원합니다."
   ],
   "title": "신문 우송비 지원",
   "verifiedAt": "2026-12-11"

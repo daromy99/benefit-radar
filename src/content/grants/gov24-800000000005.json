@@ -1,10 +1,10 @@
 {
   "agency": "충청북도교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,19 +18,27 @@
   ],
   "documents": [],
   "eligibility": [
-    "초·중·고·특수학교에 재학중인 학생",
-    "인가된 대안학교 재학중인 학생"
+    "초·중·고·특수학교에 재학 중인 학생",
+    "인가된 대안학교 재학 중인 학생"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "enrichedHash": "2245c602835703dd",
+  "exclusions": [
+    "수련원 등 학교 밖 급식비",
+    "학교급식을 실시하지 않는 학생의 급식비"
+  ],
+  "faq": [
+    {
+      "a": "별도의 신청 절차가 없으며 개인 신청이 불필요합니다.",
+      "q": "개인별로 따로 신청해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "초중고특수대안학생무상급식비지원",
   "howToApply": [
-    "신청불필요"
+    "별도의 신청 절차가 없으므로 개인 신청이 불필요합니다."
   ],
   "id": "gov24-800000000005",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -52,9 +60,9 @@
   "sourceId": "800000000005",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 초·중·고·특수·대안학생을 대상으로 무상급식비 지원",
-    "신청 기간: 별도의 신청절차가 없음"
+    "충청북도교육청에서 초·중·고·특수·대안학생을 대상으로 무상급식비를 지원합니다.",
+    "학교급식으로 수업일의 중식이 제공되어 별도의 개인 신청 절차가 없습니다.",
+    "수련원 등 학교 밖 급식비 및 학교급식을 실시하지 않는 학생의 급식비는 지원되지 않습니다."
   ],
   "title": "초·중·고·특수·대안학생 무상급식비 지원",
   "verifiedAt": "2026-12-11"

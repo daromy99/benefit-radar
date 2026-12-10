@@ -1,10 +1,10 @@
 {
   "agency": "제주특별자치도교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,7 +17,9 @@
     "cash",
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "교육비 신청 관련 구비 서류"
+  ],
   "eligibility": [
     "사회통합전형 기회균등전형대상자",
     "기초생활수급자",
@@ -27,16 +29,26 @@
     "국가보훈대상자",
     "중학교장 추천자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4611d25b1ada9931",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "기숙사 실비, 급식비 실비(조식, 방학중중식, 석식), 방과후학교자유수강권(연 60만원 이내 실비), 수학여행비 감면을 지원합니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "특수목적고기회균등전형대상자교육비지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인 신청: 복지로(www.bokjiro.go.kr) 또는 교육비원클릭(oneclick.neis.go.kr) 이용",
+    "방문 신청: 학생 또는 부모의 주민등록상 주소지 관할 읍·면·동 주민센터 방문"
   ],
   "id": "gov24-929000000204",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -57,9 +69,9 @@
   "sourceId": "929000000204",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "제주특별자치도교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: 기숙사 실비, 급식비 실비(조식, 방학중중식, 석식), 방과후학교자유수강권(연 60만원 이내 실비), 수학여행비 감면",
-    "신청 기간: 상시신청"
+    "제주특별자치도교육청에서 특수목적고 기회균등전형대상자를 위한 교육비를 지원합니다.",
+    "기숙사 실비, 급식비 실비, 방과후학교자유수강권, 수학여행비 감면 등을 지원합니다.",
+    "신청기간은 상시신청이며, 온라인 또는 방문을 통해 신청할 수 있습니다."
   ],
   "title": "특수목적고 기회균등전형대상자 교육비 지원",
   "verifiedAt": "2026-12-11"

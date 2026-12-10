@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,20 +19,23 @@
     "cash",
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "다자녀 가정학생 교육비 지원 신청서",
+    "주민등록등본 또는 가족관계증명서"
+  ],
   "eligibility": [
     "전남광주통합특별시내 학교에 재학하는 3자녀 이상 가정의 초·중·고 학생"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b219f952156e4e63",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "다자녀가정교육비지원",
   "howToApply": [
-    "방문신청"
+    "학교로 방문하여 신청"
   ],
   "id": "gov24-849000000003",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -54,9 +57,9 @@
   "sourceId": "849000000003",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원 내용",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시교육청에서 3자녀 이상 가정의 초·중·고 학생을 대상으로 교육비를 지원합니다.",
+    "신학기 준비물 구입비, 체험학습비, 고교 기숙사운영비를 지원합니다.",
+    "상시신청 가능하며 학교에서 신청서를 접수 및 지급합니다."
   ],
   "title": "다자녀가정 교육비 지원",
   "verifiedAt": "2026-12-11"

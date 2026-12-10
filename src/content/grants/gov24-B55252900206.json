@@ -1,10 +1,10 @@
 {
   "agency": "한국장학재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,20 +17,31 @@
     "cash",
     "loan"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "6개월 이상 학자금 대출 장기연체자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e1e96064794bea58",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "학자금 대출 연체로 기한이익이 상실된 채무자가 연체금액 전액 상환 시 당초 대출조건으로 회복하는 제도입니다.",
+      "q": "정상화 제도는 어떤 제도인가요?"
+    },
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "정상화기한이익회복제도지원",
   "howToApply": [
-    "기타 온라인신청"
+    "한국장학재단 누리집(www.kosaf.go.kr)을 통한 온라인 신청"
   ],
   "id": "gov24-B55252900206",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -51,9 +62,9 @@
   "sourceId": "B55252900206",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국장학재단에서 안내하는 지원사업입니다.",
-    "지원 내용: 정상화제도란 학자금 대출 연체로 기한이익이 상실된 채무자가 연체금액 전액 상환시 당초 대출조건으로 회복하는 제도입니다.",
-    "신청 기간: 상시신청"
+    "한국장학재단에서 학자금 대출 장기연체자를 위한 정상화(기한이익회복) 제도 지원을 시행합니다.",
+    "학자금 대출 연체로 기한이익이 상실된 채무자가 연체금액 전액 상환 시 당초 대출조건으로 회복되는 제도입니다.",
+    "신청 기간은 상시신청이며 한국장학재단 누리집을 통해 온라인으로 신청할 수 있습니다."
   ],
   "title": "정상화(기한이익회복) 제도 지원",
   "verifiedAt": "2026-12-11"

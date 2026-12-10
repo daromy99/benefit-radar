@@ -1,10 +1,10 @@
 {
   "agency": "울산광역시교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,20 +17,23 @@
     "cash",
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "울주군 관내 초등학교 재학생"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b35e140718a9e899",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "농어촌학교선택형교육프로그램구방과후학교활성화",
   "howToApply": [
-    "신청불필요"
+    "개인 신청불필요",
+    "단위학교에서 신청양식 작성하여 제출"
   ],
   "id": "gov24-748000000204",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -52,9 +55,9 @@
   "sourceId": "748000000204",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "울산광역시교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 울주군 관내 초등학교 방과후학교 운영비 일부 또는 전액 지원",
-    "신청 기간: 별도의 신청절차가 없음"
+    "울주군 관내 초등학교 재학생을 대상으로 방과후학교 운영비를 지원합니다.",
+    "농어촌지역 방과후학교 프로그램 운영비, 강사비, 이동 수단 확보 등을 지원합니다.",
+    "개인 신청은 불필요하며 단위학교에서 신청양식을 작성하여 제출합니다."
   ],
   "title": "농어촌학교 선택형교육프로그램(구.방과후학교) 활성화",
   "verifiedAt": "2026-12-11"

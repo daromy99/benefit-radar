@@ -1,10 +1,10 @@
 {
   "agency": "경기도교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,18 +20,19 @@
   ],
   "documents": [],
   "eligibility": [
-    "「국민기초생활 보장법」에 의한 국민기초생활보장 수급자(교육급여) 대상자 또는 자녀"
+    "경기도교육청 소속 초, 중, 고등학교에 재학하는 「국민기초생활 보장법」에 의한 국민기초생활보장 수급자(교육급여) 대상자 또는 자녀"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5a295f9f176cd2b4",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득층숙박형체험학습비지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청 불필요",
+    "별도의 신청행위를 하지 않음(단위학교신청)"
   ],
   "id": "gov24-753000000221",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -53,9 +54,9 @@
   "sourceId": "753000000221",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 저소득층 숙박형 체험학습비 지원",
-    "신청 기간: 별도의 신청절차 없음"
+    "경기도교육청에서 저소득층 숙박형 체험학습비를 지원합니다.",
+    "학교급별로 수학여행과 수련활동에 대해 각각 재학 중 1회 지원합니다.",
+    "개인별 별도 신청 절차 없이 단위학교를 통해 진행됩니다."
   ],
   "title": "저소득층 숙박형 체험학습비 지원",
   "verifiedAt": "2026-12-11"

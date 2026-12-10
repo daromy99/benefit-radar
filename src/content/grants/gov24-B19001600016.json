@@ -1,10 +1,10 @@
 {
   "agency": "신용보증기금",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,20 +19,29 @@
     "cash",
     "loan"
   ],
-  "documents": [],
-  "eligibility": [
-    "온실가스 저감시설 도입, 저탄소 제품/기술의 R&D 사업화 생산확대 등 온실가스 감축을 위해 노력하는 기업 중 녹색공정전환기준에 해당하는 기업"
+  "documents": [
+    "홈페이지 참조 및 영업점 문의"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "온실가스 저감시설 도입, 저탄소 제품/기술의 R&D 사업화 생산확대 등 온실가스 감축을 위해 노력하는 기업",
+    "녹색공정전환기준에 해당하는 기업"
+  ],
+  "enrichedHash": "43e04b32a0bebda5",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "저탄소사업전환 보증의 경우 운전자금은 시설자금과 연계지원만 가능하며 운전자금 단독 지원은 불가합니다.",
+      "q": "운전자금만 단독으로 지원받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "녹색공정전환보증",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "신보 홈페이지(신보 ON-BIZ) 또는 영업점 및 영업본부(혁신성장지원센터)에 방문하여 보증을 직접 신청",
+    "신청 후 상담 진행"
   ],
   "id": "gov24-B19001600016",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -53,9 +62,9 @@
   "sourceId": "B19001600016",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "신용보증기금에서 안내하는 지원사업입니다.",
-    "지원 내용: 1) 저탄소사업전환 보증 : 저탄소 설비도입, 공장개선, 에너지 효율화 등을 위한 금융지원(시설자금 위주, 운전자금은 시설자금과 연계지원만 가능(운전자금 단독 지원불가))",
-    "신청 기간: 상시신청"
+    "신용보증기금에서 온실가스 감축을 위해 노력하는 기업을 대상으로 녹색 공정전환 보증을 지원합니다.",
+    "저탄소사업전환, 저탄소기술혁신, 저탄소프로젝트 보증 등 소요자금 우대 보증을 제공합니다.",
+    "신청은 상시 가능하며 신보 홈페이지 또는 영업점 및 영업본부를 통해 직접 신청할 수 있습니다."
   ],
   "title": "녹색 공정전환 보증",
   "verifiedAt": "2026-12-11"

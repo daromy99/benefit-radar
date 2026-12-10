@@ -1,10 +1,10 @@
 {
   "agency": "기술보증기금",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -19,19 +19,20 @@
   ],
   "documents": [],
   "eligibility": [
-    "개발단계 : 보증대상기업 중 개발 중인 과제에 대하여 R&D 개발자금 지원 적정성이 인정되는 기업",
-    "사업화단계 : 보증대상기업 중 개발종료 후 3년 이내 R&D 과제 등에 대하여 R&D 사업화자금 지원 적정성이 인정되는 기업"
+    "개발단계: 보증대상기업 중 개발 중인 과제에 대하여 R&D 개발자금 지원 적정성이 인정되는 기업",
+    "사업화단계: 보증대상기업 중 개발종료 후 3년 이내 R&D 과제 등에 대하여 R&D 사업화자금 지원 적정성이 인정되는 기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d8d721bfbe1314c5",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "rd보증",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인 신청: 기술보증기금 디지털지점(www.kibo.or.kr) 회원가입 후 신청·접수",
+    "방문 신청: 기술보증기금 각 영업점을 통한 현장 신청·접수"
   ],
   "id": "gov24-B55369400016",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -52,9 +53,9 @@
   "sourceId": "B55369400016",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "기술보증기금에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 개발단계 : 연구개발자금 및 개발완성자금",
-    "신청 기간: 상시신청"
+    "기술보증기금에서 R&D보증 사업을 상시 신청으로 지원합니다.",
+    "개발단계의 연구개발자금 및 개발완성자금과 사업화단계의 운전 및 시설자금을 지원합니다.",
+    "온라인(기술보증기금 디지털지점) 또는 방문(각 영업점)을 통해 신청할 수 있습니다."
   ],
   "title": "R&D보증",
   "verifiedAt": "2026-12-11"

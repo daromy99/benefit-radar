@@ -1,10 +1,10 @@
 {
   "agency": "경상북도교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,26 +19,35 @@
     "cash",
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "저소득층 수급 자격자(기초, 한부모, 법정 차상위)인 학생",
-    "가구의 소득인정액이 지원 기준에 해당하는 학생",
-    "방과후학교자유수강권지원 기준 중위소득 80%",
-    "인터넷통신비지원 기준 중위소득 60%",
+    "가구의 소득인정액이 지원 기준에 해당하는 학생 (방과후학교자유수강권지원 기준 중위소득 80%, 인터넷통신비지원 기준 중위소득 60%)",
     "각 학교별 학교장 추천이 결정된 학생",
-    "고교 학비, 방과후학교자유수강권 지원",
     "법무부장관이 추천한 난민인정자, 특별기여자 또는 그 자녀인 학생"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b53d9c501dc5be8c",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "전년 교육비 지원자(확인조사 대상자)는 당해연도 교육비 신청이 불필요합니다.",
+      "q": "전년도에 교육비를 지원받았는데 올해 또 신청해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "초중고학생교육비지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인 신청 (교육비 원클릭 신청 시스템 http://oneclick.neis.go.kr 또는 복지로 www.bokjiro.go.kr)",
+    "방문 신청 (읍면동 주민센터 방문 접수)"
   ],
   "id": "gov24-875000000016",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -59,9 +68,9 @@
   "sourceId": "875000000016",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 고교 학비 : 무상교육 제외 고교의 입학금, 수업료, 학교운영지원비 전액",
-    "신청 기간: 상시신청"
+    "경상북도교육청에서 초·중·고 학생을 대상으로 교육비를 지원합니다.",
+    "고교 학비, 급식비, 방과후학교 자유수강권, 교육정보화 지원 등을 제공합니다.",
+    "온라인 또는 읍면동 주민센터를 통해 신청할 수 있습니다."
   ],
   "title": "초·중·고 학생 교육비 지원",
   "verifiedAt": "2026-12-11"

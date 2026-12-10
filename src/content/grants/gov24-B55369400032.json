@@ -1,10 +1,10 @@
 {
   "agency": "기술보증기금",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -19,19 +19,29 @@
   ],
   "documents": [],
   "eligibility": [
-    "기보엔젤파트너스로부터 최근 3년 이내에 3천만원 이상 투자를 유치한 기술사업평가등급 B등급 이상의 창업기업(창업 후 7년 이내)",
-    "※ (기보엔젤파트너스) 엔젤투자 활성화를 위해 창업기획자, 전문개인투자자 중에서 선정한 전문가 그룹"
+    "기보엔젤파트너스로부터 최근 3년 이내에 3천만원 이상 투자를 유치한 기술사업평가등급 B등급 이상의 창업기업",
+    "창업 후 7년 이내 기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e8280f2e1172bb90",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "엔젤투자금액의 2배 이내(최대 3억원) 지원, 투자금액과 추정매출액 중 많은 금액의 1/2범위까지 지원(운전자금 보증금액 5억원 한도), 보증비율 100% 우대, 고정보증료율 0.7% 적용이 있습니다.",
+      "q": "지원 내용에는 어떤 것이 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "엔젤투자연계보증",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인 신청: 디지털지점(kibo.or.kr/dbranch) 회원가입 후 신청 및 접수",
+    "방문 신청: 기술보증기금 전국 영업점 방문 신청 및 접수"
   ],
   "id": "gov24-B55369400032",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -52,9 +62,9 @@
   "sourceId": "B55369400032",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "기술보증기금에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 특례지원",
-    "신청 기간: 상시신청"
+    "기술보증기금에서 엔젤투자연계보증 상시신청을 받고 있습니다.",
+    "기보엔젤파트너스로부터 최근 3년 이내 3천만 원 이상 투자를 유치한 기술사업평가등급 B등급 이상의 창업 후 7년 이내 창업기업이 지원대상입니다.",
+    "온라인 디지털지점 또는 전국 기술보증기금 영업점에 방문하여 신청할 수 있습니다."
   ],
   "title": "엔젤투자연계보증",
   "verifiedAt": "2026-12-11"

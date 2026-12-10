@@ -1,10 +1,10 @@
 {
   "agency": "소상공인시장진흥공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "기준 중위소득 125% 이하 소상공인 또는 최근 1년 연 매출액 2억원 이하 소상공인"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "eligibility": [
+    "기준 중위소득 125% 이하 소상공인",
+    "최근 1년 연 매출액 2억원 이하 소상공인"
+  ],
+  "enrichedHash": "c7adbe3fc42e380a",
+  "exclusions": [
+    "승소가액 3억원 이상 사건",
+    "근로관계 대응사건"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "소상공인무료법률구조",
   "howToApply": [
-    "방문신청"
+    "가까운 대한법률구조공단 지부(출장소 포함) 방문 접수"
   ],
   "id": "gov24-B55307700005",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -52,9 +58,9 @@
   "sourceId": "B55307700005",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "소상공인시장진흥공단에서 안내하는 지원사업입니다.",
-    "지원 내용: 소상공인의 상행위 관련 민사사건(개인회생 및 파산·면책사건 포함)에 대한 제반 소송비용 및 변호사 비용 지원(단, 승소가액 3억원 이상 및 근로관계 대응사건은 제외)",
-    "신청 기간: 상시신청"
+    "소상공인의 상행위 관련 민사사건 및 개인회생·파산·면책사건에 대한 소송 및 변호사 비용을 지원합니다.",
+    "기준 중위소득 125% 이하이거나 최근 1년 연 매출액 2억원 이하인 소상공인이 신청할 수 있습니다.",
+    "상시 신청이 가능하며 가까운 대한법률구조공단 지부나 출장소를 방문하여 접수하면 됩니다."
   ],
   "title": "소상공인 무료법률구조",
   "verifiedAt": "2026-12-11"

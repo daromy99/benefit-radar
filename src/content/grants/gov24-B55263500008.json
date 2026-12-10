@@ -1,10 +1,10 @@
 {
   "agency": "사립학교교직원연금공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "사학연금 가입자"
+  "documents": [
+    "직무상요양승인신청서(부상 501호 서식, 질병 502호 서식)",
+    "장해급여 청구서(제513호 서식)",
+    "기관경위조사서(공통)(제500호 서식)",
+    "진단서 원본, 초진기록부",
+    "CT, MRI, X-RAY 등 CD 사본(파열 이상의 상병)",
+    "직무상재해 입증자료(근무상황부, 자체사고보고서 등)",
+    "기타 서류를 추가 요청할 수 있음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "사학연금 가입자",
+    "직무상 질병 또는 부상으로 인하여 요양 및 재활이 필요한 경우"
+  ],
+  "enrichedHash": "6df053cf6da98b28",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상병발생일 또는 요양일로부터 3년 이내입니다.",
+      "q": "청구시효는 언제까지인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "사립학교교직원직무상요양승인",
   "howToApply": [
-    "기타 온라인신청||직접입력"
+    "연장승인, 재요양의 경우 사학연금 홈페이지(www.tp.or.kr)에서 청구서 및 구비서류 제출 신청",
+    "연장승인, 재요양의 경우 우편으로 청구서 및 구비서류 제출",
+    "최초 승인의 경우 청구서 및 구비서류 우편발송"
   ],
   "id": "gov24-B55263500008",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -50,9 +66,9 @@
   "sourceId": "B55263500008",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "사립학교교직원연금공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 직무상 요양승인이란 직무상 질병 또는 부상으로 인하여 요양 및 재활이 필요한 경우 신청하는 제도",
-    "신청 기간: 상시신청"
+    "사립학교 교직원 직무상요양승인 사업은 직무상 질병이나 부상으로 요양 및 재활이 필요할 때 신청하는 제도입니다.",
+    "사학연금 가입자가 신청할 수 있으며, 청구시효는 상병발생일 또는 요양일로부터 3년 이내입니다.",
+    "신청방법은 사학연금 홈페이지(www.tp.or.kr)를 통한 온라인 신청 또는 우편 발송이 가능합니다."
   ],
   "title": "사립학교 교직원 직무상요양승인",
   "verifiedAt": "2026-12-11"

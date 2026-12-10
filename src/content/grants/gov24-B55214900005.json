@@ -1,10 +1,10 @@
 {
   "agency": "한국농어촌공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,22 +20,21 @@
   ],
   "documents": [],
   "eligibility": [
-    "매입대상",
-    "대상자 : 은퇴(예정)농업인, 이농,상속농지 소유자",
-    "대상농지 : 농업진흥지역 안, 진흥밖 경지정리 완료된 농지로 필지별 1,000 이상(농업생산기반정비사업이 완료된 농지 등)",
-    "임대대상",
-    "대상자 : 청년후계농, 2030세대, 후계농업인, 일반농업인, 귀농인 등"
+    "매입 대상자: 은퇴(예정)농업인, 이농,상속농지 소유자",
+    "매입 대상농지: 농업진흥지역 안, 진흥밖 경지정리 완료된 농지로 필지별 1,000 이상(농업생산기반정비사업이 완료된 농지 등)",
+    "임대 대상자: 청년후계농, 2030세대, 후계농업인, 일반농업인, 귀농인 등"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "2ca6b0d14d43a4d5",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "농지매입비축지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인 신청: 농지은행포털(fbo.or.kr/index.do)",
+    "방문 신청: 농지소재지 지사 방문 신청"
   ],
   "id": "gov24-B55214900005",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -56,9 +55,9 @@
   "sourceId": "B55214900005",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국농어촌공사에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 농지소유자의 농지를 감정평가 가격으로 매입",
-    "신청 기간: 상시신청"
+    "농지소유자의 농지를 감정평가 가격으로 매입합니다.",
+    "매입한 농지를 청년창업형후계농업인 등에게 장기 임대합니다.",
+    "상시신청이 가능하며 온라인 및 방문 신청을 할 수 있습니다."
   ],
   "title": "농지 매입 비축 지원",
   "verifiedAt": "2026-12-11"

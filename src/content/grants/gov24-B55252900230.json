@@ -1,10 +1,10 @@
 {
   "agency": "한국장학재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,21 +16,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "ㅇ 학자금대출을 받은 군 복무자",
-    "병역법 제16조에 따른 현역병, 동법 제2조제8호에 따른 상근예비역, 제2조제10호에 따른 사회복무요원, 제2조제17의2호에 따른 대체복무요원"
+  "documents": [
+    "군복무 이자면제 이의신청 시 병적증명서 및 신분증 사본 등을 요구할 수 있음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "학자금대출을 받은 군 복무자",
+    "병역법 제16조에 따른 현역병",
+    "동법 제2조제8호에 따른 상근예비역",
+    "제2조제10호에 따른 사회복무요원",
+    "제2조제17의2호에 따른 대체복무요원"
+  ],
+  "enrichedHash": "c93415168cd01e9c",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "군복무기간이자면제지원",
   "howToApply": [
-    "신청불필요"
+    "해당 서비스는 신청없이 자격대상자에게 자동적으로 제공됩니다."
   ],
   "id": "gov24-B55252900230",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -51,9 +56,9 @@
   "sourceId": "B55252900230",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국장학재단에서 안내하는 지원사업입니다.",
-    "지원 내용: 군 복무 기간 중 학자금대출 잔액 보유자에게 군 복무 기간 동안 학자금대출 이자 면제 제도 소개 ",
-    "신청 기간: 상시신청"
+    "군 복무 기간 동안 학자금대출 이자를 면제해 주는 지원 제도입니다.",
+    "병무청의 병적 정보 송수신을 통해 별도의 신청 없이 자동으로 면제됩니다.",
+    "신청 기간은 상시신청입니다."
   ],
   "title": "군 복무기간 이자면제 지원",
   "verifiedAt": "2026-12-11"

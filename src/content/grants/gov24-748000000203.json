@@ -1,10 +1,10 @@
 {
   "agency": "울산광역시교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,18 +20,31 @@
   ],
   "documents": [],
   "eligibility": [
-    "중위소득 50% 이하의 저소득층 가정의 학생, 한부모·법정차상위, 다자녀 가정의 자녀"
+    "울산 현대청운고에 재학하는 학생 중 일부 학생",
+    "중위소득 50% 이하의 저소득층 가정의 학생",
+    "한부모·법정차상위 가정의 학생",
+    "다자녀 가정의 자녀"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "55bafc1ca051d83c",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "학생 1인당 구입한 교과서 비용 전액입니다.",
+      "q": "지원되는 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "고등학교교과서대금지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인 신청 (교육비원클릭시스템: http://oneclick.neis.go.kr 또는 복지로: www.bokjiro.go.kr)",
+    "방문 신청 (주민센터)"
   ],
   "id": "gov24-748000000203",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -52,9 +65,9 @@
   "sourceId": "748000000203",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "울산광역시교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 울산 현대청운고에 재학하는 학생 중 일부 학생에게 교과서 비용 지원",
-    "신청 기간: 상시신청"
+    "울산 현대청운고 재학 학생 중 일부를 대상으로 교과서 비용을 지원합니다.",
+    "중위소득 50% 이하 저소득층, 한부모·법정차상위, 다자녀 가정 자녀가 대상입니다.",
+    "교육비원클릭시스템, 복지로를 통한 온라인 신청 또는 주민센터 방문 신청이 가능합니다."
   ],
   "title": "고등학교 교과서대금 지원",
   "verifiedAt": "2026-12-11"

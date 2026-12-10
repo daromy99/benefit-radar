@@ -1,10 +1,10 @@
 {
   "agency": "근로복지공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,21 +19,27 @@
     "cash",
     "loan"
   ],
-  "documents": [],
+  "documents": [
+    "근로자 융자 재직시: 체불확인서(사업주 발급)",
+    "근로자 융자 퇴직시: 체불임금등 사업주 확인서(노동부 발급)"
+  ],
   "eligibility": [
     "가동중인 체불 사업장에 재직 중이거나, 퇴직 후 6개월 이내 근로자",
-    "※ (건설일용) 신청일 이전 180일 이내에 고용보험 근로내용확인신고서상 근로일수 30일 이상"
+    "건설일용: 신청일 이전 180일 이내에 고용보험 근로내용확인신고서상 근로일수 30일 이상",
+    "신청일 이전 1년 동안 1개월분 이상 임금(휴업수당 등 포함)이 체불되었을 것"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "0e2f66b477631bde",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임금등체불근로자생계비융자",
   "howToApply": [
-    "기타 온라인신청||방문신청||직접입력"
+    "온라인 신청: 근로복지서비스 홈페이지 (https://welfare.comwel.or.kr)",
+    "방문 신청: 근로복지공단 지역본부 또는 지사 방문",
+    "팩스 신청: 근로복지공단 지역본부 복지사업부 또는 지사 경영복지부 팩스"
   ],
   "id": "gov24-B49000100203",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -54,9 +60,9 @@
   "sourceId": "B49000100203",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "근로복지공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 사업주의 임금체불로 인해 생계에 어려움을 겪는 근로자에게 저금리로 생계비를 융자하여 체불 근로자의 생활 안정을 지원",
-    "신청 기간: 상시신청"
+    "임금체불로 생계에 어려움을 겪는 근로자에게 저금리로 생계비를 융자하여 생활 안정을 지원합니다.",
+    "소관기관은 근로복지공단이며 신청 기간은 상시신청입니다.",
+    "공식 공고를 통해 최종 내용을 반드시 확인하시기 바랍니다."
   ],
   "title": "임금등 체불 근로자 생계비 융자",
   "verifiedAt": "2026-12-11"

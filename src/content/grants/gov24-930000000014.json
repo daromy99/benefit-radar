@@ -1,10 +1,10 @@
 {
   "agency": "세종특별자치시교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -23,18 +23,20 @@
     "국민기초생활수급자, 법정차상위대상자, 한부모가족보호대상자",
     "중위소득 80% 이하",
     "학교장 추천 학생(1,2순위 지원대상자의 20% 미만)",
-    "기타(난민인정자, 특별기여자 또는 그 자녀, 육아기 근로시간 단축 활용 가정 자녀)"
+    "기타(난민인정자, 특별기여자 또는 그 자녀, 육아기 근로시간 단축 활용 가정 자녀)",
+    "초중등교육법 제60조의4부터 제60조의 10에 의한 교육비 지원 대상자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4631b8469495c136",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "방과후학교자유수강권",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "동사무소 방문 접수",
+    "복지로 온라인 신청"
   ],
   "id": "gov24-930000000014",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -55,9 +57,9 @@
   "sourceId": "930000000014",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "세종특별자치시교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 방과후학교자유수강권",
-    "신청 기간: 상시신청"
+    "세종특별자치시교육청에서 방과후학교자유수강권 지원사업을 상시신청으로 접수합니다.",
+    "교육비 지원 대상자에게 1인당 연간 60만원 내외를 지원합니다.",
+    "동사무소 방문 접수 또는 복지로 온라인 신청을 통해 신청할 수 있습니다."
   ],
   "title": "방과후학교자유수강권",
   "verifiedAt": "2026-12-11"

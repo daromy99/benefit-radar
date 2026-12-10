@@ -1,10 +1,10 @@
 {
   "agency": "기술보증기금",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -19,29 +19,27 @@
   ],
   "documents": [],
   "eligibility": [
-    "선정대상",
     "협약기관 추천기업, 벤처·이노비즈기업, 혁신성장산업 영위기업, 기술선도 미래전략산업 영위기업, 초광역권 선도기업, 기타 업무협약 등 추천기업",
-    "Start-up 단계 (Level 1)",
-    "창업 후 3년 이내",
-    "기술사업평가등급 BB등급 이상",
-    "Build-up 단계 (Level 2)",
-    "창업 후 3년 초과 7년 이내",
-    "기술사업평가등급 BB등급 이상, 기술사업성장등급 G6등급 이상인 기업",
-    "Scale-up 단계 (Level 3)",
-    "창업 후 7년 초과",
-    "최근 2개년 매출증가율 20% 이상",
-    "기술사업평가등급 BB등급 이상, 기술사업성장등급 G6등급 이상인 기업"
+    "Start-up 단계 (Level 1): 창업 후 3년 이내, 기술사업평가등급 BB등급 이상",
+    "Build-up 단계 (Level 2): 창업 후 3년 초과 7년 이내, 기술사업평가등급 BB등급 이상, 기술사업성장등급 G6등급 이상인 기업",
+    "Scale-up 단계 (Level 3): 창업 후 7년 초과, 최근 2개년 매출증가율 20% 이상, 기술사업평가등급 BB등급 이상, 기술사업성장등급 G6등급 이상인 기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f84e4412d254510e",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "kibostar밸리보증",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인 신청: 디지털지점(kibo.or.kr/dbranch) 회원가입 후 신청 및 접수",
+    "방문 신청: 기술보증기금 전국 영업점 방문 신청 및 접수"
   ],
   "id": "gov24-B55369400002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -62,9 +60,9 @@
   "sourceId": "B55369400002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "기술보증기금에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 기술력이 우수하고 미래성장 가능성이 높은 우수기술기업에 대해 단계별 보증지원",
-    "신청 기간: 상시신청"
+    "기술보증기금에서 기술력이 우수하고 미래성장 가능성이 높은 우수기술기업을 대상으로 단계별 보증지원을 제공합니다.",
+    "창업 기간, 매출 증가율, 기술평가 등급 등에 따라 Start-up, Build-up, Scale-up의 단계별로 나누어 지원합니다.",
+    "신청은 상시 가능하며 디지털지점 홈페이지를 통한 온라인 신청 또는 전국 영업점 방문 신청으로 진행할 수 있습니다."
   ],
   "title": "Kibo-Star 밸리 보증",
   "verifiedAt": "2026-12-11"

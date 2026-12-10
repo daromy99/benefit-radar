@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,30 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "대상학교: 무상교육 지원 제외 대상인 자율형 사립고 1~3학년",
     "대상학년: 고등학교 1~3학년",
     "대상자격: 국민기초생활수급자, 한부모가족보호대상자, 법정 차상위 대상자, 소득인정액이 기준중위소득의 80% 이하 해당자, 학교장 추천자, 난민 인정자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "58119611154c449b",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "입학금 12,800원, 수업료 연 817,200원, 학교운영지원비 연 242,000원(학교 소재지의 급지별 기준액 적용)을 지원합니다.",
+      "q": "지원 금액은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득층자녀학비지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "방문 신청: 행정복지센터 방문 신청",
+    "온라인 신청: 복지로(www.bokjiro.go.kr)에서 '교육비 지원' 신청"
   ],
   "id": "gov24-780000000010",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -54,9 +62,9 @@
   "sourceId": "780000000010",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원항목: 입학금, 수업료, 학교운영지원비",
-    "신청 기간: 상시신청"
+    "강원특별자치도교육청에서 저소득층자녀 학비 지원 사업을 상시신청으로 진행합니다.",
+    "무상교육 지원 제외 대상인 자율형 사립고 1~3학년 학생을 대상으로 합니다.",
+    "입학금, 수업료, 학교운영지원비를 지원합니다."
   ],
   "title": "저소득층자녀 학비 지원",
   "verifiedAt": "2026-12-11"

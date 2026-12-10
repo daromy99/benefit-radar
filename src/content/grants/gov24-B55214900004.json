@@ -1,10 +1,10 @@
 {
   "agency": "한국농어촌공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,22 +20,31 @@
   ],
   "documents": [],
   "eligibility": [
-    "임대수탁대상",
-    "대상자 : 농지소유자",
-    "대상농지 : 공부상지목에 관계없이 실제 경작에 이용되는 사실상 농지이나 도시지역(주거,상업,공업지역) 및 개발예정지 등은 제외",
-    "임대대상",
-    "대상자 : 청년후계농, 2030세대, 후계농업인, 일반농업인, 귀농인 등"
+    "농지소유자",
+    "청년후계농, 2030세대, 후계농업인, 일반농업인, 귀농인 등"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "enrichedHash": "d72f858127e9bec2",
+  "exclusions": [
+    "도시지역(주거, 상업, 공업지역) 및 개발예정지 등의 농지"
+  ],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "5년 이상입니다.",
+      "q": "임대 기간은 얼마나 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "농지임대수탁지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인 신청 (농지은행포털 fbo.or.kr/index.do)",
+    "방문 신청 (농지소재지 지사 방문)"
   ],
   "id": "gov24-B55214900004",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -56,9 +65,9 @@
   "sourceId": "B55214900004",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국농어촌공사에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 농지소유자의 농지를 농지은행에게 장기 임차(5년이상)",
-    "신청 기간: 상시신청"
+    "농지소유자의 농지를 농지은행에 5년 이상 장기 임차하는 사업입니다.",
+    "임차료는 지역 수준에 맞춰 협의 결정하며, 수수료 조건이 적용됩니다.",
+    "청년농 등 농업인에게 해당 농지를 5년 이상 장기 임대합니다."
   ],
   "title": "농지 임대 수탁 지원",
   "verifiedAt": "2026-12-11"

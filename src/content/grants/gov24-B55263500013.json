@@ -1,10 +1,10 @@
 {
   "agency": "사립학교교직원연금공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -23,16 +23,18 @@
   "eligibility": [
     "사립학교교직원연금법 적용 대상 교직원 본인 및 교직원 자녀"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "dd3c23f56a25fc25",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "사립학교교직원국고학자금대여",
   "howToApply": [
-    "기타 온라인신청||직접입력"
+    "인터넷 신청: 사학연금 홈페이지(www.tp.or.kr) 로그인 후 연금서비스 > 국고대여신청(통합)에서 신청서 작성 및 전자서명(증빙서류 첨부)",
+    "모바일 신청: 사학연금 앱 로그인 후 연금서비스 > 신청 > 국고학자금대여신청에서 신청서 작성 및 전자서명(증빙서류 첨부)",
+    "우편 신청: 공단 홈페이지 서식자료실에서 [제302호 서식] 국고학자금대여 신청서 작성 후 증빙서류 및 개인정보동의서([제305호 서식])와 함께 대여사업팀으로 우편 송부"
   ],
   "id": "gov24-B55263500013",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -53,9 +55,9 @@
   "sourceId": "B55263500013",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "사립학교교직원연금공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 교직원 자녀(교직원 포함)의 대학 학자금을 무이자로 대여함으로써 생활안정과 복리증진에 기여",
-    "신청 기간: 상시신청"
+    "사립학교 교직원과 그 자녀의 대학 학자금을 무이자로 대여합니다.",
+    "사립학교교직원연금법 적용 대상 교직원이 신청할 수 있습니다.",
+    "인터넷, 모바일, 우편을 통해 상시 신청이 가능합니다."
   ],
   "title": "사립학교 교직원 국고 학자금 대여",
   "verifiedAt": "2026-12-11"

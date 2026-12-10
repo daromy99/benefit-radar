@@ -1,10 +1,10 @@
 {
   "agency": "한국자산관리공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,20 +17,36 @@
     "cash",
     "loan"
   ],
-  "documents": [],
-  "eligibility": [
-    "ㅇ 국민행복기금 소액대부 채무자 중 대부만기일 경과 또는 연체로 인해 기한의 이익 상실 예정 통지를 받았거나 기한의 이익 상실된 채무자"
+  "documents": [
+    "주민등록표 및 신분증 지참"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "국민행복기금 소액대부 채무자 중 대부만기일 경과 또는 연체로 인해 기한의 이익 상실 예정 통지를 받았거나 기한의 이익 상실된 채무자"
+  ],
+  "enrichedHash": "5ee4f9c4caf36067",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "최장 5년 이내 분할 납부 가능하며 1회 신청 가능합니다.",
+      "q": "분할상환 기간은 어떻게 되나요?"
+    },
+    {
+      "a": "한국자산관리공사 고객지원센터 1588-3570으로 문의할 수 있습니다.",
+      "q": "문의할 수 있는 연락처가 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국민행복기금소액대출대환대부",
   "howToApply": [
-    "방문신청||직접입력"
+    "사전 전화를 통한 대상 확인",
+    "한국자산관리공사 방문 신청"
   ],
   "id": "gov24-B01000300003",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -51,9 +67,9 @@
   "sourceId": "B01000300003",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국자산관리공사에서 안내하는 지원사업입니다.",
-    "지원 내용: ㅇ 소액대부 연체금을 분할상환 가능하게 하여 상환의지 있는 채무자의 상환부담을 경감",
-    "신청 기간: 상시신청"
+    "국민행복기금 소액대출 대환대부는 상시 신청할 수 있습니다.",
+    "소액대부 연체금을 최장 5년 이내로 분할 상환할 수 있게 지원합니다.",
+    "사전 전화 확인 후 신분증 등을 지참하여 방문 신청하면 됩니다."
   ],
   "title": "국민행복기금 소액대출 대환대부",
   "verifiedAt": "2026-12-11"

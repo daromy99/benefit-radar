@@ -1,10 +1,10 @@
 {
   "agency": "한국장학재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,23 +17,34 @@
     "cash",
     "loan"
   ],
-  "documents": [],
+  "documents": [
+    "별도 제출서류 없음"
+  ],
   "eligibility": [
-    "아래 조건을 모두 충족하는 채무자",
     "신청일 기준 분할상환약정을 체결한 채무자 중 미납액이 없는 자",
     "6개월 이상 장기연체 등 학자금대출 구상채권 또는 기한이익상실채권 등을 보유한 자",
-    "조건변경 이용가능 잔여횟수 있어야 함(대출상품별 분할상환약정 건당 2회로 제한)"
+    "조건변경 이용가능 잔여횟수가 있는 자(대출상품별 분할상환약정 건당 2회로 제한)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "6d6e898a9e43a805",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "월납입금액(증액 또는 감액) 및 납입일을 변경할 수 있습니다.",
+      "q": "어떤 조건을 변경할 수 있나요?"
+    },
+    {
+      "a": "대출상품별 분할상환약정 건당 2회로 제한됩니다.",
+      "q": "조건변경은 몇 회까지 이용할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "분할상환약정조건변경제도",
   "howToApply": [
-    "기타 온라인신청"
+    "한국장학재단 홈페이지(www.kosaf.go.kr)에 접속",
+    "공인인증서를 이용하여 온라인 신청"
   ],
   "id": "gov24-B55252900223",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -54,9 +65,9 @@
   "sourceId": "B55252900223",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국장학재단에서 안내하는 지원사업입니다.",
-    "지원 내용: □ 분할상환약정 조건변경 제도",
-    "신청 기간: 상시신청"
+    "한국장학재단은 분할상환약정 조건변경 제도를 상시 운영하고 있습니다.",
+    "경제적 사정으로 월납입금액이나 납입일 변경이 필요한 채무자가 대상입니다.",
+    "신청은 한국장학재단 홈페이지에서 공인인증서를 통해 가능합니다."
   ],
   "title": "분할상환약정 조건변경 제도",
   "verifiedAt": "2026-12-11"

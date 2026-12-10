@@ -1,10 +1,10 @@
 {
   "agency": "신용보증기금",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,20 +20,22 @@
     "loan",
     "startup"
   ],
-  "documents": [],
+  "documents": [
+    "홈페이지 참조 및 영업점 문의"
+  ],
   "eligibility": [
     "유망창업기업 성장 기준에 해당하는 기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c26ed9de6cf972be",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "유망창업기업성장지원프로그램",
   "howToApply": [
-    "기타 온라인신청"
+    "온라인신청 및 영업점 문의"
   ],
   "id": "gov24-B19001600018",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -54,9 +56,9 @@
   "sourceId": "B19001600018",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "신용보증기금에서 안내하는 지원사업입니다.",
-    "지원 내용: 유망창업기업 기준에 해당하는 기업에 대한 지원",
-    "신청 기간: 상시신청"
+    "유망창업기업 성장 지원 프로그램의 신청 기간은 상시신청입니다.",
+    "소관기관은 신용보증기금입니다.",
+    "유망창업기업 기준에 해당하는 기업을 대상으로 지원합니다."
   ],
   "title": "유망창업기업 성장 지원 프로그램",
   "verifiedAt": "2026-12-11"

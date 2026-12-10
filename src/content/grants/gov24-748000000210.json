@@ -1,10 +1,10 @@
 {
   "agency": "울산광역시교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,20 +17,32 @@
     "cash",
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "특수교육대상자로 선정되어 공∙사립유치원에 배치된 만3~5세 유아"
+  "documents": [
+    "의무교육비 지원금 신청서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "특수교육대상자로 선정되어 공·사립유치원에 배치된 만 3~5세 유아 (외국 국적 포함)"
+  ],
+  "enrichedHash": "e8201ad656850f5f",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "공립은 1인당 월 30,000원, 사립은 1인당 월 100,000원을 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "상시 신청이 가능합니다.",
+      "q": "신청은 언제 할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "특수교육대상유아의무교육비지원",
   "howToApply": [
-    "방문신청"
+    "특수교육대상자로 선정 후 재원 중인 유치원 방문",
+    "의무교육비 지원금 신청서 제출"
   ],
   "id": "gov24-748000000210",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -51,9 +63,9 @@
   "sourceId": "748000000210",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "울산광역시교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 공립 : 1인당 월 30,000원",
-    "신청 기간: 상시신청"
+    "특수교육대상자로 선정되어 공·사립유치원에 배치된 만 3~5세 유아를 대상으로 의무교육비를 지원합니다.",
+    "지원 금액은 공립 1인당 월 30,000원, 사립 1인당 월 100,000원입니다.",
+    "상시 신청이 가능하며, 재원 중인 유치원에 방문하여 신청서를 제출하면 됩니다."
   ],
   "title": "특수교육대상 유아 의무교육비 지원",
   "verifiedAt": "2026-12-11"

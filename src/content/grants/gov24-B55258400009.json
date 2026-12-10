@@ -1,10 +1,10 @@
 {
   "agency": "기후에너지환경부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,21 +17,26 @@
     "cash",
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "온라인가입 또는 탄소포인트제 참가신청서",
+    "개인정보 변경 시 변경신청서"
+  ],
   "eligibility": [
     "탄소포인트제 참여자",
-    "(개인) 가정의 세대주(구성원) 또는 상업시설 등의 실제사용자"
+    "개인의 경우 가정의 세대주(구성원) 또는 상업시설 등의 실제사용자",
+    "참여 시점으로부터 과거 2년 또는 1년간 월별 기준 사용량과 현재 사용량을 비교하여 온실가스 감축률을 산정 5% 이상 절감한 세대"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a9e3a2e94261d588",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "탄소중립포인트제에너지분야",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "방문 신청 : 관할 시군구 담당 부서, 한국환경공단 탄소중립실천지원부",
+    "온라인 신청 : 탄소포인트제 홈페이지"
   ],
   "id": "gov24-B55258400009",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -52,9 +57,9 @@
   "sourceId": "B55258400009",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "기후에너지환경부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 전기, 상수도, 도시가스 에너지 절감에 따른 (온실가스 감축률)에 따라 인센티브 지급",
-    "신청 기간: 상시신청"
+    "전기와 상수도, 도시가스 에너지 절감에 따른 온실가스 감축률에 따라 인센티브가 지급됩니다.",
+    "참여 시점으로부터 과거 2년 또는 1년간 월별 기준 사용량과 현재 사용량을 비교하여 감축률을 산정합니다.",
+    "5% 이상 절감한 세대에 인센티브가 지급됩니다."
   ],
   "title": "탄소중립포인트제 에너지 분야",
   "verifiedAt": "2026-12-11"

@@ -1,10 +1,10 @@
 {
   "agency": "기술보증기금",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -21,19 +21,29 @@
   ],
   "documents": [],
   "eligibility": [
-    "(대상기업) 지식재산(IP) 기반의 창업 및 사업화하는 중소기업",
-    "(대상지식재산) 개발 진척도가 '제품화완료', '양산준비', '양산' 단계에 있는 지식재산으로 특허, 실용신안, 컴퓨터프로그램, 임치물 등 포함"
+    "지식재산(IP) 기반의 창업 및 사업화하는 중소기업",
+    "개발 진척도가 '제품화완료', '양산준비', '양산' 단계에 있는 지식재산(특허, 실용신안, 컴퓨터프로그램, 임치물 등 포함) 보유 기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "3744d15740a43e89",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "지식재산(IP)의 가치를 평가하여 금융을 지원하며, 보증비율 90~95% 우대, 보증료율 0.3~0.5%p 감면, 지식재산 사업화 소요 운전자금 용도로 지원합니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지식재산ip평가보증",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인 신청: 디지털지점(kibo.or.kr/dbranch) 회원가입 후 신청 및 접수",
+    "방문 신청: 기술보증기금 전국 영업점 방문 신청 및 접수"
   ],
   "id": "gov24-B55369400010",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -54,9 +64,9 @@
   "sourceId": "B55369400010",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "기술보증기금에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원방식 : 지식재산(IP)의 가치를 평가하여 금융 지원",
-    "신청 기간: 상시신청"
+    "지식재산(IP)의 가치를 평가하여 금융을 지원하는 사업입니다.",
+    "기술보증기금 소관으로 상시 신청이 가능합니다.",
+    "온라인 디지털지점 또는 전국 영업점을 방문하여 신청할 수 있습니다."
   ],
   "title": "지식재산(IP)평가 보증",
   "verifiedAt": "2026-12-11"

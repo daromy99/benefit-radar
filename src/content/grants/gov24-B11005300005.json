@@ -1,10 +1,10 @@
 {
   "agency": "한국방송공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,21 +18,23 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "1개월 이상 영업 휴업을 증명할 수 있는 증빙서류"
+  ],
   "eligibility": [
-    "면제대상",
     "영업을 목적으로 설치한 수상기 중 1개월 이상의 휴업으로 시청하지 않는 수상기 소지자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "ff821bf873b4db75",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "영업휴업사업자대상tv수신료면제",
   "howToApply": [
-    "방문신청||직접입력"
+    "KBS수신료콜센터(1588-1801)에 휴업 증빙자료를 지참하여 전화 신청",
+    "KBS전국사업지사에 휴업을 증명할 수 있는 서류를 지참하여 방문 또는 전화 신청"
   ],
   "id": "gov24-B11005300005",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -53,9 +55,9 @@
   "sourceId": "B11005300005",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국방송공사에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ TV수신료 면제 ",
-    "신청 기간: 상시신청"
+    "영업 목적으로 설치한 TV수상기가 1개월 이상 휴업으로 시청되지 않을 경우 TV수신료를 면제합니다.",
+    "면제 신청을 한 달부터 면제 혜택이 적용됩니다.",
+    "KBS수신료콜센터 또는 KBS전국사업지사로 휴업 증빙서류를 지참하여 신청할 수 있습니다."
   ],
   "title": "영업 휴업 사업자 대상 TV수신료 면제",
   "verifiedAt": "2026-12-11"

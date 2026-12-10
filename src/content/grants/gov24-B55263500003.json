@@ -1,10 +1,10 @@
 {
   "agency": "사립학교교직원연금공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,31 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "사립학교 교직원"
+  "documents": [
+    "장해급여 청구서(513호 서식)",
+    "사립학교교직원연금 장해진단서(506호 서식)",
+    "통장사본",
+    "기타 서류를 추가 요청할 수 있음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "사립학교 교직원",
+    "직무상 질병 및 부상으로 인해 장해상태가 되어 퇴직한 때 또는 퇴직 후 그 질병이나 부상으로 인하여 장해 상태가 된 경우"
+  ],
+  "enrichedHash": "8f966a6945c13762",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "장해확정일 또는 퇴직일로부터 5년입니다.",
+      "q": "청구시효는 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "사립학교교직원장해급여",
   "howToApply": [
-    "직접입력"
+    "청구서 및 구비서류 우편 발송"
   ],
   "id": "gov24-B55263500003",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -50,9 +61,9 @@
   "sourceId": "B55263500003",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "사립학교교직원연금공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 신청요건 ",
-    "신청 기간: 상시신청"
+    "사립학교 교직원을 대상으로 하는 장해급여 지원 사업입니다.",
+    "신청 기간은 상시 신청으로 진행됩니다.",
+    "우편을 통해 청구서 및 구비서류를 발송하여 신청할 수 있습니다."
   ],
   "title": "사립학교 교직원 장해급여",
   "verifiedAt": "2026-12-11"

@@ -1,10 +1,10 @@
 {
   "agency": "충청북도교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,16 +20,26 @@
   "eligibility": [
     "충북도내 초·중·고·특수·각종학교 재학중인 학생"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "df65155386abd78e",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "별도의 신청 없이 자격 대상자에게 자동적으로 제공됩니다.",
+      "q": "어떻게 신청하나요?"
+    },
+    {
+      "a": "숙박형 수학여행, 수련활동, 1일형 교육여행(현장체험학습)에 대해 현장체험학습비가 지원됩니다.",
+      "q": "어떤 활동이 지원되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "학생현장체험학습비지원",
   "howToApply": [
-    "신청불필요"
+    "별도 신청 불필요",
+    "해당 서비스는 신청없이 자격대상자에게 자동적으로 제공됩니다."
   ],
   "id": "gov24-800000000012",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -51,9 +61,9 @@
   "sourceId": "800000000012",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 숙박형 수학여행, 수련활동, 1일형 교육여행(현장체험학습) 에 대해 현장체험학습비 지원",
-    "신청 기간: 별도 신청 불필요"
+    "충청북도교육청에서 도내 초·중·고·특수·각종학교 재학생을 대상으로 현장체험학습비를 지원합니다.",
+    "숙박형 수학여행, 숙박형 수련활동, 1일형 교육여행(현장체험학습)에 대해 유형별·학교급별 지원단가에 따라 비용을 지원합니다.",
+    "별도의 신청 절차 없이 자격 대상자에게 자동적으로 제공됩니다."
   ],
   "title": "학생 현장체험학습비 지원",
   "verifiedAt": "2026-12-11"

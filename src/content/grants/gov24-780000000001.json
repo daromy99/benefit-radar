@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,20 +20,22 @@
   ],
   "documents": [],
   "eligibility": [
-    "지원학교: 무상교육 지원 제외 대상인 자율형 사립고",
-    "지원학년: 고등학교 1~3학년",
-    "지원대상: 한부모가족보호대상자, 법정 차상위 대상자, 기준중위소득의 80% 이하 대상자"
+    "무상교육 지원 제외 대상인 자율형 사립고등학교 1~3학년 학생",
+    "한부모가족보호대상자",
+    "법정 차상위 대상자",
+    "기준중위소득의 80% 이하 대상자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a1c3d884a53e0923",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득층자녀교과서구입비지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인 신청: 복지로(www.bokjiro.go.kr) 사이트에서 신청",
+    "방문 신청: 행정복지센터 방문 신청"
   ],
   "id": "gov24-780000000001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -54,9 +56,9 @@
   "sourceId": "780000000001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원 내용: 해당 학년의 정규 교육과정에 편성된 교과목의 교과서 전체 구입비 지원",
-    "신청 기간: 상시신청"
+    "강원특별자치도교육청에서 저소득층자녀 교과서 구입비를 지원합니다.",
+    "무상교육 지원에서 제외되는 자율형 사립고 고등학교 1~3학년 학생이 대상입니다.",
+    "온라인 복지로 사이트 또는 행정복지센터를 통해 상시 신청할 수 있습니다."
   ],
   "title": "저소득층자녀 교과서 구입비 지원",
   "verifiedAt": "2026-12-11"

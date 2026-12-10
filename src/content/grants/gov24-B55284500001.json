@@ -1,10 +1,10 @@
 {
   "agency": "한국농수산식품유통공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "국내 수출업체, 바이어, 대형 유통업체"
+  "documents": [
+    "접수시기마다 구비서류 안내가 다를 수 있어 당해연도 모집공고 확인 필요"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "eligibility": [
+    "국내 수출업체, 바이어, 대형 유통업체",
+    "수출업체의 경우 오프라인 판촉에 한함"
+  ],
+  "enrichedHash": "88e9660795320c35",
+  "exclusions": [
+    "임산물 제외",
+    "수산물 제외"
+  ],
+  "faq": [
+    {
+      "a": "수출업체 및 바이어는 정산 승인액의 80%/50백만원, 대형 유통업체는 정산 승인액의 100%/100백만원입니다.",
+      "q": "지원 비율과 한도가 어떻게 되나요?"
+    },
+    {
+      "a": "연중 실시 예정이나 여건에 따라 일정이 변동될 수 있습니다.",
+      "q": "신청은 언제 할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "검역해소품목지원",
   "howToApply": [
-    "기타 온라인신청"
+    "aT수출종합지원시스템(global.at.or.kr) 회원가입",
+    "시스템을 통한 온라인 신청 및 구비서류 등록"
   ],
   "id": "gov24-B55284500001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -50,9 +66,9 @@
   "sourceId": "B55284500001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국농수산식품유통공사에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원 품목 : 최근 5년간 국가 간 검역 타결된 품목 및 수출대상국의 검역조건이 개정된 신선 농산물 및 가공식품 ",
-    "신청 기간: 연중 실시 예정   *여건에 따라 일정 변동 가능"
+    "한국농수산식품유통공사에서 검역해소품목 지원사업을 연중 실시할 예정입니다.",
+    "최근 5년간 검역이 타결되었거나 검역조건이 개정된 신선 농산물 및 가공식품의 판촉 행사 제반 비용을 지원합니다.",
+    "국내 수출업체, 바이어, 대형 유통업체가 지원 대상에 해당합니다."
   ],
   "title": "검역해소품목 지원",
   "verifiedAt": "2026-12-11"

@@ -1,10 +1,10 @@
 {
   "agency": "한국소비자원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,20 +17,42 @@
     "cash",
     "housing"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "소비자"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "enrichedHash": "2fbfbaa8806a35f0",
+  "exclusions": [
+    "전·월세를 포함한 개인 간의 임대차 관련 분쟁",
+    "상가, 사무실 등 비주거용 건축물 관련 분쟁",
+    "화물 운송 차량, 영업용 택시, 버스 등 관련 분쟁",
+    "프랜차이즈 계약 등 대리점과 본사와의 분쟁, 하도급 분쟁",
+    "임금 등 근로자와 고용인 간의 노동 분쟁 및 개인과 개인 간의 분쟁 등"
+  ],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 어떻게 되나요?"
+    },
+    {
+      "a": "전국 어디서나 국번 없이 1372번으로 평일 09:00~18:00에 이용할 수 있습니다.",
+      "q": "전화 상담은 언제 이용할 수 있나요?"
+    },
+    {
+      "a": "www.ccn.go.kr 입니다.",
+      "q": "인터넷 상담 신청 주소는 어디인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "피해자상담서비스",
   "howToApply": [
-    "기타 온라인신청||직접입력"
+    "전화 상담: 전국 어디서나 국번 없이 1372번(평일 09:00~18:00)",
+    "온라인 신청: 인터넷 상담 www.ccn.go.kr"
   ],
   "id": "gov24-B55191900005",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -51,9 +73,9 @@
   "sourceId": "B55191900005",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국소비자원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 공정거래위원회 소비자상담센터",
-    "신청 기간: 상시신청"
+    "한국소비자원은 소비생활 중 발생한 불만과 피해에 대해 상담서비스를 제공합니다.",
+    "전국 단일 상담 대표번호 1372 또는 인터넷(www.ccn.go.kr)을 통해 상시 신청할 수 있습니다.",
+    "전문상담원이 관련 법규와 소비자분쟁해결기준에 따라 정보 제공 및 관련기관 안내를 지원합니다."
   ],
   "title": "피해자 상담서비스",
   "verifiedAt": "2026-12-11"

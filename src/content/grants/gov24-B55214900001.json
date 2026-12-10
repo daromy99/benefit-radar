@@ -1,10 +1,10 @@
 {
   "agency": "한국농어촌공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,22 +18,22 @@
   ],
   "documents": [],
   "eligibility": [
-    "매입 및 임차대상",
-    "(매입) 비농업인, 은퇴(예정)농업인 등",
-    "(임차) 은퇴(예정)농업인, 영농규모축소 농업인 등",
-    "(매도) 전업농육성대상자, 전업농업인, 농업법인 등",
-    "(임대) 전업농육성대상자, 전업농업인, 농업법인 등"
+    "매입 대상: 비농업인, 은퇴(예정)농업인 등",
+    "임차 대상: 은퇴(예정)농업인, 영농규모축소 농업인 등",
+    "매도 대상: 전업농육성대상자, 전업농업인, 농업법인 등",
+    "임대 대상: 전업농육성대상자, 전업농업인, 농업법인 등"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "196dc113dd6f87b5",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "농지규모화지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인 신청: 농지은행포털(fbo.or.kr/index.do)",
+    "방문 신청: 농지소재지 지사 방문 신청"
   ],
   "id": "gov24-B55214900001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -54,9 +54,9 @@
   "sourceId": "B55214900001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국농어촌공사에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 농지를 소유하고 있지만 직접 농사를 짓기 어려운 분들의 농지를 공사에서 임차하여 농업인에게 임대하는 사업",
-    "신청 기간: 상시신청"
+    "농사를 짓기 어려운 분들의 농지를 공사에서 임차하거나 매입하여 농업인에게 임대하는 사업입니다.",
+    "매입 또는 임차한 농지를 청년창업형후계농업인 등에게 매도하거나 장기 임대합니다.",
+    "신청은 농지은행포털을 통한 온라인 신청 또는 농지소재지 지사 방문 신청으로 가능합니다."
   ],
   "title": "농지규모화 지원",
   "verifiedAt": "2026-12-11"

@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,21 +19,38 @@
     "cash",
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "지원대상",
-    "기초(생계·의료·주거·교육)급여수급자, 한부모가족보호대상자, 법정차상위보호대상자, 난민인정자, 학교장추천 가구의 자녀"
+  "documents": [
+    "신청 방법에 따름",
+    "방문신청 시 신분증 지참",
+    "온라인신청 시 학부모 공동인증서 필수"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "기초(생계·의료·주거·교육)급여수급자 가구의 자녀",
+    "한부모가족보호대상자 가구의 자녀",
+    "법정차상위보호대상자 가구의 자녀",
+    "난민인정자 가구의 자녀",
+    "학교장추천 가구의 자녀"
+  ],
+  "enrichedHash": "eebd5524bff94bab",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "인터넷통신비 지원(유해차단서비스이용료 포함)과 노트북 지원(정품 소프트웨어 포함)을 받을 수 있습니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득층학생교육정보화지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "방문신청: 주민등록 주소지의 읍·면·동 주민센터에 신분증을 지참하여 방문",
+    "온라인신청: 교육비 원클릭 신청 시스템(http://oneclick.neis.go.kr) 또는 복지로(https://www.bokjiro.go.kr) 접속 후 학부모 공동인증서를 이용하여 신청"
   ],
   "id": "gov24-849000000010",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -55,9 +72,9 @@
   "sourceId": "849000000010",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원 내용",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시교육청에서 저소득층 학생을 대상으로 교육정보화를 지원합니다.",
+    "인터넷통신비와 노트북을 지원하여 교육정보 격차를 해소하고 교육복지를 실현합니다.",
+    "신청 기간은 상시신청이며, 방문 또는 온라인을 통해 신청할 수 있습니다."
   ],
   "title": "저소득층 학생 교육정보화 지원",
   "verifiedAt": "2026-12-11"

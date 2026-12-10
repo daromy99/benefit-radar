@@ -1,10 +1,10 @@
 {
   "agency": "경상남도교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,20 +17,35 @@
     "cash",
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "치료지원 신청서",
+    "의사진단서(해당자)",
+    "병의원 치료지원 영수증(해당자)",
+    "개인정보수집 및 활용 동의서"
+  ],
   "eligibility": [
     "영·유·초·중고등학교 특수교육대상자 중 치료 지원 대상자로 선정된 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "dce02e05a355e60a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "1인당 월 15만원 한도 내에서 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "특수교육대상자치료지원비지원",
   "howToApply": [
-    "방문신청"
+    "치료지원 신청서 및 개인정보수집 및 활용 동의서 작성",
+    "소속 학교로 방문 제출"
   ],
   "id": "gov24-901000000012",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -51,9 +66,9 @@
   "sourceId": "901000000012",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 특수교육대상자 치료비 지원",
-    "신청 기간: 상시신청"
+    "경상남도교육청에서 특수교육대상자를 대상으로 치료지원비를 지원합니다.",
+    "지원 대상은 영·유·초·중고등학교 특수교육대상자 중 치료 지원 대상자로 선정된 자입니다.",
+    "1인당 월 15만원 한도 내에서 병의원 및 발달재활치료기관 치료비를 지원합니다."
   ],
   "title": "특수교육대상자 치료지원비 지원",
   "verifiedAt": "2026-12-11"

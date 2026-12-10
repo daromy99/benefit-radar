@@ -1,10 +1,10 @@
 {
   "agency": "한국청소년활동진흥원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -27,16 +27,21 @@
     "법적차상위계층으로 장애(아동)수당 대상자 확인서 및 차상위 본인부담 경감대상자 확인서, 자활근로자확인서, 우선 돌봄차상위 증명서 중 제출 가능한 청소년",
     "농어촌 및 도서산간벽지 청소년으로 본인과 친권자(부모)가 농어촌(읍면지역)에 3년이상 거주했다는 주민증록초본을 제출할 수 있는 청소년"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "2d401832a1b53ebf",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "청소년포상제(국제/자기도전) 포상정보시스템(https://www.youth.go.kr/youth)에서 입회신청을 하시면 됩니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국제청소년성취포상제",
   "howToApply": [
-    "기타 온라인신청"
+    "온라인 신청"
   ],
   "id": "gov24-B55271300003",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -57,9 +62,9 @@
   "sourceId": "B55271300003",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국청소년활동진흥원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 국제청소년성취포상제 서비스 - 영역별 포상담당관 배정",
-    "신청 기간: 상시신청"
+    "국제청소년성취포상제 서비스로 영역별 포상담당관을 배정합니다.",
+    "상시 신청이 가능한 지원사업입니다.",
+    "한국청소년활동진흥원에서 소관합니다."
   ],
   "title": "국제청소년성취포상제",
   "verifiedAt": "2026-12-11"

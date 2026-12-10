@@ -1,10 +1,10 @@
 {
   "agency": "경상북도교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,22 @@
   ],
   "documents": [],
   "eligibility": [
-    "경상북도 도내 학교에 재학생 중인 초3, 중1, 고1 학생",
-    "국립학교, 방송통신중고등학교 및 특수학교, 각종학교 포함",
-    "특수학교와 각종학교는 상기 과정 진급 및 입학 시 모두 지원"
+    "경상북도 도내 학교에 재학 중인 초등학교 3학년 학생",
+    "경상북도 도내 학교에 재학 중인 중학교 1학년 학생",
+    "경상북도 도내 학교에 재학 중인 고등학교 1학년 학생",
+    "국립학교, 방송통신중고등학교 및 특수학교, 각종학교 포함 (특수학교와 각종학교는 상기 과정 진급 및 입학 시 모두 지원)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d1c2100124542ee8",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "진학지원금진로탐색비체육복비지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청 불필요",
+    "학교별 자체 지원 계획 수립 후 학교장의 신청 방법 안내에 따름"
   ],
   "id": "gov24-875000000019",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -53,9 +55,9 @@
   "sourceId": "875000000019",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 진학지원금(진로탐색비)",
-    "신청 기간: 별도의 신청절차가 없음"
+    "경상북도교육청에서 도내 초등학교 3학년, 중학교 1학년, 고등학교 1학년 학생을 대상으로 진학지원금을 지원합니다.",
+    "진로탐색을 위해 10만 원 상당의 현물 지급 또는 학교 집행 교육 경비가 지원되며, 체육복비는 10만 원 현금으로 지급됩니다.",
+    "별도의 개인 신청 절차가 없으며, 학교별 자체 지원 계획 수립 후 학교장이 신청 방법을 안내합니다."
   ],
   "title": "진학지원금(진로탐색비/체육복비) 지원",
   "verifiedAt": "2026-12-11"

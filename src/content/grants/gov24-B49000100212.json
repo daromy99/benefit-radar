@@ -1,10 +1,10 @@
 {
   "agency": "근로복지공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,18 +20,28 @@
   ],
   "documents": [],
   "eligibility": [
-    "도산사업장의 퇴직근로자"
+    "도산사업장의 퇴직근로자",
+    "퇴직기준일의 1년 전이 되는 날 이후 3년 이내에 소속 사업장에서 퇴직한 근로자",
+    "소속 사업장이 법원에 의한 파산의 선고 또는 회생개시의 결정을 받은 경우",
+    "상시 근로자가 300인 이하인 경우 지방고용노동지청장의 도산 등 사실인정을 받은 경우",
+    "사업주가 산업재해보상보험법의 적용대상이 되는 사업장으로서 6개월 이상 사업을 행한 경우"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "8dda78bb953fae4e",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능하며, 법원의 파산선고 결정, 회생절차개시 결정 또는 지방고용노동관서의 도산등 사실인정 결정일부터 2년 이내에 지방고용노동관서로 청구해야 합니다.",
+      "q": "신청 기간은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "도산대지급금지급",
   "howToApply": [
-    "방문신청||직접입력"
+    "가까운 근로복지공단 지역본부 또는 지사 방문 신청",
+    "근로복지공단 지역본부 복지사업부 또는 지사 경영복지부 FAX로 신청"
   ],
   "id": "gov24-B49000100212",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -52,9 +62,9 @@
   "sourceId": "B49000100212",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "근로복지공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 사업주로부터 임금 등을 지급받지 못한 근로자에게 대지급금을 지급함으로써 체불근로자의 생활 안정을 지원",
-    "신청 기간: 상시신청"
+    "도산 사업장에서 임금 등을 받지 못한 퇴직 근로자를 지원합니다.",
+    "상시 신청할 수 있으며 가까운 근로복지공단 지역본부나 지사에 방문 또는 팩스로 신청합니다.",
+    "최종 선정 및 지급 여부는 공식 공고에서 확인하시기 바랍니다."
   ],
   "title": "도산 대지급금 지급",
   "verifiedAt": "2026-12-11"

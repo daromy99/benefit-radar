@@ -1,10 +1,10 @@
 {
   "agency": "사립학교교직원연금공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -22,16 +22,27 @@
   "eligibility": [
     "재직기간 1년 이상 사립학교 퇴직 교직원"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7c91e2fb1a4cfb7c",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "사학연금 홈페이지 및 전용 앱을 통한 온라인 신청, 나주본부·서울센터·대전센터·부산센터 방문 신청, 그리고 우편, 팩스, 이메일로 신청할 수 있습니다.",
+      "q": "어떤 방법으로 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "사립학교교직원퇴직수당",
   "howToApply": [
-    "기타 온라인신청||방문신청||직접입력"
+    "온라인 신청 (사학연금 홈페이지 www.tp.or.kr 가입 후 신청 또는 사학연금 전용 앱 다운로드 및 가입 후 신청)",
+    "방문 신청 (나주본부, 서울센터, 대전센터, 부산센터에 신청서 작성 제출)",
+    "우편, 팩스, 이메일 신청 (신청서 작성 제출)"
   ],
   "id": "gov24-B55263500011",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -52,9 +63,9 @@
   "sourceId": "B55263500011",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "사립학교교직원연금공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 교직원이 1년 이상 재직하고 퇴직 또는 사망 한 때에 퇴직급여(퇴직일시금, 퇴직연금 등)와 별도로 지급",
-    "신청 기간: 상시신청"
+    "사립학교 교직원이 1년 이상 재직하고 퇴직 또는 사망한 때에 퇴직급여와 별도로 지급합니다.",
+    "재직기간 1년 이상 사립학교 퇴직 교직원이 신청할 수 있습니다.",
+    "상시 신청이 가능하며 온라인, 방문, 우편, 팩스, 이메일로 접수할 수 있습니다."
   ],
   "title": "사립학교 교직원 퇴직수당",
   "verifiedAt": "2026-12-11"

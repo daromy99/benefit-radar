@@ -1,10 +1,10 @@
 {
   "agency": "사립학교교직원연금공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,34 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "사립학교 교직원"
+  "documents": [
+    "사망진단서 1부 및 기타 사망과 직무와의 관계 입증 서류",
+    "최초 내원의료기관 응급(초진) 기록지 사본",
+    "유족관계 따른 각 증명서 1부(가족관계증명서, 혼인관계증명서(배우자), 주민등록표 초본 등)",
+    "유족대표자 선정서(204호 서식)(필요시)",
+    "기관경위조사서(제500호 서식)",
+    "개인정보 수집 및 이용에 관한 동의서",
+    "기타 서류를 추가 요청할 수 있음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "사립학교 교직원",
+    "직무상 질병ㆍ부상으로 인해 재직 중 사망하거나, 퇴직 후 그로 인해 사망한 경우"
+  ],
+  "enrichedHash": "137582b8c4aa178a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "사망일로부터 5년 이내입니다.",
+      "q": "청구시효는 언제까지인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "사립학교교직원직무상유족급여",
   "howToApply": [
-    "직접입력"
+    "청구서 및 구비서류 우편발송"
   ],
   "id": "gov24-B55263500010",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -50,9 +64,9 @@
   "sourceId": "B55263500010",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "사립학교교직원연금공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 신청요건 ",
-    "신청 기간: 상시신청"
+    "사립학교 교직원 직무상유족급여는 사립학교교직원연금공단에서 상시신청을 받습니다.",
+    "직무상 질병이나 부상으로 재직 중 사망하거나 퇴직 후 사망한 경우 신청할 수 있습니다.",
+    "청구시효는 사망일로부터 5년 이내입니다."
   ],
   "title": "사립학교 교직원 직무상유족급여",
   "verifiedAt": "2026-12-11"

@@ -1,10 +1,10 @@
 {
   "agency": "신용보증기금",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,20 +19,22 @@
     "cash",
     "loan"
   ],
-  "documents": [],
+  "documents": [
+    "홈페이지 참조 및 영업점 문의"
+  ],
   "eligibility": [
     "팩토링 대상 기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c7c53ad33727022c",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "중소중견기업팩토링",
   "howToApply": [
-    "기타 온라인신청"
+    "온라인신청"
   ],
   "id": "gov24-B19001600015",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -53,9 +55,9 @@
   "sourceId": "B19001600015",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "신용보증기금에서 안내하는 지원사업입니다.",
-    "지원 내용: 중소 중견기업에 대한 팩토링 금융상품 제공 프로그램",
-    "신청 기간: 상시신청"
+    "신용보증기금에서 중소 중견기업팩토링 사업을 진행합니다.",
+    "중소 및 중견기업을 대상으로 팩토링 금융상품을 제공합니다.",
+    "상시로 신청이 가능합니다."
   ],
   "title": "중소 중견기업팩토링",
   "verifiedAt": "2026-12-11"

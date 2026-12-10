@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,23 +19,24 @@
     "cash",
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "인터넷통신비 지원",
-    "국민기초생활수급자, 한부모가족보호대상자, 법정차상위대상자, 난민 인정자",
-    "컴퓨터 지원",
-    "국민기초생활수급자(생계, 의료), 한부모가족보호대상자"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "인터넷통신비 지원: 국민기초생활수급자, 한부모가족보호대상자, 법정차상위대상자, 난민 인정자",
+    "컴퓨터 지원: 국민기초생활수급자(생계, 의료), 한부모가족보호대상자"
+  ],
+  "enrichedHash": "3240c7a3992aa1d8",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득층자녀교육정보화지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인 신청: 복지로(www.bokjiro.go.kr) 접속",
+    "방문 신청: 학생의 보호자가 행정복지센터 직접 방문"
   ],
   "id": "gov24-780000000002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -56,9 +57,9 @@
   "sourceId": "780000000002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 인터넷통신비 지원",
-    "신청 기간: 상시신청"
+    "강원특별자치도교육청에서 저소득층자녀 교육정보화 지원 사업을 상시신청으로 진행합니다.",
+    "인터넷통신비는 월 19,250원 상당을 교육청에서 일괄 납부하며, 컴퓨터는 가정에 직접 1대 설치합니다.",
+    "신청은 복지로 누리집을 통한 온라인 신청 또는 행정복지센터 방문 신청으로 가능합니다."
   ],
   "title": "저소득층자녀 교육정보화 지원",
   "verifiedAt": "2026-12-11"

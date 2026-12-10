@@ -1,10 +1,10 @@
 {
   "agency": "경기도교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,22 +18,33 @@
   ],
   "documents": [],
   "eligibility": [
-    "지원대상",
     "「초·중등교육법」 제2조에 해당하는 학교에 입학하는 중·고등학교 1학년 학생",
     "국외에서 전입하는 중·고등학교 1학년 학생",
-    "타 시·도에서 전입하는 중·고등학교 1학년 학생",
-    "※ 경기도 재학 기준 1회 지원으로 경기도 내 학교 간 전출입 시 중복지원 불가"
+    "타 시·도에서 전입하는 중·고등학교 1학년 학생"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "enrichedHash": "0022d93ed5a545b6",
+  "exclusions": [
+    "경기도 재학 기준 1회 지원으로 경기도 내 학교 간 전출입 시 중복지원 불가"
+  ],
+  "faq": [
+    {
+      "a": "학생 1인당 40만원입니다.",
+      "q": "지원금액은 얼마인가요?"
+    },
+    {
+      "a": "별도의 개인 신청 절차가 없으며, 진학하거나 전입하는 학교를 통해 안내받을 수 있습니다.",
+      "q": "신청 방법이 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "중고등학교신입생교복지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청불필요",
+    "학교별 상급학교 배정 및 등록기간에 진학하는 학교를 통해 교복지원안내 수령",
+    "전입생의 경우 전입하는 학교를 통해 안내 받음"
   ],
   "id": "gov24-753000000227",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -55,9 +66,9 @@
   "sourceId": "753000000227",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원금액: 학생 1인당 40만원",
-    "신청 기간: 별도의 신청절차가 없음"
+    "경기도교육청에서 중·고등학교 신입생 교복을 지원합니다.",
+    "지원금액은 학생 1인당 40만원입니다.",
+    "별도의 개인 신청 절차가 없으며 진학하는 학교를 통해 안내를 받습니다."
   ],
   "title": "중·고등학교 신입생 교복 지원",
   "verifiedAt": "2026-12-11"

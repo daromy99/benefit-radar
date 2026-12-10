@@ -1,10 +1,10 @@
 {
   "agency": "충청남도교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -21,18 +21,35 @@
   "documents": [],
   "eligibility": [
     "초·중·고·특수·각종학교의 저소득층 학생",
-    "저소득층학생 : 국민기초생활수급자, 한부모가족보호대상자, 법정차상위대상자, 소년소녀가장, 사회복지시설수용자, 기준 중위소득 60%이하, 법무부장관이 추천한 난민인정자·특별기여자 또는 그 자녀인 학생, 외국국적을 가진 저소득층 중도입국·외국인 가정 학생"
+    "국민기초생활수급자",
+    "한부모가족보호대상자",
+    "법정차상위대상자",
+    "소년소녀가장",
+    "사회복지시설수용자",
+    "기준 중위소득 60%이하",
+    "법무부장관이 추천한 난민인정자·특별기여자 또는 그 자녀인 학생",
+    "외국국적을 가진 저소득층 중도입국·외국인 가정 학생"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7f6736d7d55f61cc",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "실비 지원입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득층수련활동비지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인 신청: 복지로사이트(www.bokjiro.go.kr)에서 신청",
+    "방문 신청: 주민센터 방문 신청"
   ],
   "id": "gov24-814000000004",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -53,9 +70,9 @@
   "sourceId": "814000000004",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 저소득층학생 수련활동 참가비 지원",
-    "신청 기간: 상시신청"
+    "초·중·고·특수·각종학교의 저소득층 학생을 대상으로 수련활동 참가비를 실비 지원합니다.",
+    "신청 기간은 상시 신청으로 진행됩니다.",
+    "복지로 사이트를 통한 온라인 신청 또는 주민센터 방문 신청이 가능합니다."
   ],
   "title": "저소득층 수련활동비 지원",
   "verifiedAt": "2026-12-11"

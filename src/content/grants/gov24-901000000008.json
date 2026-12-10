@@ -1,10 +1,10 @@
 {
   "agency": "경상남도교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,20 +17,35 @@
     "cash",
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "시·내외버스 및 자가차량 등을 이용하여 학교로 통학하는 특수교육대상자 및 보호자"
+  "documents": [
+    "신청서 (학교에서 제공)",
+    "가족관계증빙서류 (주민등록등본, 가족관계증명서 등)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "경남 관내 유·초·중·고·특수학교 재학생 중 특수교육대상자로 선정된 학생 및 보호자",
+    "학교와 거주지간의 편도 거리가 2km이상인 경우 (유·초등은 도심지 시내버스 2구간 이상)",
+    "학교 통학버스를 제외한 시·내외버스 및 자가용 등을 이용하여 통학하는 경우"
+  ],
+  "enrichedHash": "9d2e28e1cb3ef639",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "학교 통학버스를 제외한 시·내외버스 및 자가용 등을 이용하여 통학하는 경우 지원됩니다.",
+      "q": "어떤 교통수단을 이용할 때 지원받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "특수교육대상자통학비지원",
   "howToApply": [
-    "방문신청"
+    "학교에서 제공된 신청서 작성",
+    "가족관계증빙서류와 함께 학교로 방문 제출"
   ],
   "id": "gov24-901000000008",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -51,9 +66,9 @@
   "sourceId": "901000000008",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 특수교육대상자 통학비 지원",
-    "신청 기간: 상시신청"
+    "경상남도교육청에서 특수교육대상자의 통학비를 지원합니다.",
+    "시·내외버스나 자가차량을 이용해 통학하는 학생 및 보호자가 대상입니다.",
+    "학교에 신청서를 작성하여 방문 제출하면 됩니다."
   ],
   "title": "특수교육대상자 통학비 지원",
   "verifiedAt": "2026-12-11"

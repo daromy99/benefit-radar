@@ -1,10 +1,10 @@
 {
   "agency": "한국마사회",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,24 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "우수 국산마를 육성조련 후 경매시장에 상장한 생산농가"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "우수 국산마를 육성조련 후 경매시장에 상장한 생산농가",
+    "2세 더러브렛: 경매 상장자 조건 및 육성조련심사 합격 또는 브리즈업경매 참가 조건 충족자",
+    "1세 더러브렛: 경매 상장자 조건 및 우수등급획득(S, A, B등급) 조건 충족자 (셀렉트심사 합격마, 자가생산마 한정)"
+  ],
+  "enrichedHash": "d5378f48d968d554",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "우수경주마경매유통장려금지원",
   "howToApply": [
-    "기타 온라인신청"
+    "온라인 신청 (제주: 한국경주마 생산자협회 홈페이지 www.ktba.co.kr, 내륙: 내륙경주마 생산자협회 홈페이지 www.kmhba.co.kr)"
   ],
   "id": "gov24-B55101500003",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -50,9 +54,9 @@
   "sourceId": "B55101500003",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국마사회에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 우수경주마의 경매 유통 장려지원금 지급을 통한 상품가치 확립 및 우수마 생산노력 의지 고취",
-    "신청 기간: 상시신청"
+    "우수경주마의 경매 유통 장려지원금을 지급하여 상품가치 확립과 생산 의지를 고취합니다.",
+    "우수 국산마를 육성조련 후 경매시장에 상장한 생산농가를 지원합니다.",
+    "신청 기간은 상시신청입니다."
   ],
   "title": "우수경주마 경매유통 장려금 지원",
   "verifiedAt": "2026-12-11"

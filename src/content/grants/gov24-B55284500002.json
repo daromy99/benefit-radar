@@ -1,10 +1,10 @@
 {
   "agency": "한국농수산식품유통공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,18 +20,31 @@
   ],
   "documents": [],
   "eligibility": [
-    "농협, 농업법인, 생활협동조합, 사회적기업, 지자체 등"
+    "농협",
+    "농업법인",
+    "생활협동조합",
+    "사회적기업",
+    "지자체 등"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "9e9e1cd3c118331a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "바로정보(https://www.baroinfo.com)를 통해 신청 접수할 수 있습니다.",
+      "q": "어디서 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "농산물직거래활성화지원",
   "howToApply": [
-    "기타 온라인신청"
+    "바로정보(https://www.baroinfo.com)를 통한 신청접수"
   ],
   "id": "gov24-B55284500002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -52,9 +65,9 @@
   "sourceId": "B55284500002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국농수산식품유통공사에서 안내하는 지원사업입니다.",
-    "지원 내용: - (직거래장터 설치지원) 장터 개설에 필요한 시설, 운영비, 홍보비 등 지원",
-    "신청 기간: 상시신청"
+    "한국농수산식품유통공사에서 농산물 직거래 활성화 지원사업을 진행합니다.",
+    "농협, 농업법인, 생활협동조합, 사회적기업, 지자체 등을 대상으로 합니다.",
+    "바로정보 사이트를 통해 상시신청이 가능합니다."
   ],
   "title": "농산물 직거래 활성화 지원",
   "verifiedAt": "2026-12-11"

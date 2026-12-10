@@ -1,10 +1,10 @@
 {
   "agency": "보건복지부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "가족관계기록사항에 관한 증명서",
+    "임대차 계약서",
+    "소득재산 확인서류",
+    "위임장 및 신분확인서류",
+    "외국인등록사실증명서"
+  ],
   "eligibility": [
     "국민기초생활보장수급권자",
     "의료급여법에 의한 수급권자",
     "타법에 의한 수급권자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5bb1f521f74644bc",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "시군구청에 방문하여 신청할 수 있습니다.",
+      "q": "어디에서 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "의료급여의료급여",
   "howToApply": [
-    "방문신청"
+    "시군구청에 방문하여 신청"
   ],
   "id": "gov24-999000000043",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -52,9 +67,9 @@
   "sourceId": "999000000043",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "보건복지부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 선정 기준에 따라 의료비를 지원",
-    "신청 기간: 상시신청"
+    "보건복지부에서 선정 기준에 따라 의료비를 지원하는 사업입니다.",
+    "국민기초생활보장수급권자, 의료급여법 및 타법에 의한 수급권자가 지원 대상에 해당합니다.",
+    "시군구청에 방문하여 상시로 신청할 수 있습니다."
   ],
   "title": "의료급여 (의료급여)",
   "verifiedAt": "2026-12-11"

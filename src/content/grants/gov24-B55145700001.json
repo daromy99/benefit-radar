@@ -1,10 +1,10 @@
 {
   "agency": "한국철도공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,23 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신분증"
+  ],
   "eligibility": [
     "노인복지법에 정한 만 65세 이상 노인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "6de03de370cef8a8",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "철도공공할인서비스경로",
   "howToApply": [
-    "기타 온라인신청||직접입력"
+    "온라인: 홈페이지, 코레일+(앱)",
+    "오프라인: 역창구"
   ],
   "id": "gov24-B55145700001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
@@ -52,9 +55,9 @@
   "sourceId": "B55145700001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국철도공사에서 안내하는 지원사업입니다.",
-    "지원 내용: 1. 할인율",
-    "신청 기간: 상시신청"
+    "노인복지법에 따른 만 65세 이상 노인을 대상으로 철도 공공할인 서비스를 상시 신청할 수 있습니다.",
+    "KTX 및 새마을호는 30% 할인이 적용되나 토, 일, 공휴일은 제외되며, 무궁화호는 30% 할인됩니다.",
+    "신분증을 지참하여 온라인 또는 역창구 오프라인으로 신청할 수 있습니다."
   ],
   "title": "철도 공공할인 서비스(경로)",
   "verifiedAt": "2026-12-11"
