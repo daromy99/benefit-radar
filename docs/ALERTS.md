@@ -9,6 +9,26 @@
 - 매일 06:00 KST `sync-grants` 가 배포한 뒤 `npm run notify`: 새로 등록된 공고(마지막 알림 이후, 최대 7일) + 마감 D-3 공고를 구독자 조건(지역·대상·혜택 유형)으로 걸러 하루 1통 묶음 발송. 하루 최대 240통(초과분은 다음 날 이월). 매칭은 지역 규칙(전국 포함)과 `대상 ∩ 공고 대상 ≥ 1`, `혜택 유형 ∩ 공고 유형 ≥ 1` 교집합 방식이고 `'전체'`는 항상 통과한다.
 - 점검: `npm run notify:dry` — 시크릿·DB 없이 샘플 구독자로 누구에게 무엇이 가는지 출력만 한다.
 
+## 구독 통계 API (`GET /api/stats/daily`)
+일별 구독자 수만 돌려주는 읽기 전용 엔드포인트. 이메일·토큰 등 개인정보는 응답에 없다(숫자 카운트만).
+
+- 인증: `Authorization: Bearer <STATS_TOKEN>` (다른 값·헤더 없음 → 401, `WWW-Authenticate: Bearer`).
+- 시크릿 `STATS_TOKEN` 이 등록되지 않은 배포에서는 엔드포인트가 꺼진다(503).
+- 기준일: `?date=YYYY-MM-DD` (KST). 생략하면 **어제**(KST). 형식이 틀린 날짜는 400.
+- 응답 (200, `cache-control: no-store`):
+
+  ```json
+  {
+    "date": "2026-12-09",
+    "cumulative": { "subscribers": 42, "activeSubscribers": 30 },
+    "daily": { "newSubscribers": 3 }
+  }
+  ```
+
+  `subscribers` = `subscribers` 행 전체(미인증 포함), `activeSubscribers` = Double Opt-in 완료(`verified = 1`), `newSubscribers` = 그 날짜(KST) 에 `created_at` 이 들어온 수.
+- 호출 예: `curl -H "Authorization: Bearer $STATS_TOKEN" https://mybenefitradar.com/api/stats/daily?date=2026-12-09`
+- 구현: `src/lib/stats/http.ts`, Worker 라우팅은 `worker/index.ts`, 테스트는 `tests/stats.test.ts`.
+
 ## 직접 해야 할 설정 순서
 1. **Brevo 가입** → Senders, Domains & Dedicated IPs → Domains 에서 `mybenefitradar.com` 추가 → 안내되는 DNS 레코드(Brevo code TXT, DKIM CNAME/TXT, DMARC TXT)를 Cloudflare DNS 에 등록 → Authenticate. SPF 는 `v=spf1 include:spf.brevo.com ~all` (이미 SPF 가 있으면 include 만 추가).
 2. Brevo → SMTP & API → API Keys 에서 **API 키 발급**.
@@ -29,6 +49,7 @@
 
    - `0002_subscriber_benefit_types` 가 아직 적용되지 않은 DB 라도 신청 자체는 실패하지 않는다(혜택 유형 조건만 저장되지 않고 `'전체'`로 처리, Worker 로그에 경고). 혜택 유형 필터가 실제로 동작하려면 마이그레이션을 적용해야 한다.
 5. **Worker 시크릿**: `npx wrangler secret put BREVO_API_KEY` (선택: `RATE_LIMIT_SALT` 임의 문자열).
+   - 통계 API 를 쓰려면 `npx wrangler secret put STATS_TOKEN` 에 긴 임의 문자열을 넣는다. 등록하지 않으면 `/api/stats/daily` 는 503 이고, 등록한 뒤에는 같은 값을 `Authorization: Bearer` 로 보낸다.
 6. **GitHub 등록** — Secrets: `BREVO_API_KEY`. Variables(또는 Secrets): `BREVO_SENDER_EMAIL`(예: noreply@mybenefitradar.com), `D1_DATABASE_ID`, `PUBLIC_SITE_URL=https://mybenefitradar.com`. 기존 `CLOUDFLARE_API_TOKEN` 에 **Account > D1 > Edit** 권한을 추가하세요.
 7. 3번 커밋 후 머지 → 배포. 이후 Actions 에서 `sync-grants` 를 dry_run 으로 한 번 돌려 `Dry-run alerts` 단계를 확인합니다.
 
