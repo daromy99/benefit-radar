@@ -1,6 +1,7 @@
 // Cloudflare Worker 엔트리. 정적 사이트는 그대로 Static Assets 가 서빙하고,
 // wrangler.jsonc 의 run_worker_first 로 지정한 경로(/mcp, /api/*)만 이 스크립트를 거친다.
 // (정적 요청은 Worker 를 호출하지 않으므로 무료 티어 요청 한도를 쓰지 않는다)
+import { ADMIN_PATH, handleAdmin } from '../src/lib/admin/http';
 import { handleMcp } from '../src/lib/mcp/http';
 import { createStore } from '../src/lib/mcp/store';
 import { STATS_PATH, handleStatsApi } from '../src/lib/stats/http';
@@ -21,6 +22,8 @@ interface Env {
   RATE_LIMIT_SALT?: string;
   /** 시크릿: 일별 통계 API 토큰 (`wrangler secret put STATS_TOKEN`). 없으면 /api/stats/daily 는 503 */
   STATS_TOKEN?: string;
+  /** 시크릿: 관리자 페이지(/admin) 토큰 (`wrangler secret put ADMIN_TOKEN`). 없으면 STATS_TOKEN 폴백, 둘 다 없으면 503 */
+  ADMIN_TOKEN?: string;
 }
 
 export default {
@@ -35,6 +38,10 @@ export default {
       // 읽기 전용 통계. STATS_TOKEN 이 없으면 핸들러가 503 으로 끈다.
       if (!env.DB) return new Response('Service unavailable', { status: 503, headers: { 'cache-control': 'no-store' } });
       return handleStatsApi(request, { db: d1Db(env.DB), token: env.STATS_TOKEN });
+    }
+    if (url.pathname === ADMIN_PATH || url.pathname === `${ADMIN_PATH}/`) {
+      if (!env.DB) return new Response('Service unavailable', { status: 503, headers: { 'cache-control': 'no-store', 'x-robots-tag': 'noindex' } });
+      return handleAdmin(request, { db: d1Db(env.DB), adminToken: env.ADMIN_TOKEN, statsToken: env.STATS_TOKEN });
     }
     if ((SUBSCRIBE_PATHS as readonly string[]).includes(url.pathname)) {
       if (!env.DB) return new Response('Service unavailable', { status: 503, headers: { 'cache-control': 'no-store' } });
