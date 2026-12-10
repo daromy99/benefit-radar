@@ -1,10 +1,10 @@
 {
   "agency": "제주특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신청서(신분증 지참)",
+    "15세 미만인 경우 법정대리인 확인 가능한 서류(가족관계증명서 및 대상자 기준 기본증명서(상세), 후견등기사항증명서 등)"
+  ],
   "eligibility": [
     "제주시 거주 전 연령 중증장애인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "bea35264e764dda9",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "거주지 읍·면 사무소, 동 주민센터에 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "중증장애인상해보험가입지원",
   "howToApply": [
-    "방문신청"
+    "보험 가입기간에 거주지 읍·면 사무소, 동 주민센터에 방문",
+    "신청서 작성 및 제출"
   ],
   "id": "gov24-650000000249",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-10",
+  "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "650000000249",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "제주특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 본인 상해로 인한 사망시(15세 미만 제외) : 1,000만원",
-    "신청 기간: 상시신청"
+    "제주특별자치도에서 제주시 거주 전 연령 중증장애인을 대상으로 상해보험 가입을 지원합니다.",
+    "상해로 인한 사망, 후유장해, 골절, 화상 등에 대한 보장 내용을 포함하고 있습니다.",
+    "상시 신청이 가능하며 거주지 읍·면 사무소나 동 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "중증장애인 상해보험 가입 지원",
-  "verifiedAt": "2026-12-10"
+  "verifiedAt": "2026-12-11"
 }

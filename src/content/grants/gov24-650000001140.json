@@ -1,10 +1,10 @@
 {
   "agency": "제주특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,25 +18,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "기초생활보장수급자 및 법정차상위계층*, 법정한부모가족 중",
-    "18세미만** 초·중·고 재학생 및 학교밖 청소년",
-    "차상위본인부담경감, 차상위장애인(장애아동수당), 차상위자활, 차상위계층 확인서 발급",
-    "18세 미만인자 : 18세가 도래하는 날이 속하는 해의 12월 31일까지"
+  "documents": [
+    "처방전(신청일 기준 3개월 이내 발급서류)",
+    "안경구입영수증(원본)",
+    "통장사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "기초생활보장수급자, 법정차상위계층, 법정한부모가족 중 18세 미만 초·중·고 재학생 및 학교밖 청소년",
+    "18세 미만 기준: 18세가 도래하는 날이 속하는 해의 12월 31일까지"
+  ],
+  "enrichedHash": "bfe0ba42b398de5a",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득층자녀안경구입비지원",
   "howToApply": [
-    "방문신청"
+    "주소지 읍명동주민센터 방문 신청"
   ],
   "id": "gov24-650000001140",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-10",
+  "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -55,10 +57,10 @@
   "sourceId": "650000001140",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "제주특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 1인당 안경(렌즈 등) 구입비 최대 10만원 범위내(1년)",
-    "신청 기간: 상시신청"
+    "제주특별자치도에서 저소득층 자녀 안경구입비 지원 사업을 안내하고 있습니다.",
+    "1인당 안경 및 렌즈 구입비를 1년 동안 최대 10만 원 범위 내에서 지원합니다.",
+    "주소지 읍면동주민센터를 통해 상시 방문 신청이 가능합니다."
   ],
   "title": "저소득층 자녀 안경구입비 지원",
-  "verifiedAt": "2026-12-10"
+  "verifiedAt": "2026-12-11"
 }

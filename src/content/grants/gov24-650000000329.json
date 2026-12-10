@@ -1,10 +1,10 @@
 {
   "agency": "제주특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -22,18 +22,28 @@
   "eligibility": [
     "제주특별자치도 내 연매출액 3억원 이하 소상공인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a7f76696e17cdff7",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "가입일로부터 1년간 매월 공제부금 납입 때마다 2만원씩 추가 적립되며, 최대 24만원을 지원합니다.",
+      "q": "지원금은 얼마나 지급되나요?"
+    },
+    {
+      "a": "상시신청으로 진행됩니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "소상공인노란우산공제가입장려금지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "방문신청: 중소기업중앙회 제주지역본부",
+    "온라인신청: http://www.8899.or.kr"
   ],
   "id": "gov24-650000000329",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-10",
+  "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +62,10 @@
   "sourceId": "650000000329",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "제주특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 노란우산 가입장려금 지원",
-    "신청 기간: 상시신청"
+    "제주특별자치도 내 연매출액 3억원 이하 소상공인을 대상으로 노란우산 가입장려금을 지원합니다.",
+    "노란우산 신규가입 및 가입 장려금 신청 시 가입일로부터 1년간 매월 공제부금 납입 때마다 2만원씩 추가 적립되어 최대 24만원을 지원받을 수 있습니다.",
+    "상시신청이 가능하며 중소기업중앙회 제주지역본부 방문 또는 온라인(http://www.8899.or.kr)을 통해 신청할 수 있습니다."
   ],
   "title": "소상공인 노란우산공제 가입장려금 지원",
-  "verifiedAt": "2026-12-10"
+  "verifiedAt": "2026-12-11"
 }

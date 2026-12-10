@@ -1,10 +1,10 @@
 {
   "agency": "제주특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,33 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "수급자 증명서 (신청서 제출시 개인정보 제공에 동의하는 경우 행정정보공동이용으로 확인 가능)"
+  ],
   "eligibility": [
     "제주 도내에 주소를 둔 국민기초생활보장법 제2조에 따른 수급자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "07e936d5918c6a1f",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능하며, 수급자 선정일 또는 전입일부터 신청할 수 있습니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "가정용 월 수도사용량의 10톤에 해당하는 사용료가 감면됩니다.",
+      "q": "어떤 내용을 감면받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "수급자수도사용료감면",
   "howToApply": [
-    "방문신청"
+    "읍면동 주민센터 방문신청"
   ],
   "id": "gov24-650000000333",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-10",
+  "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +61,10 @@
   "sourceId": "650000000333",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "제주특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: - 신청대상: 도내 거주 국민기초생활 보장법에 따른 수급자",
-    "신청 기간: 상시신청"
+    "제주특별자치도에서 도내 거주 국민기초생활보장법에 따른 수급자를 대상으로 수도사용료를 감면합니다.",
+    "가정용 월 수도사용량의 10톤에 해당하는 사용료를 감면받을 수 있습니다.",
+    "상시로 읍면동 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "수급자 수도사용료 감면",
-  "verifiedAt": "2026-12-10"
+  "verifiedAt": "2026-12-11"
 }

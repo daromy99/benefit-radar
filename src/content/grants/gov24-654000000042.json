@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,23 +18,32 @@
   ],
   "documents": [],
   "eligibility": [
-    "사업대상 : 난임부부(사실혼 포함) 중 남성 요인 난임 대상자",
-    "① 정부지정 난임시술 의료기관의 난임진단서 상 남성요인 난임이 확인된 자",
-    "② 정자 채취가 가능하여 난임 시술이 가능한 자",
-    "③ 고환조직 정자채취술, 정계정맥류 절제술 등 의학적 시술이 필요한 경우"
+    "난임부부(사실혼 포함) 중 남성 요인 난임 대상자",
+    "정부지정 난임시술 의료기관의 난임진단서 상 남성요인 난임이 확인된 자",
+    "정자 채취가 가능하여 난임 시술이 가능한 자",
+    "고환조직 정자채취술, 정계정맥류 절제술 등 의학적 시술이 필요한 경우"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5916607ece575e7e",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "1인 최대 3회, 시술비 본인부담금 90%, 회당 최대 100만원입니다.",
+      "q": "지원 금액과 횟수는 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "남성난임시술비지원",
   "howToApply": [
-    "방문신청"
+    "보건소 방문 신청"
   ],
   "id": "gov24-654000000042",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-10",
+  "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +62,10 @@
   "sourceId": "654000000042",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원내용 : 시술 전 검사비, 시술비 본인부담금, 정자동결비 등",
-    "신청 기간: 상시신청"
+    "남성 난임 시술비 지원 사업은 난임부부 중 남성 요인 난임 대상자를 돕기 위한 지원입니다.",
+    "시술 전 검사비, 시술비 본인부담금, 정자동결비 등을 지원합니다.",
+    "1인 최대 3회까지 회당 최대 100만 원 한도로 시술비 본인부담금의 90%를 지원합니다."
   ],
   "title": "남성 난임 시술비 지원",
-  "verifiedAt": "2026-12-10"
+  "verifiedAt": "2026-12-11"
 }

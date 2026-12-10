@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -21,22 +21,33 @@
   "documents": [],
   "eligibility": [
     "서울특별시교육청 관내 초·중·고등학교(특수학교 포함) 학생",
-    "법정저소득 자격(국민기초생활수급자, 한부모가족보호대상자, 법정차상위대상자)소지자",
-    "중위소득 60%이하",
+    "법정저소득 자격(국민기초생활수급자, 한부모가족보호대상자, 법정차상위대상자) 소지자",
+    "중위소득 60% 이하",
     "기타 법무부장관이 추천하는 난민인정자, 특별기여자 또는 그 자녀"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "6fbc6eb99753d660",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "소규모테마형 교육여행비, 수련활동비, 사회통합전형실시 학교 대상 기숙사비 및 앨범비를 지원합니다.",
+      "q": "어떤 항목들이 지원되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득층수익자부담경비지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인 신청: 교육비 원클릭 신청시스템(https://oneclick.neis.go.kr) 가입 후 진행",
+    "온라인 신청: 복지로(https://www.bokjiro.go.kr)에서 신청",
+    "방문 신청: 학부모 또는 학생 주민등록 관할 동 주민센터"
   ],
   "id": "gov24-701000000203",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-10",
+  "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -55,10 +66,10 @@
   "sourceId": "701000000203",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 초·중·고 학생 교육비 지원",
-    "신청 기간: 상시신청"
+    "서울특별시교육청 관내 초·중·고등학생을 대상으로 교육비를 지원합니다.",
+    "법정저소득 자격 소지자, 중위소득 60% 이하, 난민인정자 등이 지원 대상입니다.",
+    "소규모테마형 교육여행비, 수련활동비, 기숙사비, 앨범비 등을 지원합니다."
   ],
   "title": "저소득층 수익자부담경비 지원",
-  "verifiedAt": "2026-12-10"
+  "verifiedAt": "2026-12-11"
 }

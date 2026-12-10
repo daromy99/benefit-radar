@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,27 @@
   ],
   "documents": [],
   "eligibility": [
-    "전체 초등학교, 중·고 특수 학급 · 특수학교 학생"
+    "전체 초등학교 학생",
+    "중·고 특수 학급 학생",
+    "특수학교 학생"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "60d2f6b1757ce9ab",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "별도의 신청 행위를 하지 않으며 개인 신청은 불필요합니다.",
+      "q": "개인 신청을 해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "학습준비물지원",
   "howToApply": [
-    "신청불필요"
+    "별도의 신청 절차가 없으므로 개인 신청이 불필요합니다."
   ],
   "id": "gov24-738000000008",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-10",
+  "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +59,10 @@
   "sourceId": "738000000008",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 학습준비물 지원(전체 초등학교, 중·고 특수 학급 · 특수학교) ",
-    "신청 기간: 별도의 신청절차가 없음"
+    "전남광주통합특별시교육청에서 학습준비물을 지원합니다.",
+    "지원대상은 전체 초등학교, 중·고 특수 학급, 특수학교 학생입니다.",
+    "별도의 개인 신청 절차가 없습니다."
   ],
   "title": "학습준비물 지원",
-  "verifiedAt": "2026-12-10"
+  "verifiedAt": "2026-12-11"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "제주특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,27 +19,34 @@
     "cash",
     "housing"
   ],
-  "documents": [],
-  "eligibility": [
-    "제주 청년 희망충전 월세 지원",
-    "지원대상: 부모와 별도 거주하는 35~39세 무주택 청년 세대주",
-    "2026년 기준: 1986년 ~ 1990년생까지 신청 가능",
-    "소득요건: 기준 중위소득 60% 이하",
-    "재산요건: 1억 2천 2백만원 이하",
-    "지원내용: 임차료 월 20만원 이하 지원(최대 12개월)"
+  "documents": [
+    "월세 지원 신청(변경)서",
+    "소득, 재산 신고서",
+    "임대차계약 및 월세 이체 증빙 서류",
+    "본인 명의 통장 사본",
+    "가족관계증명서(청년 및 부모기준 각 1부)",
+    "위임장(대리인 신청 시, 해당 시)",
+    "부채 증빙서류(임차보증금 마련 용도 기재, 해당 시)",
+    "기타 심사에 필요한 서류(해당 시)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "부모와 별도 거주하는 35~39세 무주택 청년 세대주 (2026년 기준: 1986년 ~ 1990년생)",
+    "기준 중위소득 60% 이하",
+    "재산요건: 1억 2천 2백만원 이하"
+  ],
+  "enrichedHash": "a0f7b57bef951496",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청년희망충전월세지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "온라인 신청: 정부24",
+    "오프라인 신청: 주소지 관할 주민센터"
   ],
   "id": "gov24-650000001119",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-10",
+  "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -58,10 +65,10 @@
   "sourceId": "650000001119",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "제주특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○제주 청년 희망충전 월세 지원",
-    "신청 기간: 상시신청"
+    "부모와 별도 거주하는 35~39세 무주택 청년 세대주를 대상으로 합니다.",
+    "임차료 월 20만원 이하를 최대 12개월까지 지원합니다.",
+    "상시신청이 가능하며 정부24 또는 주소지 관할 주민센터에서 신청할 수 있습니다."
   ],
   "title": "제주 청년 희망충전 월세 지원",
-  "verifiedAt": "2026-12-10"
+  "verifiedAt": "2026-12-11"
 }

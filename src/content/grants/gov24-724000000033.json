@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,21 +20,32 @@
   ],
   "documents": [],
   "eligibility": [
-    "(저소득층) 기초생활수급자, 법정한부모가정, 법정차상위계층",
-    "(다자녀가정) 셋 이상 자녀를 양육하고 있는 가정의 셋째 이후 자녀"
+    "저소득층 학생 (기초생활수급자, 법정한부모가정, 법정차상위계층)",
+    "다자녀가정 학생 (셋 이상 자녀를 양육하고 있는 가정의 셋째 이후 자녀)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "63142da75cd8a42c",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "초·중·고·특·각종·학평 기준 5만원 이내로 지원됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득층다자녀가정졸업앨범비지원",
   "howToApply": [
-    "기타 온라인신청||방문신청||직접입력"
+    "온라인 신청: 복지로(www.bokjiro.go.kr) 또는 교육비 원클릭(oneclick.neis.go.kr)",
+    "방문 신청: 거주지역 읍면동 주민센터 직접방문",
+    "학교 신청: 가정통신문 안내에 따라 신청"
   ],
   "id": "gov24-724000000033",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-10",
+  "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +64,10 @@
   "sourceId": "724000000033",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 저소득층 및 다자녀가정 학생의 졸업앨범비 중 1인당 지원금액 이내에서 현물 지원",
-    "신청 기간: 상시신청"
+    "대구광역시교육청에서 저소득층 및 다자녀가정 학생의 졸업앨범비를 지원합니다.",
+    "초·중·고·특·각종·학평 학교급별로 5만원 이내의 금액을 현물로 지원합니다.",
+    "신청은 상시 가능하며 온라인, 방문, 학교 신청 중 선택할 수 있습니다."
   ],
   "title": "저소득층·다자녀가정 졸업앨범비 지원",
-  "verifiedAt": "2026-12-10"
+  "verifiedAt": "2026-12-11"
 }

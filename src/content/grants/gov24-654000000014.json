@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "어선원 재해보상보험에 가입한 보험가입자",
-    "지원제외 : 수산관계법령 위반으로 신청일 이전 1년 이내 어업의 면허･허가 취소 또는 어업정지 60일 이상 처분을 받은 경우에는(특별사면 받은 경우 제외) 행정처분 효력 만료일(행정처분 종료일) 로부터 1년간 지원 제외"
+  "documents": [
+    "어선원 보험가입 신고서"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "eligibility": [
+    "어선원 재해보상보험에 가입한 보험가입자"
+  ],
+  "enrichedHash": "79241603d41975e3",
+  "exclusions": [
+    "수산관계법령 위반으로 신청일 이전 1년 이내 어업의 면허･허가 취소 또는 어업정지 60일 이상 처분을 받은 경우(특별사면 받은 경우 제외) 행정처분 효력 만료일(행정처분 종료일) 로부터 1년간 지원 제외"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "어선원보험료지원",
   "howToApply": [
-    "방문신청"
+    "방문신청(지역 수협)"
   ],
   "id": "gov24-654000000014",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-10",
+  "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +54,10 @@
   "sourceId": "654000000014",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 어선원 재해보상보험에 가입한 보험가입자에게 가입보험료 일부지원",
-    "신청 기간: 상시신청"
+    "어선원 재해보상보험에 가입한 보험가입자에게 가입보험료 일부를 지원합니다.",
+    "신청기간은 상시신청입니다.",
+    "방문신청(지역 수협)을 통해 접수할 수 있습니다."
   ],
   "title": "어선원 보험료 지원",
-  "verifiedAt": "2026-12-10"
+  "verifiedAt": "2026-12-11"
 }

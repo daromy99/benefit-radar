@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,22 +17,36 @@
     "cash",
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "치료지원 신청서",
+    "학교장 의견서",
+    "대구행복카드 발급 신청서"
+  ],
   "eligibility": [
     "3세~고등학교 과정의 특수교육대상자 중 치료지원 대상자로 선정된 특수교육대상자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "cf5dfcd2a6ff4fd8",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "1인당 매월 1일, 16만 원을 대구행복카드에 자동 충전하는 방식으로 지원됩니다.",
+      "q": "치료지원비는 언제, 어떻게 지급되나요?"
+    },
+    {
+      "a": "상시 및 수시 신청이 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "특수교육학생치료지원비지원",
   "howToApply": [
-    "방문신청"
+    "보호자의 희망을 받아 소속 학교장 또는 유치원장이 신청 (수시)",
+    "그 외 대상자의 경우 보호자가 직접 관할 특수교육지원센터로 방문 신청 (수시)"
   ],
   "id": "gov24-724000000005",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-10",
+  "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +65,10 @@
   "sourceId": "724000000005",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 3세~고등학교 과정의 특수교육대상자 중 치료지원 대상자로 선정된 학생에게 치료비 지원",
-    "신청 기간: 상시신청"
+    "3세부터 고등학교 과정의 특수교육대상자 중 치료지원 대상자로 선정된 학생에게 치료비를 지원합니다.",
+    "1인당 매월 1일 16만 원이 대구행복카드에 자동 충전됩니다.",
+    "보호자의 희망을 받아 소속 학교장 또는 유치원장이 신청하거나 관할 특수교육지원센터에 방문하여 상시 신청할 수 있습니다."
   ],
   "title": "특수교육학생 치료지원비 지원",
-  "verifiedAt": "2026-12-10"
+  "verifiedAt": "2026-12-11"
 }

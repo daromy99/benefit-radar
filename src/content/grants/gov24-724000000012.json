@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,22 +17,38 @@
     "cash",
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "취원증명서",
+    "퇴원확인서",
+    "신청서",
+    "학부모확인서",
+    "교육비 안내 고지서",
+    "무상교육비 세부내역서"
+  ],
   "eligibility": [
     "공립유치원(단설, 병설) 및 사립유치원에 취원하는 3~5세 장애유아 중 특수교육 대상자로 선정된 유아"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b22be0f8cdcd2fb2",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "공립유치원은 1인당 월 150,000원 이내, 사립유치원은 1인당 월 401,000원 이내로 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "상시 및 수시로 신청할 수 있습니다.",
+      "q": "언제 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "특수교육유아무상교육비지원",
   "howToApply": [
-    "방문신청"
+    "특수교육대상 무상교육비 신청 학부모확인서를 작성하여 유치원에 방문 제출합니다."
   ],
   "id": "gov24-724000000012",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-10",
+  "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +67,10 @@
   "sourceId": "724000000012",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 공․사립 유치원에 취원하는 3-5세 특수교육대상 유아에게 무상교육비 지원",
-    "신청 기간: 상시신청"
+    "대구광역시교육청에서 공·사립 유치원에 다니는 3~5세 특수교육대상 유아를 대상으로 무상교육비를 지원합니다.",
+    "공립유치원은 1인당 월 150,000원 이내, 사립유치원은 1인당 월 401,000원 이내로 지원합니다.",
+    "신청 기간은 상시 및 수시 신청이며, 방문을 통해 신청할 수 있습니다."
   ],
   "title": "특수교육 유아 무상교육비 지원",
-  "verifiedAt": "2026-12-10"
+  "verifiedAt": "2026-12-11"
 }

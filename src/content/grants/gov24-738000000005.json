@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -21,18 +21,32 @@
   "eligibility": [
     "초·중·고·전공과 과정 특수교육대상자 중 방과후학교 특기·적성교육 희망자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "3ebf69454b9c1348",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "개설(위탁) 강좌 운영비와 개별지원 강좌 수강료를 지원합니다.",
+      "q": "어떤 내용을 지원하나요?"
+    },
+    {
+      "a": "개인 신청은 불필요하며 보호자가 학교를 통해 공문으로 신청합니다.",
+      "q": "개인이 직접 신청해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "특수교육학생방과후학교지원",
   "howToApply": [
-    "직접입력"
+    "개인 신청불필요",
+    "공문 신청 : 보호자 → 학교 → 교육청 예산 신청 → 교육청 예산 교부"
   ],
   "id": "gov24-738000000005",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-10",
+  "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +66,10 @@
   "sourceId": "738000000005",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 개설(위탁) 강좌 운영비",
-    "신청 기간: 상시신청"
+    "초·중·고·전공과 과정 특수교육대상자 중 방과후학교 특기·적성교육 희망자를 지원합니다.",
+    "학교 단위 강좌 운영비 및 외부기관 방과후학교 이용 학생의 수강료를 지원합니다.",
+    "개인 신청은 불필요하며 보호자가 학교를 통해 공문으로 신청합니다."
   ],
   "title": "특수교육학생 방과후학교 지원",
-  "verifiedAt": "2026-12-10"
+  "verifiedAt": "2026-12-11"
 }

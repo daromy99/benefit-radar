@@ -1,10 +1,10 @@
 {
   "agency": "제주특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,7 +16,10 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "감면신청서 (제주 하수도 사용조례 시행규칙 별표 10호서식)",
+    "감면사유에 맞는 증빙서류"
+  ],
   "eligibility": [
     "「초·중등교육법」제2조에 따른 초등학교ㆍ중학교ㆍ고등학교",
     "「유아교육법」제2조제2호에 따른 유치원",
@@ -25,18 +28,19 @@
     "「물의 재이용 촉진 및 지원에 관한 법률」 제9조에 따라 중수도를 설치하여 물 사용량의 10퍼센트 이상을 재이용하는 자",
     "「물의 재이용 촉진 및 지원에 관한 법률」 제10조에 따라 하·폐수처리수 재처리수를 공급받아 사용하는 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e76e6dab3eb7af7c",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "하수도사용료감면",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "공문 신청"
   ],
   "id": "gov24-650000000332",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-10",
+  "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -55,10 +59,10 @@
   "sourceId": "650000000332",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "제주특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 하수도요금 감면(30%)",
-    "신청 기간: 상시신청"
+    "제주특별자치도에서 하수도사용료 감면 사업을 상시 신청받습니다.",
+    "학교, 유치원, 사회복지시설 및 물 재이용 시설 설치자 등이 대상입니다.",
+    "하수도요금 30%를 감면받을 수 있습니다."
   ],
   "title": "하수도사용료 감면",
-  "verifiedAt": "2026-12-10"
+  "verifiedAt": "2026-12-11"
 }

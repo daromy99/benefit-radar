@@ -1,10 +1,10 @@
 {
   "agency": "제주특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,24 +17,40 @@
     "cash",
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "도내 등록 장애인 중 운전면허 취득한 자",
-    "제외대상 : 국립재활원* 장애인 운전교육 지원대상자",
-    "국립재활원 : ☎ 02-901-1553"
+  "documents": [
+    "교육이수 증명서류 1부.",
+    "학원 수강비 납입 영수증 1부.",
+    "운전면허증 사본 1부.",
+    "장애인 본인 통장사본 1부.",
+    "장애인 복지카드 사본 또는 장애인 증명서 1부."
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "eligibility": [
+    "도내 등록 장애인 중 운전면허 취득한 자"
+  ],
+  "enrichedHash": "5ad6adb952fdeb3d",
+  "exclusions": [
+    "국립재활원 장애인 운전교육 지원대상자"
+  ],
+  "faq": [
+    {
+      "a": "운전면허 제 1,2종 보통은 1인당 50만원 이내, 대형은 1인당 65만원 이내이며, 장애인 1인당 1회에 한하여 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "주소지 읍면동 주민센터에 방문하여 교육비 확인서류와 운전면허 취득 확인서류를 제출하여 신청할 수 있습니다.",
+      "q": "신청은 어떻게 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인자동차운전면허취득교육비지원",
   "howToApply": [
-    "방문신청"
+    "주소지 읍면동 주민센터 방문",
+    "교육비 확인서류, 운전면허 취득 확인서류 제출"
   ],
   "id": "gov24-650000000252",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-10",
+  "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +69,10 @@
   "sourceId": "650000000252",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "제주특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 운전면허 제 1,2종 보통 : 1인당 50만원 이내",
-    "신청 기간: 상시신청"
+    "제주특별자치도에서 도내 등록 장애인을 대상으로 자동차운전면허 취득교육비를 지원합니다.",
+    "제 1,2종 보통은 1인당 50만원 이내, 대형은 1인당 65만원 이내로 장애인 1인당 1회에 한하여 지원합니다.",
+    "주소지 읍면동 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "장애인 자동차운전면허 취득교육비 지원",
-  "verifiedAt": "2026-12-10"
+  "verifiedAt": "2026-12-11"
 }

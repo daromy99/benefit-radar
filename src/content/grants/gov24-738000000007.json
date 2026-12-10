@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,22 +18,25 @@
   ],
   "documents": [],
   "eligibility": [
-    "친환경무상급식",
-    "대상 : 전체 유,초,중,고,특수학생",
-    "지원항목 : 학교 급식 중식지원"
+    "전체 유, 초, 중, 고, 특수학생"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "8c3fbf4d7691da13",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "별도의 신청절차가 없으며 개인 신청이 불필요합니다.",
+      "q": "개인이 직접 신청해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "학교친환경무상급식비지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청 불필요 및 별도의 신청행위를 하지 않음"
   ],
   "id": "gov24-738000000007",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-10",
+  "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +57,10 @@
   "sourceId": "738000000007",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 근거 : 학교급식법 제8조(경비부담 등)",
-    "신청 기간: 별도의 신청절차가 없음"
+    "전체 유치원, 초, 중, 고, 특수학교 학생을 대상으로 학교 급식 중식 등을 지원합니다.",
+    "친환경식재료지원비 및 Non-GMO지원으로 친환경 인증품 및 국내산 농산물로 가공된 전통장류 구입 등을 지원합니다.",
+    "개인별 별도의 신청 절차 없이 지원됩니다."
   ],
   "title": "학교친환경 무상 급식비 지원",
-  "verifiedAt": "2026-12-10"
+  "verifiedAt": "2026-12-11"
 }

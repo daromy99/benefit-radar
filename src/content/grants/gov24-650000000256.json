@@ -1,10 +1,10 @@
 {
   "agency": "제주특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,34 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "장수수당 지급 신청서",
+    "통장사본(본인명의)"
+  ],
   "eligibility": [
     "제주특별자치도(서귀포시)에 주민등록을 둔 80세 이상 노인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "ee1294a4e777f595",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매월 20일에 대상자 명의 금융 계좌로 입금됩니다.",
+      "q": "장수수당은 언제 지급되나요?"
+    },
+    {
+      "a": "1인 월 25,000원을 지원합니다.",
+      "q": "얼마를 지원받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장수수당지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "주소지 읍면동 주민센터 방문 신청"
   ],
   "id": "gov24-650000000256",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-10",
+  "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +64,10 @@
   "sourceId": "650000000256",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "제주특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 1인 월 25,000원 장수수당 지원",
-    "신청 기간: 상시신청"
+    "제주특별자치도는 서귀포시에 주민등록을 둔 80세 이상 노인을 대상으로 장수수당을 지원합니다.",
+    "지원 금액은 1인당 월 25,000원이며, 매월 20일에 대상자 명의 금융 계좌로 입금됩니다.",
+    "신청은 상시 가능하며 주소지 읍면동 주민센터를 방문하여 접수할 수 있습니다."
   ],
   "title": "장수수당 지원",
-  "verifiedAt": "2026-12-10"
+  "verifiedAt": "2026-12-11"
 }

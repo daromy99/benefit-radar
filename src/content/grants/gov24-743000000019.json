@@ -1,10 +1,10 @@
 {
   "agency": "대전광역시교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -22,20 +22,31 @@
     "법정차상위",
     "중위소득 80%이하 저소득층",
     "기회균등 전형입학자",
-    "난민인정자 및 특별기여자"
+    "난민인정자 및 특별기여자",
+    "대전 관내 무상교육 제외 고교에 재학중인 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c1522d052c9c4662",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "해당 학년 정규 교육과정 교과목 교과용 도서 구입 실비(1회)를 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득층학생고교교과서비지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인 신청 (복지로 www.bokjiro.go.kr 또는 교육비원클릭신청시스템 oneclick.neis.go.kr)",
+    "방문 신청 (주민등록주소지 관할 동 행정복지센터)"
   ],
   "id": "gov24-743000000019",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-10",
+  "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +65,10 @@
   "sourceId": "743000000019",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대전광역시교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 고교 교과서 대금 지원",
-    "신청 기간: 상시신청"
+    "대전광역시교육청에서 저소득층 학생을 대상으로 고교 교과서비를 지원합니다.",
+    "대전 관내 무상교육 제외 고교에 재학 중인 지원 대상자에게 교과용 도서 구입 실비를 지원합니다.",
+    "복지로 또는 교육비원클릭신청시스템을 통한 온라인 신청과 주민등록주소지 관할 동 행정복지센터 방문 신청이 가능합니다."
   ],
   "title": "저소득층 학생 고교 교과서비 지원",
-  "verifiedAt": "2026-12-10"
+  "verifiedAt": "2026-12-11"
 }

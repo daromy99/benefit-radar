@@ -1,10 +1,10 @@
 {
   "agency": "제주특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "가정위탁 보호아동 및 국내입양아동 중, 대학에 진학한 신입생"
+  "documents": [
+    "대학입학준비금 지원 신청서(시청 주민복지과 방문)",
+    "대학입학금 납부영수증 또는 대학합격증명서(재학증명서 포함)",
+    "지원아동 명의 통장 및 신분증"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "가정위탁 보호아동 및 국내입양아동 중 대학에 진학한 신입생"
+  ],
+  "enrichedHash": "bd3906269b38bb7e",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "가정위탁 보호아동은 3,000,000원, 국내입양아동은 2,000,000원입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청은 언제 할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "보호대상아동대학입학준비금지원",
   "howToApply": [
-    "방문신청"
+    "가까운 읍면동주민센터 방문 또는 제주시청 주민복지과(아동지원팀) 방문",
+    "신청서 작성 및 구비서류 제출"
   ],
   "id": "gov24-650000000322",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-10",
+  "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "650000000322",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "제주특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상 : 가정위탁 보호아동 및 국내입양아동 중 대학진학아동",
-    "신청 기간: 상시신청"
+    "제주특별자치도에서 가정위탁 보호아동 및 국내입양아동 중 대학 진학 아동을 대상으로 입학준비금을 지원합니다.",
+    "지원 금액은 가정위탁 보호아동 3,000,000원, 국내입양아동 2,000,000원이며 1인 1회 입학에 한하여 지원합니다.",
+    "신청 기간은 상시신청이며, 가까운 읍면동주민센터 또는 제주시청 주민복지과에 방문하여 신청할 수 있습니다."
   ],
   "title": "보호대상아동 대학입학준비금 지원",
-  "verifiedAt": "2026-12-10"
+  "verifiedAt": "2026-12-11"
 }

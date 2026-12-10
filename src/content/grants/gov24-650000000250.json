@@ -1,10 +1,10 @@
 {
   "agency": "제주특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,25 +16,32 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "복지카드 지참",
+    "신청서(읍면동 구비)",
+    "통장사본"
+  ],
   "eligibility": [
-    "국민기초생활보장법에 의한 생계,의료,주거,교육급여 수급자 및 차상위장애인으로 장애 등급제 폐지('19.7.1.) 이전 1급 장애인",
-    "O 제외대상",
-    "시설수급자, 국가유공자보훈보상대상자",
+    "국민기초생활보장법에 의한 생계, 의료, 주거, 교육급여 수급자",
+    "차상위장애인",
+    "장애 등급제 폐지('19.7.1.) 이전 1급 장애인"
+  ],
+  "enrichedHash": "66d562041db41251",
+  "exclusions": [
+    "시설수급자",
+    "국가유공자·보훈보상대상자",
     "기존지원대상자 중 장애정도 재판정시 경증으로 결정된 자"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "중증장애인추가수당지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "주소지 읍면동 주민센터 방문 신청"
   ],
   "id": "gov24-650000000250",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-10",
+  "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +60,10 @@
   "sourceId": "650000000250",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "제주특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: 1인 월 30,000원 중증장애인 추가수당 지원(2019.7.1이전 1급 장애인)",
-    "신청 기간: 상시신청"
+    "제주특별자치도에서 중증장애인 추가수당 지원 사업을 상시신청으로 진행합니다.",
+    "지원 대상은 국민기초생활보장법에 따른 수급자 및 차상위장애인 중 2019년 7월 1일 이전 1급 장애인입니다.",
+    "선정 시 1인당 월 30,000원의 중증장애인 추가수당을 지원합니다."
   ],
   "title": "중증장애인 추가수당 지원",
-  "verifiedAt": "2026-12-10"
+  "verifiedAt": "2026-12-11"
 }

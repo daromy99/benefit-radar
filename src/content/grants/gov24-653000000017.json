@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "강원특별자치도 거주, 막내자녀가 24세 미만인 2자녀 이상 가정(임신가정 포함)"
+  "documents": [
+    "신청서",
+    "산모수첩 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "강원특별자치도 거주자",
+    "막내자녀가 24세 미만인 2자녀 이상 가정(임신가정 포함)"
+  ],
+  "enrichedHash": "3ef1352fb4378c9d",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "강원FC 경기관람 시 티켓 20% 할인, 강원도립화목원 및 백두대간생태수목원 입장료 무료, 집다리골자연휴양림 및 강원숲체험장 입장료 50% 감면 및 시설사용료 30% 감면(비수기 주중, 단 주말 및 성수기 제외) 등의 우대를 받을 수 있습니다.",
+      "q": "어떤 혜택을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "다자녀우대카드안내",
   "howToApply": [
-    "방문신청"
+    "가까운 농협지점 방문 신청",
+    "둘째 자녀를 임신한 가정은 주민등록등본, 산모수첩 소지하여 방문"
   ],
   "id": "gov24-653000000017",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-10",
+  "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +66,10 @@
   "sourceId": "653000000017",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: 카드소지자에게 참여업체가 협약한 할인 등 우대",
-    "신청 기간: 상시신청"
+    "강원특별자치도에 거주하며 막내자녀가 24세 미만인 2자녀 이상 가정을 대상으로 다자녀 우대카드를 발급합니다.",
+    "상시 신청이 가능하며 가까운 농협지점에 방문하여 신청할 수 있습니다.",
+    "카드 소지자에게는 강원FC 경기관람료 할인, 수목원 입장료 무료, 자연휴양림 입장료 및 시설사용료 감면 혜택이 제공됩니다."
   ],
   "title": "강원특별자치도 다자녀 우대카드 안내",
-  "verifiedAt": "2026-12-10"
+  "verifiedAt": "2026-12-11"
 }

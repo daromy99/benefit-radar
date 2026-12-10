@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -22,20 +22,31 @@
     "국민기초생활보장 수급자",
     "한부모가족보호대상자",
     "법정차상위계층대상자",
-    "학교장추천자"
+    "학교장추천자 (학교복지심사위원회에서 선정된 자)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a7ad18ac68802b9a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "인터넷통신비 월 17,600원, 유해차단서비스 월 1,650원을 가구당 1회선 지원합니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "초중고학생교육정보화지원인터넷통신비",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "초중고 교육비 지원 신청 (온라인: 복지로 www.bokjiro.go.kr 또는 방문: 관할 행정복지센터)",
+    "초중고 교육비 지원 신청 결과에 따라 학교에서 인터넷통신비 대상자 선정 및 통보 (5~7월)",
+    "학교에서 인터넷통신비 희망 조사 및 통신사 조사 후 지원"
   ],
   "id": "gov24-715000000211",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-10",
+  "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +65,10 @@
   "sourceId": "715000000211",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 인터넷통신비 월 17,600원, 유해차단서비스 월 1,650원 가구당 1회선 지원",
-    "신청 기간: 상시신청"
+    "부산광역시교육청에서 초·중·고 학생 교육정보화 지원 사업을 안내하고 있습니다.",
+    "가구당 1회선에 한해 인터넷통신비 월 17,600원과 유해차단서비스 월 1,650원을 지원합니다.",
+    "상시 신청이 가능하며, 초중고 교육비 지원 신청 후 학교에서 대상자를 선정합니다."
   ],
   "title": "초·중·고 학생 교육정보화 지원(인터넷통신비)",
-  "verifiedAt": "2026-12-10"
+  "verifiedAt": "2026-12-11"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -22,18 +22,28 @@
     "서울특별시교육청학교밖청소년도움센터에 등록한 청소년 중 지급요건 충족자",
     "학교 밖 청소년 도움센터 프로그램 주 2회 출석기준 60%(월 5회) 이상 수강"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d7c8ee71d6263920",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "학령기 기준에 따라 매월 초등학생 10만원, 중학생 15만원, 고등학생 20만원이 지급됩니다.",
+      "q": "지원금액은 얼마인가요?"
+    },
+    {
+      "a": "초등학생과 중학생은 청소년증 교통카드 충전으로 지급되며, 고등학생은 체크카드 충전으로 지급됩니다.",
+      "q": "지급은 어떻게 이루어지나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "학교밖청소년교육참여활동비지급",
   "howToApply": [
-    "방문신청"
+    "서울특별시교육청 학교 밖 청소년 도움센터에 등록",
+    "프로그램 수강 후 지급 조건 충족 시 자동 선정 및 방문 신청"
   ],
   "id": "gov24-701000000210",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-10",
+  "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +62,10 @@
   "sourceId": "701000000210",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 학교밖청소년에게 교육지원을 위한 교육참여활동 지급",
-    "신청 기간: 상시신청"
+    "서울특별시교육청은 학교밖청소년에게 교육지원을 위한 교육참여활동비를 지급합니다.",
+    "지원대상은 서울특별시교육청학교밖청소년도움센터에 등록한 청소년 중 지급요건을 충족한 자입니다.",
+    "신청기간은 상시신청이며, 방문을 통해 신청할 수 있습니다."
   ],
   "title": "학교밖청소년 교육참여활동비 지급",
-  "verifiedAt": "2026-12-10"
+  "verifiedAt": "2026-12-11"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "제주특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,40 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신청서",
+    "통장사본",
+    "통신요금명세서(최초신청시)"
+  ],
   "eligibility": [
     "청각·언어장애인으로 등록된 장애인 중 영상전화기 보유자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "78f5b69a54404cb0",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "1인 월 33,300원(인터넷 사용료 30,000원, 기본요금 3,300원)을 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "매 분기마다(3·6·9·12월) 지급됩니다.",
+      "q": "지원금은 언제 지급되나요?"
+    },
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "언제까지 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청각언어장애인영상전화사용료지원",
   "howToApply": [
-    "방문신청"
+    "주소지 읍면동 주민센터 방문",
+    "신청서 작성 및 구비서류(통장사본, 통신요금명세서) 제출"
   ],
   "id": "gov24-650000000308",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-10",
+  "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +68,10 @@
   "sourceId": "650000000308",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "제주특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 1인 월 33,300원 지원",
-    "신청 기간: 상시신청"
+    "청각·언어장애인 영상전화기 보유자를 대상으로 사용료를 지원합니다.",
+    "1인당 월 33,300원을 매 분기마다 지급합니다.",
+    "주소지 읍면동 주민센터를 방문하여 상시 신청할 수 있습니다."
   ],
   "title": "청각·언어장애인 영상전화 사용료 지원",
-  "verifiedAt": "2026-12-10"
+  "verifiedAt": "2026-12-11"
 }

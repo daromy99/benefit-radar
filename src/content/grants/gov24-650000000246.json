@@ -1,10 +1,10 @@
 {
   "agency": "제주특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,24 +18,34 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "기초생활수급자 및 법정차상위계층* 중 도외 중․고등학교 신입생",
-    "차상위본인부담경감, 차상위장애인(장애아동수당), 차상위자활, 차상위계층 확인서 발급",
-    "※ 도교육청 교복구매 지원 활성화 조례 제7조(2019.4.10.제정), 도 교육청 교복 구매 지원에 관한 규정 제4조에 따라 2022년부터 도 교육청에서 도내 기초수급자 자녀 교복비 일괄지원"
+  "documents": [
+    "교복구입 영수증(원본)",
+    "통장사본 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "기초생활수급자 및 법정차상위계층(차상위본인부담경감, 차상위장애인(장애아동수당), 차상위자활, 차상위계층 확인서 발급) 중 도외 중·고등학교 신입생"
+  ],
+  "enrichedHash": "7a5036172f9db6a6",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "도외 중,고교 신입생 교복비 1인 35만원(연 1회)입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "기초생활수급자등중고교신입생교복비지원",
   "howToApply": [
-    "신청불필요"
+    "학교 재학 확인 및 중복 지원여부 검토 후 지원"
   ],
   "id": "gov24-650000000246",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-10",
+  "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +64,10 @@
   "sourceId": "650000000246",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "제주특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 도외 중,고교 신입생 교복비 1인 35만원(연 1회) ※ 신입생 자녀가 자퇴·재입학·전학 시 추가 지원 불가",
-    "신청 기간: 상시신청"
+    "제주특별자치도에서 기초생활수급자 등 중·고교 신입생 교복비를 지원합니다.",
+    "지원 금액은 도외 중·고교 신입생 1인당 35만원이며 연 1회 지급됩니다.",
+    "신청 기간은 상시신청으로 진행됩니다."
   ],
   "title": "기초생활수급자 등 중·고교신입생교복비 지원",
-  "verifiedAt": "2026-12-10"
+  "verifiedAt": "2026-12-11"
 }

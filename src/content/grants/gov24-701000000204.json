@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,26 +19,30 @@
     "cash",
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "교육정보화지원동의서"
+  ],
   "eligibility": [
-    "서울특별시교육청 관내 국·공·사립 초·중·고등학교, 특수학교, 각종학교, 방송통신학교, 학력인정 평생교육시설 학생(만 22세 미만)",
+    "서울 소재 국·공·사립 초·중·고등학교, 특수학교, 각종학교, 방송통신학교, 학력인정 평생교육시설 학생 (만 22세 미만)",
     "법정저소득 자격(국민기초생활수급자, 한부모가족보호대상자, 법정차상위대상자) 소지자",
-    "중위소득 60%이하",
+    "중위소득 60% 이하",
     "기타 법무부장관이 추천하는 난민인정자, 특별기여자 또는 그 자녀",
     "1가구당 최연소 학생 1명 (1가구당 1회선)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5db5385be07e499b",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득층교육정보화지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인 신청: 교육비 원클릭 신청시스템(https://oneclick.neis.go.kr) 가입 후 진행",
+    "온라인 신청: 복지로(https://www.bokjiro.go.kr)에서 신청",
+    "방문 신청: 학부모 또는 학생 주민등록 관할 동 주민센터"
   ],
   "id": "gov24-701000000204",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-10",
+  "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -57,10 +61,10 @@
   "sourceId": "701000000204",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: 서울 소재 학교에 재학하는 저소득층 가구 학생을 대상으로 인터넷통신비 지원(월 17,600원)",
-    "신청 기간: 상시신청"
+    "서울특별시교육청은 서울 소재 학교에 재학 중인 저소득층 가구 학생을 대상으로 인터넷통신비를 지원합니다.",
+    "지원 금액은 월 17,600원이며 1가구당 최연소 학생 1명을 대상으로 1회선이 지원됩니다.",
+    "신청은 상시 가능하며 교육비 원클릭 신청시스템, 복지로를 통한 온라인 신청 또는 동 주민센터 방문 신청이 가능합니다."
   ],
   "title": "저소득층 교육정보화 지원",
-  "verifiedAt": "2026-12-10"
+  "verifiedAt": "2026-12-11"
 }

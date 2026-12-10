@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -19,21 +19,36 @@
   ],
   "documents": [],
   "eligibility": [
-    "특수교육지원센터 소속 영아, 공·사립 유·초·중·고·특수학교에 재학 중인 특수교육대상자",
-    "특수학교 전공과 재학생은 제외함"
+    "특수교육지원센터 소속 영아",
+    "공·사립 유·초·중·고·특수학교에 재학 중인 특수교육대상자"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "enrichedHash": "ec7f8d0828622e20",
+  "exclusions": [
+    "특수학교 전공과 재학생"
+  ],
+  "faq": [
+    {
+      "a": "월 16만원(1일 횟수 제한없이 실비 지원)입니다.",
+      "q": "치료지원비는 얼마인가요?"
+    },
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "치료지원 제공기관에서 굳센카드 이용 결제합니다.",
+      "q": "어떻게 결제하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "특수교육대상자치료비지원",
   "howToApply": [
-    "방문신청"
+    "재학 중인 학교로 방문하여 신청서 제출"
   ],
   "id": "gov24-701000000207",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-10",
+  "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +67,10 @@
   "sourceId": "701000000207",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 치료지원비 지원",
-    "신청 기간: 상시신청"
+    "서울특별시교육청에서 특수교육대상자를 위한 치료비 지원 사업을 안내합니다.",
+    "특수교육지원센터 소속 영아 및 각급 학교 재학생을 대상으로 합니다.",
+    "월 16만 원의 치료지원비가 실비로 지원됩니다."
   ],
   "title": "특수교육대상자 치료비 지원",
-  "verifiedAt": "2026-12-10"
+  "verifiedAt": "2026-12-11"
 }

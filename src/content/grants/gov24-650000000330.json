@@ -1,10 +1,10 @@
 {
   "agency": "제주특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,22 +19,39 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "[서식1] 참여신청서",
+    "[서식2] 체크리스트",
+    "[서식3, 4] 개인정보 수집·이용 및 제3자 제공 동의서(기업용, 근로자용) -> 최초 및 변경 신청 시 제출",
+    "사업자등록증 사본 1부 -> 최초 신청 시 제출",
+    "통장 사본 1부 -> 최초 신청 시 제출"
+  ],
   "eligibility": [
     "정부 두루누리 사회보험료 지원사업에 참여하고 있는 제주특별자치도 소재 근로자 10인 미만 기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a74bad351251a16b",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "최대 3년(정부 두루누리사업 지원기간에 연동)입니다.",
+      "q": "지원 기간은 얼마나 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "일자리창출소상공인사회보험료지원",
   "howToApply": [
-    "기타 온라인신청||방문신청||직접입력"
+    "온라인 신청: 제주특별자치도 일자리 지원사업 통합 플랫폼(https://www.jeju.go.kr/jejusupport/index.htm)",
+    "방문 신청: 제주특별자치도 노동일자리과",
+    "FAX 신청: 710-2559"
   ],
   "id": "gov24-650000000330",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-10",
+  "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +70,10 @@
   "sourceId": "650000000330",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "제주특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ❍ 사업기간 : 2026. 1월 ~ 12월",
-    "신청 기간: 상시신청"
+    "정부 두루누리 사회보험료 지원사업에 참여 중인 제주특별자치도 소재 근로자 10인 미만 기업을 지원합니다.",
+    "신규 채용한 근로자에 대한 두루누리 사회보험 지원금 외 사업주 부담 사회보험료 전액을 최대 3년간 지원합니다.",
+    "신청은 상시 가능하며 온라인, 방문, 팩스를 통해 접수할 수 있습니다."
   ],
   "title": "일자리창출 소상공인 사회보험료 지원",
-  "verifiedAt": "2026-12-10"
+  "verifiedAt": "2026-12-11"
 }

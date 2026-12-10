@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,23 @@
   "eligibility": [
     "공·사립 유치원에 재원하는 3~5세 유아"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "99d088446b2d51b1",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "개인 신청 불필요하며 유치원에서 신청합니다.",
+      "q": "개인이 직접 신청해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "유치원원외체험학습비지원",
   "howToApply": [
-    "신청불필요"
+    "별도의 개인 신청 절차가 없으며 유치원에서 신청합니다."
   ],
   "id": "gov24-731000000011",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-10",
+  "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +56,10 @@
   "sourceId": "731000000011",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 공·사립유치원 원외체험학습비 지원 ",
-    "신청 기간: 별도의 신청절차가 없음"
+    "인천광역시교육청에서 공·사립유치원 원외체험학습비를 지원합니다.",
+    "공립은 1인당 연 8만원 범위 내 실비를, 사립은 1인당 연 6만원 범위 내 실비를 지원합니다.",
+    "개인이 신청할 필요 없이 유치원에서 신청합니다."
   ],
   "title": "유치원 원외체험학습비 지원",
-  "verifiedAt": "2026-12-10"
+  "verifiedAt": "2026-12-11"
 }

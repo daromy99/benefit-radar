@@ -1,10 +1,10 @@
 {
   "agency": "제주특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,39 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "청구서식(도 홈페이지 다운 및 콜센터 상담)",
+    "보장항목별 필요서류",
+    "보장항목별 보험사 요구 서류"
+  ],
   "eligibility": [
     "제주특별자치도에 주민등록을 둔 모든 도민(등록외국인 포함)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d1dc17fb6a53734d",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "보험사상담(1522-3556)을 통해 하실 수 있습니다.",
+      "q": "문의는 어디로 해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "도민안전보험운영재난사고에따른피해보상",
   "howToApply": [
-    "직접입력"
+    "사고발생",
+    "보험사상담(1522-3556)",
+    "보험금신청",
+    "청구내용심사",
+    "보험금지급"
   ],
   "id": "gov24-650000001149",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-10",
+  "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +67,10 @@
   "sourceId": "650000001149",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "제주특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 폭발･화재･붕괴·산사태·감전사고 상해사망1,500만원",
-    "신청 기간: 상시신청"
+    "제주특별자치도에 주민등록을 둔 모든 도민과 등록외국인을 대상으로 합니다.",
+    "폭발, 화재, 대중교통 이용, 자연재해 등 각종 재난과 사고에 따른 피해보상을 지원합니다.",
+    "신청기간은 상시신청이며, 보장항목별로 필요 서류가 상이합니다."
   ],
   "title": "제주특별자치도 도민안전보험 운영(재난사고에 따른 피해보상)",
-  "verifiedAt": "2026-12-10"
+  "verifiedAt": "2026-12-11"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,22 +19,27 @@
     "cash",
     "loan"
   ],
-  "documents": [],
-  "eligibility": [
-    "도내 소재(본사 또는 공장) 중소기업 ※ 은행 여신 규정에 의한 담보 능력 보유 기업"
+  "documents": [
+    "신청서",
+    "사업자 등록증",
+    "허가증"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "도내 소재(본사 또는 공장) 중소기업",
+    "은행 여신 규정에 의한 담보 능력 보유 기업"
+  ],
+  "enrichedHash": "fa5f07195dd46aea",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "중소기업육성자금지원",
   "howToApply": [
-    "방문신청"
+    "업체 소재 시‧군청 기업지원부서에 방문신청"
   ],
   "id": "gov24-653000000023",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-10",
+  "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +58,10 @@
   "sourceId": "653000000023",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 융자한도 : (공통) 최근 5년간 육성자금 총 융자한도: 40억 원(신청일 기준 대출잔액)",
-    "신청 기간: 상시신청"
+    "강원특별자치도가 도내 중소기업육성자금 지원 사업을 상시 신청받습니다.",
+    "경영안정자금, 창업및경쟁력강화자금, 특수목적자금 등의 융자를 지원합니다.",
+    "업체 소재 시·군청 기업지원부서로 방문하여 신청할 수 있습니다."
   ],
   "title": "중소기업육성자금 지원",
-  "verifiedAt": "2026-12-10"
+  "verifiedAt": "2026-12-11"
 }

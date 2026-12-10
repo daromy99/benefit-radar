@@ -1,10 +1,10 @@
 {
   "agency": "제주특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "국내입양특례법에 의해 입양이 성립된 아동(민사 입양 지원 제외)"
+  "documents": [
+    "입양축하금 지원 신청서",
+    "입양확정증명원",
+    "입양확정심판문",
+    "가족관계증명서",
+    "신청인 신분증 및 통장사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "국내입양특례법에 의해 입양이 성립된 아동 (민사 입양 지원 제외)",
+    "입양신고일 당시 제주도에 1년 이상 주민등록을 두고 실제 거주하면서 보호대상아동을 입양한 가정"
+  ],
+  "enrichedHash": "2951f6b8d47b31a7",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "일반입양아동 500만원, 장애입양아동 700만원입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "입양아동축하금지원",
   "howToApply": [
-    "방문신청"
+    "행정시 방문신청"
   ],
   "id": "gov24-650000000297",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-10",
+  "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +66,10 @@
   "sourceId": "650000000297",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "제주특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상 ",
-    "신청 기간: 상시신청"
+    "제주특별자치도에서 국내입양특례법에 따라 입양이 성립된 아동을 대상으로 입양아동 축하금을 지원합니다.",
+    "입양신고일 당시 제주도에 1년 이상 주민등록을 두고 실제 거주하면서 보호대상아동을 입양한 가정이 신청할 수 있습니다.",
+    "일반입양아동은 500만원, 장애입양아동은 700만원을 지원하며 상시 신청이 가능합니다."
   ],
   "title": "입양아동 축하금 지원",
-  "verifiedAt": "2026-12-10"
+  "verifiedAt": "2026-12-11"
 }

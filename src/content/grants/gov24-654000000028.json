@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,22 +20,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "전북특별자치도 내 청년 1인 소상공인‧농어업인(18세~39세 이하)"
+  "documents": [
+    "(소상공인 공통) 신청서, 소상공인확인서, 사업자 등록증(사본), 주민등록초본(주소변경이력 포함) 및 등본, 건강보험자격득실확인서, 통장 사본",
+    "(여성 소상공인) 고용보험 미적용자 출산급여 지급결정통지서",
+    "(남성 소상공인) 매출액 증빙서류",
+    "(농어업인) 신청서, 농업(어업)경영체등록확인서, 주민등록초본(주소변경이력 포함) 및 등본, 건강보험자격득실확인서, 통장 사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "전북특별자치도 내 청년 1인 소상공인 또는 농어업인 (18세~39세 이하)",
+    "본인 또는 배우자 출산"
+  ],
+  "enrichedHash": "ef4edb9842cd1662",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "본인 90만 원, 배우자 80만 원을 지급합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청년1인소상공인농어업인출산급여지원",
   "howToApply": [
-    "방문신청||직접입력"
+    "시군 담당자 문의"
   ],
   "id": "gov24-654000000028",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-10",
+  "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +69,10 @@
   "sourceId": "654000000028",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 청년 1인 소상공인‧농어업인 본인 또는 배우자 출산 시 출산 급여 본인 90만 원, 배우자 80만 원 지급",
-    "신청 기간: 상시신청"
+    "전북특별자치도 내 청년 1인 소상공인과 농어업인을 대상으로 출산 급여를 지원합니다.",
+    "본인 출산 시 90만 원, 배우자 출산 시 80만 원을 지급합니다.",
+    "신청 기간은 상시신청이며, 시군 담당자에게 문의하여 신청할 수 있습니다."
   ],
   "title": "청년 1인 소상공인·농어업인 출산급여 지원",
-  "verifiedAt": "2026-12-10"
+  "verifiedAt": "2026-12-11"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "제주특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,31 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "국민건강보험대상자로 중증장애인 중 기존지원대상자('19.7.1이전 1급 장애인)",
-    "※ 제외대상 : 의료급여대상자 및 차상위 본인부담경감대상자 등 기타 타 법령으로 지원받는 자, 기존 지원 대상자 중 장애정도 재판정 시 경증으로 결정된 자"
+  "documents": [
+    "장애인복지카드 또는 장애인증명서(병원 진료시)",
+    "중증장애인 의료비 청구서",
+    "중증장애인 의료비 지원대상자 명단",
+    "진료비 계산서·영수증",
+    "통장사본(의료기관)"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "eligibility": [
+    "국민건강보험대상자로 중증장애인 중 기존지원대상자('19.7.1 이전 1급 장애인)"
+  ],
+  "enrichedHash": "db415f68138c9faf",
+  "exclusions": [
+    "의료급여대상자 및 차상위 본인부담경감대상자 등 기타 타 법령으로 지원받는 자",
+    "기존 지원 대상자 중 장애정도 재판정 시 경증으로 결정된 자"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "중증장애인의료비지원",
   "howToApply": [
-    "방문신청"
+    "도내 의료기관을 통한 방문 신청"
   ],
   "id": "gov24-650000000248",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-10",
+  "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +59,10 @@
   "sourceId": "650000000248",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "제주특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 외래시 : 본인부담 의료비 중 타 법령에 의해 지급되는 비용을 제외한 금액 전액 지원",
-    "신청 기간: 상시신청"
+    "제주특별자치도에서 중증장애인을 대상으로 의료비를 지원합니다.",
+    "외래 시 본인부담 의료비 전액, 입원 시 50%를 지원합니다.",
+    "상시로 방문 신청할 수 있습니다."
   ],
   "title": "중증장애인 의료비 지원",
-  "verifiedAt": "2026-12-10"
+  "verifiedAt": "2026-12-11"
 }

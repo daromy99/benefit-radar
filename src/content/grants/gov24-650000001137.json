@@ -1,10 +1,10 @@
 {
   "agency": "제주특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,23 +20,23 @@
   ],
   "documents": [],
   "eligibility": [
-    "(신청대상) 전입일 기준 19-39세 청년",
-    "(주민등록기준) 2026. 1. 1.이후 제주도로 전입하고, 전입일 기준 1년 이내 제주도 주민등록 이력이 없어야 함",
-    "(일반형) 제주도에 최초 전입하는 경우",
-    "(U턴형) 과거 연속 5년 이상 제주도 주민등록 이력이 있던 청년이 타 시도에서 돌아오는 경우"
+    "전입일 기준 19-39세 청년",
+    "2026. 1. 1.이후 제주도로 전입하고, 전입일 기준 1년 이내 제주도 주민등록 이력이 없어야 함",
+    "일반형: 제주도에 최초 전입하는 경우",
+    "U턴형: 과거 연속 5년 이상 제주도 주민등록 이력이 있던 청년이 타 시도에서 돌아오는 경우"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e0771d4603dfc354",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "탐라청년출발패키지청년전입축하장려금",
   "howToApply": [
-    "직접입력"
+    "정부24 온라인신청"
   ],
   "id": "gov24-650000001137",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-10",
+  "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -55,10 +55,10 @@
   "sourceId": "650000001137",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "제주특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: - (일반형) 제주도에 최초 전입하는 경우 - 10만원",
-    "신청 기간: 상시신청"
+    "제주특별자치도에서 전입 청년을 위한 탐라청년출발패키지 지원사업을 진행합니다.",
+    "일반형은 최초 전입 시 10만원, U턴형은 과거 5년 이상 제주 거주 이력이 있는 경우 20만원을 지원합니다.",
+    "상시신청 가능하며 정부24를 통해 온라인으로 신청할 수 있습니다."
   ],
   "title": "탐라청년출발패키지(청년 전입 축하장려금)",
-  "verifiedAt": "2026-12-10"
+  "verifiedAt": "2026-12-11"
 }

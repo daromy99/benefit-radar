@@ -1,9 +1,9 @@
 {
   "agency": "전북특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
     "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
@@ -18,20 +18,23 @@
   ],
   "documents": [],
   "eligibility": [
-    "농업 및 축산농가 사료작물 생산하는 농가"
+    "농업 및 축산농가 사료작물 생산하는 농가",
+    "사료작물을 재배하여 조사료를 생산하는 농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "0df27123318413ce",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "조사료생산장려금지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "주민센터: 해당 읍면동",
+    "시군구: 시군 축산과 문의"
   ],
   "id": "gov24-645000000153",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-10",
+  "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "645000000153",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 사료작물을 재배하여 조사료를 생산하는 농가",
-    "신청 기간: 상시신청"
+    "사료작물을 재배하여 조사료를 생산하는 농가를 지원합니다.",
+    "사료작물 생산량 kg당 4원의 보조금을 지원합니다.",
+    "상시로 신청할 수 있습니다."
   ],
   "title": "조사료 생산 장려금 지원",
-  "verifiedAt": "2026-12-10"
+  "verifiedAt": "2026-12-11"
 }

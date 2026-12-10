@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -19,23 +19,25 @@
   ],
   "documents": [],
   "eligibility": [
-    "유·초·중·고·특수학교에 재학 중인 특수교육대상자 중 다음 기준에 해당하는 자",
-    "버스, 지하철 등 대중 교통수단을 이용하여 통학하는 학생",
+    "유·초·중·고·특수학교에 재학 중인 특수교육대상자 중 버스, 지하철 등 대중교통수단을 이용하여 통학하는 학생",
     "중도의 신체장애, 또는 정서행동장애 등 특별한 사유로 자가용 등 개별적인 교통수단을 이용해야만 등·하교가 가능한 학생",
     "독립적인 통학이 불가능한 학생의 통학을 보조하는 보호자(1인)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "51f8450d0aa8697f",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "특수교육학생통학비지원",
   "howToApply": [
-    "신청불필요"
+    "보호자: 신청서 제출",
+    "학교: 예산 신청",
+    "교육(지원)청: 예산 교부",
+    "학교: 통학비 지급"
   ],
   "id": "gov24-738000000006",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-10",
+  "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -55,10 +57,10 @@
   "sourceId": "738000000006",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 2025년 3월 1일자, 일반 시내버스 요금 기준",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시교육청에서 특수교육학생 통학비를 지원합니다.",
+    "상시 신청이 가능하며 대중교통이나 개별 교통수단을 이용하는 학생 및 보호자가 대상입니다.",
+    "학교 교육과정 최대 수업일수 범위 내에서 실제 등교·동행한 출석 일수 기준으로 지원합니다."
   ],
   "title": "특수교육학생 통학비 지원",
-  "verifiedAt": "2026-12-10"
+  "verifiedAt": "2026-12-11"
 }

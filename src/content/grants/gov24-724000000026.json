@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -21,22 +21,24 @@
   ],
   "documents": [],
   "eligibility": [
-    "기숙사 운영중인 중·고등학교 재학 중인 저소득층 가정의 학생",
-    "교육급여수급자, 차상위, 한부모, 중위소득 60% 이하, 학교장추천",
+    "기숙사 운영 중인 중·고등학교 재학 중인 저소득층 가정의 학생",
+    "교육급여수급자, 차상위, 한부모, 중위소득 60% 이하, 학교장추천"
+  ],
+  "enrichedHash": "18c7a9cef979c8a8",
+  "exclusions": [
     "특수학교, 기숙형고, 마이스터고, 대구체육중고, 영재고 제외"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득층자녀기숙사비지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "학교 신청: 가정통신문 안내에 따라 신청"
   ],
   "id": "gov24-724000000026",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-10",
+  "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -55,10 +57,10 @@
   "sourceId": "724000000026",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: 기숙사비 중 수익자부담 경비 1인당 월 22만원이내 실비 면제 지원",
-    "신청 기간: 상시신청"
+    "대구광역시교육청에서 저소득층 자녀 기숙사비를 지원합니다.",
+    "기숙사비 중 수익자부담 경비를 1인당 월 22만원 이내 실비로 면제 지원합니다.",
+    "기숙사가 운영 중인 중·고등학교 재학 중인 저소득층 가정의 학생을 대상으로 상시 신청을 받습니다."
   ],
   "title": "저소득층 자녀 기숙사비 지원",
-  "verifiedAt": "2026-12-10"
+  "verifiedAt": "2026-12-11"
 }

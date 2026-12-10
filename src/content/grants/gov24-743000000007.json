@@ -1,10 +1,10 @@
 {
   "agency": "대전광역시교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,21 +20,31 @@
   "documents": [],
   "eligibility": [
     "생계급여, 의료급여, 주거급여, 교육급여, 한부모가족보호대상자, 차상위계층",
-    "기준 중위소득 80%이하 저소득층",
+    "기준 중위소득 80%이하 저소득층 가정의 대전 관내 고등학생 자녀",
     "특수교육대상 학생"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b5c382c808da40a8",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "학교에서 책정한 석식비 단가로 지원됩니다.",
+      "q": "지원되는 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득층및특수교육대상학생고교학교급식비석식지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인 신청: 복지로(www.bokjiro.go.kr) 또는 교육비원클릭신청시스템(oneclick.neis.go.kr)에서 교육비 지원 신청",
+    "방문 신청: 주민등록주소지 관할 동 행정복지센터"
   ],
   "id": "gov24-743000000007",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-10",
+  "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +63,10 @@
   "sourceId": "743000000007",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대전광역시교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 학기 중 평일 고교 석식비",
-    "신청 기간: 상시신청"
+    "대전광역시교육청에서 저소득층 및 특수교육대상 학생의 고등학교 석식비를 지원합니다.",
+    "학기 중 평일 고등학교 석식에 참여하는 대상자에게 학교에서 책정한 석식비 단가를 지원합니다.",
+    "상시로 신청할 수 있으며 복지로, 교육비원클릭신청시스템 또는 동 행정복지센터에서 접수 가능합니다."
   ],
   "title": "저소득층 및 특수교육대상 학생 고교 학교급식비(석식) 지원",
-  "verifiedAt": "2026-12-10"
+  "verifiedAt": "2026-12-11"
 }

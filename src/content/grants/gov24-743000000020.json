@@ -1,10 +1,10 @@
 {
   "agency": "대전광역시교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-11",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,24 +18,35 @@
   ],
   "documents": [],
   "eligibility": [
-    "법정자격대상자(국민기초생활수급자,한부모가족보호대상자,법정차상위)",
+    "법정자격대상자(국민기초생활수급자, 한부모가족보호대상자, 법정차상위)",
     "중위소득 80%이하 저소득층",
     "학교장 추천 대상자",
     "기회균등 전형입학자",
-    "난민인정자 및 특별기여자"
+    "난민인정자 및 특별기여자",
+    "무상교육 제외고교에 재학중인 중위소득 80%이하 저소득층 학생, 학교장 추천자, 기회균등 전형입학자, 난민인정자 및 특별기여자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d555b1fb5493aed5",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "학교장 고지 금액 전부입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득층학생고교학비지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인 신청: 복지로(www.bokjiro.go.kr) 또는 교육비원클릭신청시스템(oneclick.neis.go.kr)에서 교육비 지원 신청",
+    "방문 신청: 주민등록주소지 관할 동 행정복지센터"
   ],
   "id": "gov24-743000000020",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-10",
+  "lastSeenAt": "2026-12-11",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +65,10 @@
   "sourceId": "743000000020",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대전광역시교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 고교 학비 지원",
-    "신청 기간: 상시신청"
+    "대전광역시교육청에서 저소득층 학생을 대상으로 고교 학비를 지원합니다.",
+    "상시 신청이 가능하며, 온라인 또는 방문을 통해 접수할 수 있습니다.",
+    "지원 대상은 법정자격대상자, 중위소득 80% 이하 저소득층, 학교장 추천 대상자 등입니다."
   ],
   "title": "저소득층 학생 고교 학비 지원",
-  "verifiedAt": "2026-12-10"
+  "verifiedAt": "2026-12-11"
 }
