@@ -1,15 +1,27 @@
-// 마감 알림 배너: 현재 필터(지역·대상)를 자동으로 채우고 /api/subscribe 로 신청한다.
-import { AUDIENCES, REGIONS } from '../lib/constants';
-import { AUDIENCE_LABELS } from '../lib/labels';
+// 마감 알림 배너: 현재 필터(지역·대상·혜택 유형)를 자동으로 채우고 /api/subscribe 로 신청한다.
+// 대상·혜택 유형은 체크박스 다중 선택이며, 각 그룹의 '전체'는 배타적 선택이다.
+import { ANY, joinSelection } from '../lib/subscribe/selection';
+import { AUDIENCES, BENEFIT_TYPES, REGIONS } from '../lib/constants';
+import { AUDIENCE_LABELS, BENEFIT_LABELS } from '../lib/labels';
 import { parseQuery, type FilterState } from '../lib/filter';
 
-export function conditionFromFilter(state: Pick<FilterState, 'regions' | 'audiences'>): { region: string; target: string } {
+export function conditionFromFilter(state: Pick<FilterState, 'regions' | 'audiences' | 'types'>): {
+  region: string;
+  target: string;
+  benefitTypes: string;
+} {
   const r = state.regions.length === 1 ? state.regions[0] : '';
-  const a = state.audiences.length === 1 ? state.audiences[0] : '';
   return {
-    region: (REGIONS as readonly string[]).includes(r) ? r : '전체',
-    target: (AUDIENCES as readonly string[]).includes(a) ? a : '전체',
+    region: (REGIONS as readonly string[]).includes(r) ? r : ANY,
+    target: joinSelection(state.audiences, AUDIENCES),
+    benefitTypes: joinSelection(state.types, BENEFIT_TYPES),
   };
+}
+
+interface ChipGroup {
+  name: string;
+  anyBox: HTMLInputElement;
+  boxes: HTMLInputElement[];
 }
 
 function init() {
@@ -19,21 +31,73 @@ function init() {
   const msg = root.querySelector<HTMLElement>('[data-subscribe-msg]')!;
   const hint = root.querySelector<HTMLElement>('[data-subscribe-hint]')!;
   const region = form.elements.namedItem('region') as HTMLSelectElement;
-  const target = form.elements.namedItem('target_group') as HTMLSelectElement;
   const email = form.elements.namedItem('email') as HTMLInputElement;
   const website = form.elements.namedItem('website') as HTMLInputElement;
   const btn = form.querySelector<HTMLButtonElement>('button[type="submit"]')!;
   let dirty = false; // 사용자가 직접 바꾸면 필터 변경으로 덮어쓰지 않는다
-  region.addEventListener('change', () => (dirty = true));
-  target.addEventListener('change', () => (dirty = true));
+
+  const groups: ChipGroup[] = Array.from(root.querySelectorAll<HTMLElement>('[data-chip-group]')).map((el) => {
+    const boxes = Array.from(el.querySelectorAll<HTMLInputElement>('input[type="checkbox"]'));
+    return {
+      name: el.dataset.chipGroup ?? '',
+      anyBox: boxes.find((b) => b.value === ANY)!,
+      boxes,
+    };
+  });
+  const groupOf = (name: string) => groups.find((g) => g.name === name)!;
+
+  /** 그룹에서 실제로 고른 값('전체' 제외). */
+  const picked = (g: ChipGroup): string[] => g.boxes.filter((b) => b.checked && b.value !== ANY).map((b) => b.value);
+
+  /** 값 배열로 그룹 상태를 맞춘다. 아무것도 없거나 전부 고르면 '전체'. */
+  function setGroup(g: ChipGroup, values: readonly string[]) {
+    const all = values.length === 0 || g.boxes.every((b) => b.value === ANY || values.indexOf(b.value) !== -1);
+    g.anyBox.checked = all;
+    for (const b of g.boxes) if (b !== g.anyBox) b.checked = !all && values.indexOf(b.value) !== -1;
+  }
+
+  function labelsFor(name: string, values: readonly string[]): string {
+    const map = name === 'benefit_types' ? BENEFIT_LABELS : AUDIENCE_LABELS;
+    if (!values.length) return name === 'benefit_types' ? '전체 유형' : '전체 대상';
+    return values.map((v) => map[v as keyof typeof map] ?? v).join(' · ');
+  }
+
+  function updateHint() {
+    const t = picked(groupOf('target_group'));
+    const b = picked(groupOf('benefit_types'));
+    const r = region.value === ANY ? '전체 지역' : region.value;
+    hint.textContent = `현재 조건(${r} · ${labelsFor('target_group', t)} · ${labelsFor('benefit_types', b)})으로 채워 두었어요. 새 공고와 마감 D-3 공고가 있는 날에만 하루 1통 보내 드립니다.`;
+  }
+
+  region.addEventListener('change', () => {
+    dirty = true;
+    updateHint();
+  });
+
+  for (const g of groups) {
+    for (const box of g.boxes) {
+      box.addEventListener('change', () => {
+        dirty = true;
+        if (box === g.anyBox) {
+          if (box.checked) for (const b of g.boxes) if (b !== g.anyBox) b.checked = false;
+          else box.checked = true; // '전체'를 끄면 아무것도 아닌 상태 → '전체'로 되돌린다
+        } else if (box.checked) {
+          g.anyBox.checked = false; // 개별 선택 시 '전체' 해제
+        } else if (!picked(g).length) {
+          g.anyBox.checked = true; // 모두 해제하면 '전체'
+        }
+        updateHint();
+      });
+    }
+  }
 
   function fill(state: FilterState) {
     if (dirty) return;
     const c = conditionFromFilter(state);
     region.value = c.region;
-    target.value = c.target;
-    const t = c.target === '전체' ? '전체 대상' : AUDIENCE_LABELS[c.target as keyof typeof AUDIENCE_LABELS];
-    hint.textContent = `현재 조건(${c.region === '전체' ? '전체 지역' : c.region} · ${t})으로 채워 두었어요. 새 공고와 마감 D-3 공고가 있는 날에만 하루 1통 보내 드립니다.`;
+    setGroup(groupOf('target_group'), c.target === ANY ? [] : c.target.split(','));
+    setGroup(groupOf('benefit_types'), c.benefitTypes === ANY ? [] : c.benefitTypes.split(','));
+    updateHint();
   }
   fill(parseQuery(location.search));
   document.addEventListener('br:filter', (e) => fill((e as CustomEvent<FilterState>).detail));
@@ -57,7 +121,14 @@ function init() {
       const res = await fetch('/api/subscribe', {
         method: 'POST',
         headers: { 'content-type': 'application/json' },
-        body: JSON.stringify({ email: email.value, region: region.value, target_group: target.value, website: website.value }),
+        // 배열로 보낸다(빈 배열 = 전체). 서버는 쉼표 문자열·'전체'도 받아 준다.
+        body: JSON.stringify({
+          email: email.value,
+          region: region.value,
+          target_group: picked(groupOf('target_group')),
+          benefit_types: picked(groupOf('benefit_types')),
+          website: website.value,
+        }),
       });
       const j = (await res.json().catch(() => ({}))) as { ok?: boolean; message?: string; error?: string };
       if (res.ok && j.ok) {

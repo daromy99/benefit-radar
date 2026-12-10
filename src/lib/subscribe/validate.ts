@@ -1,6 +1,7 @@
-import { AUDIENCES, REGIONS } from '../constants';
+import { REGIONS } from '../constants';
+import { ANY, parseAudiences, parseBenefitTypes } from './selection';
 
-export const ANY = '전체';
+export { ANY };
 export const MAX_EMAIL_LEN = 254;
 
 /** 소문자·trim 정규화. 유효하지 않으면 null. */
@@ -19,9 +20,14 @@ export function parseRegion(raw: unknown): string | null {
   return typeof raw === 'string' && (raw === ANY || (REGIONS as readonly string[]).includes(raw)) ? raw : null;
 }
 
+/** 대상: 배열·쉼표 문자열·'전체' 모두 허용 → '전체' 또는 'worker,parent' 형태로 정규화. */
 export function parseTarget(raw: unknown): string | null {
-  if (raw === undefined || raw === null || raw === '') return ANY;
-  return typeof raw === 'string' && (raw === ANY || (AUDIENCES as readonly string[]).includes(raw)) ? raw : null;
+  return parseAudiences(raw);
+}
+
+/** 혜택 유형: 배열·쉼표 문자열·'전체' 모두 허용 → '전체' 또는 'cash,housing' 형태로 정규화. */
+export function parseBenefits(raw: unknown): string | null {
+  return parseBenefitTypes(raw);
 }
 
 export function isToken(v: unknown): v is string {

@@ -11,6 +11,7 @@ import { createBrevoSender } from '../src/lib/subscribe/brevo';
 import { buildDigest } from '../src/lib/subscribe/digest';
 import { DEFAULT_SITE_URL, digestMail } from '../src/lib/subscribe/mail';
 import { purgeExpired } from '../src/lib/subscribe/ratelimit';
+import { ANY } from '../src/lib/subscribe/selection';
 import type { MailSender, SubDb, Subscriber } from '../src/lib/subscribe/types';
 import { maskEmail } from '../src/lib/subscribe/validate';
 import { createD1Rest } from './lib/d1-rest';
@@ -72,13 +73,14 @@ export async function runNotify(o: NotifyOptions): Promise<NotifyResult> {
       unsubToken: sub.unsubscribe_token,
       region: sub.region,
       target: sub.target_group,
+      benefitTypes: sub.benefit_types ?? ANY,
       digest,
       today: o.today,
       consentDate: sub.verified_at?.slice(0, 10) ?? null,
     });
     if (o.dryRun) {
       res.wouldSend++;
-      o.log(`[dry-run] ${maskEmail(sub.email)} (${sub.region}/${sub.target_group}) ← ${mail.subject}`);
+      o.log(`[dry-run] ${maskEmail(sub.email)} (${sub.region}/${sub.target_group}/${sub.benefit_types ?? ANY}) ← ${mail.subject}`);
       continue;
     }
     try {
