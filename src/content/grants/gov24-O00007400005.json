@@ -1,10 +1,10 @@
 {
   "agency": "안산도시공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,22 +17,37 @@
     "cash",
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "보호자를 동반한 4세~9세 어린이 단체(20명이상 30명 이하)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "cb94ae9459122218",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "전액지원으로 무료입니다.",
+      "q": "교육 비용은 얼마인가요?"
+    },
+    {
+      "a": "교육 시간은 50분입니다.",
+      "q": "교육 시간은 얼마나 되나요?"
+    },
+    {
+      "a": "개인은 평일 16시~18시, 토요일 10시~17시 무료로 개별 관람하며 교육 서비스는 지원하지 않습니다.",
+      "q": "개인도 교육 서비스를 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "어린이교통안전체험교육",
   "howToApply": [
-    "기타 온라인신청"
+    "안산도시공사(www.ansanuc.net) 가입 후 온라인 신청 진행"
   ],
   "id": "gov24-O00007400005",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +66,10 @@
   "sourceId": "O00007400005",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "안산도시공사에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 서비스내용",
-    "신청 기간: 상시신청"
+    "보호자를 동반한 4세에서 9세 사이의 어린이 단체를 대상으로 교통안전체험교육을 지원합니다.",
+    "교육 내용은 신호등 및 버스 안전 사고 교육, 112 및 119 신고 교육, 모션인식 및 AR컬러링 체험입니다.",
+    "신청 기간은 상시신청이며, 안산도시공사 누리집에서 온라인으로 신청할 수 있습니다."
   ],
   "title": "어린이 교통안전체험교육",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

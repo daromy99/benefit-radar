@@ -1,10 +1,10 @@
 {
   "agency": "서민금융진흥원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,23 +18,28 @@
   ],
   "documents": [],
   "eligibility": [
-    "ㅇ아래의 ①~③에 해당, 대상자에 따라 보장내용이 다름",
-    "① 미소금융 대출 이용자",
-    "② 민간사업수행기관 대출 이용자",
-    "③ 신용회복위원회 채무조정자 중 취약계층 일부"
+    "미소금융 대출 이용자",
+    "민간사업수행기관 대출 이용자",
+    "신용회복위원회 채무조정자 중 취약계층 일부"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f00e6194ba3c2aa7",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "개인 신청은 불필요하며 별도의 가입 절차 없이 대상자 자동가입됩니다. 서민자립지원보험 접수센터(02-3471-5105)를 통해 상담 및 혜택신청이 가능합니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "서민자립지원보험",
   "howToApply": [
-    "신청불필요"
+    "개인 신청불필요 (별도의 가입 절차 없이 대상자 자동가입)",
+    "서민자립지원보험 접수센터(02-3471-5105)를 통한 상담 및 혜택신청"
   ],
   "id": "gov24-B55370100030",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +58,10 @@
   "sourceId": "B55370100030",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서민금융진흥원에서 안내하는 지원사업입니다.",
-    "지원 내용: ㅇ서민금융진흥원 미소금융·민간사업수행기관 대출 이용자, 신용회복위원회 채무조정 이용자 중 취약계층 일부를 지원하기 위해 가입한 보장성 보험상품",
-    "신청 기간: 상시신청"
+    "서민자립지원보험은 취약계층을 지원하기 위해 가입한 보장성 보험상품입니다.",
+    "미소금융 및 민간사업수행기관 대출 이용자, 신용회복위원회 채무조정 이용자 중 일부가 대상입니다.",
+    "별도의 가입 절차 없이 대상자 자동가입으로 진행됩니다."
   ],
   "title": "서민자립지원보험",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

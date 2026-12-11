@@ -1,10 +1,10 @@
 {
   "agency": "안성시시설관리공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,28 +16,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "※ 관내자 중",
-    "국민기초생활 수급자 : 전액",
-    "국가유공자 : 전액",
-    "장기 등기증자 : 전액",
-    "무연고사망자 : 전액",
-    "해당 공설장사시설이 소재한 읍,면,동 주소를 가진 사망자 : 100분의 50",
-    "기존 부지 내에 있던 유연분묘를 시설에 안치하고자 하는 시신 : 100분의 50"
+  "documents": [
+    "화장증명서 1부",
+    "사망진단서 1부",
+    "주민등록초본 1부",
+    "가족관계증명서 1부",
+    "혼인관계증명서 1부",
+    "신청자 신분증",
+    "봉안증명서 1부",
+    "개장증명서 1부",
+    "생계·의료급여 수급자 증명서 1부",
+    "국가유공자 확인서 1부"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "관내자 중 국민기초생활 수급자",
+    "관내자 중 국가유공자 및 그 배우자",
+    "관내자 중 장기 등 기증자",
+    "관내자 중 무연고사망자",
+    "해당 공설장사시설이 소재한 읍,면,동 주소를 가진 사망자",
+    "기존 부지 내에 있던 유연분묘를 시설에 안치하고자 하는 시신"
+  ],
+  "enrichedHash": "736e81ae9c2626bc",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "안성시추모공원운영지원",
   "howToApply": [
-    "방문신청"
+    "안성시 추모공원 방문 신청"
   ],
   "id": "gov24-O00007600001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -56,10 +66,10 @@
   "sourceId": "O00007600001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "안성시시설관리공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 전액감면",
-    "신청 기간: 상시신청"
+    "안성시 추모공원 운영 지원 사업은 관내자를 대상으로 사용료 등을 감면합니다.",
+    "감면율은 대상에 따라 전액 또는 100분의 50으로 차등 적용됩니다.",
+    "신청은 상시 가능하며 안성시 추모공원에 방문하여 접수할 수 있습니다."
   ],
   "title": "안성시 추모공원 운영 지원",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

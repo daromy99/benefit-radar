@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 삼척시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,30 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "원덕읍 지역 출신 재학생(고등학생, 전문대생, 대학생)은 공고일 기준 본인 또는 부모(친권자, 후견인)중 1인이상 원덕읍 관내에 3년이상 주민등록상 거주하고 있는자",
-    "원덕고등학교, 원덕중학교, 임원중학교, 호산초등학교, 임원초등학교 재학생은 학교장 추천에 의함(출신, 주소 관계없음)"
+  "documents": [
+    "신청서",
+    "개인정보동의서",
+    "주민등록등본",
+    "재학증명서",
+    "통장사본 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "고등학생, 전문대생, 대학생: 공고일 기준 본인 또는 부모(친권자, 후견인) 중 1인 이상이 원덕읍 관내에 3년 이상 주민등록상 거주하고 있는 자",
+    "호산초등학교, 임원초등학교, 원덕중학교, 임원중학교, 원덕고등학교 재학생: 학교장 추천에 의함 (출신, 주소 관계 없음)"
+  ],
+  "enrichedHash": "145838ecb125a401",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "원덕읍향토장학회장학금",
   "howToApply": [
-    "방문신청||직접입력"
+    "방문 신청: 강원특별자치도 삼척시 원덕읍 삼척로 440(원덕읍행정복지센터) 총무팀",
+    "기타: 우편 접수"
   ],
   "id": "gov24-O00039300001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +58,10 @@
   "sourceId": "O00039300001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 삼척시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 원덕읍 지역출신의 재학생(초등, 중등, 고등, 전문, 대학생)에게 생활비 명목의 장학금 지급",
-    "신청 기간: 상시신청"
+    "원덕읍 지역 출신 재학생과 관내 학교 재학생을 대상으로 생활비 명목의 장학금을 지급합니다.",
+    "상시 신청이 가능하며 원덕읍행정복지센터 총무팀에 방문 또는 우편으로 접수할 수 있습니다.",
+    "장학금 지급 금액은 원덕읍향토장학회 이사회에서 당해년도 예산 범위 내에서 결정합니다."
   ],
   "title": "원덕읍향토장학회 장학금",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

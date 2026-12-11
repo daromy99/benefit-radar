@@ -1,10 +1,10 @@
 {
   "agency": "경기도 안성시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "다자녀가정 - 18세 미만인 자녀를 2자녀 이상 가구, - 가정용 5t에 해당하는 요금 감면",
-    "기초수급 - 생계급여, 의료급여 대상자의 가정용 수도 10t이하의 실사용량 감면"
+  "documents": [
+    "신청서 (읍·면·동 사무소 비치)",
+    "주민등록 등본 (다자녀가정)",
+    "신분증 사본",
+    "생계급여 또는 의료급여 대상자 증명서 (기초수급)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "18세 미만인 자녀를 2자녀 이상 둔 가구",
+    "생계급여, 의료급여 대상자"
+  ],
+  "enrichedHash": "1dfc9aa34bf1086c",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "상수도요금감면",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터에 방문 신청"
   ],
   "id": "gov24-O00007900001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +58,10 @@
   "sourceId": "O00007900001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 안성시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 다자녀가정 감면",
-    "신청 기간: 상시신청"
+    "경기도 안성시에서 상수도요금 감면 사업을 상시 신청받습니다.",
+    "18세 미만 2자녀 이상 가구와 생계·의료급여 수급자를 대상으로 합니다.",
+    "거주지 관할 읍면동 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "상수도요금 감면",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

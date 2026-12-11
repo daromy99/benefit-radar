@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시서대문구도시관리공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,7 +16,9 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "각 자격 증빙서류"
+  ],
   "eligibility": [
     "장애인",
     "국가유공자 및 독립유공자",
@@ -30,18 +32,19 @@
     "저공해 차량",
     "경형자동차"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "3184e108bcb2f703",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "서대문구공영주차장이용주차요금감면",
   "howToApply": [
-    "직접입력"
+    "행정정보공동이용망 연계 즉시 감면",
+    "관련 증빙서류 제출"
   ],
   "id": "gov24-O00023400007",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -60,10 +63,10 @@
   "sourceId": "O00023400007",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시서대문구도시관리공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 모범 납세자 본인: 100% 감면",
-    "신청 기간: 상시신청(주차요금 정산 시 증빙서류 제출)"
+    "서대문구 공영주차장 이용 시 주차요금을 감면받을 수 있습니다.",
+    "신청 기간은 상시 신청으로 주차요금 정산 시 증빙서류를 제출하면 됩니다.",
+    "자격 조건에 따라 주차요금이 차등 감면됩니다."
   ],
   "title": "서대문구 공영주차장 이용 주차요금 감면",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

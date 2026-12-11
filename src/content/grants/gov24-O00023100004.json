@@ -1,10 +1,10 @@
 {
   "agency": "동대문구시설관리공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,9 +16,17 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "저소득 가정의 청소년: 수급자증명서",
+    "국가유공자 가정의 청소년: 국가유공자증",
+    "5.18민주유공자 가정의 청소년: 5.18민주유공자 증서",
+    "저소득 한부모가족의 청소년: 한부모가족 증빙서류",
+    "아동복지법에 따라 소년,소녀 가정으로 선정된 사람: 소년소녀가장 증명서류",
+    "사회복지시설의 청소년: 사회복지시설 청소년 확인서류",
+    "장애인으로 등록된 청소년: 복지카드",
+    "다둥이 행복카드를 소지한 가정의 청소년: 다둥이 행복카드"
+  ],
   "eligibility": [
-    "독서실 사용료 면제(100%) 및 사물함 사용료 감면(50%)",
     "저소득 가정의 청소년",
     "국가유공자 가정의 청소년",
     "5.18민주유공자 가정의 청소년",
@@ -29,18 +37,18 @@
     "다둥이 행복카드를 소지한 가정의 청소년",
     "그밖에 구청장이 필요하다고 인정하는 청소년"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "64a2b37261113e37",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "독서실이용료면제및감면동대문구시설관리공단",
   "howToApply": [
-    "방문신청"
+    "방문 신청"
   ],
   "id": "gov24-O00023100004",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -59,10 +67,10 @@
   "sourceId": "O00023100004",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "동대문구시설관리공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 청소년독서실 사용료 면제(100%) 및 감면(사물함 사용료 50%) ",
-    "신청 기간: 상시신청"
+    "동대문구시설관리공단에서 청소년독서실 사용료 면제 및 사물함 사용료 50% 감면을 지원합니다.",
+    "저소득 가정, 국가유공자 가정, 장애인 등으로 등록된 청소년 등이 신청할 수 있습니다.",
+    "상시신청으로 방문 신청이 가능합니다."
   ],
   "title": "독서실 이용료 면제 및 감면(동대문구시설관리공단)",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

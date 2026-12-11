@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 천안시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,25 +18,44 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신분증(본인 신청)"
+  ],
   "eligibility": [
-    "기초생활수급자(생계/의료), 국가보훈자(유공자), 다자녀가구(자녀 3명 이상 세대 중 18세 이하 자녀 1명 이상), 장애 정도가 심한 장애인, 한부모가족",
-    "제외대상(중복수혜 불가)",
+    "기초생활수급자(생계 또는 의료급여)",
+    "국가보훈자(유공자)",
+    "다자녀가구(자녀 3명 이상 세대 중 18세 이하 자녀 1명 이상)",
+    "장애 정도가 심한 장애인",
+    "한부모가족"
+  ],
+  "enrichedHash": "2da28bbbf811241b",
+  "exclusions": [
     "장애인은 타 감면과 중복 수혜 불가",
     "한부모가족은 기초생활수급자와 중복 수혜 불가(단, 다자녀가구와 중복 수혜 가능)"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "언제 신청할 수 있나요?"
+    },
+    {
+      "a": "상수도요금 월 2천원 감면됩니다.",
+      "q": "얼마나 감면받을 수 있나요?"
+    },
+    {
+      "a": "주소지 관할 읍면동 행정복지센터 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "상수도요금감면",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 읍면동 행정복지센터(주민복지팀) 방문 신청"
   ],
   "id": "gov24-O00033500001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -55,10 +74,10 @@
   "sourceId": "O00033500001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 천안시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 기초생활수급자(생계 또는 의료급여), 국가유공자,중증장애인,한부모,다자녀 가구 대상 상수도 요금 감면",
-    "신청 기간: 상시신청"
+    "충청남도 천안시에서 기초생활수급자, 국가유공자, 중증장애인, 한부모, 다자녀 가구를 대상으로 상수도요금을 감면합니다.",
+    "상수도요금은 월 2천원 감면되며, 상시로 신청할 수 있습니다.",
+    "주소지 관할 읍면동 행정복지센터에 신분증을 지참하여 방문 신청하면 됩니다."
   ],
   "title": "상수도요금 감면",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

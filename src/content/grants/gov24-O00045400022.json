@@ -1,10 +1,10 @@
 {
   "agency": "경기도의료원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "유관기관에서 의뢰된 청소년문화의집 대상자",
-    "(취약계층 진료비 지원사업 등록대상자 제외)"
+  "documents": [
+    "의뢰공문"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "eligibility": [
+    "유관기관에서 의뢰된 청소년문화의집 대상자"
+  ],
+  "enrichedHash": "d84521aa7a4252e7",
+  "exclusions": [
+    "취약계층 진료비 지원사업 등록대상자 제외"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청소년문화의집대상자의료비감면",
   "howToApply": [
-    "방문신청"
+    "진료 전 의뢰공문 발송"
   ],
   "id": "gov24-O00045400022",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +54,10 @@
   "sourceId": "O00045400022",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도의료원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 청소년문화의집 대상자 의료비 감면",
-    "신청 기간: 상시신청"
+    "경기도의료원에서 청소년문화의집 대상자를 위한 의료비를 감면합니다.",
+    "유관기관에서 의뢰된 청소년문화의집 대상자가 신청할 수 있습니다.",
+    "진료 전 의뢰공문을 발송하여 신청합니다."
   ],
   "title": "경기도 청소년문화의집 대상자 의료비 감면",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

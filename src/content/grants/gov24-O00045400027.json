@@ -1,10 +1,10 @@
 {
   "agency": "경기도의료원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "원폭피해자등록증",
+    "가족관계증명서"
+  ],
   "eligibility": [
     "경기도에 거주하는 원자폭탄 피해자와 그 직계비속"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7037da30b0391bbf",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "경기도의료원에서 진료를 받은 경우에 한하여 적용됩니다.",
+      "q": "어디서 진료를 받아야 혜택을 받을 수 있나요?"
+    },
+    {
+      "a": "진료비 50% 감면, 치과 보철료 및 임플란트 본인부담금 30%가 감면됩니다.",
+      "q": "의료비는 얼마나 감면되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "원자폭탄피해자피해자후손의료비감면",
   "howToApply": [
-    "방문신청"
+    "방문신청",
+    "원무과 접수 시 원폭피해자등록증 및 가족관계증명서 제시"
   ],
   "id": "gov24-O00045400027",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "O00045400027",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도의료원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 경기도 원자폭탄 피해자 의료비 감면",
-    "신청 기간: 상시신청"
+    "경기도에 거주하는 원자폭탄 피해자와 그 직계비속을 대상으로 의료비를 감면합니다.",
+    "경기도의료원에서 진료를 받은 경우에 한하여 적용됩니다.",
+    "상시 신청이 가능하며 방문을 통해 접수할 수 있습니다."
   ],
   "title": "경기도 원자폭탄 피해자, 피해자 후손 의료비 감면",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

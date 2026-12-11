@@ -1,10 +1,10 @@
 {
   "agency": "경기도의료원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,39 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "아이플러스카드",
+    "가족관계증명서(확인서)"
+  ],
   "eligibility": [
     "아이플러스 카드 소지자 (두자녀 이상 가정, 막내 나이 만 15세 미만)",
-    "부모와 자녀"
+    "부모와 자녀",
+    "경기도의료원에서 진료를 받은 경우에 한하여 적용됨"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "enrichedHash": "65d7d97637ba34ff",
+  "exclusions": [
+    "치과 보철, 임플란트 및 보장구, 건강검진 항목 제외"
+  ],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "치과 보철, 임플란트 및 보장구, 건강검진 항목은 제외됩니다.",
+      "q": "어떤 항목이 의료비 감면에서 제외되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "다자녀가정의료비감면",
   "howToApply": [
-    "방문신청"
+    "방문신청",
+    "진료 전 원무과 접수 시 아이플러스카드, 가족관계증명서(확인서) 제시"
   ],
   "id": "gov24-O00045400020",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +69,10 @@
   "sourceId": "O00045400020",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도의료원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 경기도 다자녀가정 의료비 감면",
-    "신청 기간: 상시신청"
+    "경기도 다자녀가정을 대상으로 의료비를 30% 감면해 드립니다.",
+    "아이플러스 카드를 소지한 두 자녀 이상 가정 중 막내 나이가 만 15세 미만인 경우 신청할 수 있습니다.",
+    "방문 신청으로 상시 접수가 가능합니다."
   ],
   "title": "경기도 다자녀가정 의료비 감면",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "광주도시관리공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,25 +16,41 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "국가유공자: 자동차등록증 사본 + 국가유공자증",
+    "경차: 자동차등록증 사본 + 신분증",
+    "저공해자동차: 자동차등록증 사본 + 신분증",
+    "장애인: 자동차등록증 사본 + 복지카드",
+    "해당 증빙서류"
+  ],
   "eligibility": [
     "국가유공자",
     "경차",
     "저공해자동차",
     "장애인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "51d0b66181f77390",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "행정정보공동이용센터 연계 공영주차장 이용요금 자동감면으로 지원됩니다.",
+      "q": "어떻게 감면이 적용되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "공영주차장요금감면",
   "howToApply": [
-    "방문신청"
+    "광주도시관리공사 경안시장 공영주차장 내 사무실 및 경안시장 대기소 방문",
+    "해당 증빙서류 지참 후 신청"
   ],
   "id": "gov24-O00004900001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +69,10 @@
   "sourceId": "O00004900001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "광주도시관리공사에서 안내하는 지원사업입니다.",
-    "지원 내용: 행정정보공동이용센터 연계 공영주차장 이용요금 자동감면",
-    "신청 기간: 상시신청"
+    "행정정보공동이용센터와 연계하여 공영주차장 이용요금을 자동으로 감면해 줍니다.",
+    "국가유공자, 경차, 저공해자동차, 장애인을 대상으로 지원합니다.",
+    "광주도시관리공사 경안시장 공영주차장 내 사무실 및 경안시장 대기소에 방문하여 상시 신청할 수 있습니다."
   ],
   "title": "공영주차장 요금 감면",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

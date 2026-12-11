@@ -1,10 +1,10 @@
 {
   "agency": "광주도시관리공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,34 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "국민기초생활수급자, 경로자, 국가유공자와 그유족 또는 가족",
-    "한부모가족지원법에의한 보호대상자,장애인복지카드소지자"
+  "documents": [
+    "국민기초생활수급자 증명서",
+    "주민등록증",
+    "국가유공자증",
+    "한부모가족관계증명서",
+    "장애인복지카드",
+    "사용료의 면제나 감면사유를 증명할 수 있는 서류 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "주민등록상 65세 이상인 사람",
+    "국가유공자 등 예우 및 지원에 관한 법률에 따른 유공자와 그 유족 또는 가족",
+    "장애인복지법에 의한 장애인복지카드를 소지한 사람",
+    "국민기초생활 보장법에 의한 국민기초생활보장 수급자",
+    "한부모가족지원법에 의한 보호대상자"
+  ],
+  "enrichedHash": "5463c3c4ee6167f9",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "공공체육시설이용료감액",
   "howToApply": [
-    "방문신청"
+    "해당 증빙서류를 지참합니다.",
+    "광주시 공공체육시설에 직접 방문하여 신청합니다."
   ],
   "id": "gov24-O00004900003",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +62,10 @@
   "sourceId": "O00004900003",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "광주도시관리공사에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 체육시설 이용료 감면(50%)",
-    "신청 기간: 상시신청"
+    "광주도시관리공사에서 공공체육시설 이용료 감액 사업을 상시 신청받습니다.",
+    "요건에 해당하는 대상자는 체육시설 이용료를 50% 감면받을 수 있습니다.",
+    "자세한 사항은 해당 증빙서류를 지참하여 광주시 공공체육시설에 직접 방문하여 신청하면 됩니다."
   ],
   "title": "공공체육시설 이용료 감액",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

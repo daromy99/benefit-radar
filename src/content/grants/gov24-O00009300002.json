@@ -1,10 +1,10 @@
 {
   "agency": "경기도 오산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,27 +18,39 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "수도요금 할인신청서",
+    "자격증명서"
+  ],
   "eligibility": [
     "미성년자인 세 명 이상의 자녀를 둔 가구",
     "국민기초생활수급자 및 차상위계층",
     "경로당",
-    "종합장애의 정도가 심한 장애인",
-    "국가유공자",
+    "종합장애의 정도가 심한 장애인이 거주하는 세대",
+    "국가유공자 (본인에 한함)",
     "한부모가족 및 조손가족"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c67fb693dc7a3156",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "매월 상수도 사용량의 10톤을 감면(할인)받습니다.",
+      "q": "얼마나 감면받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "상수도요금감면",
   "howToApply": [
-    "방문신청"
+    "관할 행정복지센터 직접 방문"
   ],
   "id": "gov24-O00009300002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -57,10 +69,10 @@
   "sourceId": "O00009300002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 오산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 매월 상수도 사용량의 10톤 감면(할인)",
-    "신청 기간: 상시신청"
+    "경기도 오산시에서 상수도요금 감면 사업을 상시 신청받습니다.",
+    "대상자에 해당할 경우 매월 상수도 사용량의 10톤을 감면받을 수 있습니다.",
+    "관할 행정복지센터를 직접 방문하여 신청할 수 있습니다."
   ],
   "title": "상수도요금 감면",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

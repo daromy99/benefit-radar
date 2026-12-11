@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 서산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -29,18 +29,30 @@
     "사회복지시설 중 생활시설",
     "우수·모범업소 및 서산 맛집"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "bbdc94d7c39ed911",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "해당없음입니다.",
+      "q": "구비서류가 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "상수도요금감면",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "방문신청 : 거주지 읍면동행정복지센터(신분증지참) 또는 서산시청 상하수도과",
+    "이메일 : 담당자 문의(041-660-3336)",
+    "팩스 : 041-660-2752(유선 접수확인 필요)",
+    "온라인신청 : 정부24(www.gov.kr) 접속(공동인증서 본인인증)"
   ],
   "id": "gov24-O00032600001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -59,10 +71,10 @@
   "sourceId": "O00032600001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 서산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 상수도사용량 10㎥ 까지(8,000원) 감면",
-    "신청 기간: 상시신청"
+    "충청남도 서산시에서 상수도요금 감면 사업을 상시 신청받습니다.",
+    "대상에 따라 상수도사용량 10㎥ 까지, 5,000원까지, 또는 30%를 감면받을 수 있습니다.",
+    "방문, 온라인, 이메일, 팩스를 통해 신청이 가능합니다."
   ],
   "title": "상수도요금 감면",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

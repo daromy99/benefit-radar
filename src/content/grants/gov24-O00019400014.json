@@ -1,10 +1,10 @@
 {
   "agency": "대구도시개발공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,22 +20,24 @@
   ],
   "documents": [],
   "eligibility": [
-    "생계·의료급여 수급자, 보호대상 한부모 가족",
-    "월평균소득 50% 이하 가구, 월평균소득 100% 이하 장애인(자산기준 충족한 자)",
+    "생계·의료급여 수급자",
+    "보호대상 한부모 가족",
+    "월평균소득 50% 이하 가구",
+    "월평균소득 100% 이하 장애인(자산기준 충족한 자)",
     "월평균소득 70% 이하 가구 등"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "85b5a06e0d6be230",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "매입임대지원일반",
   "howToApply": [
-    "방문신청"
+    "주민센터 직접 방문"
   ],
   "id": "gov24-O00019400014",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +56,10 @@
   "sourceId": "O00019400014",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구도시개발공사에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 기존주택 매입 후 저소득층에게 저렴하게 임대",
-    "신청 기간: 상시신청"
+    "대구도시개발공사에서 매입임대 지원(일반) 사업을 상시 신청받습니다.",
+    "기존주택을 매입하여 저소득층에게 시중 임대료의 30% 수준으로 저렴하게 임대합니다.",
+    "주민센터를 직접 방문하여 신청할 수 있습니다."
   ],
   "title": "매입임대 지원(일반)",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

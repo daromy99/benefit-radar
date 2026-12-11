@@ -1,10 +1,10 @@
 {
   "agency": "재단법인평택시문화재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,21 +20,21 @@
   ],
   "documents": [],
   "eligibility": [
-    "노인(65세 이상)",
-    "장애인 복지카드 대상자"
+    "65세 이상 노인 (본인)",
+    "장애인 복지카드 대상자 (등급무관, 1인 2매)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "2bcc7ce71c2b0137",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "노인및장애인공연티켓할인",
   "howToApply": [
-    "방문신청"
+    "티켓 구매시 증빙서류 지참"
   ],
   "id": "gov24-O00056800001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +53,10 @@
   "sourceId": "O00056800001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "재단법인평택시문화재단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 공연 관람료 감면",
-    "신청 기간: 상시신청"
+    "평택시문화재단에서 노인 및 장애인을 대상으로 공연 티켓 할인 지원사업을 상시 신청받습니다.",
+    "장애인은 등급 무관하게 50% 감면(1인 2매), 65세 이상 노인은 본인에 한해 50% 감면 혜택을 받습니다.",
+    "티켓 구매 시 증빙서류를 지참하여 방문 신청하면 됩니다."
   ],
   "title": "노인 및 장애인 공연 티켓 할인",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

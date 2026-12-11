@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도삼척의료원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "본원 고혈압, 당뇨 진료환자"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "본원 고혈압 진료환자",
+    "본원 당뇨 진료환자"
+  ],
+  "enrichedHash": "cc77fce2cbc228c7",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "검사비, 혈당계 지원 및 혈압계 대여사업, 지역사회 연계사업, 전담간호사 만성질환 교육 상담 관리 등을 지원받을 수 있습니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "삼척의료원만성질환관리서비스",
   "howToApply": [
-    "방문신청"
+    "병원 입원 또는 외래진료 시 만성질환관리사업 의뢰를 통해 접수",
+    "방문 신청"
   ],
   "id": "gov24-O00037500004",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "O00037500004",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도삼척의료원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 검사비, 혈당계 지원 및 혈압계 대여사업",
-    "신청 기간: 상시신청"
+    "삼척의료원은 본원 고혈압 및 당뇨 진료환자를 대상으로 만성질환관리 서비스를 상시 제공합니다.",
+    "원내검사비, 혈당계 지원 및 혈압계 대여 사업을 포함하여 전담간호사의 6개월 집중관리와 지역사회 연계사업을 진행합니다.",
+    "병원 입원 또는 외래진료 시 만성질환관리사업 의뢰를 통해 방문 신청할 수 있습니다."
   ],
   "title": "삼척의료원 만성질환관리 서비스",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "천안도시공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,20 +20,24 @@
   ],
   "documents": [],
   "eligibility": [
-    "천안시민, 장애인, 다자녀가정, 국가유공자"
+    "천안시민",
+    "장애인",
+    "다자녀가정",
+    "국가유공자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "057f6cbe12f7fadd",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국민여가캠핑장이용요금감면",
   "howToApply": [
-    "기타 온라인신청"
+    "천안도시공사(www.cauc.or.kr) 접속",
+    "온라인예약시스템에서 실시간 감면 대상 인증 후 감면"
   ],
   "id": "gov24-O00033300020",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +56,10 @@
   "sourceId": "O00033300020",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "천안도시공사에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 천안시민, 장애인, 다자녀가정, 국가유공자 감면 혜택",
-    "신청 기간: 상시신청"
+    "천안도시공사에서 국민여가캠핑장 이용요금 감면 사업을 안내합니다.",
+    "천안시민, 장애인, 다자녀가정, 국가유공자를 대상으로 감면 혜택을 제공합니다.",
+    "상시로 온라인 신청이 가능하며, 온라인예약시스템에서 실시간 감면 대상 인증 후 감면받을 수 있습니다."
   ],
   "title": "국민여가캠핑장 이용요금 감면",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

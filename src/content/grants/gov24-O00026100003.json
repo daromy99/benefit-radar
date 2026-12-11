@@ -1,10 +1,10 @@
 {
   "agency": "인천교통공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,21 @@
   ],
   "documents": [],
   "eligibility": [
-    "청소년 : 청소년복지지원법에 의한 운임 감면되는 만13세 이상 만19세 미만 사람"
+    "청소년복지지원법에 의한 운임 감면되는 만 13세 이상 만 19세 미만 사람"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "cb1b76c05718462f",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "도시철도요금감면청소년",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "청소년 교통카드 구매 후 티머니 홈페이지에서 생년월일 등록"
   ],
   "id": "gov24-O00026100003",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +51,10 @@
   "sourceId": "O00026100003",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천교통공사에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 도시철도 청소년 운임할인 ",
-    "신청 기간: 상시신청"
+    "인천교통공사에서 도시철도 요금 감면(청소년) 사업을 상시 신청받습니다.",
+    "청소년복지지원법에 따른 만 13세 이상 만 19세 미만 청소년이 대상입니다.",
+    "교통카드 사용 시 기본운임 900원으로 도시철도 운임할인을 받을 수 있습니다."
   ],
   "title": "도시철도 요금 감면(청소년)",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

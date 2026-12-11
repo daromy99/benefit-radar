@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 진천군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,29 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "수급자 증명서",
+    "장애인 증명서",
+    "주민등록표 등본"
+  ],
   "eligibility": [
     "「장애인복지법」에 따른 장애정도가 심한 장애인",
     "「국민기초생활 보장법」 제7조제1항에 따른 생계, 의료, 주거, 교육 급여 수급자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a12b652c0396877c",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "상수도요금감면",
   "howToApply": [
-    "방문신청||직접입력"
+    "주민센터 방문 신청",
+    "상하수도사업소 방문 신청",
+    "메일, 우편, 팩스 등을 통한 신청"
   ],
   "id": "gov24-O00034900001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +57,10 @@
   "sourceId": "O00034900001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 진천군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 가구당 상수도요금 감면",
-    "신청 기간: 상시신청"
+    "충청북도 진천군에서 가구당 상수도요금 감면 사업을 상시 신청받고 있습니다.",
+    "지원대상은 장애정도가 심한 장애인 및 기초생활보장법에 따른 수급자입니다.",
+    "주민센터, 상하수도사업소 방문 또는 메일, 우편, 팩스를 통해 신청할 수 있습니다."
   ],
   "title": "상수도요금 감면",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

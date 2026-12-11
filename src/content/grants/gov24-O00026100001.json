@@ -1,10 +1,10 @@
 {
   "agency": "인천교통공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,23 @@
   ],
   "documents": [],
   "eligibility": [
-    "장애인복지법 시행령 제2조의 규정에 정한 자 1~6등급 장애인과 중증장애인(1~3급 장애인)을 직접 보호하여 도시철도 이용하는 자 1인"
+    "장애인복지법 시행령 제2조의 규정에 정한 자 1~6등급 장애인",
+    "중증장애인(1~3급 장애인)을 직접 보호하여 도시철도 이용하는 자 1인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "32dc56842ee02626",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "도시철도요금면제장애인",
   "howToApply": [
-    "방문신청"
+    "주민센터(행정복지센터, 동사무소) 방문 신청",
+    "신한은행 방문 신청",
+    "발매기에 주민등록증 또는 운전면허증 인식 후 발급"
   ],
   "id": "gov24-O00026100001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "O00026100001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천교통공사에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 장애인과 장애인을 부양하는 자의 경제적 부담을 줄이고 도시철도 이용 편의 제공 ",
-    "신청 기간: 상시신청"
+    "인천교통공사에서 도시철도 요금 면제 사업을 상시 신청받습니다.",
+    "장애인과 중증장애인을 직접 보호하여 도시철도를 이용하는 자 1인이 대상입니다.",
+    "도시철도 무료 이용을 지원하여 경제적 부담을 줄여줍니다."
   ],
   "title": "도시철도 요금 면제(장애인)",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

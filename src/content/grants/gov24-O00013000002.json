@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 사천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,24 +18,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "수급자증명서",
+    "장애인증명서",
+    "주민등록등본"
+  ],
   "eligibility": [
     "국민기초생활수급자",
     "장애의정도가 심한 장애인가구",
     "주민등록을 같이 두고 함께 거주하는 19세 미만의 자녀가 3명인 다자녀 가구"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "42bda07e889a9489",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "해당 읍면동 주민센터를 직접 방문하여 신청할 수 있습니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "하수도요금감면",
   "howToApply": [
-    "방문신청"
+    "주민센터 읍면동 직접 방문하여 신청"
   ],
   "id": "gov24-O00013000002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +67,10 @@
   "sourceId": "O00013000002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 사천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 기초생활수급자: 가정용 사용량 1~20㎥의 30% 감면",
-    "신청 기간: 상시신청"
+    "경상남도 사천시에서 하수도요금 감면 사업을 상시 신청받습니다.",
+    "기초생활수급자, 심한 장애인 가구, 19세 미만 자녀 3명 다자녀 가구를 대상으로 합니다.",
+    "가정용 사용량 1~20㎥에 대해 종류별로 20%에서 30%를 감면합니다."
   ],
   "title": "하수도요금 감면",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

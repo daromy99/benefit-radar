@@ -1,10 +1,10 @@
 {
   "agency": "신용회복위원회",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,24 +17,39 @@
     "cash",
     "loan"
   ],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "주민등록등본",
+    "소득 및 재직증명서류 등 (필요 시 용도증빙 서류 등 추가 준비 필요)"
+  ],
   "eligibility": [
     "신용회복위원회로부터 채무조정을 받아 6개월 이상 성실하게 상환하고 있거나 최근 3년 이내 상환을 완료한 분",
     "채무자회생 및 파산에 관한 법률에 의거 법원으로부터 개인회생 변제계획 인가를 받아 12개월 이상 성실하게 상환하고 있거나 최근 3년 이내 상환을 완료한 분",
     "소액금융기금 출연 주체가 출연목적에 따라 지원대상자로 별도 지정한 분"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c0c7ac1f3476dc69",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "연 4% 이내입니다.",
+      "q": "대출 금리는 어떻게 되나요?"
+    },
+    {
+      "a": "생계비, 의료비, 학자금, 고금리차환자금, 시설개선자금, 운영자금 등으로 지원받을 수 있습니다.",
+      "q": "어떤 용도로 지원받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "신용회복위원회성실상환자소액대출",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "방문: 전국 서민금융통합지원센터(신분증, 등본 지참)",
+    "인터넷: 신용회복위원회 공식 웹사이트(공동인증서, 금융인증서, 민간인증서 中 택1)",
+    "APP: 신용회복위원회 공식 어플리케이션(공동인증서, 금융인증서, 민간인증서 中 택1)"
   ],
   "id": "gov24-B55370000011",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +68,10 @@
   "sourceId": "B55370000011",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "신용회복위원회에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 소액대출 ",
-    "신청 기간: 상시신청"
+    "신용회복위원회 성실상환자 소액대출은 채무조정 등을 성실히 이행 중인 분들을 위한 긴급생활자금 지원 제도입니다.",
+    "신청 기간은 상시 신청으로 운영됩니다.",
+    "방문, 인터넷, APP을 통해 신청할 수 있습니다."
   ],
   "title": "신용회복위원회 성실상환자 소액대출",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

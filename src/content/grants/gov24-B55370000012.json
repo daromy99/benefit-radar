@@ -1,10 +1,10 @@
 {
   "agency": "신용회복위원회",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,23 +19,29 @@
     "cash",
     "loan"
   ],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "주민등록등본",
+    "금융 피해내용 입증서류 (피해신고확인서, 사건사고접수 확인원, 법원 판결문 등)"
+  ],
   "eligibility": [
-    "대출신청일 기준 보이스피싱 등 금융피해자*로서 연소득이 4천만 원 이하이면서 개인신용평점이 하위 100분의 20에 해당하거나 개인신용평점에 관계없이 연소득이 2천만 원 이하인 자",
+    "대출신청일 기준 보이스피싱 등 금융피해자로서 연소득이 4천만 원 이하이면서 개인신용평점이 하위 100분의 20에 해당하는 자",
+    "개인신용평점에 관계없이 연소득이 2천만 원 이하인 자",
     "금융피해 발생일(보험사고일)로부터 1년 이내인 보이스피싱 피해자, 불법사금융 피해자, 저축은행 후순위채권 피해자, 무인가 투자자문 및 선물업자 관련 피해자, 펀드 불완전판매 피해자, 보험사고 사망자 유자녀"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "700e3dea39cf8faf",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "새희망힐링론",
   "howToApply": [
-    "방문신청"
+    "전국 서민금융통합지원센터에 방문하여 신청",
+    "신분증 및 주민등록등본 지참"
   ],
   "id": "gov24-B55370000012",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +60,10 @@
   "sourceId": "B55370000012",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "신용회복위원회에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 금융피해자 대출 ",
-    "신청 기간: 상시신청"
+    "보이스피싱 등 금융피해자를 위한 새희망힐링론 지원사업이 상시 신청으로 진행됩니다.",
+    "대출신청일 기준 소득 및 신용평점 조건을 충족하는 금융피해자가 신청할 수 있습니다.",
+    "전국 서민금융통합지원센터를 방문하여 신분증과 구비서류를 지참하고 신청할 수 있습니다."
   ],
   "title": "새희망힐링론",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

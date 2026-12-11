@@ -1,10 +1,10 @@
 {
   "agency": "경기도의료원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,25 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "경기도 성실납세자(단, 유효기간내)"
+  "documents": [
+    "경기도 성실납세자 인증서",
+    "신분증"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "경기도 성실납세자(단, 유효기간 내)"
+  ],
+  "enrichedHash": "f756cf5d270829f5",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "성실납세자종합건강검진비감면",
   "howToApply": [
-    "방문신청"
+    "경기도의료원 원무과 접수 시 경기도 성실납세자 인증서(유효기간 내) 및 신분증 제시"
   ],
   "id": "gov24-O00045400034",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "O00045400034",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도의료원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 경기도 성실납세자 종합건강검진비 감면",
-    "신청 기간: 상시신청"
+    "경기도 성실납세자를 대상으로 종합건강검진비 감면 혜택을 제공합니다.",
+    "경기도의료원에서 진료를 받은 경우에 한하여 개인 종합건강검진비 20%가 감면됩니다.",
+    "상시 신청이 가능하며 경기도의료원 원무과 접수 시 관련 서류를 제시해야 합니다."
   ],
   "title": "경기도 성실납세자 종합건강검진비 감면",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

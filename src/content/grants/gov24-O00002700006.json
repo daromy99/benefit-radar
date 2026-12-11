@@ -1,10 +1,10 @@
 {
   "agency": "평창군시설관리공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,28 +16,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "전액면제",
-    "1. 「국민기초생활 보장법」에 따른 수급권자",
-    "2. 행려자",
-    "3. 그 밖에 군수가 공익상 필요하다고 인정하는 사람",
-    "50% 감면",
-    "1.「국가유공자 등 예우 및 지원에 관한 법률」제4조에 따른 국가유공자 및 배우자",
-    "2.「참전유공자예우 및 단체설립에 관한 법률」제2조에 따른 참전유공자 및 배우자"
+  "documents": [
+    "국가유공자(유족)확인원",
+    "국민기초생활수급자증명서 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "전액면제: 국민기초생활 보장법에 따른 수급권자, 행려자, 그 밖에 군수가 공익상 필요하다고 인정하는 사람",
+    "50% 감면: 국가유공자 등 예우 및 지원에 관한 법률 제4조에 따른 국가유공자 및 배우자, 참전유공자예우 및 단체설립에 관한 법률 제2조에 따른 참전유공자 및 배우자"
+  ],
+  "enrichedHash": "e1cbb8a833b8e810",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장례식장사용료감면",
   "howToApply": [
-    "방문신청"
+    "방문 및 유선접수 (평창, 진부 장례식장)"
   ],
   "id": "gov24-O00002700006",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -56,10 +54,10 @@
   "sourceId": "O00002700006",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "평창군시설관리공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○전액면제",
-    "신청 기간: 상시신청"
+    "평창군시설관리공단에서 장례식장 사용료 감면 사업을 진행합니다.",
+    "신청 기간은 상시신청입니다.",
+    "자격에 따라 전액 또는 50%의 감면을 지원합니다."
   ],
   "title": "장례식장 사용료 감면",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

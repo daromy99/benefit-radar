@@ -1,10 +1,10 @@
 {
   "agency": "인천교통공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -22,18 +22,28 @@
     "청소년",
     "어린이"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "657c93e7b77f5836",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "첫차부터 06:30 이전 승차 시 선·후급교통카드 기본운임의 20%가 할인됩니다.",
+      "q": "어떤 시간대에 승차해야 할인이 적용되나요?"
+    },
+    {
+      "a": "1회권, 정기권, 단체권은 조조할인이 적용되지 않습니다.",
+      "q": "조조할인이 적용되지 않는 대상이 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "도시철도요금감면조조할인",
   "howToApply": [
-    "신청불필요"
+    "별도의 신청 절차가 없음",
+    "개인 신청 불필요 및 별도의 신청행위를 하지 않음"
   ],
   "id": "gov24-O00026100007",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +63,10 @@
   "sourceId": "O00026100007",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천교통공사에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 첫차 ~ 06:30이전 승차 시 선·후급교통카드 기본운임의 20% 할인 ",
-    "신청 기간: 별도의 신청절차가 없음"
+    "인천교통공사에서 도시철도 요금 감면인 조조할인을 시행합니다.",
+    "첫차부터 06:30 이전 승차 시 선·후급교통카드로 기본운임의 20%를 할인받을 수 있습니다.",
+    "개인 신청 절차가 따로 없어 별도의 신청행위 없이 이용할 수 있습니다."
   ],
   "title": "도시철도 요금 감면(조조할인)",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

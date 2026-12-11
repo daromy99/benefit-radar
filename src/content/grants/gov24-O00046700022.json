@@ -1,10 +1,10 @@
 {
   "agency": "고양산업진흥원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,22 +20,32 @@
   ],
   "documents": [],
   "eligibility": [
-    "본사 소재지가 고양시인 ICT기업(법인만 가능)",
+    "본사 소재지가 고양시인 ICT기업 (법인만 가능)",
     "고양시 내 기업부설연구소 또는 연구전담부서 설치",
-    "소프트웨어사업자 신고확인서"
+    "소프트웨어사업자 신고확인서 보유"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "fc10cdaf131f36a9",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청으로 진행됩니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "고양산업진흥원 홈페이지(www.gipa.or.kr)에서 온라인으로 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "고양rd융합기술개발지원",
   "howToApply": [
-    "기타 온라인신청"
+    "고양산업진흥원 홈페이지(www.gipa.or.kr) 접속",
+    "온라인 신청 접수"
   ],
   "id": "gov24-O00046700022",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +64,10 @@
   "sourceId": "O00046700022",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "고양산업진흥원에서 안내하는 지원사업입니다.",
-    "지원 내용: 고양시 소재 ICT기업 최대 5,000만원 지원금 지원",
-    "신청 기간: 상시신청"
+    "고양시 소재 ICT 법인 기업을 대상으로 연구개발 지원금을 지원합니다.",
+    "최대 5,000만 원의 지원금을 받을 수 있습니다.",
+    "상시신청으로 진행되며 고양산업진흥원 홈페이지를 통해 접수할 수 있습니다."
   ],
   "title": "고양 R&D 융합 기술 개발 지원",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

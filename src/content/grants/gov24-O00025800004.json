@@ -1,10 +1,10 @@
 {
   "agency": "인천시설공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,7 +16,9 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "사용료의 면제나 감면사유를 증명할 수 있는 서류 등"
+  ],
   "eligibility": [
     "무연고 시신",
     "사회복지시설 입소자 중 무연고자(관내주민)",
@@ -26,20 +28,24 @@
     "「의사상자 등 예우 및 지원에 관한 법률」에 따른 의사자",
     "관내 의학·과학 대학에 연구용으로 기증된 시신",
     "인체조직 및 장기를 기증한 시신",
-    "사망일 기준 만 75세 이상의 인천시민"
+    "사망일 기준 만 75세 이상의 인천시민",
+    "사망일 기준 만 90세 이상자(관내주민)",
+    "「국가보훈 기본법」 제3조제1호에 해당하는 희생·공헌자 중 관내주민 중 장사시설에 관한 조례 제6조의3에 따른 호국봉안담 사용 대상자"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "enrichedHash": "8925b8e65ceee4bb",
+  "exclusions": [
+    "사용기간 연장은 제외"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장사시설이용요금감면",
   "howToApply": [
-    "방문신청"
+    "인천가족공원 통합접수실 직접 방문"
   ],
   "id": "gov24-O00025800004",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -58,10 +64,10 @@
   "sourceId": "O00025800004",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천시설공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 화장시설 및 봉안시설 사용료 전액감면",
-    "신청 기간: 상시신청"
+    "인천시설공단에서 장사시설 이용요금 감면 사업을 상시 신청받고 있습니다.",
+    "화장시설 및 봉안시설 사용료를 대상에 따라 전액 또는 50% 감면해 줍니다.",
+    "사용허가 신청 시 면제나 감면 사유를 증명할 수 있는 서류 등을 붙이거나 제시해야 합니다."
   ],
   "title": "장사시설 이용요금 감면",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경기신용보증재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,22 +17,41 @@
     "cash",
     "loan"
   ],
-  "documents": [],
+  "documents": [
+    "경기도 중소기업육성자금 신청서",
+    "신용보증 신청서",
+    "개인, 기업 정보 등 수집, 이용, 제공, 조회 동의서",
+    "신분증 사본",
+    "사업자등록증 사본",
+    "사업장 임차계약서 사본 (임차한 경우)",
+    "주주명부 사본, 법인등기사항전부증명서 (해당 시)",
+    "국세 및 지방세납세증명서"
+  ],
   "eligibility": [
     "소재, 부품, 장비산업 경쟁력 강화를 위한 특별조치법에 따른 소재, 부품 및 장비를 제조하는 기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "3a154f698413c0b2",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "지원한도는 5억원, 융자기간은 5년입니다.",
+      "q": "지원 한도와 융자기간은 어떻게 되나요?"
+    },
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "소재부품장비국산화기업특별보증지원운전자금",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "방문 신청 : 경기신용보증재단 영업점",
+    "온라인 신청 : https://g-money.gg.go.kr"
   ],
   "id": "gov24-O00045200004",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +70,10 @@
   "sourceId": "O00045200004",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기신용보증재단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 경기도 중소기업육성자금과 연계한 저금리 특별보증 지원",
-    "신청 기간: 상시신청"
+    "경기도 중소기업육성자금과 연계하여 저금리 특별보증을 지원합니다.",
+    "소재, 부품, 장비산업 경쟁력 강화를 위한 특별조치법에 따른 제조 기업을 대상으로 합니다.",
+    "상시 신청이 가능하며 방문 또는 온라인으로 접수할 수 있습니다."
   ],
   "title": "소재, 부품, 장비 국산화기업 특별보증 지원(운전자금)",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

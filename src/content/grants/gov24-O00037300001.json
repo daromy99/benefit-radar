@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도강릉의료원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,24 +16,44 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "공문",
+    "신청서",
+    "증빙자료"
+  ],
   "eligibility": [
     "국민기초생활수급자(생계, 의료, 주거, 교육 급여)",
     "차상위계층",
     "가구건강보험료 본인부담금 합산액이 기준 중위소득 80% 이하"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "enrichedHash": "6ebadbbacdcbf801",
+  "exclusions": [
+    "비급여",
+    "선택진료료",
+    "간병비",
+    "미용목적",
+    "의사의 소견이 없으며 질병치료와 관련없는 본인이 원하는 검사 및 치료 등"
+  ],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "해당없음으로 표기되어 있으나, 지자체나 보건소를 통한 의뢰·신청 시 공문, 신청서, 증빙자료 제출이 필요합니다.",
+      "q": "구비서류는 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "강릉의료원보건의료복지통합지원서비스",
   "howToApply": [
-    "직접입력"
+    "지자체(시청, 주민센터) 또는 보건소에서 서비스 지원을 의뢰·신청",
+    "전자공문 접수"
   ],
   "id": "gov24-O00037300001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +72,10 @@
   "sourceId": "O00037300001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도강릉의료원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 의료비 지원",
-    "신청 기간: 상시신청"
+    "강릉의료원은 의료비 지원 및 만성질환 관리 등 보건의료 복지 통합지원 서비스를 제공합니다.",
+    "국민기초생활수급자, 차상위계층, 기준 중위소득 80% 이하인 건강보험료 납부 가구 등이 지원받을 수 있습니다.",
+    "지자체나 보건소의 의뢰 및 신청을 통해 의료서비스 이용 시 급여 본인부담금을 지원합니다."
   ],
   "title": "강릉의료원 보건의료 복지 통합지원 서비스",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 태백시 상하수도사업소",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,25 +18,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신청서(신분증 구비)",
+    "등본, 증명서(행정정보공동이용제공 동의 시 생략 가능)",
+    "고지서(방문 신청 시 지참)"
+  ],
   "eligibility": [
     "국민기초생활수급권자",
-    "세대주 혹은 배우자가 중증장애인(경증 시각장애인)",
-    "세대주 혹은 배우자가 급 이상의 국가유공자",
+    "세대주 혹은 배우자가 중증장애인(경증 시각장애인 포함)",
+    "세대주 혹은 배우자가 5급 이상의 국가유공자",
     "다자녀가구"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "be620d6bb4671d9b",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "세대별 월 사용량의 5톤을 감면합니다.",
+      "q": "얼마나 감면받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "공공상수도사용료감면",
   "howToApply": [
-    "방문신청"
+    "주소지 동행정복지센터 방문"
   ],
   "id": "gov24-O00002600001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -55,10 +68,10 @@
   "sourceId": "O00002600001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 태백시 상하수도사업소에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 공공상수도 사용료 감면",
-    "신청 기간: 상시신청"
+    "태백시에서 공공상수도 사용료 감면 사업을 상시 신청받습니다.",
+    "국민기초생활수급권자, 중증장애인, 국가유공자, 다자녀가구 등이 지원대상입니다.",
+    "세대별 월 사용량의 5톤을 감면받을 수 있습니다."
   ],
   "title": "공공상수도 사용료 감면",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

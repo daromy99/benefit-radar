@@ -1,10 +1,10 @@
 {
   "agency": "인천교통공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,21 +18,31 @@
   ],
   "documents": [],
   "eligibility": [
-    "어린이",
-    "만6세 이상 ~ 만13세 미만의 사람(만13세 이상이라도 초등학생은 어린이로 분류)"
+    "만 6세 이상 ~ 만 13세 미만의 사람",
+    "만 13세 이상이라도 초등학생은 어린이로 분류"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "33f439feecaa65b7",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "교통카드 및 1회용교통카드 기본운임 550원입니다.",
+      "q": "어린이 교통카드 요금은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "도시철도요금감면어린이",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "어린이 교통카드 구매 후 티머니 홈페이지에서 생년월일 등록"
   ],
   "id": "gov24-O00026100005",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +61,10 @@
   "sourceId": "O00026100005",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천교통공사에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 도시철도 어린이 할인승차 ",
-    "신청 기간: 상시신청"
+    "인천교통공사에서 주관하는 도시철도 요금 감면(어린이) 사업입니다.",
+    "만 6세 이상부터 만 13세 미만의 어린이(초등학생 포함)를 대상으로 합니다.",
+    "교통카드 및 1회용교통카드 이용 시 기본운임 550원이 적용됩니다."
   ],
   "title": "도시철도 요금 감면(어린이)",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

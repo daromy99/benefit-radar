@@ -1,10 +1,10 @@
 {
   "agency": "보건복지부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,25 +18,39 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "장애인복지법 제32조(장애인 등록)에 의한 등록 여성장애인 중",
-    "출산한 자",
-    "임신기간 4개월(16주) 이상의 태아를 유산·사산한 자",
-    "인공 임신중절 수술은 지원 불가(모자보건법 제14조제1항의 경우 제외)"
+  "documents": [
+    "신청자 신분증",
+    "신청서",
+    "출생증명서, 출생사실이 기재된 주민등록등본(가족관계등록부), 의료기관 발행 사산(사태)진단서 중 1부"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "eligibility": [
+    "장애인복지법 제32조에 의한 등록 여성장애인 중 출산한 자",
+    "장애인복지법 제32조에 의한 등록 여성장애인 중 임신기간 4개월(16주) 이상의 태아를 유산·사산한 자"
+  ],
+  "enrichedHash": "d25838d429a4812f",
+  "exclusions": [
+    "인공 임신중절 수술(단, 모자보건법 제14조제1항의 경우 제외)"
+  ],
+  "faq": [
+    {
+      "a": "태아 1인 기준 120만 원을 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "여성장애인출산비용지원",
   "howToApply": [
-    "방문신청"
+    "읍면동 주민센터 방문 신청",
+    "정부24 또는 복지로 온라인 신청"
   ],
   "id": "gov24-GMW000000260",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -55,10 +69,10 @@
   "sourceId": "GMW000000260",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "보건복지부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 여성장애인에게 출산비용지원(태아 1인 기준 120만 원)",
-    "신청 기간: 상시신청"
+    "등록 여성장애인을 대상으로 태아 1인 기준 120만 원의 출산비용을 지원합니다.",
+    "출산한 자 또는 임신기간 4개월 이상의 태아를 유산·사산한 자가 신청할 수 있습니다.",
+    "읍면동 주민센터 방문 또는 정부24, 복지로를 통해 상시 신청이 가능합니다."
   ],
   "title": "여성장애인 출산비용지원",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

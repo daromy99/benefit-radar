@@ -1,10 +1,10 @@
 {
   "agency": "경기도의료원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,24 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "사회복무확인증"
+  ],
   "eligibility": [
     "인천경기지방병무청 소속 경기도 관내 근무 사회복무요원"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e2ed0526726e0510",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "사회복무요원의료비감면",
   "howToApply": [
-    "방문신청"
+    "방문신청 (경기도의료원 원무과 접수 시 사회복무확인증 제시)"
   ],
   "id": "gov24-O00045400032",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +52,10 @@
   "sourceId": "O00045400032",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도의료원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 인천경기지방병무청 소속 경기도 관내 근로 사회복지요원 의료비 감면",
-    "신청 기간: 상시신청"
+    "인천경기지방병무청 소속 경기도 관내 근무 사회복무요원을 위한 의료비 감면 사업입니다.",
+    "경기도의료원에서 진료를 받을 때 입원 10%, 외래 20%의 의료비 감면을 받을 수 있습니다.",
+    "상시 신청이 가능하며, 원무과 접수 시 사회복무확인증을 제시하여 방문 신청하면 됩니다."
   ],
   "title": "경기도 사회복무요원 의료비 감면",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

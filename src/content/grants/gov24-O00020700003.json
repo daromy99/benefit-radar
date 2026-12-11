@@ -1,10 +1,10 @@
 {
   "agency": "부산관광공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,29 +20,26 @@
   ],
   "documents": [],
   "eligibility": [
-    "주중(성인 5천원/소인 3천원)에만 할인 적용",
     "국가유공자",
-    "부산시민(신분증)",
-    "문화누리카드(소지시)",
-    "가족진화인증기업(스티커 확인)",
+    "부산시민(신분증 소지)",
+    "문화누리카드 소지자",
+    "가족친화인증기업(스티커 확인)",
     "장애인(본인)",
     "15인 단체(일괄결제시)",
-    "주중, 주말(성인 7,500원/ 소인 4,000원) 할인 적용",
-    "다자녀 가족할인[다자녀 가족 확인 카드 또는 다자녀 확인증 또는 등본+신분증)",
-    "※ 등본 제출시 최근 3개월 이내 제출"
+    "다자녀 가족(다자녀 가족 확인 카드 또는 다자녀 확인증 또는 등본+신분증)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b0eb8060237f6985",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "시티투어버스이용요금감면",
   "howToApply": [
-    "방문신청"
+    "현장에서 관련 내용 제시(신분증, 장애인 등) 및 발권"
   ],
   "id": "gov24-O00020700003",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -61,10 +58,10 @@
   "sourceId": "O00020700003",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산관광공사에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 국가유공자, 부산시민, 문화누리카드 소지자, 가족친화인증기업, 장애인, 15인 단체 할인",
-    "신청 기간: 상시신청"
+    "시티투어버스 이용요금 감면 사업은 부산관광공사에서 주관합니다.",
+    "국가유공자, 부산시민, 문화누리카드 소지자, 장애인, 다자녀 가족 등이 할인 혜택을 받을 수 있습니다.",
+    "현장에서 관련 내용을 제시하고 발권하여 방문 신청할 수 있습니다."
   ],
   "title": "시티투어버스 이용요금 감면",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

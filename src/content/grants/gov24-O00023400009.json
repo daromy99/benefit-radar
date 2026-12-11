@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시서대문구도시관리공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,31 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "장애인, 국가유공자 대상 주차요금 감면(80%)",
-    "경차, 저공해, 다둥이 대상 주차요금 감면(50%)"
+  "documents": [
+    "각 자격 증빙서류",
+    "장애인복지카드",
+    "국가유공자증",
+    "다둥이카드(실물, 모바일)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "장애인",
+    "국가유공자",
+    "경차",
+    "저공해",
+    "다둥이"
+  ],
+  "enrichedHash": "c5819f31e42c8ad0",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "서대문독립공원주차장주차요금감면",
   "howToApply": [
-    "방문신청"
+    "방문접수: 증빙자료 제출 시 감면"
   ],
   "id": "gov24-O00023400009",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +59,10 @@
   "sourceId": "O00023400009",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시서대문구도시관리공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 장애인, 국가유공자 대상 주차요금 감면(80%)",
-    "신청 기간: 상시신청"
+    "서대문독립공원 주차장에서 주차요금을 감면받을 수 있습니다.",
+    "장애인과 국가유공자는 80%, 경차와 저공해, 다둥이는 50%의 요금 감면 혜택이 있습니다.",
+    "상시 신청이 가능하며 증빙자료를 제출하면 요금이 감면됩니다."
   ],
   "title": "서대문독립공원 주차장 주차요금 감면",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

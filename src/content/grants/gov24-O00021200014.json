@@ -1,10 +1,10 @@
 {
   "agency": "기장군도시관리공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -19,20 +19,21 @@
   "documents": [],
   "eligibility": [
     "「국민기초생활 보장법」에 의한 국민기초생활보장 수급자",
-    "그 밖에 위 각 호에 준하는 사유가 있는 자로서 군수가 필요하다고 인정하는 자"
+    "그 밖에 위 각 호에 준하는 사유가 있는 자로서 군수가 필요하다고 인정하는 자",
+    "국가유공자, 국가보훈대상자, 기초생활수급자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7a05436cb2e05f70",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "경로식당이용료감면및무료급식제공",
   "howToApply": [
-    "방문신청"
+    "각 복지관 직접 방문"
   ],
   "id": "gov24-O00021200014",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +52,10 @@
   "sourceId": "O00021200014",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "기장군도시관리공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 경로식당 무료급식 제공(이용료 감면(100%))",
-    "신청 기간: 상시신청"
+    "기장군도시관리공단에서 경로 식당 이용료 감면 및 무료급식 제공 사업을 상시신청 받고 있습니다.",
+    "국민기초생활보장 수급자 및 군수가 필요하다고 인정하는 자 등을 지원합니다.",
+    "각 복지관에 직접 방문하여 신청할 수 있습니다."
   ],
   "title": "경로 식당 이용료 감면 및 무료급식 제공",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

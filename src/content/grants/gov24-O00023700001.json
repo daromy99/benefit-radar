@@ -1,10 +1,10 @@
 {
   "agency": "송파구시설관리공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,7 +18,16 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "복지카드 또는 장애인증명서",
+    "국가유공자증 또는 국가유공자확인원",
+    "고엽제법 적용대상 확인원",
+    "자동차등록증",
+    "저공해자동차증명서(제조사 발행), 저공해차량 스티커",
+    "다둥이행복카드, 주민등록등본",
+    "장기기증카드, 신분증, 장기기증 차량부착스티커, 운전면허증 하단 '장기(조직) 기능'",
+    "성실납증 표지(스티커)"
+  ],
   "eligibility": [
     "장애인",
     "국가유공자, 고엽제후유증의 환자",
@@ -27,18 +36,18 @@
     "생존시 장기기증자",
     "모범납세자, 구정유공자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "0cb09e123142aa43",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "공영주차장이용요금감면",
   "howToApply": [
-    "기타 온라인신청"
+    "월정기 이용 시 시설관리공단 홈페이지(https://www.songpagongdanpark.or.kr/user/main) 회원가입 후 신청 가능"
   ],
   "id": "gov24-O00023700001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -57,10 +66,10 @@
   "sourceId": "O00023700001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "송파구시설관리공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 공영주차장 주차요금 면제",
-    "신청 기간: 상시신청"
+    "송파구시설관리공단에서 공영주차장 이용요금 감면 사업을 상시신청으로 운영합니다.",
+    "장애인, 국가유공자, 경형 및 저공해자동차, 다둥이 2자녀 이상 가정 등이 대상에 해당합니다.",
+    "대상별로 요금 면제 또는 비율별 감면 혜택이 제공됩니다."
   ],
   "title": "공영주차장 이용요금 감면",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경기도 고양시 상하수도사업소",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,26 +18,30 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "국민기초생활 수급자",
-    "한부모가족",
-    "다문화가족",
-    "국가보훈대상자",
-    "만 18세 미만의 자녀가 3명 이상인 세대"
+  "documents": [
+    "신분증",
+    "자격을 증명할 수 있는 서류(수급자증명서, 한부모가족증명서, 가족관계증명서, 국가유공자증, 등본 등)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "국민기초생활 보장법에 따른 수급자",
+    "한부모가족지원법에 따른 한부모가족",
+    "다문화가족지원법에 따른 다문화가족",
+    "고양시 국가보훈대상자 등의 예우 및 지원에 관한 조례에 따른 국가보훈대상자 또는 그 단체",
+    "고양시에 주민등록을 둔 만 18세 미만의 자녀가 3명 이상인 세대"
+  ],
+  "enrichedHash": "5a9c6cd59ceb4eee",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "상수도요금감면",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인 신청: 고양시 상하수도사업소 홈페이지(water.goyang.go.kr) 이용",
+    "방문 신청: 행정복지센터에 신분증 및 자격 증명 서류 지참하여 방문"
   ],
   "id": "gov24-O00004100002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -56,10 +60,10 @@
   "sourceId": "O00004100002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 고양시 상하수도사업소에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 수도요금 월 최대 10톤에 해당하는 사용료 감면",
-    "신청 기간: 상시신청"
+    "경기도 고양시 상하수도사업소에서 상수도요금 감면 사업을 상시 신청받습니다.",
+    "국민기초생활 수급자, 한부모가족, 다문화가족, 국가보훈대상자, 다자녀 세대 등이 대상입니다.",
+    "수도요금 월 최대 10톤에 해당하는 사용료를 감면받을 수 있습니다."
   ],
   "title": "상수도요금 감면",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

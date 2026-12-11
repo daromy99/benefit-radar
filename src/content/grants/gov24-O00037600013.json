@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도영월의료원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,24 +16,39 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "영월군 등록장애인 중",
-    "국민기초생활보장 수급자",
-    "기준중위소득 80%이하인 자"
+  "documents": [
+    "기초생활수급자증명서",
+    "차상위증명서",
+    "장애인증명서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "영월군 등록장애인 중 국민기초생활보장 수급자",
+    "영월군 등록장애인 중 기준중위소득 80% 이하인 자"
+  ],
+  "enrichedHash": "169459478ef56655",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "1인 1회 최대 10만 원입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인치과치료비지원",
   "howToApply": [
-    "방문신청||직접입력"
+    "주민센터: 해당 읍·면사무소 복지팀 방문 신청",
+    "보건소: 정신건강복지센터 등록 대상자 해당",
+    "기타: 사회복지기관, 장애인 단체 등",
+    "전화, 우편, 팩스 등을 통한 신청 가능"
   ],
   "id": "gov24-O00037600013",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +67,10 @@
   "sourceId": "O00037600013",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도영월의료원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 치아우식증, 치아치료에 관련된 진료비 지원(비급여 포함)",
-    "신청 기간: 상시신청"
+    "영월군 등록장애인 중 수급자 및 기준중위소득 80% 이하인 자를 대상으로 치과치료비를 지원합니다.",
+    "치아우식증 및 치아치료 관련 진료비(비급여 포함)를 1인 1회 최대 10만 원까지 지원합니다.",
+    "상시 신청이 가능하며 방문 등을 통해 신청하실 수 있습니다."
   ],
   "title": "장애인 치과치료비 지원",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

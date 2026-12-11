@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도영월의료원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,24 +16,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "수급자증명서",
+    "차상위계층 확인서",
+    "건강보험자격확인서",
+    "건강보험료 납부내역서 최근 6개월분"
+  ],
   "eligibility": [
     "국민기초생활수급자",
     "차상위계층",
     "건강보험 기준중위소득 80%이하 건강보험료 본인부담금 이하"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "2d291180e29f05c4",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "입원비 년간 50만원, 외래 하루 5만원 감면, 입원물품지원, 간병서비스지원(년간 최대 30일 사용), 지역사회자원연계 지원을 받을 수 있습니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "공공보건의료사업지원",
   "howToApply": [
-    "방문신청"
+    "지원자격 증빙서류 소지하여 주소지 관할 읍·면사무소 복지팀 방문"
   ],
   "id": "gov24-O00037600010",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +66,10 @@
   "sourceId": "O00037600010",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도영월의료원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 강원도영월의료원 의료비 감면",
-    "신청 기간: 상시신청"
+    "강원도영월의료원 의료비 감면을 지원하는 사업입니다.",
+    "국민기초생활수급자, 차상위계층, 건강보험 기준중위소득 80%이하 건강보험료 본인부담금 이하 대상이 신청할 수 있습니다.",
+    "상시신청이 가능하며 주소지 관할 읍·면사무소 복지팀에 방문하여 신청합니다."
   ],
   "title": "공공보건의료사업 지원",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경기도 여주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,7 +18,12 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "감면신청서",
+    "행정정보공동이용 동의서",
+    "주민등록등초본 (선택)",
+    "감면대상을 증명할 수 있는 서류 등"
+  ],
   "eligibility": [
     "「한부모가족지원법」에 따른 한부모가족, 조손가족, 청소년한부모가족",
     "「국민기초생활 보장법」에 따른 수급자",
@@ -28,18 +33,20 @@
     "그 밖에 시장이 공익상 또는 수돗물 공급과정에서 특별히 감면사유가 있다고 인정하는 경우",
     "사용자의 책임이 없는 지하부분 또는 벽체 속에서 발생한 누수에 대하여 복구공사를 완료하고 복구공사 시행여부를 증명할 수 있는 경우"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "73e238e6d8aa894d",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "상수도요금감면",
   "howToApply": [
-    "방문신청"
+    "감면대상을 증명할 수 있는 서류 등을 준비합니다.",
+    "주소지 읍면동행정복지센터 또는 여주시 수도사업소에 직접 방문합니다.",
+    "신청서를 제출하고 감면을 신청합니다."
   ],
   "id": "gov24-O00008900001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -58,10 +65,10 @@
   "sourceId": "O00008900001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 여주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 사회 취약계층 및 유공자등 감면",
-    "신청 기간: 상시신청"
+    "경기도 여주시에서 상수도요금 감면 사업을 상시 신청받고 있습니다.",
+    "사회 취약계층, 유공자, 다자녀 가정 및 누수 발생 가구 등을 대상으로 합니다.",
+    "주소지 읍면동행정복지센터 또는 여주시 수도사업소에 방문하여 신청할 수 있습니다."
   ],
   "title": "상수도요금 감면",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

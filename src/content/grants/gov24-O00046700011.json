@@ -1,10 +1,10 @@
 {
   "agency": "고양산업진흥원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,25 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "당해년도 공고문 확인"
+  ],
   "eligibility": [
     "고양시 기업과 거래한 제작사(국내 기업)",
-    "제작사와 거래한 고양시 기업 (제작서비스 분야 기업으로, 고양산업진흥원에 \"\"협력기업\"\"으로 등록되어있어야 함)"
+    "제작사와 거래한 고양시 기업(제작서비스 분야 기업으로, 고양산업진흥원에 '협력기업'으로 등록되어있어야 함)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "27296aee4ff4a8fb",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "고양시영상기업활용인센티브지원",
   "howToApply": [
-    "기타 온라인신청"
+    "고양산업진흥원(www.gipa.or.kr) 기업회원 가입 후 온라인 신청"
   ],
   "id": "gov24-O00046700011",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +53,10 @@
   "sourceId": "O00046700011",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "고양산업진흥원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 영상콘텐츠 제작과정에서 고양시 기업과 거래한 경우, 거래금액의 10%씩을 제작사와 고양시 기업에 인센티브로 지원 ",
-    "신청 기간: 상시신청"
+    "영상콘텐츠 제작과정에서 고양시 기업과 거래한 경우 인센티브를 지원합니다.",
+    "거래금액의 10%씩을 제작사와 고양시 기업에 각각 지원합니다.",
+    "신청기간은 상시신청으로 진행됩니다."
   ],
   "title": "고양시 영상기업 활용 인센티브 지원",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

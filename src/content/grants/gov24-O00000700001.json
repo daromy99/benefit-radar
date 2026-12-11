@@ -1,10 +1,10 @@
 {
   "agency": "동해시시설관리공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -24,18 +24,27 @@
     "장해 1~7급 5·18부상자(각 보조자 1인 포함)",
     "장해 8~14급 5·18부상자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d842a74dd2072581",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "동해시 종합버스터미널에 직접 방문하여 신청합니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "종합버스터미널운임요금감면",
   "howToApply": [
-    "방문신청"
+    "동해시 종합버스터미널 직접 방문"
   ],
   "id": "gov24-O00000700001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +63,10 @@
   "sourceId": "O00000700001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "동해시시설관리공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 시외버스(민영 교통시설의 이용 대상별 할인율)",
-    "신청 기간: 상시신청"
+    "동해시시설관리공단에서 종합버스터미널 운임요금 감면 사업을 상시신청으로 진행합니다.",
+    "애국지사, 국가유공자, 5·18부상자 및 대상별 보조자 등을 대상으로 시외버스와 고속버스 운임요금을 감면합니다.",
+    "동해시 종합버스터미널에 직접 방문하여 신청할 수 있습니다."
   ],
   "title": "종합버스터미널 운임요금 감면",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

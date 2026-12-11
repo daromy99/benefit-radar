@@ -1,10 +1,10 @@
 {
   "agency": "마포복지재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,20 @@
   ],
   "documents": [],
   "eligibility": [
-    "소득인정액이 기준중위소득 120% 이하"
+    "소득인정액이 기준중위소득 120% 이하인 저소득 주민"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f4efccdad7773bd6",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "마포형위기가구지원",
   "howToApply": [
-    "방문신청"
+    "거주지 동주민센터에 직접 방문하여 신청"
   ],
   "id": "gov24-O00012200001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +50,10 @@
   "sourceId": "O00012200001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "마포복지재단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 경제적 위기를 겪는 저소득 주민 지원",
-    "신청 기간: 상시신청"
+    "마포형 위기가구 지원 사업은 경제적 위기를 겪는 저소득 주민을 돕기 위해 진행됩니다.",
+    "소득인정액이 기준중위소득 120% 이하인 분들을 대상으로 합니다.",
+    "상시신청이 가능하며, 거주지 동주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "마포형 위기가구 지원",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

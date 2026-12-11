@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 고성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,30 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "고성군 관내 초등학생"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5a89ba318117c098",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "개인 신청은 불필요하며 해당 학교를 통해 신청합니다.",
+      "q": "개인이 직접 신청해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "학생통학지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청 불필요",
+    "해당학교 신청"
   ],
   "id": "gov24-O00060800005",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +59,10 @@
   "sourceId": "O00060800005",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 고성군에서 안내하는 지원사업입니다.",
-    "지원 내용: 관내 원거리 통학 고등학생 통학지을 위한 고등학교 통학차량 용역비 지원",
-    "신청 기간: 별도의 신청절차가 없음"
+    "경상남도 고성군에서 관내 원거리 통학 고등학생을 위한 통학차량 용역비를 지원합니다.",
+    "별도의 개인 신청 절차가 없으며 해당 학교를 통해 신청합니다.",
+    "구비 서류는 해당 없습니다."
   ],
   "title": "학생 통학 지원",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

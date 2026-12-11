@@ -1,10 +1,10 @@
 {
   "agency": "양천구시설관리공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,7 +18,11 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "자동차등록증",
+    "감면적용 증빙서류",
+    "거주자 우선 주차 신청 시 거주자우선주차사용신청서"
+  ],
   "eligibility": [
     "국가유공상이자, 참전유공자, 독립유공자 및 유족 중 선순위자, 고엽제후유의증환자, 장기복무제대군인, 보훈보상대상자, 병역명문가",
     "서울시 다둥이 행복 카드를 소지자(만 18세 이하의 자녀)",
@@ -27,18 +31,18 @@
     "모범납세자",
     "양천구 장기기증자(장기기증 희망자 포함), 양천구자원봉사자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "6b0005df95485d88",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "거주자우선주차요금감면",
   "howToApply": [
-    "방문신청"
+    "방문, 이메일(rpp@ycs.or.kr), FAX(02-2061-3409) 중 선택하여 신청"
   ],
   "id": "gov24-O00023800005",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -57,10 +61,10 @@
   "sourceId": "O00023800005",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "양천구시설관리공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 거주자우선주차 이용료 감면(20%) : 양천구 자원봉사자",
-    "신청 기간: 상시신청"
+    "양천구시설관리공단에서 거주자우선주차 요금감면 사업을 상시 신청받고 있습니다.",
+    "지원대상에 따라 거주자우선주차 이용료가 20%에서 최대 80%까지 감면됩니다.",
+    "방문, 이메일, 팩스를 통해 신청할 수 있으며 상세한 조건은 공식 공고에서 최종 확인이 필요합니다."
   ],
   "title": "거주자우선주차 요금감면",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

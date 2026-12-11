@@ -1,10 +1,10 @@
 {
   "agency": "고양산업진흥원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,20 +20,22 @@
   ],
   "documents": [],
   "eligibility": [
-    "본사 소재지가 고양시인 ICT기업 (사업자등록증 업태/종목이 '과학기술정보통신부의 정보통신기술산업(ICT) 통계 내 하위분류'에 해당하는 기업)"
+    "본사 소재지가 고양시인 ICT기업",
+    "사업자등록증 업태 및 종목이 과학기술정보통신부의 정보통신기술산업(ICT) 통계 내 하위분류에 해당하는 기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "13d4b0c68275c1b9",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "ict기업마케팅지원",
   "howToApply": [
-    "기타 온라인신청"
+    "고양산업진흥원 홈페이지(www.gipa.or.kr) 가입",
+    "온라인 신청 진행"
   ],
   "id": "gov24-O00046700013",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +54,10 @@
   "sourceId": "O00046700013",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "고양산업진흥원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 마케팅을 위한 각종 홍보지원",
-    "신청 기간: 상시신청"
+    "고양산업진흥원에서 고양시 소재 ICT기업을 대상으로 마케팅 홍보를 지원합니다.",
+    "신청 기간은 상시신청으로 진행됩니다.",
+    "고양산업진흥원 홈페이지를 통해 온라인으로 신청할 수 있습니다."
   ],
   "title": "ICT기업 마케팅 지원",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

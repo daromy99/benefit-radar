@@ -1,10 +1,10 @@
 {
   "agency": "강북구도시관리공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,33 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "해당 감면 증빙서류"
+  ],
   "eligibility": [
     "공영주차장 이용 고객"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "918278ed49fd1de7",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "국가유공자 및 장애인(80%), 경형차량(50%), 전통시장 이용 2시간 무료, 자원봉사증 소지자(20%), 전기자동차 1시간 면제(이후 50%), 친환경자동차(50%), 성실납세(100%), 다둥이(50%), 한부모가족(50%), 기초생활수급자(50%) 감면이 있습니다.",
+      "q": "어떤 혜택이 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "강북구공영주차장감면",
   "howToApply": [
-    "기타 온라인신청||방문신청||직접입력"
+    "주차장 이용 전 증빙서류 제출"
   ],
   "id": "gov24-O00022300005",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +61,10 @@
   "sourceId": "O00022300005",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강북구도시관리공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 공영주차장 감면",
-    "신청 기간: 상시신청"
+    "강북구 공영주차장 이용 고객을 대상으로 한 감면 사업입니다.",
+    "상시신청이 가능합니다.",
+    "대상별로 감면율과 면제 혜택이 다릅니다."
   ],
   "title": "강북구 공영주차장 감면",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경기도의료원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "원폭피해자등록증 및 가족관계증명서",
+    "원폭피해자 후손 등록증"
+  ],
   "eligibility": [
     "경기도에 거주하는 원자폭탄 피해자와 그 직계비속"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d5c28cce76eb4787",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "경기도의료원에서 종합건강검진을 받은 경우에 한하여 적용됩니다.",
+      "q": "어디에서 검진을 받아야 적용되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "원자폭탄피해자피해자후손건강검진비감면",
   "howToApply": [
-    "방문신청"
+    "경기도의료원에서 종합건강검진 받기",
+    "검진 전 원폭피해자등록증 및 가족관계증명서 제시하여 방문 신청"
   ],
   "id": "gov24-O00045400026",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "O00045400026",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도의료원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 경기도 원자폭탄 피해자, 피해자 후손 건강검진비 감면",
-    "신청 기간: 상시신청"
+    "경기도에 거주하는 원자폭탄 피해자와 직계비속을 대상으로 종합건강검진비를 50% 감면합니다.",
+    "경기도의료원에서 종합건강검진을 받은 경우에 한하여 적용되며, 상시 신청이 가능합니다.",
+    "검진 전 원폭피해자등록증 및 가족관계증명서 등을 제시하여 방문 신청할 수 있습니다."
   ],
   "title": "경기도 원자폭탄 피해자, 피해자 후손 건강검진비 감면",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

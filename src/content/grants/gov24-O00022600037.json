@@ -1,10 +1,10 @@
 {
   "agency": "광진구시설관리공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,24 +16,29 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "국가보훈등록증",
+    "참전유공자 확인서",
+    "감면 자격을 확인할 수 있는 증명서, 카드, 차량등록증 등의 증빙서류"
+  ],
   "eligibility": [
     "국가 또는 지방보훈관서에 등록된 참전유공자로서 참전유공자증을 제시하는 차량 이용자",
-    "지역 범위: 광진구시설관리공단이 운영하는 광진구 공영주차장 이용자",
-    "제외대상: 자격 또는 차량 요건을 증명하지 못한 경우"
+    "광진구시설관리공단이 운영하는 광진구 공영주차장 이용자"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "enrichedHash": "3e0eae6cbaabe750",
+  "exclusions": [
+    "자격 또는 차량 요건을 증명하지 못한 경우"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "공영주차장이용요금감면참전유공자",
   "howToApply": [
-    "방문신청"
+    "출차 전 정산기 또는 주차관리원에게 감면 자격을 제시하여 신청합니다."
   ],
   "id": "gov24-O00022600037",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +57,10 @@
   "sourceId": "O00022600037",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "광진구시설관리공단에서 안내하는 지원사업입니다.",
-    "지원 내용: 광진구 공영주차장 이용자가 참전유공자 요건을 충족하는 경우 주차요금의 80%를 감면하는 서비스입니다.",
-    "신청 기간: 상시신청"
+    "광진구 공영주차장 이용자가 참전유공자 요건을 충족하는 경우 주차요금의 80%를 감면합니다.",
+    "국가 또는 지방보훈관서에 등록된 참전유공자로서 참전유공자증을 제시하는 차량 이용자가 대상입니다.",
+    "주차장 운영시간 중 상시 신청할 수 있습니다."
   ],
   "title": "공영주차장 이용요금 감면(참전유공자)",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

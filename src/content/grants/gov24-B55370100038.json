@@ -1,10 +1,10 @@
 {
   "agency": "서민금융진흥원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -19,20 +19,31 @@
   ],
   "documents": [],
   "eligibility": [
-    "연소득 3,500만원 이하이면서, 신용점수 하위 20% 이하이신 분"
+    "연소득 3,500만원 이하이신 분",
+    "신용점수 하위 20% 이하이신 분"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "eab1f2323a19a94e",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "최대 1,000만원 이내입니다.",
+      "q": "대출한도는 얼마인가요?"
+    },
+    {
+      "a": "3년 또는 5년이며 거치기간 1년 추가 선택이 가능합니다.",
+      "q": "대출기간은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "햇살론특례",
   "howToApply": [
-    "직접입력"
+    "위탁보증: 햇살론특례 협약기관(저축은행, 은행, 상호금융) 앱 또는 창구에서 보증서 발급 및 대출신청",
+    "직접보증: 서민금융진흥원 앱 신청 또는 서민금융통합지원센터(콜센터 1397을 통해서 사전 방문예약 필수) 방문하여 약정 체결 후 협약기관에서 대출 신청"
   ],
   "id": "gov24-B55370100038",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +62,10 @@
   "sourceId": "B55370100038",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서민금융진흥원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 대출한도 : 최대 1,000만원 이내",
-    "신청 기간: 상시신청"
+    "연소득 3,500만원 이하이면서 신용점수 하위 20% 이하인 분들을 위한 햇살론특례 지원사업입니다.",
+    "대출한도는 최대 1,000만원 이내이며, 대출금리는 연 12.5% 이내(보증료 포함)입니다.",
+    "상시신청이 가능하며 위탁보증 또는 직접보증 방식으로 신청할 수 있습니다."
   ],
   "title": "햇살론특례",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

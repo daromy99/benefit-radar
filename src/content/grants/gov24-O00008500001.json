@@ -1,10 +1,10 @@
 {
   "agency": "양평공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,7 +19,9 @@
     "cash",
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "「국가유공자 등 예우 및 지원에 관한 법률 시행령」 제86조제1항 각 호의 어느 하나에 해당하는 사람",
     "「독립유공자예우에 관한 법률」 제4조에 해당하는 사람",
@@ -34,18 +36,18 @@
     "「국민기초생활 보장법」 제2조제2호에 따른 수급자",
     "양평군에 소재한 「초·중등교육법」, 「고등교육법」 및 그 밖의 법률에 따라 설치된 학교, 「영유아보육법」에 따라 설치된 양평군 소재 보육시설의 체육활동과 관련된 정규 수업 또는 방과후 활동을 하는 경우"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "465ea4afe5f9d251",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "체육시설이용요금감면",
   "howToApply": [
-    "방문신청"
+    "체육시설 직접 방문"
   ],
   "id": "gov24-O00008500001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -64,10 +66,10 @@
   "sourceId": "O00008500001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "양평공사에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 체육시설(물맑은양평종합운동장, 양평종합체육센터, 용문국민체육센터, 양서에코힐링센터) 이용료 감면",
-    "신청 기간: 상시신청"
+    "양평공사에서 관할하는 체육시설 이용요금을 감면해주는 사업입니다.",
+    "신청 기간은 상시신청입니다.",
+    "체육시설을 직접 방문하여 신청할 수 있습니다."
   ],
   "title": "체육시설 이용요금 감면",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

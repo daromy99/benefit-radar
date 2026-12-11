@@ -1,10 +1,10 @@
 {
   "agency": "경기도 양평군 수도사업소",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,23 +20,25 @@
   ],
   "documents": [],
   "eligibility": [
-    "기초생활수급자(생계 및 의료급여 수급자)",
+    "기초생활수급자 (생계 및 의료급여 수급자)",
     "다자녀가구 (만18세 미만 자녀가 3명이상인 가구)",
-    "장애인 (세대주 또는그 배우자의 장애정도가 심한 장애인)",
-    "국가유공자 (세대주 또는그 배우자가 상이등급이 5급 이상)"
+    "장애인 (세대주 또는 그 배우자의 장애정도가 심한 장애인)",
+    "국가유공자 (세대주 또는 그 배우자가 상이등급이 5급 이상)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "3b4b5aeb089dbc6c",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "상수도요금감면",
   "howToApply": [
-    "방문신청||직접입력"
+    "방문 신청: 읍면 사무소 복지팀 직접 방문",
+    "기타 방문: 필요서류 구비 후 양평군수도사업소 방문",
+    "팩스: 구비서류 첨부하여 팩스 제출"
   ],
   "id": "gov24-O00008600002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -55,10 +57,10 @@
   "sourceId": "O00008600002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 양평군 수도사업소에서 안내하는 지원사업입니다.",
-    "지원 내용: 가정용 1단계 요율의 월 10톤 이하에 해당하는 사용요금 감면",
-    "신청 기간: 상시신청"
+    "경기도 양평군 수도사업소에서 상수도요금 감면 사업을 상시 신청받습니다.",
+    "기초생활수급자, 다자녀가구, 장애인, 국가유공자 등을 대상으로 합니다.",
+    "가정용 1단계 요율의 월 10톤 이하에 해당하는 사용요금을 감면해 드립니다."
   ],
   "title": "상수도요금 감면",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

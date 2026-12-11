@@ -1,10 +1,10 @@
 {
   "agency": "경기도의료원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,24 +16,42 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "국가유공자증",
+    "국민기초생활수급자증명서"
+  ],
   "eligibility": [
     "국가유공자 본인(고인)",
-    "국민기초새활수급자 본인(고인): 생계급여, 의료급여, 주거급여, 교육급여 수급자",
-    "※ 교육급여만 받는 수급자는 감면 대상에서 제외"
+    "국민기초생활수급자 본인(고인): 생계급여, 의료급여, 주거급여, 교육급여, 보장시설 수급자"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "enrichedHash": "cba993d40f5934a5",
+  "exclusions": [
+    "교육급여만 받는 수급자는 감면 대상에서 제외",
+    "경기도의료원 장례식장을 사용하지 않은 경우 제외"
+  ],
+  "faq": [
+    {
+      "a": "장례식장 시설사용료 중 안치료와 접객실사용료에 한해 30% 감면됩니다.",
+      "q": "어떤 시설사용료가 감면되나요?"
+    },
+    {
+      "a": "경기도의료원 장례식장을 사용한 경우에 한하여 적용됩니다.",
+      "q": "어디서 이용할 수 있나요?"
+    },
+    {
+      "a": "상시신청이 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국가유공자및국민기초생활수급자장례식장비감면",
   "howToApply": [
-    "방문신청"
+    "방문하여 국가유공자증 및 국민기초생활수급자증명서 제시"
   ],
   "id": "gov24-O00045400028",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +70,10 @@
   "sourceId": "O00045400028",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도의료원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 국가유공자 및 국민기초생활수급자 장례식장비 감면",
-    "신청 기간: 상시신청"
+    "국가유공자 및 국민기초생활수급자를 대상으로 장례식장비를 감면해 주는 사업입니다.",
+    "장례식장 시설사용료 중 안치료와 접객실사용료의 30%를 감면받을 수 있습니다.",
+    "경기도의료원 장례식장을 사용한 경우에 한하여 적용되며 상시 신청이 가능합니다."
   ],
   "title": "국가유공자 및 국민기초생활수급자 장례식장비 감면",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "서민금융진흥원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -19,20 +19,21 @@
   ],
   "documents": [],
   "eligibility": [
-    "연소득 3,500만원 이하(신용점수 무관)이거나, 연소득 4,500만원 이하이면서 신용점수 하위 20% 이하이신 분"
+    "연소득 3,500만원 이하(신용점수 무관)이신 분",
+    "연소득 4,500만원 이하이면서 신용점수 하위 20% 이하이신 분"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7c9be1158bb3bc7f",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "햇살론일반",
   "howToApply": [
-    "직접입력"
+    "햇살론일반 협약기관(저축은행, 은행, 상호금융, 보험사, 캐피탈사) 앱 또는 창구에서 보증서 발급 및 대출신청"
   ],
   "id": "gov24-B55370100037",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +52,10 @@
   "sourceId": "B55370100037",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서민금융진흥원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 대출한도 : 최대 1,500만원 이내",
-    "신청 기간: 상시신청"
+    "서민금융진흥원의 햇살론일반은 상시신청이 가능합니다.",
+    "대출한도는 최대 1,500만원 이내입니다.",
+    "신청방법은 햇살론일반 협약기관 앱 또는 창구에서 보증서 발급 및 대출신청을 진행합니다."
   ],
   "title": "햇살론일반",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

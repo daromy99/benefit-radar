@@ -1,10 +1,10 @@
 {
   "agency": "교육부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,26 +16,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "인터넷 신청 시: 해당 내용 참조",
+    "방문 신청 시: 신청서, 소득·재산 신고서, 소득·재산 확인서류, 금융 정보 등 제공 동의서(관할 읍면동 주민센터 문의)"
+  ],
   "eligibility": [
     "저소득층 수급 자격자(기초, 한 부모, 법정 차상위)인 학생",
     "가구의 소득인정액이 시도교육청별 지원기준에 해당하는 학생",
-    "※ 소득 인정액은 시ㆍ도별로 상이함(관할 교육청으로 문의)",
-    "학교별 학교장 추천이 결정된 학생 등",
-    "현재 전국적으로 무상급식(점심)이 실시되고 있어, 저소득층 대상 교육비 지원(급식비) 여부에 대한 구체적인 내용은 반드시 해당 시도교육청에 문의하여 확인"
+    "학교별 학교장 추천이 결정된 학생 등"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "35ef552afc0c5bf0",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "소득 인정액은 시ㆍ도별로 상이하므로 관할 교육청으로 문의해야 합니다.",
+      "q": "소득 인정액 기준은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "학교급식비지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "읍면동 주민센터 방문 또는 온라인 신청"
   ],
   "id": "gov24-GES000000140",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +64,10 @@
   "sourceId": "GES000000140",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "교육부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 학기 중 보호자가 부담할 급식비(중식비) 지원",
-    "신청 기간: 상시신청"
+    "학기 중 보호자가 부담해야 하는 급식비를 지원합니다.",
+    "저소득층 수급 자격자, 소득인정액 기준 해당 학생, 학교장 추천 학생 등을 대상으로 합니다.",
+    "상시 신청이 가능하며 읍면동 주민센터 방문 또는 온라인으로 신청할 수 있습니다."
   ],
   "title": "학교급식비 지원",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

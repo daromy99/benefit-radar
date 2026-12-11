@@ -1,10 +1,10 @@
 {
   "agency": "하남도시공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,7 +16,12 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "국가유공자: 국가유공자 혼인관계증명서",
+    "의사상자: 의사상자 증명서",
+    "장기등·인체조직 기증자: 생명나눔증서, 인체조직기증확인서(국립장기조직혈액관리원 발급)",
+    "사용료 면제나 감면사유를 증명할 수 있는 서류 등"
+  ],
   "eligibility": [
     "사망일 현재 하남시에 주민등록을 두고 거주하다 사망한 사람",
     "국민기초생활수급자",
@@ -24,18 +29,18 @@
     "의사상자",
     "장기등·인체조직 기증자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "ca7698bbcf04cd88",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장사시설이용요금감면",
   "howToApply": [
-    "방문신청"
+    "하남시 마루공원에 직접 방문하여 신청합니다."
   ],
   "id": "gov24-O00011300001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +59,10 @@
   "sourceId": "O00011300001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "하남도시공사에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 장례식장 이용료 감면(빈소이용료50%, 안치실이용료20%)",
-    "신청 기간: 상시신청"
+    "하남도시공사는 장사시설 이용요금 감면 사업을 상시 신청받고 있습니다.",
+    "장례식장 이용료 및 봉안당 이용료를 감면 또는 면제받을 수 있습니다.",
+    "자세한 감면 대상 및 구비 서류는 공식 공고에서 최종 확인이 필요합니다."
   ],
   "title": "장사시설 이용요금 감면",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

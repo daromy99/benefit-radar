@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도영월의료원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,22 +20,32 @@
   ],
   "documents": [],
   "eligibility": [
-    "영월권내 협약된 사회복지시설(노인요양 시설)입소자 중",
+    "영월권내 협약된 사회복지시설(노인요양 시설)입소자",
     "국민기초생활보장 수급자",
     "건강보험 가입자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4b367f4b32920714",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "개인 신청은 불필요하며 시설에서 신청합니다.",
+      "q": "개인적으로 직접 신청해야 하나요?"
+    },
+    {
+      "a": "외래 및 입원 진료비 본인부담금을 지원하며 비급여는 제외됩니다.",
+      "q": "지원되는 진료비의 범위는 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "협약사회복지기관진료비지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청 불필요",
+    "시설에서 신청"
   ],
   "id": "gov24-O00037600009",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -55,10 +65,10 @@
   "sourceId": "O00037600009",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도영월의료원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 외래 및 입원 진료비 본인부담금 100%지원(비급여 제외)",
-    "신청 기간: 별도의 신청절차가 없음"
+    "영월권 내 협약된 사회복지시설(노인요양 시설) 입소자를 대상으로 진료비를 지원합니다.",
+    "국민기초생활보장 수급자는 외래 및 입원 진료비 본인부담금을 100% 지원합니다(비급여 제외).",
+    "건강보험 가입자는 외래 및 입원 진료비 본인부담금을 20% 지원합니다(비급여 제외)."
   ],
   "title": "협약 사회복지기관 진료비 지원",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

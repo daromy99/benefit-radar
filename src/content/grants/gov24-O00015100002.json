@@ -1,10 +1,10 @@
 {
   "agency": "경상북도개발공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,22 +17,25 @@
     "cash",
     "loan"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "분양계약자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a4b6e85e6d95242f",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "분양대금금융기관협약대출",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "융자추천서 발급 직접 방문하여 신청"
   ],
   "id": "gov24-O00015100002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +54,10 @@
   "sourceId": "O00015100002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도개발공사에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 분양계약자에게 분양대금 금융기관 협약 대출",
-    "신청 기간: 상시신청"
+    "경상북도개발공사에서 분양계약자를 대상으로 분양대금 금융기관 협약대출을 지원합니다.",
+    "상시신청으로 진행되며 융자추천서를 통한 은행 대출을 지원합니다.",
+    "신청방법은 융자추천서 발급을 위해 직접 방문하여 신청하면 됩니다."
   ],
   "title": "분양대금 금융기관 협약대출",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

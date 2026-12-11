@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 제천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,33 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "국민기초생활 보장법 제7조제1항제1호 및 제3호에 따른 생계급여, 의료급여 수급자",
-    "생계급여 또는 의료급여 중 하나만 있어도 신청 가능"
+  "documents": [
+    "수급자 증명서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "국민기초생활 보장법 제7조제1항제1호 및 제3호에 따른 생계급여, 의료급여 수급자 (생계급여 또는 의료급여 중 하나만 있어도 신청 가능)"
+  ],
+  "enrichedHash": "f0a05ff68cd40407",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "가정용 5톤에 해당하는 수도요금을 감면하며, 사용량이 5톤 미만인 경우에는 실제 사용량을 감면합니다.",
+      "q": "수도요금은 얼마나 감면되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "상수도요금감면생계급여의료급여수급자",
   "howToApply": [
-    "방문신청"
+    "주소지 읍면동 행정복지센터 방문 신청"
   ],
   "id": "gov24-O00034600003",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +61,10 @@
   "sourceId": "O00034600003",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 제천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○저소득세대 수도요금 감면",
-    "신청 기간: 상시신청"
+    "충청북도 제천시에서 생계급여 및 의료급여 수급자를 대상으로 상수도요금을 감면합니다.",
+    "국민기초생활 보장법에 따른 생계급여 또는 의료급여 수급자라면 신청할 수 있습니다.",
+    "가정용 5톤에 해당하는 수도요금을 감면하며, 사용량이 5톤 미만이면 실제 사용량만큼 감면됩니다."
   ],
   "title": "상수도요금 감면(생계급여, 의료급여수급자)",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

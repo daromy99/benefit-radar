@@ -1,10 +1,10 @@
 {
   "agency": "인천교통공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,34 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "정기권 사용자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "0c5a25d389756e7a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "수도권 지하철 이용료 감면으로 30일 이내 60회 사용할 수 있습니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "도시철도요금감면정기권",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "정기권 카드(별도 구매)에 종별 충전 사용"
   ],
   "id": "gov24-O00026100006",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +62,10 @@
   "sourceId": "O00026100006",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천교통공사에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 수도권 지하철 이용료 감면 (30일 이내 60회 사용)",
-    "신청 기간: 상시신청"
+    "인천교통공사에서 도시철도 요금 감면(정기권) 사업을 안내합니다.",
+    "수도권 지하철을 30일 이내 60회 사용할 수 있는 정기권 이용료 감면을 지원합니다.",
+    "상시 신청이 가능하며 방문을 통해 신청할 수 있습니다."
   ],
   "title": "도시철도 요금 감면(정기권)",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

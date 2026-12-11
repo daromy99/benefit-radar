@@ -1,10 +1,10 @@
 {
   "agency": "고양문화재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,35 @@
   ],
   "documents": [],
   "eligibility": [
-    "국가유공자, 장애인, 중증장애인(보호자 1인 포함)"
+    "국가유공자",
+    "장애인",
+    "중증장애인(보호자 1인 포함)",
+    "「장애인복지법」에 의한 장애인복지카드 소지자",
+    "「국가유공자 등 예우 및 지원에 관한 법률」 에 의한 국가유공자증 소지자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d73c7b701db601e7",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "미술관 기획전시 입장료 무료입니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "사회적약자미술관입장료면제",
   "howToApply": [
-    "기타 온라인신청||방문신청||직접입력"
+    "온라인 신청 : www.artgy.or.kr",
+    "방문 신청",
+    "전화 예매(1577-7766)"
   ],
   "id": "gov24-O00046400018",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +65,10 @@
   "sourceId": "O00046400018",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "고양문화재단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 미술관 기획전시 입장료 무료",
-    "신청 기간: 상시신청"
+    "고양문화재단에서 사회적약자를 위한 미술관 입장료 면제 사업을 상시 신청받습니다.",
+    "국가유공자와 장애인 및 중증장애인(보호자 1인 포함)을 대상으로 미술관 기획전시 입장료를 무료로 지원합니다.",
+    "온라인, 방문, 전화예매를 통해 신청할 수 있으며 구비서류는 해당없습니다."
   ],
   "title": "사회적약자 미술관 입장료 면제",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 군산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -24,18 +24,30 @@
     "「장애인복지법」에 따른 장애의 정도가 심한 장애인",
     "2명 이상의 자녀를 둔 가정 중 막내가 18세 이하인 가정(주민등록등본상 동일 세대원인 경우에 한함)"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "enrichedHash": "edb94bd04ad7e453",
+  "exclusions": [
+    "위 감면대상자의 상수도요금 중복감면 불가"
+  ],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "신청 후 익월 요금부터 감면됩니다.",
+      "q": "요금 감면은 언제부터 적용되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "상수도요금감면",
   "howToApply": [
-    "방문신청||직접입력"
+    "방문 신청: 주소지 읍·면·동 주민센터 또는 시청 수도과",
+    "팩스 신청: 063-454-6043"
   ],
   "id": "gov24-O00029000001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +66,10 @@
   "sourceId": "O00029000001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 군산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 가구당 월 사용요금에서 가정용 3㎥(톤)에 해당하는 요금 감면",
-    "신청 기간: 상시신청"
+    "전북특별자치도 군산시에서 상수도요금 감면 사업을 상시 신청받습니다.",
+    "가구당 월 사용요금에서 가정용 3㎥(톤)에 해당하는 요금을 감면해 줍니다.",
+    "방문 또는 팩스를 통해 신청할 수 있으며, 감면대상자의 상수도요금 중복감면은 불가합니다."
   ],
   "title": "상수도요금 감면",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

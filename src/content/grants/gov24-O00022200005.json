@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시강동구도시관리공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,7 +18,10 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "구획이용신청서 및 차량등록증 사본",
+    "할인대상 증빙서류"
+  ],
   "eligibility": [
     "국가유공자",
     "장애인",
@@ -32,18 +35,32 @@
     "병역명문가",
     "의사상자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "db113e696b12e696",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "80% 할인(장애인, 국가유공자, 고엽제후유의증 환자, 독립유공자, 참전유공자, 의사상자), 50% 할인(5.18민주유공자, 보훈보상대상자, 장기기증자, 경형자동차 및 저공해차량, 서울시 다둥이 행복카드 소지자), 20% 할인(병역명문가 예우대상자)이 적용됩니다.",
+      "q": "주차요금 감면율은 어떻게 되나요?"
+    },
+    {
+      "a": "2건 이상의 주차요금 감면 사유에 해당하는 때에는 감면비율 높은 하나만을 적용합니다.",
+      "q": "감면 사유가 여러 개이면 중복 적용되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "강동구거주자우선주차주차요금감면서비스",
   "howToApply": [
-    "기타 온라인신청"
+    "온라인 접수",
+    "구획 배정 시 해당 증빙서류 제출"
   ],
   "id": "gov24-O00022200005",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -62,10 +79,10 @@
   "sourceId": "O00022200005",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시강동구도시관리공단에서 안내하는 지원사업입니다.",
-    "지원 내용: 주차요금 감면 ",
-    "신청 기간: 상시신청"
+    "강동구 거주자우선주차 주차요금 감면 서비스를 상시 신청할 수 있습니다.",
+    "국가유공자, 장애인, 다자녀, 저공해자동차 등 대상에 따라 20%에서 80까지 주차요금을 할인받을 수 있습니다.",
+    "2건 이상의 감면 사유에 해당할 경우 감면 비율이 높은 하나만 적용됩니다."
   ],
   "title": "강동구  거주자우선주차 주차요금 감면 서비스",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

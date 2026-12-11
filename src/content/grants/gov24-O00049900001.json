@@ -1,10 +1,10 @@
 {
   "agency": "성남시의료원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,21 @@
   ],
   "documents": [],
   "eligibility": [
-    "의료급여대상자, 차상위 등 경제적 취약 환자"
+    "의료급여대상자",
+    "차상위 등 경제적 취약 환자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "427cdcdec8125655",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "취약환자의료비감면",
   "howToApply": [
-    "방문신청"
+    "성남시의료원 의료사회복지실 방문 상담"
   ],
   "id": "gov24-O00049900001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +51,10 @@
   "sourceId": "O00049900001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "성남시의료원에서 안내하는 지원사업입니다.",
-    "지원 내용: 의료비 지원(감면)",
-    "신청 기간: 상시신청"
+    "성남시의료원에서 취약환자를 대상으로 의료비 감면을 지원합니다.",
+    "의료급여대상자 및 차상위 등 경제적 취약 환자가 신청할 수 있습니다.",
+    "상시로 신청이 가능하며 성남시의료원 의료사회복지실에 방문하여 상담 후 신청할 수 있습니다."
   ],
   "title": "취약환자 의료비 감면",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

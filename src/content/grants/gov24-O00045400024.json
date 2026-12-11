@@ -1,10 +1,10 @@
 {
   "agency": "경기도의료원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,39 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "의뢰공문"
+  ],
   "eligibility": [
     "경기도장애인복지연합회 의뢰 장애인",
-    "연간 10명 지원"
+    "연간 10명 지원",
+    "경기도의료원에서 진료를 받은 경우에 한하여 적용됨"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "2add0704aacc1c31",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "입원 본인부담금 100% 감면입니다.",
+      "q": "지원 내용은 무엇인가요?"
+    },
+    {
+      "a": "의뢰공문이 필요합니다.",
+      "q": "어떤 서류가 필요한가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인입원비감면",
   "howToApply": [
-    "직접입력"
+    "진료 전 의뢰공문 발송"
   ],
   "id": "gov24-O00045400024",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +67,10 @@
   "sourceId": "O00045400024",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도의료원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 경기도장애인복지시설연합회 의뢰 장애인 입원비 감면",
-    "신청 기간: 상시신청"
+    "경기도의료원은 경기도장애인복지시설연합회 의뢰 장애인을 대상으로 입원비를 감면합니다.",
+    "입원 본인부담금 100%를 감면하며 연간 10명을 지원합니다.",
+    "상시 신청이 가능하며 경기도의료원에서 진료를 받은 경우에 한하여 적용됩니다."
   ],
   "title": "경기도 장애인 입원비 감면",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

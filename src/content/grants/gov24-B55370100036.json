@@ -1,10 +1,10 @@
 {
   "agency": "서민금융진흥원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,23 +17,33 @@
     "cash",
     "loan"
   ],
-  "documents": [],
-  "eligibility": [
-    "① 직업안정기관의 알선을 받아 1개월 이내 취업한 신용회복지원자(서민금융진흥원, 신용회복위원회, 한국자산관리공사의 채무조정 약정자) 또는",
-    "② 정부 취업지원 프로그램 이수 후 자력 취업한 신용회복지원자"
+  "documents": [
+    "취업성공수당 지급 신청서(별지 제6호 서식)",
+    "근로계약서 사본",
+    "재직증명서(재직기간 명시)",
+    "신분증 사본",
+    "3개월 간 급여명세서 또는 3개월 간 급여 입금내역이 있는 통장 사본",
+    "취업성공수당을 지급 받을 본인 명의 통장사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "직업안정기관의 알선을 받아 1개월 이내 취업한 신용회복지원자(서민금융진흥원, 신용회복위원회, 한국자산관리공사의 채무조정 약정자)",
+    "정부 취업지원 프로그램 이수 후 자력 취업한 신용회복지원자"
+  ],
+  "enrichedHash": "65b1613f91f01418",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "서민금융진흥원취업성공수당",
   "howToApply": [
-    "방문신청||직접입력"
+    "온라인 구직신청(kinfa.or.kr/cyber/job/agrSeekJob.do) 후 배정되는 담당 직업상담사에게 신청",
+    "1단계 : 홈페이지에서 필수서식 다운 받아 작성 및 추가 서류 준비",
+    "2단계 : 담당직업상담사에게 방문, 팩스, 이메일 신청",
+    "3단계 : 서류 보완 등 작업 거쳐 최종 원본 서금원 본사로 송부"
   ],
   "id": "gov24-B55370100036",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +62,10 @@
   "sourceId": "B55370100036",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서민금융진흥원에서 안내하는 지원사업입니다.",
-    "지원 내용: 취업성공수당 최대 50만원 지금(취업일로부터 3개월 경과 후 1회 지급)",
-    "신청 기간: 상시신청"
+    "서민금융진흥원 취업성공수당은 취업일로부터 3개월 경과 후 최대 50만 원을 1회 지급합니다.",
+    "직업안정기관 알선 또는 정부 취업지원 프로그램 이수 후 자력 취업한 신용회복지원자가 신청할 수 있습니다.",
+    "상시 신청이 가능하며 온라인 구직신청 후 담당 직업상담사를 통해 신청할 수 있습니다."
   ],
   "title": "서민금융진흥원 취업성공수당",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경기도 남양주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "감면 신청서(주민센터)",
+    "주민등록등본상 세대주(원)이 대리 방문 시: 방문자 신분증, 감면 신청서(주민센터)",
+    "제3자 대리 방문 시: 방문자 신분증, 위임자 신분증, 위임장, 감면 신청서(주민센터)"
+  ],
   "eligibility": [
     "중증장애인 가구",
     "「장애인복지법」에 따라 등록된 장애의 정도가 심한 장애인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "03ae29ab53c24c73",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "가정용 수도 월 사용량에서 최대 10톤에 해당하는 요금을 감면하며, 월 사용량이 10톤 미만일 경우 기본요금만 부과됩니다.",
+      "q": "수도요금은 얼마나 감면되나요?"
+    },
+    {
+      "a": "남양주시 홈페이지에서 분야별 정보(상하수도) → 요금조회 → 고객번호 입력 후 조회하기를 통해 확인할 수 있습니다.",
+      "q": "감면 내역은 어떻게 확인할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "수도요금감면중증장애인",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "중증장애인 주민등록지 읍면동사무소 사회복지팀(복지상담팀) 방문 신청",
+    "신청일 기준 익월 고지서부터 감면 적용"
   ],
   "id": "gov24-O00005900003",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +66,10 @@
   "sourceId": "O00005900003",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 남양주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 중증장애인 가구에 대해 가정용 수도요금 감면",
-    "신청 기간: 상시신청"
+    "경기도 남양주시의 중증장애인 가구를 위한 가정용 수도요금 감면 사업입니다.",
+    "가정용 수도 월 사용량에서 최대 10톤에 해당하는 요금을 감면합니다.",
+    "상시 신청이 가능하며 주민등록지 읍면동사무소 사회복지팀(복지상담팀)에 방문하여 신청할 수 있습니다."
   ],
   "title": "수도요금 감면(중증장애인)",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

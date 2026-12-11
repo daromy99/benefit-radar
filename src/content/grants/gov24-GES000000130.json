@@ -1,10 +1,10 @@
 {
   "agency": "교육부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,41 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "국민기초생활 보장 수급자(교육급여), 한부모가족 보호 대상자(법정한부모), 법정 차상위계층(차상위 자활, 본인 부담 경감, 장애수당 대상자 등)",
-    "기타 저소득층 : 저소득층 가정(통상 중위소득 50~80% 내외)에 교육비 지원 신청을 받아, 예산 범위 내에서 대상자 선정(시도별로 대상 범위가 다르므로 해당 시도교육청 확인 요망)"
+  "documents": [
+    "신청서",
+    "소득.재산 신고서",
+    "소득.재산 확인서류",
+    "금융 정보 등 제공동의서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "국민기초생활 보장 수급자(교육급여)",
+    "한부모가족 보호 대상자(법정한부모)",
+    "법정 차상위계층(차상위 자활, 본인 부담 경감, 장애수당 대상자 등)",
+    "기타 저소득층(저소득층 가정 중위소득 50~80% 내외, 예산 범위 내 선정)",
+    "저소득층 수급 자격 보유자 또는 가구의 소득 인정액이 지원 기준에 해당하는 학생"
+  ],
+  "enrichedHash": "b76250fdffb9d3fc",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "입학금, 수업료, 학교운영지원비를 지원합니다.",
+      "q": "어떤 비용을 지원받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "고교학비지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "읍면동 주민센터 방문 신청",
+    "온라인 신청(복지로 누리집 또는 교육비원클릭시스템)"
   ],
   "id": "gov24-GES000000130",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +69,10 @@
   "sourceId": "GES000000130",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "교육부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 고등학교 학비 : 입학금, 수업료, 학교운영지원비",
-    "신청 기간: 상시신청"
+    "교육부가 무상교육 제외학교에 재학 중인 학생을 대상으로 고교학비를 지원합니다.",
+    "입학금, 수업료, 학교운영지원비가 지원 항목에 포함됩니다.",
+    "상시 신청이 가능하며 방문 또는 온라인으로 접수할 수 있습니다."
   ],
   "title": "고교학비 지원",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

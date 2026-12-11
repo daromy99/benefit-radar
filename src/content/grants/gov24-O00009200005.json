@@ -1,10 +1,10 @@
 {
   "agency": "오산시시설관리공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,7 +18,11 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신분증(주민등록증, 복지카드, 국가요공자증)",
+    "진단서",
+    "필요시 장애정도 결정서, 장애정도심사결과 추가안내문"
+  ],
   "eligibility": [
     "장애정도가 심한 장애에 해당하는 사람으로서 에 해당하는 사람",
     "국가유공자 상이등급 3급 이상에 해당하는 사람",
@@ -27,18 +31,24 @@
     "상기 대상자를 제외한 장애인 또는 국가유공자",
     "65세 이상, 임산부, 일시적으로 휠체어를 이용하거나 재활치료를 받는 사람"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "60a87a5537789f9d",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "기본 1회 탑승 10km 이내 1,500원이며, 추가 10km 초과 시 5km당 100원이 부과됩니다. 유료도로 통행료는 무료이고 주차요금은 이용자 부담입니다.",
+      "q": "이용요금은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "교통약자이동지원",
   "howToApply": [
-    "방문신청||직접입력"
+    "특별교통수단: 홈페이지(https://ggsts.gg.go.kr/), 앱(경기도광역이동지원시스템), 문자접수(1666-0420), 전화(1666-0420), 음성인식ARS(1555-0420), 시내요금 직통전화(031-857-0420) 이용",
+    "대체수단: 전화(031-378-7816) 이용"
   ],
   "id": "gov24-O00009200005",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -57,10 +67,10 @@
   "sourceId": "O00009200005",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "오산시시설관리공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 교통약자 차량 이동지원서비스",
-    "신청 기간: 상시신청"
+    "교통약자를 위한 차량 이동지원서비스를 제공합니다.",
+    "신청 기간은 상시신청입니다.",
+    "특별교통수단 및 대체수단으로 나누어 운영됩니다."
   ],
   "title": "교통약자 이동지원",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

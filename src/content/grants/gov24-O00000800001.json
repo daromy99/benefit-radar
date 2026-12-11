@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 동해시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "상하수도요금감면신청서",
+    "주민등록등본 (다자녀 감면 시)",
+    "기초생활수급자증명서 (기초생활수급자 감면 시)"
+  ],
   "eligibility": [
     "국민기초생활수급자",
-    "다자녀 가구"
+    "다자녀 가구 (2자녀, 3자녀 이상)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5617d297215adf7b",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "상하수도요금감면",
   "howToApply": [
-    "방문신청"
+    "행정복지센터 및 동해시청 민원실 8번창구 방문 신청"
   ],
   "id": "gov24-O00000800001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +57,10 @@
   "sourceId": "O00000800001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 동해시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 서비스내용 ",
-    "신청 기간: 상시신청"
+    "동해시에서 국민기초생활수급자와 다자녀 가구를 대상으로 상하수도요금을 감면합니다.",
+    "기초생활수급자는 10세제곱미터까지, 다자녀 가구는 자녀수에 따라 5세제곱미터 또는 12세제곱미터까지 감면받을 수 있습니다.",
+    "상시로 행정복지센터 및 동해시청 민원실에 방문하여 신청할 수 있습니다."
   ],
   "title": "상하수도요금 감면",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

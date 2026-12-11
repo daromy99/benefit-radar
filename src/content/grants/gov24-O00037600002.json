@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도영월의료원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "주민등록증",
+    "북한이탈주민등록확인서"
+  ],
   "eligibility": [
     "다문화가정 지원센터에서 의뢰한 결혼이민자 및 가족, 새터민",
     "영월경찰서에서 의뢰한 새터민"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "26865a0f2c807730",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "소외계층의료서비스",
   "howToApply": [
-    "방문신청"
+    "지원대상자가 직접 의뢰하여 방문 신청",
+    "각 외래 진료과에서 해당 대상자의 입원 및 수술 치료 필요 시 공공의료팀으로 문의"
   ],
   "id": "gov24-O00037600002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +55,10 @@
   "sourceId": "O00037600002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도영월의료원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 다문화가족 지원센터(새터민, 결혼이민자) 지원",
-    "신청 기간: 상시신청"
+    "강원특별자치도영월의료원에서 소외계층 의료서비스를 상시 신청받습니다.",
+    "결혼이민자 및 가족, 새터민을 대상으로 진료비와 건강검진을 지원합니다.",
+    "주민등록증 또는 북한이탈주민등록확인서를 지참하여 방문 신청할 수 있습니다."
   ],
   "title": "소외계층 의료서비스",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "서민금융진흥원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -21,22 +21,33 @@
   ],
   "documents": [],
   "eligibility": [
-    "1. 연 가처분소득 600만원 이상",
-    "2. 신용평점 하위 50% 이하 (NICE 또는 KCB 중 낮은 평점 기준)",
-    "3. 햇살론카드 필수교육 이수 또는 서금원 자영업 컨설팅 이수(택 1)"
+    "연 가처분소득 600만원 이상",
+    "신용평점 하위 50% 이하 (NICE 또는 KCB 중 낮은 평점 기준)",
+    "햇살론카드 필수교육 이수 또는 서금원 자영업 컨설팅 이수(택 1)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "2984b5742e6e289d",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "월 최대 500만원 이내입니다.",
+      "q": "보증한도는 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "소상공인특례햇살론카드",
   "howToApply": [
-    "직접입력"
+    "필수 금융교육 또는 자영업 컨설팅 이수",
+    "서민금융진흥원 APP 또는 서민금융통합지원센터에서 보증신청 및 약정체결",
+    "협약 카드사(롯데, 우리, 현대, 국민, 삼성, 신한, 하나, 농협카드) 앱을 통한 카드신청"
   ],
   "id": "gov24-B55370100041",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -55,10 +66,10 @@
   "sourceId": "B55370100041",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서민금융진흥원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 보증한도 : 월 최대 500만원 이내",
-    "신청 기간: 상시신청"
+    "소상공인을 대상으로 월 최대 500만원 이내의 보증한도를 지원합니다.",
+    "연 가처분소득 600만원 이상이면서 신용평점 하위 50% 이하인 분들이 신청할 수 있습니다.",
+    "필수 금융교육 또는 자영업 컨설팅을 이수한 후 서민금융진흥원 APP 및 센터, 협약 카드사를 통해 신청할 수 있습니다."
   ],
   "title": "소상공인 특례 햇살론카드",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

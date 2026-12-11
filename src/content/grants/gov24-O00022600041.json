@@ -1,10 +1,10 @@
 {
   "agency": "광진구시설관리공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,24 +16,40 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "제대군인증 또는 제대군인확인서",
+    "신분증"
+  ],
   "eligibility": [
     "군 복무를 직업으로 한 제대군인 본인",
-    "지역 범위: 광진문화예술회관, 광진구민체육센터, 중곡문화체육센터, 자양문화체육센터 등 공단 문화·체육시설 이용자",
-    "제외대상: 증빙서류를 제출하지 않거나 해당 프로그램이 감면 제외 프로그램인 경우"
+    "광진문화예술회관, 광진구민체육센터, 중곡문화체육센터, 자양문화체육센터 등 공단 문화·체육시설 이용자"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "enrichedHash": "c903782ba9c5585d",
+  "exclusions": [
+    "증빙서류를 제출하지 않는 경우",
+    "해당 프로그램이 감면 제외 프로그램인 경우",
+    "다른 할인과 중복 적용하는 경우"
+  ],
+  "faq": [
+    {
+      "a": "상시신청이며, 각 강좌·시설의 접수기간 중 신청할 수 있습니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "다른 할인과 중복 적용되지 않습니다.",
+      "q": "다른 할인과 중복 적용이 가능한가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "문화체육시설이용요금감면제대군인",
   "howToApply": [
-    "방문신청"
+    "광진구통합예약시스템(https://booking.gwangjin.or.kr/)에 회원가입 및 로그인 후 해당 강좌 또는 시설을 신청합니다.",
+    "이용하려는 문화·체육시설 접수처에서 증빙서류를 제시하여 감면을 신청합니다."
   ],
   "id": "gov24-O00022600041",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +68,10 @@
   "sourceId": "O00022600041",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "광진구시설관리공단에서 안내하는 지원사업입니다.",
-    "지원 내용: 광진구시설관리공단 문화·체육시설 이용자가 제대군인 요건을 충족하는 경우 해당 강좌 또는 시설 이용료의 30%를 감면하는 서비스입니다.",
-    "신청 기간: 상시신청"
+    "광진구시설관리공단 문화·체육시설 이용자가 제대군인 요건을 충족하면 이용료의 30%를 감면합니다.",
+    "군 복무를 직업으로 한 제대군인 본인이 신청할 수 있습니다.",
+    "상시신청 가능하며 강좌 수강 신청 후 방문하여 감면을 신청합니다."
   ],
   "title": "문화체육시설 이용요금  감면(제대군인)",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

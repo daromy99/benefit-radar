@@ -1,10 +1,10 @@
 {
   "agency": "여주도시공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,24 +16,40 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "감면 사유를 증명하는 서류"
+  ],
   "eligibility": [
     "생계, 의료급여 수급자(의료급여 특례자 제외)",
     "국가유공자 본인, 배우자",
-    "무연고 사망자"
+    "무연고 사망자",
+    "장기등 및 인체조직 기증자",
+    "사망 당시 추모공원이 소재한 법정리에 주민등록상의 주소를 둔 자를 추모공원에 안치하고자 하는 경우",
+    "부양자의 부모",
+    "병역명문가 예우에 관한 조례에 따른 우대 대상자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4583ee563c5d6e02",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "감면 사유가 중복되는 경우 감면액이 가장 많은 하나의 감면만을 적용합니다.",
+      "q": "감면 사유가 중복되면 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "사회적약자대상자연장표지석지원",
   "howToApply": [
-    "방문신청"
+    "관련 서류 작성 및 증빙 제출",
+    "방문 신청"
   ],
   "id": "gov24-O00008800003",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +68,10 @@
   "sourceId": "O00008800003",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "여주도시공사에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 전액감면(사용료,관리비 전액)",
-    "신청 기간: 상시신청"
+    "여주도시공사에서 사회적 약자를 대상으로 자연장 표지석 지원 사업을 진행합니다.",
+    "지원 대상에 따라 사용료와 관리비 전액 감면, 사용료 전액 감면, 또는 사용료의 2분의 1 감면 혜택이 제공됩니다.",
+    "신청은 상시 가능하며 관련 서류 작성 및 증빙을 제출하여 방문 신청해야 합니다."
   ],
   "title": "사회적 약자 대상 자연장 표지석 지원",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경기도 남양주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,24 +16,41 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "감면 신청서(주민센터)",
+    "주민등록등본상 세대주(원)이 대리 방문 시: 방문자 신분증, 감면 신청서(주민센터)"
+  ],
   "eligibility": [
-    "국민기초생활수급자",
-    "「국민기초생활 보장법」에 따른 수급자",
+    "국민기초생활수급자 (\"국민기초생활 보장법\"에 따른 수급자)"
+  ],
+  "enrichedHash": "861424e486232b43",
+  "exclusions": [
     "차상위계층은 해당대상 아님"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "차상위계층은 해당 대상이 아닙니다.",
+      "q": "차상위계층도 수도요금 감면을 받을 수 있나요?"
+    },
+    {
+      "a": "월 사용량이 10톤 미만일 경우 기본요금만 부과됩니다.",
+      "q": "월 사용량이 10톤 미만인 경우에는 어떻게 요금이 부과되나요?"
+    },
+    {
+      "a": "신청일 기준 익월 고지분부터 감면 적용됩니다.",
+      "q": "수도요금 감면은 언제부터 적용되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "수도요금감면기초생활수급자",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "기초생활수급자 주민등록지 읍면동사무소 사회복지팀(복지상담팀) 직접 방문 신청"
   ],
   "id": "gov24-O00005900002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +69,10 @@
   "sourceId": "O00005900002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 남양주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 기초생활수급자 가구에 대해 가정용 수도요금 감면",
-    "신청 기간: 상시신청"
+    "경기도 남양주시에서 기초생활수급자 가구를 대상으로 가정용 수도요금을 감면합니다.",
+    "가정용 수도 월 사용량에서 최대 10톤에 해당하는 요금을 감면합니다.",
+    "상시로 신청할 수 있으며, 주민등록지 읍면동사무소에 방문하여 신청합니다."
   ],
   "title": "수도요금 감면(기초생활수급자)",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

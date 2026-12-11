@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 충주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,40 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "국민기초생활보장법의 생계.의료급여수급자, 다자녀가구, 한부모 및 두명이상 자녀를 둔 가구,심한장애인,국가보훈대장자,독립유공자, 병역명문가"
+  "documents": [
+    "신분증",
+    "해당증명서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "국민기초생활보장법의 생계·의료급여수급자",
+    "다자녀가구",
+    "한부모 및 두 명이상 자녀를 둔 가구",
+    "심한장애인",
+    "국가보훈대상자",
+    "독립유공자",
+    "병역명문가"
+  ],
+  "enrichedHash": "01f51c6d68a2bb37",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "가구당 월 사용량에서 가정용 5톤에 해당하는 금액을 감면하며, 5톤 미만시 실제 사용량 또는 평균 사용량을 감면합니다.",
+      "q": "지원 내용은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "하수도요금감면",
   "howToApply": [
-    "방문신청"
+    "충주시 하수과 방문 신청 (증빙서류 제출 요함, 상수도 수용가는 별도신청 불요)"
   ],
   "id": "gov24-O00035500001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +70,10 @@
   "sourceId": "O00035500001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 충주시에서 안내하는 지원사업입니다.",
-    "지원 내용: 가구당 월 사용량에서 가정용 5톤에 해당하는 금액 감면(5톤 미만시 실제 사용량 또는 평균 사용량 감면)",
-    "신청 기간: 상시신청"
+    "충청북도 충주시에서 하수도요금 감면 사업을 상시 신청받습니다.",
+    "가구당 월 사용량에서 가정용 5톤에 해당하는 금액을 감면해 드립니다.",
+    "방문 신청 시 신분증과 해당 증빙서류를 제출해야 합니다."
   ],
   "title": "하수도요금 감면",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

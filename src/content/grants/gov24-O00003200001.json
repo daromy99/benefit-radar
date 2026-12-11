@@ -1,10 +1,10 @@
 {
   "agency": "경기평택항만공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,22 +18,32 @@
   ],
   "documents": [],
   "eligibility": [
-    "선사 : 평택항을 이용하여 해당 기간 1,000 TEU 이상 물동량 처리 업체",
-    "포워더 : 평택항을 이용하여 해당 기간 1,000 TEU 이상 물동량 처리 업체",
-    "항로증개설 : 해당기간 내 항로 개설선사로 주1항차 이상 정기운항노선(지급일 시점 기준 최소 6개월 이상 연속 취항 실적이 있는 업체에 지급)"
+    "평택항을 이용하여 해당 기간 1,000 TEU 이상 물동량을 처리한 선사",
+    "평택항을 이용하여 해당 기간 1,000 TEU 이상 물동량을 처리한 포워더",
+    "해당 기간 내 항로를 개설한 선사로 주 1항차 이상 정기운항노선(지급일 시점 기준 최소 6개월 이상 연속 취항 실적이 있는 업체)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e18caa65d5457121",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청이 가능하며, 매년 11월 1일 ~ 말일에 신청 접수가 진행됩니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "매년 12월 말 이전 수령업체에 인센티브가 지급됩니다.",
+      "q": "인센티브는 언제 지급되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "평택항화물유치인센티브지원",
   "howToApply": [
-    "직접입력"
+    "이메일(hspark@gppc.or.kr) 접수",
+    "우편 접수(경기도 평택시 포승읍 평택항만길 73 평택항 마린센터 10층)"
   ],
   "id": "gov24-O00003200001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +62,10 @@
   "sourceId": "O00003200001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기평택항만공사에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 화물인센티브 지급총액 (10억) : 경기도비 지급",
-    "신청 기간: 상시신청"
+    "평택항 활성화를 위해 선사와 포워더 등을 대상으로 화물유치 인센티브를 지원합니다.",
+    "총 10억 원의 경기도비가 투입되며, 선사·포워더·항로증개설 등에 각각 배분됩니다.",
+    "신청은 상시 가능하며 이메일 또는 우편으로 접수할 수 있습니다."
   ],
   "title": "평택항 화물유치 인센티브 지원",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }

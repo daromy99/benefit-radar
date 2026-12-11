@@ -1,10 +1,10 @@
 {
   "agency": "경기도의료원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-12",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,33 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "국가유공자증"
+  ],
   "eligibility": [
     "국가유공자 본인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "3b46ff3344d6503c",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "경기도의료원에서 진료를 받은 경우에 한하여 적용됩니다.",
+      "q": "어디서 진료를 받아야 감면 혜택을 받을 수 있나요?"
+    },
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국가유공자치과보철료감면",
   "howToApply": [
-    "방문신청"
+    "방문신청 (원무과 접수 시 국가유공자증 제시)"
   ],
   "id": "gov24-O00045400029",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
+  "lastSeenAt": "2026-12-12",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +61,10 @@
   "sourceId": "O00045400029",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도의료원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 치과보철료, 임플란트 본인부담금 30% 감면",
-    "신청 기간: 상시신청"
+    "국가유공자 본인을 대상으로 치과보철료와 임플란트 본인부담금을 30% 감면합니다.",
+    "경기도의료원에서 진료를 받은 경우에 한하여 적용되며 상시 신청이 가능합니다.",
+    "방문 신청 시 원무과에 국가유공자증을 제시해야 합니다."
   ],
   "title": "국가유공자 치과보철료 감면",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2026-12-12"
 }
