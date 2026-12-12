@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 도봉구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,29 @@
   ],
   "documents": [],
   "eligibility": [
-    "장애인중 장애인활동지원 등급을 받은 자"
+    "장애인 중 장애인활동지원 등급을 받은 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "1c81c57fa498af89",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "거주지 관할 주민센터에 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인활동지원추가",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "거주지 관할 주민센터 방문 신청"
   ],
   "id": "gov24-309000000128",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +59,10 @@
   "sourceId": "309000000128",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 도봉구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 장애인에게 신체, 가사, 사회활동을 지원하는 바우처",
-    "신청 기간: 상시신청"
+    "장애인 활동지원(추가) 사업은 장애인에게 신체, 가사, 사회활동을 지원하는 바우처를 제공합니다.",
+    "신청 기간은 상시 신청입니다.",
+    "거주지 관할 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "장애인 활동지원(추가)",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

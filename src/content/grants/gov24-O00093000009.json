@@ -1,10 +1,10 @@
 {
   "agency": "전남신용보증재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -19,25 +19,33 @@
   ],
   "documents": [],
   "eligibility": [
-    "사회적기업",
     "고용노동부 인증 사회적기업",
     "도 지정 사회적기업(예비사회적기업) 중 영리기업",
     "협동조합기본법 제2조에 의한 협동조합",
     "행정자치부 및 도가 지정한 마을기업",
     "국민기초생활보장법에 의한 자활기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "361e2aacf2ef8589",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "보증한도는 같은 기업당 3억원 이내이며, 보증기간은 5년 이내(시설자금 8년 이내)입니다.",
+      "q": "보증한도와 보증기간은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "사회적경제기업전용특별보증",
   "howToApply": [
-    "방문신청"
+    "전남신용보증재단의 사업장 지역별 관할 지점 방문 상담 및 접수"
   ],
   "id": "gov24-O00093000009",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -56,10 +64,10 @@
   "sourceId": "O00093000009",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남신용보증재단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 전남광주통합특별시 내 사회적경제기업을 대상으로 보증서 발급을 통한 사업대출 지원",
-    "신청 기간: 상시신청"
+    "전남신용보증재단은 전남광주통합특별시 내 사회적경제기업을 대상으로 사업대출 보증서를 발급합니다.",
+    "보증한도는 같은 기업당 3억원 이내이며 보증기간은 5년 이내(시설자금 8년 이내)입니다.",
+    "신청은 상시 가능하며 전남신용보증재단 관할 지점에 방문하여 상담 및 접수할 수 있습니다."
   ],
   "title": "사회적경제기업 전용 특별보증",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

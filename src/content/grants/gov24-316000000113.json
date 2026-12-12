@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 구로구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,27 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "신청인 구비서류 없음 (공무원 전산을 통해 자격 여부 확인)"
+  ],
   "eligibility": [
-    "성인발달장애인(지적,자폐성)중 인정점수 320점이상(1~2등급) /x1 점수 230점 이상",
+    "성인발달장애인(지적, 자폐성) 중 인정점수 320점 이상(1~2등급)",
+    "또는 x1 점수 230점 이상"
+  ],
+  "enrichedHash": "1198dc3c815140f6",
+  "exclusions": [
     "국고보조사업 x2, x3 추가점수 부여자 제외"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인활동지원추가",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 주민센터에 방문 또는 유선으로 신청"
   ],
   "id": "gov24-316000000113",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +55,10 @@
   "sourceId": "316000000113",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 구로구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 활동지원 월 30시간의 구비 추가시간 제공",
-    "신청 기간: 상시신청"
+    "서울특별시 구로구에서 성인발달장애인을 대상으로 활동지원 추가시간을 제공합니다.",
+    "구비 추가시간으로 월 30시간이 지원됩니다.",
+    "거주지 관할 주민센터에 방문 또는 유선으로 상시 신청할 수 있습니다."
   ],
   "title": "장애인 활동지원(추가)",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

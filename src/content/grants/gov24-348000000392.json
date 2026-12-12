@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시 달성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -22,18 +22,31 @@
   "eligibility": [
     "달성군관내 6-11세 자녀-아버지"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "62e60029e6d7ae47",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "달성군관내 6-11세 자녀-아버지입니다.",
+      "q": "지원 대상은 누구인가요?"
+    },
+    {
+      "a": "달성군가족센터(636-7390)로 문의하면 됩니다.",
+      "q": "어디로 문의해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "가족친화적사회환경조성사업",
   "howToApply": [
-    "직접입력"
+    "달성군가족센터 문의 (636-7390)"
   ],
   "id": "gov24-348000000392",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +65,10 @@
   "sourceId": "348000000392",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시 달성군에서 안내하는 지원사업입니다.",
-    "지원 내용: 아버지 역할, 자녀양육법, 아버지와 자녀가 함께하는 교육 및 체험 기회 제공",
-    "신청 기간: 상시신청"
+    "아버지 역할과 자녀양육법 교육 및 체험 기회를 제공합니다.",
+    "달성군 관내의 6-11세 자녀와 아버지를 대상으로 합니다.",
+    "상시신청이 가능하며 달성군가족센터를 통해 문의할 수 있습니다."
   ],
   "title": "가족친화적 사회환경 조성사업",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

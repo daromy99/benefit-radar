@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도군산의료원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,25 +18,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "경제상황 증명서류(수급자 증명서, 차상위 증명서, 건강보험 납부확인서 등)"
+  ],
   "eligibility": [
     "저소득층(의료급여 1·2종, 차상위계층)",
     "건강보험 무자격자(행려자, 무연고자, 불법체류 외국인, 건강보험 자격 상실자 및 급여 정지자)",
-    "의료취약계층으로 유관기관 의뢰 및 추천자",
-    "(*의료취약계층 : 저소득 노인, 아동, 청소년, 장애인, 북한이탈주민, 다문화가정 등)"
+    "의료취약계층으로 유관기관 의뢰 및 추천자(저소득 노인, 아동, 청소년, 장애인, 북한이탈주민, 다문화가정 등)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e8afbeb2f3c842dc",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "의료사회복지상담, 입원 및 외래 본인부담금 지원, 외부 의료비 지원 연계 등을 받을 수 있습니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "의료취약계층의료비지원",
   "howToApply": [
-    "방문신청"
+    "의료진 사회사업상담(공공보건의료협력팀) 의뢰",
+    "공공보건의료협력팀 직접 방문상담"
   ],
   "id": "gov24-O00100500002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -55,10 +66,10 @@
   "sourceId": "O00100500002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도군산의료원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 의료사회복지상담 : 경제적 문제 상담 및 의료비 지원 등 지역사회 자원 연계",
-    "신청 기간: 상시신청"
+    "전북특별자치도군산의료원에서 의료취약계층을 대상으로 의료비 지원 및 상담을 상시 제공합니다.",
+    "저소득층, 건강보험 무자격자, 유관기관 의뢰 의료취약계층 등이 지원 대상에 해당합니다.",
+    "의료진 의뢰 또는 공공보건의료협력팀 직접 방문을 통해 신청할 수 있습니다."
   ],
   "title": "의료취약계층 의료비 지원",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

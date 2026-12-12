@@ -1,10 +1,10 @@
 {
   "agency": "대전광역시 대덕구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,31 @@
   ],
   "documents": [],
   "eligibility": [
-    "생계급여, 의료급여 수급자 가구"
+    "생계급여 수급자 가구",
+    "의료급여 수급자 가구"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "3df268f844763041",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "가구별 2만원(온누리상품권)의 명절 위문품을 지원합니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    },
+    {
+      "a": "개인 신청 절차는 없고, 지자체(시군구)에서 대상 가구를 자체 선정합니다.",
+      "q": "신청은 어떻게 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "명절설추석어려운이웃위문",
   "howToApply": [
-    "신청불필요"
+    "개인 신청 절차 없음",
+    "지자체(시군구)에서 대상 가구 선정"
   ],
   "id": "gov24-368000000101",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +62,10 @@
   "sourceId": "368000000101",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대전광역시 대덕구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 기초생활수급자(생계,의료급여) 명절 위문품 지원",
-    "신청 기간: 신청불필요/지자체 자체 선정"
+    "대전광역시 대덕구에서 명절(설, 추석)을 맞아 어려운 이웃을 위문합니다.",
+    "생계급여 및 의료급여 수급자 가구를 대상으로 명절 위문품을 지원합니다.",
+    "개인 신청 절차는 없으며 지자체에서 대상 가구를 자체 선정합니다."
   ],
   "title": "명절(설, 추석) 어려운 이웃 위문",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

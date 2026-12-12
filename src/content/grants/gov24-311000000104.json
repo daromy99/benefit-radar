@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 은평구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,22 @@
   ],
   "documents": [],
   "eligibility": [
-    "장애인활동지원 대상자 중 종합조사 기능제한(X1) 점수 300점(아동260점) 이상인 와상 또는 사지마비 중증장애인, 발달장애인독거가구(X1 360점 이상), 시설퇴소자"
+    "장애인활동지원 대상자 중 종합조사 기능제한(X1) 점수 300점(아동260점) 이상인 와상 또는 사지마비 중증장애인",
+    "발달장애인독거가구(X1 360점 이상)",
+    "시설퇴소자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c0edf5215ebb1eab",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인활동지원시비추가사업",
   "howToApply": [
-    "방문신청"
+    "주소지 동주민센터 방문 신청"
   ],
   "id": "gov24-311000000104",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +52,10 @@
   "sourceId": "311000000104",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 은평구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 장애인활동지원 국고보조사업으로 일상생활이 어려워 급여가 더 필요한 장애인에게 월 100시간·120시간·200시간 추가 지원",
-    "신청 기간: 상시신청"
+    "서울특별시 은평구에서 장애인 활동지원 시비추가사업을 상시 신청받습니다.",
+    "일상생활이 어려워 급여가 더 필요한 장애인에게 월 100시간, 120시간, 200시간을 추가 지원합니다.",
+    "주소지 동주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "장애인 활동지원(시비추가사업)",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

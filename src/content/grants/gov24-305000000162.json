@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 동대문구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,25 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "신청서",
+    "신분증"
+  ],
   "eligibility": [
     "장애인활동지원 국고보조 대상자 중 종합조사점수 X1(기능제한) 300점 이상인 등록장애인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "6c1bff4d80356e8f",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인활동지원구비추가사업",
   "howToApply": [
-    "방문신청"
+    "방문신청(신분증 지참)"
   ],
   "id": "gov24-305000000162",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "305000000162",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 동대문구에서 안내하는 지원사업입니다.",
-    "지원 내용: 활동지원 서비스 월 30시간의 구비 추가시간 제공",
-    "신청 기간: 상시신청"
+    "서울특별시 동대문구에서 장애인 활동지원(구비추가사업)을 상시신청으로 접수합니다.",
+    "장애인활동지원 국고보조 대상자 중 종합조사점수 X1(기능제한) 300점 이상인 등록장애인에게 활동지원 서비스 월 30시간의 구비 추가시간을 제공합니다.",
+    "신청서와 신분증을 지참하여 방문신청하면 됩니다."
   ],
   "title": "장애인 활동지원(구비추가사업)",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

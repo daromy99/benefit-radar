@@ -1,10 +1,10 @@
 {
   "agency": "재단법인전남광주통합특별시중소기업일자리경제진흥원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -21,21 +21,29 @@
   ],
   "documents": [],
   "eligibility": [
-    "전남 소재 중소기업으로 제조, 제조관련 서비스, 지식기반서비스 업종",
-    "(단, 중소유통구조개선자금은 도소매업종 지원)"
+    "전남 소재 중소기업으로 제조, 제조관련 서비스, 지식기반서비스 업종 (단, 중소유통구조개선자금은 도소매업종 지원)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "eef69be5c0918d6d",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "전라남도 중소기업일자리경제진흥원 기업육성팀(061-288-3832~4)으로 문의하실 수 있습니다.",
+      "q": "문의처는 어디인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "중소기업육성자금지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "전남중소기업일자리경제진흥원 자금시스템(http://www.jnfund.kr)을 통한 온라인 접수"
   ],
   "id": "gov24-O00093300003",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +62,10 @@
   "sourceId": "O00093300003",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "재단법인전남광주통합특별시중소기업일자리경제진흥원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 창업 및 경쟁력 강화자금(저리융자대출) : 최대 20억(시설 18억, 운전 2억)",
-    "신청 기간: 상시신청"
+    "전남 소재 중소기업을 대상으로 중소기업 육성자금을 지원합니다.",
+    "창업 및 경쟁력 강화, 벤처기업육성, 중소유통업구조개선, 특별경영안정자금 등을 저리 융자 대출합니다.",
+    "경영안정자금의 경우 은행자금 이용 시 이자를 지원합니다."
   ],
   "title": "중소기업 육성자금 지원",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

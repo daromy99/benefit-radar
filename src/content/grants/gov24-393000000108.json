@@ -1,10 +1,10 @@
 {
   "agency": "경기도 안산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -22,18 +22,28 @@
   "eligibility": [
     "만 65세 이상 국민기초생활수급자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f575056637b9cad0",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "개인 신청 절차가 없으며, 신청 없이 주민센터에서 대상자를 선정합니다.",
+      "q": "어떻게 신청하나요?"
+    },
+    {
+      "a": "연간 총 18매 이용권(목욕권 : 10매, 이미용권 : 8매)이 지급되며 협약 업소에서 대상자 무료로 이용할 수 있습니다.",
+      "q": "어떤 지원을 받나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "노인목욕및이미용바우처사업지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청 절차 없음",
+    "신청 없이 주민센터에서 대상자 선정"
   ],
   "id": "gov24-393000000108",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +63,10 @@
   "sourceId": "393000000108",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 안산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상 : 만 65세 이상 국민기초생활수급자",
-    "신청 기간: 신청 불필요"
+    "만 65세 이상 국민기초생활수급자를 대상으로 노인 목욕 및 이·미용 바우처가 지원됩니다.",
+    "연간 총 18매의 이용권이 지급되며, 목욕권 10매와 이미용권 8매로 구성됩니다.",
+    "개인 신청 절차는 없으며 주민센터에서 대상자를 선정하여 지원합니다."
   ],
   "title": "노인 목욕 및 이·미용 바우처 사업 지원",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

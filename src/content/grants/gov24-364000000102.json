@@ -1,10 +1,10 @@
 {
   "agency": "대전광역시 동구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,27 @@
   "eligibility": [
     "기초생활보장수급자 중 동 행정복지센터 추천에 의한 세대"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "85bd7a0f6491b4f3",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "설, 추석 명절에 기초생활보장수급자 중 동 행정복지센터 추천에 의한 세대별 2만원 상당 상품권을 전달합니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    },
+    {
+      "a": "개인 신청절차는 없으며, 동 행정복지센터 추천을 통해 진행됩니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "명절설추석어려운이웃위문",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음(동 행정복지센터 추천)"
   ],
   "id": "gov24-364000000102",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +60,10 @@
   "sourceId": "364000000102",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대전광역시 동구에서 안내하는 지원사업입니다.",
-    "지원 내용: 설, 추석 명절에 기초생활보장수급자 중 동 행정복지센터 추천에 의한 세대별 2만원 상당 상품권 전달",
-    "신청 기간: 신청절차없음"
+    "대전광역시 동구에서 설과 추석 명절에 어려운 이웃을 위문합니다.",
+    "기초생활보장수급자 중 동 행정복지센터 추천에 의한 세대에 2만원 상당 상품권을 전달합니다.",
+    "개인 신청 절차는 없으며 동 행정복지센터 추천을 통해 진행됩니다."
   ],
   "title": "명절(설, 추석) 어려운 이웃 위문",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

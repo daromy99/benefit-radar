@@ -1,10 +1,10 @@
 {
   "agency": "경기도 광명시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,37 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "광명시에 주소를 두고 운전면허를 반납하여 실효된 만 65세 이상의 사람"
+  "documents": [
+    "운전면허증",
+    "실운전증빙서류(필수아님)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "광명시에 주소를 두고 운전면허를 반납하여 실효된 만 65세 이상의 사람",
+    "경기도 조례공포일 2019년 3월 13일부터 자진반납 지원신청한 자"
+  ],
+  "enrichedHash": "528334e3522dcb55",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "광명지역화폐 10만 원을 지급하며, 실운전 사실 증빙 시 20만 원을 지급합니다.",
+      "q": "지원금은 얼마인가요?"
+    },
+    {
+      "a": "2026년 예산 소진으로 2027년에 신청 가능합니다.",
+      "q": "2026년에도 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "고령운전자운전면허자진반납지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터 방문 신청",
+    "관할 군청 방문",
+    "광명경찰서에서 운전면허 취소 후 시청 및 주민센터에서 지원금 신청(취소 전 주민센터 또는 시청에 문의 필요)"
   ],
   "id": "gov24-390000000114",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +67,10 @@
   "sourceId": "390000000114",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 광명시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상 : 광명시에 주소를 두고 운전면허를 반납하여 실효된 만 65세 이상의 사람",
-    "신청 기간: 상시신청"
+    "광명시는 만 65세 이상 고령운전자의 운전면허 자진반납을 지원합니다.",
+    "광명지역화폐 10만 원을 지급하며, 실운전 사실 증빙 시 20만 원을 지급합니다.",
+    "방문 신청으로 진행되며, 예산 소진 문제로 취소 전 주민센터 또는 시청에 문의해야 합니다."
   ],
   "title": "고령운전자 운전면허 자진반납 지원",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

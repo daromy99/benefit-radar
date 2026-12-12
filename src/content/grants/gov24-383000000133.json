@@ -1,10 +1,10 @@
 {
   "agency": "경기도 안양시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,36 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "❍ 지원대상 : 안양시 주민등록 청년구직자(19 ~ 39세) 및 특성화고 졸업예정자"
+  "documents": [
+    "면접대상자가 본인임을 특정 할 수 있는 면접 예정 증빙서류(면접통보 문자, 메일 등)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "안양시 주민등록 청년구직자(19 ~ 39세)",
+    "특성화고 졸업예정자"
+  ],
+  "enrichedHash": "6c42b3ab4287548b",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "대여기간은 대여일로부터 3박4일이며, 대여횟수는 1인당 연간 5회까지 가능합니다.",
+      "q": "대여 기간과 횟수는 어떻게 되나요?"
+    },
+    {
+      "a": "관내 업체인 ㈜무토벨라(평촌아크로타워)와 관외 업체인 (사)열린옷장(건대입구) 중에서 선택하실 수 있습니다.",
+      "q": "대여업체는 어디인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "안양청년옷장",
   "howToApply": [
-    "직접입력"
+    "안양시 일자리센터 홈페이지 방문 (www.anyang.go.kr/job/index.do)",
+    "안양시일자리센터 > 청년 일자리 > 취업성공지원 > 안양청년옷장 경로 이동",
+    "사이트 별도 예약 후 대여업체 선택하여 방문 또는 택배 이용"
   ],
   "id": "gov24-383000000133",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +66,10 @@
   "sourceId": "383000000133",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 안양시에서 안내하는 지원사업입니다.",
-    "지원 내용: ❍ 지원내용 : 면접용 정장 무료대여",
-    "신청 기간: 상시신청"
+    "안양시 거주 청년구직자와 특성화고 졸업예정자를 대상으로 면접용 정장을 무료로 대여해 드립니다.",
+    "대여 기간은 대여일로부터 3박 4일이며, 1인당 연간 5회까지 이용할 수 있습니다.",
+    "안양시 일자리센터 홈페이지에서 사전 예약 후 방문 또는 택배로 이용할 수 있습니다."
   ],
   "title": "안양청년옷장",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

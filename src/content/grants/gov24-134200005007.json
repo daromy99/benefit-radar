@@ -1,10 +1,10 @@
 {
   "agency": "교육부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,38 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "모든 학생(학교폭력, 따돌림, 대인관계 미숙, 미디어 중독, 비행 등 위기 학생 및 일반 학생 등)"
+  "documents": [
+    "특정 구비 서식 없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "모든 학생 (학교폭력, 따돌림, 대인관계 미숙, 미디어 중독, 비행 등 위기 학생 및 일반 학생 등)",
+    "단위학교에서 선도 및 치유가 어려운 위기 학생 및 상담 희망 학생",
+    "이혼·방임·학대 등 가정적 요인으로 인해 학업중단 위기 학생 (상습 가출, 은둔형 외톨이, 비행 행동)",
+    "중·장기적 치유가 필요한 고 위기군 학생"
+  ],
+  "enrichedHash": "ef6ab3e261b17aba",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "특정 구비 서식은 없습니다.",
+      "q": "필요한 구비 서류가 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "위wee클래스상담지원",
   "howToApply": [
-    "방문신청"
+    "위(Wee) 클래스: 일반 학생 및 위기 학생이 담당자(전문상담교사, 전문상담사 등)에게 신청",
+    "위(Wee) 센터: 단위학교 및 상담 희망 학생이 유선 등을 통해 신청",
+    "위(Wee) 스쿨: 단위학교 및 위(Wee) 센터에서 학생 위탁 의뢰"
   ],
   "id": "gov24-134200005007",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +66,10 @@
   "sourceId": "134200005007",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "교육부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 위(Wee) 클래스",
-    "신청 기간: 상시신청"
+    "위(Wee) 클래스 등은 학생들의 학교 적응력 향상과 위기 극복을 위한 다양한 상담 지원 서비스를 제공합니다.",
+    "모든 학생과 학교폭력, 따돌림, 위기 학생 등을 대상으로 단위학교, 교육지원청, 시·도교육청 등을 통해 지원합니다.",
+    "신청 기간은 상시신청이며 구비 서식은 특정하지 않고 기관별 절차에 따라 신청할 수 있습니다."
   ],
   "title": "위(Wee) 클래스 상담 지원",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

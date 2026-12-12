@@ -1,10 +1,10 @@
 {
   "agency": "산림청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,25 +16,30 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "지원대상 : 국립자연휴양림 이용료 기준(산림청 고시 제2025-55(2025.5.27.)호 제6조 별표1",
-    "「산림문화, 휴양에 관한 법률 시행령」에 따른 자연휴양림 등의 이용료",
-    "「국립자연휴양림 입장료 면제 대상 고시」산림청고시 제2024-65호, 2024.8.27.",
-    "「제대군인지원에 관한 법률 시행령」이용료가 감면되는 시설의 종류와 감면비율 별표2 (입장료에 한정)"
+  "documents": [
+    "가족관계증명서",
+    "제대군인 증명서",
+    "장애인, 국가보훈대상자 증명서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "다자녀 가정 (19세 미만 2자녀 이상)",
+    "제대군인",
+    "장애인",
+    "국가보훈대상자"
+  ],
+  "enrichedHash": "ed29a39432d9ff0b",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국립자연휴양림이용료기준",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인: 행정정보 공동이용 인증 후 할인 적용",
+    "현장: 증빙서류 지참 후 현장할인"
   ],
   "id": "gov24-SD0000016521",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +58,10 @@
   "sourceId": "SD0000016521",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "산림청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 다자녀 가정(19세미만 2자녀이상) 국립자연휴양림 시설 이용요금 감면(1가정 1실에 한함, 1ID 1실)",
-    "신청 기간: 상시신청"
+    "다자녀 가정, 제대군인, 장애인 및 국가보훈대상자를 대상으로 국립자연휴양림 이용요금 및 입장료가 감면됩니다.",
+    "신청 기간은 상시 신청으로 진행됩니다.",
+    "자세한 사항은 공식 공고에서 최종 확인하시기 바랍니다."
   ],
   "title": "국립자연휴양림 이용료 기준",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

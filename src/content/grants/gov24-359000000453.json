@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 동구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,25 +16,26 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "개인정보 동의서(행정정보 공동이용시스템 확인시 필요)"
+  ],
   "eligibility": [
     "1순위 : 관내 기초수급권자 차상위계층 가정의 초등학생 중 보호자 동의가 있는 아동",
     "2순위 : 관내 기준중위소득 100%이하 가정의 초등학생 중 보호자 동의가 있는 아동",
-    "3순위 : 관내 기준중위소득 120%이하 가정의 초등학생 중 보호자 동의가 있는 아동",
-    "소득기준은 변경될 수 있음"
+    "3순위 : 관내 기준중위소득 120%이하 가정의 초등학생 중 보호자 동의가 있는 아동"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b4c2386f0c996cd3",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "아동치과주치의사업",
   "howToApply": [
-    "정부24온라인신청||직접입력"
+    "방문 및 유선 신청"
   ],
   "id": "gov24-359000000453",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +54,10 @@
   "sourceId": "359000000453",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 동구에서 안내하는 지원사업입니다.",
-    "지원 내용: - 사업 대상 : 관내 저소득 초등학생 1-6학년",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시 동구에서 관내 저소득 초등학생 1~6학년을 대상으로 아동치과주치의사업을 상시 신청받습니다.",
+    "지속적인 구강건강관리 서비스로 예방진료 서비스 및 구강질환 치료 등을 지원합니다.",
+    "방문 및 유선을 통해 신청할 수 있으며, 자세한 소득기준은 변경될 수 있으므로 공식 공고에서 확인해야 합니다."
   ],
   "title": "아동치과주치의사업",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

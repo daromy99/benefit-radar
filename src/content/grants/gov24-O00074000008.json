@@ -1,10 +1,10 @@
 {
   "agency": "대구신용보증재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,22 +19,31 @@
     "cash",
     "loan"
   ],
-  "documents": [],
+  "documents": [
+    "대표자신분증",
+    "융자추천신청서 및 정보 활용을 위한 동의서",
+    "사업자등록증명원(최근1개월 내 발급분)",
+    "중소기업확인서",
+    "부가세과세표준증명원",
+    "법인의 경우, 법인등기사항전부증명서",
+    "2가지 이상 업종을 영위시 경영안정자금 지원 제외 업종이 포함되어 있는 경우 부가가치세 신고서"
+  ],
   "eligibility": [
     "달성군 내 5년 이상 운영 중인 사업장(사업자등록증명원의 소재지)를 둔 중소기업기본법에 의한 중소기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "8ed8ef56c2316176",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "달성군중소기업경영안정자금이차보전지원",
   "howToApply": [
-    "방문신청||직접입력"
+    "보증서 담보(대구신용보증재단) 접수는 대구신용보증재단 각 영업점에서 예약 상담 후 접수",
+    "그 외 담보(부동산, 신용, 신용보증기금 보증서, 기술보증기금 보증서, 기타) 접수는 대구신용보증재단 기업성장지원센터로 접수"
   ],
   "id": "gov24-O00074000008",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +62,10 @@
   "sourceId": "O00074000008",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구신용보증재단에서 안내하는 지원사업입니다.",
-    "지원 내용: - 사업규모 : 720억원",
-    "신청 기간: 상시신청"
+    "대구시 달성군 중소기업 경영안정자금(이차보전) 지원 사업의 신청 기간은 상시신청입니다.",
+    "달성군 내 5년 이상 운영 중인 중소기업을 대상으로 융자추천한도 기업당 3억원 이내 및 1년간 2.5%의 대출이자를 일부 지원합니다.",
+    "보증서 담보는 대구신용보증재단 각 영업점, 그 외 담보는 대구신용보증재단 기업성장지원센터로 접수합니다."
   ],
   "title": "대구시 달성군 중소기업 경영안정자금(이차보전) 지원",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

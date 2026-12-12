@@ -1,10 +1,10 @@
 {
   "agency": "울산광역시 울주군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,24 +18,32 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "관내 만65세이상 어르신",
-    "※ 복지시설입소자, 장기요양기관 방문목욕 대상자 제외",
-    "※ 타 바우처 대상자 제외"
+  "documents": [
+    "신분증",
+    "신청서",
+    "대리 신청시 관계증빙서류"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "eligibility": [
+    "관내 만65세이상 어르신"
+  ],
+  "enrichedHash": "167333ee116c3db2",
+  "exclusions": [
+    "복지시설입소자",
+    "장기요양기관 방문목욕 대상자",
+    "타 바우처 대상자"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "효도이용권노인목욕및이미용비지원",
   "howToApply": [
-    "방문신청"
+    "관할 주민센터 방문",
+    "본인 신청 시 신분증 지참",
+    "가족 대리 신청 시 대상자 및 방문자 신분증 지참, 관계증빙서류 제출"
   ],
   "id": "gov24-373000000105",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +62,10 @@
   "sourceId": "373000000105",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "울산광역시 울주군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 관내 65세 이상 어르신에게 분기별 효도이용권 30,000원 지급(연간 120,000원)",
-    "신청 기간: 상시신청"
+    "울산광역시 울주군에서 관내 65세 이상 어르신에게 효도이용권을 지원합니다.",
+    "분기별 30,000원씩 연간 총 120,000원이 지급됩니다.",
+    "상시로 신청할 수 있으며 관할 주민센터에 방문하여 접수합니다."
   ],
   "title": "효도이용권(노인 목욕 및 이·미용비) 지원",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

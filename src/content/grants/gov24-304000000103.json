@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 광진구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,38 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "활동지원서비스를 이용하는 대상자 중 급여가 부족한 최중증, 독거·취약가구 장애인"
+  "documents": [
+    "사회보장급여(사회서비스이용권) 신청(변경)서",
+    "바우처카드 발급 신청서",
+    "건강보험증 사본(가구원수 산정 확인용)",
+    "본인부담금을 환급받을 본인 명의 계좌의 통장사본",
+    "기타 대상자별 해당하는 사항에 대한 추가제출서류"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "활동지원서비스를 이용하는 대상자 중 급여가 부족한 최중증, 독거·취약가구 장애인",
+    "국고지원 또는 서울시 추가지원 후에도 시간이 부족한 장애인"
+  ],
+  "enrichedHash": "a66e39175545d0b8",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "월 40시간 추가 지원됩니다.",
+      "q": "얼마나 지원받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인활동지원구비",
   "howToApply": [
-    "방문신청"
+    "관할 동주민센터 방문신청"
   ],
   "id": "gov24-304000000103",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +66,10 @@
   "sourceId": "304000000103",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 광진구에서 안내하는 지원사업입니다.",
-    "지원 내용: 장애인 활동지원 서비스를 이용하는 대상자 중 국고지원 또는 서울시 추가지원 후에도 시간이 부족한 장애인에게 월 40시간 추가 지원",
-    "신청 기간: 상시신청"
+    "서울특별시 광진구에서 장애인 활동지원 서비스를 이용 중인 대상자 중 시간이 부족한 분들을 위해 월 40시간을 추가로 지원합니다.",
+    "활동지원서비스를 이용하는 대상자 중 급여가 부족한 최중증, 독거·취약가구 장애인이 신청할 수 있습니다.",
+    "신청은 상시 가능하며 관할 동주민센터를 방문하여 접수할 수 있습니다."
   ],
   "title": "장애인 활동지원(구비)",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

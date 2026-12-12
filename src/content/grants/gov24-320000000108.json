@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 관악구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,27 @@
   "eligibility": [
     "관악사랑상품권 가맹점 및 소비자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "81e01245ea21d546",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "1인당 구매한도 및 보유한도는 월 50만 원/150만 원입니다.",
+      "q": "구매한도와 보유한도는 어떻게 되나요?"
+    },
+    {
+      "a": "관내 서울페이 가맹점에서 사용할 수 있습니다.",
+      "q": "어디서 사용할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역화폐관악사랑상품권",
   "howToApply": [
-    "직접입력"
+    "모바일 앱(서울페이+앱)을 통한 구매"
   ],
   "id": "gov24-320000000108",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +59,10 @@
   "sourceId": "320000000108",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 관악구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 사업내용",
-    "신청 기간: 상시신청"
+    "서울특별시 관악구에서 관악사랑상품권 발행 사업을 안내하고 있습니다.",
+    "서울페이+ 앱을 통해 모바일 상품권을 구매하고 할인 및 페이백 혜택을 받을 수 있습니다.",
+    "상시 신청이 가능하며 모바일 앱을 통해 구매할 수 있습니다."
   ],
   "title": "지역화폐(관악사랑상품권)",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

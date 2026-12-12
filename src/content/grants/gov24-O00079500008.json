@@ -1,10 +1,10 @@
 {
   "agency": "(재)부산경제진흥원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,24 +18,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "부산광역시 내 사업자 등록된 소상공인 중",
-    "고용보험 : 자영업자 고용보험에 가입한 소상공인 중 기준보수 1~7등급인 신규 및 기존가입자",
-    "산재보험 : 중소기업 사업주 산재보험에 가입한 소상공인 중 신규 및 기존 가입자"
+  "documents": [
+    "소상공인확인서",
+    "사업자등록증",
+    "통장사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "부산광역시 내 사업자 등록된 소상공인",
+    "고용보험: 자영업자 고용보험에 가입한 소상공인 중 기준보수 1~7등급인 신규 및 기존가입자",
+    "산재보험: 중소기업 사업주 산재보험에 가입한 소상공인 중 신규 및 기존 가입자"
+  ],
+  "enrichedHash": "c0058c01c90d450e",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "부산시소상공인종합지원센터 콜센터 1833-3665로 문의할 수 있습니다.",
+      "q": "문의처는 어디인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "소상공인고용산재보험료지원",
   "howToApply": [
-    "방문신청||직접입력"
+    "온라인 신청: 부산시 소상공인 고용·산재보험료 지원사업 홈페이지(http://gybsbsc.kr/index)",
+    "방문 신청: 부산광역시 중구 자갈치해안로 52, 7층 부산시 소상공인종합지원센터"
   ],
   "id": "gov24-O00079500008",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +68,10 @@
   "sourceId": "O00079500008",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "(재)부산경제진흥원에서 안내하는 지원사업입니다.",
-    "지원 내용: 납부한 월 고용보험료의 최대 30% 5년간 지원, 납부한 월 산재보험료의 최대 50%, 5년간 지원",
-    "신청 기간: 상시신청"
+    "부산시 내 사업자 등록된 소상공인을 대상으로 고용 및 산재 보험료를 지원합니다.",
+    "고용보험료는 최대 30%, 산재보험료는 최대 50까지 5년간 지원합니다.",
+    "상시 신청이 가능하며 온라인 또는 방문을 통해 접수할 수 있습니다."
   ],
   "title": "소상공인 고용·산재 보험료 지원",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

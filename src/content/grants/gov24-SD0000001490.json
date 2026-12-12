@@ -1,10 +1,10 @@
 {
   "agency": "중소벤처기업부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,22 +17,26 @@
     "cash",
     "startup"
   ],
-  "documents": [],
-  "eligibility": [
-    "창업보육센터"
+  "documents": [
+    "입주 신청서 등 사업공고 확인"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "창업보육센터 기준 시설을 갖출 것 (창업자 이용 시험·계측기기 등 장비, 10인 이상 사용 500제곱미터 이상 시설)",
+    "경영학 박사학위 소지자, 변호사, 대통령령 정하는 전문인력 중 2명 이상을 확보할 것",
+    "창업보육센터사업 수행 사업계획 등이 중소벤처기업부령 기준에 맞을 것"
+  ],
+  "enrichedHash": "ca8871d65b2f2332",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "창업보육센터운영지원",
   "howToApply": [
-    "기타 온라인신청||직접입력"
+    "창업보육센터네트워크시스템(www.bi.go.kr) 및 개별 창업보육센터 문의"
   ],
   "id": "gov24-SD0000001490",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +55,10 @@
   "sourceId": "SD0000001490",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "중소벤처기업부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 창업 사업공간 제공 및 경영·기술 멘토링 등 지원",
-    "신청 기간: 상시신청"
+    "중소벤처기업부에서 창업 보육센터 운영을 지원합니다.",
+    "창업 사업공간 제공 및 경영·기술 멘토링 등을 지원합니다.",
+    "상시로 신청할 수 있습니다."
   ],
   "title": "창업 보육센터 운영 지원",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

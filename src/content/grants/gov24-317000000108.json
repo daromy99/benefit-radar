@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 금천구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,35 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "서울남부보훈지청에 등록된 독립유공자 또는 그 유족 중 금천구 거주자"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "서울남부보훈지청에 등록된 독립유공자 또는 그 유족",
+    "금천구 거주자"
+  ],
+  "enrichedHash": "06615762fe35873d",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "연 1회 10만원 상당의 전통시장상품권을 지원합니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "독립유공자유족위문품지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "서울남부보훈지정에 등록된 독립유공자에게 위문품 직접 지급"
   ],
   "id": "gov24-317000000108",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "317000000108",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 금천구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 서울남부보훈지청에 등록된 독립유공자 또는 그 유족에게 연 1회 10만원 상당의 전통시장상품권 지원",
-    "신청 기간: 상시신청"
+    "서울남부보훈지청에 등록된 독립유공자 또는 그 유족에게 위문품을 지원합니다.",
+    "금천구에 거주하는 대상자에게 연 1회 10만원 상당의 전통시장상품권을 지원합니다.",
+    "개인 신청 절차 없이 대상자에게 직접 지급됩니다."
   ],
   "title": "금천구 독립유공자 유족 위문품 지원",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

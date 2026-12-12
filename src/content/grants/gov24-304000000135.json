@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 광진구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,33 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "장애인 휠체어 서비스 신청서 및 수리의뢰서"
+  ],
   "eligibility": [
     "광진구에 주소를 둔 등록장애인 중 휠체어 및 전동 스쿠터 소유자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c91f771d2b959051",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "기초생활수급자 및 차상위 장애인은 연간 30만원 이내, 일반 장애인은 연간 15만원 이내 지원됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인전동보장구수리비지원",
   "howToApply": [
-    "방문신청"
+    "관할 동주민센터 방문신청"
   ],
   "id": "gov24-304000000135",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +61,10 @@
   "sourceId": "304000000135",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 광진구에서 안내하는 지원사업입니다.",
-    "지원 내용: 장애인 전동휠체어 및 전동스쿠터 등 수리비용 지원",
-    "신청 기간: 상시신청"
+    "서울특별시 광진구에서 장애인 전동보장구 수리비를 지원합니다.",
+    "기초생활수급자 및 차상위 장애인은 연간 30만 원 이내, 일반 장애인은 연간 15만 원 이내로 수리비를 지원받을 수 있습니다.",
+    "광진구에 주소를 둔 등록장애인 중 전동휠체어 또는 전동스쿠터 소유자를 대상으로 상시 신청을 받습니다."
   ],
   "title": "장애인 전동보장구 수리비 지원",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

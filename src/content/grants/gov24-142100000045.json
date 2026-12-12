@@ -1,10 +1,10 @@
 {
   "agency": "중소벤처기업부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,25 +18,27 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "ㅇ 중소기업* 및 중견기업**",
-    "중소기업기술보호법 제2조 제1호 중소기업, 중소기업 기술혁신 촉진법 제2조제2호 중소기업자",
-    "중견기업법 제17조2에 따른 중견기업",
-    "※ 단, 유흥 향락업, 숙박 등 부적합 업종 및 휴폐업 중인 중소기업 제외"
+  "documents": [
+    "통합기술보호지원반 신청서"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "eligibility": [
+    "중소기업",
+    "중견기업"
+  ],
+  "enrichedHash": "741df5ccb6a713ef",
+  "exclusions": [
+    "유흥 향락업, 숙박 등 부적합 업종 및 휴폐업 중인 중소기업"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "통합기술보호지원반",
   "howToApply": [
-    "기타 온라인신청"
+    "기술보호울타리 홈페이지(https://www.ultari.go.kr)에서 기업회원으로 가입 후 온라인 신청"
   ],
   "id": "gov24-142100000045",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -55,10 +57,10 @@
   "sourceId": "142100000045",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "중소벤처기업부에서 안내하는 지원사업입니다.",
-    "지원 내용: ㅁ 지원분야 및 지원내용",
-    "신청 기간: 상시신청"
+    "중소벤처기업부에서 중소기업 및 중견기업을 대상으로 통합기술보호지원반 사업을 상시신청 받고 있습니다.",
+    "사전예방 분야는 보안 및 법률 관련 지침, 교육, 계약 자문 등을 지원합니다.",
+    "사후구제 분야는 보안 대응, 법제도적 해결방안 마련 및 피해 신고서 작성 등을 지원합니다."
   ],
   "title": "통합기술보호지원반",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

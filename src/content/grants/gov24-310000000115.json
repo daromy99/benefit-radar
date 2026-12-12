@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 노원구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,25 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "신청서",
+    "신분증"
+  ],
   "eligibility": [
     "법정 저소득한부모가족 4세 ~ 12세 자녀"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "559f4b5171f6b30e",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "한부모가족자녀학습지원",
   "howToApply": [
-    "방문신청"
+    "관할 동 주민센터 방문 신청"
   ],
   "id": "gov24-310000000115",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +55,10 @@
   "sourceId": "310000000115",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 노원구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 1:1 맞춤 방문학습",
-    "신청 기간: 상시신청"
+    "서울특별시 노원구에서 한부모가족 자녀 학습 지원 사업을 상시 신청받습니다.",
+    "법정 저소득한부모가족 4세부터 12세 자녀를 대상으로 1:1 맞춤 방문학습을 지원합니다.",
+    "지원 과목은 국어, 영어, 수학, 사회, 과학, 독서, 한글 등이며 1인당 2과목을 지원합니다."
   ],
   "title": "한부모가족 자녀 학습 지원",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

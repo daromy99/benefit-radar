@@ -1,10 +1,10 @@
 {
   "agency": "서울신용보증재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,22 +19,42 @@
     "cash",
     "loan"
   ],
-  "documents": [],
-  "eligibility": [
-    "서울특별시 소재 중소기업 및 소상공인"
+  "documents": [
+    "사업자등록증 사본",
+    "사업장 임대차 계약서",
+    "거주지 임대차 계약서",
+    "신분증(모바일신분증 불가)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "서울특별시 소재 개인사업자 또는 법인사업자",
+    "신용상태는 양호하지만 담보력이 부족한 중소기업 및 소상공인"
+  ],
+  "enrichedHash": "991e06d65f64e44a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "상담 및 보증접수, 신용조사, 보증심사, 보증서발급 순으로 진행됩니다.",
+      "q": "보증 절차는 어떻게 되나요?"
+    },
+    {
+      "a": "서울신용보증재단 콜센터(1577-6119)로 문의하실 수 있습니다.",
+      "q": "문의할 수 있는 연락처가 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "소상공인신용보증지원",
   "howToApply": [
-    "기타 온라인신청||직접입력"
+    "모바일 앱: 구글플레이 또는 앱스토어에서 '서울신용보증재단' 다운로드 후 보증신청 또는 상담예약",
+    "온라인 신청: 서울신용보증재단 홈페이지(https://www.seoulshinbo.co.kr) 접속 후 디지털 종합지원센터 > 종합상담예약"
   ],
   "id": "gov24-O00082800001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +73,10 @@
   "sourceId": "O00082800001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울신용보증재단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 담보력이 부족한 중소기업 · 소상공인에게 신용보증서를 발급하여 은행에서 저금리 대출을 받을 수 있도록 지원",
-    "신청 기간: 상시신청"
+    "담보력이 부족한 서울시 소재 중소기업과 소상공인에게 신용보증서를 발급합니다.",
+    "은행에서 저금리 대출을 받을 수 있도록 지원하는 사업입니다.",
+    "신청은 상시 가능하며 모바일 앱 또는 온라인으로 접수할 수 있습니다."
   ],
   "title": "소상공인 신용보증 지원",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

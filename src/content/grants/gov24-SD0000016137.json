@@ -1,10 +1,10 @@
 {
   "agency": "보건복지부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,23 +17,37 @@
     "cash",
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "긴급복지 주지원(생계, 주거, 복지시설이용 지원)을 받는 가구 중 초중고 입학생 또는 재학생",
-    "지원제외대상 : 긴급지원대상자로서 국가 또는 지방자치단체 등으로부터 타 교육지원을 받고 있는 사람(국가보훈대상자 지원(수업료 면제), 교육급여(맞춤형 급여) 등)"
+  "documents": [
+    "신분증",
+    "기타 구비 서류(긴급복지지원 담당공무원과 상담 필요)"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "eligibility": [
+    "긴급복지 주지원(생계, 주거, 복지시설이용 지원)을 받는 가구 중 초중고 입학생 또는 재학생"
+  ],
+  "enrichedHash": "c7ea853531330b84",
+  "exclusions": [
+    "긴급지원대상자로서 국가 또는 지방자치단체 등으로부터 타 교육지원을 받고 있는 사람(국가보훈대상자 지원(수업료 면제), 교육급여(맞춤형 급여) 등)"
+  ],
+  "faq": [
+    {
+      "a": "초등학생 127,900원, 중학생 180,000원, 고등학생 214,000원 및 수업료와 입학금을 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "긴급복지교육지원",
   "howToApply": [
-    "방문신청"
+    "시군구청, 읍면동 주민센터에 방문",
+    "보건복지상담센터(129)에 전화로 신청"
   ],
   "id": "gov24-SD0000016137",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +66,10 @@
   "sourceId": "SD0000016137",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "보건복지부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원기준",
-    "신청 기간: 상시신청"
+    "보건복지부에서 긴급복지 교육지원을 상시 신청받고 있습니다.",
+    "긴급복지 주지원을 받는 가구의 초·중·고 학생에게 학비를 지원합니다.",
+    "시군구청, 읍면동 주민센터 방문 또는 보건복지상담센터(129)를 통해 신청할 수 있습니다."
   ],
   "title": "긴급복지 교육지원",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "농림축산식품부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,28 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "한식관련 전문 교육기관, 한식을 전공하는 학생 및 예비 종사자, 셰프 등 한식 종사자, 기타 한식에 관심있는 국민 등"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "한식관련 전문 교육기관",
+    "한식을 전공하는 학생 및 예비 종사자",
+    "셰프 등 한식 종사자",
+    "기타 한식에 관심있는 국민 등"
+  ],
+  "enrichedHash": "e6c60b72a5787151",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "한식진흥및음식관광활성화",
   "howToApply": [
-    "신청불필요"
+    "한식 관련 홍보, 프로그램 운영, 교육 등을 하는 사업으로 특정 사업 신청을 통해 진행되지 않는 사업임",
+    "다만, 영셰프 발굴 육성 사업의 경우, 한식진흥법에 따른 지정된 전문 양성기관에서 교육받는 한식 전공 대학생들이 수혜자가 됨"
   ],
   "id": "gov24-154300005020",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +58,10 @@
   "sourceId": "154300005020",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "농림축산식품부에서 안내하는 지원사업입니다.",
-    "지원 내용: 한식 문화 공간 운영",
-    "신청 기간: 상시신청"
+    "농림축산식품부에서 주관하는 한식진흥 및 음식관광활성화 사업입니다.",
+    "한식 문화 공간 운영, 한식 콘텐츠 종합 홍보, K-미식 벨트 조성 등을 지원합니다.",
+    "상시신청으로 진행되며 특정 사업 신청을 통해 진행되는 사업이 아닙니다."
   ],
   "title": "한식진흥 및 음식관광활성화",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

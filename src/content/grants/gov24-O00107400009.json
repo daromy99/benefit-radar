@@ -1,10 +1,10 @@
 {
   "agency": "충청남도천안의료원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,24 +16,39 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "기초생활수급자 증명서 (의료급여수급권자)",
+    "차상위본인부담경감대상자 증명서 (차상위 대상자)",
+    "건강보험 자격확인서, 건강보험료 납부확인서 (기준 중위소득 90% 미만 저소득 가구)",
+    "주민등록등본"
+  ],
   "eligibility": [
     "의료급여수급권자",
     "차상위본인부담경감 대상자",
     "기준 중위소득 90% 미만 저소득 가구 (건강보험료 납부액 기준)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7ae7a5f48f681f0b",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "의료비 및 의료서비스 지원(90% 지원, 10% 본인부담), 상담을 통한 퇴원계획 및 모니터링 계획 수립, 필요 시 지역사회 유관기관 자원의뢰 및 연계를 지원합니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "301네트워크사업",
   "howToApply": [
-    "방문신청||직접입력"
+    "천안, 아산 관할 행정복지센터 및 보건소를 방문하여 상담을 통해 천안의료원으로 의뢰",
+    "본원 협약기관 방문하여 상담을 통한 천안의료원으로 의뢰"
   ],
   "id": "gov24-O00107400009",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +67,10 @@
   "sourceId": "O00107400009",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도천안의료원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 의료비 및 의료서비스 지원(90%지원, 10% 본인부담)",
-    "신청 기간: 상시신청"
+    "충청남도천안의료원에서 진행하는 301네트워크 사업은 의료비 및 의료서비스를 지원합니다.",
+    "의료급여수급권자, 차상위본인부담경감 대상자, 기준 중위소득 90% 미만 저소득 가구를 대상으로 합니다.",
+    "의료비의 90%를 지원하며, 10%는 본인부담입니다."
   ],
   "title": "301네트워크 사업",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

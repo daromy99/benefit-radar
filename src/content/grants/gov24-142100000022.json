@@ -1,10 +1,10 @@
 {
   "agency": "중소벤처기업부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,28 +19,29 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "1357중소기업통합콜센터",
-    "소상공인, 예비창업자, 중소기업, 벤처기업",
-    "기업애로전문상담",
-    "소상공인, 예비창업자, 중소기업, 벤처기업",
-    "현장클리닉",
-    "중소기업기본법 제2조에 의한 소기업",
-    "예비창업자"
+  "documents": [
+    "매출증명서",
+    "중소기업확인서 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "1357중소기업통합콜센터: 소상공인, 예비창업자, 중소기업, 벤처기업",
+    "기업애로전문상담: 소상공인, 예비창업자, 중소기업, 벤처기업",
+    "현장클리닉: 중소기업기본법 제2조에 의한 소기업, 예비창업자"
+  ],
+  "enrichedHash": "7446020fd952a8ea",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "원스톱기업애로종합지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "1357중소기업통합콜센터: 별도의 신청방법 없음, 단순 전화상담",
+    "기업애로전문상담: 별도의 신청방법 없음, 단순 상담",
+    "현장클리닉: 온라인 상담 혹은 직접 신청"
   ],
   "id": "gov24-142100000022",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -59,10 +60,10 @@
   "sourceId": "142100000022",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "중소벤처기업부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 1357중소기업통합콜센터",
-    "신청 기간: 상시신청"
+    "중소벤처기업부에서 원스톱기업애로종합지원 사업을 상시신청으로 진행합니다.",
+    "1357중소기업통합콜센터와 기업애로전문상담, 현장클리닉 등을 지원합니다.",
+    "소상공인, 예비창업자, 중소기업, 벤처기업 등을 대상으로 합니다."
   ],
   "title": "원스톱기업애로종합지원",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

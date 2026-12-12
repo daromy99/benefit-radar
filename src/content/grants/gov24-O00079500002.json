@@ -1,10 +1,10 @@
 {
   "agency": "(재)부산경제진흥원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,22 +19,40 @@
     "cash",
     "loan"
   ],
-  "documents": [],
-  "eligibility": [
-    "부산시 소재 중소기업 또는 부산에 공장을 건축 또는 매매하려는 중소기업"
+  "documents": [
+    "사업자등록증",
+    "직전년도 재무제표",
+    "국세 및 지방세 완납증명서",
+    "4대보험 가입자명부",
+    "공장등록증(또는 건축물관리대장)",
+    "현 공장 임대차 계약서 (공장구입 선택서류)",
+    "매매대상 공장매매계약서 (공장구입 선택서류)",
+    "건축허가서 (공장건축 선택서류)",
+    "건축도급계약서 (공장건축 선택서류)",
+    "기계견적서 (기계구입 선택서류)",
+    "기계구입계약서 (기계구입 선택서류)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "부산시 소재 중소기업",
+    "부산에 공장을 건축 또는 매매하려는 중소기업"
+  ],
+  "enrichedHash": "c4b472e1b40ab969",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "직접 대출이 아닌 신규 대출금리의 이자 일부를 지원합니다.",
+      "q": "직접 대출인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "중소기업육성자금지원",
   "howToApply": [
-    "기타 온라인신청"
+    "온라인 신청 (https://capital.bepa.kr/bepa/main/main.do?mId=1)"
   ],
   "id": "gov24-O00079500002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +71,10 @@
   "sourceId": "O00079500002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "(재)부산경제진흥원에서 안내하는 지원사업입니다.",
-    "지원 내용: 공장건축,공장매입,기계설비 구입자금 지원(업체 당 최대 15억원 한도 내 지원)",
-    "신청 기간: 상시신청"
+    "부산시 소재 중소기업 또는 부산에 공장을 건축·매매하려는 중소기업을 대상으로 합니다.",
+    "공장건축, 공장매입, 기계설비 구입자금의 신규 대출금리 이자 일부를 지원합니다.",
+    "업체 당 최대 15억원 한도 내에서 지원하며, 상시 신청이 가능합니다."
   ],
   "title": "중소기업 육성자금 지원",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

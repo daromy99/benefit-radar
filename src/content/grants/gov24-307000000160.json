@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 성북구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -21,20 +21,33 @@
   ],
   "documents": [],
   "eligibility": [
-    "만 20~69세 서울시민(서울시 소재 직장인, 자영업자, 대학(원)생 포함)"
+    "만 20~69세 서울시민 (서울시 소재 직장인, 자영업자, 대학(원)생 포함)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "27b41d8ecd0347a5",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "혈압, 혈당, 중성지방, HDL콜레스테롤, 허리둘레, 체성분 측정을 받을 수 있습니다.",
+      "q": "어떤 검진을 받을 수 있나요?"
+    },
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "성북구보건소 4층 대사증후군관리센터(2241-6106) 또는 동선보건지소 1층 대사증후군관리센터(2241-6223)로 연락하시면 됩니다.",
+      "q": "문의처 및 예약 전화번호는 어디인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "성북건강관리센터운영",
   "howToApply": [
-    "방문신청"
+    "성북구보건소 또는 동선보건지소 대사증후군관리센터 전화 및 방문을 통한 사전예약"
   ],
   "id": "gov24-307000000160",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +66,10 @@
   "sourceId": "307000000160",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 성북구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 검진 : 혈압, 혈당, 중성지방, HDL콜레스테롤, 허리둘레, 체성분 측정",
-    "신청 기간: 상시신청"
+    "만 20~69세 서울시민과 서울시 소재 직장인·자영업자·학생을 대상으로 성북건강관리센터를 운영합니다.",
+    "혈압, 혈당, 콜레스테롤 등 대사증후군 검진과 영양, 운동, 금연 등 전문 상담을 제공합니다.",
+    "성북구보건소 또는 동선보건지소 대사증후군관리센터에 전화 및 방문하여 사전예약 후 이용할 수 있습니다."
   ],
   "title": "성북건강관리센터 운영",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

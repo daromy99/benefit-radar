@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시의료원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,22 +18,31 @@
   ],
   "documents": [],
   "eligibility": [
-    "인천시민중 수급자",
+    "인천시민 중 수급자",
     "차상위계층",
     "건강보험하위50%범위"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "17ba650318763358",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "구청이나 행정복지센터를 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "공공의료사업지원",
   "howToApply": [
-    "방문신청"
+    "구청 또는 행정복지센터 방문 신청"
   ],
   "id": "gov24-O00090400001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +61,10 @@
   "sourceId": "O00090400001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시의료원에서 안내하는 지원사업입니다.",
-    "지원 내용: 경제적인 어려움으로 수술을 받지 못하는 환자들에게 수술비를 지원해 주고, 암진단을 위한 무료검사지원과 진단을 받은 암환자에 대한 의료비지원",
-    "신청 기간: 상시신청"
+    "인천광역시의료원에서 경제적 어려움으로 수술을 받지 못하는 환자 등을 지원합니다.",
+    "수술비 지원 및 암 진단 무료 검사, 암환자 의료비를 지원합니다.",
+    "신청 기간은 상시신청이며 구청이나 행정복지센터를 통해 방문 신청할 수 있습니다."
   ],
   "title": "공공의료사업 지원",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

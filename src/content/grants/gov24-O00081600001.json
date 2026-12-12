@@ -1,10 +1,10 @@
 {
   "agency": "(재)서울특별시평생교육진흥원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,24 +19,36 @@
     "cash",
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "수강료를 면제 또는 감면 받고자 하는 자는 면제나 감면사유를 증명할 수 있는 서류 등을 제출하여야 한다."
+  ],
   "eligibility": [
     "서울시민 누구나",
-    "(수강료 면제) 기초생활수급권자, 장애인, 국가유공자, 5.18 민주유공자, 의사자유가족",
-    "(수강료 감면(50%)) 경로우대자, 청소년, 한부모가족, 북한이탈주민, 다문화가족, 다둥이카드 소지자, 외국인근로자"
+    "수강료 면제: 기초생활수급권자, 장애인, 국가유공자, 5.18 민주유공자, 의사자유가족",
+    "수강료 감면(50%): 경로우대자, 청소년, 한부모가족, 북한이탈주민, 다문화가족, 다둥이카드 소지자, 외국인근로자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "3526462b21c60bea",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "경로우대자, 청소년, 한부모가족, 북한이탈주민, 다문화가족, 다둥이카드 소지자, 외국인근로자는 수강료 50% 감면 대상입니다.",
+      "q": "수강료 감면 대상은 누구인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "서울시민대학",
   "howToApply": [
-    "기타 온라인신청"
+    "온라인 신청",
+    "서울시평생학습포털(https://sll.seoul.go.kr)"
   ],
   "id": "gov24-O00081600001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -55,10 +67,10 @@
   "sourceId": "O00081600001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "(재)서울특별시평생교육진흥원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 서울학, 미래탐색, 지식충전 등 인문교양 강좌 제공",
-    "신청 기간: 상시신청"
+    "서울시민대학은 서울시민 누구나 이용할 수 있는 인문교양 강좌 제공 사업입니다.",
+    "서울학, 미래탐색, 지식충전 등의 강좌가 운영되며 상시 신청이 가능합니다.",
+    "일정 자격에 따라 수강료 면제 또는 감면 혜택을 받을 수 있습니다."
   ],
   "title": "서울시민대학",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

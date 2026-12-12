@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 서초구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,25 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "서초구에서 거주중인 자립준비청년(보호종료아동)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a257e00f0130f661",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "서리풀희망사다리프로젝트자립준비청년보호종료아동자립컨설팅지원",
   "howToApply": [
-    "방문신청"
+    "동주민센터 또는 구청 아동보호팀 신청",
+    "방문상담 진행 후 컨설팅 참여"
   ],
   "id": "gov24-321000000123",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +55,10 @@
   "sourceId": "321000000123",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 서초구에서 안내하는 지원사업입니다.",
-    "지원 내용: 홀로 서기를 시작한 자립준비청년(보호종료아동)의 안전한 자립을 위해 생활, 주거, 학업, 재무관리 등 전반적인 자립컨설팅 제공",
-    "신청 기간: 상시신청"
+    "서초구는 자립준비청년을 위한 자립컨설팅 지원 사업을 상시 신청받고 있습니다.",
+    "서초구에 거주하는 자립준비청년(보호종료아동)을 대상으로 생활, 주거, 학업, 재무관리 등 전반적인 자립컨설팅을 제공합니다.",
+    "동주민센터 또는 구청 아동보호팀에 방문하여 신청할 수 있습니다."
   ],
   "title": "서리풀 희망사다리 프로젝트 자립준비청년(보호종료아동) 자립컨설팅 지원",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

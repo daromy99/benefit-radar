@@ -1,10 +1,10 @@
 {
   "agency": "재단법인전북특별자치도콘텐츠융합진흥원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,25 +18,46 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "1. 창제작자 시제품 제작지원",
-    "콘텐츠 창업 아이디어를 보유한 예비 창·제작자",
-    "2. 초기 창업자 사업화 제작지원",
-    "창업 3년 이내 콘텐츠 분야 초기 창업기업 및 콘텐츠 창작에 관심 있는 일반인"
+  "documents": [
+    "과제신청서 및 사업계획서",
+    "개인정보 조회,수집 이용 동의서",
+    "참여 서약서",
+    "참여제한 체크리스트",
+    "중복지원 여부 확인서",
+    "심사위원 다빈도 체크지",
+    "사실증명(사업자등록증 사실여부, 총사업 등록내역)",
+    "지원사업 수혜이력 증빙(협약서, 수료증 등)",
+    "참여신청서(초기 창업자 사업화 제작지원)",
+    "성희롱·성폭력 방지 등에 관한 서약서",
+    "국세 및 지방세 완납증명서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "콘텐츠 창업 아이디어를 보유한 예비 창·제작자",
+    "창업 3년 이내 콘텐츠 분야 초기 창업기업",
+    "콘텐츠 창작에 관심 있는 일반인"
+  ],
+  "enrichedHash": "eaf583318ce95c8b",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "e나라도움(www.gosims.go.kr) 공모신청 후 신청서 이메일 접수를 통해 신청할 수 있습니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전북콘텐츠코리아랩창작자지원",
   "howToApply": [
-    "기타 온라인신청"
+    "e나라도움(www.gosims.go.kr) 공모신청",
+    "신청서 이메일 접수"
   ],
   "id": "gov24-O00101100004",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -55,10 +76,10 @@
   "sourceId": "O00101100004",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "재단법인전북특별자치도콘텐츠융합진흥원에서 안내하는 지원사업입니다.",
-    "지원 내용: 1. 창/제작자 시제품 제작지원",
-    "신청 기간: 상시신청"
+    "콘텐츠 창업 아이디어를 보유한 예비 창·제작자 및 초기 창업기업을 대상으로 지원합니다.",
+    "시제품 제작, 사업화 지원, 콘텐츠 교육, 전문가 멘토링 등을 단계별로 제공합니다.",
+    "상시신청으로 진행되며 e나라도움 공모신청 후 이메일로 접수할 수 있습니다."
   ],
   "title": "전북콘텐츠코리아랩 창작자 지원",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

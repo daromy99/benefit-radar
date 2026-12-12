@@ -1,10 +1,10 @@
 {
   "agency": "경기도 구리시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,24 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "구리시 거주 만65세 이상 기초생계"
+  "documents": [
+    "신분증"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "구리시 거주 만 65세 이상 기초생계·의료수급 노인"
+  ],
+  "enrichedHash": "990dfa1b7e6fd4ac",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "노인목욕비지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍·면·동 주민센터 방문 신청"
   ],
   "id": "gov24-398000000118",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +54,10 @@
   "sourceId": "398000000118",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 구리시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 만 65세 이상 기초생계.의료수급 노인에게 분기별 30,000원 목욕 이용권 제공",
-    "신청 기간: 상시신청"
+    "구리시에 거주하는 만 65세 이상 기초생계·의료수급 노인을 대상으로 목욕비를 지원합니다.",
+    "분기별로 30,000원의 목욕 이용권이 제공됩니다.",
+    "상시로 거주지 관할 읍·면·동 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "노인 목욕비 지원",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

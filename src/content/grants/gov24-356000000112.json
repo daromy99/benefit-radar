@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시 서해구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,28 @@
   "eligibility": [
     "장애인활동지원사"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "9f6132b12d0bef20",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "장애인활동지원 기관에 방문하여 신청할 수 있습니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인활동지원사종합건강검진비지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "장애인활동지원 기관 신청"
   ],
   "id": "gov24-356000000112",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +60,10 @@
   "sourceId": "356000000112",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시 서해구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 사회복지사업에 종사하는 장애인활동지원사에게 사회복지사 처우개선에 준하여 종합건강검진비 지원",
-    "신청 기간: 상시신청"
+    "인천광역시 서해구에서 장애인활동지원사를 대상으로 종합건강검진비를 지원합니다.",
+    "사회복지사업에 종사하는 장애인활동지원사에게 사회복지사 처우개선에 준하여 지원합니다.",
+    "신청 기간은 상시 신청이며, 방문을 통해 접수할 수 있습니다."
   ],
   "title": "장애인활동지원사 종합건강검진비 지원",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

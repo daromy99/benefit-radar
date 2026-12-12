@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 의성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "관내 초,중,고등학교 재학생 및 관내 고등학교 졸업 대학생"
+  "documents": [
+    "신청서",
+    "주민등록등본",
+    "고등학교 졸업증명서",
+    "성적표 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "관내 초·중·고등학교 재학생",
+    "관내 고등학교 졸업 대학생"
+  ],
+  "enrichedHash": "0c9c01d091829899",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능하며, 1차(3월), 2차(8월), 3차(12월) 장학생 선발이 진행됩니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "중학생 50만원, 고등학생 100~200만원, 대학생 최대 250만원으로 안내되어 있습니다.",
+      "q": "지원 금액은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "의성군장학회장학금",
   "howToApply": [
-    "방문신청"
+    "읍면사무소 또는 의성군청 총무새마을과 방문 신청 (중·고등학생은 학교에서 일괄 신청)"
   ],
   "id": "gov24-O00070900001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +65,10 @@
   "sourceId": "O00070900001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 의성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 관내 초,중,고등학교 재학생 및 관내 고등학교 졸업 대학생 대상 장학금 지급",
-    "신청 기간: 상시신청"
+    "의성군장학회에서 관내 초·중·고 재학생 및 관내 고등학교 졸업 대학생을 대상으로 장학금을 지급합니다.",
+    "장학생 선발은 3월(1차), 8월(2차), 12월(3차)에 걸쳐 진행됩니다.",
+    "신청은 읍면사무소와 의성군청 총무새마을과 방문을 통해 상시 가능하며 중·고등학생은 학교에서 일괄 신청합니다."
   ],
   "title": "의성군장학회 장학금",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

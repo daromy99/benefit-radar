@@ -1,10 +1,10 @@
 {
   "agency": "성평등가족부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,34 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "다문화가족 학령기 자녀(8~19세)",
     "세부 지원 대상: 다문화가족 자녀, 외국인가족 자녀, 난민가족 자녀"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b8a3ac4723170f6f",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "정서상담(가정 내 문제, 학업, 교우관계 등)과 진로설계(학교급별 발달과정에 맞는 진로·취업 컨설팅 및 진로탐색)를 지원합니다.",
+      "q": "어떤 내용을 지원받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "진로설계지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청 혹은 유선 문의"
   ],
   "id": "gov24-138300000059",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +64,10 @@
   "sourceId": "138300000059",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "성평등가족부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 정서상담",
-    "신청 기간: 상시신청"
+    "성평등가족부에서 다문화가족 학령기 자녀를 대상으로 진로설계를 지원합니다.",
+    "가정 내 문제, 학업, 교우관계 등에 대한 정서상담과 진로·취업 컨설팅을 제공합니다.",
+    "상시신청이 가능하며 방문 신청 혹은 유선으로 문의할 수 있습니다."
   ],
   "title": "진로설계 지원",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

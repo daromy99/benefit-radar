@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 중구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,25 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "통장"
+  ],
   "eligibility": [
     "중구 관내 거주 만65세 이상 기초생활수급자, 차상위계층, 기초연금 수급자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "92ff2a724947b936",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "어르신영양더하기카드안내",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터 방문 신청"
   ],
   "id": "gov24-301000000106",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +55,10 @@
   "sourceId": "301000000106",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 중구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 중구에 주민등록을 두고 주민등록상 만65세이상 기초생활수급자, 차상위계층, 기초연금 수급자 어르신에게 월 10만원을 포인트로 지원",
-    "신청 기간: 상시신청"
+    "서울특별시 중구에서 어르신 영양더하기 카드 지원사업 신청을 상시 접수합니다.",
+    "중구에 거주하는 만 65세 이상 기초생활수급자, 차상위계층, 기초연금 수급자 어르신에게 월 10만 원을 포인트로 지원합니다.",
+    "거주지 관할 읍면동 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "중구 어르신 영양더하기 카드 안내",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시 서해구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,27 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "청년(만 19세 이상 39세 이하)"
+  "documents": [
+    "공간별로 구비서류가 상이하여 청년센터 홈페이지 참고(https://youth.incheon.go.kr/space/seogu/)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "개인: 대관 희망 청년(19세~39세)",
+    "단체: 대관신청자는 청년으로 한정(19세~39세)",
+    "청년 관련 단체 또는 행사일 경우, 참석자 과반수 이상 청년인 경우",
+    "이외 청년활동공간 이용을 희망하는 개인 또는 단체(청년인 개인/단체 우선 대관, 대관일 2일 전부터 대관 담당자와 협의를 통해 대관 가능, 청년의 이용을 제한하는 공간 대관 불가능)"
+  ],
+  "enrichedHash": "9cf27e4baba15dc1",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청년센터서해구1939공간대관",
   "howToApply": [
-    "기타 온라인신청"
+    "청년센터 서구1939 홈페이지 신청"
   ],
   "id": "gov24-356000000236",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +57,10 @@
   "sourceId": "356000000236",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시 서해구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 신청 대상",
-    "신청 기간: 상시신청"
+    "인천광역시 서해구 청년센터 서해구1939 공간 대관 안내입니다.",
+    "만 19세 이상 39세 이하의 청년 개인 또는 단체가 신청할 수 있습니다.",
+    "상시신청으로 대관 희망일로부터 3일 전까지만 신청할 수 있습니다."
   ],
   "title": "청년센터 서해구1939 공간 대관",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

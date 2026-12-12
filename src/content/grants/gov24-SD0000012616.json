@@ -1,10 +1,10 @@
 {
   "agency": "중소벤처기업부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "(공통) 직전년도 매출액 20억원 이상 중소기업",
-    "각 내역사업별 세부요건 있으므로, 상세내용은 공고 참고"
+  "documents": [
+    "중소기업 기술개발지원 연구개발계획서 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "직전년도 매출액 20억원 이상 중소기업",
+    "각 내역사업별 세부요건은 공고 참고",
+    "기술혁신개발사업 관리지침에 따라 종합평점 60점 이상 과제 중 우수한 과제"
+  ],
+  "enrichedHash": "e0ee0a724f30588d",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "(상반기) 1월, (하반기) 6월이며 일부 수시모집이 있습니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "원문에 금액 정보가 없습니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "중소기업기술혁신개발사업",
   "howToApply": [
-    "기타 온라인신청"
+    "범부처 통합 연구지원 시스템(www.iris.go.kr) 홈페이지를 통해 확인 및 신청"
   ],
   "id": "gov24-SD0000012616",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +65,10 @@
   "sourceId": "SD0000012616",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "중소벤처기업부에서 안내하는 지원사업입니다.",
-    "지원 내용: ① (글로벌선도기술개발) 수출 유망 중소기업의 글로벌 기술경쟁력 확보 및 해외시장 진출 촉진을 통한 사업화 성과 창출을 위해 기술개발지원",
-    "신청 기간: (상반기) 1월, (하반기) 6월, 일부 수시모집"
+    "중소벤처기업부에서 주관하는 중소기업기술혁신개발사업 공고입니다.",
+    "상반기는 1월, 하반기는 6월에 신청하며 일부 수시모집이 진행됩니다.",
+    "글로벌선도기술개발과 중소기업유망기술 분야 등을 지원합니다."
   ],
   "title": "중소기업기술혁신개발사업",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

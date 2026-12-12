@@ -1,10 +1,10 @@
 {
   "agency": "(재)충북문화재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,22 +17,26 @@
     "cash",
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "도내 문화예술교육단체 및 일반 도민"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "도내 문화예술교육단체",
+    "일반 도민"
+  ],
+  "enrichedHash": "f0687709ca89c3b4",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "생애주기생애주기문화예술교육지원",
   "howToApply": [
-    "기타 온라인신청"
+    "단체: 연초 충북문화재단 및 센터 누리집 공고 사항 확인 후 국가문화예술지원시스템(NCAS) 통해 신청 접수 (2 ~ 3월)",
+    "개인: 공모선정 단체에 문화예술교육프로그램 참여 신청 접수 (연중)"
   ],
   "id": "gov24-O00113600001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +55,10 @@
   "sourceId": "O00113600001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "(재)충북문화재단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 단체/기관/시설 지원",
-    "신청 기간: 단체 : 2 ~ 3월 / 개인 : 연중"
+    "충북형 생애주기 문화예술교육지원 사업은 도내 문화예술교육단체 및 일반 도민을 대상으로 합니다.",
+    "단체는 단체별 15,000 ~ 40,000천원을 지원하며 34개 단체 내외를 선정합니다.",
+    "단체는 2 ~ 3월에 국가문화예술지원시스템을 통해 신청하고, 개인은 연중 공모선정 단체를 통해 참여합니다."
   ],
   "title": "(생애주기) 충북형 생애주기 문화예술교육지원",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

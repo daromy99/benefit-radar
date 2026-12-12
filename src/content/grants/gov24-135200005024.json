@@ -1,10 +1,10 @@
 {
   "agency": "보건복지부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,34 @@
   ],
   "documents": [],
   "eligibility": [
-    "중증고도흡연자, 시급하게 금연이 필요한 급만성질환을 가진 흡연자 등"
+    "중증고도흡연자",
+    "시급하게 금연이 필요한 급만성질환을 가진 흡연자 등",
+    "흡연관련 질병력(악성종양, 만성 폐질환, 심뇌혈관질환 등)이 있는 흡연자",
+    "20년 이상 담배를 피우고, 2회 이상 금연실패 경험이 있는 흡연자",
+    "병원입원환자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c92803d9689f1d71",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "17개 지역금연지원센터에 온, 오프라인(방문, 전화)으로 신청합니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "금연캠프사업",
   "howToApply": [
-    "기타 온라인신청||방문신청||직접입력"
+    "17개 지역금연지원센터에 신청합니다.",
+    "온, 오프라인(방문, 전화)으로 신청할 수 있습니다."
   ],
   "id": "gov24-135200005024",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "135200005024",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "보건복지부에서 안내하는 지원사업입니다.",
-    "지원 내용: - (전문치료형) 중증고도흡연자* 대상, 최소 5일 이상 지역금연지원센터에 입원하여 전문적 치료․상담, 니코틴보조제, 금연치료제 제공 등 프로그램 제공하고 6개월간 9회 이상 대면상담, 전화상담 제공",
-    "신청 기간: 상시신청"
+    "보건복지부에서 주관하는 금연캠프사업은 상시신청이 가능합니다.",
+    "중증고도흡연자와 시급하게 금연이 필요한 급만성질환을 가진 흡연자 등을 지원합니다.",
+    "전문치료형과 입원환자지원서비스를 통해 전문적 치료, 상담, 금연치료제 등을 제공합니다."
   ],
   "title": "금연캠프사업",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

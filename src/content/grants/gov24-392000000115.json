@@ -1,10 +1,10 @@
 {
   "agency": "경기도 동두천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,34 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "사업자등록증"
+  ],
   "eligibility": [
     "만 14세 이상이면 누구든지 발급 가능"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "924ce80c79dd5128",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "동두천사랑카드 발급 및 충전 시 6%~10% 할인, 가맹점 제공 추가할인혜택을 받을 수 있습니다.",
+      "q": "어떤 혜택을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "동두천사랑카드구매할인혜택비용지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인 신청: 스마트폰에서 경기지역화폐 앱 다운로드 후 회원가입, '카드신청' 및 '개인정보 등록' 진행",
+    "방문 신청: 동두천시 소재 지정된 농협은행 및 새마을금고 지점 방문 (유선확인 후 방문요망)"
   ],
   "id": "gov24-392000000115",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +64,10 @@
   "sourceId": "392000000115",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 동두천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 동두천사랑카드 발급ㆍ충전 시 6%~10% 할인, 가맹점 제공 추가할인혜택",
-    "신청 기간: 상시신청"
+    "동두천사랑카드 발급 및 충전 시 6%~10% 할인 혜택을 제공합니다.",
+    "만 14세 이상이면 누구든지 발급 가능합니다.",
+    "온라인 경기지역화폐 앱 또는 지정된 오프라인 기관을 통해 신청할 수 있습니다."
   ],
   "title": "동두천사랑카드 구매할인 혜택 비용 지원",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

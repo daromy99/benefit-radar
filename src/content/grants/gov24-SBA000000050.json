@@ -1,10 +1,10 @@
 {
   "agency": "보건복지부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,24 +16,40 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신분증명 서류",
+    "급여를 받고자 하는 통장사본",
+    "실제 장례 실시 여부 확인을 위한 서류(사체의 검안, 운반, 화장 및 매장 등 장제절차를 진행하였음을 입증할 수 있는 증빙서류)"
+  ],
   "eligibility": [
     "생계, 의료, 주거급여 수급자가 사망한 경우",
-    "의사상자 등 예우 및 지원에 관한 법률 제14조(장제 보호)에 따른 의사자",
-    "※의사자에 대한 장제급여 신청 기간은 의사자 인정 일로부터 3년 이내로 제한"
+    "의사상자 등 예우 및 지원에 관한 법률 제14조에 따른 의사자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "6298e5b269c7f39c",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다. 단, 의사자에 대한 장제급여 신청 기간은 의사자 인정 일로부터 3년 이내로 제한됩니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "1구당 800천 원이 지급됩니다. (단, 금전지급이 적당하지 아니하다고 인정되는 경우 물품 지급 가능)",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "읍면동 주민센터에 방문하여 신청하며, 전국 어디서나 신청 가능합니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장제급여",
   "howToApply": [
-    "방문신청"
+    "읍면동 주민센터에 방문하여 신청"
   ],
   "id": "gov24-SBA000000050",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +68,10 @@
   "sourceId": "SBA000000050",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "보건복지부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 사망한 경우 사체의 검안, 운반, 화장 또는 기타 장제 조치를 행하는 데 필요한 금품으로 1구당 800천 원 지급",
-    "신청 기간: 상시신청"
+    "사망 시 사체 검안, 운반, 화장 등 장제 조치에 필요한 금품을 1구당 800천 원 지급합니다.",
+    "생계, 의료, 주거급여 수급자가 사망한 경우 및 의사자가 지원 대상입니다.",
+    "신청 기간은 상시 신청이며, 의사자에 대한 신청 기간은 의사자 인정 일로부터 3년 이내로 제한됩니다."
   ],
   "title": "장제급여",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "보건복지부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,22 +17,34 @@
     "cash",
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "장애인 등록증",
+    "주민등록등본 등"
+  ],
   "eligibility": [
     "15세 이상 등록 중증장애인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b29620c41e2d811a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "현장중심직업재활센터 등 참여 시 월 10만원이 지급됩니다.",
+      "q": "훈련수당은 얼마가 지급되나요?"
+    },
+    {
+      "a": "한국장애인개발원에 문의할 수 있습니다.",
+      "q": "신청은 어디서 문의할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "중증장애인직업재활지원훈련수당",
   "howToApply": [
-    "방문신청"
+    "중증장애인직업재활지원사업 수행기관에 방문하여 신청"
   ],
   "id": "gov24-SPE000000080",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +63,10 @@
   "sourceId": "SPE000000080",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "보건복지부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 직업상담, 직업평가, 직업적응 훈련 등 직업재활 서비스 제공",
-    "신청 기간: 상시신청"
+    "보건복지부에서 중증장애인직업재활 지원(훈련수당) 사업을 상시신청으로 진행합니다.",
+    "15세 이상 등록 중증장애인을 대상으로 직업상담, 평가, 적응 훈련 등의 재활 서비스를 제공합니다.",
+    "현장중심직업재활센터 등 참여 시 월 10만원의 훈련수당을 지급합니다."
   ],
   "title": "중증장애인직업재활 지원(훈련수당)",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

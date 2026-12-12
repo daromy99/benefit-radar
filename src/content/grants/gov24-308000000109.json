@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 강북구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,22 +18,24 @@
   ],
   "documents": [],
   "eligibility": [
-    "장애인활동지원 종합조사로 자격을 취득하고 아래 조건에 부합하는 자",
-    "성인발달장애인 : 종합점수 X1중 인지행동특성 70점이상인자(제외 : 시비추가지원대상)",
-    "성인 최중증장애인 : 종합점수 X1 합계 360점이상 독거 또는 취약가구"
+    "장애인활동지원 종합조사로 자격을 취득하고 조건에 부합하는 자",
+    "성인발달장애인: 종합점수 X1중 인지행동특성 70점 이상인 자",
+    "성인 최중증장애인: 종합점수 X1 합계 360점 이상 독거 또는 취약가구"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "enrichedHash": "53da26fdd6713356",
+  "exclusions": [
+    "성인발달장애인 중 시비추가지원대상"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인활동지원추가",
   "howToApply": [
-    "방문신청"
+    "관할 동주민센터 방문 신청"
   ],
   "id": "gov24-308000000109",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +54,10 @@
   "sourceId": "308000000109",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 강북구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 장애인활동지원 이용자 중 일정 기준 충족자에 대해 바우처 월 40시간 추가 지원",
-    "신청 기간: 상시신청"
+    "서울특별시 강북구에서 장애인 활동지원(추가) 사업을 상시신청으로 접수합니다.",
+    "장애인활동지원 이용자 중 일정 기준을 충족하는 분에게 바우처 월 40시간을 추가로 지원합니다.",
+    "관할 동주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "장애인 활동지원(추가)",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

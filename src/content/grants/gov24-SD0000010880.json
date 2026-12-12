@@ -1,10 +1,10 @@
 {
   "agency": "중소벤처기업부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,22 +19,45 @@
     "cash",
     "startup"
   ],
-  "documents": [],
-  "eligibility": [
-    "해외시장 개척을 위하여 현지진출을 희망하는 중소기업"
+  "documents": [
+    "신청서",
+    "사업자등록증명원",
+    "파견자 이력서 및 재직증명서",
+    "입주활동 계획서",
+    "재무제표",
+    "파견자고용보험가입이력서",
+    "동의서",
+    "신용정보제공동의서",
+    "원천징수이행상황신고서 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "해외시장 개척을 위하여 현지진출을 희망하는 중소기업",
+    "신청업체 대상 현지 평가 및 운영위를 통해 최종 심의를 거친 기업"
+  ],
+  "enrichedHash": "d971dd2bafe1f3ac",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시접수로 진행됩니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "독립실, 공유오피스, 회의실 등의 복합 사무공간과 바이어 매칭 상담회, 전시회 참가, 금융투자 등 현지진출 지원프로그램을 제공합니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "글로벌비즈니스센터입주지원",
   "howToApply": [
-    "기타 온라인신청||직접입력"
+    "온라인 신청",
+    "서면 및 현장평가",
+    "입주심의위원회",
+    "입주계약 체결 및 입주 (선정 시)"
   ],
   "id": "gov24-SD0000010880",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +76,10 @@
   "sourceId": "SD0000010880",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "중소벤처기업부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 복합 사무공간 제공(독립실, 공유오피스, 회의실 등)",
-    "신청 기간: 상시접수"
+    "중소벤처기업부는 해외시장 진출을 희망하는 중소기업을 대상으로 글로벌비즈니스센터 입주를 상시 접수합니다.",
+    "선정된 기업에는 독립실, 공유오피스, 회의실 등의 복합 사무공간과 현지 진출 지원프로그램이 제공됩니다.",
+    "신청은 온라인으로 접수하며, 서면 및 현장평가와 입주심의위원회를 거쳐 최종 입주계약을 체결합니다."
   ],
   "title": "글로벌비즈니스센터 입주 지원",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

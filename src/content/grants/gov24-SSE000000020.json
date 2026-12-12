@@ -1,10 +1,10 @@
 {
   "agency": "보건복지부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "65세 이상 노인 및 노인성 질병을 가진 65세 미만의 국민으로서 혼자서 일상생활을 수행하기 어려워 장기 요양 1~5등급을 받은 수급자"
+  "documents": [
+    "장기요양인정서",
+    "개인별장기요양이용계획서",
+    "본인부담금 감경대상자 증명서(해당자에 한함)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "65세 이상 노인",
+    "노인성 질병을 가진 65세 미만의 국민으로서 혼자서 일상생활을 수행하기 어려워 장기 요양 1~5등급을 받은 수급자"
+  ],
+  "enrichedHash": "c101f4a8cd30ae26",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "재가급여",
   "howToApply": [
-    "방문신청"
+    "장기요양기관에 방문하여 신청",
+    "장기요양기관에서 수급자를 방문하여 신청"
   ],
   "id": "gov24-SSE000000020",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +58,10 @@
   "sourceId": "SSE000000020",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "보건복지부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 장기 요양요원이 수급자의 가정을 방문하여 신체활동, 가사활동 지원, 목욕, 간호 서비스 제공(방문요양, 방문목욕, 방문간호)",
-    "신청 기간: 상시신청"
+    "보건복지부의 재가급여 사업은 장기 요양요원이 가정을 방문하여 신체 및 가사활동, 목욕, 간호 서비스를 제공합니다.",
+    "지원대상은 65세 이상 노인 또는 65세 미만 노인성 질병을 가진 자 중 장기 요양 1~5등급을 받은 수급자입니다.",
+    "상시 신청이 가능하며, 장기요양기관에 방문하거나 기관에서 수급자를 방문하여 신청할 수 있습니다."
   ],
   "title": "재가급여",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

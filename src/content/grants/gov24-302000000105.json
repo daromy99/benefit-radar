@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 용산구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,27 @@
   "eligibility": [
     "최중증 독거 장애인 및 성인발달 장애인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e2c3ba47b5581560",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "관할 주민센터에 방문하여 신청할 수 있습니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인활동지원추가",
   "howToApply": [
-    "방문신청"
+    "관할 동주민센터 방문 신청"
   ],
   "id": "gov24-302000000105",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +59,10 @@
   "sourceId": "302000000105",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 용산구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 활동지원사가 수급자의 가정에 방문하여 신체활동(용변, 체위변경, 식사), 가사활동(청소, 세탁, 취사), 사회활동(등하교, 출·퇴근, 외출 동행) 등을 지원",
-    "신청 기간: 상시신청"
+    "서울특별시 용산구에서 장애인 활동지원(추가) 사업을 안내합니다.",
+    "활동지원사가 가정에 방문하여 신체활동, 가사활동, 사회활동 등을 지원합니다.",
+    "상시로 신청이 가능하며 관할 주민센터를 방문하여 신청할 수 있습니다."
   ],
   "title": "장애인 활동지원(추가)",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

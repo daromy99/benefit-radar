@@ -1,10 +1,10 @@
 {
   "agency": "제주특별자치도제주의료원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,25 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "대상 : 해녀증을 소지하고 있는 해녀",
-    "지원범위 : 국민건강보험법, 의료급여법에 따른 요양급여 대상중 외래진료 시 본인부담금 전액. 단, 초음파 검사비용과 약제비, 수술비는 제외"
+  "documents": [
+    "잠수어업인증(해녀증)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "해녀증을 소지하고 있는 해녀"
+  ],
+  "enrichedHash": "7edd708630e867c9",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "잠수어업인진료비지원",
   "howToApply": [
-    "방문신청||직접입력"
+    "전화예약",
+    "방문 신청"
   ],
   "id": "gov24-O00107200003",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +53,10 @@
   "sourceId": "O00107200003",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "제주특별자치도제주의료원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 외래진료",
-    "신청 기간: 상시신청"
+    "해녀증을 소지한 제주특별자치도제주의료원의 잠수어업인 진료비 지원 사업입니다.",
+    "외래진료 시 본인부담금 전액을 지원하며 초음파 검사비용과 약제비, 수술비는 제외됩니다.",
+    "상시 신청이 가능하며 방문 신청 및 전화예약으로 진행됩니다."
   ],
   "title": "잠수어업인 진료비 지원",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

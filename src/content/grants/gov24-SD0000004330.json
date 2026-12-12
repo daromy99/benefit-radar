@@ -1,10 +1,10 @@
 {
   "agency": "해양수산부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,25 +18,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "생분해성 어구 시범사업 대상자 선정 신청서"
+  ],
   "eligibility": [
     "어업허가를 받은 어업인",
     "연근해 자망 또는 통발, 연안복합 어업허가를 소지한 어업인으로서 사업 관리 주체가 선정한 자",
     "사업 신청서 및 구비서류 등이 관련 규정에 적합하여야 함",
-    "TAC 참여 어업인, 기존 사업 참여 어업인을 우선적으로 선정하여야 하며, 사업 관리 주체는 사업자 선정 우선순위를 별도로 정할 수 있음"
+    "TAC 참여 어업인, 기존 사업 참여 어업인을 우선적으로 선정"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "38b56fb6dbddec03",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "생분해성 어구 조달가격과 기존 나일론 어구 기준단가의 차액을 보조합니다.",
+      "q": "지원 금액은 어떻게 산정되나요?"
+    },
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "생분해어구보급지원",
   "howToApply": [
-    "방문신청"
+    "시군구청에 방문하거나 우편, 팩스, 이메일로 신청"
   ],
   "id": "gov24-SD0000004330",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -55,10 +66,10 @@
   "sourceId": "SD0000004330",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "해양수산부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원 조건",
-    "신청 기간: 상시신청"
+    "어업허가를 받은 어업인을 대상으로 생분해어구 보급을 지원합니다.",
+    "생분해성 어구 조달가격과 기존 나일론 어구 기준단가의 차액을 보조합니다.",
+    "신청기간은 상시신청이며, 시군구청에 방문, 우편, 팩스, 이메일로 신청할 수 있습니다."
   ],
   "title": "생분해어구 보급 지원",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

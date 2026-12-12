@@ -1,10 +1,10 @@
 {
   "agency": "성평등가족부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -21,18 +21,27 @@
   "eligibility": [
     "일본군위안부 피해자 중 생존자로서 일본군위안부 피해자 지원 및 기념사업 심의위원회의 심의를 거쳐 생활안정지원대상자로 결정∙등록된 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "3f12bd6c17683da4",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "연중접수기관에 문의하시면 됩니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "월 197만6천원('26년 예산상 단가)입니다.",
+      "q": "월 지원금은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "일본군위안부피해자생활안정지원",
   "howToApply": [
-    "방문신청"
+    "주소지 인근 주민센터 방문 신청"
   ],
   "id": "gov24-SD0000008913",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +60,10 @@
   "sourceId": "SD0000008913",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "성평등가족부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○생활안정지원금",
-    "신청 기간: 연중접수기관에 문의"
+    "일본군 위안부 피해자 중 생활안정지원대상자로 결정 및 등록된 분들을 지원합니다.",
+    "월 지원금, 간병비, 특별지원금, 건강치료 및 맞춤형 지원 등을 제공합니다.",
+    "연중 접수하며 주소지 인근 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "일본군 위안부 피해자 생활안정 지원",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

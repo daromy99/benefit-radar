@@ -1,10 +1,10 @@
 {
   "agency": "(재)한국전통문화전당",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,29 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "국가유공자 단체, 장애인 단체"
+  "documents": [
+    "사용료 감면 신청서",
+    "필요증빙 서류",
+    "사용신청서",
+    "행사계획서 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "국가유공자 단체 ([국가유공자 등 단체 설립에 관한 법률]에 따른 단체)",
+    "장애인 단체 ([장애인복지법]에 따른 단체)"
+  ],
+  "enrichedHash": "598b63449f6ececa",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "한국전통문화전당대관시설사용료감면",
   "howToApply": [
-    "방문신청||직접입력"
+    "사용신청서, 행사계획서 등 작성",
+    "방문 및 이메일 접수"
   ],
   "id": "gov24-O00105300001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +57,10 @@
   "sourceId": "O00105300001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "(재)한국전통문화전당에서 안내하는 지원사업입니다.",
-    "지원 내용: [국가유공자 등 단체 설립에 관한 법률]에 따른 국가 유공자 단체의 행사, [장애인복지법]에 따른 장애인 단체 행사의 경우 사용료 100분의 50 감면",
-    "신청 기간: 상시신청"
+    "한국전통문화전당 대관시설 사용료 감면 사업은 상시신청으로 진행됩니다.",
+    "국가유공자 단체 및 장애인 단체의 행사에 대해 사용료의 100분의 50을 감면합니다.",
+    "방문 및 이메일을 통해 신청할 수 있습니다."
   ],
   "title": "한국전통문화전당 대관시설 사용료 감면",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

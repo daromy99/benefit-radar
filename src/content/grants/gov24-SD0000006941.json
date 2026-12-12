@@ -1,10 +1,10 @@
 {
   "agency": "보건복지부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,22 +19,40 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "외국인 근로자 및 그 자녀(18세 미만), 국적 취득 전 결혼이민자 및 그 자녀, 난민 및 그 자녀 등으로서 건강보험, 의료급여 등 각종 의료보장제도에 의해서 의료혜택을 받을 수 없는 자"
+  "documents": [
+    "개인 정보 제공 동의서",
+    "근무 사실 확인서",
+    "진단서",
+    "입원 사실 확인서",
+    "영수증"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "외국인 근로자 및 그 자녀(18세 미만)",
+    "국적 취득 전 결혼이민자 및 그 자녀",
+    "난민 및 그 자녀 등",
+    "건강보험, 의료급여 등 각종 의료보장제도에 의해서 의료혜택을 받을 수 없는 자"
+  ],
+  "enrichedHash": "9eee66df62b98d42",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "입원 및 수술(당일 외래 수술 포함), 산전 진찰, 외국인 근로자의 자녀(18세 미만) 및 국적 취득 전 결혼 이민자·난민 등 자녀의 외래진료를 지원합니다.",
+      "q": "어떤 내용을 지원하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "외국인근로자등의료지원",
   "howToApply": [
-    "방문신청"
+    "사업 수행 의료기관에 방문하여 신청"
   ],
   "id": "gov24-SD0000006941",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +71,10 @@
   "sourceId": "SD0000006941",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "보건복지부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 입원 및 수술(당일 외래 수술 포함)",
-    "신청 기간: 상시신청"
+    "보건복지부는 외국인근로자 등 의료지원 사업을 상시 신청받고 있습니다.",
+    "건강보험 등 의료혜택을 받을 수 없는 대상에게 입원, 수술, 산전 진찰, 자녀 외래진료 등을 지원합니다.",
+    "사업 수행 의료기관에 방문하여 신청할 수 있습니다."
   ],
   "title": "외국인근로자 등 의료지원",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

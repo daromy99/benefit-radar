@@ -1,10 +1,10 @@
 {
   "agency": "과학기술정보통신부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "점자: 별도 구비서류 없음",
+    "점자·묵자 혼용: 시각장애인복지기관의 법인설립인가 확인서류 등"
+  ],
   "eligibility": [
-    "시각장애인용 점자 또는 시각장애인을 위한 법인.단체.시설(법률에 따라 설치되거나 허가.등록.신고 등을 한 법인.단체.시설만 해당) 등에서 보내는 시각장애인용 녹음물 및 점묵자 혼용서류",
+    "시각장애인용 점자 또는 시각장애인을 위한 법인·단체·시설(법률에 따라 설치되거나 허가·등록·신고 등을 한 법인·단체·시설만 해당) 등에서 보내는 시각장애인용 녹음물 및 점묵자 혼용서류",
     "소득과 무관"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "0eeaedf98b424b1b",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "소득과 무관합니다.",
+      "q": "소득 기준이 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "시각장애인용우편물무료발송지원",
   "howToApply": [
-    "방문신청"
+    "발송인이 시각장애인용 우편물(견본)을 우체국에 제출",
+    "우체국에서 이상 여부 확인 후 무료우편물로 접수 및 배달"
   ],
   "id": "gov24-SD0000004184",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +64,10 @@
   "sourceId": "SD0000004184",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "과학기술정보통신부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 시각장애인이 점자 및 묵자관련 서류를 발송할 때 무료로 발송할 수 있는 서비스",
-    "신청 기간: 상시신청"
+    "시각장애인이 점자 및 묵자 관련 서류를 무료로 발송할 수 있는 서비스입니다.",
+    "소득과 무관하게 상시 신청이 가능합니다.",
+    "발송인이 우체국에 시각장애인용 우편물을 제출하면 확인 후 무료로 접수 및 배달됩니다."
   ],
   "title": "시각 장애인용 우편물 무료발송 지원",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

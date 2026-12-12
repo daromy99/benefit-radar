@@ -1,10 +1,10 @@
 {
   "agency": "경기도 과천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,38 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "신청일 기준 장애아 당사자를 포함한 가족이 과천시 관내에 주민등록을 두고 180일 이상 계속 거주하고 있는 만 18세 이하 또는 고등학교 재학중인 중증장애아"
+  "documents": [
+    "중증장애아 재활치료비 지원신청서",
+    "보호자 신분증",
+    "주민등록등본(공무원 확인가능서류)",
+    "가족관계증명서(공무원 확인가능서류)",
+    "장애인증명서(공무원 확인가능서류)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "신청일 기준 장애아 당사자를 포함한 가족이 과천시 관내에 주민등록을 두고 180일 이상 계속 거주하고 있는 자",
+    "만 18세 이하 또는 고등학교 재학 중인 중증장애아"
+  ],
+  "enrichedHash": "af4e90bbc83f0e6b",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "월 30만원 한도의 바우처카드 형식으로 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애아동재활치료비지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터에 방문하여 신청합니다."
   ],
   "id": "gov24-397000000119",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +66,10 @@
   "sourceId": "397000000119",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 과천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 만 18세 이하 또 고등학교 재학중인 중증장애아에게 재활치료비를 월 30만원 한도의 바우처카드 형식으로 지원",
-    "신청 기간: 상시신청"
+    "만 18세 이하 또는 고등학교 재학 중인 중증장애아에게 재활치료비를 지원합니다.",
+    "월 30만 원 한도의 바우처카드 형식으로 지원이 이루어집니다.",
+    "상시 신청이 가능하며 거주지 관할 읍면동 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "장애아동 재활치료비 지원",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

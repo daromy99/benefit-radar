@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시 달성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,28 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "신청서",
+    "참여동의서",
+    "수급자(교육급여)증명서"
+  ],
   "eligibility": [
     "교육급여 대상자 초,중,고 재학생"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "01099d026bca95ca",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "꿈을담은스터디지원사업",
   "howToApply": [
-    "방문신청"
+    "읍면에서 대상자 자격확인 후 추천합니다.",
+    "군청에서 추천서를 가정으로 송부합니다.",
+    "대상자는 추천서를 지참하여 사업참여 학원 중 상담 후 희망 학원을 이용합니다."
   ],
   "id": "gov24-348000000414",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +56,10 @@
   "sourceId": "348000000414",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시 달성군에서 안내하는 지원사업입니다.",
-    "지원 내용: 재능기부 참여학원과의 협약을 통한 저소득학생(교육급여 자격 필수)에게 수강료 일부 감면",
-    "신청 기간: 상시신청"
+    "대구광역시 달성군에서 저소득 학생을 위한 꿈(을) 담(은) 스터디 지원사업을 진행합니다.",
+    "교육급여 자격을 갖춘 초,중,고 재학생을 대상으로 합니다.",
+    "재능기부 참여학원을 통해 수강료 일부를 감면받을 수 있습니다."
   ],
   "title": "꿈(을) 담(은) 스터디 지원사업",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 구로구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,23 +19,41 @@
     "voucher",
     "housing"
   ],
-  "documents": [],
+  "documents": [
+    "주민등록 등본",
+    "주민등록등본가족관계증명서(다문화가정)"
+  ],
   "eligibility": [
     "구로구 관내 출산 후 60일 이내 출산모",
-    "다문화 가족 출산모(제외: 부부 모두 외국인인 경우)"
+    "다문화 가족 출산모"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "enrichedHash": "94a04bd0a69d531a",
+  "exclusions": [
+    "부부 모두 외국인인 경우"
+  ],
+  "faq": [
+    {
+      "a": "서비스 비용은 무료입니다.",
+      "q": "지원 비용은 얼마인가요?"
+    },
+    {
+      "a": "최대 2회(1회 1시간이내) 지원됩니다.",
+      "q": "지원 횟수와 시간은 어떻게 되나요?"
+    },
+    {
+      "a": "구로구 관내 임산부 체류 주택에서 제공되며, 산후조리원에서는 이용 불가합니다.",
+      "q": "어디서 서비스를 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "찾아가는구로맘수유온지원서비스",
   "howToApply": [
-    "정부24온라인신청||직접입력"
+    "정부24 신청"
   ],
   "id": "gov24-316000000160",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +72,10 @@
   "sourceId": "316000000160",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 구로구에서 안내하는 지원사업입니다.",
-    "지원 내용: o 사업내용 ",
-    "신청 기간: 상시신청"
+    "구로구 관내 출산 후 60일 이내 출산모를 대상으로 찾아가는 구로맘 수유 온 지원 서비스를 상시 신청받습니다.",
+    "모유수유 전문 자격을 소지한 간호사가 방문하여 유방 상태 확인, 맞춤형 유방마사지, 모유수유 방법 교육 등을 최대 2회 무료로 제공합니다.",
+    "신청은 정부24를 통해 가능하며, 산후조리원에서는 이용할 수 없고 구로구 관내 임산부 체류 주택에서 제공됩니다."
   ],
   "title": "[구로구] 찾아가는 구로맘 수유 온 지원 서비스",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

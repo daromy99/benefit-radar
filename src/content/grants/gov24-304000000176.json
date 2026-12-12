@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 광진구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,37 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "광진구 구민으로서 의료급여, 65세이상 어르신"
+  "documents": [
+    "신분증",
+    "주민등록증 (보건소 첫 방문 시)",
+    "phis, 행정정보공동이용 사전 동의"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "광진구 구민으로서 의료급여 대상자",
+    "광진구 구민으로서 65세 이상 어르신"
+  ],
+  "enrichedHash": "14ca3da38b5073fd",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "충치치료, 발치 등의 기본치료와 구강검진 및 상담, 치주질환 예방을 위한 구강관리 교육, 불소양치용액 배부 등을 지원합니다.",
+      "q": "어떤 내용을 지원받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "구강진료지원",
   "howToApply": [
-    "방문신청"
+    "방문: 광진구보건소 2층 구강보건실 내원",
+    "전화예약: 광진구보건소 구강보건실 전화예약"
   ],
   "id": "gov24-304000000176",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +67,10 @@
   "sourceId": "304000000176",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 광진구에서 안내하는 지원사업입니다.",
-    "지원 내용: 충치치료, 발치 등의 기본치료와 구강검진 및 상담, 치주질환 예방을 위한 구강관리 교육, 불소양치용액 배부 등",
-    "신청 기간: 상시신청"
+    "서울특별시 광진구에서 구강진료 지원 사업을 상시 신청받고 있습니다.",
+    "충치치료, 발치, 구강검진 및 상담, 구강관리 교육, 불소양치용액 배부 등을 지원합니다.",
+    "광진구 구민 중 의료급여 수급자 또는 65세 이상 어르신이 신청할 수 있습니다."
   ],
   "title": "구강진료 지원",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

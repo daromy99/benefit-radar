@@ -1,10 +1,10 @@
 {
   "agency": "중소벤처기업부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,26 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "MRO* 납품 중소기업(구매대행 기업 포함)",
-    "취급품목 : 사무용품, 공구류, 건설자재, 통신, 보안 등 17개 제품군"
+  "documents": [
+    "사업자등록증",
+    "중소기업 확인서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "MRO 납품 중소기업(구매대행 기업 포함)",
+    "취급품목: 사무용품, 공구류, 건설자재, 통신, 보안 등 17개 제품군"
+  ],
+  "enrichedHash": "9d7196ac8a1fa54b",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "소모성자재납품업중소기업지원",
   "howToApply": [
-    "기타 온라인신청"
+    "판판대로 홈페이지(www.fanfandaero.kr)를 통한 온라인 신청"
   ],
   "id": "gov24-142100000063",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +56,10 @@
   "sourceId": "142100000063",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "중소벤처기업부에서 안내하는 지원사업입니다.",
-    "지원 내용: 실시간 입찰정보제공, 입찰컨설팅, 온·오프라인 교육 등 소모성자재 납품업을 영위하는 중소기업을 종합적으로 지원",
-    "신청 기간: 상시신청"
+    "소모성자재 납품업을 영위하는 중소기업을 종합적으로 지원합니다.",
+    "실시간 입찰정보제공, 입찰컨설팅, 온·오프라인 교육 등을 지원합니다.",
+    "상시로 신청할 수 있습니다."
   ],
   "title": "소모성자재납품업  중소기업 지원",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

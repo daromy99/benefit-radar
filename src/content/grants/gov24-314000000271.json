@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 양천구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,26 +16,28 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "신청서"
+  ],
   "eligibility": [
-    "? 지원대상: 사회적 고립가구 중 결식우려 1인가구",
-    "(기초생활수급자·차상위계층 또는 중위소득100% 이하)",
-    "※ 제외대상",
+    "사회적 고립가구 중 결식우려 1인가구",
+    "기초생활수급자·차상위계층 또는 중위소득 100% 이하"
+  ],
+  "enrichedHash": "eaab4480a2b71c5a",
+  "exclusions": [
     "유사서비스(밑반찬·도시락·경로식당 등 복지관서비스 이용자, 장애인활동 가사지원, 요양보호기관 가사지원 등) 등 공적 돌봄서비스 이용 대상자",
     "돌봄SOS센터 식사지원 대상자(서비스 종료 후 신청가능)"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "양천반올림밑반찬지원사업",
   "howToApply": [
-    "방문신청||직접입력"
+    "동주민센터 상담 후 신청"
   ],
   "id": "gov24-314000000271",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +56,10 @@
   "sourceId": "314000000271",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 양천구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상: 사회적 고립가구 중 결식우려 1인가구(기초생활수급자·차상위계층 또는 중위소득100% 이하)",
-    "신청 기간: 상시신청"
+    "양천 반올림 밑반찬 지원 사업은 사회적 고립가구 중 결식우려 1인가구를 지원합니다.",
+    "가구당 월 3만원(연 36만원) 규모의 쿠폰 이용권을 제작·배부하여 관내 반찬가게에서 구매할 수 있도록 합니다.",
+    "신청을 원하시는 경우 공식 공고에서 최종 확인하시기 바랍니다."
   ],
   "title": "양천 반올림 밑반찬 지원 사업",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

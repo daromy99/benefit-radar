@@ -1,10 +1,10 @@
 {
   "agency": "경기도 안양시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -21,18 +21,27 @@
     "안양시 거주 및 학교 학생",
     "저소득(기초생활수급자, 한부모가족 등) 가정"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "8531635149bf20dd",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "안양시 화상영어(http://anyangenglish.com)에서 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "원어민화상외국어교육",
   "howToApply": [
-    "기타 온라인신청"
+    "안양시 화상영어 홈페이지(http://anyangenglish.com) 접속 후 상시신청"
   ],
   "id": "gov24-383000000138",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +60,10 @@
   "sourceId": "383000000138",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 안양시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 원어민 화상외국어 수업 (영어) 지원",
-    "신청 기간: 상시신청"
+    "경기도 안양시에서 원어민 화상외국어 교육을 지원합니다.",
+    "안양시 거주 및 학교 학생과 저소득 가정이 신청할 수 있습니다.",
+    "상시신청으로 안양시 화상영어 홈페이지에서 접수합니다."
   ],
   "title": "원어민 화상외국어 교육",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

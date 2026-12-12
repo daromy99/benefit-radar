@@ -1,10 +1,10 @@
 {
   "agency": "전주시복지재단전주사람",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,42 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "공통서류: 신청서, 실태확인서, 추천서, 개인정보 제공 및 활용동의서",
+    "법정증명서: 수급자, 차상위, 한부모 증명서 (담당자 확인 시 제출 생략)",
+    "건강보험료 납부확인서: 일반 저소득가정의 경우 최근 1년 납부내역 첨부",
+    "생계비 신청: 신청 사유별 증빙서류, 통장사본 등",
+    "의료비 신청 (입원 중 치료비): 입원확인서, 진단서, 진료비 중간계산서 등",
+    "의료비 신청 (치과 치료비): 진단서, 치료계획서, X-ray 치아 엑스레이 사진 등",
+    "의료비 신청 (검사비): 소견서 등",
+    "주거비 신청 (체납비): 체납고지서 등",
+    "주거비 신청 (임시거소비): 임대계약서, 독촉장, 퇴거명령서 등",
+    "주거개선비 신청: 견적서, 사업자등록증, 통장사본, 임대인 동의서 등"
+  ],
   "eligibility": [
     "항목별 위기사유에 해당하는 중위소득 120% 이하 전주시민"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "dd43316f7ce6d38b",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 어떻게 되나요?"
+    },
+    {
+      "a": "거주지 동 주민센터에서 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전주형복지공백채움사업",
   "howToApply": [
-    "방문신청"
+    "거주지 동 주민센터 방문신청"
   ],
   "id": "gov24-O00105600002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +70,10 @@
   "sourceId": "O00105600002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전주시복지재단전주사람에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 사업대상 : 위기사유로 어려움을 겪는 중위소득 120%이하 취약계층",
-    "신청 기간: 상시신청"
+    "위기사유로 어려움을 겪는 중위소득 120% 이하 전주시민을 지원합니다.",
+    "생계비, 의료비, 주거비, 주거개선비 등을 항목별로 지원합니다.",
+    "거주지 동 주민센터에서 상시 신청할 수 있습니다."
   ],
   "title": "전주형 복지공백 채움사업",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

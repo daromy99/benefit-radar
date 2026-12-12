@@ -1,10 +1,10 @@
 {
   "agency": "대전광역시 유성구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,33 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "기초생계 및 기초의료 급여 수급세대"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e2f04bda51a83c97",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "신청불필요합니다.",
+      "q": "어떻게 신청하나요?"
+    },
+    {
+      "a": "위문세대에 직접 방문하여 상품권을 전달합니다.",
+      "q": "어떤 지원을 받나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "어려운구민위문설추석지원",
   "howToApply": [
     "신청불필요"
   ],
   "id": "gov24-367000000122",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +62,10 @@
   "sourceId": "367000000122",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대전광역시 유성구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 위문세대에 직접 방문하여 상품권 전달",
-    "신청 기간: 신청불필요"
+    "대전광역시 유성구에서 어려운 구민을 위해 설과 추석에 위문 지원을 합니다.",
+    "기초생계 및 기초의료 급여 수급세대를 대상으로 합니다.",
+    "별도의 신청 없이 위문세대에 직접 방문하여 상품권을 전달합니다."
   ],
   "title": "어려운 구민 위문(설,추석) 지원",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시 달성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,29 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "탈시설 장애인, 최중증장애인(종합조사결과 X1 점수 360점 이상(아동 280점)이상 장애인 ) 가출, 입원, 시설입소 등",
-    "가족의 부재로 긴급하게 돌봄 필요가 발생한 대상자"
+  "documents": [
+    "신분증"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "eligibility": [
+    "대구광역시 달성군에 거주하는 기존 활동지원 법정급여 수급자 중 해당 신청자격을 갖춘 「장애인복지법」상 등록장애인",
+    "탈시설 장애인",
+    "최중증장애인(종합조사결과 X1 점수 360점 이상(아동 280점) 이상 장애인)",
+    "가출, 입원, 시설입소 등 가족의 부재로 긴급하게 돌봄 필요가 발생한 대상자"
+  ],
+  "enrichedHash": "86412d56f28e87bc",
+  "exclusions": [
+    "시추가지원 중복 불가"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인활동지원추가",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터에 방문하여 신청"
   ],
   "id": "gov24-348000000347",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +57,10 @@
   "sourceId": "348000000347",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시 달성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 대구광역시 달성군에 거주하는 기존 활동지원 법정급여 수급자 중 해당 신청자격을 갖춘 ",
-    "신청 기간: 상시신청"
+    "대구광역시 달성군에 거주하는 기존 활동지원 법정급여 수급자를 위한 추가 지원 사업입니다.",
+    "탈시설 장애인, 최중증장애인, 긴급 돌봄 필요 대상자 등이 신청 자격을 갖추고 있습니다.",
+    "지원 대상자로 선정되면 20시간에서 120시간까지 활동지원을 받을 수 있습니다."
   ],
   "title": "장애인 활동지원(추가)",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

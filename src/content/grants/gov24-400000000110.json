@@ -1,10 +1,10 @@
 {
   "agency": "경기도 오산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,35 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "6세 이상부터 65세 미만의 「장애인복지법」상 등록장애인 중 장애인 활동지원사업 수급자"
+  "documents": [
+    "사회보장급여 신청서",
+    "기타 대상자별 해당하는 사항에 대한 추가서류"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "6세 이상부터 65세 미만의 「장애인복지법」상 등록장애인 중 장애인 활동지원사업 수급자",
+    "장애인활동지원(국비) 수급자 중 신청자"
+  ],
+  "enrichedHash": "208bfa271025fffe",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "도비 추가지원시간 포함 최대 20시간 지원하며, 발달장애인의 경우 최대 30시간 지원합니다.",
+      "q": "지원 시간은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인활동지원추가",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 읍·면·동 주민센터 방문 신청"
   ],
   "id": "gov24-400000000110",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "400000000110",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 오산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상 : 장애인활동지원(국비) 수급자 중 신청자",
-    "신청 기간: 상시신청"
+    "장애인활동지원(국비) 수급자 중 신청자를 대상으로 합니다.",
+    "장애인과 활동지원인력을 1대1로 연결해 일상 및 사회활동을 지원합니다.",
+    "도비 추가지원시간을 포함해 최대 20시간, 발달장애인은 최대 30시간을 지원합니다."
   ],
   "title": "장애인 활동지원(추가)",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "충청북도충주의료원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,23 +18,26 @@
   ],
   "documents": [],
   "eligibility": [
-    "의료급여수급자 1종, 2종, 차상위계층(보험,장애,만성)",
-    "산업재해보상보험환자, 자동차보험환자 제외",
-    "기준중위소득 100%이하의 자",
+    "의료급여수급자 1종, 2종",
+    "차상위계층(보험, 장애, 만성)",
+    "기준중위소득 100% 이하의 자",
     "도움이 필요한 사회복지시설 등"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "enrichedHash": "b027fc69d7c3f956",
+  "exclusions": [
+    "산업재해보상보험환자",
+    "자동차보험환자"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "환자의료비지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청"
   ],
   "id": "gov24-O00114400008",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +56,10 @@
   "sourceId": "O00114400008",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도충주의료원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 외래 또는 입원환자 중 긴급지원 신청 대상에서는 누락되었으나 경제적으로 어려운 경우 직원모금을 통해 의료비 지원 가능",
-    "신청 기간: 상시신청"
+    "충청북도충주의료원에서 경제적으로 어려운 환자를 위한 의료비 지원을 상시 신청받습니다.",
+    "의료급여수급자, 차상위계층, 기준중위소득 100% 이하인 자 등이 지원대상입니다.",
+    "신청방법은 방문 신청으로 진행됩니다."
   ],
   "title": "환자 의료비 지원",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "행정안전부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "주택 단체가입 : 지자체에 신청시 가입동의서",
+    "소상공인 상가·공장 가입 : 중소벤처기업부의 소상공인 확인서 또는 소상공인 체크리스트"
+  ],
   "eligibility": [
     "지원대상 목적물 : 주택(동산 포함), 온실, 소상공인 상가·공장",
     "대상재해 : 태풍, 홍수, 호우, 강풍, 풍랑, 해일, 대설, 지진(지진해일 포함)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "564ce102076d0a69",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "풍수해지진재해보험료지원",
   "howToApply": [
-    "직접입력"
+    "전화, 방문, 온라인, 모바일 중 선택하여 신청",
+    "구비서류 관련 자세한 사항은 각 보험사 044-205-5990~6로 문의"
   ],
   "id": "gov24-WII000001130",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +57,10 @@
   "sourceId": "WII000001130",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "행정안전부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 보험계약자가 부담하여야 하는 보험료의 일부를 국가 및 지자체에서 보조",
-    "신청 기간: 상시신청"
+    "국가와 지자체에서 풍수해 및 지진재해보험료의 일부를 보조해주는 사업입니다.",
+    "주택, 온실, 소상공인 상가 및 공장을 대상으로 태풍, 홍수, 지진 등의 재해를 지원합니다.",
+    "상시 신청이 가능하며 전화, 방문, 온라인, 모바일로 신청할 수 있습니다."
   ],
   "title": "풍수해·지진재해보험료 지원",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

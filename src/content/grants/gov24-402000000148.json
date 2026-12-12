@@ -1,10 +1,10 @@
 {
   "agency": "경기도 군포시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,33 @@
   ],
   "documents": [],
   "eligibility": [
-    "❍ 대 상 : 군포시 관내 국가보훈대상자와 그 유족"
+    "군포시 관내 국가보훈대상자와 그 유족"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "260e90698631243e",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "중앙보훈병원(서울시 강동구 둔촌2동 소재) 진료를 위한 이동 시 지원받을 수 있습니다.",
+      "q": "어디로 이동할 때 지원받을 수 있나요?"
+    },
+    {
+      "a": "상시신청이 가능하며 예산소진시까지 지원됩니다.",
+      "q": "신청은 언제 할 수 있나요?"
+    },
+    {
+      "a": "광복회, 상이군경회, 전몰군경유족회, 전몰군경미망인회, 무공수훈자회, 6.25참전유공자회, 월남전참전자회, 고엽제전우회, 특수임무유공자회, 재향군인회 등 보훈단체 군포시지회로 개별 신청하시면 됩니다.",
+      "q": "누구에게 연락하여 신청해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국가보훈대상교통약자택시바우처지원",
   "howToApply": [
-    "직접입력"
+    "보훈단체 군포시지회로 개별 신청"
   ],
   "id": "gov24-402000000148",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "402000000148",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 군포시에서 안내하는 지원사업입니다.",
-    "지원 내용: ❍ 대 상 : 군포시 관내 국가보훈대상자와 그 유족",
-    "신청 기간: 상시신청"
+    "군포시 관내 국가보훈대상자와 그 유족을 대상으로 교통약자 택시바우처를 지원합니다.",
+    "자택에서 중앙보훈병원까지 개인택시를 통해 왕복 이송 교통편을 제공합니다.",
+    "신청은 상시 가능하며 보훈단체 군포시지회로 개별 신청하시면 됩니다."
   ],
   "title": "국가보훈대상 교통약자 택시바우처 지원",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

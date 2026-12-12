@@ -1,10 +1,10 @@
 {
   "agency": "경기도 과천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,26 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "임신확인서 또는 산모수첩 1부 (최근 초음파 사진 첨부, 분만예정일 명시)"
+  ],
   "eligibility": [
     "임신 16~18주의 관내 임신부"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "ee9b056652d289c3",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "기형아선별검사쿠폰지원",
   "howToApply": [
-    "방문신청"
+    "과천시보건소 건강증진과 모자건강팀에 방문하여 신청합니다.",
+    "방문 시 신분증과 임신확인서를 지참해야 합니다."
   ],
   "id": "gov24-397000000112",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +54,10 @@
   "sourceId": "397000000112",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 과천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원내용 : 2차 태아기형검사 쿠폰지원",
-    "신청 기간: 상시신청"
+    "경기도 과천시에서 임신 16~18주의 관내 임신부를 대상으로 2차 태아기형검사 쿠폰을 지원합니다.",
+    "신청 기간은 상시 신청이며, 과천시보건소 건강증진과 모자건강팀을 방문하여 신청할 수 있습니다.",
+    "쿠폰 사용 가능 병원은 봄빛병원, 산본제일병원, 필산부인과, 김지영산부인과입니다."
   ],
   "title": "기형아선별검사 쿠폰 지원",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

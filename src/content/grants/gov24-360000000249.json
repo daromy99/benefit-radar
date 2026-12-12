@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 서구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,24 +18,26 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "천원택시 신청서(담당자 문의 필요)"
+  ],
   "eligibility": [
-    "지원대상 : 중증질환자 및 거동불편 어르신",
+    "중증질환자 및 거동불편 어르신",
     "의료급여 1종 산정특례대상자 중 적용기간 만기가 도래하지 않은 자",
     "노인장기요양 1~4등급, 퇴원환자, 치매검사 대상자(돌봄지원과에서 통합지원계획 수립 후 의뢰자에 한함)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f1876c41d9175d9b",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "건강약자를위한천원택시",
   "howToApply": [
-    "방문신청"
+    "관할 동 행정복지센터에 천원택시 신청서 제출(대상자에 한함)"
   ],
   "id": "gov24-360000000249",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +56,10 @@
   "sourceId": "360000000249",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 서구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원내용 : 병원 진료시 택시요금 지원",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시 서구에서 건강약자를 위한 천원택시 지원사업을 상시 신청받습니다.",
+    "병원 진료 시 택시 이용 요금을 지원하며, 자부담 1천원이 있습니다.",
+    "중증질환자 및 거동불편 어르신 등을 대상으로 합니다."
   ],
   "title": "건강약자를 위한 천원택시",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "농림축산식품부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "15~87세(일부상품 84세)로 영농에 종사하는 농업인"
+  "documents": [
+    "보험목적물 증빙자료",
+    "농업경영체 등록(농업인확인)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "15~87세(일부상품 84세)로 영농에 종사하는 농업인",
+    "농업경영체에 등록된 자를 피보험자로 하여 보험계약을 체결하는 자 (일반1형·2형·3형: 15~87세, 일반4형: 15~84세)",
+    "농업경영체에 등록된 농업경영주가 90일 미만의 농업근로자 및 외국인계절근로자(E-8)를 피보험자로 보험계약을 체결하는 경우 (일반형: 15~87세, 외국인계절근로자형: 19~55세)"
+  ],
+  "enrichedHash": "7fd23129a7736364",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "보험료의 100분의 50이상(일반농 50%, 영세농 70%)을 국고에서 지원합니다.",
+      "q": "보험료는 얼마나 지원되나요?"
+    },
+    {
+      "a": "상시신청이 가능합니다.",
+      "q": "언제 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "농업인안전보험보험료지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "지역농협에 방문하여 신청",
+    "온라인(일부 상품에 한함)으로 신청"
   ],
   "id": "gov24-WII000001080",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +65,10 @@
   "sourceId": "WII000001080",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "농림축산식품부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 보험료의 100분의 50이상(일반농 50%, 영세농 70%)을 국고에서 지원",
-    "신청 기간: 상시신청"
+    "농업인안전보험 및 농작업근로자보험의 보험료를 국고에서 지원합니다.",
+    "지원 비율은 일반농 50%, 영세농 70% 이상입니다.",
+    "상시신청이 가능하며 지역농협 방문 또는 온라인으로 신청할 수 있습니다."
   ],
   "title": "농업인안전보험 보험료 지원",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

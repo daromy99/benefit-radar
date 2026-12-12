@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 강동구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,28 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "(공통) 신청서, 개인정보동의서",
+    "(법정 저소득 가정이 아닌 경우 소득을 확인할수 있는 서류) 건겅보험료 납입증명서 (연1회 필수 제출, 부부가 각각 직장가입자인 경우 부부 모두 제출)"
+  ],
   "eligibility": [
     "관내 법정 저소득 가정",
-    "교육급여 수급자, 법정 한부모가정, 초중고학생교육비 지원 대상자"
+    "교육급여 수급자",
+    "법정 한부모가정",
+    "초중고학생교육비 지원 대상자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "32103d47a243dee0",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "배움나눔사업",
   "howToApply": [
-    "방문신청"
+    "동 주민센터 방문 신청"
   ],
   "id": "gov24-324000000105",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +56,10 @@
   "sourceId": "324000000105",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 강동구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 저소득가정 청소년에게 학원 수강권 및 교재비 지원",
-    "신청 기간: 상시신청"
+    "서울특별시 강동구에서 저소득가정 청소년을 지원하는 배움나눔사업을 안내합니다.",
+    "관내 법정 저소득 가정의 청소년에게 학원 수강권 및 교재비를 지원합니다.",
+    "신청은 상시로 동 주민센터를 방문하여 접수할 수 있습니다."
   ],
   "title": "배움나눔사업",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

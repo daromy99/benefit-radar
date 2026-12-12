@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 중구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,24 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "누구든지 가능"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "577e2793261cfdc0",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역화폐서울중구사랑상품권",
   "howToApply": [
-    "직접입력"
+    "온라인 신청 (스마트폰 앱)"
   ],
   "id": "gov24-301000000135",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +52,10 @@
   "sourceId": "301000000135",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 중구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 소비자",
-    "신청 기간: 상시신청"
+    "서울특별시 중구에서 지역화폐인 서울중구사랑상품권을 안내합니다.",
+    "소비자는 구입 충전 시 5% 할인과 연말정산 시 소득공제 30% 혜택을 받을 수 있습니다.",
+    "신청은 스마트폰 앱을 통해 상시 가능합니다."
   ],
   "title": "지역화폐(서울중구사랑상품권)",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

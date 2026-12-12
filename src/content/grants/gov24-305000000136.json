@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 동대문구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,24 +18,31 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "출산전: 산모수첩 또는 임신확인서",
+    "출산후: 출생증명서(쌍생아의 경우 의사소견서)",
+    "건강보험료 자격확인서 및 납부확인서(행정정보공동이용정보조회 동의시 필요 없음)",
+    "본인부담금 납입영수증",
+    "통장사본"
+  ],
   "eligibility": [
-    "기준중위소득120% 이하의 출산가정 중 장애인산모, 희귀난치성질환자인 산모, 북한이탈주민산모, 결혼이민산모, 미혼모 산모에게 지원",
-    "산모의 주민등록 주소지가 동대문구일 경우에 해당",
+    "기준중위소득 120% 이하의 출산가정 중 장애인산모, 희귀난치성질환자인 산모, 북한이탈주민산모, 결혼이민산모, 미혼모 산모",
+    "산모의 주민등록 주소지가 동대문구인 경우",
     "산모신생아 건강관리서비스 '표준형' 이용자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "dcde6befcef3bc76",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "동대문구형산모신생아건강관리본인부담금지원사업",
   "howToApply": [
-    "방문신청"
+    "산모신생아 건강관리 서비스 종료 후 3개월 이내에 보건소에 신청"
   ],
   "id": "gov24-305000000136",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +61,10 @@
   "sourceId": "305000000136",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 동대문구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 동대문구 취약계층 출산가정에 산모신생아 건강관리 서비스 본인부담금 지원",
-    "신청 기간: 상시신청"
+    "동대문구 취약계층 출산가정을 대상으로 산모신생아 건강관리 서비스 본인부담금을 지원합니다.",
+    "기준중위소득 120% 이하의 취약계층 출산가정 중 특정 조건을 충족하는 산모를 지원대상으로 합니다.",
+    "산모신생아 건강관리 서비스 종료 후 3개월 이내에 보건소에 신청해야 합니다."
   ],
   "title": "동대문구형 산모신생아 건강관리 본인부담금 지원 사업",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

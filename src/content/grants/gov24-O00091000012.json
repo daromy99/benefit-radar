@@ -1,10 +1,10 @@
 {
   "agency": "(재)인천인재평생교육진흥원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "북한이탈주민가정의 자녀(고등학생, 대학생)"
+  "documents": [
+    "인천인재평생교육진흥원 홈페이지 확인"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "북한이탈주민가정의 자녀",
+    "고등학교 재학생",
+    "대학교 재학생"
+  ],
+  "enrichedHash": "0c5e6ed4db364dc5",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "북한이탈주민장학금",
   "howToApply": [
-    "직접입력"
+    "온라인 신청(www.itle.or.kr)"
   ],
   "id": "gov24-O00091000012",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +56,10 @@
   "sourceId": "O00091000012",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "(재)인천인재평생교육진흥원에서 안내하는 지원사업입니다.",
-    "지원 내용: 북한이탈주민가정의 자녀로 고등학교 및 대학교 재학생의 학업장려를 위한 장학금을 지원",
-    "신청 기간: 상시신청"
+    "북한이탈주민가정의 고등학교 및 대학교 재학생 자녀를 대상으로 학업장려 장학금을 지원합니다.",
+    "신청 기간은 상시신청으로 진행됩니다.",
+    "신청 방법은 온라인(www.itle.or.kr)을 통해 가능합니다."
   ],
   "title": "북한이탈주민 장학금",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

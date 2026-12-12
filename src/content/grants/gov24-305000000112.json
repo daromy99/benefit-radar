@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 동대문구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,24 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "관내거주 저소득 장애인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e481eaf28a3b06c5",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득장애인가정위문품지급",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음 - 동주민센터 추천"
   ],
   "id": "gov24-305000000112",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +52,10 @@
   "sourceId": "305000000112",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 동대문구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 설·추석 명절에 관내 저소득 장애인 500가구에 온누리 상품권 지급",
-    "신청 기간: 상시신청"
+    "서울특별시 동대문구에서 저소득 장애인가정 위문품 지급 사업을 진행합니다.",
+    "설과 추석 명절에 관내 저소득 장애인 500가구에 온누리 상품권을 지급합니다.",
+    "개인 신청 절차는 없으며 동주민센터 추천 방식으로 진행됩니다."
   ],
   "title": "저소득 장애인가정 위문품 지급",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

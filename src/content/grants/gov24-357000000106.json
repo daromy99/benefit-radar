@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시 강화군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,39 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "강화군에 주민등록이 되어있는 저소득, 다자녀(3자녀이상), 다문화 가정 중고등학생"
+  "documents": [
+    "신분증",
+    "통장"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "강화군에 주민등록이 되어 있는 사람",
+    "저소득, 다문화, 다자녀(3자녀 이상) 가정의 중·고등학교에 재학 중인 학생"
+  ],
+  "enrichedHash": "baa862c5611c3196",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "연중 상시 신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "연간 최대 24만 원(분기별 6만 원)이며, 실제 사용 금액만 지원됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "거주지 관할 읍면동 주민센터에 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득등청소년교통비지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터 방문"
   ],
   "id": "gov24-357000000106",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +69,10 @@
   "sourceId": "357000000106",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시 강화군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○지원대상: 강화군에 주민등록이 되어있고, 저소득·다문화·다자녀(3자녀이상) 가정의 중·고등학교에 재학중인 학생",
-    "신청 기간: 상시신청"
+    "인천광역시 강화군에서 저소득·다문화·다자녀 가정의 중·고등학생을 위한 교통비 지원 사업을 안내합니다.",
+    "연중 상시로 거주지 관할 읍면동 주민센터에 방문하여 신청할 수 있습니다.",
+    "수도권 버스 이용 요금으로 연간 최대 24만 원(분기별 6만 원)을 실제 사용 금액만큼 지원합니다."
   ],
   "title": "저소득 등 청소년 교통비 지원",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

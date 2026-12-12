@@ -1,10 +1,10 @@
 {
   "agency": "울산광역시 울주군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,34 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "울주군 출산축하용품 : 영아의 출생일 전부터 군에 주소를 두고, 출생일부터 12개월 이내에 신청"
+  "documents": [
+    "출산서비스 통합처리 신청서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "영아의 출생일 전부터 울주군에 주소를 둔 경우",
+    "출생일부터 12개월 이내에 신청하는 경우"
+  ],
+  "enrichedHash": "0791c7c21efe3e68",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "출생아 1명당 10만원 상당의 포인트가 지원되며, 기저귀, 분유, 물티슈, 출산/육아용품, 장난감을 지원물품으로 이용할 수 있습니다.",
+      "q": "지원 금액이나 혜택은 무엇인가요?"
+    },
+    {
+      "a": "상시신청이 가능하며, 출생일부터 12개월 이내에 신청해야 합니다.",
+      "q": "언제까지 신청해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출산축하용품지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면 행정복지센터 방문 신청"
   ],
   "id": "gov24-373000000125",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +64,10 @@
   "sourceId": "373000000125",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "울산광역시 울주군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 울주군 출산축하용품 : 출생아 1명당 10만원 상당의 포인트 지원",
-    "신청 기간: 상시신청"
+    "울주군은 출생아 1명당 10만원 상당의 출산축하용품 포인트를 지원합니다.",
+    "영아의 출생일 전부터 울주군에 주소를 두고, 출생일부터 12개월 이내에 신청할 수 있습니다.",
+    "거주지 관할 읍면 행정복지센터에 방문하여 상시 신청이 가능합니다."
   ],
   "title": "울주군 출산축하용품 지원",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 은평구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,42 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "관내 임산부 및 영유아가정(0~24개월)"
+  "documents": [
+    "영수증 앱으로 제출 (증빙자료제출)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "관내 임산부 및 영유아가정(0~24개월)",
+    "건강취약(소아암, 희귀난치성 질환) 영아 가정(`24.4.~)"
+  ],
+  "enrichedHash": "c0884f0e584f6234",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "병원방문, 평일 14시 이후 은평구 관내 어린이집, 도서관, 문화센터 방문 시 이용할 수 있습니다.",
+      "q": "어떤 목적과 장소로 이용할 수 있나요?"
+    },
+    {
+      "a": "아동(태아포함) 연 10회 이용권이 제공되며, 건강취약(소아암, 희귀난치성 질환) 영아 가정은 연 20회 이용권이 제공됩니다.",
+      "q": "이용권은 몇 회 제공되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임산부및영유아가정아이맘택시",
   "howToApply": [
-    "방문신청||직접입력"
+    "앱설치(아이맘택시)",
+    "회원가입(관리자승인)",
+    "사전예약(3일전~30분전)",
+    "서비스이용(병원방문)",
+    "증빙자료제출(영수증 앱으로 제출)"
   ],
   "id": "gov24-311000000137",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +72,10 @@
   "sourceId": "311000000137",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 은평구에서 안내하는 지원사업입니다.",
-    "지원 내용: 사업대상 : 관내 임산부 및 영유아가정(0~24개월)",
-    "신청 기간: 상시신청"
+    "서울특별시 은평구에서 관내 임산부 및 영유아가정(0~24개월)을 위한 아이맘택시 사업을 운영합니다.",
+    "병원 방문 및 평일 14시 이후 어린이집, 도서관, 문화센터 방문 시 이용할 수 있는 전용택시 이용권을 연 10회(건강취약 영아 가정은 연 20회) 제공합니다.",
+    "앱 설치 및 회원가입, 사전예약 절차를 거쳐 상시 신청하여 이용할 수 있습니다."
   ],
   "title": "임산부 및 영유아가정 아이맘택시",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

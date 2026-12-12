@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시 연수구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,34 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "만14세 이상 발급 가능"
+  "documents": [
+    "신분증 (스마트폰 미소지 시 농협은행 현장 신청 시 필수)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "만 14세 이상 발급 가능"
+  ],
+  "enrichedHash": "70200776f6faae4d",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "인천시 내 농협은행(관내 6개지점)에서 신청 가능합니다.",
+      "q": "스마트폰이 없어도 발급받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역화폐연수e음",
   "howToApply": [
-    "직접입력"
+    "스마트폰으로 '인천e음' 어플리케이션 다운로드 후 회원등록 및 카드발급 신청",
+    "스마트폰 미소지 시 인천시 내 농협은행(관내 6개지점: 연수금융센터, 송도캠퍼스타운지점, 송도GCF지점, 송도웨스턴파크지점, 송도시티지점, 송도금융센터)에서 신청"
   ],
   "id": "gov24-352000000102",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +62,10 @@
   "sourceId": "352000000102",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시 연수구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 모바일앱을 통해 연수e음 카드(연수구 전자상품권)에 돈을 사전 충전하여 결제하는 시스템으로,",
-    "신청 기간: 상시신청"
+    "인천광역시 연수구에서 지역화폐 '연수e음'을 상시신청으로 운영합니다.",
+    "모바일앱을 통해 카드를 발급받아 돈을 사전 충전하여 결제하는 시스템입니다.",
+    "30만원 한도 내 최대 10% 캐시백을 제공하며 연수구 축제기간 5% 추가 캐시백을 제공합니다."
   ],
   "title": "지역화폐(연수e음)",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

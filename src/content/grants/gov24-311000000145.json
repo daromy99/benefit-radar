@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 은평구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,31 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "지원대상 : 사회적 취약계층",
-    "기초생활수급자, 장애인, 독거노인, 결혼이주여성, 범죄피해자, 저소득 주민 등"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "사회적 취약계층",
+    "기초생활수급자",
+    "장애인",
+    "독거노인",
+    "결혼이주여성",
+    "범죄피해자",
+    "저소득 주민 등"
+  ],
+  "enrichedHash": "1406c94fc43c7f7a",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "법률홈닥터사업",
   "howToApply": [
-    "정부24온라인신청||직접입력"
+    "1차 - 전화상담",
+    "2차 - 대면상담"
   ],
   "id": "gov24-311000000145",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +61,10 @@
   "sourceId": "311000000145",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 은평구에서 안내하는 지원사업입니다.",
-    "지원 내용: 법률상담, 법교육, 법률문서작성, 조력기관 연계, 복지 네트워킹 등의‘1차 법률서비스’를 제공하며 출장, 방문상담 등을 통해 인근지역 사회적취약계층을 상대로 '찾아가는 법률서비스'를 제공함.",
-    "신청 기간: 상시신청"
+    "서울특별시 은평구에서 사회적 취약계층을 위한 법률홈닥터사업을 진행합니다.",
+    "법률상담, 법교육, 문서작성, 조력기관 연계 등의 1차 법률서비스를 제공합니다.",
+    "상시 신청이 가능하며 전화상담 후 대면상담 절차로 진행됩니다."
   ],
   "title": "법률홈닥터사업",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

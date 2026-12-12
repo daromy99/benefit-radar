@@ -1,10 +1,10 @@
 {
   "agency": "보건복지부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,30 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "의료급여 수급권자 중 ‘장애인복지법’에 따라 등록한 장애인"
+  "documents": [
+    "보조기기급여신청서",
+    "보조기기 처방전",
+    "검사 결과지",
+    "검수확인서",
+    "세금계산서 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "의료급여 수급권자 중 장애인복지법에 따라 등록한 장애인"
+  ],
+  "enrichedHash": "3595e23eb35edb0e",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "의료급여장애인보조기기지원",
   "howToApply": [
-    "방문신청"
+    "읍면동 행정복지센터나 시군구청에 방문하여 신청합니다.",
+    "장애인 보조기기 유형별 필요한 보조기기급여신청서, 보조기기 처방전, 검사 결과지를 제출합니다.",
+    "지자체의 수급적격여부 판정 이후 보조기기를 구입 및 청구합니다."
   ],
   "id": "gov24-SHE000000060",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +58,10 @@
   "sourceId": "SHE000000060",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "보건복지부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 의료급여 수급권자 중 등록 장애인에 대해 장애인 보조기기 구입 비용 지원",
-    "신청 기간: 상시신청"
+    "의료급여 수급권자 중 등록 장애인을 대상으로 장애인 보조기기 구입 비용을 지원합니다.",
+    "신청 기간은 상시신청으로 진행됩니다.",
+    "읍면동 행정복지센터나 시군구청에 방문하여 신청할 수 있습니다."
   ],
   "title": "의료급여 장애인보조기기 지원",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

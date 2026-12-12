@@ -1,10 +1,10 @@
 {
   "agency": "중소벤처기업부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,41 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "전체 업종(단, 보험운용 필요성이 낮은 일부 업종 제외)"
+  "documents": [
+    "매출채권 보험청약서",
+    "법인등기사항 전부 증명서",
+    "최근 4개 분기 매출처별 세금계산서합계표",
+    "당기 매출액 확인자료 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "전체 업종 (단, 보험운용 필요성이 낮은 일부 업종 제외)",
+    "매출채권 보험 청약을 신청한 중소기업"
+  ],
+  "enrichedHash": "ad51f31bb1d31173",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "구매자의 폐업, 이행지체 등의 사유로 매출채권을 회수하지 못하는 경우 구매자별 보험금액과 실제 손해금액의 80% 중 적은 금액을 보상받습니다.",
+      "q": "어떤 내용을 보상받을 수 있나요?"
+    },
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "매출채권보험지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "방문 또는 홈페이지를 통해 신청",
+    "보험상담 및 청약접수",
+    "신용조사",
+    "인수심사",
+    "증권 발급"
   ],
   "id": "gov24-SD0000010654",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +69,10 @@
   "sourceId": "SD0000010654",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "중소벤처기업부에서 안내하는 지원사업입니다.",
-    "지원 내용: 보험 가입 후 구매자의 폐업, 이행지체 등의 사유로 매출채권(어음 대금)을 회수하지 못하는 경우, 구매자별 보험금액(보험한도)과 실제 손해금액의 80% 중 적은 금액을 보상",
-    "신청 기간: 상시신청"
+    "중소벤처기업부에서 매출채권보험 지원 사업을 상시 신청받습니다.",
+    "구매자의 폐업이나 이행지체로 어음 대금을 회수하지 못할 때 손해금액의 80% 등을 보상합니다.",
+    "매출채권 보험청약서와 관련 서류를 준비해 방문 또는 홈페이지로 신청할 수 있습니다."
   ],
   "title": "매출채권보험 지원",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

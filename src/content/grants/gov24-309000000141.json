@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 도봉구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,28 @@
   "eligibility": [
     "상품권 구매자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4b078d0355852033",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "도봉구 관내 서울페이 가맹점에서 사용할 수 있으며, 대형마트 등 대규모점포와 일부 유흥업소에서는 사용이 불가합니다.",
+      "q": "상품권 사용처에 제한이 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역화폐도봉사랑상품권",
   "howToApply": [
-    "직접입력"
+    "서울페이플러스 앱 설치",
+    "모바일 신청 후 구매 및 결제"
   ],
   "id": "gov24-309000000141",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +60,10 @@
   "sourceId": "309000000141",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 도봉구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 도봉사랑 (모바일)상품권 할인 판매",
-    "신청 기간: 상시신청"
+    "도봉구에서 도봉사랑 모바일 상품권을 할인 판매합니다.",
+    "할인율은 5%이며 구매한도는 월 50만 원, 보유한도는 1인당 150만 원입니다.",
+    "서울페이플러스 앱을 설치하여 상시 신청 및 구매할 수 있습니다."
   ],
   "title": "지역화폐(도봉사랑상품권)",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

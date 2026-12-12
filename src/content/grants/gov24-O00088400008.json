@@ -1,10 +1,10 @@
 {
   "agency": "재단법인세종연구원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "학교를 다니지 않는 세종시 거주 청소년"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "69620a5ede49dae1",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "개인 신청은 불필요하며, 세종시 학교 밖 청소년 지원센터장 추천 및 MOU 체결에 따른 위탁으로 진행됩니다.",
+      "q": "개인적으로 직접 신청할 수 있나요?"
+    },
+    {
+      "a": "개인별 별도의 신청 절차가 없으며, 매해 시기는 상이합니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "학교밖청소년장학금",
   "howToApply": [
-    "신청불필요"
+    "개인 신청 불필요",
+    "세종시 학교 밖 청소년 지원센터장 추천",
+    "MOU 체결에 따른 위탁"
   ],
   "id": "gov24-O00088400008",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +64,10 @@
   "sourceId": "O00088400008",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "재단법인세종연구원에서 안내하는 지원사업입니다.",
-    "지원 내용: 1인당 100만원 장학금 지급",
-    "신청 기간: 개인별 별도의 신청절차가 없으며, 매해 시기는 상이함"
+    "학교를 다니지 않는 세종시 거주 청소년을 대상으로 장학금을 지급합니다.",
+    "지원 금액은 1인당 100만 원입니다.",
+    "개인별 별도의 신청 절차가 없으며 세종시 학교 밖 청소년 지원센터장 추천 등으로 진행됩니다."
   ],
   "title": "학교밖청소년 장학금",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

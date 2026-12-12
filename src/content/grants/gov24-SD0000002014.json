@@ -1,10 +1,10 @@
 {
   "agency": "보건복지부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,25 +18,30 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "생계, 의료, 주거급여 수급자가 출산(출산 예정 포함)인 경우",
-    "교육급여만 받는 수급자는 해산급여 대상이 아님",
-    "의료기관의 진단서 등으로 증명된 사산 또는 유산한 경우도 출산에 포함",
-    "모자보건법 제14조에 따른 합법적인 인공임신중절수술의 경우는 지급 대상이며, 그 외의 인공임신중절수술의 경우에는 지급 불가"
+  "documents": [
+    "출생신고서(주민등록상 출생신고가 되어 있으면 구비서류 없음)",
+    "신분증명 서류",
+    "의사, 한의사 또는 조산사의 사실 확인서나 인우 증명서(사산시 만 해당)",
+    "출산 예정일 4주 전부터 의사 소견서 또는 의사 진단서, 산모수첩(출산 예정자만 해당)"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "eligibility": [
+    "생계, 의료, 주거급여 수급자가 출산(출산 예정 포함)인 경우"
+  ],
+  "enrichedHash": "c15398f98559c368",
+  "exclusions": [
+    "교육급여만 받는 수급자는 해산급여 대상이 아님",
+    "모자보건법 제14조에 따른 합법적인 인공임신중절수술이 아닌 그 외의 인공임신중절수술의 경우에는 지급 불가"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "해산급여",
   "howToApply": [
-    "방문신청"
+    "읍면동 주민센터에 방문하거나 온라인으로 신청 (전국 어디서나 신청 가능, 22년 9월6일 시행)"
   ],
   "id": "gov24-SD0000002014",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -55,10 +60,10 @@
   "sourceId": "SD0000002014",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "보건복지부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 출산(출산 예정 포함)한 경우 1인당 700천 원 지급",
-    "신청 기간: 상시신청"
+    "보건복지부의 해산급여 지원사업은 상시신청이 가능합니다.",
+    "출산(출산 예정 포함)한 경우 1인당 700천 원이 지급됩니다.",
+    "자세한 사항은 공식 공고에서 최종 확인하시기 바랍니다."
   ],
   "title": "해산급여",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

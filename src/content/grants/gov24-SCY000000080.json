@@ -1,10 +1,10 @@
 {
   "agency": "보건복지부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,26 +18,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "디딤씨앗통장 지원 신청서",
+    "디딤씨앗통장 적립 및 사용계획서"
+  ],
   "eligibility": [
     "보호대상 아동 : 만 18세 미만의 아동양육시설, 가정위탁, 공동생활가정, 소년소녀가정, 장애인 생활시설 아동",
     "기초수급가구 아동 : 만 18세 미만의 생계,의료,주거,교육 급여 수급가구 아동",
-    "차상위계층 아동 : 만 18세 미만의 차상위계층, 한부모가족 아동",
-    "차상위계층: 차상위장애인, 차상위자활, 차상위본인부담경감대상자, 차상위계층 확인",
-    "한부모가정: 모자가족, 조손가족, 부자가족, 청소년한부모모자가족, 청소년한부모부자가족"
+    "차상위계층 아동 : 만 18세 미만의 차상위계층, 한부모가족 아동"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "57fb000cb4e5ec33",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "아동발달지원계좌디딤씨앗통장지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "읍면동 주민센터에 방문",
+    "온라인으로 신청"
   ],
   "id": "gov24-SCY000000080",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -56,10 +58,10 @@
   "sourceId": "SCY000000080",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "보건복지부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 기본 매칭 적립: 대상 아동이 디딤씨앗통장에 적립하면 국가(지자체)가 1:2 매칭펀드로 월 10만 원 내에서 지원",
-    "신청 기간: 상시신청"
+    "아동발달지원계좌(디딤씨앗통장) 지원 사업은 보건복지부 소관으로 상시신청이 가능합니다.",
+    "대상 아동이 통장에 적립하면 국가와 지자체가 월 10만 원 내에서 1:2 매칭펀드로 지원합니다.",
+    "정부지원 최고한도 적립 후 월 50만 원 내에서 추가 적립이 가능합니다."
   ],
   "title": "아동발달지원계좌(디딤씨앗통장) 지원",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

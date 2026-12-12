@@ -1,10 +1,10 @@
 {
   "agency": "중소벤처기업부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,20 +20,27 @@
   ],
   "documents": [],
   "eligibility": [
-    "중소기업기본법 제2조 1항의 중소기업"
+    "중소기업기본법 제2조 1항의 중소기업",
+    "개별 매칭기업 선정 중 평가를 통해 선정된 신청기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "132593bb4b3003b4",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "초보기업은 3천만원 한도에서 80%, 유망기업은 5천만원 한도에서 60%, 선도기업은 7천만원 한도에서 50%를 지원합니다.",
+      "q": "지원 금액과 비율은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "중소기업기술보호바우처지원",
   "howToApply": [
-    "기타 온라인신청"
+    "기술보호울타리 사이트 로그인",
+    "신청"
   ],
   "id": "gov24-142100000040",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +59,10 @@
   "sourceId": "142100000040",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "중소벤처기업부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 기술보호 수준에 따라 3단계(초보,유망,선도)로 구분하고, 바우처 방식으로 지원",
-    "신청 기간: 상시신청"
+    "중소벤처기업부에서 중소기업을 대상으로 기술보호 바우처 지원사업을 상시신청 받고 있습니다.",
+    "기술보호 수준에 따라 초보, 유망, 선도 3단계로 구분하여 바우처를 지원합니다.",
+    "기술보호울타리 사이트에 로그인하여 신청할 수 있습니다."
   ],
   "title": "중소기업 기술보호 바우처 지원",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

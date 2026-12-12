@@ -1,10 +1,10 @@
 {
   "agency": "경기도 동두천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,33 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "문의처 상담 후 제출"
+  ],
   "eligibility": [
     "동두천시민"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "eed3e3974265649f",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청은 언제 할 수 있나요?"
+    },
+    {
+      "a": "사랑나무야학에 방문하여 신청할 수 있습니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "성인문해교육제공",
   "howToApply": [
-    "방문신청"
+    "사랑나무야학 방문"
   ],
   "id": "gov24-392000000170",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +61,10 @@
   "sourceId": "392000000170",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 동두천시에서 안내하는 지원사업입니다.",
-    "지원 내용: 문해교육 프로그램 운영",
-    "신청 기간: 상시신청"
+    "경기도 동두천시는 동두천시민을 대상으로 문해교육 프로그램을 운영합니다.",
+    "신청 기간은 상시신청입니다.",
+    "신청 방법은 사랑나무야학에 방문하여 진행합니다."
   ],
   "title": "성인문해 교육 제공",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 관악구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,21 +18,30 @@
   ],
   "documents": [],
   "eligibility": [
-    "전동보장구 사용자 및 관심 있는 일반인",
-    "(전동보장구 구매 예정인 자)"
+    "전동보장구 사용자 및 관심 있는 일반인 (전동보장구 구매 예정인 자)",
+    "관악구 거주 전동보장구 이용자 및 관심있는 일반인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "49fdbc6f57f4b0e8",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "교육비용은 무료입니다.",
+      "q": "교육 비용은 얼마인가요?"
+    },
+    {
+      "a": "3회 이수 후 수료증이 발급됩니다.",
+      "q": "수료증은 어떻게 발급되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전동보장구안전교육프로그램제공",
   "howToApply": [
-    "방문신청||직접입력"
+    "장애인단체연합회 사무실로 교육 신청 (방문 또는 유선)"
   ],
   "id": "gov24-320000000126",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +60,10 @@
   "sourceId": "320000000126",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 관악구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 교육시기: 연중(혹한기, 혹서기 제외)",
-    "신청 기간: 상시신청"
+    "관악구 거주 전동보장구 이용자와 관심 있는 일반인을 대상으로 안전교육을 제공합니다.",
+    "매주 목요일 주 1회씩 총 3회를 이수해야 하며, 교육비용은 무료입니다.",
+    "장애인단체연합회 사무실로 방문하거나 유선(02-887-9878)으로 상시 신청할 수 있습니다."
   ],
   "title": "전동보장구 안전교육 프로그램 제공",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

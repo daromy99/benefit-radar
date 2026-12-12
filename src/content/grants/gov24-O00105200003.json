@@ -1,10 +1,10 @@
 {
   "agency": "재단법인전주문화재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "비영리목적으로 국가 또는 시에서 후원하는 문화예술단체의 공연 및 전시 50% 감면",
-    "전주시 장애인 문화예술 활동 지원 조례 제2호 또는 제3호에 해당하는 자의 공연 및 전시 등 50% 감면"
+  "documents": [
+    "국가 또는 시 후원 비영리단체 확인된 단체증",
+    "장애인 복지카드"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "비영리목적으로 국가 또는 시에서 후원하는 문화예술단체의 공연 및 전시",
+    "전주시 장애인 문화예술 활동 지원 조례 제2호 또는 제3호에 해당하는 자의 공연 및 전시 등"
+  ],
+  "enrichedHash": "8aece74917d15dda",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "비영리목적으로 국가 또는 시에서 후원하는 문화예술단체의 공연 및 전시와 전주시 장애인 문화예술 활동 지원 조례 제2호 또는 제3호에 해당하는 자의 공연 및 전시 등이 50% 감면됩니다.",
+      "q": "어떤 내용이 지원되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "팔복예술공장대관감면",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인신청 (https://palbokart.kr/main/inner.php?sMenu=main)",
+    "방문접수 (전라북도 전주시 덕진구 구렛들1길 46, 팔복예술공장 a동 1층 팔복기획운영팀)"
   ],
   "id": "gov24-O00105200003",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +64,10 @@
   "sourceId": "O00105200003",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "재단법인전주문화재단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 비영리목적으로 국가 또는 시에서 후원하는 문화예술단체의 공연 및 전시 50% 감면",
-    "신청 기간: 상시신청"
+    "재단법인전주문화재단에서 팔복예술공장 대관 감면 사업을 상시신청으로 진행합니다.",
+    "비영리목적으로 국가나 시의 후원을 받는 문화예술단체의 공연 및 전시와 전주시 장애인 문화예술 활동 지원 조례에 해당하는 자의 공연 및 전시 등을 50% 감면합니다.",
+    "온라인 신청 또는 방문 접수를 통해 신청할 수 있습니다."
   ],
   "title": "팔복예술공장 대관 감면",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

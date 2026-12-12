@@ -1,10 +1,10 @@
 {
   "agency": "목포수산식품지원센터",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "사업자등록증",
+    "품목제조보고서(필요시)"
+  ],
   "eligibility": [
     "식품제조업체"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "1b2bc98990d87210",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "자가품질검사및참고형수수료할인",
   "howToApply": [
-    "방문신청||직접입력"
+    "방문 신청",
+    "우편 신청"
   ],
   "id": "gov24-O00096600001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +54,10 @@
   "sourceId": "O00096600001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "목포수산식품지원센터에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 목포시, 무안군, 신안군 소재 식품 제조업체 수수료 20% 감면",
-    "신청 기간: 상시신청"
+    "목포수산식품지원센터에서 자가품질검사 및 참고형 수수료 할인 지원사업을 상시 신청받습니다.",
+    "목포시, 무안군, 신안군 소재 식품 제조업체는 수수료 20%를 감면받을 수 있습니다.",
+    "전남지역 식품제조업체는 센터와 협약 계약 시 10%를 감면받을 수 있습니다."
   ],
   "title": "자가품질검사 및 참고형 수수료 할인",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

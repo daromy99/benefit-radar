@@ -1,10 +1,10 @@
 {
   "agency": "보건복지부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -25,18 +25,19 @@
     "간호대학 졸업예정자",
     "의료기관 신규 및 재직간호사"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "ffd1a2203b16dc95",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "유휴간호사등교육및취업연계서비스제공",
   "howToApply": [
-    "기타 온라인신청"
+    "온라인: 간호인력지원센터 홈페이지(www.rnjob.or.kr) 접속 후 교육 신청",
+    "유선: 1522-1755 문의"
   ],
   "id": "gov24-135200000096",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -55,10 +56,10 @@
   "sourceId": "135200000096",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "보건복지부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 교육 지원 및 취업 연계",
-    "신청 기간: 연중신청가능"
+    "보건복지부에서 유휴간호사 등을 대상으로 교육 지원 및 취업 연계 서비스를 제공합니다.",
+    "연중 상시 신청이 가능합니다.",
+    "간호인력지원센터 홈페이지 또는 유선으로 신청할 수 있습니다."
   ],
   "title": "유휴간호사 등 교육 및 취업 연계 서비스 제공",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시 달성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,33 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "농산물 가공 교육",
-    "강사수당, 재료비 일부 지원"
+  "documents": [
+    "교육 신청서 (농업기술센터 홈페이지 참고)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "농산물 가공 교육 대상"
+  ],
+  "enrichedHash": "4ded28a02b7d26cf",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "기초, 중급, 심화 과정 교육 및 강사수당, 재료비 일부를 지원합니다.",
+      "q": "어떤 내용을 지원하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "농산물가공교육",
   "howToApply": [
     "방문신청"
   ],
   "id": "gov24-348000000434",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +61,10 @@
   "sourceId": "348000000434",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시 달성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 농산물 가공 교육",
-    "신청 기간: 상시신청"
+    "대구광역시 달성군에서 농산물 가공 교육 지원사업을 안내합니다.",
+    "기초, 중급, 심화 과정의 교육과 강사수당, 재료비 일부를 지원합니다.",
+    "신청은 상시신청으로 방문을 통해 가능합니다."
   ],
   "title": "농산물 가공 교육",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "법무부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,40 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "난민신청자 중 난민인정신청일로부터 6개월 이내에 있는 자"
+  "documents": [
+    "생계비 등 지원신청서",
+    "진술서",
+    "처우 고지 확인서",
+    "여권 또는 외국인 등록증",
+    "본인 명의 통장",
+    "체류지 입증서류",
+    "기타 지원이 필요함을 입증할 수 있는 소명자료 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "난민신청자 중 난민인정신청일로부터 6개월 이내에 있는 자",
+    "생계비 지원 제외대상이 아닌 난민인정 신청자 중 인도적 사유가 있거나 기본적인 생계에 어려움이 있는 등 지원이 절실한 사람"
+  ],
+  "enrichedHash": "b1e96b2be6766356",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시 신청 가능하며, 난민신청자 중 난민인정신청일로부터 6개월 이내에 신청할 수 있습니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "체류지 관할 출입국·외국인 관서를 직접 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "난민인정신청자생계비지원",
   "howToApply": [
-    "방문신청"
+    "체류지 관할 출입국·외국인 관서를 직접 방문하여 신청"
   ],
   "id": "gov24-SD0000007457",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +68,10 @@
   "sourceId": "SD0000007457",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "법무부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 법무부장관 고시에 따라 난민인정신청서를 제출한 날부터 6개월을 넘지 않는 범위에서 생계비 지원",
-    "신청 기간: 상시(난민신청자 중 난민인정신청일로부터 6개월 이내 신청 가능)"
+    "법무부에서 난민인정 신청자를 대상으로 생계비를 지원합니다.",
+    "난민인정신청일로부터 6개월 이내에 있는 자 중 인도적 사유나 생계 곤란 등의 사유가 있는 사람을 우선 지원합니다.",
+    "체류지 관할 출입국·외국인 관서를 직접 방문하여 상시 신청할 수 있습니다."
   ],
   "title": "난민인정 신청자 생계비 지원",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

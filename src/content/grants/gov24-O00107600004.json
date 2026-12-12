@@ -1,10 +1,10 @@
 {
   "agency": "충청남도여성가족청소년사회서비스원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,27 @@
   "eligibility": [
     "만9세-19세 학교 밖 청소년"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "2358c898483e11d9",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "월 5만원(연 최대 60만원) 카드지원 (IC카드 형태로 지급되며 문화체험비, 진로개발비, 간식비, 교통비 등 사용가능)",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "상시신청",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "학교밖청소년세상소통카드지원",
   "howToApply": [
-    "방문신청"
+    "도 내 도내 학교밖청소년지원센터 및 대안학교에 방문/등록 후 지원"
   ],
   "id": "gov24-O00107600004",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +59,10 @@
   "sourceId": "O00107600004",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도여성가족청소년사회서비스원에서 안내하는 지원사업입니다.",
-    "지원 내용: 월5만원(연 최대 60만원) 카드지원 (IC카드 형태로 지급되며 문화체험비, 진로개발비, 간식비, 교통비 등 사용가능)",
-    "신청 기간: 상시신청"
+    "만 9세부터 19세까지의 학교 밖 청소년을 대상으로 합니다.",
+    "월 5만원, 연 최대 60만원 상당의 IC카드를 지원합니다.",
+    "도 내 학교밖청소년지원센터 및 대안학교에 방문하여 상시 신청할 수 있습니다."
   ],
   "title": "학교밖청소년 세상소통카드 지원",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

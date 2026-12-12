@@ -1,10 +1,10 @@
 {
   "agency": "경기도 고양시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,25 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "건강관리서비스 이용 및 접근이 어려우며, 건강관리가 필요한 지역사회 주민(우선순위대상자 : 만 65세 이상, 기초생활수급자, 독거노인 등)"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "건강관리서비스 이용 및 접근이 어려우며, 건강관리가 필요한 지역사회 주민",
+    "우선순위대상자: 만 65세 이상, 기초생활수급자, 독거노인 등"
+  ],
+  "enrichedHash": "4999217d9d80cb2c",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "방문건강관리서비스",
   "howToApply": [
-    "방문신청"
+    "관할 보건소 방문"
   ],
   "id": "gov24-394000000130",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +55,10 @@
   "sourceId": "394000000130",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 고양시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 건강취약계층 대상으로 보건소 간호사가 가정을 직접 방문하여 건강문제를 포괄적으로 파악한 후 맞춤형 건강관리서비스 제공",
-    "신청 기간: 상시신청"
+    "경기도 고양시에서 건강취약계층을 대상으로 방문건강관리서비스를 상시 제공합니다.",
+    "보건소 간호사가 직접 가정을 방문하여 기초건강체크, 상담, 맞춤형 물품 및 교육을 지원합니다.",
+    "관할 보건소를 방문하여 상시 신청할 수 있습니다."
   ],
   "title": "방문건강관리서비스",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

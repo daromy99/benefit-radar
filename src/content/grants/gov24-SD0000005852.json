@@ -1,10 +1,10 @@
 {
   "agency": "인사혁신처",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,34 @@
   ],
   "documents": [],
   "eligibility": [
-    "공무원 채용시험 응시자 중 국민기초생활보장법에 따른 수급자 또는 차상위계층이거나 한부모가족지원법에 따른 보호대상자"
+    "국민기초생활보장법에 따른 수급자 또는 차상위계층",
+    "한부모가족지원법에 따른 지원대상자",
+    "장애인연금법에 따른 수급자",
+    "2명 이상의 미성년 자녀가 있는 사람"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "9e89c409103d0592",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "5급 이상 공무원 채용시험 및 외교관후보자 선발시험은 1만원, 6·7급 공무원 채용시험은 7천원, 8·9급 공무원 채용시험은 5천원이 면제됩니다.",
+      "q": "응시수수료는 얼마가 면제되나요?"
+    },
+    {
+      "a": "주민등록등본 또는 가족관계증명서 제출 후 사후 환급됩니다.",
+      "q": "미성년 다자녀 양육자의 경우 어떻게 처리되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국가공무원채용시험사회적취약계층응시수수료면제",
   "howToApply": [
-    "기타 온라인신청"
+    "사이버국가고시센터(www.gosi.kr)에서 원서접수 시 응시수수료 면제 자격 조회",
+    "면제 대상자인 경우 바로 면제 처리",
+    "미성년 다자녀의 경우 주민등록등본 또는 가족관계증명서 제출 후 사후 환급"
   ],
   "id": "gov24-SD0000005852",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "SD0000005852",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인사혁신처에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 국가공무원 채용시험 응시수수료 면제",
-    "신청 기간: 국가공무원 시험 원서접수시"
+    "국가공무원 채용시험 응시수수료가 면제됩니다.",
+    "국민기초생활수급자, 차상위계층, 한부모가족, 장애인연금 수급자, 미성년 다자녀 양육자 등이 대상입니다.",
+    "사이버국가고시센터에서 원서접수 시 신청할 수 있습니다."
   ],
   "title": "국가공무원 채용시험 사회적 취약계층 응시수수료 면제",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

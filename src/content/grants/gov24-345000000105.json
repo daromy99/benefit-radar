@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시 북구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,29 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "긴급활동지원 필요 대상자, 탈시설 장애인, 종합조사결과 X1점수 360점 이상(아동 280점) 최중증장애인"
+  "documents": [
+    "시설퇴소 증명서",
+    "사망진단서 등 긴급한 사유를 확인할 수 있는 관련 서류 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "대구광역시 북구에 거주하는 기존 활동지원 법정급여 수급자 중 신청자격을 가진 등록 장애인",
+    "긴급활동지원 필요 대상자",
+    "탈시설 장애인",
+    "종합조사결과 X1점수 360점 이상(아동 280점) 최중증장애인"
+  ],
+  "enrichedHash": "83445d58bce477bc",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인활동지원구비추가",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 행정복지센터 방문 신청",
+    "본인 또는 대리인 방문 신청"
   ],
   "id": "gov24-345000000105",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +57,10 @@
   "sourceId": "345000000105",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시 북구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상 : 대구광역시 북구에 거주하는 기존 활동지원 법정급여 수급자 중 신청자격을 가진 등록 장애인",
-    "신청 기간: 상시신청"
+    "대구광역시 북구에 거주하는 기존 활동지원 법정급여 수급자 중 신청자격을 가진 등록 장애인을 위한 사업입니다.",
+    "활동보조 등의 지원을 제공하며, 신청유형에 따라 345천원(20시간) ~2,072원(120시간)의 지원시간이 적용됩니다.",
+    "상시신청이 가능하며 거주지 관할 읍면동 행정복지센터를 방문하여 신청할 수 있습니다."
   ],
   "title": "장애인 활동지원(구비추가)",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

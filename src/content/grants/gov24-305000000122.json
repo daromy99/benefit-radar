@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 동대문구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,25 +16,35 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "신분증"
+  ],
   "eligibility": [
-    "아래의 자격 기준을 충족하는 관내 초‧중‧고 학생",
-    "국민기초생활보장법 상의 생계‧의료‧주거‧교육 수급자",
+    "관내 초·중·고 학생 중 국민기초생활보장법 상의 생계·의료·주거·교육 수급자",
     "국민기초생활보장법 상의 법정 차상위계층",
     "한부모가족지원법 제5조 및 제5조의2에 따른 한부모가정"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "ab0106bc952528dd",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "관할 동주민센터로 신청하시면 됩니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득층초중고학생학습나눔사업",
   "howToApply": [
-    "방문신청"
+    "관할 동주민센터로 저소득층 학습나눔사업 신청"
   ],
   "id": "gov24-305000000122",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +63,10 @@
   "sourceId": "305000000122",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 동대문구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 저소득층 초‧중‧고 학생 학원수강 지원",
-    "신청 기간: 상시신청"
+    "서울특별시 동대문구에서 저소득층 초·중·고 학생을 위한 학습나눔사업을 진행합니다.",
+    "관내 수급자 및 차상위계층, 한부모가정 학생에게 학원 무료 수강을 지원합니다.",
+    "상시 신청이 가능하며 신분증을 지참하여 관할 동주민센터로 신청하면 됩니다."
   ],
   "title": "저소득층 초·중·고 학생 학습나눔사업",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

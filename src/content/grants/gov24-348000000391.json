@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시 달성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,39 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "엄마나라 이해하기 신청서",
+    "개인정보 수집‧이용 동의서",
+    "가족관계증명서",
+    "주민등록등본 및 외국인등록증 앞ㆍ뒤면 사본",
+    "소득증빙 서류 (일반: 건강보험료 납입증명서 / 법정저소득: 수급자, 차상위, 한부모 증명서 해당자)",
+    "여권사본 각1부",
+    "자녀의 출입국사실증명서"
+  ],
   "eligibility": [
     "달성군 관내 다문화가정"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "92080235255c66b4",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "달성군가족센터(636-7390)로 유선 문의하시면 됩니다.",
+      "q": "어디로 문의해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "다문화자녀엄마나라이해하기",
   "howToApply": [
-    "직접입력"
+    "달성군가족센터(636-7390) 유선 문의"
   ],
   "id": "gov24-348000000391",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +69,10 @@
   "sourceId": "348000000391",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시 달성군에서 안내하는 지원사업입니다.",
-    "지원 내용: 다문화가정의 엄마나라의 문화를 이해하는 교육 실시 및 엄마나라 음식 문화 체험 기회 제공, 부모-자녀 관계향상 프로그램을 진행",
-    "신청 기간: 상시신청"
+    "달성군 관내 다문화가정을 대상으로 엄마나라 문화 이해 교육 및 음식 체험 기회를 제공합니다.",
+    "부모와 자녀 간의 관계 향상을 위한 프로그램을 진행합니다.",
+    "신청은 상시 가능하며 달성군가족센터로 유선 문의하면 됩니다."
   ],
   "title": "다문화자녀 엄마나라 이해하기",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

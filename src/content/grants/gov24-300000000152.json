@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 종로구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,25 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "경로당 이용 어르신 중 희망자"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "경로당 이용 어르신 중 희망자",
+    "희망 경로당 및 회원"
+  ],
+  "enrichedHash": "3254cd2668399f05",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "경로당취미교실운영",
   "howToApply": [
-    "신청불필요"
+    "경로당에서 참여 가능"
   ],
   "id": "gov24-300000000152",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +55,10 @@
   "sourceId": "300000000152",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 종로구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 경로당 이용 어르신 대상 취미교실",
-    "신청 기간: 상시신청"
+    "서울특별시 종로구에서 경로당 이용 어르신을 대상으로 취미교실을 운영합니다.",
+    "요가, 노래, 레크리에이션, 풍물, 장구, 한글서예 등 다양한 과목이 주 1회 90분 동안 진행됩니다.",
+    "상시 신청이 가능하며 희망 경로당 및 회원이 참여할 수 있습니다."
   ],
   "title": "경로당 취미교실 운영",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

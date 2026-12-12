@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 관악구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,27 @@
   "eligibility": [
     "저소득 재가장애인 60명"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "3b8a61fa527e2bd6",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "관악구장애인종합복지관과 협약 체결된 밑반찬가게에 한정됩니다.",
+      "q": "쿠폰은 어디서 사용할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득재가장애인밑반찬지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청 (접수처: 관악구장애인종합복지관)"
   ],
   "id": "gov24-320000000107",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +59,10 @@
   "sourceId": "320000000107",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 관악구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 저소득 재가장애인에게 주 1회 1인당 1만원 상당의 밑반찬 구입 쿠폰 지원",
-    "신청 기간: 상시신청"
+    "저소득 재가장애인을 대상으로 밑반찬 구입 쿠폰을 지원하는 사업입니다.",
+    "주 1회 1인당 1만원 상당의 쿠폰이 지원되며, 관악구장애인종합복지관과 협약된 가게에서 사용할 수 있습니다.",
+    "상시로 방문 신청할 수 있습니다."
   ],
   "title": "저소득 재가 장애인 밑반찬 지원",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

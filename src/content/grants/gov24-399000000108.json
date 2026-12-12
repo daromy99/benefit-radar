@@ -1,10 +1,10 @@
 {
   "agency": "경기도 남양주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,24 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "이벤트 안내문 참조"
+  ],
   "eligibility": [
     "만 14세 이상 누구나 신청 가능"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5f862bc17ad6d6bd",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역사랑상품권",
   "howToApply": [
-    "직접입력"
+    "스마트폰 경기지역화폐 앱을 다운받아 절차에 따라 카드신청 진행"
   ],
   "id": "gov24-399000000108",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +52,10 @@
   "sourceId": "399000000108",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 남양주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 남양주사랑상품권 ",
-    "신청 기간: 상시신청"
+    "남양주사랑상품권은 골목상권과 지역경제 활성화를 위해 남양주시에서만 사용할 수 있는 충전식 선불카드입니다.",
+    "만 14세 이상 누구나 상시 신청할 수 있습니다.",
+    "카드 충전 시 인센티브를 제공하며 연말정산 시 소득공제 혜택을 받을 수 있습니다."
   ],
   "title": "지역사랑상품권(남양주시)",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

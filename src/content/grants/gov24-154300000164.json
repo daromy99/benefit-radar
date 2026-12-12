@@ -1,10 +1,10 @@
 {
   "agency": "농림축산식품부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,24 +16,40 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "농지이용 및 관리과정 : 2030세대 등 농업인",
-    "노후설계컨설팅 : 농지연금 가입자 및 60세 이상 농업인",
-    "환매 활성화 : 경영 회생 지원농지매입사업 참여 농업인"
+  "documents": [
+    "교육과정별로, 교육생 모집 및 교육관련 안내 시 별도안내"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "농지이용 및 관리과정: 2030세대 등 농업인",
+    "노후설계컨설팅: 농지연금 가입자 및 60세 이상 농업인",
+    "환매 활성화: 경영 회생 지원농지매입사업 참여 농업인",
+    "맞춤형 농지지원(농지 규모화, 공공임대 매입비축), 경영 회생 지원농지매입, 농지매입비축, 농지연금 등 농지은행사업 참여자"
+  ],
+  "enrichedHash": "871da5e76a58f552",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "연중 신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "농지정책, 영농기술, 경영 컨설팅, 농지은행사업 등을 교육합니다.",
+      "q": "어떤 내용을 교육받나요?"
+    },
+    {
+      "a": "교육과정별로, 교육생 모집 및 교육관련 안내 시 별도 안내됩니다.",
+      "q": "필요 서류는 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "농지은행교육지원",
   "howToApply": [
-    "방문신청"
+    "한국농어촌공사 해당지사 방문신청"
   ],
   "id": "gov24-154300000164",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +68,10 @@
   "sourceId": "154300000164",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "농림축산식품부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 농지정책, 영농기술, 경영 컨설팅, 농지은행사업 등 교육",
-    "신청 기간: 연중"
+    "농림축산식품부에서 농지정책, 영농기술, 경영 컨설팅, 농지은행사업 등을 교육하는 '농지은행교육지원' 사업을 연중 신청받습니다.",
+    "지원대상은 교육과정에 따라 2030세대 등 농업인, 농지연금 가입자, 60세 이상 농업인, 농지은행사업 참여자 등입니다.",
+    "한국농어촌공사 해당지사 방문신청을 통해 참여할 수 있습니다."
   ],
   "title": "농지은행교육지원",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

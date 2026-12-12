@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 음성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,25 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신청 장학금에 따라 구비서류 상이"
+  ],
   "eligibility": [
     "공고일 현재 1년 이상 음성군에 주민등록을 두고 계속 거주하고 있는 군민 또는 군민의 자녀"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "32cb4df23ebba755",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "음성군장학회장학금",
   "howToApply": [
-    "기타 온라인신청||방문신청||직접입력"
+    "음성군장학회 홈페이지(https://scholarship.eumseong.go.kr) 회원가입 및 온라인 신청",
+    "신청서 방문 또는 우편 접수"
   ],
   "id": "gov24-O00115800001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +55,10 @@
   "sourceId": "O00115800001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 음성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 성적, 특기, 다문화, 지정, 해외, 희망, 꿈드림, 다자녀, 관내대학 진학 장학생 선발 및 장학금 지급",
-    "신청 기간: 상시신청"
+    "음성군장학회에서 다양한 분야의 장학생을 선발하여 장학금을 지급합니다.",
+    "공고일 기준 1년 이상 음성군에 주민등록을 두고 거주하는 군민 또는 자녀가 대상입니다.",
+    "음성군장학회 홈페이지에서 온라인 신청 후 방문 또는 우편으로 접수할 수 있습니다."
   ],
   "title": "음성군장학회 장학금",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

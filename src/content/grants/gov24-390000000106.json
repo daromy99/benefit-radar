@@ -1,10 +1,10 @@
 {
   "agency": "경기도 광명시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,20 +20,34 @@
   ],
   "documents": [],
   "eligibility": [
-    "광명시보건소에서 등록을 한 관내 임산부"
+    "광명시보건소에서 등록을 한 관내 임산부",
+    "산전 검사비 지원: 광명시 6~10주 임산부",
+    "기형아 검사비 지원: 광명시 14~18주 임산부"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "1b3feab1f184e4ef",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "광명시 보건소 모자건강관리실에 방문하여 신청할 수 있습니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임산부산전및기형아검사비지원",
   "howToApply": [
-    "방문신청"
+    "광명시 보건소 모자건강관리실 방문신청",
+    "관내 지정병의원에서 쿠폰 제시 후 검사",
+    "병의원에서 보건소에 검사비 청구",
+    "보건소에서 매월 병의원에 검사비 일괄 지급"
   ],
   "id": "gov24-390000000106",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +66,10 @@
   "sourceId": "390000000106",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 광명시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 임산부 산전 검사비 지원 : 광명시 6~10주 임산부에게 산전 검사 쿠폰을 발급하여 검사비 본인부담금 일부 지원",
-    "신청 기간: 상시신청"
+    "광명시보건소에 등록한 관내 임산부를 대상으로 산전 및 기형아 검사비를 지원합니다.",
+    "임산부 산전 검사비는 6~10주 임산부에게 쿠폰을 발급하여 본인부담금 일부를 지원합니다.",
+    "임산부 기형아 검사비는 14~18주 임산부에게 2차검사 쿠폰을 발급하여 본인부담금 일부를 지원합니다."
   ],
   "title": "임산부 산전 및 기형아 검사비 지원",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

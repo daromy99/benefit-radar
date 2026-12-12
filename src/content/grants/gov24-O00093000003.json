@@ -1,10 +1,10 @@
 {
   "agency": "전남신용보증재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "법률구조공단 무료지원 대상(기준 중위소득 125% 이하)"
+  "documents": [
+    "채무조정 서류발급 비용지원 신청서",
+    "통장사본",
+    "비용납부 영수증",
+    "가구유형 증빙자료",
+    "신분증 사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "법률구조공단 무료지원 대상 (기준 중위소득 125% 이하)"
+  ],
+  "enrichedHash": "08b7a361a5e8c49c",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "1인 최대 6만원입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "제증명서발급비용지원",
   "howToApply": [
-    "방문신청"
+    "전라남도금융복지상담센터 홈페이지(www.jnfwc.or.kr) 또는 전화를 통해 상담예약 진행",
+    "상담예약 후 센터에 방문하여 신청"
   ],
   "id": "gov24-O00093000003",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +66,10 @@
   "sourceId": "O00093000003",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남신용보증재단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 채무 조정에 필요한 서류 발급비용 지원",
-    "신청 기간: 상시신청"
+    "채무 조정에 필요한 서류 발급비용을 지원합니다.",
+    "법률구조공단 무료지원 대상(기준 중위소득 125% 이하)을 대상으로 합니다.",
+    "상시 신청이 가능하며 센터를 통해 방문 신청할 수 있습니다."
   ],
   "title": "제증명서 발급비용 지원",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

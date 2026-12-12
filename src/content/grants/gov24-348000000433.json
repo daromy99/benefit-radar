@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시 달성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,33 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "도시농업 및 농촌자원 분야 교육 지원",
-    "강사수당, 체험비, 재료비 일부 지원"
+  "documents": [
+    "해당 교육 신청서 (달성군 농업기술센터 홈페이지 참고)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "도시농업 및 농촌자원 분야 교육 지원"
+  ],
+  "enrichedHash": "80c4afe0d10b0e98",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "도시농업 전문가 과정 교육, 치유농업 교육과 함께 강사수당, 체험비, 재료비 일부를 지원합니다.",
+      "q": "어떤 내용을 지원하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "도시농업활성화지원",
   "howToApply": [
     "방문신청"
   ],
   "id": "gov24-348000000433",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +61,10 @@
   "sourceId": "348000000433",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시 달성군에서 안내하는 지원사업입니다.",
-    "지원 내용: 도시농업 활성화 지원",
-    "신청 기간: 상시신청"
+    "대구광역시 달성군에서 도시농업 활성화 지원 사업을 상시 신청받습니다.",
+    "도시농업 전문가 과정 및 치유농업 교육을 지원하며 강사수당, 체험비, 재료비 일부를 지원합니다.",
+    "방문신청으로 접수하며, 구비서류는 달성군 농업기술센터 홈페이지를 참고하여 해당 교육 신청서를 제출해야 합니다."
   ],
   "title": "도시농업 활성화 지원",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

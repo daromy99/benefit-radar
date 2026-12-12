@@ -1,10 +1,10 @@
 {
   "agency": "기후에너지환경부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,30 @@
   ],
   "documents": [],
   "eligibility": [
-    "농촌폐비닐, 폐농약용기류를 수거운반하는 농민"
+    "농촌폐비닐, 폐농약용기류를 수거운반하는 농민",
+    "농촌폐비닐, 폐농약용기류를 직접 수거한 농민 중 전표 발행 등을 통해 수거량이 확인되는 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4c05f1c55b1ea2a1",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "지자체별 폐비닐 수거보상비 60원～200원/㎏, 폐농약용기 100원/개, 폐농약 봉지류 80원/개의 수거보상비가 지급됩니다.",
+      "q": "수거보상비는 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "농촌폐비닐및폐농약용기수거서비스제공",
   "howToApply": [
-    "방문신청"
+    "한국환경공단 지역본부, 지사에 수거처 등록 유선 문의"
   ],
   "id": "gov24-PTR000051925",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +60,10 @@
   "sourceId": "PTR000051925",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "기후에너지환경부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 농촌폐비닐 수거보상비",
-    "신청 기간: 상시신청"
+    "농촌 폐비닐 및 폐농약 용기 수거 서비스를 상시 신청할 수 있습니다.",
+    "농촌폐비닐과 폐농약용기류를 수거운반하거나 직접 수거한 농민을 지원합니다.",
+    "한국환경공단 지역본부, 지사에 수거처 등록을 유선 문의하여 신청합니다."
   ],
   "title": "농촌 폐비닐 및 폐농약 용기 수거 서비스 제공",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시 해운대구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,34 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "(신청일 기준) 부산시 거주중인 기준중위소득 150% 초과 산모"
+  "documents": [
+    "산모 및 배우자 신분증",
+    "결혼이민산모의 경우 외국인등록증",
+    "출산 또는 출산예정일 증빙자료(임신확인서, 산모수첩, 출생증명서 등)",
+    "등본상 세대분리 시 가족관계증명서",
+    "외국인 배우자 시 외국인 배우자 등재된 주민등록등본",
+    "무급 또는 유급휴직 시 휴직 또는 재직증명서(휴직기간 표시), 최근월분 급여명세서",
+    "미혼모 산모의 경우 미혼모시설 입소 확인서 또는 한부모가족증명서 또는 혼인관계증명서(상세)",
+    "예외지원 대상자의 경우 예외지원 대상임을 객관적으로 확인할 수 있는 자료(희귀난치성질환 진단서, 장애인등록증, 미혼모시설 입소 확인서, 북한이탈주민등록확인서 등)",
+    "사실혼 관계의 경우 혼인관계확인서, 보증인 신분증",
+    "대리인 신청 시 위임장, 신청인과 대리신청인의 관계를 확인할 수 있는 서류"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "신청일 기준 부산시에 거주 중인 기준중위소득 150% 초과 산모"
+  ],
+  "enrichedHash": "f927270d5e8bfcdf",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "산모신생아건강관리지원확대",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인 신청: 복지로(http://www.bokjiro.go.kr)에서 신청",
+    "방문 신청: 관할 보건소 방문 신청"
   ],
   "id": "gov24-333000000377",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +62,10 @@
   "sourceId": "333000000377",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시 해운대구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 산모신생아건강관리지원 바우처 제공",
-    "신청 기간: 상시신청"
+    "부산광역시 해운대구에서 기준중위소득 150% 초과 산모를 대상으로 산모·신생아 건강관리 지원 바우처를 제공합니다.",
+    "신청 기간은 상시신청으로 진행됩니다.",
+    "온라인은 복지로 홈페이지를 통하거나, 오프라인은 관할 보건소를 방문하여 신청할 수 있습니다."
   ],
   "title": "해운대구 산모·신생아 건강관리 지원(확대)",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

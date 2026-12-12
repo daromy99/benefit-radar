@@ -1,10 +1,10 @@
 {
   "agency": "해양수산부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,34 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "어업인(법정의무교육으로 매년 4시간 교육 이수사항)"
+  "documents": [
+    "어선원부"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "어업인",
+    "어선의 선주, 선장, 기관장, 통신장 등 직무대행자"
+  ],
+  "enrichedHash": "78012d33e3c99036",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "연중신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "연 1회, 4시간 동안 실시합니다.",
+      "q": "교육 시간과 횟수는 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "어업인안전조업교육지원",
   "howToApply": [
-    "방문신청"
+    "전국 수협중앙회 회원 조합 방문 신청 또는 지역별 수협 어선안전조업국"
   ],
   "id": "gov24-119200000067",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +62,10 @@
   "sourceId": "119200000067",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "해양수산부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ ‘어선안전조업법’의 법정교육으로 연 1회(4시간) 어선의 선주, 선장, 기관장, 통신장 등 직무대행자에게 실시하는 안전조업교육",
-    "신청 기간: 연중신청"
+    "어선의 선주와 선장 등 직무대행자를 대상으로 연 1회 4시간의 안전조업교육을 실시합니다.",
+    "어선안전조업법에 따른 법정의무교육으로 연중 신청이 가능합니다.",
+    "전국 수협중앙회 회원 조합 방문 또는 지역별 수협 어선안전조업국을 통해 신청할 수 있습니다."
   ],
   "title": "어업인안전조업교육지원",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

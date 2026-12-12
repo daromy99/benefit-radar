@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시 달서구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,24 +16,26 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "지원대상",
-    "달서구 관내에 주민등록을 두고 실제 거주하고 있는 다문화 결혼 이주여성이면서 검진대상자 선정",
-    "※ 당해연도(짝수, 홀수)에 따라 해당 출생연도(짝수, 홀수) 대상자 및 저소득가정 대상자가 우선순위 대상임."
+  "documents": [
+    "주소지를 확인할 수 있는 서류(주민등록 등본)",
+    "저소득층일 경우 관련 증명서(기초생활수급증명서 등)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "달서구 관내에 주민등록을 두고 실제 거주하고 있는 다문화 결혼 이주여성이면서 검진대상자로 선정된 분",
+    "당해연도(짝수, 홀수)에 따라 해당 출생연도(짝수, 홀수) 대상자 및 저소득가정 대상자 우선순위"
+  ],
+  "enrichedHash": "a999457777b303f9",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "암예방및다문화이주여성암검진지원",
   "howToApply": [
-    "방문신청"
+    "달서구 가족센터 방문 신청"
   ],
   "id": "gov24-347000000107",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +54,10 @@
   "sourceId": "347000000107",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시 달서구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원목적 : 다문화 이주여성을 대상으로 유관기관과의 협력을 통해 무료 암검진 및 암 예방교육(암에 대한 기본적인 정보 및 예방수칙 교육)을 실시하여 의료사각지대 해소 및 다문화가족전체의 건강증진에 기여하고자 함 ",
-    "신청 기간: 상시신청"
+    "대구광역시 달서구에서 다문화 이주여성을 대상으로 무료 암검진 및 암 예방교육을 지원합니다.",
+    "기본검진(위암, 대장암, 난소암, 유방암, 자궁경부암)과 이상소견 시 2차검진을 지원합니다.",
+    "상시 신청이 가능하며 달서구 가족센터를 통해 방문 신청할 수 있습니다."
   ],
   "title": "암 예방 및 다문화 이주여성 암검진 지원",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

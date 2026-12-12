@@ -1,10 +1,10 @@
 {
   "agency": "경기도 구리시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,21 +18,31 @@
   ],
   "documents": [],
   "eligibility": [
-    "일반발행 : 누구나 신청가능",
-    "정책발행 : 대상자에 한해 신청가능"
+    "일반발행: 누구나 신청가능",
+    "정책발행: 대상자에 한해 신청가능"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "fccf8b7ae48a6278",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "카드 충전 시 상시 5~8% 또는 특별 10% 인센티브 제공 및 연말정산 시 소득공제 30혜택을 제공합니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역화폐구리사랑상품권",
   "howToApply": [
-    "방문신청||직접입력"
+    "온라인 신청: 스마트폰에서 '경기지역화폐' 앱 다운로드 후 절차에 따라 '카드신청' 및 '개인정보 등록'",
+    "방문 신청: 구리시 소재의 NH농협은행, 단위 농축협(원예농협제외), MG새마을금고, 신협 방문"
   ],
   "id": "gov24-398000000121",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +61,10 @@
   "sourceId": "398000000121",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 구리시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 소비자",
-    "신청 기간: 상시신청"
+    "구리사랑상품권은 구리시에서 발행하는 지역화폐입니다.",
+    "소비자는 카드 충전 시 인센티브와 연말정산 소득공제 혜택을 받을 수 있습니다.",
+    "신청은 스마트폰 앱을 통한 온라인 또는 지정 금융기관 방문을 통해 상시 가능합니다."
   ],
   "title": "지역화폐(구리사랑상품권)",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 광진구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,33 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "초·중·고등학생 및 학부모"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "ff71c2a4e41c49a1",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "수시(학사 일정과 연계)로 진행됩니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "원문에 금액 정보는 (없음)으로 표기되어 있습니다.",
+      "q": "지원 금액이 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "체계적인진학대입고입로드맵제공",
   "howToApply": [
-    "직접입력"
+    "온라인 신청(광진구청 홈페이지 등)"
   ],
   "id": "gov24-304000000151",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +63,10 @@
   "sourceId": "304000000151",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 광진구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 대입 지원",
-    "신청 기간: 수시(학사 일정과 연계)"
+    "서울특별시 광진구에서 초·중·고등학생 및 학부모를 대상으로 진학 로드맵을 제공합니다.",
+    "대입 지원을 위한 1:1 대면 및 온라인 상담, 특강, 컨설팅, 면접 프로그램이 운영됩니다.",
+    "고입 지원을 위해 설명회, 고교진학 캠프, 대학교 캠퍼스 투어가 진행됩니다."
   ],
   "title": "체계적인 진학(대입,고입) 로드맵 제공",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }

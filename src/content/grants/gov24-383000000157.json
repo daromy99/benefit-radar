@@ -1,10 +1,10 @@
 {
   "agency": "경기도 안양시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,33 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "구비서류 없음"
+  ],
   "eligibility": [
     "임신부 및 예비부모 등"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "0189a2c7859ccf7f",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "신생아 돌보기, 모유수유, 분만법, 베이비마사지, 부부태교 등을 지원합니다.",
+      "q": "어떤 내용을 지원받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출산준비교육동안구",
   "howToApply": [
-    "기타 온라인신청"
+    "보건소 홈페이지를 통한 인터넷 접수"
   ],
   "id": "gov24-383000000157",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-12",
+  "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +63,10 @@
   "sourceId": "383000000157",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 안양시에서 안내하는 지원사업입니다.",
-    "지원 내용: 신생아 돌보기, 모유수유, 분만법, 베이비마사지, 부부태교 등",
-    "신청 기간: 상시신청"
+    "경기도 안양시 동안구에서 임신부 및 예비부모 등을 위한 출산준비교육을 지원합니다.",
+    "신생아 돌보기, 모유수유, 분만법, 베이비마사지, 부부태교 등을 배울 수 있습니다.",
+    "상시신청으로 보건소 홈페이지를 통해 인터넷 접수할 수 있습니다."
   ],
   "title": "출산준비교육(동안구)",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-13"
 }
