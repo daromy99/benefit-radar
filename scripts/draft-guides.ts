@@ -82,7 +82,8 @@ async function main(): Promise<void> {
       for (let attempt = 1; attempt <= MAX_ATTEMPTS && !ok; attempt++) {
         let raw: unknown;
         try {
-          raw = await ai.generateJson(GUIDE_SYSTEM_PROMPT, buildGuidePrompt(topic, existing, feedback), 8192);
+          // 상위 Flash 모델은 thinking 토큰도 출력 상한에 포함된다. 1,500자 본문+구조가 잘리지 않게 여유를 둔다.
+          raw = await ai.generateJson(GUIDE_SYSTEM_PROMPT, buildGuidePrompt(topic, existing, feedback), 16384);
         } catch (e) {
           feedback = [`생성 실패: ${(e as Error).message}`];
           log(`  [${topic.label}] 시도 ${attempt} 실패: ${(e as Error).message}`);
