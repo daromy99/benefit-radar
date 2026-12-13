@@ -276,13 +276,13 @@ export function hubIntro(hub: Hub, stats: HubStats, today: string): string[] {
     const top = audienceRows(stats)[0];
     return [
       hub.fact,
-      `이 페이지에는 ${hub.label} 소관·${hub.label} 지역 공고 ${n}개를 모았고(${today} 기준), 그중 ${closing}${top ? `, ${top.label} 대상이 ${fmt(top.count)}개` : ''}입니다. 전국 단위 공고는 중복을 피하려고 포함하지 않았습니다.`,
+      `이 페이지에는 ${hub.label} 소관 공고와 ${hub.label} 지역이 대상인 공고 ${n}개를 모았고(${today} 기준), 그중 ${closing}${top ? `, ${top.label} 대상이 ${fmt(top.count)}개` : ''}입니다. 전국 단위 공고는 중복을 피하려고 포함하지 않았습니다.`,
     ];
   }
   if (hub.kind === 'city') {
     const parentHub = regionHubByName(hub.parent)!;
     return [
-      `${hub.name}은(는) [${parentHub.label}](${hubPath(parentHub)})에 속한 시입니다. 이 페이지에는 ${hub.name} 지역 공고와 제목·기관명에 ${hub.name}이(가) 들어간 ${parentHub.label}·전국 공고를 합쳐 ${n}개를 모았습니다(${today} 기준).`,
+      `${hub.name}는 [${parentHub.label}](${hubPath(parentHub)})에 속한 시입니다. 이 페이지에는 ${hub.name} 지역 공고와 제목·기관명에 ${hub.name}가 들어간 ${parentHub.label}·전국 공고를 합쳐 ${n}개를 모았습니다(${today} 기준).`,
       `${closing}이고${aud ? `, 대상별로는 ${aud} 순으로 많습니다` : ''}. 같은 이름의 다른 지역 공고가 섞이지 않도록 부모 시·도로 걸러냈습니다.`,
     ];
   }
@@ -317,7 +317,7 @@ export function hubFaq(hub: Hub, stats: HubStats, today: string): HubFaqItem[] {
       },
       {
         q: `${hub.name} 지원금을 내가 신청할 수 있는지 어떻게 확인하나요?`,
-        a: '자격·소득 기준·거주 지역은 공고마다 다릅니다. 공고 상세 페이지의 신청 자격과 제외 대상을 먼저 보고, 최종 여부는 공식 공고문에서 확인하세요. 지역별로 좁히려면 지역별 지원금 모음(/regions)을 이용할 수 있습니다.',
+        a: '자격·소득 기준·거주 지역은 공고마다 다릅니다. 공고 상세 페이지의 신청 자격과 제외 대상을 먼저 보고, 최종 여부는 공식 공고문에서 확인하세요. 지역별로 좁히려면 지역별 지원금 모음에서 고를 수 있습니다.',
         links: [{ href: '/regions', label: '지역별 지원금 보기' }],
       },
       { q: `${hub.name} 공고는 얼마나 자주 갱신되나요?`, a: REFRESH_ANSWER },
@@ -333,7 +333,7 @@ export function hubFaq(hub: Hub, stats: HubStats, today: string): HubFaqItem[] {
       q1,
       {
         q: `${label} 청년 지원금만 모아 보려면?`,
-        a: `청년 지원금 총정리(/targets/youth)에서 청년 대상 공고를 모아 볼 수 있습니다. ${label} 지역 공고 중 청년 대상으로 분류된 것은 ${fmt(stats.audiences.youth)}개입니다.`,
+        a: `청년 지원금 총정리에서 청년 대상 공고를 모아 볼 수 있습니다. ${label} 지역 공고 중 청년 대상으로 분류된 것은 ${fmt(stats.audiences.youth)}개입니다.`,
         links: [{ href: '/targets/youth', label: '청년 지원금 총정리 보기' }],
       },
       { q: `${label} 공고는 얼마나 자주 갱신되나요?`, a: REFRESH_ANSWER },
@@ -343,7 +343,7 @@ export function hubFaq(hub: Hub, stats: HubStats, today: string): HubFaqItem[] {
     q1,
     {
       q: `${label} 청년·다자녀 혜택만 모아 보려면?`,
-      a: `청년 지원금(/targets/youth)과 다자녀·육아 지원금(/targets/parent)에서 대상별로 볼 수 있습니다. ${label} 공고 중 청년 대상은 ${fmt(stats.audiences.youth)}개, 육아·학부모 대상은 ${fmt(stats.audiences.parent)}개입니다.`,
+      a: `청년 지원금과 다자녀·육아 지원금 페이지에서 대상별로 볼 수 있습니다. ${label} 공고 중 청년 대상은 ${fmt(stats.audiences.youth)}개, 육아·학부모 대상은 ${fmt(stats.audiences.parent)}개입니다.`,
       links: [
         { href: '/targets/youth', label: '청년 지원금 총정리 보기' },
         { href: '/targets/parent', label: '다자녀·출산·육아 지원금 보기' },
