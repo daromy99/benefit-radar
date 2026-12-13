@@ -62,6 +62,28 @@ npm run dev         # http://localhost:4321
 4. 처음 배포 전에 실데이터 동기화를 한 번 돌려 샘플을 제거해야 프로덕션 빌드가 통과합니다.
 5. 도메인은 Cloudflare Workers 의 Custom Domain 으로 연결하고 GitHub Variable `PUBLIC_SITE_URL` 을 갱신합니다 (canonical·사이트맵·`robots.txt` 가 이 값으로 생성됨).
 
+## SEO 색인 가드 · 사이트맵
+
+같은 배포본이 여러 호스트에서 열리므로, **본도메인(`PUBLIC_SITE_URL` 의 호스트)에서만 색인**되게 막는다.
+
+| 경로 | 처리 | 위치 |
+| --- | --- | --- |
+| 정적 페이지(HTML·XML 등) | 본도메인·`www` 외 호스트는 `X-Robots-Tag: noindex, nofollow` | `public/_headers` (`https://:worker.<계정>.workers.dev/*`) |
+| Worker 가 만든 응답(`/api`·`/mcp`·`/admin`) | 같은 헤더를 코드로 부착 | `src/lib/seo/host.ts` → `worker/index.ts` |
+| `/sitemap.xml` | `/sitemap-index.xml` 로 **301** (`@astrojs/sitemap` 은 index 파일만 만든다) | `public/_redirects` |
+| `/robots.txt` | `Sitemap: <PUBLIC_SITE_URL>/sitemap-index.xml` 자동 생성 | `src/lib/robots.ts` |
+
+`<meta name="robots">` 는 빌드 값이라 호스트별로 달라질 수 없어, 호스트 구분은 응답 헤더(`_headers`)가 맡는다.
+
+배포 후 확인 (한 줄씩):
+
+```bash
+curl -sI https://mybenefitradar.com/ | grep -i x-robots        # (없음) — 본도메인은 색인 허용
+curl -sI https://benefit-radar.hyetaek-radar.workers.dev/ | grep -i x-robots   # noindex, nofollow
+curl -sI https://mybenefitradar.com/sitemap.xml | grep -iE '^HTTP|^location'   # 301 → /sitemap-index.xml
+curl -s https://mybenefitradar.com/robots.txt | tail -2        # Sitemap: .../sitemap-index.xml
+```
+
 ## AI 에이전트 대응 (GEO · MCP)
 
 - `/robots.txt`: 주요 AI 크롤러(GPTBot·ClaudeBot·PerplexityBot·Google-Extended·Yeti 등) 명시 허용. `/llms.txt`, `/llms-full.txt`: verified 환급금 + AI 요약 완료 공고만 담은 마크다운 요약.
@@ -90,6 +112,7 @@ npm run dev         # http://localhost:4321
 - [ ] 카카오톡 공유 미리보기가 갱신되지 않으면 카카오 공유 디버거에서 캐시 초기화
 - [ ] **AI 크롤러 차단 해제 확인** (커스텀 도메인 연결 후, workers.dev 는 해당 없음): Cloudflare 대시보드 → 도메인 → Security(또는 AI Crawl Control)에서 "AI 봇/크롤러 차단"이 꺼져 있는지, "관리형 robots.txt"가 꺼져 있는지 확인. 켜져 있으면 `robots.txt` 의 허용 규칙과 무관하게 GPTBot·ClaudeBot 등이 403 으로 막힘
 - [ ] 네이버 서치어드바이저에 사이트 등록 + 사이트맵 제출 (네이버 AI 브리핑은 Yeti 크롤링 기반)
+- [ ] **옛 workers.dev 배포본 정리**: Cloudflare 대시보드 → Workers → `hyetaek-radar`(이전 이름의 Worker) 삭제 또는 workers.dev 비활성화 → Google 서치콘솔·네이버 서치어드바이저에서 `hyetaek-radar.hyetaek-radar.workers.dev` 색인 제거 요청 (2026-12-13 기준 이 주소가 구글·네이버에 색인되어 본도메인과 경쟁)
 
 ## 구조
 

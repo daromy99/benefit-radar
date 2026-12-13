@@ -6,3 +6,15 @@
   Content-Type: text/plain; charset=utf-8
 /mcp-data/*
   X-Robots-Tag: noindex
+
+# ── 색인 가드 (호스트 단위) ───────────────────────────────────────────────────
+# Workers Static Assets 는 같은 배포본을 커스텀 도메인과 workers.dev 양쪽에서 서빙한다.
+# 본도메인(mybenefitradar.com)이 아닌 호스트가 구글·네이버에 색인되면 본도메인과 순위를
+# 나눠 갖고, 네이버에서는 중복 URL 스팸으로 판정될 수 있으므로 workers.dev 호스트 전체를 막는다.
+#   :worker  — 계정 하위 도메인(hyetaek-radar) 바로 앞 한 라벨(Worker 이름)을 뜻하는 플레이스홀더.
+#              이름을 바꿔 새로 생긴 주소도 자동으로 덮는다.
+# 정적 페이지(HTML 포함)는 이 파일이, Worker 가 만든 응답(/api·/mcp·/admin)은
+# src/lib/seo/host.ts 의 withHostNoindex 가 같은 헤더를 붙인다.
+# ⚠️ 계정 하위 도메인이 바뀌면 아래 호스트도 함께 바꿔야 한다 — tests/seo-files.test.ts 가 잡는다.
+https://:worker.hyetaek-radar.workers.dev/*
+  X-Robots-Tag: noindex, nofollow
