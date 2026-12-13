@@ -1,0 +1,24 @@
+---
+import type { HubFaqItem } from '../lib/hubs';
+interface Props {
+  faq: HubFaqItem[];
+}
+const { faq } = Astro.props;
+---
+
+<section class="mt-8" aria-labelledby="hub-faq-h">
+  <h2 id="hub-faq-h" class="section-title">자주 묻는 질문</h2>
+  {
+    faq.map((f) => (
+      <details class="faq">
+        <summary>{f.q}</summary>
+        <p>{f.a}</p>
+        {f.links?.map((l) => (
+          <p class="mt-1">
+            <a href={l.href}>{l.label} →</a>
+          </p>
+        ))}
+      </details>
+    ))
+  }
+</section>

@@ -1,0 +1,77 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import Disclaimer from '../../components/Disclaimer.astro';
+import { todayKST } from '../../lib/date';
+import { isListed, loadAllGrants, toIndexItem } from '../../lib/grants';
+import { breadcrumbLd, collectionPageLd } from '../../lib/jsonld';
+import { CITY_HUBS, REGION_HUBS, fmt, hubPath, matchGrantsForCity, matchGrantsForRegion, provinceLabel } from '../../lib/hubs';
+
+const today = todayKST();
+const all = (await loadAllGrants()).filter(isListed).map(toIndexItem);
+const provinces = REGION_HUBS.map((h) => ({ hub: h, count: matchGrantsForRegion(all, h.name).length }));
+const cities = CITY_HUBS.map((h) => ({ hub: h, count: matchGrantsForCity(all, h).length }));
+const description = `시·도 17곳과 주요 시·군 ${CITY_HUBS.length}곳의 지원금·지원사업을 지역별로 모았습니다. ${today} 기준 공고 수를 확인하고 내 지역 지원금을 찾아보세요.`;
+const crumbs = [{ name: '홈', href: '/' }, { name: '지역별' }];
+const card = 'flex items-center justify-between rounded-xl border border-line p-3 no-underline text-ink hover:border-brand-500';
+---
+
+<BaseLayout
+  title={`지역별 지원금 (${today.slice(0, 4)}) — 시·도·시·군 지원사업 모음`}
+  description={description}
+  path="/regions"
+  jsonLd={[
+    breadcrumbLd([{ name: '홈', path: '/' }, { name: '지역별', path: '/regions' }]),
+    collectionPageLd({
+      name: '지역별 지원금',
+      description,
+      path: '/regions',
+      items: provinces.map((p) => ({ name: `${p.hub.label} 지원금`, path: hubPath(p.hub) })),
+    }),
+  ]}
+>
+  <Breadcrumbs items={crumbs} />
+  <main class="container-x py-6">
+    <h1 class="text-2xl sm:text-3xl font-extrabold">지역별 지원금</h1>
+    <p class="mt-2 text-muted">
+      거주지 기준으로 지원사업을 모아 봅니다. 전국 단위 공고는 각 지역 페이지에 중복해서 넣지 않았습니다. ({today} 기준)
+    </p>
+
+    <section class="mt-8" aria-labelledby="prov-h">
+      <h2 id="prov-h" class="section-title">시·도별 지원금</h2>
+      <ul class="grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
+        {
+          provinces.map((p) => (
+            <li>
+              <a href={hubPath(p.hub)} class={card}>
+                <span>{p.hub.label}</span>
+                <strong>{fmt(p.count)}개</strong>
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </section>
+
+    <section class="mt-8" aria-labelledby="city-h">
+      <h2 id="city-h" class="section-title">시·군별 지원금</h2>
+      <ul class="grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
+        {
+          cities.map((c) => (
+            <li>
+              <a href={hubPath(c.hub)} class={card}>
+                <span>
+                  {c.hub.name} <span class="text-xs text-muted">{provinceLabel(c.hub.parent)}</span>
+                </span>
+                <strong>{fmt(c.count)}개</strong>
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </section>
+
+    <p class="mt-8"><a href="/targets">대상별 지원금 보기 →</a></p>
+    <div class="mt-6"><Disclaimer /></div>
+  </main>
+</BaseLayout>

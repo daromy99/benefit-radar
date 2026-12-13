@@ -22,6 +22,8 @@ related:
     href: "/guides/emergency-welfare-medical-aid"
   - label: "1인 가구 지원 체크리스트"
     href: "/guides/single-household-support-checklist"
+  - label: "청년 지원금 총정리"
+    href: "/targets/youth"
   - label: "전체 지원사업 목록"
     href: "/"
 grantKeywords: ["월세", "청년"]

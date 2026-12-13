@@ -22,6 +22,8 @@ related:
     href: "/guides/youth-monthly-rent-support"
   - label: "국가장학금·학자금 대출 신청 실수"
     href: "/guides/student-scholarship-loan"
+  - label: "청년 지원금 총정리"
+    href: "/targets/youth"
   - label: "전체 지원사업 목록"
     href: "/"
 grantKeywords: ["청년"]

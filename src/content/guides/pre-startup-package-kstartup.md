@@ -23,6 +23,8 @@ related:
     href: "/guides/small-business-policy-fund-rejection"
   - label: "프리랜서·자영업자 고용·산재보험 가이드"
     href: "/guides/freelancer-employment-industrial-insurance"
+  - label: "창업 지원금·사업화 지원 총정리"
+    href: "/targets/founder"
   - label: "전체 지원사업 목록"
     href: "/"
 grantKeywords: ["창업", "예비창업", "스타트업", "사업화"]

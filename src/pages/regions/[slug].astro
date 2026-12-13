@@ -1,0 +1,167 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import Disclaimer from '../../components/Disclaimer.astro';
+import HubGrantList from '../../components/HubGrantList.astro';
+import HubFaq from '../../components/HubFaq.astro';
+import { todayKST } from '../../lib/date';
+import { isListed, loadAllGrants, toIndexItem } from '../../lib/grants';
+import { breadcrumbLd, collectionPageLd, faqLd } from '../../lib/jsonld';
+import {
+  CITY_HUBS,
+  REGION_HUBS,
+  TARGET_HUBS,
+  audienceRows,
+  fmt,
+  hubDescription,
+  hubFaq,
+  hubH1,
+  hubIntro,
+  hubName,
+  hubPath,
+  hubStats,
+  hubTitle,
+  limitHubList,
+  matchGrantsForHub,
+  regionHubByName,
+  renderInline,
+  siblingCities,
+  type CityHub,
+  type Hub,
+  type RegionHub,
+} from '../../lib/hubs';
+
+export function getStaticPaths() {
+  const hubs: Hub[] = [...REGION_HUBS, ...CITY_HUBS];
+  return hubs.map((hub) => ({ params: { slug: hub.slug }, props: { hub } }));
+}
+
+const { hub } = Astro.props as { hub: RegionHub | CityHub };
+const today = todayKST();
+const all = (await loadAllGrants()).filter(isListed).map(toIndexItem);
+const matched = matchGrantsForHub(all, hub);
+const stats = hubStats(matched, today);
+const { shown, total } = limitHubList(matched, today);
+
+const name = hubName(hub);
+const path = hubPath(hub);
+const title = hubTitle(hub, today);
+const description = hubDescription(hub, stats, today);
+const h1 = hubH1(hub, stats, today);
+const intro = hubIntro(hub, stats, today);
+const faq = hubFaq(hub, stats, today);
+const audRows = audienceRows(stats);
+const parentHub = hub.kind === 'city' ? regionHubByName(hub.parent)! : null;
+
+const crumbs = [
+  { name: '홈', href: '/' },
+  { name: '지역별', href: '/regions' },
+  ...(parentHub ? [{ name: parentHub.label, href: hubPath(parentHub) }] : []),
+  { name },
+];
+const ldCrumbs = crumbs.map((c) => ({ name: c.name, path: 'href' in c && c.href ? c.href : path }));
+const cities = hub.kind === 'province' ? CITY_HUBS.filter((c) => c.parent === hub.name) : [];
+const siblings = hub.kind === 'city' ? siblingCities(hub) : [];
+const chip = 'chip no-underline inline-flex items-center';
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  path={path}
+  jsonLd={[breadcrumbLd(ldCrumbs), collectionPageLd({ name: h1, description, path }), faqLd(faq)]}
+>
+  <Breadcrumbs items={crumbs} />
+  <main class="container-x py-6">
+    <h1 class="text-2xl sm:text-3xl font-extrabold leading-snug">{h1}</h1>
+    <div class="mt-3 grid gap-2 prose-kr">
+      {intro.map((p) => <p set:html={renderInline(p)} />)}
+    </div>
+
+    <section class="mt-8" aria-labelledby="hub-stats-h">
+      <h2 id="hub-stats-h" class="section-title">{name} 공고 한눈에 보기 ({today} 기준)</h2>
+      {
+        audRows.length > 0 && (
+          <div>
+            <h3 class="font-bold">대상별 공고 수</h3>
+            <ul class="mt-2 flex flex-wrap gap-2">
+              {audRows.map((r) => (
+                <li class="rounded-full border border-line px-3 py-1 text-sm">
+                  {r.label} <strong>{fmt(r.count)}</strong>개
+                </li>
+              ))}
+            </ul>
+          </div>
+        )
+      }
+      {
+        hub.kind === 'province' && stats.cities.length > 0 && (
+          <div class="mt-4">
+            <h3 class="font-bold">공고가 많은 시·군 Top {stats.cities.length}</h3>
+            <ul class="mt-2 flex flex-wrap gap-2">
+              {stats.cities.map((c) => {
+                const ch = CITY_HUBS.find((x) => x.name === c.name && x.parent === hub.name);
+                return (
+                  <li class="rounded-full border border-line px-3 py-1 text-sm">
+                    {ch ? <a href={hubPath(ch)}>{c.name}</a> : c.name} <strong>{fmt(c.count)}</strong>개
+                  </li>
+                );
+              })}
+            </ul>
+          </div>
+        )
+      }
+    </section>
+
+    {
+      cities.length > 0 && (
+        <section class="mt-8" aria-labelledby="hub-cities-h">
+          <h2 id="hub-cities-h" class="section-title">{name} 시·군별 지원금</h2>
+          <ul class="flex flex-wrap gap-2">
+            {cities.map((c) => (
+              <li>
+                <a href={hubPath(c)} class={chip}>{c.name} 지원금</a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )
+    }
+
+    {
+      parentHub && (
+        <section class="mt-8" aria-labelledby="hub-rel-h">
+          <h2 id="hub-rel-h" class="section-title">함께 보면 좋은 지역</h2>
+          <ul class="flex flex-wrap gap-2">
+            <li>
+              <a href={hubPath(parentHub)} class={chip}>{parentHub.label} 전체 지원금</a>
+            </li>
+            {siblings.map((c) => (
+              <li>
+                <a href={hubPath(c)} class={chip}>{c.name} 지원금</a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )
+    }
+
+    <section class="mt-8" aria-labelledby="hub-targets-h">
+      <h2 id="hub-targets-h" class="section-title">대상별로 이어서 보기</h2>
+      <ul class="flex flex-wrap gap-2">
+        {
+          TARGET_HUBS.map((t) => (
+            <li>
+              <a href={hubPath(t)} class={chip}>{name} {t.name} 지원금 보기 →</a>
+            </li>
+          ))
+        }
+      </ul>
+    </section>
+
+    <HubGrantList items={shown} total={total} today={today} heading={`${name} 지원사업 목록`} />
+    <HubFaq faq={faq} />
+
+    <div class="mt-8"><Disclaimer /></div>
+  </main>
+</BaseLayout>

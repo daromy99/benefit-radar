@@ -11,6 +11,7 @@ import { todayKST } from '../lib/date';
 import { sortGrants } from '../lib/filter';
 import { isListed, loadAllGrants, toIndexItem } from '../lib/grants';
 import { organizationLd } from '../lib/jsonld';
+import { REGION_HUBS, TARGET_HUBS, hubPath } from '../lib/hubs';
 import { SITE_DESCRIPTION, SITE_TAGLINE } from '../lib/site';
 
 const PAGE = 24;
@@ -48,6 +49,36 @@ const featuredGuides = sortGuides(await getCollection('guides')).slice(0, 6);
           <p class="notice mt-4">JavaScript가 꺼져 있어 필터·검색은 사용할 수 없지만, 아래 목록은 그대로 볼 수 있습니다.</p>
         </noscript>
       </div>
+    </section>
+
+    <section class="container-x pt-6" aria-labelledby="hubs-h">
+      <h2 id="hubs-h" class="section-title">지역별·대상별로 찾기</h2>
+      <p class="mb-2 text-sm font-semibold">지역별로 찾기</p>
+      <ul class="flex flex-wrap gap-2">
+        {
+          REGION_HUBS.map((h) => (
+            <li>
+              <a href={hubPath(h)} class="chip no-underline inline-flex items-center">{h.name}</a>
+            </li>
+          ))
+        }
+        <li>
+          <a href="/regions" class="chip no-underline inline-flex items-center">지역 전체 보기 →</a>
+        </li>
+      </ul>
+      <p class="mb-2 mt-4 text-sm font-semibold">대상별로 찾기</p>
+      <ul class="flex flex-wrap gap-2">
+        {
+          TARGET_HUBS.map((t) => (
+            <li>
+              <a href={hubPath(t)} class="chip no-underline inline-flex items-center">{t.name}</a>
+            </li>
+          ))
+        }
+        <li>
+          <a href="/targets" class="chip no-underline inline-flex items-center">대상 전체 보기 →</a>
+        </li>
+      </ul>
     </section>
 
     <section class="container-x py-6" aria-labelledby="list-h">

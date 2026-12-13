@@ -1,0 +1,53 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import Disclaimer from '../../components/Disclaimer.astro';
+import { todayKST } from '../../lib/date';
+import { isListed, loadAllGrants, toIndexItem } from '../../lib/grants';
+import { breadcrumbLd, collectionPageLd } from '../../lib/jsonld';
+import { TARGET_HUBS, fmt, hubPath, matchGrantsForTarget } from '../../lib/hubs';
+
+const today = todayKST();
+const all = (await loadAllGrants()).filter(isListed).map(toIndexItem);
+const targets = TARGET_HUBS.map((hub) => ({ hub, count: matchGrantsForTarget(all, hub.audience).length }));
+const description = `청년·육아·소상공인·창업·직장인·시니어 6개 대상별로 지원금·지원사업을 모았습니다. ${today} 기준 공고 수를 확인하고 내게 맞는 지원금을 찾아보세요.`;
+const crumbs = [{ name: '홈', href: '/' }, { name: '대상별' }];
+---
+
+<BaseLayout
+  title={`대상별 지원금 (${today.slice(0, 4)}) — 청년·육아·소상공인 지원사업 모음`}
+  description={description}
+  path="/targets"
+  jsonLd={[
+    breadcrumbLd([{ name: '홈', path: '/' }, { name: '대상별', path: '/targets' }]),
+    collectionPageLd({
+      name: '대상별 지원금',
+      description,
+      path: '/targets',
+      items: targets.map((t) => ({ name: t.hub.headline, path: hubPath(t.hub) })),
+    }),
+  ]}
+>
+  <Breadcrumbs items={crumbs} />
+  <main class="container-x py-6">
+    <h1 class="text-2xl sm:text-3xl font-extrabold">대상별 지원금</h1>
+    <p class="mt-2 text-muted">나에게 해당하는 대상을 골라 지원사업을 모아 봅니다. ({today} 기준)</p>
+    <ul class="mt-6 grid gap-3 sm:grid-cols-2">
+      {
+        targets.map((t) => (
+          <li class="relative rounded-xl border border-line p-4">
+            <p class="text-xs font-bold text-brand-700">
+              {t.hub.name} · {fmt(t.count)}개
+            </p>
+            <h2 class="mt-1 text-base font-extrabold leading-snug">
+              <a href={hubPath(t.hub)} class="text-ink no-underline after:absolute after:inset-0 after:content-['']">{t.hub.headline}</a>
+            </h2>
+            <p class="mt-1 text-sm text-muted">{t.hub.intro}</p>
+          </li>
+        ))
+      }
+    </ul>
+    <p class="mt-8"><a href="/regions">지역별 지원금 보기 →</a></p>
+    <div class="mt-6"><Disclaimer /></div>
+  </main>
+</BaseLayout>

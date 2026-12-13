@@ -14,6 +14,7 @@ import { isBuildable, isListed, loadAllGrants, toIndexItem } from '../../lib/gra
 import { breadcrumbLd, faqLd, grantLd } from '../../lib/jsonld';
 import { AUDIENCE_LABELS, BENEFIT_LABELS, SOURCE_ATTRIBUTION, ogImageFor } from '../../lib/labels';
 import { absoluteUrl } from '../../lib/site';
+import { cityHubByName, hubName, hubPath, regionHubByName } from '../../lib/hubs';
 import type { Grant } from '../../lib/schema';
 
 export async function getStaticPaths() {
@@ -39,11 +40,17 @@ const primaryAudience = grant.audiences[0];
 const audienceLabel = primaryAudience ? AUDIENCE_LABELS[primaryAudience] : '전체';
 const crumbs = [
   { name: '홈', href: '/' },
-  { name: audienceLabel, href: primaryAudience ? `/?a=${primaryAudience}` : '/' },
+  { name: audienceLabel, href: primaryAudience ? `/targets/${primaryAudience}` : '/' },
   { name: grant.title },
 ];
 const fullUrl = absoluteUrl(path);
 const regionText = grant.regions.includes('전국') ? '전국' : [grant.regions.join('·'), grant.regionDetail].filter(Boolean).join(' ');
+const regionLinks = [
+  ...grant.regions.filter((r) => r !== '전국').map((r) => regionHubByName(r)).filter((h) => h !== undefined),
+  cityHubByName(grant.regionDetail),
+]
+  .filter((h) => h !== undefined)
+  .map((h) => ({ href: hubPath(h), label: `${hubName(h)} 지원금` }));
 const periodText =
   grant.period.kind === 'fixed' && (grant.period.startDate || grant.period.endDate)
     ? `${grant.period.startDate ? formatDotted(grant.period.startDate) : ''} ~ ${grant.period.endDate ? formatDotted(grant.period.endDate) : ''}`
@@ -85,6 +92,11 @@ const dash = '공식 공고문에서 확인하세요';
         <p class="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1">
           <StatusBadge period={grant.period} today={today} large />
           <span class="text-sm text-muted">{grant.agency} · {regionText}</span>
+          {
+            regionLinks.map((l) => (
+              <a href={l.href} class="text-sm">{l.label} →</a>
+            ))
+          }
           <time datetime={grant.verifiedAt} class="text-sm text-muted">기준일 {formatDotted(grant.verifiedAt)}</time>
         </p>
         {
