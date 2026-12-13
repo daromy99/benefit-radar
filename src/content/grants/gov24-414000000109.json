@@ -1,10 +1,10 @@
 {
   "agency": "경기도 연천군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,24 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "사회보장급여신청서 1부",
+    "가족관계증명서(등본상 따로 거주시)"
+  ],
   "eligibility": [
     "출산가정(산모)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e4f67c36ead76063",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "산모신생아건강관리지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "온라인 신청: 정부24(http://www.gov.kr) 또는 복지로(www.bokjiro.go.kr)",
+    "방문 신청: 관할 보건소 방문"
   ],
   "id": "gov24-414000000109",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -52,9 +56,9 @@
   "sourceId": "414000000109",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 연천군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 산모신생아 건강관리 지원 , 이용 바우처 제공",
-    "신청 기간: 상시신청"
+    "출산가정을 대상으로 산모·신생아 건강관리 지원 및 이용 바우처를 제공합니다.",
+    "신청 기간은 상시신청으로 운영됩니다.",
+    "정부24 및 복지로를 통한 온라인 신청 또는 관할 보건소 방문 신청이 가능합니다."
   ],
   "title": "산모·신생아 건강관리 지원",
   "verifiedAt": "2026-12-13"

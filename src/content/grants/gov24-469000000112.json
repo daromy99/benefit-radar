@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 정읍시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,21 +16,33 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "사업자등록증",
+    "대표자 신분증",
+    "대표자 통장사본"
+  ],
   "eligibility": [
     "서비스 이용 연령 제한 : 만 14세",
-    "충전 가능 연령 제한 : 만 19세"
+    "충전 가능 연령 제한 : 만 19세",
+    "정읍시민뿐만 아니라 전 국민"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "da0d81385bdab1ca",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "구매한도는 1인당 월 70만원이며, 보유한도는 1인당 150만원입니다.",
+      "q": "구매한도와 보유한도가 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "정읍사랑상품권",
   "howToApply": [
-    "방문신청||직접입력"
+    "가맹점 신규 신청 - 방문신청(사업장 소재지 주민센터 또는 시청) 또는 어플신청(지역상품권chak)",
+    "모바일 충전 - '지역상품권chak' 어플 설치 후 회원가입 > 계좌 연결 후 충전",
+    "카드 발급 및 충전 - 방문신청(농협은행, 전북은행, 새마을금고, 신협)"
   ],
   "id": "gov24-469000000112",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -51,9 +63,9 @@
   "sourceId": "469000000112",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 정읍시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 내용",
-    "신청 기간: 상시신청"
+    "정읍사랑상품권은 구입 충전 시 12% 선할인을 제공합니다.",
+    "정읍시민뿐만 아니라 전 국민이 사용할 수 있습니다.",
+    "상시 신청이 가능합니다."
   ],
   "title": "정읍사랑상품권",
   "verifiedAt": "2026-12-13"

@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 동해시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,34 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "임신확인서",
+    "주민등록등본(반드시 신청 당일에 발급된 것이어야 함, 행정정보공동이용 동의 시 생략 가능)",
+    "기타 서류(접수 시 추가 확인이 필요한 경우 요구될 수 있음)"
+  ],
   "eligibility": [
     "관내 주민등록을 둔 임산부"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "098448a84cf495a8",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "반드시 신청 당일에 발급된 것이어야 하며, 행정정보공동이용 동의 시 생략 가능합니다.",
+      "q": "주민등록등본은 언제 발급된 것이어야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임산부및영유아관리지원",
   "howToApply": [
-    "방문신청"
+    "보건소 방문 신청"
   ],
   "id": "gov24-421000000627",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -52,9 +66,9 @@
   "sourceId": "421000000627",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 동해시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 관내 주민등록을 둔 임산부 대상으로 임산부 영양제 및 산전검사 쿠폰, 건강관리용품 등 제공",
-    "신청 기간: 상시신청"
+    "동해시 관내 주민등록을 둔 임산부를 대상으로 지원하는 사업입니다.",
+    "임산부 영양제, 산전검사 쿠폰, 건강관리용품 등을 제공합니다.",
+    "상시신청이 가능하며 보건소를 방문하여 신청할 수 있습니다."
   ],
   "title": "임산부 및 영유아 관리 지원",
   "verifiedAt": "2026-12-13"

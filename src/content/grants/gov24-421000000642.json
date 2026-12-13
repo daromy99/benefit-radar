@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 동해시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,32 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "임신확인서"
+  ],
   "eligibility": [
     "임산부 등록일 기준 관내 주민등록이 되어 있는 임산부"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "457ecea69971b637",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "교통카드 10만 원이 지급됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임산부교통비지원",
   "howToApply": [
-    "방문신청"
+    "신분증과 임신확인서를 지참하여 보건소 방문"
   ],
   "id": "gov24-421000000642",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -52,9 +64,9 @@
   "sourceId": "421000000642",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 동해시에서 안내하는 지원사업입니다.",
-    "지원 내용: 임산부 교통이용 편의 제공(산전검진을 위한 병원 방문 등)",
-    "신청 기간: 상시신청"
+    "동해시에서 임산부를 대상으로 교통비를 지원합니다.",
+    "교통카드 10만 원을 지급하여 산전검진 등 병원 방문 시 편의를 제공합니다.",
+    "임산부 등록일 기준 관내에 주민등록이 되어 있는 임산부가 신청할 수 있습니다."
   ],
   "title": "임산부 교통비 지원",
   "verifiedAt": "2026-12-13"

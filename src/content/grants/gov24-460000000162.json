@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 홍성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,21 +16,36 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "상품권 구매 : 만19세이상 개인, 법인 등 (가맹점주 할인구매 불가)",
-    "앱설치 및 카드발급 : 만14세이상"
+  "documents": [
+    "신분증"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "eligibility": [
+    "상품권 구매: 만 19세 이상 개인, 법인 등",
+    "앱 설치 및 카드 발급: 만 14세 이상"
+  ],
+  "enrichedHash": "a9529dfd7fd558b1",
+  "exclusions": [
+    "가맹점주 할인구매 불가"
+  ],
+  "faq": [
+    {
+      "a": "개인당 월 50만원입니다.",
+      "q": "상품권 할인 한도는 얼마인가요?"
+    },
+    {
+      "a": "지류는 발행일로부터 5년, 모바일은 충전일로부터 5년입니다.",
+      "q": "상품권의 유효기간은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역사랑상품권홍성사랑상품권",
   "howToApply": [
-    "방문신청||직접입력"
+    "지류상품권: 관내 농축협, 새마을금고, 신협, 하나은행 홍성지점, 홍성우체국, 보령수협 남당항지점 방문 구매",
+    "모바일상품권: 지역상품권 Chak 앱에서 구매",
+    "카드상품권: 지역상품권 Chak 앱 또는 관내 농축협, 우체국, 새마을금고에서 발급"
   ],
   "id": "gov24-460000000162",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -51,9 +66,9 @@
   "sourceId": "460000000162",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 홍성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 상품권 종류 : 지류, 모바일, 카드",
-    "신청 기간: 상시신청"
+    "홍성사랑상품권은 지류, 모바일, 카드 종류로 제공됩니다.",
+    "만 19세 이상 개인 및 법인 등이 상품권을 구매할 수 있습니다.",
+    "개인당 월 50만 원 한도로 최대 10% 할인을 받을 수 있습니다."
   ],
   "title": "지역사랑상품권(홍성사랑상품권)",
   "verifiedAt": "2026-12-13"

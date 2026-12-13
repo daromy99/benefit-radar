@@ -1,10 +1,10 @@
 {
   "agency": "경기도 김포시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,31 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "신분증"
+  ],
   "eligibility": [
     "북부지역 거주 만60세 이상 주민"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a07e2304f725dd5d",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "한 마을당 10명 이상 신청 시 방문합니다.",
+      "q": "방문 검사를 받기 위한 최소 인원 기준이 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "북부지역찾아가는인지선별검사",
   "howToApply": [
-    "직접입력"
+    "인지선별검사 신청"
   ],
   "id": "gov24-409000000114",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +61,9 @@
   "sourceId": "409000000114",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 김포시에서 안내하는 지원사업입니다.",
-    "지원 내용: 북부보건센터로 방문이 어려운 북부지역(월곶면, 대곶면, 양촌읍, 통진읍, 하성면)의 마을회관(경로당)을 방문하여 인지선별검사(CIST)를 시행.",
-    "신청 기간: 상시신청"
+    "경기도 김포시가 북부지역 주민을 대상으로 찾아가는 인지선별검사를 진행합니다.",
+    "월곶면, 대곶면, 양촌읍, 통진읍, 하성면의 마을회관 및 경로당을 직접 방문합니다.",
+    "상시신청으로 접수받으며 한 마을당 10명 이상 신청 시 방문합니다."
   ],
   "title": "북부지역 찾아가는 인지선별검사",
   "verifiedAt": "2026-12-13"

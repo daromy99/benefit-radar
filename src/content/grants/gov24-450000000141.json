@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 공주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,23 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "O 충남 공주시 유,초,증,고,성인 등"
+  "documents": [
+    "홈페이지 내 공연 신청서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "충남 공주시 유, 초, 중, 고, 성인 등"
+  ],
+  "enrichedHash": "f417ab2a726f293b",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "대상맞춤형찾아가는성인권교육",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "방문, 유선신청 또는 홈페이지 내 공연 신청서 작성 후 신청",
+    "홈페이지 신청서 등록 순으로 선정"
   ],
   "id": "gov24-450000000141",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +53,9 @@
   "sourceId": "450000000141",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 공주시에서 안내하는 지원사업입니다.",
-    "지원 내용: 전 연령에 다양한 형태로 발생하는 폭력을 예방하기 위하여 폭력에 대한 인식 개선 및 폭력 상황에서의 대처 방법 교육 필요성 대두",
-    "신청 기간: 상시신청"
+    "충청남도 공주시에서 대상 맞춤형 찾아가는 성인권 교육을 상시 신청받습니다.",
+    "유아, 초등학생, 성인 등 전 연령을 대상으로 폭력 예방 및 인식 개선 교육을 진행합니다.",
+    "방문, 유선 또는 홈페이지에서 신청서를 작성하여 접수할 수 있습니다."
   ],
   "title": "대상 맞춤형 찾아가는 성인권 교육",
   "verifiedAt": "2026-12-13"

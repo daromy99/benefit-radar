@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 춘천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,39 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "산모수첩 또는 임신확인서",
+    "대리인 신분증(대리인 신청 시)",
+    "출생증명서(분만 후 철분제 지급 시 첨부)"
+  ],
   "eligibility": [
     "주민등록상 춘천거주 임산부"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "8c44548eba699166",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "첫째아 1장, 둘째아 2장, 셋째아 이상 3장이 지원됩니다.",
+      "q": "임산부 검진지 쿠폰은 얼마나 지원되나요?"
+    },
+    {
+      "a": "임신 14주 이내 임신부(14주 6일까지)를 대상으로 혈액 9종, 소변 2종, 풍진 항체를 검사합니다.",
+      "q": "산전검사 대상과 항목은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임산부지원",
   "howToApply": [
-    "직접입력"
+    "방문 신청: 임산부 주민등록지 관할 보건소",
+    "온라인 신청: 정부24(www.gov.kr) 또는 e-보건소 공공보건포털(https://www.e-health.go.kr/)"
   ],
   "id": "gov24-418100000005",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -52,9 +71,9 @@
   "sourceId": "418100000005",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 춘천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 임산부 검진지 쿠폰 지원",
-    "신청 기간: 상시신청"
+    "주민등록상 춘천시에 거주하는 임산부를 대상으로 다양한 지원 사업이 상시 진행됩니다.",
+    "임산부 검진지 쿠폰, 산전검사, 엽산제 및 철분제 지급, 유축기 대여 혜택을 제공합니다.",
+    "방문 또는 온라인(정부24, e-보건소 공공보건포털)을 통해 신청할 수 있습니다."
   ],
   "title": "임산부 지원",
   "verifiedAt": "2026-12-13"

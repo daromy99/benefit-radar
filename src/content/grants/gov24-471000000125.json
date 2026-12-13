@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 김제시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,23 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "신분증"
+  ],
   "eligibility": [
     "김제사랑상품권 구매자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "2dc1d9096ee46034",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역화폐김제사랑상품권",
   "howToApply": [
-    "방문신청"
+    "판매대행점 방문 신청",
+    "고향사랑페이앱을 통한 신청"
   ],
   "id": "gov24-471000000125",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +53,9 @@
   "sourceId": "471000000125",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 김제시에서 안내하는 지원사업입니다.",
-    "지원 내용: 김제사랑상품권 구매자에게 카드상품권 12% , 지류상품권10% 선할인 혜택 지원",
-    "신청 기간: 상시신청"
+    "김제사랑상품권 구매자에게 선할인 혜택을 지원합니다.",
+    "카드상품권은 12%, 지류상품권은 10%의 선할인 혜택을 받을 수 있습니다.",
+    "신청 기간은 상시신청이며, 방문 신청 또는 고향사랑페이앱을 통해 신청할 수 있습니다."
   ],
   "title": "지역화폐(김제사랑상품권)",
   "verifiedAt": "2026-12-13"

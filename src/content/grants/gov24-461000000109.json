@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 예산군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,33 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "임신확인서 또는 임산부 수첩"
+  ],
   "eligibility": [
     "예산군에 주소지를 둔 임산부"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "beca55e7a7e39553",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "엽산제 및 철분제 지급, 산전검사(혈액, 소변검사) 제공, 질 초음파 및 태아 기형아검사(1·2차)를 위한 산전검사 쿠폰이 지급됩니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임산부등록관리지원",
   "howToApply": [
-    "방문신청"
+    "보건소 방문 신청",
+    "정부24(www.gov.kr) 온라인 신청"
   ],
   "id": "gov24-461000000109",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -52,9 +65,9 @@
   "sourceId": "461000000109",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 예산군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 임산부 엽산제, 철분제 지급",
-    "신청 기간: 상시신청"
+    "예산군에 주소지를 둔 임산부를 대상으로 임산부 등록관리 지원사업이 상시 진행됩니다.",
+    "엽산제와 철분제 지급 및 산전검사(혈액, 소변검사, 질 초음파, 태아 기형아검사)와 쿠폰이 제공됩니다.",
+    "신분증과 임신확인서 또는 임산부 수첩을 지참하여 보건소를 방문하거나 정부24에서 온라인으로 신청할 수 있습니다."
   ],
   "title": "임산부 등록관리 지원",
   "verifiedAt": "2026-12-13"

@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 정선군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -22,16 +22,26 @@
   "eligibility": [
     "부 또는 모가 정선군에 주민등록을 둔 가정의 출생아"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a480977cbe0058ed",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "첫째아 10만 원, 둘째아 20만 원, 셋째아 30만 원의 지역상품권이 지급됩니다.",
+      "q": "얼마의 지역상품권이 지원되나요?"
+    },
+    {
+      "a": "거주지 관할 읍면동 주민센터 또는 관할 보건소에 방문하여 신청할 수 있습니다.",
+      "q": "신청은 어떻게 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출산용품상품권지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "거주지 관할 읍면동 주민센터에 방문 신청",
+    "관할 보건소 방문"
   ],
   "id": "gov24-429000000758",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -52,9 +62,9 @@
   "sourceId": "429000000758",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 정선군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 첫째아 10만원, 둘째아 20만원, 셋째아 30만원 지역상품권 지급",
-    "신청 기간: 상시신청"
+    "강원특별자치도 정선군에서 출산용품 상품권을 지원합니다.",
+    "첫째아 10만 원, 둘째아 20만 원, 셋째아 30만 원의 지역상품권이 지급됩니다.",
+    "신청기간은 상시신청이며 거주지 관할 읍면동 주민센터나 보건소에서 방문 신청할 수 있습니다."
   ],
   "title": "출산용품 상품권 지원",
   "verifiedAt": "2026-12-13"

@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 제천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,33 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "신분증 등(65세 이상 제천 관내 거주 증명)",
+    "지원신청서"
+  ],
   "eligibility": [
     "제천시에 주소를 둔 65세 이상 진폐재해자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "266f206cdc78ba01",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "반기별 1회/12매씩 연 24매 지급됩니다.",
+      "q": "목욕권은 얼마나 지급되나요?"
+    },
+    {
+      "a": "관내 목욕업소에서 사용 가능합니다.",
+      "q": "어디서 사용할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "진폐재해자목욕권지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "제천시보건소 결핵실에 지원신청서 접수"
   ],
   "id": "gov24-440000000105",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +63,9 @@
   "sourceId": "440000000105",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 제천시에서 안내하는 지원사업입니다.",
-    "지원 내용: 제천시에 주소를 둔 65세 이상 진폐재해자에게 관내 목욕업소에서 사용가능한 목욕권을 반기별 1회/12매씩 연 24매 지급",
-    "신청 기간: 상시신청"
+    "제천시에 주소를 둔 65세 이상 진폐재해자를 대상으로 목욕권을 지원합니다.",
+    "관내 목욕업소에서 사용 가능한 목욕권을 반기별 1회 12매씩 연 24매 지급합니다.",
+    "상시 신청이 가능하며 제천시보건소 결핵실을 방문하여 신청할 수 있습니다."
   ],
   "title": "제천시 진폐재해자 목욕권 지원",
   "verifiedAt": "2026-12-13"

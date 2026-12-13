@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 춘천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,32 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "만14세 이상 개인(대리 구매 불가)"
+  "documents": [
+    "신분증 지참"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "만 14세 이상 개인 (대리 구매 불가)"
+  ],
+  "enrichedHash": "4c604c9f167d114b",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "현금 또는 계좌이체만 가능합니다.",
+      "q": "상품권 구입 시 결제 방식은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역화폐춘천사랑상품권",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "모바일 상품권 구입: 스마트폰에서 춘천사랑상품권 또는 한국간편결제진흥원 연계 앱(비플페이 등) 다운로드 후 회원가입 및 개인정보 등록 후 상품권 구입",
+    "지류 상품권 구입: 관내 농축협, 신협, 새마을금고 방문하여 구매 (신분증 지참, 본인 구매, 현금 또는 계좌이체만 가능)"
   ],
   "id": "gov24-418000000246",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +62,9 @@
   "sourceId": "418000000246",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 춘천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 소비자",
-    "신청 기간: 상시신청"
+    "춘천사랑상품권은 만 14세 이상 개인이 상시 신청할 수 있는 지역화폐 지원사업입니다.",
+    "소비자는 10% 할인된 금액으로 상품권을 구입할 수 있습니다.",
+    "모바일 앱 또는 관내 금융기관 방문을 통해 구입이 가능합니다."
   ],
   "title": "지역화폐(춘천사랑상품권)",
   "verifiedAt": "2026-12-13"

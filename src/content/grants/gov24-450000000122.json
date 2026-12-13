@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 공주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,16 +20,26 @@
   "eligibility": [
     "공주페이 사용자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e1fc5ef6cc6d0bd6",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "공주페이 결제금액의 10% 캐시백(지원)을 받을 수 있습니다.",
+      "q": "캐시백 지원 비율은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역화폐공주사랑상품권",
   "howToApply": [
-    "기타 온라인신청"
+    "사용자는 Play스토어 또는 App스토어에서 공주페이 앱을 통해 온라인 신청합니다.",
+    "가맹점은 Play스토어 또는 App스토어에서 가맹점플러스 앱을 통해 온라인 신청합니다."
   ],
   "id": "gov24-450000000122",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +60,9 @@
   "sourceId": "450000000122",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 공주시에서 안내하는 지원사업입니다.",
-    "지원 내용: 공주시 지역사랑상품권(공주페이) 혜택 ",
-    "신청 기간: 상시신청"
+    "공주시는 공주페이 사용자에게 지역화폐 혜택을 제공합니다.",
+    "공주페이 결제 시 10% 캐시백을 지원합니다.",
+    "구매 한도는 1인당 월 70만원, 월 보유한도 150만원, 연 구매한도 840만원입니다."
   ],
   "title": "지역화폐(공주사랑상품권)",
   "verifiedAt": "2026-12-13"

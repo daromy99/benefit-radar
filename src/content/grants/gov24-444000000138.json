@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 영동군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,24 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "신청서(영동군 여성청소년 위생용품 지원 조례 별지 서식)",
+    "신청인의 신분증",
+    "가족관계 등 확인 서류, 자격기준 확인 서류 등"
+  ],
   "eligibility": [
     "영동군에 주소를 둔 11~18세의 여성청소년"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "3a6a0b5149f7d007",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "여성청소년위생용품구입지원",
   "howToApply": [
-    "방문신청"
+    "주소지 읍면사무소 방문 신청"
   ],
   "id": "gov24-444000000138",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +54,9 @@
   "sourceId": "444000000138",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 영동군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원방법 등",
-    "신청 기간: 상시신청"
+    "충청북도 영동군에서 여성청소년 위생용품 구입을 지원합니다.",
+    "영동군에 주소를 둔 11~18세의 여성청소년이 신청할 수 있습니다.",
+    "주소지 읍면사무소를 방문하여 상시 신청이 가능합니다."
   ],
   "title": "여성청소년 위생용품 구입 지원",
   "verifiedAt": "2026-12-13"

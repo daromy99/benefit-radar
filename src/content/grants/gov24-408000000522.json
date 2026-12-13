@@ -1,10 +1,10 @@
 {
   "agency": "경기도 안성시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,36 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "입소일 기준으로 관내에 주민등록을 6개월 이상 두고 관내 어린이집에 최초 입소하는 영유아"
+  "documents": [
+    "어린이집 입학준비금 신청서(주민센터에 비치)",
+    "영유아의 주민등록등·초본",
+    "신청인의 신분증명서(본인확인 후 반환)",
+    "입학준비금 영수증"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "입소일 기준으로 관내에 주민등록을 6개월 이상 둔 영유아",
+    "관내 어린이집에 최초 입소하는 영유아"
+  ],
+  "enrichedHash": "f72caaa475ec8195",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "생애최초 관내 어린이집 입학시 필요경비 실비를 10만원 이내에서 지역화폐로 지원하며, 입학준비금 지급 이후 12개월 이내로 사용해야 하고 기한 경과 시 자동 소멸됩니다.",
+      "q": "지원금은 어떻게 지급되며 어떻게 사용하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "어린이집입학준비금지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "영유아의 주소지 관할 읍·면·동 주민센터 방문",
+    "정부24 온라인신청"
   ],
   "id": "gov24-408000000522",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -52,9 +68,9 @@
   "sourceId": "408000000522",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 안성시에서 안내하는 지원사업입니다.",
-    "지원 내용: 생애최초 관내 어린이집 입학시 필요경비 실비를 10만원 이내에서 지역화폐로 지원(입학준비금 지급 이후 12개월 이내로 사용, 기한 경과 시 자동 소멸)",
-    "신청 기간: 상시신청"
+    "경기도 안성시에서 어린이집 입학준비금 지원 사업을 안내하고 있습니다.",
+    "생애 최초 관내 어린이집 입학 시 필요경비 실비를 10만원 이내에서 지역화폐로 지원합니다.",
+    "신청은 상시로 가능하며 영유아의 주소지 관할 읍·면·동 주민센터 방문 또는 정부24 온라인으로 신청할 수 있습니다."
   ],
   "title": "어린이집 입학준비금 지원",
   "verifiedAt": "2026-12-13"

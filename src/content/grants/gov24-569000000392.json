@@ -1,9 +1,9 @@
 {
   "agency": "세종특별자치시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
     "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
@@ -16,20 +16,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "세종시민(등록외국인* 포함) *「출입국관리법」에 의거 세종특별자치시를 체류지로 신고한 외국인"
+  "documents": [
+    "보험금 청구서",
+    "개인(신용)정보처리동의서",
+    "주민등록등본(초본)",
+    "통장사본",
+    "신분증사본 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "세종시민",
+    "등록외국인(「출입국관리법」에 의거 세종특별자치시를 체류지로 신고한 외국인)"
+  ],
+  "enrichedHash": "d7c4af9276fda170",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "시민안심보험",
   "howToApply": [
-    "직접입력"
+    "청구사유 발생 시 시민안심보험 통합접수센터(1522-3556) 상담",
+    "공통서류 및 지급 사유별 필요서류를 보험사에 제출"
   ],
   "id": "gov24-569000000392",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +58,9 @@
   "sourceId": "569000000392",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "세종특별자치시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ (보험대상) 세종시민(등록외국인* 포함)",
-    "신청 기간: 상시신청"
+    "세종특별자치시는 세종시민과 등록외국인을 대상으로 시민안심보험을 지원합니다.",
+    "보험기간은 ’26.4.29.부터 ’27.4.28.까지 1년간이며, 자연재해사망 및 사회재난사망 등 총 12개의 보장항목이 있습니다.",
+    "청구사유 발생 시 시민안심보험 통합접수센터(1522-3556) 상담 후 서류를 제출하여 신청할 수 있습니다."
   ],
   "title": "세종특별자치시 시민안심보험",
   "verifiedAt": "2026-12-13"

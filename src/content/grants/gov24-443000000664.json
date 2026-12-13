@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 옥천군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,18 +18,24 @@
   ],
   "documents": [],
   "eligibility": [
-    "본인명의의 은행계좌를 가진 14세 이상 누구나"
+    "본인 명의의 은행계좌를 가진 14세 이상 누구나"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "cd07bfbf30e02e68",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "향수ok카드 사용 시 지정 한도 내 인센티브가 지원되며, 예산 소진 시 인센티브 제공은 종료됩니다.",
+      "q": "인센티브 지원은 언제까지 제공되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역화폐옥천사랑상품권",
   "howToApply": [
-    "방문신청||직접입력"
+    "온라인 신청: APP 설치 후 발급 및 배송신청",
+    "방문 신청: 군청 경제과 및 읍·면 행정복지센터 방문하여 공카드 수령 후 등록"
   ],
   "id": "gov24-443000000664",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +56,9 @@
   "sourceId": "443000000664",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 옥천군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 본인명의의 은행계좌를 가진 14세 이상 누구나 향수ok카드 발급 가능 ",
-    "신청 기간: 상시신청"
+    "본인 명의의 은행계좌를 가진 14세 이상 누구나 향수ok카드를 발급받을 수 있습니다.",
+    "향수ok카드 사용 시 지정 한도 내 인센티브가 지원되나 예산 소진 시 종료됩니다.",
+    "온라인 앱 설치 또는 군청 및 읍·면 행정복지센터 방문을 통해 신청할 수 있습니다."
   ],
   "title": "지역화폐(옥천사랑상품권)",
   "verifiedAt": "2026-12-13"

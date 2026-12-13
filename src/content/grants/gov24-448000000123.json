@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 단양군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,35 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "산모수첩",
+    "출생증명서(출산 후 신청 시)"
+  ],
   "eligibility": [
     "단양군 관내에 주민등록을 두고 실제 거주하고 있는 임산부"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "3fb6c56df4729a33",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청이며, 신청기한은 출산예정일 40일전부터 출산 후 60일까지입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "보건소 방문 신청 또는 복지로(http://www.bokjiro.go.kr)를 통한 온라인 신청이 가능합니다.",
+      "q": "어떻게 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "산모신생아건강관리지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "보건소 방문 신청",
+    "복지로 온라인 신청 (http://www.bokjiro.go.kr)",
+    "신청기한: 출산예정일 40일전부터 출산 후 60일까지"
   ],
   "id": "gov24-448000000123",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -52,9 +67,9 @@
   "sourceId": "448000000123",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 단양군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 산모 건강관리 : 유방관리, 부종관리, 영양관리, 좌욕지원, 산후 위생관리",
-    "신청 기간: 상시신청"
+    "단양군에 거주하는 임산부를 대상으로 산모와 신생아 건강관리 지원사업을 상시 신청받습니다.",
+    "산모 건강관리, 신생아 위생관리, 가사지원, 정서지원 등의 서비스를 제공합니다.",
+    "방문 신청은 보건소에서 가능하며, 온라인은 복지로(http://www.bokjiro.go.kr)에서 신청할 수 있습니다."
   ],
   "title": "산모·신생아 건강관리 지원",
   "verifiedAt": "2026-12-13"

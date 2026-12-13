@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 천안시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,21 +18,22 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "심리적으로 어려움을 경험하는 청년 대상(정신건강, 진로, 대인관계 등)",
-    "대학원 이상의 또래 상담자 선발하여 상담지원"
+  "documents": [
+    "신청서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "심리적으로 어려움을 경험하는 청년 (정신건강, 진로, 대인관계 등)"
+  ],
+  "enrichedHash": "ac4d54b7394af844",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청년마음건강바우처허심탄회개인상담",
   "howToApply": [
-    "기타 온라인신청"
+    "온라인 신청 (https://www.ch2030youth.kr/)"
   ],
   "id": "gov24-449000000533",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -53,9 +54,9 @@
   "sourceId": "449000000533",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 천안시에서 안내하는 지원사업입니다.",
-    "지원 내용: 심리적으로 어려움을 경험하는 청년 대상(정신건강, 진로, 대인관계 등)",
-    "신청 기간: 상시신청"
+    "충청남도 천안시에서 청년 마음건강 바우처(허심탄회 개인상담) 사업을 상시 신청받습니다.",
+    "정신건강, 진로, 대인관계 등으로 심리적 어려움을 겪는 청년을 대상으로 대학원 이상의 또래 상담자가 상담을 지원합니다.",
+    "신청은 온라인(https://www.ch2030youth.kr/)을 통해 가능하며, 구비 서류는 신청서가 필요합니다."
   ],
   "title": "청년 마음건강 바우처(허심탄회 개인상담)",
   "verifiedAt": "2026-12-13"

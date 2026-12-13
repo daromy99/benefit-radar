@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 보령시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,22 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "다른 자치단체에 2년 이상 주민등록을 두고 있다가 전입한 자"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "다른 자치단체에 2년 이상 주민등록을 두고 있다가 보령시로 전입한 자"
+  ],
+  "enrichedHash": "a0f28e0a36e8002e",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전입기념품지급",
   "howToApply": [
-    "신청불필요"
+    "전입신고 시, 관할 주민센터에서 대상 확인 후 즉시 지급"
   ],
   "id": "gov24-451000000115",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +52,9 @@
   "sourceId": "451000000115",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 보령시에서 안내하는 지원사업입니다.",
-    "지원 내용: 다른자치단체에 2년 이상 주민등록을 두고 있다가 시로 전입한 사람",
-    "신청 기간: 상시신청"
+    "다른 자치단체에 2년 이상 주민등록을 두었다가 보령시로 전입한 사람을 대상으로 합니다.",
+    "전입자 1명당 보령사랑상품권 50,000원과 전입세대당 스카이바이크 무료이용권 1매를 지급합니다.",
+    "별도의 개인 신청 절차 없이 전입신고 시 관할 주민센터에서 대상 확인 후 즉시 지급됩니다."
   ],
   "title": "전입 기념품 지급",
   "verifiedAt": "2026-12-13"

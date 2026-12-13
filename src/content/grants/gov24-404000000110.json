@@ -1,10 +1,10 @@
 {
   "agency": "경기도 하남시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,23 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "신분증"
+  ],
   "eligibility": [
     "만 14세 이상 누구나"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "8cabdb36b30f0e58",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역사랑상품권하머니",
   "howToApply": [
-    "직접입력"
+    "방문 신청(신규): 하남시 관내 농협, MG하남새마을금고, 신협, 축협, 중부농협, 통영수협",
+    "온라인 신청(신규, 재발급): 경기지역화폐 앱"
   ],
   "id": "gov24-404000000110",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +53,9 @@
   "sourceId": "404000000110",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 하남시에서 안내하는 지원사업입니다.",
-    "지원 내용: 지역화폐 발행으로 소상공인 매출증대 및 지역경제 자금순환 도모",
-    "신청 기간: 상시신청"
+    "하남시는 지역경제 자금순환과 소상공인 매출 증대를 위해 지역사랑상품권 하머니를 발행합니다.",
+    "만 14세 이상 누구나 신청할 수 있으며 구입 및 충전 시 6~10% 할인과 소득공제 혜택을 제공합니다.",
+    "신규 신청은 관내 금융기관 방문 또는 경기지역화폐 앱을 통해 가능합니다."
   ],
   "title": "지역사랑상품권(하머니)",
   "verifiedAt": "2026-12-13"

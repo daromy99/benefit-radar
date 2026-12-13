@@ -1,10 +1,10 @@
 {
   "agency": "양천구시설관리공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,29 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "장애인, 국가유공상이자, 경차, 친환경차, 다둥이행복카드소지자, 임산부 등"
+  "documents": [
+    "감면유형별 확인증",
+    "차량등록증 또는 증빙 서류"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "장애인",
+    "국가유공상이자",
+    "경차",
+    "친환경차",
+    "다둥이행복카드소지자",
+    "임산부"
+  ],
+  "enrichedHash": "a50a75e6d5e88c78",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "공영주차장이용요금감면",
   "howToApply": [
-    "방문신청"
+    "공영 주차 신청 시 차량등록증 또는 증빙 서류 제시",
+    "방문 신청"
   ],
   "id": "gov24-O00023800004",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -52,9 +61,9 @@
   "sourceId": "O00023800004",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "양천구시설관리공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 100% 감면(모범납세유공자, 민방위·예비군 교육훈련 당일 참석자)",
-    "신청 기간: 상시신청"
+    "양천구시설관리공단에서 공영주차장 이용요금 감면 사업을 상시신청으로 운영합니다.",
+    "감면율은 대상과 조건에 따라 100%, 80%, 50%, 30%, 20% 등으로 다르게 적용됩니다.",
+    "공영 주차 신청 시 차량등록증 또는 감면유형별 확인증 등 증빙 서류를 제시하여 방문 신청합니다."
   ],
   "title": "공영주차장 이용요금 감면",
   "verifiedAt": "2026-12-13"

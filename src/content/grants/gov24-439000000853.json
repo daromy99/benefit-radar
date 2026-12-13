@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 충주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,24 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "충주시 관내에 주민등록 두고 실제 거주하고 있는 만65세이상 기초생활수급자, 차상위계층, 한부모조손가정"
+  "documents": [
+    "신분증",
+    "신청서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "충주시 관내에 주민등록을 두고 실제 거주하고 있는 만 65세 이상",
+    "기초생활수급자, 차상위계층, 한부모조손가정"
+  ],
+  "enrichedHash": "76a6ecd7123b083a",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득노인목욕비지원",
   "howToApply": [
-    "방문신청"
+    "신청서 제출"
   ],
   "id": "gov24-439000000853",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -52,9 +56,9 @@
   "sourceId": "439000000853",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 충주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 카드(충주사랑상품권) 분기별 21,000원 충전 / 인",
-    "신청 기간: 상시신청"
+    "충청북도 충주시에서 저소득 노인을 대상으로 목욕비를 지원합니다.",
+    "충주사랑상품권 카드로 분기별 21,000원이 충전됩니다.",
+    "상시신청으로 접수할 수 있습니다."
   ],
   "title": "저소득 노인 목욕비 지원",
   "verifiedAt": "2026-12-13"

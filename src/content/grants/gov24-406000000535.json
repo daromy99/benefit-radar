@@ -1,10 +1,10 @@
 {
   "agency": "경기도 파주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,18 +20,29 @@
   ],
   "documents": [],
   "eligibility": [
-    "16주 이상 임산부/12~24개월 영유아/예비출산부부"
+    "16주 이상 임산부",
+    "12~24개월 영유아",
+    "예비출산부부"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "650f784c3db8e5f4",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "임산부대상 7종(아로마, 원예, 출산교실, 요가, 모유수유클리닉, 바느질교실 2종), 영유아대상 2종(마사지, 오감교실), 부부대상 1종(부부출산교실)이 지원됩니다.",
+      "q": "어떤 프로그램이 지원되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "운정보건소아이맘행복교실",
   "howToApply": [
-    "정부24온라인신청"
+    "파주시 평생교육포털(http://lll.paju.go.kr) 온라인 접수"
   ],
   "id": "gov24-406000000535",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -52,9 +63,9 @@
   "sourceId": "406000000535",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 파주시에서 안내하는 지원사업입니다.",
-    "지원 내용: 임산부대상(7종): 아로마, 원예, 출산교실, 요가, 모유수유클리닉, 바느질교실(2종)",
-    "신청 기간: 상시신청"
+    "파주시 운정보건소에서 아이맘행복교실 참여자를 모집합니다.",
+    "임산부, 12~24개월 영유아, 예비출산부부를 대상으로 다양한 프로그램이 운영됩니다.",
+    "파주시 평생교육포털을 통해 상시신청이 가능합니다."
   ],
   "title": "운정보건소 아이맘행복교실",
   "verifiedAt": "2026-12-13"

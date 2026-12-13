@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 공주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,27 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "공주시 관내 초등학교에 재학중인 학생"
+  "documents": [
+    "해당 학교로 직접 지원되므로 구비서류 해당 없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "공주시 관내 초등학교에 재학 중인 학생"
+  ],
+  "enrichedHash": "ff8a4016cd07c1d4",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "해당 서비스는 신청 없이 자격 대상자에게 자동적으로 제공됩니다.",
+      "q": "우유급식을 받기 위해 별도로 신청해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "초등학교무상우유급식지원",
   "howToApply": [
-    "신청불필요"
+    "해당 서비스는 신청 없이 자격 대상자에게 자동적으로 제공됩니다."
   ],
   "id": "gov24-450000000137",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -51,9 +58,9 @@
   "sourceId": "450000000137",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 공주시에서 안내하는 지원사업입니다.",
-    "지원 내용: 충청남도 최초 공주시 관내 초등학교 무상우유 급식 시행",
-    "신청 기간: 해당 서비스는 신청없이 자격대상자에게 자동적으로 제공됩니다."
+    "충청남도 최초로 공주시 관내 초등학교를 대상으로 무상 우유급식을 시행합니다.",
+    "성장기 학생들의 고른 영양 섭취와 보편적 교육 복지 확대를 지원합니다.",
+    "해당 서비스는 별도의 신청 없이 자격 대상자에게 자동으로 제공됩니다."
   ],
   "title": "초등학교 무상 우유급식 지원",
   "verifiedAt": "2026-12-13"

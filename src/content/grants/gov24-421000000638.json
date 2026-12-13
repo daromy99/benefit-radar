@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 동해시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,36 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "만 14세 이상 누구든지 발급 가능"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "39fcad3327a6e503",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "만 14세 이상 누구든지 발급 가능합니다.",
+      "q": "누가 발급받을 수 있나요?"
+    },
+    {
+      "a": "소비자는 충전 후 사용 시 최대 10% 캐시백 지급 및 연말정산 시 소득공제를 받을 수 있으며, 가맹점은 카드가맹점 수수료 절감, 홍보효과, 가맹점 매출증대 효과가 있습니다.",
+      "q": "어떤 혜택이 있나요?"
+    },
+    {
+      "a": "상시신청이 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역사랑상품권동해사랑상품권",
   "howToApply": [
-    "방문신청||직접입력"
+    "온라인 신청: 스마트폰에서 '그리고'앱 다운로드 후 회원가입 및 신청",
+    "방문 신청: 관내 판매대행점 방문하여 신청"
   ],
   "id": "gov24-421000000638",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +66,9 @@
   "sourceId": "421000000638",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 동해시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 소비자 : 충전 후 사용시 최대 10% 캐시백 지급, 연말정산 시 소득공제",
-    "신청 기간: 상시신청"
+    "동해사랑상품권은 만 14세 이상 누구나 발급받을 수 있는 지역사랑상품권입니다.",
+    "충전 후 사용 시 최대 10%의 캐시백 지급과 연말정산 소득공제 혜택을 제공합니다.",
+    "상시 신청이 가능하며 스마트폰 앱 또는 관내 판매대행점을 방문하여 신청할 수 있습니다."
   ],
   "title": "지역사랑상품권(동해사랑상품권)",
   "verifiedAt": "2026-12-13"

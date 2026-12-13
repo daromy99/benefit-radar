@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 천안시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,32 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "70세이상 기초생계급여 대상자"
+  "documents": [
+    "본인 신청시: 본인의 신분증",
+    "대리인 신청시: 위임자(본인)와 수임자(대리인)의 인적사항을 확인할 수 있는 신분증 또는 서류"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "70세 이상 기초생계급여 수급자"
+  ],
+  "enrichedHash": "2fe82d51921c39b4",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "1분기(1월), 2분기(4월), 3분기(7월), 4분기(10월)에 분기별로 지급됩니다.",
+      "q": "지원금은 언제 지급되나요?"
+    },
+    {
+      "a": "천안사랑카드로 지급되며, 12,000원/월 기준으로 분기별 지급됩니다(연 144,000원).",
+      "q": "어떤 방식으로 지원되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "어르신효도복지서비스권지원",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 행정복지센터에 개별 방문하여 신청"
   ],
   "id": "gov24-449000000105",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -52,9 +64,9 @@
   "sourceId": "449000000105",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 천안시에서 안내하는 지원사업입니다.",
-    "지원 내용: - 사업대상 : 70세 이상 기초생계급여 수급자",
-    "신청 기간: 상시신청"
+    "충청남도 천안시에서 70세 이상 기초생계급여 수급자를 대상으로 어르신 효도복지서비스권을 지원합니다.",
+    "이미용권 및 목욕권으로 사용할 수 있는 지원금이 천안사랑카드로 분기별 지급됩니다.",
+    "주소지 관할 행정복지센터를 통해 상시 방문 신청할 수 있습니다."
   ],
   "title": "어르신 효도복지서비스권 지원",
   "verifiedAt": "2026-12-13"

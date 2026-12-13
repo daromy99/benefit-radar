@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 철원군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,24 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "가맹점 신청 : 대표자 본인명의 신분증, 사업자등록증, 통장사본",
+    "상품권 구입 : 구매자 본인명의 신분증"
+  ],
   "eligibility": [
     "주민전체"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "94d069f39539c8f4",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역사랑상품권철원사랑상품권",
   "howToApply": [
-    "방문신청"
+    "상품권 구입 : 관내 금융기관 방문",
+    "가맹점 신청 : 거주지 관할 읍면동 주민센터에 방문 신청"
   ],
   "id": "gov24-430000000155",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +54,9 @@
   "sourceId": "430000000155",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 철원군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 철원사랑상품권 할인 판매",
-    "신청 기간: 상시신청"
+    "강원특별자치도 철원군에서 철원사랑상품권 할인 판매를 상시 진행합니다.",
+    "상시할인율은 주민전체 12%, 법인 1%이며 월 구매 한도는 총 100만원입니다.",
+    "상품권 구입은 관내 금융기관 방문을 통해 가능합니다."
   ],
   "title": "지역사랑상품권(철원사랑상품권)",
   "verifiedAt": "2026-12-13"

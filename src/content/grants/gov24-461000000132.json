@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 예산군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,31 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "청첩장(예식장 계약서) 또는 주민등록 등본"
+  ],
   "eligibility": [
     "관내 거주 첫째아 임신 준비 중인 신혼(예비)부부"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5cd053dcb7ce275e",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "엽산제(본인 및 배우자) 8개월분, 배란테스트기, 임신테스트기 및 신혼부부(여성) 풍진항체검사 쿠폰을 지원합니다.",
+      "q": "어떤 물품을 지원받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "신혼부부아기마중임신준비지원",
   "howToApply": [
-    "방문신청"
+    "보건소 또는 내포보건지소 방문 신청"
   ],
   "id": "gov24-461000000132",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +61,9 @@
   "sourceId": "461000000132",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 예산군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 신혼부부 임신준비용품 지원",
-    "신청 기간: 상시신청"
+    "충청남도 예산군은 관내 거주하는 첫째아 임신 준비 중인 신혼 및 예비부부를 지원합니다.",
+    "지원 내용으로 임신준비용품 및 여성 풍진항체검사 쿠폰을 제공합니다.",
+    "신청은 상시 가능하며 보건소나 내포보건지소에 방문하여 접수할 수 있습니다."
   ],
   "title": "신혼부부 아기마중 임신준비 지원",
   "verifiedAt": "2026-12-13"

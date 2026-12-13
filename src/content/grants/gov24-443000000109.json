@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 옥천군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,36 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "관내거주 다문화가족"
+  "documents": [
+    "추천서",
+    "신청서",
+    "혼인관계증명서",
+    "주민등록증",
+    "출입국사실증명서 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "관내거주 다문화가족",
+    "결혼 후 2년 이내 최근 4년 이내(당해 년도 모집공고일 기준) 고국 방문 없는 관내 거주 다문화가정(고국방문 지원 해당)"
+  ],
+  "enrichedHash": "6fcf70e4de191914",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "고국방문은 참여자 모집공고 후이며, 자활교육은 수시모집입니다.",
+      "q": "신청 기간은 어떻게 되나요?"
+    },
+    {
+      "a": "한식조리사, 바리스타, 토픽 한국어능력시험 자격반, 요양보호사 교육 지원, 정리수납전문가반을 지원합니다.",
+      "q": "어떤 자활교육 과정을 지원받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "고국방문지원및다문화가족자활교육",
   "howToApply": [
-    "방문신청"
+    "방문 신청 (문의: 옥천군가족센터 733-1915)"
   ],
   "id": "gov24-443000000109",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +66,9 @@
   "sourceId": "443000000109",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 옥천군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 다문화가족 고국방문 지원 : 결혼 후 2년이내 최근4년 이내(당해 년도 모집공고일 기준) 고국 방문 없는 관내거주 다문화가정 왕복항공료 지원",
-    "신청 기간: 고국방문:  참여자 모집공고 후 ,   자활교육: 수시모집"
+    "충청북도 옥천군에서 다문화가족 고국방문 지원 및 자활교육 사업을 안내합니다.",
+    "고국방문 지원은 결혼 후 2년 이내이며 최근 4년 이내 고국 방문이 없는 관내 거주 다문화가정을 대상으로 왕복항공료를 지원합니다.",
+    "자활교육은 한식조리사, 바리스타, 토픽 한국어능력시험 자격반, 요양보호사, 정리수납전문가반 등을 수시로 모집하여 지원합니다."
   ],
   "title": "고국방문지원및 다문화가족 자활교육",
   "verifiedAt": "2026-12-13"

@@ -1,10 +1,10 @@
 {
   "agency": "경기도 가평군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,25 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "온라인 신청: 사업자등록증, 농협통장사본",
+    "방문신청 신청인 제출서류: 사업자등록증, 농협통장사본(대표자명의), 지역화폐 가맹점 등록 신청서, 개인정보 수집이용 및 제공 동의서(방문 신청 시 작성)",
+    "공무원 확인가능 서류: 부가가치세과세표준증명원"
+  ],
   "eligibility": [
     "만 14세 이상이면 누구든지 발급 및 구입 가능"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "40524c2c9e1105e2",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역사랑상품권가평gp페이",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인 신청: 스마트폰에서 경기지역화폐 앱 다운로드 후 회원가입, 절차에 따라 '카드신청' 및 '개인정보 등록'",
+    "방문 신청: 가평군청 방문 후 신청"
   ],
   "id": "gov24-416000000118",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +55,9 @@
   "sourceId": "416000000118",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 가평군에서 안내하는 지원사업입니다.",
-    "지원 내용: 가평사랑상품권 발행지원(균도군 매칭사업)",
-    "신청 기간: 상시신청"
+    "만 14세 이상이면 누구든지 가평사랑상품권(가평GP페이)을 발급 및 구입할 수 있습니다.",
+    "온라인 또는 가평군청 방문을 통해 신청이 가능합니다.",
+    "신청 시 사업자등록증과 농협통장사본 등의 서류가 필요합니다."
   ],
   "title": "지역사랑상품권(가평GP페이)",
   "verifiedAt": "2026-12-13"

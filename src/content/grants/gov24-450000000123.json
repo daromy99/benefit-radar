@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 공주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,34 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "예비신혼부부: 청첩장 또는 예식장 계약서",
+    "임부: 임신확인서류"
+  ],
   "eligibility": [
     "관내에 주소지를 둔 (예비)신혼부부 및 임부"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "bbd02d997bb36084",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "건강검진 쿠폰이 지급되며, 임신 전(여성, 남성) 및 임부(태아이상선별검사, 풍진, 산전검사 등) 검진을 지원합니다.",
+      "q": "어떤 내용을 지원받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "예비신혼부부및임부검진비지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "보건소에 방문 또는 온라인(정부24)으로 신청합니다.",
+    "건강검진 쿠폰을 발급받습니다.",
+    "병·의원에 내원하여 검사를 시행합니다."
   ],
   "id": "gov24-450000000123",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +64,9 @@
   "sourceId": "450000000123",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 공주시에서 안내하는 지원사업입니다.",
-    "지원 내용: 신혼부부(또는 예비 신혼부부) 및 임부 검진비 지원",
-    "신청 기간: 상시신청"
+    "충청남도 공주시는 관내 주소지를 둔 예비신혼부부 및 임부를 대상으로 검진비를 지원합니다.",
+    "보건소에 신청하여 건강검진 쿠폰을 발급받은 후 병·의원에서 검사를 시행할 수 있습니다.",
+    "상시로 신청이 가능하며 방문 또는 온라인(정부24)을 통해 접수할 수 있습니다."
   ],
   "title": "예비신혼부부 및 임부 검진비 지원",
   "verifiedAt": "2026-12-13"

@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 인제군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,23 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "신분증 지참 필수"
+  ],
   "eligibility": [
     "인제사랑상품권 구매자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "50886367b5b469e5",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역화폐인제사랑상품권",
   "howToApply": [
-    "방문신청"
+    "온라인 신청(카드형): 온라인 신청 및 앱",
+    "방문 신청(지류형, 카드형): 관내 지역은행"
   ],
   "id": "gov24-433000000129",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +53,9 @@
   "sourceId": "433000000129",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 인제군에서 안내하는 지원사업입니다.",
-    "지원 내용: 인제사랑상품권 구매자에게 할인 혜택 지원",
-    "신청 기간: 상시신청"
+    "인제사랑상품권 구매자에게 할인 혜택을 지원합니다.",
+    "카드형은 개인당 월 65만원, 지류형은 월 5만원 한도로 10% 할인을 받을 수 있습니다.",
+    "신청 기간은 상시 신청입니다."
   ],
   "title": "지역화폐(인제사랑상품권)",
   "verifiedAt": "2026-12-13"

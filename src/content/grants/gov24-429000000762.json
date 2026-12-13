@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 정선군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,16 +20,26 @@
   "eligibility": [
     "정선군민 및 지역상품권을 이용하고자 하는 관광객"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "2f8cebd47e39f3e0",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "지류상품권은 할인없음으로, 카드 및 모바일상품권만 10% 할인됩니다.",
+      "q": "지류상품권도 10% 할인을 받을 수 있나요?"
+    },
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역화폐정선아리랑상품권",
   "howToApply": [
-    "방문신청||직접입력"
+    "방문 신청: 관내 판매대행점(금융기관-농협, 축협, 신협, 산림조합) 방문 구매",
+    "모바일 신청: 지역상품권 chak 어플 다운 및 회원가입 후 신청"
   ],
   "id": "gov24-429000000762",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +60,9 @@
   "sourceId": "429000000762",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 정선군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 정선아리랑상품권 할인 판매 : 10%",
-    "신청 기간: 상시신청"
+    "정선아리랑상품권 카드 및 모바일상품권을 10% 할인 판매합니다.",
+    "정선군민과 지역상품권을 이용하고자 하는 관광객이 신청할 수 있습니다.",
+    "관내 판매대행점 방문 또는 지역상품권 chak 어플을 통해 신청할 수 있습니다."
   ],
   "title": "지역화폐(정선아리랑상품권)",
   "verifiedAt": "2026-12-13"

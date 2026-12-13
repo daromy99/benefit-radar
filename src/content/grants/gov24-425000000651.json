@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 홍천군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,35 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "카드형",
-    "만 14세 이상이면 누구든지 발급 가능, 만 19세 이상 충전 가능",
-    "지류형",
-    "만 19세 이상이면 누구든지 구매 가능"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "카드형: 만 14세 이상이면 누구든지 발급 가능, 만 19세 이상 충전 가능",
+    "지류형: 만 19세 이상이면 누구든지 구매 가능"
+  ],
+  "enrichedHash": "346c3e86ce120411",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "개인 구입 시 15% 할인, 홍천사랑카드로 결제 시 연말정산 소득공제 30% 혜택이 있습니다.",
+      "q": "어떤 혜택이 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역화폐홍천사랑상품권",
   "howToApply": [
-    "방문신청"
+    "온라인 신청 (카드형): 스마트폰에서 '지역상품권 chak'앱을 다운로드 한 후, 회원가입 진행",
+    "온라인 신청 (카드형): 절차에 따라 홍천사랑카드 발급 및 충전 가능",
+    "방문 신청 (카드형): 홍천군 관내 농협, 새마을금고, 신협을 방문해 홍천사랑카드 발급 및 충전 가능",
+    "방문 신청 (지류형): 홍천군 관내 농협, 새마을금고, 신협, 축협, 산림조합을 방문해 홍천사랑상품권 구입 가능"
   ],
   "id": "gov24-425000000651",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -53,9 +65,9 @@
   "sourceId": "425000000651",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 홍천군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 소비자",
-    "신청 기간: 상시신청"
+    "홍천군은 지역경제 활성화를 위해 지역화폐인 홍천사랑상품권을 운영하고 있습니다.",
+    "카드형은 만 14세 이상 발급 및 만 19세 이상 충전이 가능하며, 지류형은 만 19세 이상 구매할 수 있습니다.",
+    "개인 구입 시 15% 할인 혜택과 연말정산 소득공제 30%를 받을 수 있습니다."
   ],
   "title": "지역화폐(홍천사랑상품권)",
   "verifiedAt": "2026-12-13"

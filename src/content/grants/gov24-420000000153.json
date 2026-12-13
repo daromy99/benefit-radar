@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 강릉시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,31 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "주민등록증"
+  ],
   "eligibility": [
     "65세이상 기초생활수급권자(생계급여, 의료급여만 해당)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b70c7ecf6a095b5a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "이·미용권 1인당 반기별 4매(연 8매)가 지급됩니다.",
+      "q": "얼마나 지원되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "2026어르신이미용비지원",
   "howToApply": [
-    "신청불필요"
+    "대상자 관할 주민센터 방문하여 수령"
   ],
   "id": "gov24-420000000153",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -52,9 +63,9 @@
   "sourceId": "420000000153",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 강릉시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 이·미용권 1인당 반기별 4매(연 8매) 지급",
-    "신청 기간: 상시신청"
+    "65세 이상 기초생활수급권자(생계·의료급여)에게 이·미용권을 지원합니다.",
+    "1인당 반기별 4매, 연간 총 8매가 지급됩니다.",
+    "관할 주민센터에 방문하여 수령할 수 있습니다."
   ],
   "title": "2026 어르신 이·미용비 지원",
   "verifiedAt": "2026-12-13"

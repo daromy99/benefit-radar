@@ -1,10 +1,10 @@
 {
   "agency": "경기도 김포시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,31 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "북부지역 치매환자 중 독거치매, 부부치매, 의료수급권자 및 취약계층"
+  "documents": [
+    "사례관리 신청서 (상담, 내소시)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "김포시 북부지역에 등록된 치매 어르신 중 독거치매, 부부치매, 의료수급권자 및 취약계층"
+  ],
+  "enrichedHash": "c762a1995f5a698f",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "최대 5년입니다.",
+      "q": "지원 기간은 얼마나 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "북부지역치매환자맞춤형사례관리사업",
   "howToApply": [
-    "방문신청"
+    "신분증 지참 후 방문 신청"
   ],
   "id": "gov24-409000000124",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +61,9 @@
   "sourceId": "409000000124",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 김포시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 대상: 김포시 북부지역에 등록된 치매 어르신 중 독거치매, 부부치매, 의료수급권자 및 취약계층",
-    "신청 기간: 상시신청"
+    "경기도 김포시에서 북부지역 치매환자를 위한 맞춤형 사례관리 사업을 상시 운영합니다.",
+    "건강관리, 일상생활관리, 가정 내 안전관리 및 센터 내·외 서비스 연계를 지원합니다.",
+    "지원 기간은 최대 5년이며, 신분증을 지참하여 방문 신청할 수 있습니다."
   ],
   "title": "북부지역 치매환자 맞춤형 사례관리 사업",
   "verifiedAt": "2026-12-13"

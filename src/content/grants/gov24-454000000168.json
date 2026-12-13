@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 논산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,35 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "가맹점 등록 신청서",
+    "사업자등록증",
+    "계좌사본 등"
+  ],
   "eligibility": [
     "논산사랑상품권을 사용하는 이용자 및 가맹점주"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b73a10a2009bc1ed",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "모바일 또는 카드형 결제 이용 시 10%(월 최대 7만원까지), 지류형 구매 시 5% 할인되며, 1인 구매한도는 월 70만원(지류 최대 30만원), 보유한도는 150만원(모바일, 카드에 한함)입니다.",
+      "q": "할인율과 한도가 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역상품권논산사랑상품권",
   "howToApply": [
-    "방문신청||직접입력"
+    "가맹점 등록 및 해지: 논산시청 지역경제과 또는 해당 읍면동사무소 방문신청",
+    "이용자 회원가입(모바일 신청): 지역상품권 CHAK 앱",
+    "이용자 회원가입(방문 신청): 관내 판매대행점 61개소(NH농협, 농축협, 산림조합, 새마을금고, 신협, 우체국본점)"
   ],
   "id": "gov24-454000000168",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +65,9 @@
   "sourceId": "454000000168",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 논산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 모바일 또는 카드형 논산사랑상품권 결제이용 시 10% 할인(월 최대 7만원까지)",
-    "신청 기간: 상시신청"
+    "논산사랑상품권 결제 시 모바일 또는 카드형은 10%, 지류형은 5% 할인을 제공합니다.",
+    "1인 구매한도는 월 70만원(지류 최대 30만원), 보유한도는 150만원(모바일, 카드)입니다.",
+    "상시 신청이 가능하며 가맹점 등록은 방문, 이용자 회원가입은 앱 또는 판매대행점에서 할 수 있습니다."
   ],
   "title": "지역상품권(논산사랑상품권)",
   "verifiedAt": "2026-12-13"

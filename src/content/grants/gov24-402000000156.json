@@ -1,10 +1,10 @@
 {
   "agency": "경기도 군포시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,16 +20,30 @@
   "eligibility": [
     "군포시민"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "91434a2b1a820e98",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "1인당 최대 10권을 2주일 동안 대출 가능합니다.",
+      "q": "대출 권수와 기간은 어떻게 되나요?"
+    },
+    {
+      "a": "반납예정일 하루 전 또는 반납예정일 당일에 1회 일주일 연장 신청이 가능합니다.",
+      "q": "대출 연장을 할 수 있나요?"
+    },
+    {
+      "a": "버스와 관내 6개 공공도서관 및 8개 작은도서관에서 반납 가능합니다.",
+      "q": "이동도서관에서 빌린 책은 어디서 반납할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "이동도서관운영",
   "howToApply": [
-    "방문신청"
+    "운영지역 및 요일별 일정표를 참고하여 이동식도서관 이용",
+    "군포시도서관 홈페이지(https://www.gunpolib.go.kr) ▷ 도서관서비스 ▷ 이동도서관에서 일정표 확인"
   ],
   "id": "gov24-402000000156",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +64,9 @@
   "sourceId": "402000000156",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 군포시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 운영기간 : 2월 ~ 12월",
-    "신청 기간: 상시신청"
+    "군포시민을 위한 이동도서관이 2월부터 12월까지 운영됩니다.",
+    "회원가입 후 1인당 최대 10권을 2주일 동안 대출할 수 있습니다.",
+    "상시 신청으로 운영지역 및 요일별 일정표를 참고하여 이용할 수 있습니다."
   ],
   "title": "이동도서관 운영",
   "verifiedAt": "2026-12-13"

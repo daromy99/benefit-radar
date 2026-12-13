@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 옥천군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,11 +18,13 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "노인 목욕비 등 지원 신청서"
+  ],
   "eligibility": [
     "65세 이상 국민기초생활수급(생계·의료·주거급여) 및 차상위계층"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e2fe81e4492b00eb",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
@@ -31,7 +33,7 @@
     "방문신청"
   ],
   "id": "gov24-443000000663",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -52,9 +54,9 @@
   "sourceId": "443000000663",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 옥천군에서 안내하는 지원사업입니다.",
-    "지원 내용: 지원대상: 65세 이상 국민기초생활수급(생계·의료·주거급여) 및 차상위계층 ",
-    "신청 기간: 상시신청"
+    "충청북도 옥천군에서 노인 목욕비 및 이미용비를 지원합니다.",
+    "상시신청이 가능하며 카드형상품권(향수OK카드)으로 충전됩니다.",
+    "연 80천원/인(매 반기 40천원)이 지원됩니다."
   ],
   "title": "노인 목욕비 및 이미용비 지원",
   "verifiedAt": "2026-12-13"

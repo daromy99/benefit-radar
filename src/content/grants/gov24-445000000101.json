@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 진천군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,33 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "만 70세이상 운전면허 소지자(주민등록상 관내거주자)중 운전면허 자진 반납자"
+  "documents": [
+    "운전면허증 (운전면허증 분실 시 경찰서 취소결정통지서 지참)",
+    "신분증"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "만 70세 이상 운전면허 소지자",
+    "주민등록상 진천군 관내 거주자"
+  ],
+  "enrichedHash": "14c26a839e9f0217",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "10만원 상당의 생거진천페이가 지급되며, 실운전 증빙자는 20만원 상당이 지급됩니다.",
+      "q": "지원금은 얼마인가요?"
+    },
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청은 언제 할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "고령운전자운전면허자진반납지원",
   "howToApply": [
-    "방문신청"
+    "주민 주소지 관할 읍면동 행정복지센터 방문 신청"
   ],
   "id": "gov24-445000000101",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -52,9 +65,9 @@
   "sourceId": "445000000101",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 진천군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 만 70세 이상 운전면허 소지자(주민등록상 관내거주자)중 운전면허 자진 반납자에게 지역화폐(10만원상당 생거진천페이) 지급",
-    "신청 기간: 상시신청"
+    "충청북도 진천군에서 고령운전자 운전면허 자진반납 지원사업을 상시신청으로 진행합니다.",
+    "만 70세 이상 운전면허 소지자 중 자진 반납자에게 지역화폐 10만원 상당 생거진천페이를 지급합니다.",
+    "실운전 증빙자의 경우 20만원 상당을 지급하며 1인당 1회 한정으로 지원합니다."
   ],
   "title": "고령운전자 운전면허 자진반납 지원",
   "verifiedAt": "2026-12-13"

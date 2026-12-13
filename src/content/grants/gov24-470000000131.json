@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 남원시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,34 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "장애인보장구수리사업 신청서 1부",
+    "장애인증명서 1부"
+  ],
   "eligibility": [
     "장애인복지법상 등록 장애인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "bafa75e96f8223ca",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "보장구 수리비 년 최대 20만원 한도 지원(자부담)입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인보장구수리비지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "접수처: 꿈드래장애인협회 남원시지회(남원시 붕맛1길 10)",
+    "문의: 063-625-0004"
   ],
   "id": "gov24-470000000131",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +64,9 @@
   "sourceId": "470000000131",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 남원시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 보장구 수리비 년 최대 20만원 한도 지원(자부담)",
-    "신청 기간: 상시신청"
+    "장애인복지법상 등록 장애인을 대상으로 보장구 수리비를 지원합니다.",
+    "연 최대 20만 원 한도 내에서 수리비를 지원하며 대상별로 본인부담금이 다릅니다.",
+    "방문 신청을 통해 접수할 수 있습니다."
   ],
   "title": "장애인 보장구 수리비 지원",
   "verifiedAt": "2026-12-13"

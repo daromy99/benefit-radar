@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 정읍시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,23 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "전국민"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "743e1d02feb21e25",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "정읍사랑상품권부정유통신고포상제",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "정읍시청 일자리경제과에 신고"
   ],
   "id": "gov24-469000000102",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +53,9 @@
   "sourceId": "469000000102",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 정읍시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 신고자",
-    "신청 기간: 상시신청"
+    "정읍사랑상품권 부정유통 신고포상제를 상시로 신청할 수 있습니다.",
+    "상품권 유통질서를 위반한 가맹점을 신고하면 포상금이 지급됩니다.",
+    "전국민 누구나 방문하여 신청할 수 있습니다."
   ],
   "title": "정읍사랑상품권 부정유통 신고포상제",
   "verifiedAt": "2026-12-13"

@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 서산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,19 +18,20 @@
   ],
   "documents": [],
   "eligibility": [
-    "ㅇ 장애인, 기초생활수급자",
-    "ㅇ 그린PC를 보급받은 개인"
+    "장애인",
+    "기초생활수급자",
+    "그린PC를 보급받은 개인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "227979450c21e036",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "it봉사단지원",
   "howToApply": [
-    "정부24온라인신청||직접입력"
+    "전화신청 : 041-660-2632 (서산시청 스마트정보과)"
   ],
   "id": "gov24-453000000214",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -51,9 +52,9 @@
   "sourceId": "453000000214",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 서산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ㅇ 정보화 소외계층 PC 점검 및 수리",
-    "신청 기간: 상시신청"
+    "정보화 소외계층을 위한 IT봉사단 지원 사업이 상시신청으로 진행됩니다.",
+    "장애인, 기초생활수급자, 그린PC를 보급받은 개인을 대상으로 PC 점검 및 수리를 지원합니다.",
+    "신청방법은 서산시청 스마트정보과 전화신청으로 이루어집니다."
   ],
   "title": "IT봉사단 지원",
   "verifiedAt": "2026-12-13"

@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 강릉시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,33 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "온라인 신청(강릉페이 앱): 본인명의 핸드폰"
+  ],
   "eligibility": [
     "만 14세 이상이면 누구든지 발급 가능"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "8ad50ce9f4d43fd8",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "할인혜택은 예산상황에 따라 변동될 수 있습니다.",
+      "q": "할인혜택은 고정인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역사랑상품권강릉사랑상품권",
   "howToApply": [
-    "직접입력"
+    "스마트폰에서 강릉페이 앱을 다운로드 한 후, 회원가입 진행",
+    "절차에 따라 '카드신청' 및 '개인정보 등록'",
+    "방문 신청(강릉페이 앱 사용이 불가능한 2G폰 소유자): 소상공인과 방문"
   ],
   "id": "gov24-420000000175",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +63,9 @@
   "sourceId": "420000000175",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 강릉시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 소비자",
-    "신청 기간: 상시신청"
+    "강릉시는 강릉사랑상품권을 통해 소비자에게 결제 시 10% 캐시백 혜택을 제공합니다.",
+    "만 14세 이상이면 누구든지 강릉사랑상품권을 발급받을 수 있습니다.",
+    "온라인 강릉페이 앱 또는 방문을 통해 신청할 수 있습니다."
   ],
   "title": "지역사랑상품권(강릉사랑상품권)",
   "verifiedAt": "2026-12-13"

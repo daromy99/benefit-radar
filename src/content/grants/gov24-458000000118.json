@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 서천군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,24 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "가맹점: 사업자등록증 사본"
+  ],
   "eligibility": [
     "만 14세 이상이면 회원가입 가능 및 상품권 구매 가능"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d81525fb79449319",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역화폐서천사랑상품권",
   "howToApply": [
-    "방문신청||직접입력"
+    "방문 신청: 서천군청 경제진흥과(상품권 가맹점 등록/해지/변경 신청만 가능)",
+    "방문 신청: 서천군 관내 전 금융기관",
+    "기타: 지역상품권 chak앱을 통한 신청"
   ],
   "id": "gov24-458000000118",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +54,9 @@
   "sourceId": "458000000118",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 서천군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 소비자",
-    "신청 기간: 상시신청"
+    "충청남도 서천군에서 지역화폐인 서천사랑상품권 사업을 상시 신청받습니다.",
+    "만 14세 이상이면 회원가입 후 상품권 구매 및 충전 시 10% 할인을 받을 수 있습니다.",
+    "가맹점 등록 등은 방문 신청 및 지역상품권 chak앱을 통해 할 수 있습니다."
   ],
   "title": "지역화폐(서천사랑상품권)",
   "verifiedAt": "2026-12-13"
