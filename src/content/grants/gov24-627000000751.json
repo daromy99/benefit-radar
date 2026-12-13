@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,36 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "신분증"
+  ],
   "eligibility": [
     "대구광역시 거주 어르신 (72세 이상)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "0233b52c8dd9ea25",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "대리 발급은 불가합니다.",
+      "q": "대리 신청이 가능한가요?"
+    },
+    {
+      "a": "아이폰은 불가합니다.",
+      "q": "아이폰 사용자도 모바일 카드를 발급받을 수 있나요?"
+    },
+    {
+      "a": "본인 과실 분실 시 재발급 비용 3,000원이 발생합니다.",
+      "q": "분실 시 재발급 비용이 발생하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "어르신통합무임교통카드발급관리시스템운영",
   "howToApply": [
-    "방문신청||직접입력"
+    "실물카드: 주소지 읍면동 행정복지센터에 신분증 지참하여 직접 방문 신청 (즉시 발급, 대리 신청 불가)",
+    "모바일카드: 개인 스마트폰을 이용하여 '어르신 통합 무임 교통카드 앱' 설치 및 회원가입 (아이폰 불가)"
   ],
   "id": "gov24-627000000751",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -52,9 +68,9 @@
   "sourceId": "627000000751",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 대구, 경산, 영천, 고령, 구미, 김천, 성주, 청도, 칠곡 의 시내버스, 도시철도, 대경선 어르신 무료 ",
-    "신청 기간: 상시신청"
+    "대구광역시 거주 72세 이상 어르신을 위한 통합무임 교통카드 발급관리 시스템이 운영됩니다.",
+    "대구, 경산, 영천, 고령, 구미, 김천, 성주, 청도, 칠곡의 시내버스, 도시철도, 대경선 이용이 무료입니다.",
+    "신청 기간은 상시 신청으로 진행됩니다."
   ],
   "title": "어르신 통합무임 교통카드 발급관리 시스템 운영",
   "verifiedAt": "2026-12-13"

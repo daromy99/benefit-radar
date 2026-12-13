@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 영주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,21 +18,35 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "(소비자) 만 19세 이상이면 누구든지 구매 가능",
-    "(가맹점) 영주시 소재 사업자"
+  "documents": [
+    "신청서",
+    "신분증",
+    "현금 등 결제수단"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "소비자: 만 19세 이상이면 누구든지 구매 가능",
+    "가맹점: 영주시 소재 사업자"
+  ],
+  "enrichedHash": "5e542c83b8db0c16",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "지류 상품권 구입 시 12% 할인, 모바일 상품권 결제 시 12% 적립 및 연말정산 시 소득공제를 받을 수 있습니다.",
+      "q": "소비자가 받는 혜택은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역화폐영주사랑상품권",
   "howToApply": [
-    "직접입력"
+    "모바일 신청: 스마트폰에서 '지역상품권 chak' 앱 다운로드 후 회원가입, 절차에 따라 '카드 신청' 및 '개인정보 등록'",
+    "방문 신청: 신분증을 지참하여 영주시 소재의 NH농협은행, 지역농축협, 신협, 새마을금고, 대구은행, 우체국 등에 방문하여 구매"
   ],
   "id": "gov24-509000000116",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -53,9 +67,9 @@
   "sourceId": "509000000116",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 영주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 소비자",
-    "신청 기간: 상시신청"
+    "경상북도 영주시에서 영주사랑상품권 사업을 상시 신청으로 진행합니다.",
+    "만 19세 이상 소비자는 지류 상품권 12% 할인 및 모바일 결제 시 12% 적립 혜택을 받을 수 있습니다.",
+    "가맹점은 수수료 절감 및 매출 증대 효과를 기대할 수 있습니다."
   ],
   "title": "지역화폐(영주사랑상품권)",
   "verifiedAt": "2026-12-13"

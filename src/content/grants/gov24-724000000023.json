@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,32 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "다문화가정 학생 및 학부모 상담 시 학교 지원(유,초,중,고)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "da5041b46b4a853e",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "학교에서 대구세계시민교육센터 홈페이지를 통해 온라인으로 신청하며, 긴급 시 유선 신청이 가능합니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "다문화학생맞춤형통역서비스지원",
   "howToApply": [
-    "기타 온라인신청||방문신청||직접입력"
+    "학교에서 대구세계시민교육센터 홈페이지(https://dge.go.kr/multiculture)를 통해 온라인 신청",
+    "긴급 지원 필요 시 유선 신청 가능"
   ],
   "id": "gov24-724000000023",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -52,9 +64,9 @@
   "sourceId": "724000000023",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 이주배경학생 학교생활 적응을 위한 상담 및 교사와 다문화가정 학부모 상담시 방문 통역 또는 화상 통역 지원 ",
-    "신청 기간: 상시신청"
+    "대구광역시교육청은 이주배경학생의 학교생활 적응을 위해 맞춤형 통역서비스를 지원합니다.",
+    "교사와 다문화가정 학부모 상담 시 방문 통역 또는 화상 통역을 제공합니다.",
+    "상시 신청이 가능하며 대구세계시민교육센터 홈페이지 등을 통해 학교에서 신청할 수 있습니다."
   ],
   "title": "다문화학생 맞춤형 통역서비스 지원",
   "verifiedAt": "2026-12-13"

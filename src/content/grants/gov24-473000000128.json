@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 진안군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,32 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "관내 모든 산모"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5155625dd2fd76f5",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "출산예정일 40일전부터 출산 후 30일까지 상시 신청할 수 있습니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "관할 보건소에 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "산모신생아건강관리서비스",
   "howToApply": [
-    "방문신청"
+    "관할 보건소 방문 신청",
+    "신청기한: 출산예정일 40일전부터 출산 후 30일까지"
   ],
   "id": "gov24-473000000128",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +62,9 @@
   "sourceId": "473000000128",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 진안군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 출산 가정에 산모신생아 건강관리사를 통한 가정방문 서비스를 지원하여 산모신생아 건강관리",
-    "신청 기간: 상시신청"
+    "전북특별자치도 진안군에서 산모·신생아 건강관리 서비스를 상시 지원합니다.",
+    "관내 모든 산모를 대상으로 산모신생아 건강관리사의 가정방문 서비스를 제공합니다.",
+    "신청은 출산예정일 40일 전부터 출산 후 30일까지 관할 보건소에 방문하여 가능합니다."
   ],
   "title": "산모·신생아 건강관리 서비스",
   "verifiedAt": "2026-12-13"

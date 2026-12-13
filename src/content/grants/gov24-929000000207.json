@@ -1,10 +1,10 @@
 {
   "agency": "제주특별자치도교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,31 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "한국어 의사소통이 어렵거나 기초 학력이 낮은 중도입국 이주배경학생 또는 외국인 가정 이주배경학생"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "485705ea5665987d",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "의사소통 중심 한국어 기초교육, 교과학습용 한국어교육, 정서지원 및 상담 지원, 한국어교육 및 기초학력 보충 지원을 받을 수 있습니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "다문화학생맞춤형교육지원",
   "howToApply": [
-    "방문신청"
+    "이주배경학생 소속 학교 또는 제주국제교육원 제주다문화교육센터 방문 신청"
   ],
   "id": "gov24-929000000207",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +61,9 @@
   "sourceId": "929000000207",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "제주특별자치도교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 의사소통 중심 한국어 기초교육 지원",
-    "신청 기간: 상시신청"
+    "제주특별자치도교육청에서 다문화학생 맞춤형 교육 지원 사업을 상시 신청받습니다.",
+    "의사소통 중심 한국어 기초교육, 교과학습용 한국어교육, 정서지원 및 상담 등을 지원합니다.",
+    "방문 신청을 통해 접수하며 이주배경학생 소속 학교나 제주국제교육원 제주다문화교육센터로 문의하면 됩니다."
   ],
   "title": "다문화학생 맞춤형 교육 지원",
   "verifiedAt": "2026-12-13"

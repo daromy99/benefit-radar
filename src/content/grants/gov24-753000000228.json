@@ -1,10 +1,10 @@
 {
   "agency": "경기도교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,18 +20,32 @@
   ],
   "documents": [],
   "eligibility": [
-    "국민기초생활수급자, 한부모지원대상자, 법정차상위계층, 난민인정자, 특별기여자, 학교장 추천대상자 등"
+    "국민기초생활수급자",
+    "한부모지원대상자",
+    "법정차상위계층",
+    "난민인정자",
+    "특별기여자",
+    "학교장 추천대상자 등"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5dfc4b8453078a2b",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "학기 중 평일에 대해 보호자가 부담하는 중식비를 연간 185일 이내로 지원합니다.",
+      "q": "어떤 내용을 지원받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "평생교육시설저소득층자녀급식비지원",
   "howToApply": [
-    "기타 온라인신청"
+    "온라인 신청 (교육비 원클릭 신청시스템 http://oneclick.neis.go.kr 또는 복지로 http://online.bokjiro.go.kr)"
   ],
   "id": "gov24-753000000228",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -52,9 +66,9 @@
   "sourceId": "753000000228",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: 학기 중 평일에 대해 보호자가 부담하는 중식비 지원(연간 185일 이내)",
-    "신청 기간: 상시신청"
+    "경기도교육청에서 평생교육시설 저소득층 자녀 급식비를 지원합니다.",
+    "학기 중 평일에 보호자가 부담하는 중식비를 연간 185일 이내로 지원합니다.",
+    "교육비 원클릭 신청시스템 또는 복지로를 통해 상시 신청할 수 있습니다."
   ],
   "title": "평생교육시설 저소득층 자녀 급식비 지원",
   "verifiedAt": "2026-12-13"

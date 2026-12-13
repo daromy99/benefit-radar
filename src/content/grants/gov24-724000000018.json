@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,26 +16,28 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "교육복지우선지원 사업",
-    "1차대상 : 기초수급자, 시설보호, 한부모가정, 차상위계층",
-    "2차대상 : 중위소득80%이하, 다문화가정, 기초학력부진, 담임추천 등",
-    "교육복지안전망 사업",
-    "초,중,고 사례관리 대상자",
-    "방학 중 방임학생",
-    "담임, 복지사 등 발굴한 학생"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "교육복지우선지원 사업 1차대상 : 기초수급자, 시설보호, 한부모가정, 차상위계층",
+    "교육복지우선지원 사업 2차대상 : 중위소득80%이하, 다문화가정, 기초학력부진, 담임추천 등",
+    "교육복지안전망 사업 : 초,중,고 사례관리 대상자",
+    "교육복지안전망 사업 : 방학 중 방임학생",
+    "교육복지안전망 사업 : 담임, 복지사 등 발굴한 학생"
+  ],
+  "enrichedHash": "9e11e2bebed27f32",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "교육복지우선지원및안전망지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청불필요",
+    "교육복지우선지원사업은 자동추출로 진행되어 개인이 신청하지 않아도 됨",
+    "교육복지안전망사업은 사례관리 담당자 및 지역 연계 기관에서 신청"
   ],
   "id": "gov24-724000000018",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -57,9 +59,9 @@
   "sourceId": "724000000018",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 교육복지우선지원 사업(3,890,065천원)",
-    "신청 기간: 별도의 신청절차가 없음"
+    "대구광역시교육청에서 교육복지 우선지원 및 안전망 지원 사업을 실시합니다.",
+    "교육복지우선지원 사업과 교육복지안전망 사업으로 나누어 취약계층 학생 등을 지원합니다.",
+    "개인이 직접 신청하는 별도의 절차는 없으며 자동으로 추출되거나 담당자 및 기관에서 진행합니다."
   ],
   "title": "교육복지 우선지원 및 안전망 지원",
   "verifiedAt": "2026-12-13"

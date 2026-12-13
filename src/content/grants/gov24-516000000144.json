@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 청송군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,18 +20,19 @@
   ],
   "documents": [],
   "eligibility": [
-    "산모 및 배우자 등 해당가구의 건강보험료 본인부담금 합산액이 기준중위소득 150%이하 금액에 해당하는 출산가정(150%초과 가정은 예외지원)"
+    "산모 및 배우자 등 해당가구의 건강보험료 본인부담금 합산액이 기준중위소득 150%이하 금액에 해당하는 출산가정 (150%초과 가정은 예외지원)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e96f9d944c7550bc",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "산모신생아건강관리사지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청: 관할 읍면사무소(주민센터) 또는 보건의료원(보건소) 신청",
+    "온라인 신청: 정부24 (www.gov.kr)"
   ],
   "id": "gov24-516000000144",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -52,9 +53,9 @@
   "sourceId": "516000000144",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 청송군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 출산가정에 건강관리사를 통한 산모의 회복과 신생아 양육 지원을 위한 바우처 지원",
-    "신청 기간: 상시신청"
+    "출산가정에 건강관리사를 통한 산모의 회복과 신생아 양육 지원을 위한 바우처를 지원합니다.",
+    "소관기관은 경상북도 청송군이며, 신청기간은 상시신청입니다.",
+    "방문 신청(주민센터 또는 보건소)과 온라인 신청(정부24)을 통해 신청할 수 있습니다."
   ],
   "title": "산모·신생아건강관리사지원",
   "verifiedAt": "2026-12-13"

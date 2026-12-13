@@ -1,10 +1,10 @@
 {
   "agency": "충청남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,16 +20,18 @@
   "eligibility": [
     "만 6세 이상의 장애인활동지원(국비) 수급자 중 도 추가지원이 필요한 중증장애인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "eb7f1a2f6f6916b6",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "중증장애인활동지원",
   "howToApply": [
-    "방문신청"
+    "주민센터 방문 신청",
+    "주소지 읍면동 문의 및 신청",
+    "신청서 등 제출"
   ],
   "id": "gov24-644000000185",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +52,9 @@
   "sourceId": "644000000185",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 장애인에게 활동보조(신변처리, 가사, 일상생활지원 등) 방문목욕, 방문간호서비스 제공",
-    "신청 기간: 상시신청"
+    "충청남도에서 중증장애인을 위한 활동 지원 사업을 상시 신청받습니다.",
+    "만 6세 이상의 장애인활동지원(국비) 수급자 중 도 추가지원이 필요한 중증장애인을 대상으로 합니다.",
+    "활동보조, 방문목욕, 방문간호서비스를 월 10~210시간 지원합니다."
   ],
   "title": "중증장애인 활동 지원",
   "verifiedAt": "2026-12-13"

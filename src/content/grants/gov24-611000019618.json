@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,38 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "임신확인서 (임신 중인 경우만 해당, 출산 후 신청 시 구비서류 없음)",
+    "외국인등록사실증명 (결혼이민자)",
+    "신분증 (방문신청 시)"
+  ],
   "eligibility": [
     "신청일 기준 서울시 3개월 이상 계속 거주 임산부"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5d725d102251977a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "임신 확인 후 ~ 출산 후 6개월 이내에 신청할 수 있습니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "임산부 본인명의 신용/체크카드에 지급되며, 서울시 협약 카드사(신한, 삼성, 우리, 하나, BC, KB국민) 중 택일할 수 있습니다.",
+      "q": "바우처는 어떤 카드에 지급되나요?"
+    },
+    {
+      "a": "분만예정일(또는 자녀 출생일)로부터 12개월이 되는 달의 말일까지 사용할 수 있습니다.",
+      "q": "바우처 사용 기간은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임산부교통비지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인 신청: 탄생육아 몽땅정보통(https://umppa.seoul.go.kr/)을 통해 신청",
+    "방문 신청: 관할 동주민센터를 통해 신청 (방문신청 시에도 탄생육아 몽땅정보통 회원가입 필수)"
   ],
   "id": "gov24-611000019618",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -52,9 +70,9 @@
   "sourceId": "611000019618",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상 : 신청일 기준 서울시 3개월 이상 계속 거주 임산부",
-    "신청 기간: 상시신청"
+    "신청일 기준 서울시 3개월 이상 계속 거주 임산부를 대상으로 교통비 바우처를 지급합니다.",
+    "첫째 70만원, 둘째 80만원, 셋째 이상 100만원의 바우처가 임산부 본인 명의 신용/체크카드에 지급됩니다.",
+    "신청 기간은 임신 확인 후부터 출산 후 6개월 이내이며, 온라인 또는 방문으로 신청할 수 있습니다."
   ],
   "title": "서울시 임산부 교통비 지원",
   "verifiedAt": "2026-12-13"

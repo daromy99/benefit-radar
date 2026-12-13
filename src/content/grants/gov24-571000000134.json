@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 청주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,23 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "본인명의의 은행계좌를 가진 만14세이상 누구나"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "본인 명의의 은행 계좌를 가진 만 14세 이상 누구나"
+  ],
+  "enrichedHash": "ff2c31994cde7e65",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역화폐청주사랑상품권",
   "howToApply": [
-    "방문신청||직접입력"
+    "방문 신청: 지정 금융기관(28개소/농협5, 신협23) 방문 후 현금구매",
+    "온라인 신청: 청주페이 APP 설치 후 발급 및 배송신청"
   ],
   "id": "gov24-571000000134",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +53,9 @@
   "sourceId": "571000000134",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 청주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 본인명의의 은행계좌를 가진 만 14세 이상 누구나 청주페이 발급 가능",
-    "신청 기간: 상시신청"
+    "본인 명의의 은행 계좌를 가진 만 14세 이상 누구나 청주페이를 발급받을 수 있습니다.",
+    "청주페이 사용 및 결제 시 지정 한도 내에서 인센티브가 지원됩니다.",
+    "예산이 소진되면 인센티브 제공은 종료됩니다."
   ],
   "title": "지역화폐(청주사랑상품권)",
   "verifiedAt": "2026-12-13"

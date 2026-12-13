@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,36 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "특수학교와 초, 중, 고 특수학급에 재학하고 있는 특수교육대상학생"
+  "documents": [
+    "특수교육대상자 방과후 신청서",
+    "개인정보 수집이용동의서 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "특수학교에 재학하고 있는 특수교육대상학생",
+    "초등학교 특수학급에 재학하고 있는 특수교육대상학생",
+    "중학교 특수학급에 재학하고 있는 특수교육대상학생",
+    "고등학교 특수학급에 재학하고 있는 특수교육대상학생"
+  ],
+  "enrichedHash": "4ef2991a1dabf116",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "1인당 방과후 수강권 연 96만원 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "학부모가 학교로 방문하여 신청서를 제출하며, 신청 시기는 수시(상시신청)입니다.",
+      "q": "신청은 어떻게 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "특수학교방과후프로그램지원",
   "howToApply": [
-    "방문신청"
+    "학부모가 학교로 신청서 제출",
+    "신청시기 : 수시 (상시신청)"
   ],
   "id": "gov24-724000000008",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +66,9 @@
   "sourceId": "724000000008",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: 1인당 방과후 수강권 연 96만원 지원",
-    "신청 기간: 상시신청"
+    "대구광역시교육청에서 특수학교 방과후 프로그램 지원 사업을 진행합니다.",
+    "특수교육대상학생 1인당 연 96만 원의 방과후 수강권을 지원합니다.",
+    "상시 및 수시로 학부모가 학교에 방문하여 신청할 수 있습니다."
   ],
   "title": "특수학교 방과후 프로그램 지원",
   "verifiedAt": "2026-12-13"

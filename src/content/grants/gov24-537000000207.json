@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 거제시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,18 +18,25 @@
   ],
   "documents": [],
   "eligibility": [
-    "재난 대응인력, 일반시민 등 재난경험자"
+    "재난 대응인력",
+    "일반시민 등 재난경험자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "8333b3608af50db4",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "재난심리지원서비스제공",
   "howToApply": [
-    "기타 온라인신청||방문신청||직접입력"
+    "보건소 홈페이지 신청",
+    "유선신청 : 정신건강복지센터(055-639-6119), 24시간 정신건강상담전화(1577-0199) 및 자살예방 상담전화(109)"
   ],
   "id": "gov24-537000000207",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +57,9 @@
   "sourceId": "537000000207",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 거제시에서 안내하는 지원사업입니다.",
-    "지원 내용: - 건강한 정신건강 환경 조성 : 재난관련 우울예방 인식개선 홍보",
-    "신청 기간: 상시신청"
+    "경상남도 거제시에서 재난심리지원 서비스를 제공합니다.",
+    "재난 대응인력과 일반시민 등 재난경험자를 대상으로 합니다.",
+    "상시 신청이 가능합니다."
   ],
   "title": "재난심리지원 서비스 제공",
   "verifiedAt": "2026-12-13"

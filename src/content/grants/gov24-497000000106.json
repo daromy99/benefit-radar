@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 영광군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,24 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "임신사실확인서",
+    "본인확인 신분증",
+    "등본"
+  ],
   "eligibility": [
     "영광군에 주민등록을 두고 거주하는 임산부"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4836270e9f0aaf4f",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임산부영유아건강관리서비스",
   "howToApply": [
-    "방문신청"
+    "관할 보건소 방문 신청"
   ],
   "id": "gov24-497000000106",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -52,9 +56,9 @@
   "sourceId": "497000000106",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 영광군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 임신주수에 따라 엽산제(6~12주), 철분제(17~37주이상) 지원",
-    "신청 기간: 상시신청"
+    "임신주수에 따라 엽산제와 철분제를 지원합니다.",
+    "엄마랑 아기랑 무료산전검진 초음파 쿠폰을 3회 지급합니다.",
+    "영광군에 주민등록을 두고 거주하는 임산부를 대상으로 합니다."
   ],
   "title": "임산부 영유아 건강관리 서비스",
   "verifiedAt": "2026-12-13"

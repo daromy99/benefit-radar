@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 양산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,23 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "제출서류 없음"
+  ],
   "eligibility": [
     "양산사랑카드사용자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "6460bc3505f4d3ed",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "양산사랑상품권양산사랑카드서비스",
   "howToApply": [
-    "직접입력"
+    "양산사랑상품권 앱 다운로드",
+    "앱 내 카드 신청"
   ],
   "id": "gov24-538000000121",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +53,9 @@
   "sourceId": "538000000121",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 양산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 양산사랑카드 결제시 포인트 지급",
-    "신청 기간: 상시신청"
+    "양산사랑카드 결제시 포인트를 지급하는 서비스입니다.",
+    "양산사랑카드 사용자를 대상으로 상시 신청을 받습니다.",
+    "제출 서류는 없습니다."
   ],
   "title": "양산사랑상품권(양산사랑카드) 서비스",
   "verifiedAt": "2026-12-13"

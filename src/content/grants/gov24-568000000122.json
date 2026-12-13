@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 당진시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,21 +18,24 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "사업자 등록증 사본 1부",
+    "대표자 명의 계좌 사본 1부"
+  ],
   "eligibility": [
     "당진사랑상품권 가맹을 원하는 소상공인",
     "당진사랑상품권 구입자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "bb11068ad442c513",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역화폐당진사랑상품권가맹점등록및사용안내",
   "howToApply": [
-    "방문신청"
+    "방문 신청 (당진시청, 읍면동 행정복지센터)"
   ],
   "id": "gov24-568000000122",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -53,9 +56,9 @@
   "sourceId": "568000000122",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 당진시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 당진사랑상품권 가맹점 등록",
-    "신청 기간: 상시신청"
+    "당진사랑상품권 가맹점 등록 및 사용 안내 공고입니다.",
+    "당진사랑상품권 가맹을 원하는 소상공인과 구입자를 대상으로 합니다.",
+    "신청은 상시 가능하며 방문 신청으로 진행됩니다."
   ],
   "title": "지역화폐(당진사랑상품권 가맹점 등록 및 사용안내)",
   "verifiedAt": "2026-12-13"

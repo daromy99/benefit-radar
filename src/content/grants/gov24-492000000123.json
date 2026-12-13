@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 강진군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,31 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "관내 거주하는 재가 암환자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a8284d63c5cee75c",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "기저귀, 파스 등 물품 제공 및 재가암환자 자조모임(이차암 예방, 식생활·운동요법 교육, 신체적·심리적 피로관리 등)을 지원합니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "재가암환자관리사업",
   "howToApply": [
-    "방문신청"
+    "관할 보건(지·진료)소에 방문하여 신청"
   ],
   "id": "gov24-492000000123",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +61,9 @@
   "sourceId": "492000000123",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 강진군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 기저귀, 파스 등 물품 제공",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시 강진군에서 관내 거주하는 재가 암환자를 대상으로 재가암환자 관리사업을 상시신청 받고 있습니다.",
+    "기저귀, 파스 등 물품을 제공하고 이차암 예방, 식생활·운동요법 교육, 신체적·심리적 피로관리 등의 자조모임을 지원합니다.",
+    "신청 방법은 관할 보건소 및 보건지·진료소에 방문하여 신청할 수 있습니다."
   ],
   "title": "재가암환자 관리사업",
   "verifiedAt": "2026-12-13"

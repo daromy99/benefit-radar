@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,25 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "고등학교, 특수학교 특수교육대상자"
+  "documents": [
+    "보조공학기기 지원 신청서",
+    "보조공학기기 이용 동의서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "고등학교 특수교육대상자",
+    "특수학교 특수교육대상자"
+  ],
+  "enrichedHash": "1413743f48aaad16",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "특수교육학생교재교구보조공학기기대여",
   "howToApply": [
-    "방문신청||직접입력"
+    "보호자가 보조공학기기 지원 신청서와 보조공학기기 이용 동의서를 작성하여 학교로 방문 신청합니다.",
+    "학교에서 신청서 및 동의서를 스캔하여 특수교육원으로 공문 발송합니다."
   ],
   "id": "gov24-724000000028",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +55,9 @@
   "sourceId": "724000000028",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 보조공학기기 대여 신청 시 최대 1년 이내에서 학년단위로 대여",
-    "신청 기간: 상시신청"
+    "대구광역시교육청에서 특수교육학생을 대상으로 교재교구 및 보조공학기기 대여 사업을 상시 신청받습니다.",
+    "고등학교 및 특수학교 특수교육대상자가 신청할 수 있으며, 최대 1년 이내 학년 단위로 대여가 가능합니다.",
+    "보호자가 방문하여 신청서와 동의서를 학교에 제출하면, 학교에서 특수교육원으로 공문 신청하는 방식으로 진행됩니다."
   ],
   "title": "특수교육학생 교재교구·보조공학기기 대여",
   "verifiedAt": "2026-12-13"

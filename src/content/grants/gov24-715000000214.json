@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,27 +16,28 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
-    "현장체험학습비 학교 신청에 따라 지원",
-    "일반학생 : (중3)12만원, (고3)13만원 지원",
-    "취약계층: 초4,5학년,/중1,3학년/고1,3학년 실제소요경비 지원",
-    "「국민기초생활 보장법」에 의한 국민기초생활보장 수급자",
+    "일반학생: (중3) 12만원, (고3) 13만원 지원",
+    "취약계층(초4,5학년, 중1,3학년, 고1,3학년 실제소요경비 지원): 「국민기초생활 보장법」에 의한 국민기초생활보장 수급자",
     "「한부모가족지원법」에 의한 보호대상자",
     "법정차상위계층대상자",
     "소득인정액이 기준중위소득 60% 이하",
     "학교복지심사위원회에서 선정된 학교장추천자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "52faec70fceb4560",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "초45중고13현장체험학습비지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인 신청: 복지로(www.bokjiro.go.kr)",
+    "방문 신청(초중고 교육비 지원 사업 신청): 관할 주민센터"
   ],
   "id": "gov24-715000000214",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -57,9 +58,9 @@
   "sourceId": "715000000214",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 현장체험학습비 학교 신청에 따라 지원",
-    "신청 기간: 상시신청"
+    "부산광역시교육청에서 초등학교 4·5학년 및 중·고등학교 1·3학년을 대상으로 현장체험학습비를 지원합니다.",
+    "일반학생은 중3 12만원, 고3 13만원을 지원하며 취약계층은 실제소요경비를 지원합니다.",
+    "신청은 복지로 누리집을 통한 온라인 신청 또는 관할 주민센터 방문 신청으로 상시 가능합니다."
   ],
   "title": "(초4·5,중·고1·3)현장체험학습비 지원",
   "verifiedAt": "2026-12-13"

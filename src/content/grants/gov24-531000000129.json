@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 진주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,33 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "건강검진비 지원",
-    "진주시에 주민등록을 둔 신혼부부(여성,남성)",
-    "(첫아이 임신전 1회 지원)"
+  "documents": [
+    "혼인을 증명할 수 있는 서류(청첩장, 혼인관계증명서 등)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "진주시에 주민등록을 둔 신혼부부(여성, 남성)",
+    "첫아이 임신 전 1회 지원"
+  ],
+  "enrichedHash": "5fd83a180bd4f497",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "여성은 최대 13만원 상당 쿠폰, 남성은 최대 10만원 상당 쿠폰을 지원합니다. 검진 병의원에 따라 자부담이 있을 수 있습니다.",
+      "q": "지원 내용은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "신혼부부건강검진비지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "방문 신청: 보건소",
+    "온라인 신청: 정부24(www.gov.kr) 접속(공동인증서 본인인증)"
   ],
   "id": "gov24-531000000129",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -52,9 +63,9 @@
   "sourceId": "531000000129",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 진주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 신혼부부 건강검진비 지원",
-    "신청 기간: 상시신청"
+    "경상남도 진주시에서 신혼부부 건강검진비를 지원합니다.",
+    "진주시에 주민등록을 둔 신혼부부(여성, 남성)를 대상으로 첫아이 임신 전 1회 지원합니다.",
+    "방문 또는 정부24 온라인을 통해 상시 신청할 수 있습니다."
   ],
   "title": "(경상남도 진주시)신혼부부 건강검진비 지원",
   "verifiedAt": "2026-12-13"

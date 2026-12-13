@@ -1,10 +1,10 @@
 {
   "agency": "제주특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,38 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "노인맞춤돌봄서비스 대상자 중 차상위계층 또는 기초연금 수급자이면서 홀로 사는 노인",
-    "지원 제외 대상자",
-    "1) 유사중복사업 수혜자(에너지바우처, 긴급복지지원, 연탄쿠폰 등)",
-    "2) 주민등록상 독거 여부 관계없이 실제 동거인이 있는 경우"
+  "documents": [
+    "홀로 사는 노인 에너지드림 신청 및 개인신용정보제공동의서",
+    "바우처카드신청서",
+    "신분증 사본"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "eligibility": [
+    "노인맞춤돌봄서비스 대상자",
+    "차상위계층 또는 기초연금 수급자",
+    "홀로 사는 노인"
+  ],
+  "enrichedHash": "3971e1ebf1ca3de9",
+  "exclusions": [
+    "유사중복사업 수혜자(에너지바우처, 긴급복지지원, 연탄쿠폰 등)",
+    "주민등록상 독거 여부 관계없이 실제 동거인이 있는 경우"
+  ],
+  "faq": [
+    {
+      "a": "냉난방비 1인당 연 100,000원 지원",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "상시신청",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "홀로사는노인에너지드림지원",
   "howToApply": [
-    "신청불필요"
+    "노인맞춤돌봄서비스 수행인력인 생활지원사가 해당 서비스 대상 가구에 방문하여 신청서 접수"
   ],
   "id": "gov24-650000000280",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -55,9 +70,9 @@
   "sourceId": "650000000280",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "제주특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 냉난방비 1인당 연 100,000원 지원",
-    "신청 기간: 상시신청"
+    "제주특별자치도에서 홀로 사는 노인을 대상으로 에너지드림 지원 사업을 상시 신청받습니다.",
+    "노인맞춤돌봄서비스 대상자 중 차상위계층 또는 기초연금 수급자이면서 홀로 사는 노인이 지원 대상입니다.",
+    "냉난방비로 1인당 연 100,000원을 지원합니다."
   ],
   "title": "홀로 사는 노인 에너지드림 지원",
   "verifiedAt": "2026-12-13"

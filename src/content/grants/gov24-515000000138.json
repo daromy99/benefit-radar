@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 의성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,33 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "관내 임산부 및 영유아 가구"
+  "documents": [
+    "신규 등록자: 주민등록 등본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "관내 임산부 및 영유아 가구",
+    "장난감: 영유아 및 영유아가정",
+    "육아용품: 임산부 및 영유아 가정"
+  ],
+  "enrichedHash": "fa034df33db28273",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "연중, 월~금 (9:00~18:00)에 운영됩니다.",
+      "q": "대여 기간과 운영 시간은 어떻게 되나요?"
+    },
+    {
+      "a": "1인/1회/2점 대여할 수 있습니다.",
+      "q": "한 번에 대여할 수 있는 물품 수는 몇 개인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "아이사랑육아용품대여사업",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "회원등록 후 방문접수"
   ],
   "id": "gov24-515000000138",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -52,9 +65,9 @@
   "sourceId": "515000000138",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 의성군에서 안내하는 지원사업입니다.",
-    "지원 내용: 출산육아용품 무료대여소 운영",
-    "신청 기간: 상시신청"
+    "경상북도 의성군에서 아이사랑육아용품대여사업을 운영합니다.",
+    "관내 임산부 및 영유아 가구를 대상으로 출산육아용품을 무료로 대여합니다.",
+    "상시 방문 접수를 통해 신청할 수 있습니다."
   ],
   "title": "아이사랑육아용품대여사업",
   "verifiedAt": "2026-12-13"

@@ -1,10 +1,10 @@
 {
   "agency": "경기도 양주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,21 +16,33 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "만 14세 이상 국민 중 지역화폐 이용 희망자",
     "거주지 제한 없음"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a2fb647639f2ebf1",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "지역화폐 일반 충전액의 6~10% 인센티브를 지원합니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역화폐양주사랑카드",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인 신청 (url 주소 : https://gmoney.usersite.co.kr/)",
+    "오프라인 신청 (관내 농협, 신협, 새마을금고 지점 30개소)"
   ],
   "id": "gov24-559000000136",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -51,9 +63,9 @@
   "sourceId": "559000000136",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 양주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지역화폐 일반 충전액의 6~10% 인센티브 지원",
-    "신청 기간: 상시신청"
+    "경기도 양주시에서 지역화폐(양주사랑카드) 인센티브 지원 사업을 상시신청으로 진행합니다.",
+    "만 14세 이상 국민 중 지역화폐 이용을 희망하는 누구나 거주지 제한 없이 신청할 수 있습니다.",
+    "일반 충전액의 6~10% 인센티브를 지원하며 온라인 또는 오프라인으로 신청 가능합니다."
   ],
   "title": "지역화폐(양주사랑카드)",
   "verifiedAt": "2026-12-13"

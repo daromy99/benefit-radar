@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 부안군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,22 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "전 국민"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f3c177fd34677cda",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역화폐부안사랑상품권",
   "howToApply": [
-    "방문신청||직접입력"
+    "판매대행점 방문 또는 APP 활용을 통해 신청"
   ],
   "id": "gov24-479000000117",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +52,9 @@
   "sourceId": "479000000117",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 부안군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 부안사랑상품권 할인 구입",
-    "신청 기간: 상시신청"
+    "전북특별자치도 부안군에서 부안사랑상품권 할인 구입을 지원합니다.",
+    "전 국민을 대상으로 상시 신청을 받습니다.",
+    "판매대행점 방문 또는 앱을 통해 신청할 수 있습니다."
   ],
   "title": "지역화폐(부안사랑상품권)",
   "verifiedAt": "2026-12-13"

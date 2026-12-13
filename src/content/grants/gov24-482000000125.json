@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 순천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,19 +18,20 @@
   ],
   "documents": [],
   "eligibility": [
-    "(상품권구입) 만19세 이상 누구나",
-    "(가맹점신청) 제한업종 외 순천시 관내 모든업소"
+    "상품권 구입: 만 19세 이상 누구나",
+    "가맹점 신청: 제한업종 외 순천시 관내 모든 업소"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "805275d1e3d9980f",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역사랑상품권순천사랑상품권",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "기타 접수처: 농협은행, 순천농협, 원협, 축협, 낙협"
   ],
   "id": "gov24-482000000125",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -51,9 +52,9 @@
   "sourceId": "482000000125",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 순천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 순천사랑상품권 발행 및 판매",
-    "신청 기간: 상시신청"
+    "순천시는 순천사랑상품권을 상시 발행 및 판매합니다.",
+    "만 19세 이상 누구나 상품권을 구입할 수 있습니다.",
+    "방문 신청을 통해 농협은행, 순천농협, 원협, 축협, 낙협에서 진행합니다."
   ],
   "title": "지역사랑상품권(순천사랑상품권)",
   "verifiedAt": "2026-12-13"

@@ -1,10 +1,10 @@
 {
   "agency": "제주특별자치도교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,33 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "제주도내 초등학교 113개교 1인당 4만원 지원"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "제주도내 초등학교 113개교",
+    "모든 초등학생"
+  ],
+  "enrichedHash": "2f6c2c9e9cf8f1d8",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "개인 신청은 불필요하며, 학교에서 신청하여 개인이 신청하지 않아도 됩니다.",
+      "q": "개인으로 직접 신청해야 하나요?"
+    },
+    {
+      "a": "지원금은 학교로 지급되며(학교기본운영경비), 1인당 4만원이 지원됩니다.",
+      "q": "지원금은 어디로 지급되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "1일형현장체험학습비",
   "howToApply": [
-    "신청불필요"
+    "별도의 신청절차가 없음",
+    "학교에서 신청하여 개인이 신청하지 않아도 됨"
   ],
   "id": "gov24-929000000211",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -51,9 +64,9 @@
   "sourceId": "929000000211",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "제주특별자치도교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 현장체험학습 실시할 경우 해당",
-    "신청 기간: 별도의 신청절차가 없음"
+    "제주도내 초등학교를 대상으로 현장체험학습비를 지원하는 사업입니다.",
+    "모든 초등학생을 대상으로 1인당 4만원을 지원합니다.",
+    "지원금은 학교로 지급되며 개인이 별도로 신청할 필요가 없습니다."
   ],
   "title": "1일형 현장체험학습비",
   "verifiedAt": "2026-12-13"

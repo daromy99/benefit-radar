@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,18 +20,29 @@
   ],
   "documents": [],
   "eligibility": [
-    "서울시 모든 출산 산모"
+    "서울시 모든 출산 산모",
+    "서울특별시에 주민등록 되어 있는 산모"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "1baab60ea886151c",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 어떻게 되나요?"
+    },
+    {
+      "a": "산모 건강관리, 신생아 건강관리, 산모·신생아 가사지원, 산모 정보제공 및 정서지원을 받을 수 있습니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "산모신생아건강관리지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청 : 산모의 주소지 관할 보건소",
+    "온라인 신청 : 정부 24(www.gov.kr), 복지로(www. bokjiro.go.kr)"
   ],
   "id": "gov24-611000000124",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -52,9 +63,9 @@
   "sourceId": "611000000124",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 서울특별시에 주민등록 되어 있는 산모 ",
-    "신청 기간: 상시신청"
+    "서울특별시 모든 출산 산모를 위한 산모 및 신생아 건강관리 지원사업입니다.",
+    "기준중위소득 150% 기준에 따라 바우처 유형이 판정되며 정부지원금과 본인부담금이 달라집니다.",
+    "상시 신청이 가능하며 방문 또는 온라인으로 접수할 수 있습니다."
   ],
   "title": "산모·신생아건강관리지원",
   "verifiedAt": "2026-12-13"

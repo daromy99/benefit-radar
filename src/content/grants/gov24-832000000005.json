@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,16 +20,25 @@
   "eligibility": [
     "전북 초·중·고등학교에 재학 중인 탈북학생들 중 희망하는 학생"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "6c570f75d30e1954",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "학습지원 및 심리·정서 안정을 위한 상담, 진로·직업교육 등을 지원합니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "북한이탈학생맞춤형교육지원",
   "howToApply": [
-    "방문신청"
+    "매년 학교를 통하여 희망하는 학생들의 신청서 제출 (방문 신청)"
   ],
   "id": "gov24-832000000005",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +59,9 @@
   "sourceId": "832000000005",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 전북 초‧중‧고등학교에 재학 중인 북한배경학생들 중 희망하는 학생들 대상으로 하는 맞춤형 교육지원 ",
-    "신청 기간: 상시신청"
+    "전북 초·중·고등학교에 재학 중인 북한배경학생들 중 희망하는 학생을 대상으로 맞춤형 교육을 지원합니다.",
+    "학습지원, 심리·정서 안정을 위한 상담, 진로·직업교육 등을 제공합니다.",
+    "매년 학교를 통하여 희망하는 학생들이 신청서를 제출하는 방식으로 상시 신청할 수 있습니다."
   ],
   "title": "북한이탈학생 맞춤형 교육 지원",
   "verifiedAt": "2026-12-13"

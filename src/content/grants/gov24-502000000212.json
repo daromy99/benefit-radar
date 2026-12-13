@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 포항시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,21 +18,26 @@
   ],
   "documents": [],
   "eligibility": [
-    "지류형 포항사랑상품권",
-    "만19세이상이면 누구든지 구입 가능",
-    "카드형 포항사랑상품권(포항사랑카드)",
-    "만14세이상이면 누구든지 발급 가능"
+    "지류형 포항사랑상품권: 만 19세 이상이면 누구든지 구입 가능",
+    "카드형 포항사랑상품권(포항사랑카드): 만 14세 이상이면 누구든지 발급 가능"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "93f6a84a81ee7e9e",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "구입 충전 시 5~10% 할인되며, 할인혜택은 정책에 따라 변동될 수 있습니다.",
+      "q": "할인 혜택은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역화폐포항사랑상품권",
   "howToApply": [
-    "방문신청"
+    "온라인 신청(포항사랑카드): 스마트폰에서 IM샵 앱 다운로드 후 회원가입 후 충전행사일 충전가능",
+    "오프라인 신청: 포항시 소재 오프라인 충전처(105개소)를 통해 등록 및 충전행사일 충전가능",
+    "방문 신청: 포항시 소재의 165개소 판매대행점(포항사랑상품권)"
   ],
   "id": "gov24-502000000212",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -53,9 +58,9 @@
   "sourceId": "502000000212",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 포항시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 소비자",
-    "신청 기간: 상시신청"
+    "포항사랑상품권(지류형, 카드형) 구입 및 충전 시 5~10% 할인을 지원합니다.",
+    "만 19세 이상은 지류형, 만 14세 이상은 카드형 포항사랑상품권을 구입 또는 발급받을 수 있습니다.",
+    "상시신청이 가능하며 IM샵 앱 또는 오프라인 충전처 및 판매대행점을 통해 신청할 수 있습니다."
   ],
   "title": "지역화폐(포항사랑상품권)",
   "verifiedAt": "2026-12-13"

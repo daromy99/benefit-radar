@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,18 +18,31 @@
   ],
   "documents": [],
   "eligibility": [
-    "한국어 의사소통능력이 낮은 중도입국 또는 외국인가정, 국내출생 다문화학생(유,초,중,고)"
+    "한국어 의사소통능력이 낮은 중도입국 또는 외국인가정, 국내출생 다문화학생 (유치원, 초등학교, 중학교, 고등학교 재학생)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "496daf0b08f6a7fa",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "대상 학생의 학교(유치원)에 한국어 강사가 방문하여 1:1 맞춤형 한국어 수업을 지원합니다.",
+      "q": "수업은 어떻게 진행되나요?"
+    },
+    {
+      "a": "중도입국(6개월 내) 학생은 총 200회, 그 외 학생은 한국어 수준에 따라 60~90회(1회 50분) 지원합니다.",
+      "q": "지원 횟수는 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "찾아가는한국어교육",
   "howToApply": [
-    "방문신청"
+    "대상 학생이 재학 중인 기관(학교, 유치원)을 통해 방문 신청"
   ],
   "id": "gov24-724000000022",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +63,9 @@
   "sourceId": "724000000022",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 대상 학생의 학교(유치원)에 한국어 강사가 방문하여 1:1 맞춤형 한국어 수업 지원",
-    "신청 기간: 상시신청"
+    "대구광역시교육청에서 한국어 의사소통능력이 낮은 학생을 대상으로 찾아가는 한국어교육을 지원합니다.",
+    "한국어 강사가 대상 학생의 학교나 유치원에 방문하여 1:1 맞춤형 수업을 제공합니다.",
+    "상시 신청이 가능하며, 재학 중인 기관을 통해 방문 신청할 수 있습니다."
   ],
   "title": "찾아가는 한국어교육",
   "verifiedAt": "2026-12-13"

@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 영암군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,27 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "영유아 및 보호자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4c2a837fd73f43d5",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "원문에 금액 정보는 (없음)으로 기재되어 있습니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "쑥쑥크는우리아기오감발달교실",
   "howToApply": [
-    "방문신청"
+    "상시신청 기간 내 보건소·보건지소 방문, 팩스, 이메일 접수"
   ],
   "id": "gov24-494000000225",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -52,9 +59,9 @@
   "sourceId": "494000000225",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 영암군에서 안내하는 지원사업입니다.",
-    "지원 내용: 양육자와 함께하는 영유아 오감발달 교실",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시 영암군에서 양육자와 함께하는 영유아 오감발달교실 참여자를 모집합니다.",
+    "지원 대상은 영유아 및 보호자입니다.",
+    "상시신청으로 진행되며 보건소나 보건지소를 통해 신청할 수 있습니다."
   ],
   "title": "쑥쑥크는 우리아기 오감발달교실",
   "verifiedAt": "2026-12-13"

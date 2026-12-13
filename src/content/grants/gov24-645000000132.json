@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,16 +20,25 @@
   "eligibility": [
     "전북특별자치도에 주민등록 된 산모"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "2c8fb17a9107a735",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청이며, 출산일로부터 1년 이내에 사업신청 및 쿠폰사용이 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "1인 최대 20만 원이 지원되며, 도내 지정기관(산부인과, 한방과, 산후조리원) 중 1인 지정기관 1개소만 이용 가능합니다.",
+      "q": "지원 금액과 이용 방법은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "산후건강관리지원",
   "howToApply": [
-    "방문신청"
+    "보건소 방문 신청"
   ],
   "id": "gov24-645000000132",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +59,9 @@
   "sourceId": "645000000132",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 도내 출산모의 산후 건강관리를 위한 의료비 및 이용료 지원 서비스",
-    "신청 기간: 상시신청"
+    "전북특별자치도는 도내 출산모의 산후 건강관리를 위한 의료비 및 이용료 지원 서비스를 제공합니다.",
+    "도내 지정기관 중 1개소를 이용하여 1인 최대 20만 원까지 지원받을 수 있습니다.",
+    "출산일로부터 1년 이내에 보건소를 방문하여 상시로 신청 및 쿠폰 사용이 가능합니다."
   ],
   "title": "산후 건강관리 지원",
   "verifiedAt": "2026-12-13"

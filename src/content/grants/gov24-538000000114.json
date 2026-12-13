@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 양산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,18 +18,19 @@
   ],
   "documents": [],
   "eligibility": [
-    "장애인활동지원 또는 장애인도우미 지원 이용자"
+    "장애인활동지원 또는 장애인도우미 지원 이용자",
+    "급여량 부족으로 추가시간이 필요한 장애인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "28009aa5802e22d8",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인활동지원추가",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 행정복지센터 방문"
   ],
   "id": "gov24-538000000114",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +51,9 @@
   "sourceId": "538000000114",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 양산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 장애인활동지원 및 장애인도우미 이용자 중 급여량 부족으로 추가시간이 필요한 장애인에 월 20시간~40시간 추가급여 지원",
-    "신청 기간: 상시신청"
+    "경상남도 양산시에서 장애인 활동지원 추가 지원사업을 상시 신청받습니다.",
+    "장애인활동지원 또는 장애인도우미 이용자 중 급여량이 부족한 장애인에게 월 20시간에서 40시간의 추가급여를 지원합니다.",
+    "거주지 관할 읍면동 행정복지센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "장애인 활동지원(추가)",
   "verifiedAt": "2026-12-13"

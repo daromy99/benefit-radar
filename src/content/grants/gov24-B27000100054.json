@@ -1,10 +1,10 @@
 {
   "agency": "대한법률구조공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,31 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "제한 없음 (누구나)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "ae7d49abbdcde56a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "온라인 또는 유선 (전화번호 054-432-6812)으로 신청할 수 있습니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "법문화교육서비스제공",
   "howToApply": [
-    "기타 온라인신청"
+    "온라인 또는 유선 (전화번호 054-432-6812)"
   ],
   "id": "gov24-B27000100054",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +61,9 @@
   "sourceId": "B27000100054",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대한법률구조공단에서 안내하는 지원사업입니다.",
-    "지원 내용: 대한법률구조공단 부설 법문화교육센터는 2011년 개소 이후 다문화가족, 북한이탈주민, 장애인, 농업인, 청소년 등 사회 각 계층을 대상으로 맞춤형·체험형 법교육을 제공해 온 전문기관입니다. 법률상담과 소송대리 경험을 바탕으로 전문 강사들이 생활법률을…",
-    "신청 기간: 상시신청"
+    "대한법률구조공단 부설 법문화교육센터에서 사회 각 계층을 대상으로 맞춤형·체험형 법교육을 제공합니다.",
+    "전문 강사들이 생활법률을 쉽게 전달하며 찾아가는 법교육 및 온라인 플랫폼을 운영하고 있습니다.",
+    "신청은 상시신청으로 진행할 수 있습니다."
   ],
   "title": "법문화교육서비스 제공",
   "verifiedAt": "2026-12-13"

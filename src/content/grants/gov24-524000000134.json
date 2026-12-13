@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 봉화군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,33 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "만 14세 이상이면 누구든지 구입 충전 가능"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "3f301ea1566a903c",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "만 14세 이상이면 누구든지 구입 충전 가능합니다.",
+      "q": "지원 대상은 어떻게 되나요?"
+    },
+    {
+      "a": "구입 충전 시 10% 할인(예산 소진시까지)을 받을 수 있습니다.",
+      "q": "할인율은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역화폐봉화사랑상품권",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인 신청 (모바일 카드형): 스마트폰에서 \"지역상품권 chak\" 설치 후 회원가입 진행, 절차에 따라 '카드신청' 및 '개인정보 등록', 상품권 충전 후 사용",
+    "방문 신청 (오프라인 카드형): 스마트폰에서 \"지역상품권 chak\" 설치 후 회원가입, '농협, 축협' 창구 방문 후 카드 신청, 충전 후 사용",
+    "지류형 구입: 농협, 축협, 새마을금고 등 은행 방문 후 상품권 구입"
   ],
   "id": "gov24-524000000134",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +63,9 @@
   "sourceId": "524000000134",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 봉화군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 소비자",
-    "신청 기간: 상시신청"
+    "봉화사랑상품권은 만 14세 이상이면 누구든지 구입 및 충전이 가능합니다.",
+    "구입 및 충전 시 예산 소진 시까지 10% 할인을 받을 수 있습니다.",
+    "모바일 카드형은 온라인 또는 방문을 통해 신청할 수 있고, 지류형은 은행 방문을 통해 구입할 수 있습니다."
   ],
   "title": "지역화폐(봉화사랑상품권)",
   "verifiedAt": "2026-12-13"

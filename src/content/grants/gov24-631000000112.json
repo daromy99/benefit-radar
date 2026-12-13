@@ -1,10 +1,10 @@
 {
   "agency": "울산광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -21,21 +21,30 @@
   "documents": [],
   "eligibility": [
     "소비자 : 만 14세 이상 가입 가능(지역제한 없음)",
-    "가맹점",
     "울산페이 가맹점 : 울산광역시 소재 중소상공인(단 대규모 및 준대규모점포, 주점, 사행성 업종 등 제한)",
     "울산몰 가맹점 : 울산페이 가맹점으로서 통신판매업 등록자",
     "울산페달 가맹점 : 울산페이 가맹점"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "0958df4738f407da",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "고객센터(1600-7934)로 문의할 수 있습니다.",
+      "q": "고객센터 연락처는 어디인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역사랑상품권울산페이",
   "howToApply": [
-    "직접입력"
+    "모바일 상의 울산페이 앱 설치, 회원가입, 가맹점 가입",
+    "울산몰 및 울산페달 가맹점 가입"
   ],
   "id": "gov24-631000000112",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -56,9 +65,9 @@
   "sourceId": "631000000112",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "울산광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 소비자",
-    "신청 기간: 상시신청"
+    "울산광역시에서 지역사랑상품권인 울산페이 사업을 상시 신청으로 운영합니다.",
+    "소비자에게는 결제 시 캐시백 및 연말정산 소득공제 혜택을 제공합니다.",
+    "가맹점에는 카드 수수료 절감 및 온라인 판로 지원 등의 혜택을 제공합니다."
   ],
   "title": "지역사랑상품권(울산페이)",
   "verifiedAt": "2026-12-13"

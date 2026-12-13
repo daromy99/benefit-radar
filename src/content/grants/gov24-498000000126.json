@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 장성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,32 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "만19세 이상이면 누구든지 구매 가능"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "05d89b5fa65cc06c",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간이 언제인가요?"
+    },
+    {
+      "a": "장성사랑상품권 할인 구매로, 지류 선할인 10% 및 카드 캐시백 15공% 혜택이 있습니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역화폐장성사랑상품권",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "장성군 소재 농축협, 우체국, 신협, 새마을금고, 광주은행 등 방문"
   ],
   "id": "gov24-498000000126",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +62,9 @@
   "sourceId": "498000000126",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 장성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 장성사랑상품권 할인 구매",
-    "신청 기간: 상시신청"
+    "장성사랑상품권을 할인된 가격으로 구매할 수 있습니다.",
+    "만 19세 이상이면 누구든지 신청할 수 있습니다.",
+    "상시로 방문 신청이 가능합니다."
   ],
   "title": "지역화폐(장성사랑상품권)",
   "verifiedAt": "2026-12-13"

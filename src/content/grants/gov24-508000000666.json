@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 구미시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,33 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "임신증빙서류"
+  ],
   "eligibility": [
     "관내 주소를 둔 임신부"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "28873c600eb7e235",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "임신부 1차 및 2차 기형아 검사 본인부담금을 지원합니다.",
+      "q": "어떤 내용을 지원하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "기형아검사쿠폰발급",
   "howToApply": [
-    "방문신청"
+    "온라인 신청 (정부24: www.gov.kr)",
+    "방문 신청 (관할 보건소 방문)"
   ],
   "id": "gov24-508000000666",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +63,9 @@
   "sourceId": "508000000666",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 구미시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 임신부 1차 및 2차 기형아 검사 본인부담금 지원",
-    "신청 기간: 상시신청"
+    "경상북도 구미시에서 관내 주소를 둔 임신부를 대상으로 기형아 검사 쿠폰을 발급합니다.",
+    "임신부 1차 및 2차 기형아 검사 본인부담금을 지원합니다.",
+    "상시로 신청할 수 있으며 정부24 또는 관할 보건소에서 접수 가능합니다."
   ],
   "title": "기형아 검사 쿠폰 발급",
   "verifiedAt": "2026-12-13"

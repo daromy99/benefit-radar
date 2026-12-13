@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 목포시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,21 +16,36 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "자격기준 : 국민기초생활보장법에 따른 생계, 의료, 주거, 교육급여 수급자/국민기초생활보장법에 따른 법정 차상위 계층/한부모가족지원법 제5조 및 제5조의2에 따른 지원대상자",
-    "연령기준 : 출생연도 기준 9~24세"
+  "documents": [
+    "신청서",
+    "개인정보제공동의서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "국민기초생활보장법에 따른 생계, 의료, 주거, 교육급여 수급자",
+    "국민기초생활보장법에 따른 법정 차상위 계층",
+    "한부모가족지원법 제5조 및 제5조의2에 따른 지원대상자",
+    "출생연도 기준 9~24세 연령기준 충족자"
+  ],
+  "enrichedHash": "bcd6ac9653db4708",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "원문에 금액은 기재되어 있지 않습니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "여성청소년보건위생물품지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "주민센터 직접 방문 신청",
+    "'복지로' 사이트 온라인 신청"
   ],
   "id": "gov24-480000000121",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -51,9 +66,9 @@
   "sourceId": "480000000121",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 목포시에서 안내하는 지원사업입니다.",
-    "지원 내용: 저소득층 여성청소년이 생리용품을 구입할 수 있도록 일정한 금액이 적립되는 바우처 형태의 지급",
-    "신청 기간: 상시신청"
+    "저소득층 여성청소년의 생리용품 구입을 위한 바우처를 지원합니다.",
+    "출생연도 기준 9~24세의 국민기초생활보장수급자, 차상위계층, 한부모가족지원대상자가 신청할 수 있습니다.",
+    "주민센터 방문 또는 복지로 사이트를 통해 상시 신청이 가능합니다."
   ],
   "title": "여성청소년 보건위생물품 지원",
   "verifiedAt": "2026-12-13"

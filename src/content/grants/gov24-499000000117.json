@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 완도군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,21 +16,25 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "만19세 이상 완도군민",
-    "지류형 - 가맹점주 구매 불가 / 카드형 - 가맹점주 카드 발급 및 구매 가능"
+  "documents": [
+    "신분증",
+    "본인인증 가능한 휴대폰이나 카드"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "만 19세 이상 완도군민",
+    "지류형: 가맹점주 구매 불가",
+    "카드형: 가맹점주 카드 발급 및 구매 가능"
+  ],
+  "enrichedHash": "7cd4ff060f5388b8",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역화폐완도사랑상품권",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "방문 신청 (판매대행점 35개소, 우체국을 제외한 금융기관에서 구매 가능)"
   ],
   "id": "gov24-499000000117",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -51,9 +55,9 @@
   "sourceId": "499000000117",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 완도군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지류형 및 카드형 발행으로 개인당 월 50만원( 연 500만원) 구매 가능(상시 10%할인- 할인율 변동가능 있음)",
-    "신청 기간: 상시신청"
+    "완도사랑상품권은 지류형과 카드형으로 발행됩니다.",
+    "개인당 월 50만원, 연 500만원까지 구매할 수 있습니다.",
+    "상시 10% 할인이 적용되며 할인율은 변동될 수 있습니다."
   ],
   "title": "지역화폐(완도사랑상품권)",
   "verifiedAt": "2026-12-13"

@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,21 +16,24 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "초·중·고등학교 학생",
     "특수학교 학생"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "62e16a69a81ad840",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "초중고특수학생교과용도서무상지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청불필요",
+    "별도의 신청행위를 하지 않음"
   ],
   "id": "gov24-731000000005",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -52,9 +55,9 @@
   "sourceId": "731000000005",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 초·중·특수학생(의무교육대상자) 및 고등학생 교과용도서 지원",
-    "신청 기간: 별도의 신청절차가 없음"
+    "초·중·고·특수학교 학생을 대상으로 교과용도서를 지원합니다.",
+    "별도의 신청 절차가 없어 개인이 신청할 필요가 없습니다.",
+    "인천광역시교육청에서 소관하는 지원사업입니다."
   ],
   "title": "초·중·고·특수학생 교과용도서 무상지원",
   "verifiedAt": "2026-12-13"

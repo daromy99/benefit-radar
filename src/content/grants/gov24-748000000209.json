@@ -1,10 +1,10 @@
 {
   "agency": "울산광역시교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,33 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "초등학교 1학년 및 4학년 학생"
+  "documents": [
+    "검진 희망서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "초등학교 1학년 및 4학년 학생",
+    "초등학교 1, 4학년 중 치과주치의제 희망자"
+  ],
+  "enrichedHash": "a9a0507f3961bb94",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "4월~11월입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "구강보건교육(칫솔질, 치실질 등), 불소도포, 치면세균막검사비를 지원합니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "치과주치의서비스",
   "howToApply": [
-    "방문신청"
+    "검진 희망서 제출",
+    "방문 신청"
   ],
   "id": "gov24-748000000209",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -51,9 +64,9 @@
   "sourceId": "748000000209",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "울산광역시교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 구강보건교육(칫솔질, 치실질 등), 불소도포, 치면세균막검사비 지원",
-    "신청 기간: 4월~11월(별도 신청 절차 없음)"
+    "초등학교 1학년 및 4학년 학생을 대상으로 치과주치의 서비스를 지원합니다.",
+    "구강보건교육, 불소도포, 치면세균막검사비를 지원합니다.",
+    "신청기간은 4월부터 11월까지이며 검진 희망서를 제출하여 방문 신청합니다."
   ],
   "title": "치과주치의 서비스",
   "verifiedAt": "2026-12-13"

@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 완도군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,23 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "주민등록상 완도군에 주소를 둔 70세이상 고령자"
+  "documents": [
+    "고령자운전면허 자진반납 신청서",
+    "운전면허증"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "주민등록상 완도군에 주소를 둔 70세 이상 고령자"
+  ],
+  "enrichedHash": "b3fadef5ac48a240",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "고령운전자운전면허자진반납인센티브지원",
   "howToApply": [
-    "방문신청"
+    "읍면사무소 주민센터 방문 신청"
   ],
   "id": "gov24-499000000104",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -52,9 +55,9 @@
   "sourceId": "499000000104",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 완도군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 고령자 운전면허증 자진반납 인센티브 지원",
-    "신청 기간: 상시신청"
+    "완도군에 주소를 둔 70세 이상 고령자를 대상으로 운전면허 자진반납 인센티브를 지원합니다.",
+    "완도사랑상품권 20만원을 1회 지원합니다.",
+    "상시로 읍면사무소에 방문하여 신청할 수 있습니다."
   ],
   "title": "고령운전자 운전면허 자진반납 인센티브 지원",
   "verifiedAt": "2026-12-13"

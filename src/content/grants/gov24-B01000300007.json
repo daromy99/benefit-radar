@@ -1,10 +1,10 @@
 {
   "agency": "한국자산관리공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,18 +18,29 @@
   ],
   "documents": [],
   "eligibility": [
-    "한국자산관리공사, 국민행복기금 및 신용회복위원회 채권 채무조정 분할상환금액을 24개월이상 성실상환 중인자 또는 채무완제 이후 3년 이내인 자"
+    "한국자산관리공사, 국민행복기금 및 신용회복위원회 채권 채무조정 분할상환금액을 24개월 이상 성실상환 중인 자",
+    "채무완제 이후 3년 이내인 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "9ca46a6e4315a047",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "KB국민카드 50만 원 한도의 소액신용카드와 IBK기업은행 후불교통카드 기능 및 30만 원 이내 소액신용한도가 부여된 체크카드가 있습니다.",
+      "q": "어떤 카드를 발급받을 수 있나요?"
+    },
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "성실상환고객소액신용카드발급지원",
   "howToApply": [
-    "방문신청"
+    "KB국민카드 및 IBK기업은행 영업점 방문 신청",
+    "KB국민카드 및 IBK기업은행 유선 신청"
   ],
   "id": "gov24-B01000300007",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +61,9 @@
   "sourceId": "B01000300007",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국자산관리공사에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 채무조정에 의한 변제계획에 따라 일정 기간 이상 성실하게 상환 중인 경우 소액신용카드를 발급받을 수 있도록 지원",
-    "신청 기간: 상시신청"
+    "채무조정에 따라 일정 기간 이상 성실히 상환 중이거나 완제한 분들을 대상으로 소액신용카드 발급을 지원합니다.",
+    "KB국민카드(50만 원 한도) 또는 IBK기업은행(후불교통 및 30만 원 이내 소액신용한도 체크카드)을 신청할 수 있습니다.",
+    "상시신청이 가능하며, 해당 카드사 영업점 방문 또는 유선으로 신청할 수 있습니다."
   ],
   "title": "성실상환고객 소액신용카드 발급 지원",
   "verifiedAt": "2026-12-13"

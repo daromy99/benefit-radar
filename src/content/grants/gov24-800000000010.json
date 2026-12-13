@@ -1,10 +1,10 @@
 {
   "agency": "충청북도교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,19 +18,21 @@
   ],
   "documents": [],
   "eligibility": [
-    "특수학교(급)에 재학중인 유, 초, 중, 고 특수교육대상자",
+    "특수학교(급)에 재학 중인 유, 초, 중, 고 특수교육대상자",
     "신청자 중 유형에 따라 충북 특수 늘봄(방과후)학교 운영 가이드라인 및 학교운영계획에 의거 선정된 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f0e6492e068feaf3",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "특수늘봄방과후학교지원",
   "howToApply": [
-    "방문신청"
+    "개인 신청 불필요",
+    "방과후학교 유형을 선정하여 특수학교(급)을 통한 신청",
+    "유형별 신청방법 상이"
   ],
   "id": "gov24-800000000010",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -52,9 +54,9 @@
   "sourceId": "800000000010",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 특수교육대상자 및 학부모의 요구와 선택을 반영한 정규수업 이외의 교육 및 돌봄활동",
-    "신청 기간: 별도의 신청절차가 없음"
+    "충청북도교육청에서 특수교육대상자 및 학부모의 요구와 선택을 반영한 정규수업 이외의 교육 및 돌봄활동을 지원합니다.",
+    "특수학교(급)에 재학 중인 유, 초, 중, 고 특수교육대상자가 지원 대상입니다.",
+    "개인 신청 절차가 없으며 방과후학교 유형을 선정하여 학교를 통해 신청합니다."
   ],
   "title": "특수 늘봄(방과후)학교 지원",
   "verifiedAt": "2026-12-13"

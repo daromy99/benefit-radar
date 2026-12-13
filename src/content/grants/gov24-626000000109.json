@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,18 +20,19 @@
   ],
   "documents": [],
   "eligibility": [
-    "만65세이상 노인 및 만40세이상 장애인 중 국민기초수급 및 차상위만성질환자"
+    "만 65세 이상 노인 및 만 40세 이상 장애인 중 국민기초수급 및 차상위만성질환자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e4656a80a2a2a7d2",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "노인장애인의치보철지원",
   "howToApply": [
-    "방문신청"
+    "주민센터: 주소지 관할 읍면동 주민센터 방문 신청 (관할 보건소 이송)",
+    "보건소: 관할 보건소 방문 신청"
   ],
   "id": "gov24-626000000109",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -52,9 +53,9 @@
   "sourceId": "626000000109",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 전부의치 및 부분의치(지대치포함) 건강보험 적용 후 본인부담금 지원",
-    "신청 기간: 상시신청"
+    "부산광역시에서 노인 및 장애인을 대상으로 의치보철지원을 상시 신청받습니다.",
+    "만 65세 이상 노인 및 만 40세 이상 장애인 중 국민기초수급 및 차상위만성질환자가 지원 대상입니다.",
+    "건강보험 적용 후 본인부담금을 지원하며, 주소지 관할 읍면동 주민센터 또는 관할 보건소에 방문하여 신청할 수 있습니다."
   ],
   "title": "노인·장애인 의치보철지원",
   "verifiedAt": "2026-12-13"

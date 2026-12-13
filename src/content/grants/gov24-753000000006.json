@@ -1,10 +1,10 @@
 {
   "agency": "경기도교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,16 +20,22 @@
   "eligibility": [
     "교육복지우선지원사업 대상으로 선정된 초·중·고 351교"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4b4cbe1d6b29cc47",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "신청 불요하며, 사업학교 교육복지소위원회에서 선정합니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "교육복지우선지원",
   "howToApply": [
-    "신청불필요"
+    "신청불요",
+    "사업학교 교육복지소위원회에서 선정"
   ],
   "id": "gov24-753000000006",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -51,9 +57,9 @@
   "sourceId": "753000000006",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: 교육복지우선지원사업 운영교로 선정된 학교의 대상 학생에게 학습, 문화, 정서, 복지 등 맞춤형 통합서비스 제공",
-    "신청 기간: 신청불요"
+    "경기도교육청이 교육복지우선지원사업 운영교를 통해 대상 학생을 지원합니다.",
+    "선정된 학교의 대상 학생에게 학습, 문화, 정서, 복지 등 맞춤형 통합서비스를 제공합니다.",
+    "별도의 신청 절차가 필요 없으며, 사업학교 교육복지소위원회에서 선정합니다."
   ],
   "title": "교육복지우선지원",
   "verifiedAt": "2026-12-13"

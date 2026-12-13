@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 부안군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,33 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "임신확인서",
+    "산전기형아 신청서"
+  ],
   "eligibility": [
     "부안군에 주민등록을 둔 임신 20주 이내 보건소 임산부 등록자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "174e9807cafb22c6",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "부안군 관내 산부인과와 연계하여 산전 또는 기형아 검사 중 택 1하여 지원받을 수 있습니다.",
+      "q": "어떤 검사를 선택해서 지원받을 수 있나요?"
+    },
+    {
+      "a": "관내 산부인과에서 산전·기형아 검사 시 쿠폰을 제시하면 검사 가능하나, 일부 본인분담금이 발생할 수 있습니다.",
+      "q": "검사를 받을 때 비용이 전혀 발생하지 않나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임산부산전기형아검사지원",
   "howToApply": [
-    "방문신청"
+    "보건소 방문 신청"
   ],
   "id": "gov24-479000000109",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -52,9 +65,9 @@
   "sourceId": "479000000109",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 부안군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원 대상 : 부안군에 거주하는 보건소 임산부 등록자(임신 20주 이내)",
-    "신청 기간: 상시신청"
+    "부안군은 관내 거주하는 임신 20주 이내의 보건소 임산부 등록자를 대상으로 산전 또는 기형아 검사 지원 쿠폰을 발급합니다.",
+    "산전 검사(소변, 풍진, 성병, 간염, 빈혈 등)와 기형아 검사(다운증후군, 에드워드증후군, 신경관결손증, 인히빈A, 초음파) 중 택 1하여 지원받을 수 있습니다.",
+    "신청 기간은 상시신청이며, 보건소에 방문하여 신청할 수 있습니다."
   ],
   "title": "임산부 산전·기형아 검사 지원",
   "verifiedAt": "2026-12-13"

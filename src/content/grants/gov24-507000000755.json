@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 안동시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,23 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "한부모가족복지시설 입소 아동"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c04f74f3be04e6ab",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "한부모가족복지시설아동학습지도지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "안동복지원에서 시로 일괄신청"
   ],
   "id": "gov24-507000000755",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +53,9 @@
   "sourceId": "507000000755",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 안동시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 한부모가족복지시설입소 아동 대상 시설내 교육 및 체험 프로그램 운영",
-    "신청 기간: 상시신청"
+    "경상북도 안동시에서 한부모가족복지시설 입소 아동을 위한 아동학습지도 지원사업을 안내합니다.",
+    "한부모가족복지시설에 입소한 아동을 대상으로 시설 내 교육 및 체험 프로그램을 운영합니다.",
+    "상시신청이 가능하며, 개인 신청 절차 없이 안동복지원에서 시로 일괄신청합니다."
   ],
   "title": "한부모가족복지시설 아동학습지도 지원",
   "verifiedAt": "2026-12-13"

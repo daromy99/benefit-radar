@@ -1,10 +1,10 @@
 {
   "agency": "경기도 광주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,30 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "산모 신분증(대리인이 올 경우, 대리인 신분증 추가)",
+    "임신 확인 또는 출생아 확인 서류 (출산 전: 분만예정일이 기재된 임신확인서 또는 산모수첩 / 출산 후: 출생증명서 또는 주민등록등본)",
+    "부부의 주소가 다르거나 배우자가 외국 국인인 경우: 가족관계증명서",
+    "사실혼일 경우: 각각의 가족관계증명서 각 1부 및 사실혼 확인보증서(보증인 2인 신분증 사본 추가)",
+    "미숙아 및 선천성이상아 출산 등으로 입원한 경우: 입·퇴원이 명시된 진단서, 입·퇴원 확인서",
+    "휴직자일 경우: 재직증명서(휴직기간 및 유·무급여부 표시), 유급일 경우 최근월분 급여명세서",
+    "프리랜서일 경우: 재직증명서, 위촉증명서 또는 계약서 사본 및 계약이행확인서",
+    "사업자일 경우: 사업자등록증"
+  ],
   "eligibility": [
     "주민등록상 주소지가 광주시로 등재되어 있는 임산부"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "3feb1645513e3d83",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "산모신생아건강관리지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인 신청: 복지로(http://www.bokjiro.go.kr)",
+    "방문 신청: 관할 보건소 방문"
   ],
   "id": "gov24-554000000114",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -52,9 +62,9 @@
   "sourceId": "554000000114",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 광주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 출산가정에 산모신생아 건강관리사 파견",
-    "신청 기간: 상시신청"
+    "주민등록상 주소지가 경기도 광주시로 등재되어 있는 임산부를 위한 사업입니다.",
+    "출산가정에 산모신생아 건강관리사를 파견하여 지원합니다.",
+    "상시신청이 가능하며, 복지로 홈페이지 또는 관할 보건소에 방문하여 신청할 수 있습니다."
   ],
   "title": "산모·신생아 건강관리 지원(경기도 광주시)",
   "verifiedAt": "2026-12-13"

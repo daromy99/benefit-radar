@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -21,16 +21,17 @@
     "유아학비 지원 자격 대상이면서 사립유치원에 다니는 만3~5세 법정저소득층 유아",
     "기초생활수급자, 차상위계층, 한부모가정"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "bd731c00fb3bc4e6",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득층유아학비추가지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "인근 행정복지센터 방문",
+    "복지로사이트(www.bokjiro.go.kr) 접속하여 유아학비 신청"
   ],
   "id": "gov24-849000000005",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -52,9 +53,9 @@
   "sourceId": "849000000005",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원금액 : 유아 1인당 월 최대 20만원(교육과정비)",
-    "신청 기간: 상시신청"
+    "사립유치원에 다니는 만 3~5세 법정저소득층 유아를 대상으로 합니다.",
+    "유아 1인당 월 최대 20만원의 교육과정비를 지원합니다.",
+    "상시신청이 가능하며 인근 행정복지센터 방문 또는 복지로사이트에서 신청할 수 있습니다."
   ],
   "title": "저소득층 유아학비 추가 지원",
   "verifiedAt": "2026-12-13"

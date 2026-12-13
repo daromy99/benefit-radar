@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 김천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,37 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "서비스 신청일부터 종료일까지 김천시에 주민등록 주소를 두고 있는 산모 및 출생아"
+  "documents": [
+    "산모 본인 신분증",
+    "산모수첩",
+    "가족간 주소지 다른 경우 가족관계증명서",
+    "가족 중 휴직중인 자가 있는 경우 휴직증명서 및 최근월 급여명세서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "서비스 신청일부터 종료일까지 김천시에 주민등록 주소를 두고 있는 산모 및 출생아",
+    "산모 신생아 건강관리 지원사업 이용자만 신청 가능"
+  ],
+  "enrichedHash": "0e894a0a029501f9",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청이며, 구체적인 신청기한은 출산예정일 40일전부터 출산 후 90일까지입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "산모 신생아 건강관리 지원 일수가 최대 30일까지 확대되며 본인부담금의 90%를 지원받습니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "산모아기돌봄지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인 신청: 복지로(http://www.bokjiro.go.kr) 이용",
+    "방문 신청: 관할 보건소 방문",
+    "신청기한: 출산예정일 40일전부터 출산 후 90일까지"
   ],
   "id": "gov24-506000000129",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +67,9 @@
   "sourceId": "506000000129",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 김천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 산모 신생아 건강관리 지원 일수 최대 30일까지 확대",
-    "신청 기간: 상시신청"
+    "경상북도 김천시에서 산모 아기 돌봄 지원 사업을 상시 신청받습니다.",
+    "산모 신생아 건강관리 지원 일수가 최대 30일까지 확대되며 본인부담금의 90%를 지원합니다.",
+    "온라인 복지로 또는 관할 보건소를 방문하여 신청할 수 있습니다."
   ],
   "title": "산모 아기 돌봄 지원",
   "verifiedAt": "2026-12-13"

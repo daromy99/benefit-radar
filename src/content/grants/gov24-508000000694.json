@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 구미시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,21 +16,34 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "대상 선정기준",
-    "25.1월 이후 관내 ‘난임부부 시술비 지원사업’지원 결정통지서를 발급받은 자"
+  "documents": [
+    "난임부부 시술 지원 결정 통지서",
+    "신분증 (추후 신청 시 지참)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "25.1월 이후 관내 '난임부부 시술비 지원사업' 지원 결정통지서를 발급받은 자"
+  ],
+  "enrichedHash": "79dd30911e531d99",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "부부 당 20만 원이며 생애 1회 지원됩니다.",
+      "q": "지원 금액과 횟수가 어떻게 되나요?"
+    },
+    {
+      "a": "심리상담, 도서 구입, 영화 관람 활동에 발생하는 비용으로 구미사랑상품권 가맹점 중 지정된 업종에서만 사용할 수 있습니다.",
+      "q": "어떤 용도로 사용할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "난임극복마음건강지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "난임부부시술비 신청 시 동시 신청 또는 추후 신청",
+    "방문 신청: 구미보건소, 인동보건지소, 선산보건소",
+    "온라인 신청: 정부24(혜택알리미)"
   ],
   "id": "gov24-508000000694",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -51,9 +64,9 @@
   "sourceId": "508000000694",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 구미시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 사업기간 : 2025. 1. ~ 계속",
-    "신청 기간: 상시신청"
+    "구미시는 난임부부의 마음건강을 위해 심리상담과 문화활동 비용을 지원합니다.",
+    "2025년 1월 이후 관내 난임부부 시술비 지원 결정통지서를 받은 분이 신청할 수 있습니다.",
+    "부부 당 20만 원을 지역화폐(구미사랑상품권)로 생애 1회 지원합니다."
   ],
   "title": "구미시 난임극복 마음건강 지원",
   "verifiedAt": "2026-12-13"

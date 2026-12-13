@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 광양시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,33 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "책 읽는 가게 회원가입 신청서",
+    "사업자등록증 사본"
+  ],
   "eligibility": [
     "광양시 소재 소상공인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "05dcf6040a9f9022",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 및 수시모집입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "1가게 10권, 30일간 대출 가능합니다.",
+      "q": "도서 대출 권수와 기간은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "광양시립도서관책읽는가게가입",
   "howToApply": [
-    "방문신청||직접입력"
+    "시립도서관 회원가입",
+    "책 읽는 가게 회원가입 신청서 및 사업자등록증 사본 해당 도서관 방문 제출 또는 my광양앱을 통한 온라인 신청"
   ],
   "id": "gov24-484000000407",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -52,9 +65,9 @@
   "sourceId": "484000000407",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 광양시에서 안내하는 지원사업입니다.",
-    "지원 내용: ⚪도서관 방문이 어려운 지역 소상공인을 위한 방문 도서대출 서비스",
-    "신청 기간: 상시신청"
+    "광양시 소재 소상공인을 위한 방문 도서대출 서비스인 책 읽는 가게 가입 공고입니다.",
+    "상시 및 수시로 신청할 수 있으며 최대 20개소를 모집합니다.",
+    "1가게당 10권을 30일간 대출할 수 있습니다."
   ],
   "title": "광양시립도서관 책 읽는 가게 가입",
   "verifiedAt": "2026-12-13"

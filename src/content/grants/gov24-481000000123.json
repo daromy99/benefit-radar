@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 여수시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,25 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "신분증(산모, 배우자)",
+    "산모수첩",
+    "출생증명서(출산 후 신청 시)"
+  ],
   "eligibility": [
     "관내 출산가정"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "3d7846c096a387ca",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "산모신생아건강관리지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "보건소 방문신청",
+    "신청기한: 출산예정일 40일전부터 출산 후 30일까지"
   ],
   "id": "gov24-481000000123",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -52,9 +57,9 @@
   "sourceId": "481000000123",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 여수시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 산모 건강관리 : 유방관리, 부종관리, 영양관리, 좌욕지원, 산후 위생관리",
-    "신청 기간: 상시신청"
+    "여수시에서 관내 출산가정을 대상으로 산모와 신생아 건강관리 지원사업을 상시 신청받습니다.",
+    "산모 및 신생아 건강관리, 가사지원, 정보제공 및 정서지원 서비스를 제공합니다.",
+    "방문 신청을 통해 접수하며 최종 선정 여부는 공식 공고에서 확인하시기 바랍니다."
   ],
   "title": "산모·신생아 건강관리 지원",
   "verifiedAt": "2026-12-13"

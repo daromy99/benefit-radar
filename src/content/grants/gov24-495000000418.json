@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 무안군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,34 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "관내 임산부"
+  "documents": [
+    "임신확인서 또는 산모수첩",
+    "주민등록등본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "관내 임산부",
+    "관내 보건소 등록 만 35세 이상 고령 임산부"
+  ],
+  "enrichedHash": "921d410ee7c72e2b",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "관내 보건소 등록 임산부에게는 초음파 검진 쿠폰 4장이 제공되며, 관내 보건소 등록 만 35세 이상 고령 임산부에게는 기형아 검진 쿠폰 1장이 제공됩니다.",
+      "q": "어떤 혜택을 받을 수 있나요?"
+    },
+    {
+      "a": "보건소 또는 남악건강생활지원센터에 방문하여 임신확인서 또는 산모수첩, 주민등록등본을 지참하여 상시 신청할 수 있습니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임부초음파기형아검진비쿠폰지원",
   "howToApply": [
-    "방문신청"
+    "보건소 또는 남악건강생활지원센터 방문",
+    "구비서류 지참하여 상시 신청"
   ],
   "id": "gov24-495000000418",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -52,9 +66,9 @@
   "sourceId": "495000000418",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 무안군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 초음파 검진 쿠폰 : 관내 보건소 등록 임산부에게 초음파 검진 쿠폰 4장 제공",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시 무안군에서 임부 초음파 기형아 검진비 쿠폰을 지원합니다.",
+    "관내 보건소 등록 임산부와 만 35세 이상 고령 임산부를 대상으로 합니다.",
+    "보건소 또는 남악건강생활지원센터에 방문하여 상시 신청할 수 있습니다."
   ],
   "title": "임부 초음파 기형아 검진비 쿠폰 지원",
   "verifiedAt": "2026-12-13"

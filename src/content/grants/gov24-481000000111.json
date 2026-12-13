@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 여수시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,19 +20,31 @@
   ],
   "documents": [],
   "eligibility": [
-    "도서지역(남면, 화정면, 삼산면)에 주민등록을 두고 거주하는 70세 이상 어르신",
-    "제외대상 : 공중목욕장 소재 리 지역 거주자 제외, 사회복지시설 입소자 및 병원 장기입원자 제외"
+    "도서지역(남면, 화정면, 삼산면)에 주민등록을 두고 거주하는 70세 이상 어르신"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "enrichedHash": "ffae6958b7d22508",
+  "exclusions": [
+    "공중목욕장 소재 리 지역 거주자 제외",
+    "사회복지시설 입소자 및 병원 장기입원자 제외"
+  ],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "1인당 분기별 6매(월 2매) 대중목욕탕 이용권이 지급되며 1매는 6,000원 상당입니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "도서지역어르신대중목욕탕이용권지급",
   "howToApply": [
-    "방문신청"
+    "개인 신청절차 없음",
+    "면사무소 대상자 현황 파악 후 일괄 신청"
   ],
   "id": "gov24-481000000111",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -53,9 +65,9 @@
   "sourceId": "481000000111",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 여수시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 1인당 분기별 6매(월 2매) 대중목욕탕 이용권 지급",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시 여수시에서 도서지역 어르신을 위한 대중목욕탕 이용권 지급 사업을 안내합니다.",
+    "도서지역에 거주하는 70세 이상 어르신에게 1인당 분기별 6매의 이용권을 지급합니다.",
+    "개인 신청 절차 없이 면사무소에서 대상자 현황을 파악하여 일괄 신청합니다."
   ],
   "title": "도서지역 어르신 대중목욕탕 이용권 지급",
   "verifiedAt": "2026-12-13"

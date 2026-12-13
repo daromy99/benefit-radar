@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 해남군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,21 +16,33 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "지류 상품권: 만 19세 이상 이면 누구든지 구매 가능",
-    "카드,QR 상품권: 만 14세 이상 이면 누구든지 구매 가능"
+    "카드, QR 상품권: 만 14세 이상 이면 누구든지 구매 가능"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "9c8f9ebd47748c70",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "월 50~70만원(특별한 경우 100만원)입니다.",
+      "q": "구매 한도가 어떻게 되나요?"
+    },
+    {
+      "a": "구입시 5~10%할인구매가 가능하며, 할인혜택은 특판행사에 따라 변동될 수 있습니다.",
+      "q": "할인율은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역화폐해남사랑상품권",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "기타 : 9개 금융기관 35개 대행기관"
   ],
   "id": "gov24-493000000132",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -51,9 +63,9 @@
   "sourceId": "493000000132",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 해남군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 소비자",
-    "신청 기간: 상시신청"
+    "해남군은 해남사랑상품권을 상시 신청받고 있습니다.",
+    "소비자는 지류형 만 19세 이상, 카드 및 QR형은 만 14세 이상이면 누구나 구매할 수 있습니다.",
+    "구입 시 5~10% 할인 혜택과 연말정산 소득공제 30%를 받을 수 있습니다."
   ],
   "title": "지역화폐(해남사랑상품권)",
   "verifiedAt": "2026-12-13"

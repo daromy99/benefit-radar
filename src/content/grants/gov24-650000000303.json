@@ -1,10 +1,10 @@
 {
   "agency": "제주특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,16 +20,25 @@
   "eligibility": [
     "만 14세 이상이면 누구든지 발급 가능"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f1bb429d9d0babcd",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "연 매출액 10억원 이하 가맹점에서 결제 시 10% 적립됩니다.",
+      "q": "어떤 곳에서 결제할 때 포인트가 적립되나요?"
+    },
+    {
+      "a": "탐나는전 앱 내에서 소득공제 신청이 필수입니다.",
+      "q": "소득공제 혜택을 받으려면 어떻게 해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역사랑상품권탐나는전안내",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "방문 신청 (제주특별자치도 소재 제주은행, 농협중앙회 및 단위 농협본점, 신협중앙회, 새마을금고)"
   ],
   "id": "gov24-650000000303",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +59,9 @@
   "sourceId": "650000000303",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "제주특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 소비자",
-    "신청 기간: 상시신청"
+    "만 14세 이상이면 누구든지 제주 지역사랑상품권 탐나는전을 발급받을 수 있습니다.",
+    "연 매출액 10억원 이하 가맹점에서 탐나는전 카드 및 모바일 결제 시 10% 포인트 적립 혜택을 제공합니다.",
+    "방문 신청을 통해 발급받을 수 있으며 자세한 사항은 제주특별자치도 소재 지정 금융기관에서 확인할 수 있습니다."
   ],
   "title": "제주 지역사랑상품권 탐나는전 안내",
   "verifiedAt": "2026-12-13"

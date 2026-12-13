@@ -1,10 +1,10 @@
 {
   "agency": "경기도교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,31 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "특수교육대상자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "26b0d5a64b9946bd",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "희망하는 특수교육대상자에게 월 15만원 꿈이든카드(바우처)를 제공합니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "특수교육학생치료및방과후활동지원",
   "howToApply": [
-    "방문신청"
+    "재학 중인 소속교를 통해 방문 신청"
   ],
   "id": "gov24-753000000222",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +61,9 @@
   "sourceId": "753000000222",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: 희망하는 특수교육대상자에게 월 15만원 꿈이든카드(바우처) 제공",
-    "신청 기간: 상시신청"
+    "경기도교육청에서 특수교육학생 치료 및 방과후활동 지원 사업을 진행합니다.",
+    "희망하는 특수교육대상자에게 월 15만원 상당의 꿈이든카드 바우처를 제공합니다.",
+    "신청 기간은 상시신청이며, 재학 중인 학교를 통해 방문 신청할 수 있습니다."
   ],
   "title": "특수교육학생 치료 및 방과후활동 지원",
   "verifiedAt": "2026-12-13"

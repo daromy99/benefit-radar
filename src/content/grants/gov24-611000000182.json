@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,16 +20,26 @@
   "eligibility": [
     "기준중위소득 140% 이하 가구 원칙 (일부사업 예외적용)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b3c8d128416cf37a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "읍/면/동 주민센터로 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역사회서비스투자사업",
   "howToApply": [
-    "방문신청"
+    "읍/면/동 주민센터로 방문신청",
+    "바우처 전용카드를 서비스 대상자 명의로 발급·사용"
   ],
   "id": "gov24-611000000182",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +60,9 @@
   "sourceId": "611000000182",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 기준 중위소득 140% 이하 가구를 대상으로 (일부 사업 예외 적용) 주민 수요에 맞는 서비스 개발 및 제공",
-    "신청 기간: 상시신청"
+    "서울특별시의 지역사회서비스투자사업은 기준 중위소득 140% 이하 가구를 대상으로 합니다.",
+    "주민 수요에 맞는 다양한 심리, 건강, 문화 등 맞춤형 서비스를 제공합니다.",
+    "상시 신청이 가능하며 읍/면/동 주민센터로 방문하여 신청할 수 있습니다."
   ],
   "title": "지역사회서비스투자사업",
   "verifiedAt": "2026-12-13"

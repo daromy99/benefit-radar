@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 울진군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,20 +20,20 @@
   ],
   "documents": [],
   "eligibility": [
-    "예비부부·예비맘 건강관리 지원 : 관내 예비부부, 신혼부부",
-    "산전검사비 지원 : 보건소 등록 임신부(6∼9주)",
-    "초음파검사비 지원 : 보건소 등록 임신부(5개월, 8개월)"
+    "관내 예비부부, 신혼부부 (예비부부·예비맘 건강관리 지원)",
+    "보건소 등록 임신부 6∼9주 (산전검사비 지원)",
+    "보건소 등록 임신부 5개월, 8개월 (초음파검사비 지원)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "2b0036a954bac600",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임산부건강관리서비스",
   "howToApply": [
-    "방문신청"
+    "관할 보건소 방문 신청"
   ],
   "id": "gov24-525000000124",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -54,9 +54,9 @@
   "sourceId": "525000000124",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 울진군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 예비부부·예비맘 건강관리 지원 : 1인 1회, 검사 쿠폰 지원",
-    "신청 기간: 상시신청"
+    "경상북도 울진군에서 임산부 건강관리 서비스를 제공합니다.",
+    "예비부부, 신혼부부, 보건소 등록 임신부를 대상으로 합니다.",
+    "상시신청이 가능하며 관할 보건소 방문을 통해 신청할 수 있습니다."
   ],
   "title": "임산부 건강관리 서비스",
   "verifiedAt": "2026-12-13"

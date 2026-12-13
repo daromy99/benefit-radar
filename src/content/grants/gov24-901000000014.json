@@ -1,10 +1,10 @@
 {
   "agency": "경상남도교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,21 +16,36 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "원격수업 신청서",
+    "의사 진단서",
+    "개인정보제공및활용동의서"
+  ],
   "eligibility": [
     "건강장애를 지닌 특수교육대상자: 만성질환으로 3개월 이상의 장기입원 또는 통원치료 등 계속적인 의료적 지원이 필요하여 학교생활 및 학업 수행에 어려움이 있는 학생(장애인 등에 대한 특수교육법 시행령 제10조에 따라 선정된 학생)",
     "장기결석학생: 건강장애 특수교육대상자는 아니지만 3개월 이상 입원이나 치료가 필요한 만성질환이나 화상, 교통사고 등의 심각한 외상적 부상으로 불가피하게 장기결석이 예상되는 학생"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "9b13ebec6c4c755f",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "한국교육개발원 스쿨포유, 사)더불어하나회 꿈사랑학교에서 지원합니다.",
+      "q": "어떤 교육기관에서 원격수업을 지원하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "건강장애학생원격수업지원",
   "howToApply": [
-    "방문신청"
+    "학교에서 제공된 원격수업 신청서 작성",
+    "진단서 및 개인정보수집이용동의서 준비",
+    "학교로 방문하여 서류 제출"
   ],
   "id": "gov24-901000000014",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -51,9 +66,9 @@
   "sourceId": "901000000014",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 건강장애학생 원격수업 지원",
-    "신청 기간: 상시신청"
+    "경상남도교육청에서 건강장애학생 및 장기결석학생을 위한 원격수업을 지원합니다.",
+    "만성질환이나 부상 등으로 3개월 이상 장기입원 또는 통원치료가 필요한 학생이 대상입니다.",
+    "신청은 상시 가능하며, 학교에 원격수업 신청서와 진단서 등을 제출하여 방문 신청할 수 있습니다."
   ],
   "title": "건강장애학생 원격수업 지원",
   "verifiedAt": "2026-12-13"

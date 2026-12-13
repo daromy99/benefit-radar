@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 장흥군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,34 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "관내 주민등록을 두고 거주중인 가임여성 및 초기 임신부(12주 이내)"
+  "documents": [
+    "신분증",
+    "주민등록등본(행정정보공동이용 동의시 생략가능)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "관내 주민등록을 두고 거주중인 가임여성",
+    "관내 주민등록을 두고 거주중인 초기 임신부(12주 이내)"
+  ],
+  "enrichedHash": "3bd7408d66f1471b",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "풍진 검사쿠폰(5만원 상당)을 지원합니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "가임여성풍진검사비지원",
   "howToApply": [
-    "방문신청"
+    "보건소 방문 신청",
+    "장흥군청 인구청년정책과 : 보건소 방문 신청 후 쿠폰 발행"
   ],
   "id": "gov24-491000000102",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +64,9 @@
   "sourceId": "491000000102",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 장흥군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 관내 주민등록을 두고 거주중인 가임여성 및 초기 임산부에게 풍진 검사쿠폰(5만원 상당) 지원",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시 장흥군에서 관내 가임여성 및 초기 임산부를 대상으로 풍진 검사비를 지원합니다.",
+    "대상자에게는 5만원 상당의 풍진 검사쿠폰이 지원됩니다.",
+    "상시로 신청할 수 있으며 보건소 방문을 통해 신청이 가능합니다."
   ],
   "title": "가임여성 풍진 검사비 지원",
   "verifiedAt": "2026-12-13"

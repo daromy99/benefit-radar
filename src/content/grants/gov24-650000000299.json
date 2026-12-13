@@ -1,10 +1,10 @@
 {
   "agency": "제주특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,20 +19,28 @@
     "voucher",
     "housing"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "만65세이상의 홀로사는 노인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d2c9203d08549dac",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "개인 신청절차는 없으며 시설에서 관리합니다.",
+      "q": "개인 신청이 가능한가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "홀로사는노인지원센터운영지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "시설에서 관리"
   ],
   "id": "gov24-650000000299",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -53,9 +61,9 @@
   "sourceId": "650000000299",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "제주특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: - 홀로 사는 노인 발굴 및 인식 개선 사업",
-    "신청 기간: 상시신청"
+    "제주특별자치도에서 홀로사는노인지원센터 운영지원을 진행합니다.",
+    "만 65세 이상의 홀로 사는 노인을 대상으로 다양한 지원 사업이 이루어집니다.",
+    "개인 신청 절차는 없으며 시설에서 관리합니다."
   ],
   "title": "홀로사는노인지원센터 운영지원",
   "verifiedAt": "2026-12-13"

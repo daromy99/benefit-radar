@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 영천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,16 +20,27 @@
   "eligibility": [
     "만 19세 이상 구매 가능"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "2e723d6a7f364787",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "구입 충전 시 연중 10% 특별할인이 제공됩니다.",
+      "q": "할인 혜택은 얼마나 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역화폐영천사랑상품권",
   "howToApply": [
-    "직접입력"
+    "온라인 신청(영천사랑카드): 한국조폐공사 앱 (지역상품권 chak)",
+    "방문 신청 (영천사랑상품권): 영천시 소재의 농협은행 3, 대구은행 2, 지역 농․축협 25, 새마을금고 11, 신협 2",
+    "방문 신청 (영천사랑카드): 영천시 소재의 농협은행 3, 지역농․축협 25, 새마을금고 11, 신협 2, 우체국 14"
   ],
   "id": "gov24-510000000101",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +61,9 @@
   "sourceId": "510000000101",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 영천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 소비자",
-    "신청 기간: 상시신청"
+    "경상북도 영천시에서 지역화폐인 영천사랑상품권을 상시 신청받고 있습니다.",
+    "만 19세 이상이면 구매가 가능하며, 구입 충전 시 연중 10% 특별할인 혜택이 제공됩니다.",
+    "온라인 신청(한국조폐공사 앱 chak) 또는 지정된 방문처를 통해 신청할 수 있습니다."
   ],
   "title": "지역화폐(영천사랑상품권)",
   "verifiedAt": "2026-12-13"

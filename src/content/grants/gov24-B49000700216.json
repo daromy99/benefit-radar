@@ -1,10 +1,10 @@
 {
   "agency": "한국산업인력공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -22,16 +22,20 @@
   "eligibility": [
     "고용보험법 시행령 제12조에서 정한 '우선지원 대상기업'"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e9310ac4425d5083",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "능력개발전담주치의중소기업훈련참여및역량강화지원",
   "howToApply": [
-    "기타 온라인신청"
+    "HRD4U 기업직업훈련 지원시스템을 통해 기업회원 가입",
+    "컨설팅 신청",
+    "HRD기초진단지 발급 (기업 DB 활용 훈련동향 및 참여가능 사업 안내)",
+    "기업 교육훈련 수요설문지 작성 (교육훈련여건 및 운영현황, 요구사항 등 설문 조사)",
+    "기업HRD이음컨설팅 보고서 발급 (훈련추천AI 활용 정보 및 수요조사 결과 분석 후 훈련사업 및 훈련과정 추천)"
   ],
   "id": "gov24-B49000700216",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -52,9 +56,9 @@
   "sourceId": "B49000700216",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국산업인력공단에서 안내하는 지원사업입니다.",
-    "지원 내용: 직업능력개발에 어려움이 있는 중소기업을 대상으로 기업에 필요한 훈련 상담부터 기업진단, 훈련과정개발, 기업의 훈련역량을 고도화하는 능력개발클리닉까지 능력개발 원스톱 서비스 제공",
-    "신청 기간: 상시신청"
+    "한국산업인력공단은 직업능력개발에 어려움이 있는 중소기업을 대상으로 원스톱 서비스를 지원합니다.",
+    "훈련 상담, 기업진단, 훈련과정개발, 능력개발클리닉 등의 역량강화 지원을 제공합니다.",
+    "신청기간은 상시신청으로 진행됩니다."
   ],
   "title": "능력개발전담주치의 중소기업 훈련 참여 및 역량강화 지원",
   "verifiedAt": "2026-12-13"

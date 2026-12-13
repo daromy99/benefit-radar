@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 의성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,32 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "6.25참전유공자증 또는 유공자 확인서",
+    "주민등록등본"
+  ],
   "eligibility": [
     "6.25참전유공자(본인)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d00ac65fff57ae0a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "6.25참전유공자 택시이용권(의성사랑카드) 월 5만 지원입니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "625참전유공자교통비지원",
   "howToApply": [
-    "방문신청"
+    "읍면 찾아가는 보건복지팀 방문 신청 및 전화문의"
   ],
   "id": "gov24-515000000164",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +62,9 @@
   "sourceId": "515000000164",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 의성군에서 안내하는 지원사업입니다.",
-    "지원 내용: 6.25참전유공자 택시이용권(의성사랑카드) 지원(월 5만)",
-    "신청 기간: 상시신청"
+    "경상북도 의성군에서 6.25참전유공자를 대상으로 교통비를 지원합니다.",
+    "월 5만 원 상당의 택시이용권인 의성사랑카드를 지원합니다.",
+    "상시로 신청할 수 있으며 읍면 찾아가는 보건복지팀을 방문해 신청합니다."
   ],
   "title": "625참전유공자 교통비지원",
   "verifiedAt": "2026-12-13"

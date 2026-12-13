@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,31 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "국고보조 장애인활동지원 대상자 중 추가시간이 필요한 장애인에게 활동지원, 방문목욕, 방문간호 서비스 제공"
+  "documents": [
+    "관할 읍면동행정복지센터 사회복지담당부서 문의"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "국고보조 장애인활동지원 대상자 중 추가시간이 필요한 장애인"
+  ],
+  "enrichedHash": "66aaeb97d62b93d6",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "활동지원, 방문목욕, 방문간호 서비스를 지원합니다.",
+      "q": "어떤 서비스를 지원받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인활동지원추가",
   "howToApply": [
-    "방문신청"
+    "읍면동행정복지센터 방문 신청"
   ],
   "id": "gov24-645000000115",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +61,9 @@
   "sourceId": "645000000115",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: 신체적, 정신적 장애 등을 사유로 혼자서는 일생생활 및 사회활동이 어려운 장애인에게 신체활동, 가사활동, 사회활동 서비스 지원",
-    "신청 기간: 상시신청"
+    "혼자서 일상생활과 사회활동이 어려운 장애인을 지원합니다.",
+    "국고보조 장애인활동지원 대상자 중 추가시간이 필요한 이들을 대상으로 합니다.",
+    "방문 신청을 통해 언제든지 상시 접수할 수 있습니다."
   ],
   "title": "장애인 활동지원(추가)",
   "verifiedAt": "2026-12-13"

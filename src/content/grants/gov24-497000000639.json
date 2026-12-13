@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 영광군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,20 +19,34 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "신청자 본인 신분증",
+    "소상공인확인서",
+    "사업자등록증 또는 사업자등록증명원"
+  ],
   "eligibility": [
     "영광군 관내 소상공인 및 예비창업자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "2ebc413ef54a8856",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "교육 및 컨설팅을 통한 온라인 판로 확대 지원을 받을 수 있습니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "소상공인온라인판로확대지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인 신청: 전남신용보증재단 자영업종합지원센터 홈페이지",
+    "본인 방문 신청: 전남신용보증재단 자영업종합지원센터"
   ],
   "id": "gov24-497000000639",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -53,9 +67,9 @@
   "sourceId": "497000000639",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 영광군에서 안내하는 지원사업입니다.",
-    "지원 내용: 영광군 관내 소상공인에게 교육 및 컨설팅을 통한 온라인 판로 확대 지원",
-    "신청 기간: 상시신청"
+    "영광군 관내 소상공인과 예비창업자를 대상으로 온라인 판로 확대 지원 사업을 진행합니다.",
+    "교육 및 컨설팅을 통해 소상공인의 온라인 진출을 지원합니다.",
+    "신청은 상시로 가능하며 온라인 또는 방문을 통해 접수할 수 있습니다."
   ],
   "title": "2026년 소상공인 온라인 판로 확대 지원",
   "verifiedAt": "2026-12-13"

@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 신안군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,22 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "신분증"
+  ],
   "eligibility": [
     "1004섬신안상품권 구매자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "0f74020f9659779a",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역화폐1004섬신안상품권",
   "howToApply": [
-    "방문신청"
+    "관내 상품권 판매대행점 방문 신청"
   ],
   "id": "gov24-501000000110",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +52,9 @@
   "sourceId": "501000000110",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 신안군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 개인이 1004섬신안상품권 구매시 지류,카드 통합 월 70만원까지 할인 혜택",
-    "신청 기간: 상시신청"
+    "개인이 1004섬신안상품권을 구매할 때 지류와 카드를 통합하여 월 70만 원까지 할인 혜택을 제공합니다.",
+    "신청 기간은 상시 신청입니다.",
+    "관내 상품권 판매대행점에 방문하여 신청할 수 있습니다."
   ],
   "title": "지역화폐(1004섬신안상품권)",
   "verifiedAt": "2026-12-13"

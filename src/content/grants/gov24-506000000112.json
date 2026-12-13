@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 김천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,35 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "산모수첩 또는 임신증빙서류(임신확인서 등)",
+    "신분증"
+  ],
   "eligibility": [
     "김천시 보건소에 등록된 임신 10주 이상 임산부"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "8be96e8ca2beb7ac",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "회차당 최대 지원 금액 35,000원이며, 검사료가 최대 지원 금액 이하일 경우 실제 검사비용을 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "김천시보건소 모자보건실을 방문하여 신청할 수 있습니다.",
+      "q": "신청은 어떻게 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임산부태아기형아검사비지원",
   "howToApply": [
-    "방문신청"
+    "보건소 산모등록",
+    "쿠폰발급",
+    "산부인과 진료 (보건소에서 발급된 쿠폰제시)",
+    "의료기관에서 보건소로 검사비 청구"
   ],
   "id": "gov24-506000000112",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -52,9 +67,9 @@
   "sourceId": "506000000112",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 김천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○지원대상 : 김천시 보건소에 등록된 임신부",
-    "신청 기간: 상시신청"
+    "김천시 보건소에 등록된 임신부를 대상으로 태아 기형아 검사비를 지원합니다.",
+    "회차당 최대 35,000원(검사료가 이하일 경우 실제 검사비용)을 지원하며, 초음파 검사료와 진찰료는 제외됩니다.",
+    "상시 신청이 가능하며 김천시보건소 모자보건실을 방문하여 신청할 수 있습니다."
   ],
   "title": "임산부태아 기형아 검사비 지원",
   "verifiedAt": "2026-12-13"

@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 계룡시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,24 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "관내 주소 등록 만80세이상 기초연금수급자"
+  "documents": [
+    "노인 목욕비 및 이미용비 바우처 카드 (재)발급 신청서",
+    "개인정보 수집·이용 및 제공 동의서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "관내 주소 등록 만 80세 이상 기초연금수급자"
+  ],
+  "enrichedHash": "37d0700410b3b9ff",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "노인목욕비및이미용비지원",
   "howToApply": [
-    "방문신청"
+    "노인 목욕비 및 이미용비 바우처 카드 (재)발급 신청서 작성",
+    "주소지 면·동장에게 제출"
   ],
   "id": "gov24-558000000102",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -52,9 +56,9 @@
   "sourceId": "558000000102",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 계룡시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 총20매 (160,000원 ) * 월1매 총12매 + 양명절 각4매 총8매 / 1매 단가 8,000원",
-    "신청 기간: 상시신청"
+    "충청남도 계룡시에서 노인 목욕비 및 이·미용비를 지원합니다.",
+    "지원 금액은 총 20매(160,000원)이며 1매 단가는 8,000원입니다.",
+    "상시 신청이 가능하며 주소지 면·동장에게 신청할 수 있습니다."
   ],
   "title": "노인 목욕비 및 이·미용비 지원",
   "verifiedAt": "2026-12-13"

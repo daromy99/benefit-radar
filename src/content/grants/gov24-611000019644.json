@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,37 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "정부지원 아이돌봄서비스 지원결정서(해당년도 2월 이후 발행분)",
+    "아동과 4촌이내의 친인척 확인 가능한 가족관계증명서",
+    "수급자 또는 양육자 통장 사본"
+  ],
   "eligibility": [
     "서울 거주 만 24~36개월 영아가 있는 중위소득 150% 이하 양육공백 가정"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "3c9f358841b05775",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "조부모(4촌 이내 친인척 포함) 아이돌봄비(친인척형) 또는 민간 서비스 이용권(민간형) 중 택1하여 지원받을 수 있습니다.",
+      "q": "지원 내용에는 어떤 것이 있나요?"
+    },
+    {
+      "a": "영아 1명 월 30만원 또는 30만원 상당 서울시 지정 민간 아이돌봄 서비스 이용권(영아 2명 월 45만원, 영아 3명 월 60만원)이 지원됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "상시신청이 가능합니다.",
+      "q": "신청은 언제 할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "아이돌봄비지원",
   "howToApply": [
-    "기타 온라인신청"
+    "온라인 신청: 몽땅정보만능키 누리집(https://umppa.seoul.go.kr/hmpg/reca/care/bzin/bzmgPageDetail.do?biz_mng_no=59F45FE9BC024848AD07143C962E6869)"
   ],
   "id": "gov24-611000019644",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -52,9 +69,9 @@
   "sourceId": "611000019644",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원내용(택1)",
-    "신청 기간: 상시신청"
+    "서울 거주 만 24~36개월 영아가 있는 중위소득 150% 이하 양육공백 가정을 지원합니다.",
+    "조부모 등 친인척 아이돌봄비 또는 민간 서비스 이용권을 선택하여 지원받을 수 있습니다.",
+    "상시신청이 가능하며 몽땅정보만능키 누리집을 통해 온라인으로 신청할 수 있습니다."
   ],
   "title": "서울형 아이돌봄비 지원",
   "verifiedAt": "2026-12-13"

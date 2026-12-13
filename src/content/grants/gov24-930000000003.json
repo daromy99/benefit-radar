@@ -1,10 +1,10 @@
 {
   "agency": "세종특별자치시교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,18 +18,28 @@
   ],
   "documents": [],
   "eligibility": [
-    "세종시 관내 중·고·특수학교 신입생 및 1학년 전·편입학생"
+    "체육복을 착용하는 세종시 관내 중·고·특수학교 신입생",
+    "체육복을 착용하는 세종시 관내 중·고·특수학교 1학년 전·편입 학생"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "12a1e39e1a22d08a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "13만원 이내입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "별도의 신청절차가 없음, 모바일앱 신청",
+      "q": "신청 절차가 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "중고특수신입생체육복비지원",
   "howToApply": [
-    "신청불필요"
+    "모바일앱 신청"
   ],
   "id": "gov24-930000000003",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -51,9 +61,9 @@
   "sourceId": "930000000003",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "세종특별자치시교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 중·고·특수학교 체육복비 지원",
-    "신청 기간: 별도의 신청절차가 없음"
+    "세종시 관내 중·고·특수학교 신입생 및 1학년 전·편입학생에게 체육복 구입비를 지원합니다.",
+    "체육복(동하복 1벌) 구입비로 13만원 이내를 지원합니다.",
+    "별도의 신청절차가 없으며 모바일앱 신청으로 안내되어 있습니다."
   ],
   "title": "중·고·특수 신입생 체육복비 지원",
   "verifiedAt": "2026-12-13"

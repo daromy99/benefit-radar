@@ -1,10 +1,10 @@
 {
   "agency": "울산광역시교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -25,16 +25,26 @@
     "3순위: 학교장 추천 대상자 : 1,2순위의 20%이하",
     "기타: 다자녀가정(셋이상을 양육하는 가정의 첫째, 둘째 포함) 자녀, 보훈대상 자녀,난민인정자 및 특별기여자, 육아기 근로시간 단축 활용 가정 자녀(대상자녀)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "01bac1d3a07bae36",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "1인당 연간 60만원 이내로 지원됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "방과후학교자유수강권지원",
   "howToApply": [
-    "기타 온라인신청||방문신청||직접입력"
+    "1, 2순위는 복지로 사이트 직접 신청 또는 주민센터 방문 신청 및 온라인 신청",
+    "3순위 및 기타지원대상자는 해당학교에 신청"
   ],
   "id": "gov24-748000000218",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -55,9 +65,9 @@
   "sourceId": "748000000218",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "울산광역시교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 방과후학교 자유수강권 지원",
-    "신청 기간: 상시신청"
+    "방과후학교 자유수강권 지원 사업은 울산광역시교육청에서 주관합니다.",
+    "대상학생이 방과후학교 프로그램을 수강한 경우 수강료 및 교재비 등을 1인당 연간 60만원 이내로 지원합니다.",
+    "신청 기간은 상시신청입니다."
   ],
   "title": "방과후학교 자유수강권 지원",
   "verifiedAt": "2026-12-13"

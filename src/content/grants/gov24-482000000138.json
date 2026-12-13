@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 순천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,21 +18,24 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "사업대상 : 만 3세~만 12세 이하 취약계층 자녀",
-    "대상기준 : 중위소득 150% 이하의 취약계층 가정(다문화, 한부모, 다자녀, 기초수급, 차상위 포함) 대상"
+  "documents": [
+    "건강보험 납부확인서",
+    "각 해당 가정별 증명 서류(한부모가족 증명서, 수급자 증명서, 가족관계 증명서 등)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "만 3세~만 12세 이하 취약계층 자녀",
+    "중위소득 150% 이하의 취약계층 가정(다문화, 한부모, 다자녀, 기초수급, 차상위 포함) 대상"
+  ],
+  "enrichedHash": "f23db82122eba29b",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "자녀학습서비스지원",
   "howToApply": [
-    "방문신청"
+    "방문 접수"
   ],
   "id": "gov24-482000000138",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -53,9 +56,9 @@
   "sourceId": "482000000138",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 순천시에서 안내하는 지원사업입니다.",
-    "지원 내용: - 사업대상 : 만 3세~만 12세 이하 취약계층 자녀 ",
-    "신청 기간: 상시신청"
+    "만 3세부터 만 12세 이하의 취약계층 자녀를 대상으로 합니다.",
+    "자녀 학습 및 생활 서비스를 제공합니다.",
+    "상시로 신청할 수 있습니다."
   ],
   "title": "자녀학습서비스 지원",
   "verifiedAt": "2026-12-13"

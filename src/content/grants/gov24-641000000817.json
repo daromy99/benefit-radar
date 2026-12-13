@@ -1,10 +1,10 @@
 {
   "agency": "경기도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,20 +19,23 @@
     "voucher",
     "startup"
   ],
-  "documents": [],
-  "eligibility": [
-    "도내 패션 디자이너, 가구 스타트업 소공인"
+  "documents": [
+    "자세한 사항은 경기패션창작스튜디오(https://www.gfcstudio.org) 및 경기대진테크노파크(https://www.gdtp.or.kr) 홈페이지 참조"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "도내 패션 디자이너",
+    "가구 스타트업 소공인"
+  ],
+  "enrichedHash": "016c1ceed0443ce6",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "섬유가구디자인창작공간지원",
   "howToApply": [
-    "직접입력"
+    "이메일 또는 유선상담"
   ],
   "id": "gov24-641000000817",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -53,9 +56,9 @@
   "sourceId": "641000000817",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ (섬유) 신진디자이너 창작공간 제공",
-    "신청 기간: 상시신청"
+    "경기도에서 도내 패션 디자이너와 가구 스타트업 소공인 등을 대상으로 섬유 가구 디자인창작공간 지원사업을 운영합니다.",
+    "신진디자이너에게 창작공간을 제공하고 가구 스타트업 지원 및 예비창업자 양성 교육을 실시합니다.",
+    "상시신청으로 진행되며 이메일 또는 유선상담을 통해 신청할 수 있습니다."
   ],
   "title": "섬유 가구 디자인창작공간 지원",
   "verifiedAt": "2026-12-13"

@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 봉화군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,34 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "봉화군 관내 등록 장애인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "3db26ded8b81575a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "무료로 지원됩니다.",
+      "q": "점자 교육 비용은 얼마인가요?"
+    },
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "언제까지 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "시각장애인점자교육지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청 (봉화군생활이동지원센터 신청)",
+    "팩스",
+    "메일",
+    "전화 (054-672-7929)"
   ],
   "id": "gov24-524000000124",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +64,9 @@
   "sourceId": "524000000124",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 봉화군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 관내 시각장애인에게 점자교육 지원(무료)",
-    "신청 기간: 상시신청"
+    "경상북도 봉화군에서 관내 시각장애인을 위한 점자 교육을 무료로 지원합니다.",
+    "봉화군 관내 등록 장애인이라면 신청할 수 있습니다.",
+    "신청 기간은 상시신청이며, 방문, 팩스, 메일, 전화를 통해 접수할 수 있습니다."
   ],
   "title": "시각장애인 점자 교육 지원",
   "verifiedAt": "2026-12-13"

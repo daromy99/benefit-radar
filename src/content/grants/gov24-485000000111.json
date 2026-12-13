@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 담양군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,24 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "상품권 구입 희망자 신분증"
+  ],
   "eligibility": [
     "상품권 구입 희망자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c6e7e43e0b923726",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역화폐담양사랑상품권",
   "howToApply": [
-    "방문신청"
+    "지류형: 관내 금융기관(우체국 제외) 직접 방문 구매 (신분증 지참, 본인만 가능)",
+    "카드형: 금융기관 직접 방문 또는 모바일 앱(Chak) 가입 후 신청",
+    "온라인: 스마트폰 앱 'Chak' 다운로드 후 회원가입 및 카드신청(계좌연동, 상품권 구입)"
   ],
   "id": "gov24-485000000111",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +54,9 @@
   "sourceId": "485000000111",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 담양군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 최초발행일 : 2007. 08. 01. ",
-    "신청 기간: 상시신청"
+    "담양사랑상품권은 지류형과 카드형으로 나누어 발행됩니다.",
+    "상품권 구입 희망자는 관내 금융기관 방문 또는 모바일 앱(Chak)을 통해 신청할 수 있습니다.",
+    "개인 12%, 법인 2%의 특별할인 혜택이 제공됩니다."
   ],
   "title": "지역화폐(담양사랑상품권)",
   "verifiedAt": "2026-12-13"

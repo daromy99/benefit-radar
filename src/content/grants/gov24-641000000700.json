@@ -1,10 +1,10 @@
 {
   "agency": "경기도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,20 +19,31 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "도 내 소상공인 및 예비창업자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5935a8bf56afc2d2",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "AI활용 교육, 노무·회계 교육 등 소상공인 경영역량강화 교육 및 라이브커머스 과정을 포함한 소상공인 전문가 육성교육을 지원합니다.",
+      "q": "어떤 교육을 지원하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "소상공인통합교육",
   "howToApply": [
-    "기타 온라인신청"
+    "경기도자영업아카데미 사이트 내 신청"
   ],
   "id": "gov24-641000000700",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -53,9 +64,9 @@
   "sourceId": "641000000700",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 소상공인 경영역량강화화교육",
-    "신청 기간: 상시신청"
+    "경기도는 소상공인과 예비창업자를 위한 통합교육을 상시 접수합니다.",
+    "AI 활용, 노무, 회계, 라이브 커머스 등의 경영 및 기술 역량 강화 교육을 지원합니다.",
+    "경기도자영업아카데미 사이트에서 신청할 수 있습니다."
   ],
   "title": "소상공인 통합교육",
   "verifiedAt": "2026-12-13"

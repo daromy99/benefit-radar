@@ -1,10 +1,10 @@
 {
   "agency": "세종특별자치시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,26 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "신청일 기준 세종시에 주민등록이 되어 있는 중학교 1학년 재학생(13세 학교 밖 청소년 포함)"
+  "documents": [
+    "청소년 꿈끼카드신청서",
+    "재학증명서",
+    "보호자 신분증(대리신청시)",
+    "위임장(대리신청시)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "신청일 기준 세종시에 주민등록이 되어 있는 중학교 1학년 재학생",
+    "13세 학교 밖 청소년"
+  ],
+  "enrichedHash": "2b7d75c68b1c52de",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청소년꿈끼카드지원",
   "howToApply": [
-    "방문신청"
+    "읍·면·동 행정복지센터 방문신청"
   ],
   "id": "gov24-569000000397",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +56,9 @@
   "sourceId": "569000000397",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "세종특별자치시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 1인 연 10만 원 ※ 바우처카드 발급 및 포인트 충전",
-    "신청 기간: 상시신청"
+    "세종시는 중학교 1학년 재학생과 13세 학교 밖 청소년을 대상으로 청소년 꿈끼카드를 지원합니다.",
+    "1인당 연 10만 원의 바우처카드 포인트가 충전되며, 진로, 문화, 스포츠 체험 가맹점에서 사용할 수 있습니다.",
+    "상시 신청이 가능하며 읍·면·동 행정복지센터를 방문하여 신청할 수 있습니다."
   ],
   "title": "청소년 꿈끼카드 지원",
   "verifiedAt": "2026-12-13"

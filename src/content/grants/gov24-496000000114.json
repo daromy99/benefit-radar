@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 함평군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,25 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "사회보장급여 제공 신청서",
+    "서비스 이용자 준수사항 안내확인 동의서",
+    "기타 증빙서류(건강보험료 고지서 , 건강보험자격득실확인서, 의사소견서 등)"
+  ],
   "eligibility": [
     "기준 중위소득 160%이하 아동, 노인, 장애인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d45c8d625118414e",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역사회서비스지원",
   "howToApply": [
-    "방문신청"
+    "읍면사무소에 지역사회서비스투자사업 방문 신청",
+    "서비스제공기관에서 수요조사 참여"
   ],
   "id": "gov24-496000000114",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -52,9 +57,9 @@
   "sourceId": "496000000114",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 함평군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지역자율형 사회서비스 투자 사업",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시 함평군에서 지역사회서비스 지원 사업을 상시신청으로 진행합니다.",
+    "기준 중위소득 160% 이하의 아동, 노인, 장애인을 대상으로 다양한 지역자율형 사회서비스를 지원합니다.",
+    "읍면사무소 방문 신청 또는 서비스제공기관 수요조사를 통해 신청할 수 있습니다."
   ],
   "title": "지역사회서비스 지원",
   "verifiedAt": "2026-12-13"

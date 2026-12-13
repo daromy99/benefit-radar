@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,16 +20,26 @@
   "eligibility": [
     "축산업 허가(등록)를 받은 낙농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "454fe8ee45357666",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "보조 70%, 자담 30%입니다.",
+      "q": "지원 비율은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "낙농환경질병개선지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "해당 시군 축산부서 문의 및 방문 신청"
   ],
   "id": "gov24-646000000152",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -51,9 +61,9 @@
   "sourceId": "646000000152",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 낙농 컨설팅 요원이 농장관리 대행 및 질병관리 지원",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시에서 낙농 환경 및 질병 개선 지원 사업을 상시 신청받습니다.",
+    "낙농 컨설팅 요원이 농장관리 대행 및 질병관리를 지원합니다.",
+    "지원 단가는 24만원/회이며 보조 70%, 자담 30%로 구성됩니다."
   ],
   "title": "낙농 환경(질병) 개선 지원",
   "verifiedAt": "2026-12-13"

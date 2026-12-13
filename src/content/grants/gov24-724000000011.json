@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,28 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "원격수업 신청서",
+    "의사 진단서 (건강장애로 선정된 학생은 제외)",
+    "학교장 의견서",
+    "개인정보동의서"
+  ],
   "eligibility": [
     "건강장애로 선정된 특수교육대상자",
-    "※ 건강장애 선정 절차 중에 있는 학생은 선(先) 지원 가능",
-    "화상, 교통사고 등 심각한 외상으로 불가피하기 장기결석이 예상되는 학생"
+    "건강장애 선정 절차 중에 있는 학생 (선 지원 가능)",
+    "화상, 교통사고 등 심각한 외상으로 불가피하게 장기결석이 예상되는 학생"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "950750168d7a7664",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "건강장애학생원격수업지원",
   "howToApply": [
-    "방문신청"
+    "학부모가 학생이 소속된 학교에 관련 서류 작성 및 방문 제출",
+    "소속학교는 교육(지원)청으로 서류 제출"
   ],
   "id": "gov24-724000000011",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -52,9 +58,9 @@
   "sourceId": "724000000011",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 원격수업 지원을 통한 건강장애학생 교육권 보장 및 유예 방지",
-    "신청 기간: 상시신청"
+    "대구광역시교육청에서 건강장애학생의 교육권 보장을 위한 원격수업 지원을 상시 접수합니다.",
+    "건강장애로 선정된 특수교육대상자나 선정 절차 중인 학생, 화상 및 교통사고 등으로 장기결석이 예상되는 학생이 대상입니다.",
+    "학부모가 소속 학교에 방문하여 신청서, 진단서 등의 서류를 제출하면 됩니다."
   ],
   "title": "건강장애학생 원격수업 지원",
   "verifiedAt": "2026-12-13"

@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 통영시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,31 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "신분증"
+  ],
   "eligibility": [
     "통영시에 주소를 둔 만 70세 이상 기초연금 수급자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "6653889e9480fef8",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "반기별로 바우처카드 3만 원이 자동 충전되며, 사업 참여 업소 이용 시 금액이 차감됩니다.",
+      "q": "지원금은 어떻게 지급되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "노인목욕비및이미용비지원",
   "howToApply": [
-    "방문신청"
+    "주소지 읍·면·동 사무소 방문"
   ],
   "id": "gov24-533000000124",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -52,9 +63,9 @@
   "sourceId": "533000000124",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 통영시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 노인 목욕비 및 이미용비 지원",
-    "신청 기간: 상시신청"
+    "통영시는 만 70세 이상 기초연금 수급자를 대상으로 목욕비 및 이·미용비를 지원합니다.",
+    "반기별로 바우처카드에 3만 원이 자동 충전되어 사업 참여 업소에서 이용할 수 있습니다.",
+    "신분증을 지참하여 주소지 읍·면·동 사무소에 방문해 상시 신청할 수 있습니다."
   ],
   "title": "노인 목욕비 및 이·미용비 지원",
   "verifiedAt": "2026-12-13"

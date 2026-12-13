@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 나주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,32 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "만 19세이상 누구든지 구매 가능"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "만 19세 이상 누구든지 구매 가능"
+  ],
+  "enrichedHash": "284999e2b30791ff",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "만 19세 이상 누구든지 구매 가능합니다.",
+      "q": "누가 구매할 수 있나요?"
+    },
+    {
+      "a": "구입 및 충전 시 할인, 연말정산 시 소득공제 30% 혜택이 있습니다.",
+      "q": "어떤 혜택이 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역상품권나주사랑상품권",
   "howToApply": [
-    "방문신청||직접입력"
+    "지류상품권: 59개소 판매대행점 방문 신청",
+    "모바일상품권: 지역사랑상품권CHAK앱 이용"
   ],
   "id": "gov24-483000000108",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +62,9 @@
   "sourceId": "483000000108",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 나주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 소비자",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시 나주시에서 지역상품권(나주사랑상품권)을 상시 신청받습니다.",
+    "만 19세 이상이면 누구나 구입 가능하며, 구입 및 충전 시 할인과 연말정산 소득공제 30% 혜택을 받을 수 있습니다.",
+    "지류상품권은 59개소 판매대행점에서 방문 신청하며, 모바일상품권은 지역사랑상품권CHAK앱을 통해 이용할 수 있습니다."
   ],
   "title": "지역상품권(나주사랑상품권)",
   "verifiedAt": "2026-12-13"

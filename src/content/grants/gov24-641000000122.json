@@ -1,10 +1,10 @@
 {
   "agency": "경기도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,22 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "https://ns.service.go.kr/svc/insert/3/1001231?cuGbn=U#"
+  ],
   "eligibility": [
     "다문화가족 자녀"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "66768f85bb64689b",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "다문화가족자녀방문학습지지원",
   "howToApply": [
-    "방문신청"
+    "관할 시군구 방문"
   ],
   "id": "gov24-641000000122",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -52,9 +54,9 @@
   "sourceId": "641000000122",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ '한글', '국어' 등 학습 교재를 활용한 한글 교육, 주 1회 방문하여 교육서비스 (15분 내외)제공",
-    "신청 기간: 상시신청"
+    "경기도에서 다문화가족 자녀를 대상으로 방문학습지 지원 사업을 진행합니다.",
+    "한글과 국어 등 학습 교재를 활용해 주 1회, 15분 내외의 한글 교육 서비스를 제공합니다.",
+    "상시로 신청할 수 있으며 관할 시군구를 방문하여 신청하면 됩니다."
   ],
   "title": "다문화가족 자녀 방문학습지 지원",
   "verifiedAt": "2026-12-13"

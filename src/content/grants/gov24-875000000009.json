@@ -1,10 +1,10 @@
 {
   "agency": "경상북도교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,31 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "북한이탈주민자녀(국내출생제외)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "70c31c2cbfef6aa7",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "초·중·고 탈북학생 맞춤형 멘토링, 남북한 상호이해교육동아리, 진로직업캠프 사업 운영 및 학교에 사업운영비(1인200만원내외) 지원입니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "탈북학생교육지원",
   "howToApply": [
-    "직접입력"
+    "공모 신청(공문접수) 후 선정"
   ],
   "id": "gov24-875000000009",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -52,9 +63,9 @@
   "sourceId": "875000000009",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 사회문화적 적응과 잠재역량 계발을 위해 초·중·고 탈북학생 맞춤형 멘토링, 남북한 상호이해교육동아리, 진로직업캠프 사업을 운영",
-    "신청 기간: 상시신청"
+    "경상북도교육청에서 탈북학생 교육지원을 실시합니다.",
+    "초중고 탈북학생을 대상으로 맞춤형 멘토링, 동아리, 진로직업캠프 사업을 운영합니다.",
+    "북한이탈주민자녀(국내출생제외)에게 사업운영비를 학교에 지원합니다."
   ],
   "title": "탈북학생 교육지원",
   "verifiedAt": "2026-12-13"

@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 해남군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,32 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "ㅇ 지원대상 : 80세이상 기초연금 수령자(해남군 주민등록 거주자)"
+  "documents": [
+    "본인임을 확인할 수 있는 증명서(신분증 등)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "80세 이상 기초연금 수령자",
+    "해남군 주민등록 거주자"
+  ],
+  "enrichedHash": "380b9004cf4b927d",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "1인당 연 42,000원이 지원됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "주민등록지 읍면사무소에 신분증을 지참하여 방문 신청할 수 있습니다.",
+      "q": "신청은 어떻게 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "어르신목욕이미용바우처카드지원",
   "howToApply": [
-    "방문신청"
+    "주민등록지 읍면사무소 방문 신청(신분증 지참)"
   ],
   "id": "gov24-493000000307",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -52,9 +64,9 @@
   "sourceId": "493000000307",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 해남군에서 안내하는 지원사업입니다.",
-    "지원 내용: ㅇ지원내용: 1인당 연 42,000원 지원",
-    "신청 기간: 상시신청"
+    "해남군은 80세 이상 기초연금 수령자에게 목욕 이미용 바우처카드를 지원합니다.",
+    "지원 금액은 1인당 연 42,000원으로 바우처카드를 통해 충전 지급됩니다.",
+    "신청 기간은 상시 신청이며, 주민등록지 읍면사무소에 방문하여 신청할 수 있습니다."
   ],
   "title": "해남군 어르신 목욕 이미용 바우처카드 지원",
   "verifiedAt": "2026-12-13"

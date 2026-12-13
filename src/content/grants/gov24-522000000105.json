@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 칠곡군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,38 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "임신확인서(산모수첩)",
+    "신분증(방문 신청 시)"
+  ],
   "eligibility": [
     "보건소 및 보건지소 등록 임부"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "df4db7660d5bcaec",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "예비부모 건강검진(풍진) 및 엽산제 지원, 임신부 건강관리 서비스 및 영양제 지원(엽산제, 철분제 지원 등), 임신부 기형아 검사 쿠폰 발행(임신10~20주 사용), 임산부 교실 운영을 지원합니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    },
+    {
+      "a": "온라인은 정부24(www.gov.kr), 오프라인은 관할 보건소를 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임산부건강관리서비스",
   "howToApply": [
-    "방문신청"
+    "온라인 신청: 정부24 (www.gov.kr)에서 임신확인서(산모수첩) 지참 후 신청",
+    "방문 신청: 관할 보건소 방문 후 임신확인서(산모수첩), 신분증 제출",
+    "예비부모 건강검진 및 유축기 대여는 직접 방문 필요"
   ],
   "id": "gov24-522000000105",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -52,9 +70,9 @@
   "sourceId": "522000000105",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 칠곡군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 예비부모 건강검진(풍진) 및 엽산제 지원",
-    "신청 기간: 상시신청"
+    "경상북도 칠곡군에서 보건소 및 보건지소 등록 임부를 대상으로 임산부 건강관리 서비스를 지원합니다.",
+    "예비부모 건강검진(풍진), 엽산제 및 철분제 지원, 임신부 기형아 검사 쿠폰 발행, 임산부 교실 등을 제공합니다.",
+    "상시 신청이 가능하며 정부24 온라인 신청 또는 관할 보건소 방문 신청을 통해 진행할 수 있습니다."
   ],
   "title": "임산부 건강관리 서비스",
   "verifiedAt": "2026-12-13"

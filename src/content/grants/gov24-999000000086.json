@@ -1,10 +1,10 @@
 {
   "agency": "중소벤처기업부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,20 +19,36 @@
     "voucher",
     "startup"
   ],
-  "documents": [],
-  "eligibility": [
-    "예비창업자 및 창업 7년 이내 기업"
+  "documents": [
+    "사업계획서",
+    "사업자등록증(해당시)",
+    "법인등기부등본(해당시)",
+    "국세/지방세 납세증명서",
+    "4대보험가입자명부 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "예비창업자",
+    "창업 7년 이내 기업"
+  ],
+  "enrichedHash": "c778490efaf321e6",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "연중 수시로 신청할 수 있습니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "창업기업을 선발하여 창업존 공간, 인프라 및 네트워킹 등을 지원합니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "창업존운영",
   "howToApply": [
-    "기타 온라인신청||직접입력"
+    "K-스타트업 홈페이지(www.K-startup.go.kr)를 통한 온라인 신청"
   ],
   "id": "gov24-999000000086",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -53,9 +69,9 @@
   "sourceId": "999000000086",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "중소벤처기업부에서 안내하는 지원사업입니다.",
-    "지원 내용: 창업기업을 선발하여 창업존 공간, 인프라 및 네트워킹 등 지원",
-    "신청 기간: 연중 수시"
+    "중소벤처기업부가 주관하는 '창업존 운영' 사업은 연중 수시로 신청할 수 있습니다.",
+    "예비창업자 및 창업 7년 이내 기업을 대상으로 창업존 공간, 인프라 및 네트워킹 등을 지원합니다.",
+    "K-스타트업 홈페이지를 통해 온라인으로 신청할 수 있습니다."
   ],
   "title": "창업존 운영",
   "verifiedAt": "2026-12-13"

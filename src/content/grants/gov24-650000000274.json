@@ -1,10 +1,10 @@
 {
   "agency": "제주특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,32 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "신청인신분증",
+    "산모 수첩"
+  ],
   "eligibility": [
     "제주도내 주민등록을 두고 거주하는 산모"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "1c93bb0397084182",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "별도 신청서 작성은 불필요합니다.",
+      "q": "별도의 신청서를 작성해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임산부건강관리서비스",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 보건소 방문(제주시19개동관할 임산부)"
   ],
   "id": "gov24-650000000274",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -52,9 +64,9 @@
   "sourceId": "650000000274",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "제주특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 취약 출산가정 임산부 방문 교육 및 상담 실시",
-    "신청 기간: 상시신청"
+    "제주특별자치도에서 취약 출산가정의 임산부를 대상으로 방문 교육 및 상담 서비스를 제공합니다.",
+    "제주도내 주민등록을 두고 거주하는 산모가 신청할 수 있습니다.",
+    "신청기간은 상시신청이며, 거주지 관할 보건소에 방문하여 신청할 수 있습니다."
   ],
   "title": "임산부 건강관리 서비스",
   "verifiedAt": "2026-12-13"

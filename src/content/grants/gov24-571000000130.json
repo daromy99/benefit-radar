@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 청주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,18 +20,18 @@
   ],
   "documents": [],
   "eligibility": [
-    "청주시에 주민등록이 되어있는 만65세 이상인 자"
+    "청주시에 주민등록이 되어있는 만 65세 이상인 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e9aa6be4888aa35f",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "65세이상노인약제비쿠폰지원",
   "howToApply": [
-    "방문신청"
+    "보건소 방문 신청 (거주지 관할 보건소 방문)"
   ],
   "id": "gov24-571000000130",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -52,9 +52,9 @@
   "sourceId": "571000000130",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 청주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 내소 진료 시 발급받은 처방전과 약제비 쿠폰을 약국에 제출하여 약제비 지원",
-    "신청 기간: 상시신청"
+    "청주시는 만 65세 이상 노인을 대상으로 약제비 쿠폰을 지원합니다.",
+    "청주시에 주민등록이 되어 있는 만 65세 이상인 자가 신청할 수 있습니다.",
+    "거주지 관할 보건소를 방문하여 상시 신청이 가능합니다."
   ],
   "title": "65세이상 노인 약제비 쿠폰 지원",
   "verifiedAt": "2026-12-13"

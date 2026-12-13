@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 계룡시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,16 +20,26 @@
   "eligibility": [
     "만19세 이상자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "138cdfc31cd4c335",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "개인당 월 40만원입니다.",
+      "q": "상품권 할인 한도는 얼마인가요?"
+    },
+    {
+      "a": "발행일로부터 5년입니다.",
+      "q": "상품권의 유효기간은 얼마나 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역사랑상품권계룡사랑상품권",
   "howToApply": [
-    "방문신청"
+    "방문 신청 (종이형: 계룡시 관내 농협, 새마을금고, 신협)",
+    "스마트폰에서 지역상품권 chak 앱 설치 후 구매 (모바일, 카드형)"
   ],
   "id": "gov24-558000000114",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +60,9 @@
   "sourceId": "558000000114",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 계룡시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 상품권 종류 : 종이형, 모바일형, 카드형",
-    "신청 기간: 상시신청"
+    "충청남도 계룡시에서 지역사랑상품권(계룡사랑상품권)을 상시 신청받습니다.",
+    "만 19세 이상자가 신청할 수 있으며, 개인당 월 40만 원까지 할인 한도가 적용됩니다.",
+    "종이형은 관내 금융기관에서, 모바일 및 카드형은 '지역상품권 chak' 앱을 통해 구매할 수 있습니다."
   ],
   "title": "지역사랑상품권(계룡사랑상품권)",
   "verifiedAt": "2026-12-13"

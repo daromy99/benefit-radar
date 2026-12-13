@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 고창군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,26 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "사회보장급여(사회서비스이용권) 신청(변경)서",
+    "사회서비스 이용자 준수사항 안내확인 동의서",
+    "대리 신청시 가족관계증명서",
+    "건강보험료 납부 확인서",
+    "개인정보 동의서"
+  ],
   "eligibility": [
     "기준 중위소득 120%~150% 이하"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5de4fea4b22b8edf",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역사회서비스투자사업",
   "howToApply": [
-    "방문신청"
+    "읍면 주민행복센터 방문 신청"
   ],
   "id": "gov24-478000000118",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +56,9 @@
   "sourceId": "478000000118",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 고창군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 영유아발달지원서비스",
-    "신청 기간: 상시신청"
+    "전북특별자치도 고창군에서 지역사회서비스투자사업을 진행합니다.",
+    "신청 기간은 상시신청입니다.",
+    "지원 대상은 기준 중위소득 120%~150% 이하입니다."
   ],
   "title": "지역사회서비스투자사업",
   "verifiedAt": "2026-12-13"

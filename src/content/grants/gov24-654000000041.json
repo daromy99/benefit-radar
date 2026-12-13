@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,20 +17,23 @@
     "voucher",
     "housing"
   ],
-  "documents": [],
-  "eligibility": [
-    "아동 학대 신고 및 위기 가정 아동"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "아동 학대 신고 및 위기 가정 아동",
+    "아동학대 우려 대상 (위기가정 중 아동 학대 예방이 필요한 가정)"
+  ],
+  "enrichedHash": "2e6127b87f73df76",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "하이아이지원",
   "howToApply": [
-    "신청불필요"
+    "해당 서비스는 신청 없이 자격대상자에게 자동적으로 제공됩니다."
   ],
   "id": "gov24-654000000041",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -51,9 +54,9 @@
   "sourceId": "654000000041",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 아동학대 판단 전 예방적 서비스를 지원하여 학대가 우려되는 아동을 신속하게 대응 ",
-    "신청 기간: 상시신청"
+    "전북특별자치도에서 하이, 아이 지원 사업을 상시신청으로 운영합니다.",
+    "아동학대 판단 전 예방적 서비스를 지원하여 학대가 우려되는 아동을 신속하게 대응합니다.",
+    "해당 서비스는 신청 없이 자격 대상자에게 자동으로 제공됩니다."
   ],
   "title": "전북특별자치도 하이, 아이 지원",
   "verifiedAt": "2026-12-13"

@@ -1,10 +1,10 @@
 {
   "agency": "제주특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,32 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "제주시 내 주소를 둔 만 65세 이상 어르신 누구나"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "8f3a5fafe16488dc",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "연 1회 무료 스케일링 및 불소도포 서비스 제공, 구강보건교육 및 구강관리용품(칫솔, 불소양치용액 등)을 제공합니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "어르신무료스케일링및불소도포지원",
   "howToApply": [
-    "방문신청||직접입력"
+    "방문 또는 유선 신청",
+    "유선 신청 연락처: 064-728-4039, 4040, 4043"
   ],
   "id": "gov24-650000001126",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -52,9 +64,9 @@
   "sourceId": "650000001126",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "제주특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 대상: 만 65세 이상 노인(제주시내 거주자)",
-    "신청 기간: 상시신청"
+    "제주시 내 거주하는 만 65세 이상 어르신을 대상으로 무료 스케일링 및 불소도포를 지원합니다.",
+    "연 1회 무료 스케일링과 불소도포뿐만 아니라 구강보건교육 및 구강관리용품도 함께 제공합니다.",
+    "상시로 방문 또는 유선(064-728-4039, 4040, 4043)을 통해 신청할 수 있습니다."
   ],
   "title": "어르신 무료 스케일링 및 불소도포 지원",
   "verifiedAt": "2026-12-13"

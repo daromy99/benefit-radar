@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 김해시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,34 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "대상자 : 고혈압, 당뇨 질환자"
+  "documents": [
+    "신분증",
+    "고혈압 또는 당뇨 진단서 혹은 처방전"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "고혈압, 당뇨 질환자",
+    "무질환자 (혈압기, 혈당기 대여 관련)"
+  ],
+  "enrichedHash": "9ee242be4a56d772",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "고혈압, 당뇨 질환자는 3개월 대여 가능하며 무질환자는 1개월 대여 가능합니다.",
+      "q": "혈압기 및 혈당기 대여 기간은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "심뇌혈관질환예방관리지원",
   "howToApply": [
-    "방문신청"
+    "전화 예약 필요 (055-330-4499)",
+    "관할 보건소 방문 신청 (고혈압, 당뇨환자 합병증검사 의료비지원 등)"
   ],
   "id": "gov24-535000000186",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +64,9 @@
   "sourceId": "535000000186",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 김해시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 대사증후군 상담실 운영",
-    "신청 기간: 상시신청"
+    "경상남도 김해시에서 심뇌혈관질환 예방관리 지원사업을 상시 신청받습니다.",
+    "대사증후군 상담실 운영, 망막증 검사 의료비 지원, 혈압기·혈당기 무료대여, 당화혈색소 무료검사를 제공합니다.",
+    "관할 보건소 방문 신청 및 전화 예약(055-330-4499)을 통해 이용할 수 있습니다."
   ],
   "title": "심뇌혈관질환 예방관리 지원",
   "verifiedAt": "2026-12-13"

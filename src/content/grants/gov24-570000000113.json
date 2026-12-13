@@ -1,10 +1,10 @@
 {
   "agency": "경기도 여주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,33 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "여주사랑카드 사용자 및 가맹점(사용처)"
+  "documents": [
+    "가맹점(사용처): 사업자등록증, 대표자 신분증"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "여주사랑카드 사용자",
+    "여주사랑카드 가맹점(사용처)"
+  ],
+  "enrichedHash": "528af84c1a3ff78b",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "사업자등록증과 대표자 신분증이 필요합니다.",
+      "q": "가맹점(사용처) 구비서류는 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역화폐여주사랑카드",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "방문 신청",
+    "가맹점(사용처): 읍/면/동 행정복지센터로 신청 및 여주시청 일자리경제과"
   ],
   "id": "gov24-570000000113",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +63,9 @@
   "sourceId": "570000000113",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 여주시에서 안내하는 지원사업입니다.",
-    "지원 내용: 관내 지역화폐 정책 수립 및 업무추진",
-    "신청 기간: 상시신청"
+    "경기도 여주시에서 지역화폐(여주사랑카드)와 관련된 정책 수립 및 업무를 추진합니다.",
+    "지원 대상은 여주사랑카드 사용자 및 가맹점(사용처)입니다.",
+    "신청 기간은 상시신청이며, 방문을 통해 신청할 수 있습니다."
   ],
   "title": "지역화폐(여주사랑카드)",
   "verifiedAt": "2026-12-13"

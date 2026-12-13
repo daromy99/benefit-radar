@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 문경시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,32 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "만19세이상 개인(법입·단체 할인없이 구매 가능)"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "만 19세 이상 개인(법인·단체는 할인 없이 구매 가능)"
+  ],
+  "enrichedHash": "689154bc650261e2",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "상시할인율 6%, 특별할인율 10%가 적용됩니다.",
+      "q": "구입 충전 시 할인율은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역화폐문경사랑상품권",
   "howToApply": [
-    "방문신청"
+    "온라인 신청: 모바일앱(지역상품권(chak))에서 신청",
+    "방문 신청: 문경시 소재 문경사랑상품권 판매대행점(관내 농축협, 새마을금고, 대구은행, 우체국) 방문"
   ],
   "id": "gov24-512000000132",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +62,9 @@
   "sourceId": "512000000132",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 문경시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 소비자",
-    "신청 기간: 상시신청"
+    "경상북도 문경시에서 지역화폐인 문경사랑상품권 사업을 상시 신청받고 있습니다.",
+    "만 19세 이상 개인은 구입 충전 시 6%의 상시 할인율 또는 10%의 특별 할인율을 적용받을 수 있습니다.",
+    "신청 방법은 모바일앱(지역상품권(chak))을 통한 온라인 신청 또는 관내 판매대행점 방문 신청이 가능합니다."
   ],
   "title": "지역화폐(문경사랑상품권)",
   "verifiedAt": "2026-12-13"

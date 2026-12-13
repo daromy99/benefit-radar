@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 완도군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,24 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "노인 목욕비 및 이·미용 바우처카드 발급 신청서",
+    "개인정보 수집·이용·제공 동의서",
+    "신분증"
+  ],
   "eligibility": [
     "주민등록상 완도군에 주소를 둔 70세 이상 노인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f46a22e65c17c262",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "노인목욕및이미용권지원",
   "howToApply": [
-    "방문신청"
+    "읍면사무소 방문 신청"
   ],
   "id": "gov24-499000000129",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -52,9 +56,9 @@
   "sourceId": "499000000129",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 완도군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 노인목욕 또는 이미용권 바우처 카드 지원(분기당 42천원(월 14천원))",
-    "신청 기간: 상시신청"
+    "완도군에 거주하는 70세 이상 노인을 대상으로 목욕 및 이·미용권 바우처 카드를 지원합니다.",
+    "지원 금액은 분기당 42천원(월 14천원)이며, 상시로 신청할 수 있습니다.",
+    "신청 방법은 읍면사무소에 방문하여 접수하면 됩니다."
   ],
   "title": "노인목욕 및 이·미용권 지원",
   "verifiedAt": "2026-12-13"

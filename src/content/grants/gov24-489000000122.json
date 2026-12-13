@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 보성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,22 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "자동신청"
+  ],
   "eligibility": [
     "법정 한부모가족의 만18세 미만 자녀"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4a8eb123ec3b6818",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득한부모가족생일찾아보기",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음"
   ],
   "id": "gov24-489000000122",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -52,9 +54,9 @@
   "sourceId": "489000000122",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 보성군에서 안내하는 지원사업입니다.",
-    "지원 내용: 저소득 한부모가정에 대한 문화 교육비 지원(문화상품권 지급)",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시 보성군에서 저소득 한부모가족 생일 찾아보기 사업을 상시신청으로 진행합니다.",
+    "법정 한부모가족의 만18세 미만 자녀를 대상으로 문화 교육비 지원(문화상품권 지급)을 제공합니다.",
+    "개인 신청 절차 없이 자동신청됩니다."
   ],
   "title": "저소득 한부모가족 생일 찾아보기",
   "verifiedAt": "2026-12-13"

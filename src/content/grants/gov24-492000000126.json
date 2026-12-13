@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 강진군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,26 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "강진사랑상품권 개별 가맹점 등록 신청서 1부.",
+    "사업자등록증 1부.",
+    "통장사본 1부."
+  ],
   "eligibility": [
     "19세 이상 전 국민"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "6f8b190fcc437fc0",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역화폐강진사랑상품권",
   "howToApply": [
-    "방문신청"
+    "지류형 상품권 : 관내 은행 방문 구매",
+    "카드형 상품권 : 관내 은행 방문 및 어플(chak)을 통한 구매",
+    "모바일 상품권 : 어플(chak)을 통한 구매"
   ],
   "id": "gov24-492000000126",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +56,9 @@
   "sourceId": "492000000126",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 강진군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 강진사랑상품권 현황",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시 강진군에서 지역화폐인 강진사랑상품권을 운영합니다.",
+    "19세 이상 전 국민을 대상으로 상시신청을 받습니다.",
+    "연중 10% 할인율을 적용하며 개인 기준 월 구매한도는 통합 70만원입니다."
   ],
   "title": "지역화폐(강진사랑상품권)",
   "verifiedAt": "2026-12-13"

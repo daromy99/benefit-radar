@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,37 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "공·사립 유치원에 재원 중인 외국국적 3~5세 유아"
+  "documents": [
+    "외국인등록증(국내거소사실증명서) 또는 외국인등록 사실증명서",
+    "개인정보활용동의서",
+    "외국국적 유아학비 지원 신청서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "공·사립 유치원에 재원 중인 외국국적(한국국적 미보유자)의 3~5세 유아"
+  ],
+  "enrichedHash": "9dcc4f50243d87f8",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "유치원에 방문하여 신청합니다.",
+      "q": "어디서 신청할 수 있나요?"
+    },
+    {
+      "a": "공·사립 유치원에 재원 중인 외국국적(한국국적 미보유자)의 3~5세 유아입니다.",
+      "q": "지원 대상은 누구인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "외국국적유아학비지원",
   "howToApply": [
-    "방문신청"
+    "유치원 방문 신청"
   ],
   "id": "gov24-849000000040",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -51,9 +68,9 @@
   "sourceId": "849000000040",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: * 공·사립 유치원에 재원중인 외국국적(한국국적 미보유자)의 3~5세 유아 교육비 지원",
-    "신청 기간: 상시신청"
+    "공·사립 유치원에 재원 중인 외국국적 3~5세 유아를 대상으로 교육비를 지원합니다.",
+    "신청 기간은 상시신청이며, 유치원에 방문하여 신청할 수 있습니다.",
+    "공립과 사립 유치원에 따라 1인당 지원 금액에 차이가 있습니다."
   ],
   "title": "외국국적 유아학비 지원",
   "verifiedAt": "2026-12-13"

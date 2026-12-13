@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,23 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "보건소에 등록, 서비스 신청한 임산부 및 만2세 미만 영유아 가정"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "bad6770c7f035f78",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "서울아기건강첫걸음생애초기건강관리",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "서울시 임신출산 정보센터 온라인 신청",
+    "관할 보건소에 문의"
   ],
   "id": "gov24-611000019613",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -52,9 +55,9 @@
   "sourceId": "611000019613",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: 산모와 아이의 건강을 살피고 상담해드립니다.",
-    "신청 기간: 상시신청"
+    "보건소에 등록하고 서비스 신청한 임산부 및 만2세 미만 영유아 가정을 지원합니다.",
+    "영유아 건강 간호사가 가정을 방문해 산모와 아이의 건강을 살피고 양육 상담을 제공합니다.",
+    "신청은 서울시 임신출산 정보센터 온라인 신청 또는 관할 보건소에 문의하여 진행할 수 있습니다."
   ],
   "title": "서울아기 건강 첫걸음(생애초기 건강관리)",
   "verifiedAt": "2026-12-13"

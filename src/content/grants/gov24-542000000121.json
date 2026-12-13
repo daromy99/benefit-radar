@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 고성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,36 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "고성군에 주민등록을 둔 13~18세 청소년(연나이 기준)"
+  "documents": [
+    "신청서",
+    "증명사진"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "고성군에 주민등록을 둔 13~18세 청소년 (연나이 기준)"
+  ],
+  "enrichedHash": "137b9a37fd2c0122",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매월 1일 바우처 카드에 지원금이 충전됩니다.",
+      "q": "지원금은 언제 충전되나요?"
+    },
+    {
+      "a": "13세~15세는 월 5만 원, 16세~18세는 월 7만 원이 지원됩니다.",
+      "q": "지원 금액은 연령에 따라 어떻게 되나요?"
+    },
+    {
+      "a": "고성군 내 등록 가맹점(교육, 문화·진로체험, 건강증진, 먹을거리 등 부대비용)에서 사용할 수 있습니다.",
+      "q": "어디서 사용할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청소년꿈키움바우처지원",
   "howToApply": [
-    "방문신청"
+    "주소지 소재 읍면사무소 방문 신청"
   ],
   "id": "gov24-542000000121",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +66,9 @@
   "sourceId": "542000000121",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 고성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상: 고성군에 주소를 둔 13세~18세(연나이 기준) 청소년",
-    "신청 기간: 상시신청"
+    "고성군에 주소를 둔 13세부터 18세까지의 청소년을 대상으로 꿈키움 바우처를 지원합니다.",
+    "연나이에 따라 월 5만 원에서 월 7만 원의 지원금이 바우처 카드로 매월 1일 충전됩니다.",
+    "상시신청이 가능하며 주소지 소재 읍면사무소에 방문하여 신청할 수 있습니다."
   ],
   "title": "고성군 청소년 꿈키움 바우처 지원",
   "verifiedAt": "2026-12-13"

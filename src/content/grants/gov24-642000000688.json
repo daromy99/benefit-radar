@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,24 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "추가사업 신청서",
+    "실태조사서 등"
+  ],
   "eligibility": [
     "장애인활동지원 대상자(만6세이상 장애인복지법상 등록장애인) 중 서비스 지원 종합조사 결과에 따라 도 자체사업으로 시간을 추가 지원함으로써 중증장애인의 자립생활보장을 지원"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "47faa3fa74979102",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인활동지원추가사업",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인 신청: 복지로(http://www.bokjiro.go.kr) 이용",
+    "방문 신청: 주소지 관할 읍면동 주민센터 방문 신청"
   ],
   "id": "gov24-642000000688",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +54,9 @@
   "sourceId": "642000000688",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원내용 : 활동보조(가사활동, 이동보조 등), 방문목욕, 방문간호",
-    "신청 기간: 상시신청"
+    "강원특별자치도에서 장애인활동지원 추가사업 신청을 상시 접수합니다.",
+    "장애인활동지원 대상자 중 서비스 지원 종합조사 결과에 따라 활동보조, 방문목욕, 방문간호 등을 추가로 지원합니다.",
+    "복지로를 통한 온라인 신청 또는 주소지 관할 읍면동 주민센터 방문 신청이 가능합니다."
   ],
   "title": "장애인활동지원 추가사업",
   "verifiedAt": "2026-12-13"

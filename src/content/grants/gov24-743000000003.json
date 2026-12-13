@@ -1,10 +1,10 @@
 {
   "agency": "대전광역시교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,18 +18,24 @@
   ],
   "documents": [],
   "eligibility": [
-    "대전 관내 초,중,고 이주배경학생"
+    "대전 관내 초, 중, 고 이주배경학생"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "075e136db893aad0",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "개인 신청은 불필요하며 학교에서 교육(지원)청으로 공문 신청합니다.",
+      "q": "개인이 직접 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "다문화이중언어방과후지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청 불필요",
+    "학교에서 교육(지원)청으로 공문 신청"
   ],
   "id": "gov24-743000000003",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -51,9 +57,9 @@
   "sourceId": "743000000003",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대전광역시교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: 이중다문화학생의 강점개발로 이중언어를 능숙하게 사용할 수 있게 방과후 교육 지원",
-    "신청 기간: 별도의 신청절차가 없음"
+    "대전광역시교육청에서 다문화 이중언어 방과후 지원 사업을 안내합니다.",
+    "대전 관내 초, 중, 고 이주배경학생을 대상으로 이중언어 방과후 교육을 지원합니다.",
+    "개인 신청은 불필요하며, 학교에서 교육(지원)청으로 공문 신청합니다."
   ],
   "title": "다문화 이중언어 방과후 지원",
   "verifiedAt": "2026-12-13"

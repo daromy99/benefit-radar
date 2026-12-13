@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 거제시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,29 @@
   ],
   "documents": [],
   "eligibility": [
-    "사용자가 직접 구입하여 거제시 관내 가맹점에서 사용가능",
     "사용자의 거주지 상관없이 구입 가능",
-    "미셩년자 제외"
+    "미성년자 제외"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7d1cc352433f1d59",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "사용자의 거주지 상관없이 구입 가능합니다.",
+      "q": "거주지가 거제시가 아닌데 구입할 수 있나요?"
+    },
+    {
+      "a": "미성년자는 제외됩니다.",
+      "q": "미성년자도 구입할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역화폐거제사랑상품권",
   "howToApply": [
-    "방문신청"
+    "온라인 신청: 농협올원뱅크나 제로페이앱을 설치, 회원가입 후 구매가능",
+    "방문 신청: 거제시 관내 농협"
   ],
   "id": "gov24-537000000132",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -52,9 +61,9 @@
   "sourceId": "537000000132",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 거제시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 소비자 ",
-    "신청 기간: 상시신청"
+    "거제사랑상품권은 사용자가 직접 구입하여 거제시 관내 가맹점에서 사용할 수 있는 지역화폐입니다.",
+    "소비자는 지류 또는 모바일 상품권을 5~10% 할인된 금액으로 구매할 수 있으며 연말정산 시 소득공제를 받을 수 있습니다.",
+    "거주지 상관없이 구입이 가능하나 미성년자는 제외됩니다."
   ],
   "title": "지역화폐(거제사랑상품권)",
   "verifiedAt": "2026-12-13"

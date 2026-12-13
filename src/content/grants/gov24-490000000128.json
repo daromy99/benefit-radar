@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 화순군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,22 +19,27 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "❍ 지원기준 : 농어촌버스가 운행되지 않는 마을을 원칙으로 하되, 가장 가까운 버스정류장 또는 읍·면 소재지까지의 실측거리 기준(500m)",
-    "❍ 지원대상 : 65세 이상 노인, 임신부(영유아), 기초수급자, 차상위, 다문화가정",
-    "❍ 지원내용 : 1인당 월 5만원 카드 지급(매월 1일 0시 자동충전, 이월불가), 전용카드와 함께 100원 지불(5만원 초과 시 차액분 본인 부담)"
+  "documents": [
+    "지원신청서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "농어촌버스가 운행되지 않는 마을을 원칙으로 하되, 가장 가까운 버스정류장 또는 읍·면 소재지까지의 실측거리 기준 500m인 곳",
+    "65세 이상 노인",
+    "임신부(영유아)",
+    "기초수급자",
+    "차상위",
+    "다문화가정"
+  ],
+  "enrichedHash": "62b3b88e6ca06f77",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "맘편한100원택시",
   "howToApply": [
-    "방문신청"
+    "주민등록 상 거주하고 있는 해당 읍면에 방문하여 지원신청서 작성"
   ],
   "id": "gov24-490000000128",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -55,9 +60,9 @@
   "sourceId": "490000000128",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 화순군에서 안내하는 지원사업입니다.",
-    "지원 내용: ❍ 지원기준 : 농어촌버스가 운행되지 않는 마을을 원칙으로 하되, 가장 가까운 버스정류장 또는 읍·면 소재지까지의 실측거리 기준(500m)",
-    "신청 기간: 상시신청"
+    "농어촌버스가 운행되지 않는 마을 주민 등을 대상으로 맘편한 100원 택시 사업을 상시신청으로 지원합니다.",
+    "지원대상은 65세 이상 노인, 임신부(영유아), 기초수급자, 차상위, 다문화가정입니다.",
+    "1인당 월 5만원 카드가 지급되며 매월 1일 0시 자동충전되고 이월되지 않습니다."
   ],
   "title": "맘편한 100원 택시",
   "verifiedAt": "2026-12-13"

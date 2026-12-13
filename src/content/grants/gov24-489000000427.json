@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 보성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,19 +18,21 @@
   ],
   "documents": [],
   "eligibility": [
-    "1) 마을회관(중심부)에서 버스승강장까지 거리가 800m이상 되거나",
-    "2) 거리가 700m이상이면서 경사도가 심한 마을의 주민"
+    "마을회관(중심부)에서 버스승강장까지 거리가 800m 이상인 마을의 주민",
+    "거리가 700m 이상이면서 경사도가 심한 마을의 주민"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "214fd798396e6a71",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "군민중심행복택시운행",
   "howToApply": [
-    "신청불필요"
+    "해당 서비스는 신청 없이 자격 대상자에게 자동적으로 제공됩니다.",
+    "관련 조례에 근거하여 해당 읍면 마을별 인원 구간을 설정하여 마을 대표 또는 이장에게 행복택시 이용권을 배부합니다.",
+    "행복택시 이용권 배부는 마을회의를 통해 배부방법을 결정합니다."
   ],
   "id": "gov24-489000000427",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -51,9 +53,9 @@
   "sourceId": "489000000427",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 보성군에서 안내하는 지원사업입니다.",
-    "지원 내용: 1) 마을회관(중심부)에서 버스승강장까지 거리가 800m이상 되거나 2) 거리가 700m이상이면서 경사도가 심한 마을을 대상으로 행복택시 운영",
-    "신청 기간: 상시신청"
+    "보성군은 버스 승강장과의 거리가 멀거나 경사도가 심한 마을을 대상으로 행복택시를 운행합니다.",
+    "마을회관 중심부에서 버스승강장까지 거리가 800m 이상이거나 700m 이상이면서 경사도가 심한 마을의 주민이 지원 대상입니다.",
+    "별도의 신청 절차 없이 자격 대상자에게 자동으로 제공되며, 마을 대표나 이장에게 이용권이 배부됩니다."
   ],
   "title": "보성군 군민중심 행복택시 운행",
   "verifiedAt": "2026-12-13"

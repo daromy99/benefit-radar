@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,21 +16,23 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "신분증"
+  ],
   "eligibility": [
     "전남광주통합특별시에 출생 신고한 가정",
-    "※단, 출생아의 부 또는 모가 출생일 3개월 전부터 시에 주민등록을 두고 거주 해야 함"
+    "출생아의 부 또는 모가 출생일 3개월 전부터 시에 주민등록을 두고 거주해야 함"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d316195fe0e7b69e",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출생가정축하상생카드지원",
   "howToApply": [
-    "방문신청"
+    "주소지 동 행정복지센터 방문신청 (신분증 지참)"
   ],
   "id": "gov24-629000000818",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -52,9 +54,9 @@
   "sourceId": "629000000818",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지급시기 : 첫째아 0세, 둘째아 이상 1세가 되는 날부터 지급",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시에 출생 신고한 가정을 대상으로 출생가정 축하 상생카드를 지원합니다.",
+    "첫째아는 0세, 둘째아 이상은 1세가 되는 날부터 50만 원 권 상생카드 1매를 지급합니다.",
+    "주소지 동 행정복지센터에 방문하여 상시 신청할 수 있습니다."
   ],
   "title": "출생가정 축하 상생카드 지원",
   "verifiedAt": "2026-12-13"

@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 경주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,22 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "경주시에 주민등록을 둔 임부"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a92ae2739e1e529a",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임부산전초음파검사비지원",
   "howToApply": [
-    "방문신청"
+    "관할 보건(지)소 방문 신청"
   ],
   "id": "gov24-505000000116",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +52,9 @@
   "sourceId": "505000000116",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 경주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 초음파 검사 쿠폰(25,000원상당) 2장 지원",
-    "신청 기간: 상시신청"
+    "경상북도 경주시는 경주시에 주민등록을 둔 임부를 대상으로 임부 산전 초음파 검사비 지원 사업을 상시 신청받습니다.",
+    "관내 지정의료기관에서 사용할 수 있는 25,000원 상당의 초음파 검사 쿠폰 2장을 지원합니다.",
+    "신청방법은 관할 보건(지)소를 방문하여 신청하시면 됩니다."
   ],
   "title": "임부 산전 초음파 검사비 지원",
   "verifiedAt": "2026-12-13"

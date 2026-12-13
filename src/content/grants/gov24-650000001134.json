@@ -1,10 +1,10 @@
 {
   "agency": "제주특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,16 +20,17 @@
   "eligibility": [
     "제주특별자치도에 주민등록 된 6~18세"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "8ae273ce9a9d373b",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "제주교통복지카드발급",
   "howToApply": [
-    "기타 온라인신청||직접입력"
+    "온라인신청 : 제주특별자치도 교통복지플랫폼(jeju.forcitizen.kr)에 본인 인증 및 회원 가입",
+    "방문신청 : 도청, 행정시 (제주시, 서귀포시) 방문 시 등본 등의 증빙서류 지참"
   ],
   "id": "gov24-650000001134",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +51,9 @@
   "sourceId": "650000001134",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "제주특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 어린이(6 ~ 12세) ,청소년(13 ~ 18세) 제주도 내 노선 버스 요금 면제(급행, 리무진 포함)",
-    "신청 기간: 상시신청"
+    "제주특별자치도에 주민등록된 6~18세 어린이랑 청소년을 대상으로 합니다.",
+    "제주도 내 노선 버스 요금을 면제해 줍니다.",
+    "온라인 또는 방문을 통해 신청할 수 있습니다."
   ],
   "title": "제주교통복지카드 발급",
   "verifiedAt": "2026-12-13"

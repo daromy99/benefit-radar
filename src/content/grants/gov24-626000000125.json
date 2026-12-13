@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -23,16 +23,24 @@
     "동백전 결제 시민",
     "동백전 결제 가능 지역 소상공인 가맹점"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "65679f6d51e568a0",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "부산시 정책에 따라 변경되며 동백전 홈페이지 및 어플에서 정책 확인 가능합니다.",
+      "q": "캐시백 비율과 한도는 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역화폐동백전",
   "howToApply": [
-    "직접입력"
+    "이용시민 온라인: 동백전 앱",
+    "이용시민 오프라인: 부산은행, 하나은행, 농협",
+    "지역소상공인 온라인: 동백전 앱, 동백전 홈페이지",
+    "지역소상공인 오프라인: 부산은행"
   ],
   "id": "gov24-626000000125",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -53,9 +61,9 @@
   "sourceId": "626000000125",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 부산지역화폐 동백전으로 결제할 경우, 월 캐시백 적용 한도 내에서 일정 비율의 캐시백 지원(부산시 정책에 따라 변경되며 동백전 홈페이지 및 어플에서 정책 확인 가능)",
-    "신청 기간: 상시신청"
+    "부산 지역화폐 동백전으로 결제 시 월 캐시백 한도 내에서 일정 비율의 캐시백을 지원합니다.",
+    "신청 기간은 상시 신청입니다.",
+    "지원 대상은 동백전 결제 시민 및 동백전 결제 가능 지역 소상공인 가맹점입니다."
   ],
   "title": "지역화폐(부산 동백전)",
   "verifiedAt": "2026-12-13"

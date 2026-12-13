@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,21 +16,25 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "농업e지 앱 신청 시 별도 제출 서류 없음",
+    "방문신청 시 검진신청서-개인정보 수집이용 동의서 제출"
+  ],
   "eligibility": [
-    "ㅇ검진대상지 군구에 거주하는 짝수년도 출생한 51세~80세 여성농업인*('26.1.1기준, '46.1.1~'75.12.31.기간 출생자 중 짝수년도 출생자)",
+    "검진대상지 군구에 거주하는 짝수년도 출생한 51세~80세 여성농업인 ('26.1.1 기준, '46.1.1~'75.12.31 기간 출생자 중 짝수년도 출생자)",
     "「농어업경영체 육성 및 지원에 관한 법률」제4조에 따른 농업경영체 등록 경영주 또는 공동경영주, 경영주 외 농업종사자로 등록되어있는 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "0e2d4b9cd87e0642",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "여성농업인특수건강검진",
   "howToApply": [
-    "방문신청||직접입력"
+    "방문신청: 읍/면/동 주민센터로 방문 후 신청서 작성",
+    "농업e지 앱 신청: 검진대상자가 농업e지 앱을 통해 신청"
   ],
   "id": "gov24-628000000761",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -51,9 +55,9 @@
   "sourceId": "628000000761",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ㅇ건강검진 서비스 제공",
-    "신청 기간: 상시신청"
+    "인천광역시에서 여성농업인 특수건강검진 지원사업을 상시 신청받습니다.",
+    "검진 대상은 검진대상지 군구에 거주하며 '46.1.1부터 '75.12.31 기간 중 짝수년도에 출생한 51세~80세 여성농업인입니다.",
+    "근골격계, 심혈관계, 골절손상위험도, 폐활량, 농약중독 검진 및 예방교육 서비스를 제공합니다."
   ],
   "title": "여성농업인 특수건강검진",
   "verifiedAt": "2026-12-13"

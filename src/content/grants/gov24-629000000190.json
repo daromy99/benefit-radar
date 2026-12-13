@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,39 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "주소지가 (구)광주광역시인 장애인활동지원 국비 수급자(6세 이상 65세 미만) 중 장애정도가 심한 장애인으로 장애인활동지원 종합점수 1구간~10구간 및 개인 특성에 따라 선정"
+  "documents": [
+    "사회보장급여(사회서비스이용권)신청서",
+    "사회서비스 전용 국민행복카드 발급 신청서",
+    "건강보험증 사본",
+    "통장사본",
+    "장애인활동지원 시 추가(자체)사업 지원 신청서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "주소지가 (구)광주광역시인 장애인활동지원 국비 수급자",
+    "6세 이상 65세 미만인 자",
+    "장애정도가 심한 장애인",
+    "장애인활동지원 종합점수 1구간~10구간 및 개인 특성에 해당하는 자"
+  ],
+  "enrichedHash": "a8b7433d22a72ac2",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청으로 진행됩니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "개인부담금은 없습니다.",
+      "q": "개인부담금이 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인활동지원시추가지원자체",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "거주지 관할 읍면동 주민센터 방문 신청",
+    "복지로 사이트(https://www.bokjiro.go.kr)를 통한 온라인 신청"
   ],
   "id": "gov24-629000000190",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -51,9 +70,9 @@
   "sourceId": "629000000190",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원유형 및 지원인원 : ①시자체 지원 (710명), ②24시간 지원 (27명), ③HSC 지원 (3명)",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시에서 장애인활동지원 국비 수급자를 대상으로 추가지원을 상시 접수합니다.",
+    "지원 유형은 시자체 지원, 24시간 지원, HSC 지원으로 나뉘며 종합점수 및 개인 특성에 따라 차등 지원됩니다.",
+    "거주지 관할 읍면동 주민센터 방문 또는 복지로 사이트를 통해 온라인으로 신청할 수 있습니다."
   ],
   "title": "장애인활동지원 시 추가지원(자체)",
   "verifiedAt": "2026-12-13"

@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 무안군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,31 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "만75세이상 무안군 거주 어르신"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "만 75세 이상 무안군 거주 어르신"
+  ],
+  "enrichedHash": "eca5a1fe0817d4d5",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "1인당 연 14매가 지급되며, 1매당 5,000원입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "읍면사무소에 방문하여 수령하는 방식으로 방문 신청합니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "노인목욕비및이미용지원",
   "howToApply": [
-    "방문신청"
+    "읍면사무소 방문"
   ],
   "id": "gov24-495000000435",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -52,9 +63,9 @@
   "sourceId": "495000000435",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 무안군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 1인당 연 14매 지급(1매당 5,000원)",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시 무안군에서 만 75세 이상 어르신을 대상으로 노인 목욕비 및 이·미용비를 지원합니다.",
+    "1인당 연간 총 14매(상반기 7매, 하반기 7매)의 이용권을 지급하며, 1매당 금액은 5,000원입니다.",
+    "신청 기간은 상시 신청 가능하며, 읍면사무소에 방문하여 수령할 수 있습니다."
   ],
   "title": "노인 목욕비 및 이·미용 지원",
   "verifiedAt": "2026-12-13"

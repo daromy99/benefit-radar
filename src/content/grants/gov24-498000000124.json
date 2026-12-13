@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 장성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,21 +18,27 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "제출서류 없음"
+  ],
   "eligibility": [
-    "만65세이상 노인(시설입소자 및 장기입원자 등 제외)",
+    "만 65세이상 노인",
     "지급기준일 현재 장성군에 주민등록을 두거나 영주의 체류자격을 취득하여 거주하는 자"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "enrichedHash": "0a1170f290d1a99b",
+  "exclusions": [
+    "시설입소자 및 장기입원자 등"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "어르신효도권지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "별도 신청접수 없음",
+    "반기별 초 1일기준 만65세이상 대상자 명부 출력 후 대상자 확정"
   ],
   "id": "gov24-498000000124",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -53,9 +59,9 @@
   "sourceId": "498000000124",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 장성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 사업내용 : 1인당 연300천원 바우처카드 지원",
-    "신청 기간: 상시신청"
+    "장성군은 만 65세 이상 노인에게 1인당 연 300천원의 바우처카드를 지원합니다.",
+    "지급기준일 현재 장성군에 주민등록을 두거나 영주의 체류자격을 취득하여 거주하는 자가 대상입니다.",
+    "별도의 개인 신청 절차 없이 대상자 명부를 통해 확정됩니다."
   ],
   "title": "어르신 효도권 지원",
   "verifiedAt": "2026-12-13"

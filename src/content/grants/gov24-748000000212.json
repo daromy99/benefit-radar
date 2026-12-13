@@ -1,10 +1,10 @@
 {
   "agency": "울산광역시교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,31 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "ㅇ 유, 초, 중, 고 특수교육대상학생 중 치료·재활서비스 지원 대상자로 선정된 자"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "유, 초, 중, 고 특수교육대상학생 중 치료·재활서비스 지원 대상자로 선정된 자"
+  ],
+  "enrichedHash": "ed1f3aa499748d71",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "월 160,000원까지 전자카드로 결제할 수 있습니다.",
+      "q": "얼마까지 지원받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "특수교육대상자치료재활서비스비지원",
   "howToApply": [
-    "직접입력"
+    "재학중인 학교(유치원)에 신청서 및 관련서류 제출"
   ],
   "id": "gov24-748000000212",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +61,9 @@
   "sourceId": "748000000212",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "울산광역시교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ㅇ 특수교육대상학생이 치료·재활서비스 제공기관(가맹점)에서 치료·재활서비스를 지원받고 월 160,000원까지 전자카드로 결제",
-    "신청 기간: 상시신청"
+    "특수교육대상학생에게 치료·재활서비스비를 지원하는 사업입니다.",
+    "치료·재활서비스 제공기관에서 월 160,000원까지 전자카드로 결제할 수 있습니다.",
+    "재학 중인 학교나 유치원에 신청서 및 관련 서류를 제출하여 신청합니다."
   ],
   "title": "특수교육대상자 치료·재활서비스비 지원",
   "verifiedAt": "2026-12-13"

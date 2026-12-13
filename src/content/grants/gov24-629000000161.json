@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,24 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "(신청자격) 18세 이상 65세 미만의 「장애인복지법」상 등록된 지적 및 자폐성 장애인",
-    "(지원대상) ①도전행동이 심하고, 일상생활 수행능력, 의사소통 능력에 심각한 제약을 가지고 있으며, ②개인 및 사회환경 특성에 따른 지원 필요도도 강해서 통합돌봄이 필요한 발달장애인",
-    "통합돌봄서비스 대상자 선정조사표에 따른 방문조사 및 서비스 심의위원회 심의‧의결에 따라 서비스 대상자 선정"
+  "documents": [
+    "최중증 발달장애인 통합돌봄서비스 이용(변경)신청서 (읍면동 행정복지센터 문의)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "18세 이상 65세 미만의 「장애인복지법」상 등록된 지적 및 자폐성 장애인",
+    "도전행동이 심하고 일상생활 수행능력과 의사소통 능력에 심각한 제약을 가진 분",
+    "개인 및 사회환경 특성에 따른 지원 필요도가 강해서 통합돌봄이 필요한 발달장애인"
+  ],
+  "enrichedHash": "0e83aba0f1c7e97a",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "최중증발달장애인통합돌봄서비스지원",
   "howToApply": [
-    "방문신청"
+    "주민센터 방문 신청"
   ],
   "id": "gov24-629000000161",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -53,9 +55,9 @@
   "sourceId": "629000000161",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: o 장애 정도와 지원 필요도 등을 고려하여 3가지 서비스 중 적합한 서비스에 배치하여 1:1 맞춤형 서비스 제공",
-    "신청 기간: 상시신청"
+    "최중증발달장애인을 위한 맞춤형 통합돌봄서비스가 상시 지원됩니다.",
+    "18세 이상 65세 미만의 등록된 지적 및 자폐성 장애인 중 통합돌봄이 필요한 분이 대상입니다.",
+    "방문조사와 심의위원회 심의·의결을 거쳐 대상자로 선정됩니다."
   ],
   "title": "최중증발달장애인 통합돌봄서비스 지원",
   "verifiedAt": "2026-12-13"

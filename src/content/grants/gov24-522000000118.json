@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 칠곡군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,32 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "상품권 구매자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "479ff9f338fb8a28",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "지류는 판매대행 금융기관 방문을 통해, 카드는 지역상품권 chak 앱 및 판매대행 금융기관을 통해 신청할 수 있습니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역사랑상품권칠곡사랑상품권",
   "howToApply": [
-    "방문신청||직접입력"
+    "지류: 판매대행 금융기관 방문 신청",
+    "카드: 지역상품권 chak 앱 및 판매대행 금융기관 신청"
   ],
   "id": "gov24-522000000118",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +62,9 @@
   "sourceId": "522000000118",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 칠곡군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 칠곡사랑상품권(지역사랑상품권) 발행 및 포인트 지급",
-    "신청 기간: 상시신청"
+    "경상북도 칠곡군에서 칠곡사랑상품권을 발행하고 포인트를 지급합니다.",
+    "상품권 구매자를 대상으로 상시 신청을 받고 있습니다.",
+    "방문 또는 어플을 통해 신청할 수 있습니다."
   ],
   "title": "지역사랑상품권(칠곡사랑상품권)",
   "verifiedAt": "2026-12-13"

@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -23,16 +23,25 @@
     "완화 의료 전문 기관 및 일반 병원에서 의뢰 되는 대상자",
     "부산광역시 시·군·구 및 민간 사회 복지 기관에서 의뢰한 대상자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a315cbe10c901953",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "신체적·심리적·영적·임종·사별가족 돌봄, 물품지원, 사례관리를 통한 맞춤형 지역사회 자원연계, 비약물적 증상완화를 위한 다양한 프로그램, 웰-다잉 문화확산을 위한 지역사회 교육 및 홍보사업 등이 제공됩니다.",
+      "q": "어떤 서비스가 제공되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "호스피스완화케어센터운영",
   "howToApply": [
-    "직접입력"
+    "보건소 상담 및 접수"
   ],
   "id": "gov24-626000000667",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -53,9 +62,9 @@
   "sourceId": "626000000667",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 부산광역시 호스피스완화케어센터(부산가톨릭대학교 산학협력단)",
-    "신청 기간: 상시신청"
+    "부산광역시 호스피스·완화케어센터 운영 사업은 상시신청으로 진행됩니다.",
+    "호스피스완화간호사를 통한 방문 간호서비스 및 다양한 돌봄 서비스를 제공합니다.",
+    "보건소 상담 및 접수를 통해 신청할 수 있습니다."
   ],
   "title": "부산광역시 호스피스·완화케어센터 운영",
   "verifiedAt": "2026-12-13"

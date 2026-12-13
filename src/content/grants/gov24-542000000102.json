@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 고성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,23 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "「고성군 행복택시 운행에 관한 조례」별지 제1호서식의 신청서"
+  ],
   "eligibility": [
     "행복택시 운행 지정 마을에 주소지가 등록되어 있으며 실제 거주하는 주민"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "3fe357e2ea3db4f5",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "행복택시운행지원",
   "howToApply": [
-    "방문신청"
+    "대중교통 소외지역의 마을대표자(이장)가 주민들의 의견을 모읍니다.",
+    "신청서를 작성하여 관할 읍·면사무소에 신청합니다."
   ],
   "id": "gov24-542000000102",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +53,9 @@
   "sourceId": "542000000102",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 고성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 농어촌버스 이용이 어려운 마을 가운데 신청에 따라 내부검토 후 행복택시 운행 마을 지정",
-    "신청 기간: 상시신청"
+    "경상남도 고성군에서 농어촌버스 이용이 어려운 마을을 대상으로 행복택시 운행 지원 사업을 상시 신청받습니다.",
+    "행복택시 운행 지정 마을의 실제 거주 주민은 1회 이용 시 정해진 목적지까지 1,200원에 택시를 이용할 수 있습니다.",
+    "대중교통 소외지역의 마을대표자(이장)가 주민 의견을 모아 관할 읍·면사무소에 신청할 수 있습니다."
   ],
   "title": "고성군 행복택시 운행 지원",
   "verifiedAt": "2026-12-13"

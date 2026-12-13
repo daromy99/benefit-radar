@@ -1,10 +1,10 @@
 {
   "agency": "경상남도교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,42 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "특수교육대상자로 선정된 유·초·중·고·특수학교에 재학중인 학생(특수학교 전공과 학생 제외)"
+  "documents": [
+    "학교에서 제공된 신청서",
+    "가족관계증빙서류 (주민등록등본, 가족관계증명서 등)",
+    "특기적성교육기관 사업자등록증 사본"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "eligibility": [
+    "특수교육대상자로 선정된 유·초·중·고·특수학교에 재학중인 학생"
+  ],
+  "enrichedHash": "59d141df731a0ea4",
+  "exclusions": [
+    "특수학교 전공과 학생",
+    "저소득층 방과후학교 자유수강권 수혜학생"
+  ],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "1인당 월 12만원 한도 내 특기적성교육비가 지원됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "예·체능, 직업관련 학원 및 교습소 등에서 사용할 수 있습니다.",
+      "q": "전자카드는 어디서 사용할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "특수교육대상자특기적성교육비지원",
   "howToApply": [
-    "방문신청"
+    "학교에서 제공된 신청서 작성",
+    "가족관계증빙서류 및 특기적성교육기관 사업자등록증 사본 준비",
+    "학교로 방문하여 제출"
   ],
   "id": "gov24-901000000007",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +72,9 @@
   "sourceId": "901000000007",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 특수교육대상자 특기적성교육비 전자카드 지원",
-    "신청 기간: 상시신청"
+    "경상남도교육청에서 특수교육대상자 특기적성교육비를 전자카드로 지원합니다.",
+    "지원대상은 유·초·중·고·특수학교에 재학 중인 학생이며, 1인당 월 12만 원 한도 내에서 지원합니다.",
+    "신청 기간은 상시 신청이며, 학교로 방문하여 신청할 수 있습니다."
   ],
   "title": "특수교육대상자 특기적성교육비 지원",
   "verifiedAt": "2026-12-13"

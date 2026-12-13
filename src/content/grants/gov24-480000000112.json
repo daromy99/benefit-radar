@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 목포시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,45 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "상품권 구매 시민 전체"
+  "documents": [
+    "해당없음",
+    "신청서",
+    "신분증",
+    "사업자등록증",
+    "위임장(대리인 해당 시)"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "eligibility": [
+    "상품권 구매 시민 전체",
+    "민법상 성년(만 19세 이상)",
+    "목포시 관내 사업자 등록을 낸 사업체(대규모 점포, 유흥 및 사행업 제외)"
+  ],
+  "enrichedHash": "028355b0a421ca6e",
+  "exclusions": [
+    "대리구매 불가",
+    "목포사랑상품권 가맹점주 구매불가",
+    "대규모 점포, 유흥 및 사행업"
+  ],
+  "faq": [
+    {
+      "a": "개인 1인당 월 70만 원(모바일+지류 20만 원, 카드 50만 원), 법인 반기별 1,000만원입니다.",
+      "q": "구매한도는 어떻게 되나요?"
+    },
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역화폐목포사랑상품권",
   "howToApply": [
-    "방문신청"
+    "본인신분증 지참",
+    "지류형: 53개 금융기관(관내 농협, 광주은행, 신협, 새마을금고, 축협, 수협 등) 방문",
+    "카드형: 광주은행 방문 및 온라인 신청",
+    "모바일형: 지역상품권 Chak 앱 이용",
+    "사업체 등록: 목포시 지역경제과, 동 행정복지센터 방문"
   ],
   "id": "gov24-480000000112",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +75,9 @@
   "sourceId": "480000000112",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 목포시에서 안내하는 지원사업입니다.",
-    "지원 내용: 발행유형 : 3종(지류형, 모바일형, 카드형)",
-    "신청 기간: 상시신청"
+    "목포시는 지류형, 모바일형, 카드형 3종의 목포사랑상품권을 발행합니다.",
+    "상품권 구매 시민 전체를 대상으로 할인율 10%를 제공합니다.",
+    "신청 기간은 상시신청이며, 유형별로 금융기관 방문, 온라인, Chak 앱을 통해 신청할 수 있습니다."
   ],
   "title": "지역화폐(목포사랑상품권)",
   "verifiedAt": "2026-12-13"

@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,24 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "인천시민, 관내 소상공인"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "인천시민",
+    "관내 소상공인"
+  ],
+  "enrichedHash": "9ecc72a2b2ec1ba4",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역사랑상품권인천사랑상품권",
   "howToApply": [
-    "직접입력"
+    "스마트폰에서 인천e음 앱을 다운로드 한 후, 회원가입 진행",
+    "절차에 따라 '카드신청' 후 카드등록"
   ],
   "id": "gov24-628000000139",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -52,9 +56,9 @@
   "sourceId": "628000000139",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 인천사랑상품권(인천e음) 사용 시 월 30만원 한도 내 10% (인천시 정책에 따라 변동 가능)",
-    "신청 기간: 상시신청"
+    "인천사랑상품권(인천e음) 사용 시 월 30만원 한도 내 10% 혜택을 제공합니다.",
+    "인천시민과 관내 소상공인을 대상으로 하는 사업입니다.",
+    "스마트폰 인천e음 앱을 다운로드하여 신청할 수 있습니다."
   ],
   "title": "지역사랑상품권(인천사랑상품권)",
   "verifiedAt": "2026-12-13"

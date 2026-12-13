@@ -1,10 +1,10 @@
 {
   "agency": "경기도 광주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,21 +18,28 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "지원 대상 : 광주시에 주민등록을 둔 18~39세 청년 구직자(고교 졸업 예정자 포함)",
-    "광주시 소재 대학교에 재학(휴학) 중인 취업준비생 / 고용24에 구직등록되어 있는 구직청년"
+  "documents": [
+    "대상자 확인 서류(필수) - 광주시 거주자: 주민등록 초본",
+    "대상자 확인 서류(필수) - 광주시 소재 대학교 재(휴)학생: 재(휴)학증명서 또는 학생증 사본",
+    "정장 대여 신청 시: 실제 면접을 보는 회사명, 면접일을 확인할 수 있는 서류(문자, 이메일 등) 또는 전화로 면접 통보 시 취업 지원 사실을 확인할 수 있는 서류(입사지원서 등)",
+    "증명사진 촬영 신청 시 또는 정장 대여 원할 시 첫 1회: 고용24 구직등록확인증(구직등록번호 16자리)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "광주시에 주민등록을 둔 18~39세 청년 구직자(고교 졸업 예정자 포함)",
+    "광주시 소재 대학교에 재학(휴학) 중인 취업준비생",
+    "고용24에 구직등록되어 있는 구직청년"
+  ],
+  "enrichedHash": "502667d70748cd64",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "꿈이룸프로젝트",
   "howToApply": [
-    "기타 온라인신청"
+    "온라인 신청",
+    "일자리플랫폼 잡아바 (http://apply.jobaba.net) 이용"
   ],
   "id": "gov24-554000000174",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -53,9 +60,9 @@
   "sourceId": "554000000174",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 광주시에서 안내하는 지원사업입니다.",
-    "지원 내용: >",
-    "신청 기간: 상시신청"
+    "경기도 광주시는 광주시 거주 및 소재 대학 청년 구직자를 위한 꿈이룸프로젝트를 운영합니다.",
+    "면접 정장 무료 대여 및 취업용 증명사진 무료촬영을 지원합니다.",
+    "신청방법은 온라인 일자리플랫폼 잡아바에서 상시신청이 가능합니다."
   ],
   "title": "광주시 꿈이룸프로젝트",
   "verifiedAt": "2026-12-13"

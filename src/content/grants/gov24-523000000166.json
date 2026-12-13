@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 예천군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-13",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,33 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "임신확인서 또는 산모수첩",
+    "주민등록등본"
+  ],
   "eligibility": [
     "주민등록상 관내 주소를 둔 임신부 등록자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d71f0a75344a96e3",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "초음파 검사 쿠폰 1인 5매를 지원합니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임신부초음파검사쿠폰지원",
   "howToApply": [
-    "방문신청"
+    "온라인 신청: 정부24 (www.gov.kr)",
+    "방문 신청: 관할 보건소 방문 (구비서류: 주민등록등본 지참)"
   ],
   "id": "gov24-523000000166",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-13",
   "lifecycle": "active",
@@ -50,9 +63,9 @@
   "sourceId": "523000000166",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 예천군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 주민등록상 관내 주소를 둔 임신부 등록자를 대상으로 초음파 검사 쿠폰 1인 5매 지원",
-    "신청 기간: 상시신청"
+    "경상북도 예천군에서 관내 임신부를 대상으로 초음파검사 쿠폰을 지원합니다.",
+    "주민등록상 관내 주소를 둔 임신부 등록자라면 상시로 신청할 수 있습니다.",
+    "지원 대상자에게는 초음파 검사 쿠폰이 1인당 5매 지급됩니다."
   ],
   "title": "임신부 초음파검사 쿠폰 지원",
   "verifiedAt": "2026-12-13"
