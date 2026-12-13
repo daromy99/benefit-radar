@@ -22,7 +22,7 @@ const { entry, all } = Astro.props;
 const g = entry.data;
 const { Content } = await render(entry);
 const path = `/guides/${entry.id}`;
-const crumbs = [{ name: '홈', href: '/' }, { name: '지원금 가이드', href: '/guides' }, { name: g.title }];
+const crumbs = [{ name: '홈', href: '/' }, { name: '생활·환급 가이드', href: '/guides' }, { name: g.title }];
 
 const today = todayKST();
 const listed = (await loadAllGrants()).filter(isListed).map(toIndexItem);

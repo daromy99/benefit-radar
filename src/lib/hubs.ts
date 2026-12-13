@@ -141,6 +141,27 @@ export function hubName(hub: Hub): string {
 export function provinceLabel(p: Province): string {
   return REGION_HUBS.find((h) => h.name === p)!.label;
 }
+/**
+ * 특정 지역 전용 가이드 — slug → 그 지역 이름.
+ * 지역 허브 페이지에서는 해당 지역(또는 그 상위 시·도)에서만 노출한다.
+ * 지역 전용 가이드를 새로 추가하면 여기에도 넣는다.
+ */
+export const GUIDE_REGION_SCOPE: Record<string, string> = {
+  'suwon-city-safety-insurance-guide': '수원시',
+  'yeoncheon-citizen-safety-insurance': '연천군',
+};
+
+/** 가이드가 이 지역 허브에 어울리는가 (지역 전용 가이드는 그 지역·상위 시·도에서만). */
+export function guideMatchesRegion(slug: string, regionName: string, parentName?: string): boolean {
+  const scope = GUIDE_REGION_SCOPE[slug];
+  if (!scope) return true;
+  if (scope === regionName || scope === parentName) return true;
+  // '경기도'(label)와 '경기'(name)를 같이 받아 준다.
+  const province = REGION_HUBS.find((h) => h.name === regionName || h.label === regionName)?.name ?? regionName;
+  const city = CITY_HUBS.find((c) => c.name === scope);
+  return !!city && city.parent === province;
+}
+
 /** 같은 시·도의 다른 시·군 허브 (정의 순서로 이어 붙여 최대 n개). */
 export function siblingCities(city: CityHub, n = 6): CityHub[] {
   const same = CITY_HUBS.filter((c) => c.parent === city.parent);

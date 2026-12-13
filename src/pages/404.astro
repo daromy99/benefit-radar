@@ -2,13 +2,20 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 ---
 
-<BaseLayout title="페이지를 찾을 수 없습니다" path="/404" noindex>
+<BaseLayout
+  title="페이지를 찾을 수 없습니다"
+  description="요청하신 페이지를 찾을 수 없습니다. 혜택레이더에서 지원금·숨은 환급금·생활혜택을 다시 찾아보세요."
+  path="/404"
+  noindex
+>
   <main class="container-x py-16 text-center">
     <h1 class="text-3xl font-extrabold">페이지를 찾을 수 없습니다</h1>
     <p class="mt-3 text-muted">주소가 바뀌었거나 삭제된 페이지일 수 있어요.</p>
     <div class="mt-6 flex flex-wrap justify-center gap-2">
       <a class="btn btn-primary" href="/">지원금 찾기</a>
       <a class="btn btn-secondary" href="/refunds">숨은 환급금</a>
+      <a class="btn btn-secondary" href="/guides">생활·환급 가이드</a>
+      <a class="btn btn-secondary" href="/regions">지역·대상별 찾기</a>
     </div>
   </main>
 </BaseLayout>

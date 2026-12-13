@@ -10,7 +10,11 @@ import { absoluteUrl } from '../../lib/site';
 
 const guides = sortGuides(await getCollection('guides'));
 const groups = GUIDE_CATEGORIES.map((c) => ({ category: c, items: guides.filter((g) => g.data.category === c) })).filter((g) => g.items.length > 0);
-const crumbs = [{ name: '홈', href: '/' }, { name: '지원금 가이드' }];
+const refundCount = (await getCollection('refunds')).length;
+const PAGE_TITLE = '생활·환급 가이드';
+const crumbs = [{ name: '홈', href: '/' }, { name: PAGE_TITLE }];
+const description =
+  '지원금 신청 전에 알아야 할 자격 함정·서류 체크리스트부터 카드포인트·건강검진·공과금 감면 같은 생활혜택, 숨은 환급금 찾는 순서까지 주제별로 정리했습니다.';
 const itemList = {
   '@context': 'https://schema.org',
   '@type': 'ItemList',
@@ -19,17 +23,31 @@ const itemList = {
 ---
 
 <BaseLayout
-  title="지원금 가이드"
-  description="신혼·출산·청년·1인가구·소상공인·프리랜서까지, 지원금을 신청하기 전에 알아야 할 자격 함정과 서류 체크리스트를 실제 사례와 함께 정리한 가이드 모음입니다."
+  title={PAGE_TITLE}
+  description={description}
   path="/guides"
-  jsonLd={[breadcrumbLd([{ name: '홈', path: '/' }, { name: '지원금 가이드', path: '/guides' }]), itemList]}
+  jsonLd={[breadcrumbLd([{ name: '홈', path: '/' }, { name: PAGE_TITLE, path: '/guides' }]), itemList]}
 >
   <Breadcrumbs items={crumbs} />
   <main class="container-x py-6">
-    <h1 class="text-2xl sm:text-3xl font-extrabold">지원금 가이드</h1>
+    <h1 class="text-2xl sm:text-3xl font-extrabold">{PAGE_TITLE}</h1>
     <p class="mt-2 text-muted">
-      공고문만 읽어서는 알기 어려운 탈락 사유, 신청 전 준비 서류, 실제 적용 사례를 생활 주제별로 풀어 썼습니다. 글마다 관련 지원사업과 공식 조회처로 바로 이동할 수 있습니다.
+      공고문만 읽어서는 알기 어려운 탈락 사유와 준비 서류, 카드포인트·건강검진·공과금 감면처럼 놓치기 쉬운 생활혜택, 숨은 환급금 찾는 순서를 생활 주제별로 풀어 썼습니다. 글마다 관련 지원사업과 공식 조회처로 바로 이동할 수 있습니다. (총 {guides.length}편)
     </p>
+
+    <nav aria-label="주제별 바로가기" class="mt-4">
+      <ul class="flex flex-wrap gap-2">
+        {
+          groups.map((g) => (
+            <li>
+              <a href={`#cat-${g.category}`} class="chip no-underline inline-flex items-center">
+                {g.category} <span class="ml-1 text-xs text-muted">{g.items.length}</span>
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </nav>
 
     {
       groups.map((g) => (
@@ -51,6 +69,18 @@ const itemList = {
         </section>
       ))
     }
+
+    <section class="mt-10" aria-labelledby="guides-more-h">
+      <h2 id="guides-more-h" class="section-title">기간 제한 없이 조회하는 숨은 환급금</h2>
+      <p class="text-sm text-muted">
+        통신비 미환급액·카드포인트·건강보험료·국세·지방세처럼 신청 시효가 지나면 사라지는 돈은 1년에 한 번씩 조회하는 게 좋습니다. 가이드에서 확인한 뒤 공식 조회처로 바로 이동하세요.
+      </p>
+      <p class="mt-3 flex flex-wrap gap-2 text-sm font-semibold">
+        <a href="/refunds" class="chip no-underline inline-flex items-center">숨은 환급금 {refundCount}종 모음 →</a>
+        <a href="/regions" class="chip no-underline inline-flex items-center">지역별 지원금 보기 →</a>
+        <a href="/targets" class="chip no-underline inline-flex items-center">대상별 지원금 보기 →</a>
+      </p>
+    </section>
 
     <div class="mt-10"><Disclaimer /></div>
   </main>

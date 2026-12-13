@@ -99,6 +99,28 @@ describe('llms.txt', () => {
     expect(out).toContain('접수 가능·예정 공고 4건');
   });
 
+  it('지역·대상 허브와 생활·환급 가이드 섹션을 넣고, 없으면 생략한다', () => {
+    const base = input();
+    expect(buildLlmsTxt(base)).not.toContain('## 지역·대상별 찾기');
+    expect(buildLlmsTxt(base)).not.toContain('## 생활·환급 가이드');
+
+    const out = buildLlmsTxt(
+      input({
+        hubs: [
+          { label: '지역별 지원금', path: '/regions' },
+          { label: '서울특별시 지원금', path: '/regions/seoul' },
+        ],
+        guides: [
+          { slug: 'card-points-cashout-guide', data: { title: '카드포인트 현금화', description: '카드사 포인트를 계좌로 받는 방법입니다.', category: '세금·환급' } },
+        ],
+      }),
+    );
+    expect(out).toContain('## 지역·대상별 찾기');
+    expect(out).toContain(`[서울특별시 지원금](${SITE}/regions/seoul)`);
+    expect(out).toContain('## 생활·환급 가이드 (1편)');
+    expect(out).toContain(`[카드포인트 현금화](${SITE}/guides/card-points-cashout-guide): 카드사 포인트를 계좌로 받는 방법입니다.`);
+  });
+
   it('draft 환급금은 제외하고 verified 는 order 순서로 포함한다', () => {
     const out = buildLlmsTxt(
       input({

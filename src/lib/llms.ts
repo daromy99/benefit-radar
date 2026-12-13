@@ -12,6 +12,15 @@ export interface LlmsRefund {
   body: string;
 }
 
+export interface LlmsGuide {
+  slug: string;
+  data: { title: string; description: string; category: string };
+}
+export interface LlmsHubLink {
+  label: string;
+  path: string;
+}
+
 export interface LlmsInput {
   siteUrl: string;
   /** KST YYYY-MM-DD */
@@ -19,6 +28,10 @@ export interface LlmsInput {
   preview: boolean;
   refunds: LlmsRefund[];
   grants: Grant[];
+  /** 생활·환급 가이드 (정렬된 순서). 없으면 섹션을 빼고 기존과 동일하게 만든다. */
+  guides?: LlmsGuide[];
+  /** 지역·대상 허브 링크 (/regions·/targets 및 하위 허브). */
+  hubs?: LlmsHubLink[];
 }
 
 const REPRESENTATIVE_LIMIT = 5;
@@ -107,6 +120,25 @@ function mcpSection(input: LlmsInput): string[] {
   ];
 }
 
+/** 지역·대상 허브와 생활·환급 가이드 — AI 크롤러가 갈래를 바로 찾도록. */
+function exploreSections(input: LlmsInput): string[] {
+  const site = base(input);
+  const lines: string[] = [];
+  if (input.hubs && input.hubs.length > 0) {
+    lines.push('## 지역·대상별 찾기');
+    for (const h of input.hubs) lines.push(`- ${link(h.label, `${site}${h.path}`)}`);
+    lines.push('');
+  }
+  if (input.guides && input.guides.length > 0) {
+    lines.push(`## 생활·환급 가이드 (${input.guides.length}편)`);
+    for (const g of input.guides) {
+      lines.push(`- ${link(g.data.title, `${site}/guides/${g.slug}`)}: ${oneLine(g.data.description)}`);
+    }
+    lines.push('');
+  }
+  return lines;
+}
+
 function principles(): string[] {
   return [
     '## 이용 원칙',
@@ -155,7 +187,9 @@ export function buildLlmsTxt(input: LlmsInput): string {
   }
   lines.push('');
 
-  lines.push(...mcpSection(input), ...principles(), '## 더 보기');
+  lines.push(...exploreSections(input), ...mcpSection(input), ...principles(), '## 더 보기');
+  lines.push(`- ${link('생활·환급 가이드 전체', `${site}/guides`)}`);
+  lines.push(`- ${link('지역별 지원금', `${site}/regions`)} · ${link('대상별 지원금', `${site}/targets`)}`);
   lines.push(`- ${link('전체 텍스트 버전', `${site}/llms-full.txt`)}`);
   lines.push(`- ${link('사이트맵', `${site}/sitemap-index.xml`)}`);
   return lines.join('\n') + '\n';
@@ -212,6 +246,6 @@ export function buildLlmsFullTxt(input: LlmsInput): string {
     if (g.benefit.amountText) parts.push(`금액: ${oneLine(g.benefit.amountText)}`);
     lines.push(`- ${parts.join(' · ')}`);
   }
-  lines.push('', ...mcpSection(input), ...principles());
+  lines.push('', ...exploreSections(input), ...mcpSection(input), ...principles());
   return lines.join('\n') + '\n';
 }
