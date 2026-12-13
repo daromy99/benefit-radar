@@ -31,3 +31,5 @@ jobs:
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           # 저장소 쓰기 권한이 있는 봇(AI 비서 GitHub App 등)도 허용. 권한 없는 외부인은 액션 기본 검사로 계속 차단.
           allowed_bots: "*"
+          claude_args: |
+            --allowedTools "Edit,Write,MultiEdit,Bash(pnpm:*),Bash(npm:*),Bash(git:*)"
