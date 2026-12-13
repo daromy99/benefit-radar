@@ -1,10 +1,10 @@
 {
   "agency": "서민금융진흥원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-14",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -21,18 +21,30 @@
   "eligibility": [
     "전국민"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "03d408506c2ed885",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "교육 대상 인원 20명 이상 시 개설 가능합니다.",
+      "q": "방문교육이나 온택트 기관교육 신청 시 최소 인원 기준이 있나요?"
+    },
+    {
+      "a": "해당없음입니다.",
+      "q": "구비서류가 따로 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "서민금융진흥원금융교육",
   "howToApply": [
-    "기타 온라인신청"
+    "교육수요기관이 금융교육포털(edu.kinfa.or.kr)에서 원하는 주제로 교육신청 후 수강",
+    "온라인교육 : 금융교육포털에 접속 후, 무료 수강(PC, 모바일 모두 이용 가능)",
+    "방문교육 : 강사가 방문하여 교육 실시 (단, 교육 대상 인원 20명 이상 시 개설 가능)",
+    "온택트교육 : 강사가 화상강의시스템 또는 메타버스 플랫폼을 통해 실시간 금융교육 (공개교육 또는 기관교육 신청)"
   ],
   "id": "gov24-B55370100033",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-13",
+  "lastSeenAt": "2026-12-14",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +63,10 @@
   "sourceId": "B55370100033",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서민금융진흥원에서 안내하는 지원사업입니다.",
-    "지원 내용: (재무설계) 재무설계 필요성, 재무설계 방법, 연령대별 재무설계 등",
-    "신청 기간: 상시신청"
+    "서민금융진흥원에서 전국민을 대상으로 상시 금융교육을 지원합니다.",
+    "재무설계, 저축과 소비, 부채관리, 신용관리, 금융사기예방 등 다양한 주제의 교육이 제공됩니다.",
+    "신청방법은 금융교육포털(edu.kinfa.or.kr)에서 원하는 주제로 교육신청 후 수강할 수 있습니다."
   ],
   "title": "서민금융진흥원 금융교육",
-  "verifiedAt": "2026-12-13"
+  "verifiedAt": "2026-12-14"
 }

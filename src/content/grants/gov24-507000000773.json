@@ -1,9 +1,9 @@
 {
   "agency": "경상북도 안동시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
+    "generated": true,
+    "generatedAt": "2026-12-14",
+    "grounded": true,
     "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
@@ -16,22 +16,37 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "안동시민"
+  "documents": [
+    "신분증"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "안동시민",
+    "보건소에 내소하기 힘든 관내 사업체 및 생활터 (기관 및 단체 장이 신청한 경우)",
+    "관내 유치원, 어린이집, 초중고등학교",
+    "관내 중,고등학교"
+  ],
+  "enrichedHash": "7fb96c09769598a5",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "보건소 금연클리닉(전화 054)840-5893,5963)으로 전화 후 방문하여 신청 및 이용할 수 있습니다.",
+      "q": "어디서 신청하고 이용할 수 있나요?"
+    },
+    {
+      "a": "개인별 맞춤 금연상담, 일산화탄소 측정, 금연보조제 및 행동강화용품 제공(6개월간), 흡연예방 및 절주교육 등이 제공됩니다.",
+      "q": "제공되는 서비스에는 어떤 것이 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역주민금연지원서비스제공",
   "howToApply": [
-    "방문신청||직접입력"
+    "보건소 금연클리닉 054)840-5893,5963으로 전화",
+    "금연클리닉 방문"
   ],
   "id": "gov24-507000000773",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-13",
+  "lastSeenAt": "2026-12-14",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +65,10 @@
   "sourceId": "507000000773",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 안동시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 금연클리닉운영",
-    "신청 기간: 상시신청"
+    "안동시민을 위한 지역주민 금연지원서비스가 상시 운영됩니다.",
+    "보건소 금연클리닉과 찾아가는 금연클리닉 등을 통해 맞춤형 상담과 금연보조제를 지원합니다.",
+    "관내 학교 등을 대상으로 흡연예방 및 절주교육과 청소년 금연 교실을 운영합니다."
   ],
   "title": "지역주민 금연지원서비스 제공",
-  "verifiedAt": "2026-12-13"
+  "verifiedAt": "2026-12-14"
 }

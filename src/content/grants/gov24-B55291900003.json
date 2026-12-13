@@ -1,10 +1,10 @@
 {
   "agency": "한국청소년상담복지개발원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-14",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,24 +16,37 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "1. 청소년지도자(KYCI 연수원 내 권리교육 강사매칭시스템)",
-    "2. 청소년지도자(KYCI STEP 내 상설이러닝 교육)",
-    "3. 만 9세~24세 청소년"
+  "documents": [
+    "청소년 권리교육 강사매칭 신청서 작성 및 저장"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "청소년지도자(KYCI 연수원 내 권리교육 강사매칭시스템)",
+    "청소년지도자(KYCI STEP 내 상설이러닝 교육)",
+    "만 9세~24세 청소년"
+  ],
+  "enrichedHash": "ac9944b5efeb81b2",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청으로 운영됩니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "프로그램별 2시간이며 총회기는 기관 및 대상에 따라 변동될 수 있습니다.",
+      "q": "교육 시간은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청소년권리교육강사매칭시스템및이러닝교육",
   "howToApply": [
-    "기타 온라인신청||직접입력"
+    "KYCI 연수원 홈페이지(https://edu.kyci.or.kr) 가입",
+    "강사매칭-청소년 권리교육 강사 매칭-교육강사 요청 메뉴 선택",
+    "신청서 작성 및 저장"
   ],
   "id": "gov24-B55291900003",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-13",
+  "lastSeenAt": "2026-12-14",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +65,10 @@
   "sourceId": "B55291900003",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국청소년상담복지개발원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 목적",
-    "신청 기간: 상시신청"
+    "청소년 권리교육 강사매칭시스템 및 이러닝 교육이 상시신청으로 운영됩니다.",
+    "청소년지도자와 만 9세에서 24세 청소년을 대상으로 권리교육과 강사 연계를 지원합니다.",
+    "KYCI 연수원 온라인 홈페이지를 통해 강사매칭을 신청할 수 있습니다."
   ],
   "title": "청소년 권리교육 강사매칭시스템 및 이러닝 교육",
-  "verifiedAt": "2026-12-13"
+  "verifiedAt": "2026-12-14"
 }

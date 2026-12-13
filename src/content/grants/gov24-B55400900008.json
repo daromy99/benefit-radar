@@ -1,10 +1,10 @@
 {
   "agency": "중소벤처기업진흥공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-14",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,31 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "중소기업 혁신바우처 사업 공고문 상의 필수서류"
+  ],
   "eligibility": [
     "최근 3개년 평균 매출액 140억원 이하 제조 소기업",
-    "최근 3개년 평균 매출액 1800억원 이하 제조 중기업(탄소바우처, 중대재해예방 바우처)"
+    "최근 3개년 평균 매출액 1800억원 이하 제조 중기업 (탄소바우처, 중대재해예방 바우처)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "71522e461a345bea",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "혁신바우처플랫폼(mssmiv.com)에 가입 후 신청일자에 맞추어 온라인으로 신청할 수 있습니다.",
+      "q": "신청은 어떻게 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "중소기업혁신바우처",
   "howToApply": [
-    "기타 온라인신청"
+    "혁신바우처플랫폼(mssmiv.com) 가입",
+    "신청일자에 맞추어 온라인 신청"
   ],
   "id": "gov24-B55400900008",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-13",
+  "lastSeenAt": "2026-12-14",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +61,10 @@
   "sourceId": "B55400900008",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "중소벤처기업진흥공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 제조소기업의 혁신역량 강화, 저탄소 경영체계 구축 및 재기지원",
-    "신청 기간: 상시신청"
+    "중소기업 혁신바우처 사업은 중소벤처기업진흥공단에서 주관합니다.",
+    "제조 소기업 및 중기업을 대상으로 혁신역량 강화와 저탄소 경영체계 구축 등을 지원합니다.",
+    "신청 기간은 상시신청이며, 온라인 혁신바우처플랫폼을 통해 접수할 수 있습니다."
   ],
   "title": "중소기업 혁신바우처",
-  "verifiedAt": "2026-12-13"
+  "verifiedAt": "2026-12-14"
 }

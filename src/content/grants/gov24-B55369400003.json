@@ -1,10 +1,10 @@
 {
   "agency": "기술보증기금",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-14",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -21,20 +21,30 @@
   ],
   "documents": [],
   "eligibility": [
-    "창업 후 3년 이내 혁신창업기업(예비창업자 포함)"
+    "창업 후 3년 이내 혁신창업기업 (예비창업자 포함)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7a7932cd46c4a04a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청으로 진행됩니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "보증, 투자 등 금융지원과 교육, 컨설팅, 기술이전 등 비금융지원을 포함한 종합서비스가 제공됩니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "기보벤처캠프",
   "howToApply": [
-    "기타 온라인신청"
+    "디지털지점(kibo.or.kr/dbranch) 웹사이트에 접속합니다.",
+    "회원가입 후 온라인으로 신청 및 접수를 진행합니다."
   ],
   "id": "gov24-B55369400003",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-13",
+  "lastSeenAt": "2026-12-14",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +63,10 @@
   "sourceId": "B55369400003",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "기술보증기금에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 보증, 투자 등 금융지원 및 교육, 컨설팅, 기술이전 등 비금융지원을 망라한 종합서비스 제공",
-    "신청 기간: 상시신청"
+    "기술보증기금에서 기보벤처캠프 참여 기업을 상시 모집합니다.",
+    "창업 후 3년 이내 혁신창업기업과 예비창업자가 지원할 수 있습니다.",
+    "보증과 투자 등 금융지원 및 교육과 컨설팅 등의 비금융지원을 제공합니다."
   ],
   "title": "기보벤처캠프",
-  "verifiedAt": "2026-12-13"
+  "verifiedAt": "2026-12-14"
 }

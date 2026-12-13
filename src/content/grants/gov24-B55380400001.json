@@ -1,10 +1,10 @@
 {
   "agency": "(재)장애인기업종합지원센터",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-14",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -22,22 +22,32 @@
   ],
   "documents": [],
   "eligibility": [
-    "장애인 예비창업자(장애인복지법 제32조에 따른 장애인등록증을 발급받은 자 또는 국가유공자증서를 소지한 자)",
-    "업종전환 대상자(기존 사업을 폐업하거나 양도하고, 새로운 업종으로 전환하여 창업하려는 자)",
-    "장애인기업 대표자(장애인기업확인서를 발급받은 기업의 대표자)"
+    "장애인 예비창업자 (장애인복지법 제32조에 따른 장애인등록증을 발급받은 자 또는 국가유공자증서를 소지한 자)",
+    "업종전환 대상자 (기존 사업을 폐업하거나 양도하고, 새로운 업종으로 전환하여 창업하려는 자)",
+    "장애인기업 대표자 (장애인기업확인서를 발급받은 기업의 대표자)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "11291deabd5bc5ee",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "창업기초교육, 역량강화교육, 재기교육, 협동조합 교육 등으로 구성된 장애인 맞춤형 창업 온라인 교육을 제공합니다.",
+      "q": "어떤 교육 과정을 들을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인창업온라인교육",
   "howToApply": [
-    "기타 온라인신청"
+    "창업넷 홈페이지(start.debc.or.kr) 가입",
+    "온라인 신청 및 강의 수강 진행"
   ],
   "id": "gov24-B55380400001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-13",
+  "lastSeenAt": "2026-12-14",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -56,10 +66,10 @@
   "sourceId": "B55380400001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "(재)장애인기업종합지원센터에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 장애인 예비창업자 및 업종전환자를 대상으로 창업에 필요한 기초 교육을 제공하여 창업자 육성",
-    "신청 기간: 상시신청"
+    "장애인 예비창업자 및 업종전환자, 장애인기업 대표자를 위한 창업 온라인 교육입니다.",
+    "창업기초, 역량강화, 재기교육, 협동조합 등 맞춤형 온라인 교육을 제공합니다.",
+    "창업넷 홈페이지(start.debc.or.kr)를 통해 상시로 신청할 수 있습니다."
   ],
   "title": "장애인 창업 온라인 교육",
-  "verifiedAt": "2026-12-13"
+  "verifiedAt": "2026-12-14"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "한국승강기안전공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-14",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,22 @@
   ],
   "documents": [],
   "eligibility": [
-    "별도의 지원대상 없음"
+    "건물 내 승강기를 소유한 관리주체",
+    "관리주체가 선임하는 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "cac3467be1f34fcd",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "승강기안전관리자교육지원",
   "howToApply": [
-    "기타 온라인신청"
+    "승강기교육센터 홈페이지(edu.koelsa.or.kr) 접속",
+    "온라인 신청"
   ],
   "id": "gov24-B55366400002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-13",
+  "lastSeenAt": "2026-12-14",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +52,10 @@
   "sourceId": "B55366400002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국승강기안전공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 「승강기 안전관리법」에 의해 건물 내 승강기를 소유한 관리주체 또는 관리주체가 선임하는 자가 받아야하는 필수 교육",
-    "신청 기간: 상시신청"
+    "승강기 안전관리법에 따른 필수 교육을 지원합니다.",
+    "건물 내 승강기를 소유한 관리주체 또는 선임된 자가 대상입니다.",
+    "승강기교육센터 홈페이지를 통해 상시 온라인으로 신청할 수 있습니다."
   ],
   "title": "승강기 안전관리자 교육 지원",
-  "verifiedAt": "2026-12-13"
+  "verifiedAt": "2026-12-14"
 }

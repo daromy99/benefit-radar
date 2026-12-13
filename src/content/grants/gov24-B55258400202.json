@@ -1,10 +1,10 @@
 {
   "agency": "한국환경공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-14",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,24 +16,42 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "수강신청서 (홈페이지 온라인 입력)",
+    "학업계획서(별도 양식)",
+    "졸업(예정)증명서 또는 재학증명서(3,4학년)",
+    "자격증 사본(개인정보(주민등록번호) 블라인드 처리 필수, 해당자에 한함)",
+    "어학능력성적서 : TOEIC, TOEFL, TEPS 등(접수일 이전 2년 이내, 해당자에 한함)",
+    "경력증명서(해당자에 한함)"
+  ],
   "eligibility": [
     "대학교 졸업자 및 최종학년 재학생(휴학생 제외)",
     "전문대 졸업자로서 2년 이상 경력자(기후관련 분야)",
     "고용노동부 HRD-Net 국가기관·전략산업직종훈련 지원대상자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "1db75dfd5078aecf",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "수강료는 무료입니다.",
+      "q": "수강료가 있나요?"
+    },
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "온실가스관리전문인력양성과정교육",
   "howToApply": [
-    "기타 온라인신청"
+    "한국환경공단 인재개발원(https://www.keco.or.kr/hrd/home/kor/main.do) 접속",
+    "교육과정 - 교육수강 신청 메뉴 선택",
+    "수강신청서 온라인 입력 및 학업계획서 등 구비서류 PDF 또는 JPG 파일 업로드 제출"
   ],
   "id": "gov24-B55258400202",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-13",
+  "lastSeenAt": "2026-12-14",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +70,10 @@
   "sourceId": "B55258400202",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국환경공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 교육 개요",
-    "신청 기간: 상시신청"
+    "기업과 공공부문의 기후변화 전문인력 양성을 위한 온실가스관리 전문인력 양성과정 교육 참여자를 모집합니다.",
+    "교육비는 무료이며, 단기 280시간과 장기 600시간 과정으로 이론 교육과 현장실습이 진행됩니다.",
+    "신청은 상시 가능하며 한국환경공단 인재개발원 홈페이지에서 온라인으로 접수할 수 있습니다."
   ],
   "title": "온실가스관리 전문인력 양성과정 교육",
-  "verifiedAt": "2026-12-13"
+  "verifiedAt": "2026-12-14"
 }

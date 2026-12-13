@@ -1,10 +1,10 @@
 {
   "agency": "한국기초과학지원연구원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-14",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,37 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "초등, 중등, 고등, 대학생"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "초등학생",
+    "중학생",
+    "고등학생",
+    "대학생"
+  ],
+  "enrichedHash": "b63d65c608775a44",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "원문에 금액은 없습니다.",
+      "q": "지원 금액이 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "엑스사이언스프로그램",
   "howToApply": [
-    "기타 온라인신청"
+    "온라인 신청: 홈페이지(https://jrdoctor.kbsi.re.kr/xscience/)에서 프로그램 선택하여 신청",
+    "유선 신청: 홈페이지 게재 및 각 교육청으로 발송된 공문에 게시된 프로그램 목록을 담당자와 유선 협의 후 신청"
   ],
   "id": "gov24-B55136400002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-13",
+  "lastSeenAt": "2026-12-14",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +65,10 @@
   "sourceId": "B55136400002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국기초과학지원연구원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 청소년 과학활동 프로그램 소개 및 운영",
-    "신청 기간: 상시신청"
+    "한국기초과학지원연구원에서 엑스사이언스 프로그램을 상시 신청 받고 있습니다.",
+    "초등, 중등, 고등, 대학생을 대상으로 청소년 과학활동 프로그램을 소개하고 운영합니다.",
+    "온라인 신청 또는 유선 협의를 통해 신청할 수 있습니다."
   ],
   "title": "엑스사이언스 프로그램",
-  "verifiedAt": "2026-12-13"
+  "verifiedAt": "2026-12-14"
 }

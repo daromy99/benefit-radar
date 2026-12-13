@@ -1,10 +1,10 @@
 {
   "agency": "기술보증기금",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-14",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,24 +16,26 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "진단컨설팅 : 경영개선지원기업, 재기지원기업",
-    "전문컨설팅 : 성장도약기업, 재기지원기업",
-    "전문심화컨설팅 : 기보벤처캠프 참여기업"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "진단컨설팅: 경영개선지원기업, 재기지원기업",
+    "전문컨설팅: 성장도약기업, 재기지원기업",
+    "전문심화컨설팅: 기보벤처캠프 참여기업"
+  ],
+  "enrichedHash": "8535cc210db58d85",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "기술경영컨설팅",
   "howToApply": [
-    "방문신청"
+    "기술보증기금 각 영업점을 통한 현장 신청·접수"
   ],
   "id": "gov24-B55369400019",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-13",
+  "lastSeenAt": "2026-12-14",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +54,10 @@
   "sourceId": "B55369400019",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "기술보증기금에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 진단컨설팅 : 단기간에 기업전반을 진단하고 애로사항 위주의 문제점을 규명하여 개선방안을 제시하는 기본적인 컨설팅",
-    "신청 기간: 상시신청"
+    "기술보증기금에서 기술·경영컨설팅 사업을 상시 신청받고 있습니다.",
+    "기업의 상황에 따라 진단, 전문, 전문심화컨설팅을 지원합니다.",
+    "기술보증기금 각 영업점을 통해 방문 신청할 수 있습니다."
   ],
   "title": "기술·경영컨설팅",
-  "verifiedAt": "2026-12-13"
+  "verifiedAt": "2026-12-14"
 }

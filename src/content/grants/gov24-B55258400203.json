@@ -1,10 +1,10 @@
 {
   "agency": "한국환경공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-14",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,34 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "중소기업확인서"
+  ],
   "eligibility": [
     "유해화학물질 취급시설을 운영하거나 설치 예정인 중소기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "85f9951920489a94",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "(없음)",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "중소규모사업장화학안전관리지원",
   "howToApply": [
-    "기타 온라인신청||직접입력"
+    "온라인 신청 (한국환경공단 홈페이지 : https://www.safechem.or.kr/index.do)",
+    "기타 방법 (메일, 우편, 팩스)"
   ],
   "id": "gov24-B55258400203",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-13",
+  "lastSeenAt": "2026-12-14",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +64,10 @@
   "sourceId": "B55258400203",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국환경공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 화학물질관리법에 대응하기 어려운 중소기업을 대상으로 취급시설 점검 및 교육 등을 실시하여 대응 역량 강화",
-    "신청 기간: 상시신청"
+    "화학물질관리법 대응이 어려운 중소기업을 대상으로 취급시설 점검 및 교육을 지원합니다.",
+    "유해화학물질 취급시설을 운영하거나 설치 예정인 중소기업이 지원받을 수 있습니다.",
+    "상시 신청이 가능하며 한국환경공단 홈페이지 등을 통해 접수할 수 있습니다."
   ],
   "title": "중소규모사업장 화학안전관리 지원",
-  "verifiedAt": "2026-12-13"
+  "verifiedAt": "2026-12-14"
 }

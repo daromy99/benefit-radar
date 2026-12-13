@@ -1,10 +1,10 @@
 {
   "agency": "한국기초과학지원연구원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-14",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,33 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "초등,중등(8세~16세)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "0aa04d4b7c9d44c2",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "원문에 관련 내용이 없습니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "주니어닥터프로그램",
   "howToApply": [
-    "기타 온라인신청"
+    "홈페이지(https://jrdoctor.kbsi.re.kr/) 가입 후 프로그램 선택하여 신청"
   ],
   "id": "gov24-B55136400001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-13",
+  "lastSeenAt": "2026-12-14",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +61,10 @@
   "sourceId": "B55136400001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국기초과학지원연구원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 청소년 과학활동 프로그램 소개 및 운영",
-    "신청 기간: 상시신청"
+    "한국기초과학지원연구원에서 주니어닥터 프로그램을 운영합니다.",
+    "초등 및 중등 연령의 청소년을 대상으로 과학활동 프로그램을 소개하고 진행합니다.",
+    "홈페이지 가입 후 온라인으로 상시 신청할 수 있습니다."
   ],
   "title": "주니어닥터 프로그램",
-  "verifiedAt": "2026-12-13"
+  "verifiedAt": "2026-12-14"
 }

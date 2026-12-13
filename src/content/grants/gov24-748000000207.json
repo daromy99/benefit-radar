@@ -1,9 +1,9 @@
 {
   "agency": "울산광역시교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
+    "generated": true,
+    "generatedAt": "2026-12-14",
+    "grounded": true,
     "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
@@ -18,20 +18,30 @@
   ],
   "documents": [],
   "eligibility": [
-    "수학여행 대상 전체학생"
+    "초·중·고에 재학중인 수학여행 참여 학생"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4cac3de83353455f",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "별도의 신청 절차가 없으며, 단위학교에서 지원 학생 선정 후 신청양식을 작성·제출합니다.",
+      "q": "개인이 직접 신청해야 하나요?"
+    },
+    {
+      "a": "초등 일반학생 150,000원 이내 실비, 중등 일반학생 200,000원 이내 실비, 고등 일반학생 300,000원 이내 실비이며, 저소득층과 다자녀는 조건에 따라 전액 또는 일부 지원됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "수학여행비지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청불필요",
+    "단위학교에서 지원 학생 선정 후 신청양식 작성·제출"
   ],
   "id": "gov24-748000000207",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-13",
+  "lastSeenAt": "2026-12-14",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +61,10 @@
   "sourceId": "748000000207",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "울산광역시교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 초·중·고에 재학중인 수학여행 참여 학생에게 경비를 지원",
-    "신청 기간: 별도의 신청절차가 없음"
+    "울산광역시교육청에서 초·중·고교에 재학 중인 수학여행 참여 학생에게 경비를 지원합니다.",
+    "초·중·고 일반학생, 저소득층, 다자녀 학생 등 대상에 따라 지원 금액이 다릅니다.",
+    "개인 신청 절차는 없으며 단위학교에서 지원 학생을 선정 후 신청합니다."
   ],
   "title": "수학여행비 지원",
-  "verifiedAt": "2026-12-13"
+  "verifiedAt": "2026-12-14"
 }

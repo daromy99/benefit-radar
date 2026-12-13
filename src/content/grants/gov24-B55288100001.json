@@ -1,10 +1,10 @@
 {
   "agency": "국가평생교육진흥원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-14",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,36 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "학점은행제를 이용하고자 하거나, 이용하고 있는 모든 국민"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "2748f5ecb3367341",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "콜센터(1600-0400)를 통해 실시간 상담을 이용할 수 있습니다.",
+      "q": "전화 상담은 어디로 연락하면 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "학점은행제상담서비스",
   "howToApply": [
-    "기타 온라인신청||직접입력"
+    "학점은행(www.cb.or.kr) 온라인 상담실을 통한 온라인 상담 신청",
+    "온라인 학습설계를 통한 학습상황 진단",
+    "신문고를 통한 공익제보/건의/문의/제도개선 요청",
+    "콜센터(1600-0400)를 통한 실시간 상담"
   ],
   "id": "gov24-B55288100001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-13",
+  "lastSeenAt": "2026-12-14",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "B55288100001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "국가평생교육진흥원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 학점은행제를 이용 중이거나 이용하고자 하는 모든 국민을 대상으로 한 온·오프라인, 전화상담, 학습설계 서비스 운영",
-    "신청 기간: 상시신청"
+    "학점은행제를 이용 중이거나 이용하려는 모든 국민을 대상으로 온·오프라인, 전화상담, 학습설계 서비스를 운영합니다.",
+    "학습자 콜센터(1600-0400) 및 온라인 상담실을 통해 제도 이용 중 발생하는 사항을 문의할 수 있습니다.",
+    "신청 기간은 상시신청이며, 학점은행 홈페이지 또는 콜센터를 통해 이용할 수 있습니다."
   ],
   "title": "학점은행제 상담 서비스",
-  "verifiedAt": "2026-12-13"
+  "verifiedAt": "2026-12-14"
 }

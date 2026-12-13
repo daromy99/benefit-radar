@@ -1,10 +1,10 @@
 {
   "agency": "한국전기안전공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-14",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,25 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "신청서 및 서비스 신청 공문"
+  ],
   "eligibility": [
     "전기 관련 계측장비 보유 기관 및 개인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "09eeacc927179281",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "계측장비sos서비스",
   "howToApply": [
-    "방문신청||직접입력"
+    "지정된 기간에 해당 사업소(공사) 방문 접수",
+    "본사(전북 완주군) 상시 택배 접수"
   ],
   "id": "gov24-B55139800007",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-13",
+  "lastSeenAt": "2026-12-14",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +55,10 @@
   "sourceId": "B55139800007",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국전기안전공사에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 민간 전기안전관리자의 계측장비 점검, 수리 오차조정을 통한 정확한 점검 지원으로 국민생활 안전확보",
-    "신청 기간: 상시신청"
+    "민간 전기안전관리자의 계측장비 점검, 수리 오차조정을 통해 정확한 점검을 지원합니다.",
+    "계측장비 점검, 조정, 부품 교체 및 취급방법, 현장 활용 교육을 무상으로 지원합니다.",
+    "전기 관련 계측장비 보유 기관 및 개인을 대상으로 상시 신청을 받습니다."
   ],
   "title": "계측장비 SOS서비스",
-  "verifiedAt": "2026-12-13"
+  "verifiedAt": "2026-12-14"
 }

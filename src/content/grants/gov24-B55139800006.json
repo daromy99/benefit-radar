@@ -1,10 +1,10 @@
 {
   "agency": "한국전기안전공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-14",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,33 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "교육요청 공문"
+  ],
   "eligibility": [
     "직업계고 전기관련 학과 고등학생"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "85b87bc84f1e28aa",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "직업 현장 방문을 통한 직업인과의 대화, 견학 및 체험 지원과 학교 내외의 진로교육 프로그램 진행인 진로특강이 있습니다.",
+      "q": "지원 내용에는 어떤 것이 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "직업계고취업역량강화교육",
   "howToApply": [
-    "기타 온라인신청||직접입력"
+    "유선 확인 후 교육요청 공문 발송"
   ],
   "id": "gov24-B55139800006",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-13",
+  "lastSeenAt": "2026-12-14",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +61,10 @@
   "sourceId": "B55139800006",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국전기안전공사에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ (직업체험) 학생이 직업 현장을 방문하여 직업인과의 대화, 견학 및 체험 지원",
-    "신청 기간: 상시신청"
+    "한국전기안전공사에서 직업계고 학생을 대상으로 한 취업역량 강화교육을 지원합니다.",
+    "주요 내용으로 직업 현장 방문 체험과 진로특강 프로그램이 제공됩니다.",
+    "상시 신청이 가능하며 유선 확인 후 교육요청 공문을 발송하여 신청할 수 있습니다."
   ],
   "title": "직업계고 취업역량 강화교육",
-  "verifiedAt": "2026-12-13"
+  "verifiedAt": "2026-12-14"
 }

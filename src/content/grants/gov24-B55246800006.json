@@ -1,10 +1,10 @@
 {
   "agency": "한국산업안전보건공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-14",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,24 +19,35 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "각 지역의 근로자건강센터에 유선문의하여 구비서류 확인 필요"
+  ],
   "eligibility": [
     "50인 미만 사업장",
     "필수노동자, 특수형태근로종사자 등 제도적 취약계층 근로자",
     "외국인, 고령, 여성, 비정규직 등 사회적 취약계층 근로자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "8a7dd1a257d363ea",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "각 지역의 근로자건강센터에 유선문의하여 확인하거나, 공단 홈페이지(www.kosha.or.kr)의 사업소개 -> 재정지원 -> 근로자건강센터에서 각 지역 근로자건강센터 홈페이지를 확인하시기 바랍니다.",
+      "q": "구비서류는 어디서 확인하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "근로자건강센터운영",
   "howToApply": [
-    "방문신청"
+    "지역별 근로자건강센터에 직접방문하여 신청"
   ],
   "id": "gov24-B55246800006",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-13",
+  "lastSeenAt": "2026-12-14",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -55,10 +66,10 @@
   "sourceId": "B55246800006",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국산업안전보건공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 직종별 유해요인 파악 및 전문 건강상담을 통한 직업적요인 개선",
-    "신청 기간: 상시신청"
+    "한국산업안전보건공단에서 근로자 건강센터를 운영합니다.",
+    "50인 미만 사업장 및 취약계층 근로자를 지원합니다.",
+    "직종별 유해요인 파악 및 전문 건강상담 등을 제공합니다."
   ],
   "title": "근로자 건강센터 운영",
-  "verifiedAt": "2026-12-13"
+  "verifiedAt": "2026-12-14"
 }

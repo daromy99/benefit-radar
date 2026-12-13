@@ -1,10 +1,10 @@
 {
   "agency": "기술보증기금",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-14",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -24,18 +24,28 @@
     "중소기업",
     "중소기업으로 노하우 기술이전을 추진 중인 공공연구기관, 산학협력단, 기술지주회사"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "2cf5a6cf1022ff17",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "기술거래기록을 기술보증기금에 보관할 수 있으며, 유상으로 진행되나 기술임치 이용 시 무상쿠폰이 지급됩니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "증거지킴이",
   "howToApply": [
-    "기타 온라인신청"
+    "테크세이프 홈페이지(https://ts.kibo.or.kr) 접속",
+    "온라인 신청"
   ],
   "id": "gov24-B55369400008",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-13",
+  "lastSeenAt": "2026-12-14",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +64,10 @@
   "sourceId": "B55369400008",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "기술보증기금에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 기술거래기록을 기술보증기금에 보관함(유상, 기술임치 이용 시 무상쿠폰 지급)",
-    "신청 기간: 상시신청"
+    "기술보증기금에서 중소기업 등을 대상으로 증거지킴이 사업을 상시 신청받습니다.",
+    "기술거래기록을 안전하게 보관하여 영업비밀 침해행위 시 입증자료로 활용할 수 있습니다.",
+    "테크세이프 홈페이지를 통해 온라인으로 신청할 수 있습니다."
   ],
   "title": "증거지킴이",
-  "verifiedAt": "2026-12-13"
+  "verifiedAt": "2026-12-14"
 }

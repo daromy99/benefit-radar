@@ -1,10 +1,10 @@
 {
   "agency": "한국장애인고용공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-14",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,27 @@
   "eligibility": [
     "고등학교 또는 전공과에 재학중인 장애학생"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "43d3a4eb564e1503",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "진로설계, 사회성훈련, 취업지원 서비스 등 맞춤형 취업지원 서비스를 제공합니다.",
+      "q": "어떤 지원 내용을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애학생취업지원",
   "howToApply": [
-    "직접입력"
+    "교육부 나이스 NEIS 시스템을 통해 온라인 신청"
   ],
   "id": "gov24-B55258300003",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-13",
+  "lastSeenAt": "2026-12-14",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +59,10 @@
   "sourceId": "B55258300003",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국장애인고용공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 장애학생이 졸업 후 노동시장으로 전이될 수 있도록 장애학생의 욕구와 능력에 맞는 맞춤형 취업지원 서비스 제공",
-    "신청 기간: 상시신청"
+    "장애학생이 졸업 후 노동시장으로 전이될 수 있도록 맞춤형 취업지원 서비스를 제공합니다.",
+    "고등학교 또는 전공과에 재학 중인 장애학생을 대상으로 상시 신청을 받습니다.",
+    "교육부 나이스 NEIS 시스템을 통해 온라인으로 신청할 수 있습니다."
   ],
   "title": "장애학생 취업지원",
-  "verifiedAt": "2026-12-13"
+  "verifiedAt": "2026-12-14"
 }

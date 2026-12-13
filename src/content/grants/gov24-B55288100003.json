@@ -1,10 +1,10 @@
 {
   "agency": "국가평생교육진흥원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-14",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,35 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "교육기관(어린이집, 유치원, 유·초·중·고등학교, 특수학교, 각종학교 등) 에 재학중인 자녀를 둔 보호자와 모든 국민(연령 관계 없음)"
+  "documents": [
+    "별도 구비서류 없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "교육기관(어린이집, 유치원, 유·초·중·고등학교, 특수학교, 각종학교 등)에 재학중인 자녀를 둔 보호자",
+    "모든 국민(연령 관계 없음)"
+  ],
+  "enrichedHash": "b65e9a772008cb12",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "비회원 이용도 가능하나 이수증 발급은 불가합니다.",
+      "q": "비회원으로도 이용할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "학부모온누리",
   "howToApply": [
-    "기타 온라인신청"
+    "학부모On누리 홈페이지(www.parents.go.kr) 회원가입 후 교육온에서 수강신청",
+    "수강 완료 후 교육온>나의강의실에서 만족도 조사 참여 후 이수증 다운로드 가능"
   ],
   "id": "gov24-B55288100003",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-13",
+  "lastSeenAt": "2026-12-14",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +65,10 @@
   "sourceId": "B55288100003",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "국가평생교육진흥원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 교육정책 및 학부모교육 정보 제공",
-    "신청 기간: 상시신청"
+    "국가평생교육진흥원에서 교육정책 및 학부모교육 정보를 상시 제공합니다.",
+    "교육기관 재학 자녀를 둔 보호자와 모든 국민이 이용할 수 있습니다.",
+    "학부모On누리 홈페이지를 통해 온라인으로 신청 및 수강할 수 있습니다."
   ],
   "title": "학부모온누리",
-  "verifiedAt": "2026-12-13"
+  "verifiedAt": "2026-12-14"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-14",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128337",
   "audiences": [
@@ -18,22 +18,31 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "중소기업",
+    "순천시에 방문 매장을 두고 1년 이상 영업하는 서점"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "6fff13b336ce329a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "인증받은 날로부터 2년이며 2년마다 갱신 심사를 합니다.",
+      "q": "인증 기간은 얼마나 되나요?"
+    },
+    {
+      "a": "2026-12-14 ~ 2026-12-15 입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-12-11",
   "groupKey": "전남광주순천시지역서점인증신청공고",
   "howToApply": [
     "방문 또는 우편 접수",
-    "접수처 : 전남광주통합특별시 순천시 장명로 30 순천시청 동관 5층 도서관운영과 도서관정책팀",
-    "※ 자세한 신청방법 공고문 참조"
+    "접수처 : 전남광주통합특별시 순천시 장명로 30 순천시청 동관 5층 도서관운영과 도서관정책팀"
   ],
   "id": "bizinfo-PBLN_000000000128337",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-13",
+  "lastSeenAt": "2026-12-14",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +62,10 @@
   "sourceId": "PBLN_000000000128337",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128337",
   "summary3": [
-    "전남광주통합특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: 순천시에서는 지역서점 활성화 및 지원을 위해 순천시 지역서점 인증 신청에 관한 사항을 다음과 같이 공고합니다.",
-    "신청 기간: 2026-12-14 ~ 2026-12-15"
+    "순천시는 지역서점 활성화 및 지원을 위해 2027년 지역서점 인증 신청을 받습니다.",
+    "순천시에 방문 매장을 두고 1년 이상 영업하는 중소기업 서점이 대상입니다.",
+    "인증 기간은 2년이며, 도서 납품 자격 부여 및 프로그램 지원 등의 혜택이 있습니다."
   ],
   "title": "[전남광주] 순천시 2027년 지역서점 인증 신청 공고",
-  "verifiedAt": "2026-12-13"
+  "verifiedAt": "2026-12-14"
 }

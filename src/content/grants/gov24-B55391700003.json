@@ -1,10 +1,10 @@
 {
   "agency": "주식회사공영홈쇼핑",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-14",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,25 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "신상품 기술서 및 회사소개서(자사 양식)"
+  ],
   "eligibility": [
     "중소기업기본법 제2조에 따른 중소기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "25763409a71d7c4d",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "tv홈쇼핑판로지원",
   "howToApply": [
-    "기타 온라인신청"
+    "공영홈쇼핑 홈페이지 내 신규입점확인절차 확인",
+    "입점신청"
   ],
   "id": "gov24-B55391700003",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-13",
+  "lastSeenAt": "2026-12-14",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +55,10 @@
   "sourceId": "B55391700003",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "주식회사공영홈쇼핑에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 중소기업기본법 제2조에 따른 중소기업을 대상으로 TV홈쇼핑 방송 판로지원",
-    "신청 기간: 상시신청"
+    "중소기업을 대상으로 TV홈쇼핑 방송 판로지원을 제공합니다.",
+    "홈쇼핑 방송 진행을 위한 상품 품질관리, 방송심의, 마케팅 등 입점 전반에 대한 교육을 지원합니다.",
+    "신청은 상시로 공영홈쇼핑 홈페이지를 통해 가능합니다."
   ],
   "title": "TV홈쇼핑 판로지원",
-  "verifiedAt": "2026-12-13"
+  "verifiedAt": "2026-12-14"
 }

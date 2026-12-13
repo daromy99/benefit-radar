@@ -1,10 +1,10 @@
 {
   "agency": "한국승강기안전공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-14",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,29 @@
   ],
   "documents": [],
   "eligibility": [
-    "전국 초등학교(초등학생 1학년)"
+    "전국 초등학교 (초등학생 1학년)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f3e31db3af960f8b",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "신청 절차가 없으며, 전국 초등학교를 통해 초등학생 1학년에게 배포됩니다.",
+      "q": "신청 방법이 어떻게 되나요?"
+    },
+    {
+      "a": "1학기말에서 방학 중에 전국 초등학교로 택배 배송되며, 교육 시기는 2학기입니다.",
+      "q": "부교재는 언제 지급되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "초등학생승강기안전교육지원",
   "howToApply": [
-    "신청불필요"
+    "신청 불필요 (별도의 신청 절차가 없음)"
   ],
   "id": "gov24-B55366400005",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-13",
+  "lastSeenAt": "2026-12-14",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +60,10 @@
   "sourceId": "B55366400005",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국승강기안전공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 어린이 승강기 안전교육 서비스",
-    "신청 기간: 별도의 신청절차가 없음"
+    "초등학교 1학년을 대상으로 한 어린이 승강기 안전교육 서비스를 지원합니다.",
+    "별도의 신청 절차가 없으며 전국 초등학교를 통해 배포됩니다.",
+    "교과목과 연계된 안전활동지 부교재가 전국 초등학교로 택배 배송됩니다."
   ],
   "title": "초등학생 승강기 안전교육 지원",
-  "verifiedAt": "2026-12-13"
+  "verifiedAt": "2026-12-14"
 }

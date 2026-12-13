@@ -1,10 +1,10 @@
 {
   "agency": "독립기념관",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-14",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -21,18 +21,27 @@
     "유치원교사",
     "초등중등교사"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7cd630004087f068",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "동계, 하계 방학기간 중 각 1회(연 2회) 진행됩니다.",
+      "q": "연수는 언제 진행되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "독립기념관교원직무연수",
   "howToApply": [
-    "직접입력"
+    "이메일을 통해 신청"
   ],
   "id": "gov24-B55100100009",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-13",
+  "lastSeenAt": "2026-12-14",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +60,10 @@
   "sourceId": "B55100100009",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "독립기념관에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 교원을 대상으로 한국 독립운동사 주제 강의, 답사, 체험 등 교육을 제공하여 학교 현장에서의 교육적 파급효과를 높이기 위해 기획된 교육 프로그램(동계, 하계 방학기간 중 각 1회(연 2회))",
-    "신청 기간: 상시신청"
+    "독립기념관 교원직무연수는 교원을 대상으로 한국 독립운동사 주제 강의, 답사, 체험 등 교육을 제공합니다.",
+    "동계와 하계 방학기간 중 각 1회씩 연 2회 진행됩니다.",
+    "상시신청으로 이메일을 통해 접수할 수 있습니다."
   ],
   "title": "독립기념관 교원직무연수",
-  "verifiedAt": "2026-12-13"
+  "verifiedAt": "2026-12-14"
 }

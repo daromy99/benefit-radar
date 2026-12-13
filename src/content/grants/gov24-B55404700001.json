@@ -1,10 +1,10 @@
 {
   "agency": "한국영유아보육교육진흥원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-14",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,33 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "현직 보육교직원 중 참여를 희망하는 25,000명"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "07e918bfefec50aa",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "다양한 교육과정(소양, 놀이, 미래가치, 인문학)과 심리정서 지원 프로그램(문화예술, 신체활동, 체험활동, 심리건강검사도구 등)을 제공받습니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "보육교직원마음성장프로젝트",
   "howToApply": [
-    "기타 온라인신청"
+    "마음성장 프로젝트 홈페이지(mindup.kicece.or.kr) 직접 신청"
   ],
   "id": "gov24-B55404700001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-13",
+  "lastSeenAt": "2026-12-14",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +61,10 @@
   "sourceId": "B55404700001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국영유아보육교육진흥원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 보육교직원으로서의 가치와 덕목을 내면화하고 직무역량강화 및 스트레스 경감 지원",
-    "신청 기간: 상시신청"
+    "보육교직원의 직무역량 강화와 스트레스 경감을 지원하는 프로젝트입니다.",
+    "현직 보육교직원 중 참여를 희망하는 25,000명을 대상으로 합니다.",
+    "상시신청으로 진행되며 온라인을 통해 접수할 수 있습니다."
   ],
   "title": "보육교직원 마음성장 프로젝트",
-  "verifiedAt": "2026-12-13"
+  "verifiedAt": "2026-12-14"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "국방전직교육원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-14",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,22 +18,33 @@
   ],
   "documents": [],
   "eligibility": [
-    "전역예정군인",
-    "사이버아카데미 : 전 장병",
-    "전직교육(진로교육, 전직기본교육) : 5년 이상 군 복무한 전역예정간부"
+    "사이버아카데미: 전 장병",
+    "진로교육: 전역 2년 전인 중·장기복무 전역예정간부",
+    "전직기본교육: 전역 1년 이내인 중·장기복무 전역예정간부",
+    "맞춤형 전문교육: 전직기본교육을 수료한 중·장기복무 전역예정간부"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "62e0474b2e34e6f1",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "국방전직교육원 홈페이지(www.moti.or.kr)에 가입 후 온라인으로 신청할 수 있습니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "중장기복무전역예정군인전직교육서비스",
   "howToApply": [
-    "기타 온라인신청"
+    "국방전직교육원 홈페이지(www.moti.or.kr) 가입",
+    "온라인 신청"
   ],
   "id": "gov24-B55346600001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-13",
+  "lastSeenAt": "2026-12-14",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +63,10 @@
   "sourceId": "B55346600001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "국방전직교육원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 전역예정군인의 전역 후 성공적 재취업 및 안정적 사회정착을 위한 진로방향 설정 및 목표별 전직역량 향상",
-    "신청 기간: 상시신청"
+    "전역예정군인의 성공적인 재취업과 안정적인 사회 정착을 지원합니다.",
+    "사이버아카데미, 진로교육, 전직기본교육, 맞춤형 전문교육 등이 제공됩니다.",
+    "국방전직교육원 홈페이지를 통해 상시 온라인 신청이 가능합니다."
   ],
   "title": "중.장기복무 전역예정군인 전직교육서비스",
-  "verifiedAt": "2026-12-13"
+  "verifiedAt": "2026-12-14"
 }

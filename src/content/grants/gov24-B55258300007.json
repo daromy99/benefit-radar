@@ -1,10 +1,10 @@
 {
   "agency": "한국장애인고용공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-14",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,40 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "사업체 임직원, 장애인고용 종사자, 공단 임직원 등 장애인고용에 관심있는 사람"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "사업체 임직원",
+    "장애인고용 종사자",
+    "공단 임직원 등 장애인고용에 관심있는 사람"
+  ],
+  "enrichedHash": "e15afa1bc36fc8ff",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "장애인 고용관련 교육연수 서비스가 무료로 제공됩니다.",
+      "q": "교육 비용이 발생하나요?"
+    },
+    {
+      "a": "직업생활상담원 양성, 근로지원인 양성(온라인과정), 직무지도원 양성 과정이 있습니다.",
+      "q": "어떤 교육과정이 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인고용종사자교육연수",
   "howToApply": [
-    "기타 온라인신청"
+    "EDI 사이버연수원 홈페이지(http://cyedu.kead.or.kr) 접속",
+    "회원가입 후 교육 신청 (온라인 신청)"
   ],
   "id": "gov24-B55258300007",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-13",
+  "lastSeenAt": "2026-12-14",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +68,10 @@
   "sourceId": "B55258300007",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국장애인고용공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 장애인 직업 재활 종사자 및 사업체 임직원을 대상으로 장애인 고용 관련 전문적인 교육연수를 통해 장애인 고용 여건 조성을 지원",
-    "신청 기간: 상시신청"
+    "장애인 고용에 관심 있는 사람을 대상으로 전문적인 교육연수를 지원합니다.",
+    "직업생활상담원, 근로지원인, 직무지도원 양성 등의 교육연수 서비스를 무료로 제공합니다.",
+    "EDI 사이버연수원 홈페이지에서 상시 온라인으로 신청할 수 있습니다."
   ],
   "title": "장애인 고용종사자 교육연수",
-  "verifiedAt": "2026-12-13"
+  "verifiedAt": "2026-12-14"
 }

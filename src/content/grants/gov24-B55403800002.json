@@ -1,10 +1,10 @@
 {
   "agency": "한국수산자원공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-14",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,28 @@
   "eligibility": [
     "전국민"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7d9828d6084dfa16",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "연어 생태체험관 관람은 무료입니다.",
+      "q": "관람 비용은 얼마인가요?"
+    },
+    {
+      "a": "행정실에 직접 방문 후 관람요청을 통해 신청할 수 있습니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "연어생태체험관관람서비스",
   "howToApply": [
-    "방문신청"
+    "행정실에 직접 방문합니다.",
+    "방문 후 관람을 요청하여 신청합니다."
   ],
   "id": "gov24-B55403800002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-13",
+  "lastSeenAt": "2026-12-14",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +60,10 @@
   "sourceId": "B55403800002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국수산자원공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 대국민 생태교육 및 여가생활에 기여",
-    "신청 기간: 상시신청"
+    "연어 생태체험관 관람 서비스를 상시 신청할 수 있습니다.",
+    "전국민을 대상으로 연어 생태체험관 관람이 무료로 제공됩니다.",
+    "행정실에 직접 방문하여 관람을 요청하는 방식으로 신청할 수 있습니다."
   ],
   "title": "연어 생태체험관 관람 서비스",
-  "verifiedAt": "2026-12-13"
+  "verifiedAt": "2026-12-14"
 }
