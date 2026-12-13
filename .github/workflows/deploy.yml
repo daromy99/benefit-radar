@@ -1,0 +1,75 @@
+name: deploy
+
+# 코드·콘텐츠(가이드 등) 수정용 빠른 배포. 공고 수집(sync-grants)은 하지 않고
+# master 에 이미 커밋된 데이터로 테스트 → 빌드 → 배포만 한다 (목표 약 5분).
+# 공고 데이터 갱신·배포는 sync-grants.yml(매일 06:00 KST / 수동)이 맡는다.
+on:
+  push:
+    branches: [master]
+    # sync-grants 가 커밋하는 데이터(src/content/grants, data/state)와 문서만 바뀐 push 는 배포하지 않는다.
+    paths-ignore:
+      - 'data/**'
+      - 'docs/**'
+      - 'src/content/grants/**'
+      - '**/*.md'
+  workflow_dispatch:
+
+# 같은 워크플로끼리만 직렬화. 연속 push 는 마지막 것만 배포하도록 진행 중인 실행을 취소한다.
+concurrency:
+  group: deploy
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      HAS_CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN != '' && secrets.CLOUDFLARE_ACCOUNT_ID != '' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: master
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - run: npm test
+
+      # 샘플 데이터가 남아 있으면 빌드가 실패한다(운영 보호 장치).
+      - name: Production build
+        env:
+          SITE_ENV: production
+          PUBLIC_SITE_URL: ${{ vars.PUBLIC_SITE_URL || secrets.PUBLIC_SITE_URL }}
+          PUBLIC_ADSENSE_CLIENT: ${{ vars.PUBLIC_ADSENSE_CLIENT || secrets.PUBLIC_ADSENSE_CLIENT }}
+          PUBLIC_ADSENSE_SLOT_DETAIL: ${{ vars.PUBLIC_ADSENSE_SLOT_DETAIL || secrets.PUBLIC_ADSENSE_SLOT_DETAIL }}
+          PUBLIC_ADSENSE_SLOT_LIST: ${{ vars.PUBLIC_ADSENSE_SLOT_LIST || secrets.PUBLIC_ADSENSE_SLOT_LIST }}
+          PUBLIC_CONTACT_EMAIL: ${{ vars.PUBLIC_CONTACT_EMAIL || secrets.PUBLIC_CONTACT_EMAIL }}
+        run: npm run build
+
+      - name: Skip deploy notice
+        if: ${{ env.HAS_CF_TOKEN != 'true' }}
+        run: echo "::notice::CLOUDFLARE_API_TOKEN / CLOUDFLARE_ACCOUNT_ID 미등록 → 배포를 건너뜁니다."
+
+      # 코드 변경에 마이그레이션이 포함될 수 있어 배포 앞에서 적용한다 (적용된 것은 건너뛰므로 안전·수 초).
+      - name: Apply D1 migrations
+        if: ${{ env.HAS_CF_TOKEN == 'true' }}
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: d1 migrations apply benefit-radar --remote
+
+      - name: Deploy to Cloudflare Workers
+        if: ${{ env.HAS_CF_TOKEN == 'true' }}
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: deploy
