@@ -59,12 +59,14 @@
 ## 5. SEO·애드센스
 - AI 요약이 끝난 페이지만 `index`, 미요약은 `noindex, follow` + 사이트맵 제외 → '얇은 페이지 대량' 리스크 차단.
 - canonical·사이트맵·robots.txt를 모두 `PUBLIC_SITE_URL` 하나에서 생성 → 정적 robots.txt에 도메인 하드코딩 금지.
-- 주소가 바뀌면(workers.dev 하위 도메인 변경 포함) `PUBLIC_SITE_URL`만 바꾸고 재실행 → 옛 주소는 옛 배포본으로 남음.
+- 주소가 바뀌면(workers.dev 하위 도메인 변경 포함) `PUBLIC_SITE_URL`만 바꾸고 재실행 → 옛 주소는 옛 배포본으로 남음. 남은 옛 Worker 는 대시보드에서 삭제하거나 workers.dev 경로를 끄고, `public/_headers` 의 호스트 색인 가드(`https://:worker.<계정>.workers.dev/*`)로 새 주소가 다시 색인되지 않게 막는다 (2026-12-13: 옛 `hyetaek-radar` Worker 가 workers.dev 에 남아 구글·네이버에 중복 색인된 사례).
+- 사이트맵 표준 경로 `/sitemap.xml` 은 `public/_redirects` 로 `/sitemap-index.xml` 에 **301** 한다 (`@astrojs/sitemap` 은 index 파일만 만든다 → 404 로 두면 서치콘솔·서치어드바이저에서 '사이트맵 없음' 으로 보인다).
 - 마감 후 30일 지난 공고는 정리(`CLOSED_RETENTION_DAYS`) → 정리 전에 index된 페이지가 없는지 확인.
 - Cloudflare Workers Static Assets는 버전당 파일 2만 개 한도 → 정리 정책이 파일 수 관리도 겸함.
 - 광고 슬롯은 높이를 미리 확보(CLS 0), Auto ads는 끄고 수동 단위만.
 - "정부 공식 사이트 아님" 고지·공공누리 출처 표기는 모든 페이지 고정.
 - FAQPage 리치결과는 정부·의료 사이트로 제한됨 → JSON-LD는 넣되 기대치 낮추기.
+- `<meta name="robots">` 는 빌드 값이라 호스트별로 달라질 수 없다 → 본도메인이 아닌 호스트(workers.dev·프리뷰)는 **응답 헤더** `X-Robots-Tag: noindex, nofollow` 로 막는다. 정적 페이지는 `public/_headers`, Worker 가 만든 응답은 `src/lib/seo/host.ts`.
 
 ## 6. 개발 환경 (Windows) 팁
 - `gh` CLI가 없으면 비공개 저장소의 Actions·Secrets 확인이 막힘 → `gh` 설치 또는 로그인된 브라우저(ego lite)로 확인.
