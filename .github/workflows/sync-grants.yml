@@ -1,5 +1,8 @@
 name: sync-grants
 
+# 데이터 수집·배포 전용(스케줄/수동). master push 트리거는 두지 않는다 —
+# 코드 수정 배포는 deploy.yml 이 맡고, 이 워크플로가 커밋하는 src/content/grants·data/state 는
+# deploy.yml 의 paths-ignore 로 제외되어 서로 겹쳐 실행되지 않는다.
 on:
   schedule:
     - cron: '0 21 * * *' # 06:00 KST
