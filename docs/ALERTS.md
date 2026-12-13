@@ -33,20 +33,9 @@
 1. **Brevo 가입** → Senders, Domains & Dedicated IPs → Domains 에서 `mybenefitradar.com` 추가 → 안내되는 DNS 레코드(Brevo code TXT, DKIM CNAME/TXT, DMARC TXT)를 Cloudflare DNS 에 등록 → Authenticate. SPF 는 `v=spf1 include:spf.brevo.com ~all` (이미 SPF 가 있으면 include 만 추가).
 2. Brevo → SMTP & API → API Keys 에서 **API 키 발급**.
 3. **D1 생성**: `npx wrangler d1 create benefit-radar` → 출력된 `database_id` 를 `wrangler.jsonc` 의 `REPLACE_WITH_D1_DATABASE_ID` 에 넣고 커밋.
-4. **마이그레이션 적용**: `npx wrangler d1 migrations apply benefit-radar --remote`
-   - 이미 적용된 마이그레이션은 D1 의 `d1_migrations` 표로 관리되므로 반복 실행해도 안전하다. 새 마이그레이션(`0002_subscriber_benefit_types`)은 **배포 전에 한 번** 적용해야 한다.
-   - 자동화하려면 `.github/workflows/sync-grants.yml` 의 `Deploy to Cloudflare Workers` 앞에 아래 단계를 둔다(GitHub App 권한상 `workflows` 파일은 저장소 소유자가 직접 푸시해야 한다).
-
-     ```yaml
-     - name: Apply D1 migrations
-       if: ${{ !inputs.dry_run && steps.gate.outputs.ready == 'true' && env.HAS_CF_TOKEN == 'true' }}
-       uses: cloudflare/wrangler-action@v3
-       with:
-         apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-         accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-         command: d1 migrations apply benefit-radar --remote
-     ```
-
+4. **마이그레이션 적용**: `sync-grants.yml` 의 `Apply D1 migrations` 단계가 배포 직전에 `wrangler d1 migrations apply benefit-radar --remote` 를 자동 실행한다. 직접 할 일은 없다(토큰에 D1 Edit 권한이 있어야 함 — 6번).
+   - 이미 적용된 마이그레이션은 D1 의 `d1_migrations` 표로 관리되므로 매일 반복 실행해도 안전하다. 이 단계가 실패하면 배포는 중단된다(스키마가 어긋난 채 새 Worker 가 올라가는 것을 막기 위해).
+   - 워크플로 머지 전에 먼저 적용하거나 수동으로 돌리려면: `npx wrangler d1 migrations apply benefit-radar --remote`
    - `0002_subscriber_benefit_types` 가 아직 적용되지 않은 DB 라도 신청 자체는 실패하지 않는다(혜택 유형 조건만 저장되지 않고 `'전체'`로 처리, Worker 로그에 경고). 혜택 유형 필터가 실제로 동작하려면 마이그레이션을 적용해야 한다.
 5. **Worker 시크릿**: `npx wrangler secret put BREVO_API_KEY` (선택: `RATE_LIMIT_SALT` 임의 문자열).
    - 통계 API 를 쓰려면 `npx wrangler secret put STATS_TOKEN` 에 긴 임의 문자열을 넣는다. 등록하지 않으면 `/api/stats/daily` 는 503 이고, 등록한 뒤에는 같은 값을 `Authorization: Bearer` 로 보낸다.
