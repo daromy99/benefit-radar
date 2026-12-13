@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { parse } from 'yaml';
 import { GuideSchema } from '../src/lib/schema';
-import { pickRelated, pickTopics, serializeGuide, staleGuides, validateDraft, type DraftContext, type ExistingGuide } from '../scripts/lib/guide-draft';
+import { DEFAULT_DRAFT_MODEL, draftModelName, pickRelated, pickTopics, serializeGuide, staleGuides, validateDraft, type DraftContext, type ExistingGuide } from '../scripts/lib/guide-draft';
 import { grant } from './sub-helpers';
 
 const TODAY = '2026-12-11';
@@ -20,6 +20,15 @@ describe('pickTopics', () => {
     const topics = pickTopics(grants, [guide('rent', ['월세'])], TODAY, 5);
     expect(topics.map((t) => t.key)).toEqual(['bus', 'new']);
     expect(pickTopics(grants, [], TODAY, 1)).toHaveLength(1);
+  });
+});
+
+describe('draftModelName', () => {
+  it('DRAFT_GEMINI_MODEL 이 있으면 그 값을, 없거나 비어 있으면 초안 기본 모델을 쓴다', () => {
+    expect(draftModelName({ DRAFT_GEMINI_MODEL: 'gemini-3.8-flash' })).toBe('gemini-3.8-flash');
+    expect(draftModelName({ DRAFT_GEMINI_MODEL: '  ' })).toBe(DEFAULT_DRAFT_MODEL);
+    expect(draftModelName({})).toBe(DEFAULT_DRAFT_MODEL);
+    expect(DEFAULT_DRAFT_MODEL).toBe('gemini-3.5-flash');
   });
 });
 

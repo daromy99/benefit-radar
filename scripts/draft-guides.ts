@@ -18,13 +18,15 @@ import {
   sourceText,
   staleGuides,
   validateDraft,
+  draftModelName,
   type ExistingGuide,
 } from './lib/guide-draft';
 import { readGrants } from './lib/store';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const GUIDES_DIR = join(ROOT, 'src/content/guides');
-const MAX_ATTEMPTS = 2;
+// 검증 미달(글자수·구조)이 잦아 한 번 더 시도한다. 실패 피드백을 다음 시도 프롬프트에 넣어 재작성한다.
+const MAX_ATTEMPTS = 3;
 
 function arg(name: string): string | undefined {
   return process.argv.find((a) => a.startsWith(`--${name}=`))?.slice(name.length + 3);
@@ -57,15 +59,17 @@ async function main(): Promise<void> {
     console.log(m);
   };
   const apiKey = process.env.GEMINI_API_KEY;
+  // 초안은 sync-grants 와 다른 모델을 쓴다 (상위 Flash — 1,500자 분량 확보). DRAFT_GEMINI_MODEL 로 교체 가능.
+  const model = draftModelName();
   const drafted: string[] = [];
 
-  log(`가이드 ${existing.length}편, 공고 ${grants.length}건, 미다룬 주제 후보 ${topics.length}개`);
+  log(`가이드 ${existing.length}편, 공고 ${grants.length}건, 미다룬 주제 후보 ${topics.length}개 (모델 ${model})`);
   if (!apiKey) {
     log('::notice::GEMINI_API_KEY 가 없어 초안 생성을 건너뜁니다.');
   } else if (!topics.length) {
     log('새로 다룰 주제가 없습니다.');
   } else {
-    const ai = new GeminiProvider(apiKey);
+    const ai = new GeminiProvider(apiKey, { model });
     const slugs = new Set(existing.map((g) => g.id));
     const titles = new Set(existing.map((g) => g.title));
     const refundSlugs = new Set(readdirSync(join(ROOT, 'src/content/refunds')).filter((f) => f.endsWith('.md')).map((f) => f.replace(/\.md$/, '')));
@@ -119,7 +123,7 @@ async function main(): Promise<void> {
   const report = [
     '## 자동 가이드 초안',
     '',
-    '`scripts/draft-guides.ts` 가 수집된 공고(`src/content/grants`)에서 아직 가이드로 다루지 않은 주제를 골라 Gemini 로 초안을 만들었습니다.',
+    `\`scripts/draft-guides.ts\` 가 수집된 공고(\`src/content/grants\`)에서 아직 가이드로 다루지 않은 주제를 골라 Gemini(\`${model}\`) 로 초안을 만들었습니다.`,
     '**머지 전에 사람이 반드시 사실관계(금액·기한·자격)를 공식 공고와 대조하고 문장을 다듬어 주세요.** 초안은 원문 자료에 없는 두 자리 이상 숫자를 자동으로 걸러내지만, 서술의 정확성까지 보장하지는 않습니다.',
     '',
     '### 새 초안',
@@ -133,6 +137,10 @@ async function main(): Promise<void> {
   if (reportPath) writeFileSync(reportPath, report, 'utf8');
   if (process.env.GITHUB_OUTPUT) writeFileSync(process.env.GITHUB_OUTPUT, `drafted=${drafted.length}\n`, { flag: 'a' });
   log(`완료: 초안 ${drafted.length}편${dryRun ? ' (dry-run, 파일 미저장)' : ''}`);
+  if (drafted.length === 0) {
+    // 워크플로는 0편이어도 성공으로 끝나 조용히 지나간다 → Actions 로그에 경고로 남긴다.
+    log('::warning::초안 생성 0편 (검증 기준 미달 등) — 위 로그의 시도별 실패 사유를 확인하세요.');
+  }
 }
 
 main().catch((e) => {
