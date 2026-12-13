@@ -1,0 +1,39 @@
+---
+import GrantCard from './GrantCard.astro';
+import AdSlot from './AdSlot.astro';
+import type { GrantIndexItem } from '../lib/filter';
+import { HUB_LIST_LIMIT, fmt } from '../lib/hubs';
+
+interface Props {
+  items: GrantIndexItem[];
+  total: number;
+  today: string;
+  heading: string;
+}
+const { items, total, today, heading } = Astro.props;
+---
+
+<section class="mt-8" aria-labelledby="hub-list-h">
+  <h2 id="hub-list-h" class="section-title">{heading}</h2>
+  {
+    total > HUB_LIST_LIMIT && (
+      <p class="mb-3 text-sm text-muted">
+        전체 {fmt(total)}개 중 마감이 가까운 {fmt(HUB_LIST_LIMIT)}개를 보여 드립니다. 조건으로 더 좁혀 보려면 <a href="/">홈의 검색·필터</a>를 이용하세요.
+      </p>
+    )
+  }
+  {
+    items.length > 0 ? (
+      <div class="grant-list">
+        {items.map((it) => (
+          <GrantCard item={it} today={today} />
+        ))}
+      </div>
+    ) : (
+      <p class="rounded-xl border border-dashed border-line bg-surface p-6 text-center text-muted">
+        현재 모아 둔 공고가 없습니다. <a href="/">홈에서 전체 공고 보기</a>
+      </p>
+    )
+  }
+  <AdSlot variant="list" slot="hub-list" />
+</section>

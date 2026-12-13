@@ -28,7 +28,7 @@ function section(body: string, headingRe: RegExp): string {
 const guides = load();
 const refundSlugs = new Set(readdirSync(join(process.cwd(), 'src/content/refunds')).filter((f) => f.endsWith('.md')).map((f) => f.replace(/\.md$/, '')));
 const guideSlugs = new Set(guides.map((g) => g.id));
-const STATIC_ROUTES = new Set(['/', '/refunds', '/guides', '/about', '/contact', '/privacy', '/terms', '/saved']);
+const STATIC_ROUTES = new Set(['/', '/refunds', '/guides', '/about', '/contact', '/privacy', '/terms', '/saved', '/regions', '/targets', '/targets/youth', '/targets/parent', '/targets/business', '/targets/founder']);
 
 function internalLinks(text: string): string[] {
   return [...text.matchAll(/\]\((\/[^)\s#?]*)[^)]*\)/g)].map((m) => m[1].replace(/\/$/, '') || '/');

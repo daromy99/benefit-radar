@@ -23,6 +23,8 @@ related:
     href: "/guides/newlywed-birth-support-2026"
   - label: "숨은 환급금 찾는 순서"
     href: "/guides/hidden-refunds-finding-order"
+  - label: "다자녀·출산·육아 지원금 총정리"
+    href: "/targets/parent"
   - label: "지방세 환급금 조회"
     href: "/refunds/local-tax-refund"
 grantKeywords: ["다자녀", "다둥이", "셋째", "공과금"]

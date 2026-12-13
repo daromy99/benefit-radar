@@ -1,0 +1,167 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import Disclaimer from '../../components/Disclaimer.astro';
+import HubGrantList from '../../components/HubGrantList.astro';
+import HubFaq from '../../components/HubFaq.astro';
+import { todayKST } from '../../lib/date';
+import { sortGuides } from '../../lib/guides';
+import { isListed, loadAllGrants, toIndexItem } from '../../lib/grants';
+import { breadcrumbLd, collectionPageLd, faqLd } from '../../lib/jsonld';
+import {
+  HUB_TOP_REGIONS,
+  TARGET_HUBS,
+  benefitRows,
+  fmt,
+  hubDescription,
+  hubFaq,
+  hubH1,
+  hubIntro,
+  hubPath,
+  hubStats,
+  hubTitle,
+  limitHubList,
+  matchGrantsForHub,
+  pickGuides,
+  regionHubByName,
+  renderInline,
+  type TargetHub,
+} from '../../lib/hubs';
+
+export function getStaticPaths() {
+  return TARGET_HUBS.map((hub) => ({ params: { slug: hub.slug }, props: { hub } }));
+}
+
+const { hub } = Astro.props as { hub: TargetHub };
+const today = todayKST();
+const all = (await loadAllGrants()).filter(isListed).map(toIndexItem);
+const matched = matchGrantsForHub(all, hub);
+const stats = hubStats(matched, today);
+const { shown, total } = limitHubList(matched, today);
+
+const path = hubPath(hub);
+const title = hubTitle(hub, today);
+const description = hubDescription(hub, stats, today);
+const h1 = hubH1(hub, stats, today);
+const intro = hubIntro(hub, stats, today);
+const faq = hubFaq(hub, stats, today);
+const bRows = benefitRows(stats);
+const topRegions = stats.regions.slice(0, HUB_TOP_REGIONS).map((r) => ({ ...r, hub: regionHubByName(r.region)! }));
+const guides = pickGuides(sortGuides(await getCollection('guides')), hub.audience);
+const otherTargets = TARGET_HUBS.filter((t) => t.slug !== hub.slug);
+
+const crumbs = [{ name: '홈', href: '/' }, { name: '대상별', href: '/targets' }, { name: hub.name }];
+const ldCrumbs = crumbs.map((c) => ({ name: c.name, path: 'href' in c && c.href ? c.href : path }));
+const chip = 'chip no-underline inline-flex items-center';
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  path={path}
+  jsonLd={[breadcrumbLd(ldCrumbs), collectionPageLd({ name: h1, description, path }), faqLd(faq)]}
+>
+  <Breadcrumbs items={crumbs} />
+  <main class="container-x py-6">
+    <h1 class="text-2xl sm:text-3xl font-extrabold leading-snug">{h1}</h1>
+    <div class="mt-3 grid gap-2 prose-kr">
+      {intro.map((p) => <p set:html={renderInline(p)} />)}
+    </div>
+
+    <section class="mt-8" aria-labelledby="hub-stats-h">
+      <h2 id="hub-stats-h" class="section-title">{hub.name} 공고 한눈에 보기 ({today} 기준)</h2>
+      {
+        bRows.length > 0 && (
+          <div>
+            <h3 class="font-bold">지원 유형별</h3>
+            <ul class="mt-2 flex flex-wrap gap-2">
+              {bRows.map((r) => (
+                <li class="rounded-full border border-line px-3 py-1 text-sm">
+                  {r.label} <strong>{fmt(r.count)}</strong>개
+                </li>
+              ))}
+            </ul>
+          </div>
+        )
+      }
+      {
+        topRegions.length > 0 && (
+          <div class="mt-4">
+            <h3 class="font-bold">지역별 Top {topRegions.length}</h3>
+            <ul class="mt-2 flex flex-wrap gap-2">
+              {topRegions.map((r) => (
+                <li class="rounded-full border border-line px-3 py-1 text-sm">
+                  <a href={hubPath(r.hub)}>{r.hub.label}</a> <strong>{fmt(r.count)}</strong>개
+                </li>
+              ))}
+            </ul>
+            {stats.nationwide > 0 && (
+              <p class="mt-1 text-xs text-muted">전국 단위 공고 {fmt(stats.nationwide)}개는 지역 집계에서 제외했습니다.</p>
+            )}
+          </div>
+        )
+      }
+      <div class="mt-4">
+        <h3 class="font-bold">마감 임박(D-7)</h3>
+        <p class="mt-1 text-sm">
+          마감이 7일 이내인 {hub.name} 공고는 <strong>{fmt(stats.closing)}개</strong>입니다.
+        </p>
+      </div>
+    </section>
+
+    {
+      topRegions.length > 0 && (
+        <section class="mt-8" aria-labelledby="hub-regions-h">
+          <h2 id="hub-regions-h" class="section-title">지역별로 좁혀 보기</h2>
+          <ul class="flex flex-wrap gap-2">
+            {topRegions.map((r) => (
+              <li>
+                <a href={hubPath(r.hub)} class={chip}>{r.hub.label} {hub.name} 지원금</a>
+              </li>
+            ))}
+            <li>
+              <a href="/regions" class={chip}>지역 전체 보기 →</a>
+            </li>
+          </ul>
+        </section>
+      )
+    }
+
+    {
+      guides.length > 0 && (
+        <section class="mt-8" aria-labelledby="hub-guides-h">
+          <h2 id="hub-guides-h" class="section-title">관련 가이드</h2>
+          <ul class="prose-kr">
+            {guides.map((g) => (
+              <li>
+                <a href={`/guides/${g.id}`}>{g.data.title}</a>
+              </li>
+            ))}
+            <li>
+              <a href="/guides">지원금 가이드 전체 보기 →</a>
+            </li>
+          </ul>
+        </section>
+      )
+    }
+
+    <section class="mt-8" aria-labelledby="hub-other-h">
+      <h2 id="hub-other-h" class="section-title">다른 대상 보기</h2>
+      <ul class="flex flex-wrap gap-2">
+        {
+          otherTargets.map((t) => (
+            <li>
+              <a href={hubPath(t)} class={chip}>{t.name} 지원금</a>
+            </li>
+          ))
+        }
+      </ul>
+    </section>
+
+    <HubGrantList items={shown} total={total} today={today} heading={`${hub.name} 지원사업 목록`} />
+    <HubFaq faq={faq} />
+
+    <div class="mt-8"><Disclaimer /></div>
+  </main>
+</BaseLayout>

@@ -126,6 +126,35 @@ export function refundsItemListLd(items: Array<{ slug: string; data: Refund }>):
   };
 }
 
+export function collectionPageLd(opts: {
+  name: string;
+  description: string;
+  path: string;
+  items?: Array<{ name: string; path: string }>;
+}): Json {
+  const ld: Json = {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: opts.name,
+    description: opts.description,
+    url: absoluteUrl(opts.path),
+    inLanguage: 'ko-KR',
+  };
+  if (opts.items?.length) {
+    ld.mainEntity = {
+      '@type': 'ItemList',
+      numberOfItems: opts.items.length,
+      itemListElement: opts.items.map((it, i) => ({
+        '@type': 'ListItem',
+        position: i + 1,
+        name: it.name,
+        url: absoluteUrl(it.path),
+      })),
+    };
+  }
+  return ld;
+}
+
 export function faqLd(faq: Array<{ q: string; a: string }>): Json | null {
   if (!faq.length) return null;
   return {

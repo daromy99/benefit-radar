@@ -23,6 +23,8 @@ related:
     href: "/guides/parental-leave-pay-parent-benefit"
   - label: "다자녀 가구 공과금·세금 감면"
     href: "/guides/multi-child-utility-tax-reduction"
+  - label: "다자녀·출산·육아 지원금 총정리"
+    href: "/targets/parent"
   - label: "전체 지원사업 목록"
     href: "/"
 grantKeywords: ["신혼", "출산", "임산부", "신생아"]
