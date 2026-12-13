@@ -7,6 +7,7 @@ import {
   HUB_LIST_LIMIT,
   REGION_HUBS,
   TARGET_HUBS,
+  guideMatchesRegion,
   hubDescription,
   hubFaq,
   hubH1,
@@ -57,6 +58,15 @@ describe('허브 정의', () => {
 
   it('TARGET_HUBS 6개: slug 는 AUDIENCES 와 1:1', () => {
     expect(TARGET_HUBS.map((t) => t.slug).sort()).toEqual([...AUDIENCES].sort());
+  });
+
+  it('지역 전용 가이드는 그 지역·상위 시·도에서만 노출한다', () => {
+    expect(guideMatchesRegion('hidden-refunds-finding-order', '서울특별시')).toBe(true);
+    expect(guideMatchesRegion('yeoncheon-citizen-safety-insurance', '연천군')).toBe(true);
+    expect(guideMatchesRegion('yeoncheon-citizen-safety-insurance', '서울특별시')).toBe(false);
+    expect(guideMatchesRegion('suwon-city-safety-insurance-guide', '수원시')).toBe(true);
+    expect(guideMatchesRegion('suwon-city-safety-insurance-guide', '경기도')).toBe(true);
+    expect(guideMatchesRegion('suwon-city-safety-insurance-guide', '서울특별시')).toBe(false);
   });
 
   it('siblingCities 는 자기 자신을 빼고 같은 시·도만 돌려준다', () => {

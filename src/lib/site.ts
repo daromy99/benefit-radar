@@ -7,9 +7,9 @@ function env(name: string): string | undefined {
 }
 
 export const SITE_NAME = '혜택레이더';
-export const SITE_TAGLINE = '내게 맞는 정부 지원금·숨은 환급금, 3초 만에 찾기';
+export const SITE_TAGLINE = '정부 지원금·숨은 환급금·생활혜택, 3초 만에 찾기';
 export const SITE_DESCRIPTION =
-  '흩어진 정부·지자체 지원사업과 숨은 환급금을 한곳에 모아, 대상·지역·유형별로 걸러 보고 공식 신청 페이지로 바로 연결해 드립니다.';
+  '정부·지자체 지원사업과 기간 제한 없는 숨은 환급금, 카드포인트·건강검진·공과금 감면 같은 생활혜택을 한곳에 모았습니다. 대상·지역·유형별로 걸러 보고 공식 신청·조회 페이지로 바로 이동하세요.';
 export const SITE_URL = (env('PUBLIC_SITE_URL') ?? 'https://benefit-radar.example.com').replace(/\/$/, '');
 export const IS_PRODUCTION = env('SITE_ENV') === 'production';
 export const ADSENSE_CLIENT = env('PUBLIC_ADSENSE_CLIENT') ?? null;
@@ -28,9 +28,10 @@ export function absoluteUrl(path: string): string {
 }
 
 export const NAV_LINKS = [
-  { href: '/', label: '지원금 찾기' },
-  { href: '/refunds', label: '숨은 환급금' },
-  { href: '/guides', label: '지원금 가이드' },
-  { href: '/saved', label: '관심 공고' },
-  { href: '/about', label: '사이트 소개' },
+  { href: '/', label: '지원금 찾기', short: '지원금' },
+  { href: '/refunds', label: '숨은 환급금', short: '환급금' },
+  { href: '/guides', label: '생활·환급 가이드', short: '생활가이드' },
+  { href: '/regions', label: '지역·대상별 찾기', short: '지역·대상' },
+  { href: '/saved', label: '관심 공고', short: '관심' },
+  { href: '/about', label: '사이트 소개', short: '소개' },
 ] as const;
