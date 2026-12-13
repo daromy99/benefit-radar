@@ -48,6 +48,7 @@ npm run dev         # http://localhost:4321
 | `PUBLIC_SITE_URL` | Variable | canonical·sitemap·OG 의 기준 URL |
 | `PUBLIC_ADSENSE_CLIENT` (+ `PUBLIC_ADSENSE_SLOT_DETAIL/LIST`) | Variable | 애드센스 승인 후 설정. 비면 광고 미렌더(자리만 예약) |
 | `PUBLIC_CONTACT_EMAIL`, `GEMINI_MODEL` | Variable | 문의 이메일, 사용 모델(기본 gemini-3.5-flash-lite) |
+| `DRAFT_GEMINI_MODEL` | Variable | 가이드 초안 생성 모델(기본 **gemini-3.5-flash**). `sync-grants` 의 `GEMINI_MODEL` 과 별개 |
 
 **초기 AI 집중 가공**: 처음 2~3일은 Variable `MAX_AI_ITEMS_PER_RUN=350` 으로 올려 마감 임박·접수중 공고부터 가공하고, 끝나면 이 Variable 을 지워 기본값(50)으로 되돌립니다. 429 가 계속되면 Gemini 무료 등급 한도일 수 있으니 `GEMINI_RPM` 을 낮추거나 결제 등급을 확인하세요. 3건 연속 한도 초과 시 그날 AI 가공은 중단되고 남은 건은 다음 실행으로 이월됩니다.
 

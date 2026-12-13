@@ -64,4 +64,5 @@
 ## 가이드 자동 초안 (`.github/workflows/draft-guides.yml`)
 
 - 매월 1일·15일 09:00 KST + 수동 실행. `GEMINI_API_KEY` 가 없으면 건너뛴다. 초안은 draft PR(`bot/draft-guides`)로만 올라가며 사람이 사실관계를 검토 후 머지한다.
+- 모델은 `DRAFT_GEMINI_MODEL`(기본 `gemini-3.5-flash`, 상위 Flash) — `sync-grants` 의 `GEMINI_MODEL` 과 별개. 주제당 최대 3회 시도(실패 사유를 다음 시도 프롬프트에 넣어 재작성). 검증을 모두 통과한 초안이 0편이면 Actions 로그에 `::warning::` 으로 남는다.
 - 저장소 설정 *Settings → Actions → General → Allow GitHub Actions to create and approve pull requests* 를 켜야 PR 이 만들어진다.

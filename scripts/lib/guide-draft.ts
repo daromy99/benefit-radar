@@ -10,6 +10,17 @@ export const MIN_CHARS = 1500;
 /** 이보다 오래 손대지 않은 가이드는 PR 본문에 "업데이트 필요 후보"로 알린다. */
 export const STALE_DAYS = 90;
 
+/**
+ * 초안 생성용 기본 모델. 1,500자·구조 검증을 통과할 만큼 길게 쓰도록 상위 Flash 모델을 쓴다.
+ * (sync-grants 의 GEMINI_MODEL 과 분리 — DRAFT_GEMINI_MODEL 로만 바꾼다. gemini-3.5-flash 는 현재 gemini-3.6-flash 로 자동 라우팅된다.)
+ */
+export const DEFAULT_DRAFT_MODEL = 'gemini-3.5-flash';
+
+/** 초안 모델: DRAFT_GEMINI_MODEL(비어 있으면 무시) → DEFAULT_DRAFT_MODEL. */
+export function draftModelName(env: Record<string, string | undefined> = process.env): string {
+  return env.DRAFT_GEMINI_MODEL?.trim() || DEFAULT_DRAFT_MODEL;
+}
+
 export interface ExistingGuide {
   id: string;
   title: string;
