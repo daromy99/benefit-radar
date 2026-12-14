@@ -14,7 +14,7 @@ const TITLE_RULES: Array<[RegExp, Audience]> = [
   [/어르신|노인|고령/, 'senior'],
 ];
 
-export const AUDIENCE_UNKNOWN_LABEL = '대상 공고 확인';
+export const AUDIENCE_UNKNOWN_LABEL = '자격 조건 확인 필요';
 
 /** 제목에서 뽑은 대상 (없으면 []). */
 export function titleAudiences(title: string): Audience[] {

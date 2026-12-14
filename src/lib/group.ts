@@ -263,13 +263,22 @@ export function regionRepeatsAgency(agency: string, item: RegionLike): boolean {
   const p = regionParts(item);
   if (p.national) return false;
   const a = shortenProvinces(agency).replace(/\s+/g, '');
+  // 기관명이 시도명 그 자체(강원특별자치도·경상남도 등)이면 지역 요약과 중복이다.
+  if (p.province && a === p.province) return true;
   if (p.sigungu) return a.includes(p.sigungu);
   return p.province !== '' && a.includes(p.province);
 }
 
 /** 카드 meta 줄 텍스트: '{agency} · {지역}' (중복이면 agency 만). regionOverride 는 묶음 요약 등 직접 지정할 때. */
 export function metaLine(item: Pick<GrantIndexItem, 'agency' | 'regions' | 'regionDetail'> & { title?: string }, regionOverride?: string): string {
-  const label = regionOverride ?? (regionRepeatsAgency(item.agency, item) ? '' : shortRegionLabel(item));
+  if (!regionOverride && regionRepeatsAgency(item.agency, item)) {
+    // 기관명이 시도명뿐이면 '경상남도 · 경남 진주시' 중복 대신 축약 지역만 보여 준다.
+    const a = shortenProvinces(item.agency).replace(/\s+/g, '');
+    const p = regionParts(item);
+    if (p.province && a === p.province) return shortRegionLabel(item);
+    return item.agency;
+  }
+  const label = regionOverride ?? shortRegionLabel(item);
   return [item.agency, label].filter(Boolean).join(' · ');
 }
 
@@ -318,14 +327,17 @@ export function groupRegionSummary(group: GrantIndexItem[], today: string): Grou
   }
   const rep = valid[0] ?? group[0];
   const repLabel = shortRegionLabel(rep) || '지역 확인';
-  const label = valid.length >= 2 ? `${repLabel} 외 ${valid.length - 1}개 지역` : repLabel;
+  const base = valid.length >= 2 ? `${repLabel} 외 ${valid.length - 1}개 지역` : repLabel;
+  const label = [base, closedCount > 0 ? `마감 ${closedCount}건` : '', nationalCount > 0 ? `전국 별도 ${nationalCount}건` : '']
+    .filter(Boolean)
+    .join(' · ');
   return { label, validCount: valid.length, closedCount, nationalCount, rep };
 }
 
 /** 묶음 펼침 버튼 문구: '신청 가능 3개 지역 · 마감 1건 · 전국 별도 확인 2건'. */
-export function groupToggleLabel(s: Pick<GroupRegionSummary, 'validCount' | 'closedCount' | 'nationalCount'>): string {
+export function groupToggleLabel(s: Pick<GroupRegionSummary, 'validCount' | 'closedCount' | 'nationalCount'> & { rep?: GrantIndexItem }): string {
   return [
-    `신청 가능 ${s.validCount}개 지역`,
+    s.validCount === 1 && s.rep ? `신청 가능: ${shortRegionLabel(s.rep)}` : `신청 가능 ${s.validCount}개 지역`,
     s.closedCount > 0 ? `마감 ${s.closedCount}건` : '',
     s.nationalCount > 0 ? `전국 별도 확인 ${s.nationalCount}건` : '',
   ]

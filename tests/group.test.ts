@@ -132,7 +132,7 @@ describe('shortRegionLabel · metaLine (이슈 #38)', () => {
     expect(metaLine(it1)).toBe('전남광주통합특별시 화순군');
   });
   it('기관명과 같은 지역이면 반복하지 않고, 다른 정보면 · 로 잇는다', () => {
-    expect(metaLine({ agency: '강원특별자치도', regions: ['강원'], regionDetail: null })).toBe('강원특별자치도');
+    expect(metaLine({ agency: '강원특별자치도', regions: ['강원'], regionDetail: null })).toBe('강원');
     expect(metaLine({ agency: '부산광역시 서구청', regions: ['부산'], regionDetail: '서구' })).toBe('부산광역시 서구청');
     expect(metaLine({ agency: '도봉구 청년창업센터', regions: ['서울'], regionDetail: null })).toBe('도봉구 청년창업센터 · 서울');
   });
@@ -156,7 +156,7 @@ describe('groupRegionSummary · orderGroupItems (이슈 #38)', () => {
       gw(99, { regions: ['전국'], regionDetail: null, period: { kind: 'unknown', startDate: null, endDate: null } }),
     ];
     const s = groupRegionSummary(group, TODAY);
-    expect(s.label).toBe('강원 시0군 외 10개 지역');
+    expect(s.label).toBe('강원 시0군 외 10개 지역 · 마감 1건 · 전국 별도 1건');
     expect(s).toMatchObject({ validCount: 11, closedCount: 1, nationalCount: 1 });
     const ordered = orderGroupItems(group, TODAY);
     expect(ordered).toHaveLength(13);

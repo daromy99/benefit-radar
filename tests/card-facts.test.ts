@@ -70,9 +70,9 @@ describe('카드 한눈 요약 (혜택·대상·마감)', () => {
     expect(html).toContain('청년·육아·학부모 외 1');
   });
 
-  it('대상 정보가 없는 공고는 대상 공고 확인으로 표시한다', () => {
+  it('대상 정보가 없는 공고는 자격 조건 확인 필요으로 표시한다', () => {
     const html = renderCardHtml({ ...base, title: '생활 지원', audiences: [] }, TODAY);
-    expect(html).toContain('대상 공고 확인');
+    expect(html).toContain('자격 조건 확인 필요');
   });
 
   it('마감 배지는 클라이언트 재계산용 data 속성을 그대로 유지한다', () => {
