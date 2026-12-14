@@ -2,8 +2,10 @@ import { describe, expect, it } from 'vitest';
 import { EMPTY_FILTER } from '../src/lib/filter';
 import {
   coreBusinessTitle,
+  groupMetaLine,
   groupRegionSummary,
   groupRows,
+  groupToggleLabel,
   localityOf,
   metaLine,
   orderGroupItems,
@@ -142,25 +144,63 @@ describe('groupRegionSummary · orderGroupItems (이슈 #38)', () => {
   const closed = { kind: 'fixed' as const, startDate: '2026-10-01', endDate: '2026-11-01' };
   const gw = (i: number, over: Partial<GrantIndexItem> = {}) =>
     item({ id: `g${i}`, regions: ['강원'], regionDetail: `시${i}군`, period: open, ...over });
-  it('강원 11개 → 강원 외 10개 지역', () => {
+  it('강원 11개 → 시군구까지 적은 대표 지역 + 외 10개 지역', () => {
     const group = Array.from({ length: 11 }, (_, i) => gw(i));
-    expect(groupRegionSummary(group, TODAY)).toEqual({ label: '강원 외 10개 지역', validCount: 11 });
+    const s = groupRegionSummary(group, TODAY);
+    expect(s).toMatchObject({ label: '강원 시0군 외 10개 지역', validCount: 11, closedCount: 0, nationalCount: 0 });
   });
-  it('마감됨·전국은 지역 수에서 제외, 항목은 지우지 않는다', () => {
+  it('마감됨·전국은 지역 수에서 제외하고 따로 센다, 항목은 지우지 않는다', () => {
     const group = [
       ...Array.from({ length: 11 }, (_, i) => gw(i)),
       gw(98, { period: closed }),
       gw(99, { regions: ['전국'], regionDetail: null, period: { kind: 'unknown', startDate: null, endDate: null } }),
     ];
-    expect(groupRegionSummary(group, TODAY).label).toBe('강원 외 10개 지역');
+    const s = groupRegionSummary(group, TODAY);
+    expect(s.label).toBe('강원 시0군 외 10개 지역');
+    expect(s).toMatchObject({ validCount: 11, closedCount: 1, nationalCount: 1 });
     const ordered = orderGroupItems(group, TODAY);
     expect(ordered).toHaveLength(13);
     expect(ordered.slice(-2).map((o) => o.kind)).toEqual(['national', 'closed']);
   });
+  it('같은 지역 표기 중복(부산=부산 부산시=부산광역시)은 하나로 센다', () => {
+    const group = [
+      item({ id: 'a', regions: ['부산'], regionDetail: '서구', period: open }),
+      item({ id: 'b', regions: ['부산'], regionDetail: '부산광역시 서구', period: open }),
+      item({ id: 'c', regions: ['부산'], regionDetail: null, title: '[부산] 서구 청년 월세 지원', period: open }),
+      item({ id: 'd', regions: ['부산'], regionDetail: '해운대구', period: open }),
+    ];
+    const s = groupRegionSummary(group, TODAY);
+    expect(s).toMatchObject({ label: '부산 서구 외 1개 지역', validCount: 2 });
+    expect(orderGroupItems(group, TODAY).map((o) => o.item.id)).toEqual(['a', 'd']);
+  });
+  it('regionDetail 이 없으면 제목의 시·군·구로 지역을 구분하고, 확정 못 하면 세지 않는다', () => {
+    const group = [
+      item({ id: 'a', regions: ['강원'], regionDetail: null, title: '[강원] 강릉시 청년 지원', period: open }),
+      item({ id: 'b', regions: ['강원'], regionDetail: null, title: '[강원] 삼척시 청년 지원', period: open }),
+      item({ id: 'c', regions: [], regionDetail: null, title: '청년 지원', period: open }),
+    ];
+    expect(groupRegionSummary(group, TODAY)).toMatchObject({ label: '강원 강릉시 외 1개 지역', validCount: 2 });
+  });
+  it('펼침 버튼 문구: 신청 가능 N개 지역 · 마감 M건 · 전국 별도 확인 K건', () => {
+    expect(groupToggleLabel({ validCount: 3, closedCount: 0, nationalCount: 0 })).toBe('신청 가능 3개 지역');
+    expect(groupToggleLabel({ validCount: 3, closedCount: 2, nationalCount: 0 })).toBe('신청 가능 3개 지역 · 마감 2건');
+    expect(groupToggleLabel({ validCount: 3, closedCount: 2, nationalCount: 1 })).toBe(
+      '신청 가능 3개 지역 · 마감 2건 · 전국 별도 확인 1건',
+    );
+  });
+  it('묶음 meta: 기관명이 대표 지역을 말하면 기관명을 반복하지 않는다', () => {
+    const a = item({ id: 'a', agency: '부산광역시 서구청', regions: ['부산'], regionDetail: '서구', period: open });
+    const b = item({ id: 'b', agency: '부산광역시 해운대구청', regions: ['부산'], regionDetail: '해운대구', period: open });
+    expect(groupMetaLine(a, [a, b], TODAY)).toBe('부산 서구 외 1개 지역');
+    const c = item({ id: 'c', agency: '부산시', regions: ['부산'], regionDetail: '남구', period: open });
+    const d = item({ id: 'd', agency: '부산시', regions: ['부산'], regionDetail: '북구', period: open });
+    expect(groupMetaLine(c, [c, d], TODAY)).toBe('부산시 · 부산 남구 외 1개 지역');
+  });
   it('카드: 전국 (별도 확인) 표기 + meta 요약 + 마감됨 하단', () => {
     const group = [gw(1), gw(2), gw(3, { id: 'nat', regions: ['전국'], regionDetail: null }), gw(4, { id: 'old', period: closed })];
     const html = renderCardHtml(group[0], TODAY, group);
-    expect(html).toContain('강원 외 1개 지역');
+    expect(html).toContain('강원 시1군 외 1개 지역');
+    expect(html).toContain('신청 가능 2개 지역 · 마감 1건 · 전국 별도 확인 1건</summary>');
     expect(html).toContain('전국 (별도 확인)');
     expect(html.indexOf('/grants/old')).toBeGreaterThan(html.indexOf('/grants/nat'));
     expect(html).toContain('grant-card__group-item--closed');

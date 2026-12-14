@@ -142,6 +142,33 @@ describe('extractBenefit — 비금액 라벨 · 비용 분리 · 한도 (이슈
     expect(eb('월 20만원 한도 내에서 지원합니다.').amount).toBe('최대 월 20만원');
     expect(eb('대출 한도 5천만원을 지원합니다.').amount).toBeNull();
   });
+  it('제목·헤드라인·요약에서 비금액 혜택 라벨을 뽑는다', () => {
+    const lab = (o: Parameters<typeof extractBenefit>[0]) => extractBenefit(o).label;
+    expect(lab({ title: '청년 사무 공간 입주기업 모집' })).toBe('입주 공간 제공');
+    expect(lab({ headline: '입주 공간을 마련해 드립니다' })).toBe('입주 공간 제공');
+    expect(lab({ title: '공공임대 입주자 모집' })).toBe('주거 지원');
+    expect(lab({ summary3: ['주거비 부담을 덜어 줍니다'] })).toBe('주거 지원');
+    expect(lab({ title: '해외 박람회 참가기업 모집' })).toBe('전시회 참가 지원');
+    expect(lab({ title: '창업 아카데미 교육생 모집' })).toBe('교육·컨설팅 제공');
+    expect(lab({ summary3: ['전문가 컨설팅을 제공합니다'] })).toBe('교육·컨설팅 제공');
+    expect(lab({ title: '청년 인턴십 참여자 모집' })).toBe('일자리 지원');
+    expect(lab({ headline: '우수 일자리 연계' })).toBe('일자리 지원');
+    expect(lab({ title: '청년 정착 지원 사업' })).toBe('정착 지원');
+    expect(lab({ title: '학습비 신청 안내' })).toBe('교육비 지원');
+    expect(lab({ summary3: ['교육비를 돕습니다'] })).toBe('교육비 지원');
+    expect(lab({ title: '경로당 냉난방 개선' })).toBe('시설·장비 지원');
+    expect(lab({ title: '난임 시술비 안내' })).toBe('의료비 지원');
+    expect(lab({ summary3: ['의료비를 돕습니다'] })).toBe('의료비 지원');
+  });
+  it('규칙에 안 걸리면 benefitTypes 기본 문구, 그것도 없으면 null', () => {
+    const lab = (types: Parameters<typeof extractBenefit>[0]['benefitTypes']) => extractBenefit({ title: '안내', benefitTypes: types }).label;
+    expect(lab(['housing'])).toBe('주거 지원');
+    expect(lab(['voucher'])).toBe('교육·바우처 지원');
+    expect(lab(['startup'])).toBe('창업 지원');
+    expect(lab(['cash'])).toBe('현금·환급 지원');
+    expect(lab(['loan'])).toBeNull();
+    expect(lab([])).toBeNull();
+  });
   it('기존 extractBenefitAmount 는 그대로', () => {
     expect(extractBenefitAmount({ summary3: ['보증금 50만원, 임대료 월 1만원의 거주 공간을 지원합니다.'] })).toBe('보증금 50만원 · 월 1만원');
   });

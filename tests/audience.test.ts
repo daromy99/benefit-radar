@@ -24,6 +24,15 @@ describe('displayAudiences', () => {
     expect(refineAudiences(t)).toEqual(['parent']);
     expect(displayAudiences(t)).toEqual(['육아·학부모(신입생)']);
   });
+  it('기초생활보장 수급자·저소득층·북한이탈주민·학교 밖 청소년은 표현 그대로', () => {
+    expect(displayAudiences({ title: '기초생활보장 수급자 생계 지원', audiences: [] })).toEqual(['기초생활보장 수급자']);
+    expect(displayAudiences({ title: '난방비 지원', headline: '저소득층 가구에 지원', audiences: [] })).toEqual(['저소득층']);
+    expect(displayAudiences({ title: '정착 안내', headline: '북한이탈주민 정착금', audiences: [] })).toEqual(['북한이탈주민']);
+    expect(displayAudiences({ title: '학교 밖 청소년 지원', audiences: ['youth'] })).toEqual(['학교 밖 청소년']);
+  });
+  it('제목에서 대상을 못 읽으면 헤드라인에서 읽는다', () => {
+    expect(displayAudiences({ title: '생활안정 지원', headline: '어르신 대상 지원', audiences: [] })).toEqual(['시니어']);
+  });
   it('대상 정보 없음 → 빈 목록, 카드는 대상 공고 확인을 muted 로 표시', () => {
     expect(displayAudiences({ title: '생활안정 지원', audiences: [] })).toEqual([]);
     const html = renderCardHtml(item({ title: '생활안정 지원', audiences: [] }), '2026-12-14');

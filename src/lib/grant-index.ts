@@ -23,6 +23,7 @@ function amountHintFor(g: Grant): BenefitParts {
   const cached = amountHintCache.get(g.id);
   if (cached !== undefined) return cached;
   const parts = extractBenefit({
+    title: g.title,
     headline: g.benefit.headline,
     summary3: g.summary3,
     benefitTypes: g.benefitTypes,
