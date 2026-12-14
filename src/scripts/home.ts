@@ -1,8 +1,9 @@
 // 홈 필터·검색·URL 동기화. 첫 24건은 SSR 로 이미 들어 있고, 나머지는 경량 인덱스를 지연 로딩한다.
-import { renderCardHtml } from '../lib/card-html';
+import { needsSegmentHeader, renderCardHtml, segmentHeaderHtml } from '../lib/card-html';
 import { todayKST } from '../lib/date';
 import {
   EMPTY_FILTER,
+  audienceTier,
   filterGrants,
   isEmptyFilter,
   parseQuery,
@@ -86,7 +87,12 @@ function init() {
     const today = todayKST();
     const parts: string[] = [];
     let ads = 0;
+    // 기본 정렬(개인 우선)일 때만 기업·법인 구간 헤더를 넣는다. 정렬은 그대로, 표시만 추가.
+    const segmented = sortOptions(state).personalFirst;
     filtered.slice(0, shown).forEach((row, i) => {
+      if (segmented && needsSegmentHeader(i > 0 ? audienceTier(filtered[i - 1].item) : null, audienceTier(row.item))) {
+        parts.push(segmentHeaderHtml());
+      }
       const alone = row.group.length < 2;
       parts.push(renderCardHtml(row.item, today, alone ? undefined : row.group));
       if ((i + 1) % AD_EVERY === 0 && ads < AD_MAX && adTpl) {

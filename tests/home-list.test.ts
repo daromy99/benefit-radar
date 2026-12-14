@@ -1,6 +1,24 @@
 import { describe, expect, it } from 'vitest';
 import { groupDisplayTitle, listCountLabel, moreLabel } from '../src/lib/group';
+import { needsSegmentHeader, segmentHeaderHtml } from '../src/lib/card-html';
 import { extractBenefitAmount } from '../src/lib/benefit-amount';
+
+describe('기업·법인 구간 헤더 (이슈 #38)', () => {
+  /** 목록 렌더 루프와 같은 규칙으로 헤더가 들어갈 카드 인덱스를 구한다. */
+  const headerIndexes = (tiers: number[]) => tiers.flatMap((t, i) => (needsSegmentHeader(i > 0 ? tiers[i - 1] : null, t) ? [i] : []));
+  it('개인 구간이 끝나고 기업 첫 카드 앞에만', () => {
+    expect(headerIndexes([0, 1, 0, 2, 2, 2])).toEqual([3]);
+  });
+  it('기업 공고가 없으면 헤더 없음', () => {
+    expect(headerIndexes([0, 1, 0])).toEqual([]);
+  });
+  it('기업 공고만 남아도 첫 카드 앞 1회', () => {
+    expect(headerIndexes([2, 2, 2])).toEqual([0]);
+  });
+  it('헤더 문구·마크업', () => {
+    expect(segmentHeaderHtml()).toContain('🏢 여기부터 기업·법인 공고');
+  });
+});
 
 describe('listCountLabel', () => {
   it('묶음이 있으면 사업 수를 병기', () => {
@@ -57,7 +75,7 @@ describe('extractBenefitAmount — 주거·비율·결합', () => {
     expect(ex('본인부담금의 100만원 이내로 지원합니다.')).toBe('최대 100만원');
     expect(ex('병·의원 이용 후 진료비 영수증 내역 중 급여 부분의 일부 본인부담금 5만 원을 지원합니다.')).toBe('5만원');
     expect(ex('감면단말기 구입비 중 자부담 39,000원을 전액 지원합니다.')).toBe('39,000원');
-    expect(ex('HPV 검사비는 급여 및 비급여 항목의 본인부담금 3만원 한도 내에서 지원됩니다.')).toBe('3만원');
+    expect(ex('HPV 검사비는 급여 및 비급여 항목의 본인부담금 3만원 한도 내에서 지원됩니다.')).toBe('최대 3만원'); // '한도'는 상한 → '최대' (이슈 #38 2-C)
     expect(ex('입원치료비 본인부담금 월10만원이내 연 3회 30만원 상한으로 지원')).toBe('월 10만원');
     // 이용자가 내는 돈(수혜 동사 없음)은 제외
     expect(ex('자부담 1천원이 있습니다. 감면 지원 사업입니다.')).toBeNull();

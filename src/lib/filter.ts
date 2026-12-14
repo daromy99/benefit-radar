@@ -16,6 +16,10 @@ export interface GrantIndexItem {
   amountText: string | null;
   /** 원천 금액(amountText)이 빈 공고에서 요약문으로 보조 추출한 금액 (예: '월 110만원'). 없으면 null. */
   amountHint?: string | null;
+  /** 금액이 없을 때 보여 줄 비금액 혜택 표현 (예: '무상 대여', '주거 공간 제공'). */
+  benefitLabel?: string | null;
+  /** 혜택에서 뺀 입주 부담 금액 (예: '보증금 50만원 · 월 1만원'). 없으면 생략. */
+  costHint?: string | null;
   period: PeriodLike;
   /** noApply 공고에서만: 공고 원문 기한 텍스트(카드에 그대로 노출) */
   periodNote?: string;
