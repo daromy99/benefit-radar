@@ -3,6 +3,7 @@ import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import Disclaimer from '../../components/Disclaimer.astro';
+import AiPromptGuide from '../../components/AiPromptGuide.astro';
 import { breadcrumbLd } from '../../lib/jsonld';
 import { sortGuides } from '../../lib/guides';
 import { GUIDE_CATEGORIES } from '../../lib/schema';
@@ -69,6 +70,8 @@ const itemList = {
         </section>
       ))
     }
+
+    <div class="mt-8"><AiPromptGuide /></div>
 
     <section class="mt-10" aria-labelledby="guides-more-h">
       <h2 id="guides-more-h" class="section-title">기간 제한 없이 조회하는 숨은 환급금</h2>

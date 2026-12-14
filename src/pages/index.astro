@@ -4,6 +4,7 @@ import FilterBar from '../components/FilterBar.astro';
 import GrantCard from '../components/GrantCard.astro';
 import AdSlot from '../components/AdSlot.astro';
 import AiHint from '../components/AiHint.astro';
+import AiPromptGuide from '../components/AiPromptGuide.astro';
 import SubscribeBanner from '../components/SubscribeBanner.astro';
 import { getCollection } from 'astro:content';
 import { sortGuides } from '../lib/guides';
@@ -58,6 +59,19 @@ const QUICK_LINKS = [
             class="w-full min-h-12 rounded-xl border border-line bg-white px-4 text-base focus:border-brand-500"
           />
         </form>
+
+        <div class="mt-4 flex flex-col gap-2 sm:flex-row sm:items-center sm:gap-3">
+          <a
+            href="#subscribe"
+            data-cta-subscribe
+            class="btn btn-primary w-full !min-h-12 !px-5 text-base shadow-sm sm:w-auto"
+          >
+            🔔 무료 메일 알림 받기
+          </a>
+          <p class="text-xs leading-snug text-muted sm:text-sm">
+            관심 분야만 골라 두면 <strong class="text-brand-900">새 공고·마감 3일 전 소식이 있는 날 아침 1통</strong>, 회원가입 없이 이메일만.
+          </p>
+        </div>
 
         <ul class="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-4">
           {
@@ -115,6 +129,7 @@ const QUICK_LINKS = [
 
     <section class="container-x py-6" aria-labelledby="list-h">
       <SubscribeBanner />
+      <div class="mb-5"><AiPromptGuide variant="home" /></div>
       <div class="mb-3 flex flex-wrap items-center justify-between gap-2">
         <h2 id="list-h" class="section-title !mb-0">지원사업 목록</h2>
         <div class="flex items-center gap-3">

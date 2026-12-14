@@ -34,7 +34,32 @@ function init() {
   const email = form.elements.namedItem('email') as HTMLInputElement;
   const website = form.elements.namedItem('website') as HTMLInputElement;
   const btn = form.querySelector<HTMLButtonElement>('button[type="submit"]')!;
+  const details = root.querySelector<HTMLDetailsElement>('details');
   let dirty = false; // 사용자가 직접 바꾸면 필터 변경으로 덮어쓰지 않는다
+
+  // 상단 CTA·안내 카드의 '알림 신청' 링크처럼 #subscribe 로 들어오면 접힌 폼을 펼치고 이메일 칸으로 이동한다.
+  function openAndFocus() {
+    if (details && !details.open) details.open = true;
+    root.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    // 스크롤이 끝난 뒤 포커스를 옮긴다(포커스가 스크롤을 다시 튀기지 않게 preventScroll).
+    window.setTimeout(() => {
+      email.focus({ preventScroll: true });
+      if (typeof history.replaceState === 'function') {
+        history.replaceState(null, '', `${location.pathname}${location.search}#subscribe`);
+      }
+    }, 350);
+  }
+
+  for (const a of Array.from(document.querySelectorAll<HTMLAnchorElement>('[data-cta-subscribe]'))) {
+    const url = new URL(a.href, location.href);
+    if (url.pathname !== location.pathname || url.search !== location.search || url.hash !== '#subscribe') continue;
+    a.addEventListener('click', (e) => {
+      e.preventDefault();
+      openAndFocus();
+    });
+  }
+
+  if (location.hash === '#subscribe') openAndFocus();
 
   const groups: ChipGroup[] = Array.from(root.querySelectorAll<HTMLElement>('[data-chip-group]')).map((el) => {
     const boxes = Array.from(el.querySelectorAll<HTMLInputElement>('input[type="checkbox"]'));
