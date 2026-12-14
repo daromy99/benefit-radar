@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,36 @@
   "benefitTypes": [
     "loan"
   ],
-  "documents": [],
-  "eligibility": [
-    "부산시 저소득 취약계층 및 금융 복지 상담 관련 도움이 필요한 부산시민"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "부산시 저소득 취약계층",
+    "금융 복지 상담 관련 도움이 필요한 부산시민"
+  ],
+  "enrichedHash": "a3fc8b7688df111f",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "매주 평일 9:00~18:00에 방문 및 전화상담이 가능하며, 야간상담은 매월 첫째주 월요일 18:00~21:00에 운영됩니다.",
+      "q": "상담은 언제 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "희망금융복지지원사업",
   "howToApply": [
-    "방문신청"
+    "전화상담 또는 방문상담 (사전 예약 신청 필요)",
+    "전화번호: 051-714-5766",
+    "주소: 북구 구포시장7길 1, 3층"
   ],
   "id": "gov24-626000000657",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "626000000657",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 운영주체 : 부산광역자활센터",
-    "신청 기간: 상시신청"
+    "부산시 저소득 취약계층 및 금융 복지 상담이 필요한 부산시민을 대상으로 상시 지원합니다.",
+    "금융재무상담, 채무불량자 구제, 고용-복지서비스 연계 등의 서비스를 제공합니다.",
+    "전화 또는 방문을 통해 사전 예약 신청 후 상담을 받을 수 있습니다."
   ],
   "title": "희망금융복지지원사업",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

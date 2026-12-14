@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,26 @@
   "benefitTypes": [
     "housing"
   ],
-  "documents": [],
+  "documents": [
+    "신청서 등 별도"
+  ],
   "eligibility": [
     "돌봄이 필요한 노인, 장애인 등 부산광역시민 누구나"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "954b44914d6964d3",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "통합돌봄사업",
   "howToApply": [
-    "방문신청"
+    "주민등록 상 거주지 읍면동 행정복지센터 방문 신청",
+    "읍면동 행정복지센터 담당자 사전조사, 전문기관 또는 읍면동 주민센터 판정조사 실시 후 개인별 지원계획 수립",
+    "통합지원회의 개최 후 개인별 지원계획 확정 및 사업별 서비스 제공기관에서 서비스 제공"
   ],
   "id": "gov24-626000000634",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +56,10 @@
   "sourceId": "626000000634",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: 1. (국가 공통 돌봄 사업 연계) ",
-    "신청 기간: 상시신청"
+    "돌봄이 필요한 노인, 장애인 등 부산광역시민 누구나 신청할 수 있는 부산형 통합돌봄 사업입니다.",
+    "국가 공통 돌봄 사업 연계 및 퇴원환자 안심돌봄, 병원안심동행, 생애말기 안심돌봄, 식사지원, 가사지원 등 시 특화 서비스를 제공합니다.",
+    "주민등록 상 거주지 행정복지센터 방문을 통해 상시 신청할 수 있습니다."
   ],
   "title": "부산형 통합돌봄 사업",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

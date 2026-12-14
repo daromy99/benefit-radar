@@ -1,10 +1,10 @@
 {
   "agency": "대전광역시 대덕구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,36 @@
   "benefitTypes": [
     "housing"
   ],
-  "documents": [],
+  "documents": [
+    "서비스 신청서",
+    "현장실태조사 및 케어회의록",
+    "신분증 등(대리 신청의 경우 대상자 및 대리인 신분증 함께 제출)"
+  ],
   "eligibility": [
     "건강, 기능, 생활상태 악화로 독립생활이 어려운 돌봄이 필요한 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d94af9f7b67dc0c4",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "소득 및 재산에 따라 본인부담금 발생가능성이 있습니다.",
+      "q": "본인부담금이 발생하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "대덕형마을돌봄서비스",
   "howToApply": [
-    "방문신청"
+    "각 동 마을돌봄사업 담당자에게 문의 후 가정방문 또는 주민센터 내방",
+    "거주지 관할 동행정복지센터에 신분증을 지참하여 방문 신청"
   ],
   "id": "gov24-368000000105",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "368000000105",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대전광역시 대덕구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 돌봄이 필요한 자에게 일시재가, 이동지원, 영양급식, 단기보호, 주거편의 등 지원 서비스를 제공하여 돌봄 사각지대 보완",
-    "신청 기간: 상시신청"
+    "대전광역시 대덕구에서 대덕형 마을돌봄 서비스 신청을 상시 접수합니다.",
+    "건강, 기능, 생활상태 악화로 독립생활이 어려운 돌봄이 필요한 자를 지원합니다.",
+    "일시재가, 이동지원, 영양급식, 단기보호, 주거편의 등의 서비스를 제공합니다."
   ],
   "title": "대덕형 마을돌봄 서비스",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

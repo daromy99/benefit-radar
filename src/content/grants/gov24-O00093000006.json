@@ -1,10 +1,10 @@
 {
   "agency": "전남신용보증재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,22 +19,35 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "전남광주통합특별시 내 소상공인 및 예비창업자"
+  "documents": [
+    "사업자등록증"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "전남광주통합특별시 내 소상공인 및 예비창업자",
+    "컨설팅·멘토링 수료업체 중 추가로 경영지원이 필요한 소상공인"
+  ],
+  "enrichedHash": "b76bcdfd828747a1",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "컨설팅·멘토링 과정에 별도의 자부담 비용 없이 전액 무료입니다.",
+      "q": "자부담 비용이 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "소상공인리마인드컨설팅멘토링서비스",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인 신청: 전남신용보증재단 홈페이지 (https://www.jnsinbo.or.kr) 자영업종합지원센터 메뉴의 컨설팅 또는 멘토링탭을 통해 본인인증 후 접수",
+    "방문 신청: 전남신용보증재단 지점으로 방문하여 접수"
   ],
   "id": "gov24-O00093000006",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +66,10 @@
   "sourceId": "O00093000006",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남신용보증재단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 컨설팅·멘토링 수료업체 중 추가로 경영지원이 필요한 소상공인을 위한 리마인드 서비스",
-    "신청 기간: 상시신청"
+    "컨설팅과 멘토링을 수료한 후 추가 경영지원이 필요한 소상공인을 위한 리마인드 서비스를 지원합니다.",
+    "경영진단을 통해 새로 직면한 경영애로 사항에 대한 문제 해결 서비스를 제공합니다.",
+    "컨설팅 및 멘토링 과정에 별도의 자부담 비용 없이 전액 무료로 진행됩니다."
   ],
   "title": "소상공인 리마인드 컨설팅, 멘토링 서비스",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

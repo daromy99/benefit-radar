@@ -1,10 +1,10 @@
 {
   "agency": "전주시시설관리공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,23 +20,24 @@
   ],
   "documents": [],
   "eligibility": [
-    "장애의 정도가 “심한 장애인” 중 대중교통이용이 어려운자(보행상 장애인)",
+    "장애의 정도가 심한 장애인 중 대중교통 이용이 어려운 자(보행상 장애인)",
     "65세 이상으로 대중교통 이용이 어려운 자",
-    "대중교통 이용이 어려운 임산부,일시적 휠체어 이용자",
-    "타지역 거주자(심한장애인)또는 일시적 방문자(사전신청접수시)"
+    "대중교통 이용이 어려운 임산부, 일시적 휠체어 이용자",
+    "타지역 거주자(심한 장애인) 또는 일시적 방문자(사전신청 접수 시)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c90d224dd3da9697",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전주시교통약자특별교통수단이지콜",
   "howToApply": [
-    "방문신청||직접입력"
+    "공단 이지콜센터 방문신청 (전화: 271-2727)",
+    "팩스 접수 (전화: 271-2728)"
   ],
   "id": "gov24-O00030000003",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -55,10 +56,10 @@
   "sourceId": "O00030000003",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전주시시설관리공단에서 안내하는 지원사업입니다.",
-    "지원 내용: 장애정도가 심한 장애인 등 대중교통 이용이 어려운 고객을 대상으로 교통지원 서비스 제공",
-    "신청 기간: 상시신청"
+    "전주시에서 교통약자 특별교통수단(이지콜) 서비스를 상시 신청받습니다.",
+    "장애의 정도가 심한 장애인, 65세 이상 노인, 임산부 등 대중교통 이용이 어려운 분들을 대상으로 합니다.",
+    "공단 이지콜센터 방문 또는 팩스를 통해 신청할 수 있습니다."
   ],
   "title": "전주시 교통약자 특별교통수단(이지콜)",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

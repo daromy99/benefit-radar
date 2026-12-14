@@ -1,10 +1,10 @@
 {
   "agency": "대구신용보증재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,22 +20,24 @@
     "loan",
     "startup"
   ],
-  "documents": [],
+  "documents": [
+    "사업자등록증"
+  ],
   "eligibility": [
     "대구광역시 소재 소기업, 소상공인 및 예비창업자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "8e097caadee5728c",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전문가밀착컨설팅",
   "howToApply": [
-    "기타 온라인신청||직접입력"
+    "대구신용보증재단 교육 홈페이지 내 컨설팅 신청탭을 통한 신청"
   ],
   "id": "gov24-O00074000002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +56,10 @@
   "sourceId": "O00074000002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구신용보증재단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 대구시에서 사업 영위중인 소기업, 소상공인을 대상으로 한 컨설팅 지원",
-    "신청 기간: 상시신청"
+    "대구광역시 소재 소기업, 소상공인 및 예비창업자를 대상으로 전문가 밀착 컨설팅을 지원합니다.",
+    "법률, 세무·회계, 인사·노무, 마케팅, 창업·폐업 지도 등 다양한 분야의 컨설팅을 받을 수 있습니다.",
+    "대구신용보증재단 교육 홈페이지 내 컨설팅 신청탭을 통해 상시로 신청할 수 있습니다."
   ],
   "title": "전문가 밀착 컨설팅",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

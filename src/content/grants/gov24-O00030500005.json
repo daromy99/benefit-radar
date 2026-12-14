@@ -1,10 +1,10 @@
 {
   "agency": "제주특별자치도개발공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,24 +16,26 @@
   "benefitTypes": [
     "housing"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "제주특별자치도에 주소를 두고 거주하는 주거약자",
-    "[주거비 지원신청 기준] 수급자가구, 법정차상위가구, 한부모가구, 중위소득 80%이하의 저소득 가구 등",
-    "[주거환경개선 신청 기준] 수급자가구, 법정차상위가구, 한부모가구, 중위소득 80%이하의 저소득 가구 등"
+    "수급자가구, 법정차상위가구, 한부모가구, 중위소득 80%이하의 저소득 가구 등 (주거비 지원신청 및 주거환경개선 신청 기준)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5cb479ca9fee6c6a",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "주거복지센터위탁서비스",
   "howToApply": [
-    "방문신청"
+    "방문 신청 (제주 주거복지센터 또는 주민센터)",
+    "전화상담 (064-753-9500)"
   ],
   "id": "gov24-O00030500005",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +54,10 @@
   "sourceId": "O00030500005",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "제주특별자치도개발공사에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 주거복지 상담과 주거지원 서비스",
-    "신청 기간: 상시신청"
+    "제주특별자치도개발공사에서 주거복지센터 위탁 서비스를 상시 신청받고 있습니다.",
+    "제주특별자치도에 주소를 두고 거주하는 주거약자를 대상으로 주거복지 상담 및 주거지원 서비스를 제공합니다.",
+    "방문 신청 또는 전화상담(064-753-9500)을 통해 이용할 수 있습니다."
   ],
   "title": "주거복지센터 위탁 서비스",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "천안도시공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,7 +16,9 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "감면 등록 신청서"
+  ],
   "eligibility": [
     "천안시가 직접 투자하여 설립한 팀의 훈련 및 경기",
     "대한축구협회 산하 천안을 연고로 하는 리그팀",
@@ -25,18 +27,19 @@
     "천안시 소재 각급학교(초∙중∙고)의 주중 입소시",
     "천안시 외의 충청남도 소재 각급학교(초∙중∙고)의 주중 입소시"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a9d258a00470b035",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "체육시설이용요금감면천안축구센터축구장풋살구장세미나실",
   "howToApply": [
-    "기타 온라인신청"
+    "축구센터 공지사항 내 '감면 등록 신청서' 작성",
+    "이메일(5295170@cauc.or.kr), 팩스(041-577-3280) 제출 또는 축구센터 방문 신청"
   ],
   "id": "gov24-O00033300009",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -55,10 +58,10 @@
   "sourceId": "O00033300009",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "천안도시공사에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 축구센터시설 내 경기장, 세미나실, 숙소 사용료 감면",
-    "신청 기간: 상시신청"
+    "천안도시공사는 천안축구센터 시설 이용요금 감면 사업을 상시 신청으로 진행합니다.",
+    "축구장, 풋살구장, 세미나실, 숙소 사용료를 대상에 따라 전액 면제 또는 20~80% 감면합니다.",
+    "온라인 또는 방문을 통해 신청할 수 있으며, 자세한 사항은 공식 공고에서 최종 확인하시기 바랍니다."
   ],
   "title": "체육시설 이용요금 감면(천안축구센터 축구장, 풋살구장, 세미나실)",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

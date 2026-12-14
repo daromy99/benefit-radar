@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시 연수구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,46 @@
   "benefitTypes": [
     "loan"
   ],
-  "documents": [],
-  "eligibility": [
-    "연수구 관내에 소재한 업체(단, 사치,향락 등 인천신용보증재단에서 지정한 보증 제한업종은 제외)"
+  "documents": [
+    "신청서",
+    "사업자등록증",
+    "국세, 지방세 완납증명",
+    "부가가치세 과세표준증명",
+    "주민등록 등,초본",
+    "사업장 임대차 계약서",
+    "거주지 임대차 계약서",
+    "행정정보공동이용 동의서"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "eligibility": [
+    "연수구 관내에 소재한 업체"
+  ],
+  "enrichedHash": "7e3df5810ba288f6",
+  "exclusions": [
+    "사치, 향락 등 인천신용보증재단에서 지정한 보증 제한업종"
+  ],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "인천신용보증재단 연수지점에 방문 접수하시면 됩니다.",
+      "q": "어디로 방문하여 신청해야 하나요?"
+    },
+    {
+      "a": "인천신용보증재단 032-811-9531~5로 문의하시면 됩니다.",
+      "q": "문의처는 어디인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "소상공인보증지원",
   "howToApply": [
-    "방문신청"
+    "인천신용보증재단 연수지점 방문 접수 (위치: 인천 연수구 벚꽃로 114, 3층)"
   ],
   "id": "gov24-352000000111",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +76,10 @@
   "sourceId": "352000000111",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시 연수구에서 안내하는 지원사업입니다.",
-    "지원 내용: 담보가 부족한 기업 대상 신용보증서 발급을 통해 금융기관 등으로부터 자금을 지원 받을 수 있도록 하는 서비스",
-    "신청 기간: 상시신청"
+    "인천광역시 연수구에서 담보가 부족한 기업을 대상으로 신용보증서 발급을 지원합니다.",
+    "신청 기간은 상시 신청으로 진행됩니다.",
+    "자세한 문의는 인천신용보증재단 연수지점으로 연락하여 확인할 수 있습니다."
   ],
   "title": "소상공인 보증지원",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

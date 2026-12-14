@@ -1,10 +1,10 @@
 {
   "agency": "재단법인인천광역시사회서비스원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,26 @@
   "benefitTypes": [
     "housing"
   ],
-  "documents": [],
+  "documents": [
+    "장애인 증명서 또는 복지 카드(사본)",
+    "개인정보 수집 안내 및 이용 제공 동의서"
+  ],
   "eligibility": [
     "인천 지역 자립을 희망하는 장애인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "6f31423027675411",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인맞춤형삶서비스지원",
   "howToApply": [
-    "방문신청||직접입력"
+    "방문 신청",
+    "전화 신청"
   ],
   "id": "gov24-O00090700002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +54,10 @@
   "sourceId": "O00090700002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "재단법인인천광역시사회서비스원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 자립 체험 서비스 지원(단기자립생활주택 운영)",
-    "신청 기간: 상시신청"
+    "인천 지역 자립을 희망하는 장애인을 대상으로 맞춤형 삶 서비스를 지원합니다.",
+    "단기자립생활주택 운영, 장애물 없는 주택 보급, 공동체 커뮤니티 공간 설계 등을 제공합니다.",
+    "지역사회에 안정적으로 정착할 때까지 맞춤형 서비스와 자가형 지원주택 서비스를 지원합니다."
   ],
   "title": "장애인 맞춤형 삶 서비스 지원",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

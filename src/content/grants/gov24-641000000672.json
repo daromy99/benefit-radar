@@ -1,10 +1,10 @@
 {
   "agency": "경기도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,35 @@
   "benefitTypes": [
     "loan"
   ],
-  "documents": [],
+  "documents": [
+    "공통서류 없음",
+    "상담 후 채무조정 지원 관련 서류 등 내담자별 서류 필요 서류 제출 안내"
+  ],
   "eligibility": [
     "경기도 내 금융취약계층"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f0c1f706007e24ff",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "서민금융복지지원센터 대표번호(1899-6014)로 문의할 수 있습니다.",
+      "q": "어디로 문의하면 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "서민금융복지지원센터운영지원",
   "howToApply": [
-    "방문신청"
+    "서민금융복지지원센터 방문",
+    "서민금융복지지원센터 홈페이지(https://gcfwc.ggwf.or.kr/) 이용"
   ],
   "id": "gov24-641000000672",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "641000000672",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도에서 안내하는 지원사업입니다.",
-    "지원 내용: 금융취약계층을 대상으로 채무조정 지원, 재무상담, 금융복지상담 및 연계, 찾아가는 금융복지상담 지원",
-    "신청 기간: 상시신청"
+    "경기도는 금융취약계층을 대상으로 채무조정 및 재무상담을 지원합니다.",
+    "경기도 내 금융취약계층이라면 상시 신청할 수 있습니다.",
+    "서민금융복지지원센터 방문 또는 홈페이지를 통해 신청 및 상담이 가능합니다."
   ],
   "title": "경기도 서민금융복지지원센터 운영 지원",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

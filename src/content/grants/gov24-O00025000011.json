@@ -1,10 +1,10 @@
 {
   "agency": "울산시설공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,24 +18,33 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "국가유공자증",
+    "학생증 등"
+  ],
   "eligibility": [
-    "국민기초생활수급자, 학생(학생증을 소지한 중·고등학생 또는 13세 이상 18세 이하), 노인(65세 이상)",
-    "장애인, 국가유공자 등, 독립유공자 등, 민주유공자 등, 어린이(초등학생과 7세 이상 12세 이하)",
+    "국민기초생활수급자",
+    "학생(학생증을 소지한 중·고등학생 또는 13세 이상 18세 이하)",
+    "노인(65세 이상)",
+    "장애인",
+    "국가유공자 등",
+    "독립유공자 등",
+    "민주유공자 등",
+    "어린이(초등학생과 7세 이상 12세 이하)",
     "그외 울산광역시 체육시설 관리 운영 조례의 감면 규정에 해당자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "af55374e985a7cc9",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "문화시설이용요금감면시립문수궁도장",
   "howToApply": [
-    "방문신청"
+    "방문 신청 (기타 : 시립문수궁도장 052-275-2791)"
   ],
   "id": "gov24-O00025000011",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +63,10 @@
   "sourceId": "O00025000011",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "울산시설공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 체육시설 사용료 면제",
-    "신청 기간: 상시신청"
+    "울산시설공단은 시립문수궁도장 문화시설 이용요금 감면 사업을 상시신청으로 운영하고 있습니다.",
+    "지원대상은 국민기초생활수급자, 학생, 노인, 장애인, 국가유공자 등과 울산광역시 체육시설 관리 운영 조례 감면 규정 해당자입니다.",
+    "체육시설 사용료 면제 및 이용요금 감면(10%~80%) 혜택을 제공합니다."
   ],
   "title": "문화시설 이용요금 감면(시립문수궁도장)",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

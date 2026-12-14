@@ -1,10 +1,10 @@
 {
   "agency": "충청남도서산의료원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -21,18 +21,28 @@
     "세부사업별 상이",
     "치매 입원환자 및 환자 가족 등"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d40b76a4359b9981",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "충청남도서산의료원 간호부 치매병동(55병동) 방문신청 또는 041-689-7521로 전화신청할 수 있습니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "치매안심병동",
   "howToApply": [
-    "방문신청||직접입력"
+    "방문신청 : 충청남도서산의료원 간호부 치매병동(55병동)",
+    "전화신청 : 041-689-7521"
   ],
   "id": "gov24-O00109200005",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +61,10 @@
   "sourceId": "O00109200005",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도서산의료원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 치매예방 및 관리 : 각종 캠페인 및 무료진료 시 무료 선별 검사 실시",
-    "신청 기간: 상시신청"
+    "치매예방 및 관리를 위해 각종 캠페인 및 무료진료 시 무료 선별 검사를 실시합니다.",
+    "입원 치매환자를 위한 인지자극 프로그램과 가족지지 프로그램 등을 지원합니다.",
+    "방문 또는 전화를 통해 상시 신청이 가능합니다."
   ],
   "title": "치매 안심병동",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

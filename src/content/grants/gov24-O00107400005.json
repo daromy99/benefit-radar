@@ -1,10 +1,10 @@
 {
   "agency": "충청남도천안의료원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,20 +20,25 @@
   ],
   "documents": [],
   "eligibility": [
-    "천안의료원에 입원한 천안·아산권 거주자로 심뇌혈관질환자, 노인 골절 및 관절질환자, 만성질환자"
+    "천안의료원에 입원한 천안·아산권 거주자",
+    "심뇌혈관질환자",
+    "노인 골절 및 관절질환자",
+    "만성질환자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "2d0460412d818d2a",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "퇴원환자지역사회연계서비스",
   "howToApply": [
-    "신청불필요"
+    "별도의 개인 신청 절차가 없음",
+    "사업 조건에 부합하는 환자를 스크리닝하여 담당자 방문",
+    "의료진 및 병동 의뢰"
   ],
   "id": "gov24-O00107400005",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +58,10 @@
   "sourceId": "O00107400005",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도천안의료원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 의사, 간호사, 의료사회복지사가 환자 대상 맞춤형 퇴원계획 수립",
-    "신청 기간: 별도의 신청절차가 없음"
+    "충청남도천안의료원에서 퇴원환자 지역사회 연계 서비스를 제공합니다.",
+    "의사, 간호사, 의료사회복지사가 환자 대상 맞춤형 퇴원계획을 수립합니다.",
+    "보건, 의료, 복지, 돌봄 서비스 자원 연계 및 지속적 건강관리 서비스를 제공합니다."
   ],
   "title": "퇴원환자 지역사회 연계 서비스",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

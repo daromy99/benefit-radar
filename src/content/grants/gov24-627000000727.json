@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,25 +16,42 @@
   "benefitTypes": [
     "housing"
   ],
-  "documents": [],
-  "eligibility": [
-    "대구광역시에 주소를 둔 취업 면접전형 응시 대상자(고교 졸업예정자(고2/17세)~만 39세(40세)까지)",
-    "본인 주민등록 또는 초본 발급 시 현주소가 대구광역시",
-    "대구시 거점 대학교 재학생",
-    "재학 증명서 필수 첨부"
+  "documents": [
+    "주민등록등본",
+    "초본",
+    "면접 사실 확인서류 (응시표, 접수증, 면접일시 회사명 나오는 이메일, 문자, 홈페이지 공고문 등)",
+    "재학 증명서 (대구시 거점 대학교 재학생 해당 시)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "대구광역시에 주소를 둔 취업 면접전형 응시 대상자 (고교 졸업예정자(고2/17세)~만 39세(40세)까지)",
+    "대구시 거점 대학교 재학생 (재학 증명서 필수 첨부)"
+  ],
+  "enrichedHash": "83f883b95f0301cf",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "대여일로부터 3박 4일입니다.",
+      "q": "대여 기간은 얼마나 되나요?"
+    },
+    {
+      "a": "연 3회 제공되며, 동일회사 면접은 3차까지 1회로 적용됩니다.",
+      "q": "대여 횟수 제한이 있나요?"
+    },
+    {
+      "a": "세탁비 7천원 본인 부담이 있습니다.",
+      "q": "본인 부담금이 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "희망옷장면접정장무료대여",
   "howToApply": [
-    "기타 온라인신청"
+    "희망옷장 홈페이지(http://fulldress.daegu.go.kr)에서 온라인 신청 및 예약",
+    "예약 후 대구행복기숙사 1층 '희망옷장' 방문하여 정장 수령"
   ],
   "id": "gov24-627000000727",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +70,10 @@
   "sourceId": "627000000727",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 신청기간 : 연중",
-    "신청 기간: 상시신청"
+    "대구광역시는 취업 면접을 앞둔 청년들을 위해 면접정장을 무료로 대여하는 희망옷장 사업을 상시 운영합니다.",
+    "대구에 주소를 둔 고교 졸업예정자부터 만 39세까지의 청년과 대구 소재 대학 재적생이 지원 대상입니다.",
+    "희망옷장 홈페이지에서 온라인 예약 후 방문하여 이용할 수 있으며, 3박 4일 동안 대여가 가능합니다."
   ],
   "title": "희망옷장(면접정장 무료대여)",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

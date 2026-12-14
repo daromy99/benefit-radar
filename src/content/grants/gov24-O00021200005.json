@@ -1,10 +1,10 @@
 {
   "agency": "기장군도시관리공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,20 @@
   "eligibility": [
     "관내 만 18세 이상 성인 중 초등학력 미이수자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c7c79d22fcea13fa",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "초등학력인정문해교실",
   "howToApply": [
-    "방문신청||직접입력"
+    "방문 신청 (내방신청)",
+    "관내 유관기관 추천자 (개인신청 불필요)",
+    "기타 (전화)"
   ],
   "id": "gov24-O00021200005",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +52,10 @@
   "sourceId": "O00021200005",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "기장군도시관리공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 기초한글교육, 문화체험, 백일장 등 초등학력 인정 교육 활동",
-    "신청 기간: 상시신청"
+    "초등학력 인정 문해교실은 기초한글교육, 문화체험, 백일장 등 초등학력 인정 교육 활동을 지원합니다.",
+    "소관기관은 기장군도시관리공단이며 신청 기간은 상시신청입니다.",
+    "관내 유관기관 추천자는 개인신청이 불필요합니다."
   ],
   "title": "초등학력 인정 문해교실",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

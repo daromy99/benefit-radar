@@ -1,10 +1,10 @@
 {
   "agency": "기술보증기금",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,34 @@
   "benefitTypes": [
     "loan"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "중소기업",
     "중소기업으로 노하우 기술 이전을 추진 중인 공공연구기관, 산학협력단, 기술지주회사"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e042983d7b1a89ca",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "테크세이프 사이트(https://ts.kibo.or.kr)에서 온라인으로 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "기술지킴이",
   "howToApply": [
-    "기타 온라인신청"
+    "테크세이프 사이트(https://ts.kibo.or.kr)에서 온라인 신청"
   ],
   "id": "gov24-B55369400021",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +64,10 @@
   "sourceId": "B55369400021",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "기술보증기금에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 기술·경영상 영업비밀을 기술보증기금에 보관(유상)",
-    "신청 기간: 상시신청"
+    "기술보증기금에서 중소기업과 공공연구기관 등을 대상으로 기술·경영상 영업비밀 보관(유상)을 지원하는 사업입니다.",
+    "기술의 멸실 및 탈취를 예방하고, 기술자료 유출 시 보유자임을 증명할 수 있습니다.",
+    "테크세이프 사이트에서 상시 온라인으로 신청할 수 있습니다."
   ],
   "title": "기술지킴이",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

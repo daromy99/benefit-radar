@@ -1,10 +1,10 @@
 {
   "agency": "보령시시설관리공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,23 +19,27 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "보령시 근로자종합복지관 운영 조례 시행규칙 제4조(사용료 감면) 에 따른 감면신청서 제출한 사람",
-    "보령시 근로자종합복지관 운영 조례 제5조(이용자의 범위 및 우선순위) 에 따른 근로자 및 일반인"
+  "documents": [
+    "감면신청서",
+    "재직증명서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "보령시 근로자종합복지관 운영 조례 시행규칙 제4조에 따른 감면신청서 제출한 사람",
+    "보령시 근로자종합복지관 운영 조례 제5조에 따른 근로자 및 일반인"
+  ],
+  "enrichedHash": "9315c158d1182bf8",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "근로자종합복지관이용요금감면",
   "howToApply": [
-    "방문신청"
+    "감면서류 방문 신청",
+    "근로자 재직증명서 방문 제출"
   ],
   "id": "gov24-O00032100001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +58,10 @@
   "sourceId": "O00032100001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "보령시시설관리공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 근로자종합복지관 사용료 감면 ",
-    "신청 기간: 상시신청"
+    "보령시 근로자종합복지관 이용요금 감면 사업입니다.",
+    "상시 신청이 가능합니다.",
+    "감면신청서와 재직증명서 등을 방문하여 제출해야 합니다."
   ],
   "title": "근로자종합복지관 이용요금 감면",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

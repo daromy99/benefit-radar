@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,26 @@
   "benefitTypes": [
     "housing"
   ],
-  "documents": [],
+  "documents": [
+    "자립생활주택(체험홈) 이용 신청서",
+    "개인정보 이용 제공 동의서 등"
+  ],
   "eligibility": [
     "거주시설 이용 장애인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "793d49d52cf515c1",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "탈시설자립지원주거사업체험홈",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "자립생활지원센터(9개소) 접수"
   ],
   "id": "gov24-629000000131",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +55,10 @@
   "sourceId": "629000000131",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 자립을 희망하는 시설 장애인들에게 단기 중기 체험 프로그램을 운영하여 지역사회 적응기회 제공 및 자립 동기 부여 제공",
-    "신청 기간: 상시신청"
+    "자립을 희망하는 시설 장애인에게 단기 및 중기 체험 프로그램을 운영합니다.",
+    "지역사회 적응 기회를 제공하고 자립 동기를 부여하는 사업입니다.",
+    "신청은 상시로 가능하며 방문을 통해 접수할 수 있습니다."
   ],
   "title": "탈 시설 자립지원주거사업(체험홈)",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

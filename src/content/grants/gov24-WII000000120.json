@@ -1,10 +1,10 @@
 {
   "agency": "통일부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,37 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "ㅇ 북한이탈주민",
-    "ㅇ 북한이탈주민 고용사업체"
+  "documents": [
+    "해당 거주지역 하나센터 문의 및 신청",
+    "남북하나재단 홈페이지 모집공고 참고"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "북한이탈주민",
+    "북한이탈주민 고용사업체",
+    "미래행복통장 지원요건: 2014.11.29. 이후 입국하여 보호 결정을 받은 북향민, 3개월 이상 취업·사업 등 경제활동 상태, 만18세 이상"
+  ],
+  "enrichedHash": "0ec8367642722ee7",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "https://jobfair.incruit.com/koreahanajob/ 로 접속하여 이용할 수 있습니다.",
+      "q": "북향민 온라인 채용관은 어디서 접속하나요?"
+    },
+    {
+      "a": "최대 4년(기본약정기간 2년, 1년씩 최대 2년 연장)입니다.",
+      "q": "미래행복통장의 지원 기간은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "북한이탈주민자립자활지원",
   "howToApply": [
-    "방문신청"
+    "전화",
+    "우편 등"
   ],
   "id": "gov24-WII000000120",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +65,10 @@
   "sourceId": "WII000000120",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "통일부에서 안내하는 지원사업입니다.",
-    "지원 내용: 1. 취업지원사업",
-    "신청 기간: 상시신청"
+    "통일부에서 북한이탈주민과 북한이탈주민 고용사업체를 위한 자립자활 지원사업을 상시 신청으로 진행합니다.",
+    "취업, 창업, 정착자산형성 미래행복통장, 고용사업체 지원 등 다양한 프로그램이 제공됩니다.",
+    "자세한 신청 방법과 내용은 공식 공고에서 최종 확인이 필요합니다."
   ],
   "title": "북한이탈주민 자립자활 지원",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

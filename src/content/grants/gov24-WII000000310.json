@@ -1,10 +1,10 @@
 {
   "agency": "보건복지부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,29 @@
   "eligibility": [
     "전 국민"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f3d5ab36bc3b462a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "노후준비에 필요한 재무, 건강, 여가, 대인관계 등의 분야에 대한 종합적인 노후준비 진단, 상담, 교육, 관계기관 연계, 사후관리 서비스가 제공됩니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "노후준비서비스제공",
   "howToApply": [
-    "기타 온라인신청||방문신청||직접입력"
+    "유선 신청 : 국번없이 1355",
+    "방문 신청 : 가까운 국민연금공단 거점지사 또는 지자체 노후준비지원센터",
+    "온라인 신청 : 중앙노후준비지원센터 누리집(https://csa.nps.or.kr)"
   ],
   "id": "gov24-WII000000310",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +61,10 @@
   "sourceId": "WII000000310",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "보건복지부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 노후준비에 필요한 재무,건강,여가,대인관계 등의 분야에 대한 종합적인 노후준비 진단, 상담, 교육, 관계기관 연계, 사후관리 서비스 제공",
-    "신청 기간: 상시신청"
+    "보건복지부에서 전 국민을 대상으로 노후준비서비스제공 사업을 상시 신청받습니다.",
+    "재무, 건강, 여가, 대인관계 등 노후준비 분야에 대한 진단, 상담, 교육, 관계기관 연계, 사후관리를 지원합니다.",
+    "유선, 방문, 온라인을 통해 신청할 수 있습니다."
   ],
   "title": "노후준비서비스제공",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

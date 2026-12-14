@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 무주군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,36 @@
   "benefitTypes": [
     "housing"
   ],
-  "documents": [],
+  "documents": [
+    "사회보장급여 제공(변경) 신청서",
+    "사회서비스 이용자 준수사항 안내확인 동의서",
+    "기타 증빙서류(의사소견서, 검사결과서, 추천서 등)",
+    "건강보험료 고지서(시스템 조회 불가시)"
+  ],
   "eligibility": [
     "기준 중위소득 140% ~ 160% 이하"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "6da54182871620ca",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "주민센터(읍면 행정복지센터)에 방문하여 신청할 수 있습니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역자율형사회서비스투자사업",
   "howToApply": [
-    "방문신청"
+    "읍면 행정복지센터 방문 신청"
   ],
   "id": "gov24-474000000118",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "474000000118",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 무주군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 아동정서발달지원서비스, 아동청소년비전형성지원서비스, 정신건강토탈케어서비스, 영유아발달지원서비스, 바른체형키성장운동서비스, 가사간병방문지원사업",
-    "신청 기간: 상시신청"
+    "전북특별자치도 무주군에서 지역자율형사회서비스투자사업을 진행합니다.",
+    "기준 중위소득 140% ~ 160% 이하 대상자가 신청할 수 있습니다.",
+    "방문 신청을 통해 다양한 사회서비스를 이용할 수 있습니다."
   ],
   "title": "지역자율형사회서비스투자사업",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

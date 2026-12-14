@@ -1,10 +1,10 @@
 {
   "agency": "한국직업능력연구원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,42 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "초등학생, 중학생(14~16세 청소년), 고등학생(17~19세 청소년), 대학생, 교사, 학부모, 일반(성인)"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "초등학생",
+    "중학생(14~16세 청소년)",
+    "고등학생(17~19세 청소년)",
+    "대학생",
+    "교사",
+    "학부모",
+    "일반(성인)",
+    "가입된 회원이면 누구나"
+  ],
+  "enrichedHash": "beafe7838fdcf0a9",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "무료로 받을 수 있습니다.",
+      "q": "상담 비용이 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "온라인진로상담진로정보망커리어넷",
   "howToApply": [
-    "기타 온라인신청"
+    "sso.career.go.kr(커리어 원패스) 접속하여 회원가입 (이미 회원 가입을 한 경우에는 바로 커리어넷 사이트로 이동)",
+    "www.career.go.kr 커리어넷 웹사이트로 접속하여 로그인",
+    "커리어넷 메인화면 - 진로상담 - 상담신청 클릭"
   ],
   "id": "gov24-B55462500001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +72,10 @@
   "sourceId": "B55462500001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국직업능력연구원에서 안내하는 지원사업입니다.",
-    "지원 내용: 진로교육정보망 통합회원(커리어 원패스)에 가입 후 진로정보망 커리어넷 웹사이트에서 진로 상담을 신청하고 답변을 받을 수 있는 서비스 입니다. ",
-    "신청 기간: 상시신청"
+    "초등학생부터 일반 성인까지 진로에 관련된 상담을 무료로 받을 수 있는 서비스입니다.",
+    "커리어 원패스 통합회원 가입 후 커리어넷 웹사이트에서 상시로 신청할 수 있습니다.",
+    "한국직업능력연구원에서 운영하는 진로정보망 커리어넷을 통해 온라인으로 답변을 제공합니다."
   ],
   "title": "온라인 진로상담(진로정보망 커리어넷)",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

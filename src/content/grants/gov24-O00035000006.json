@@ -1,10 +1,10 @@
 {
   "agency": "청주도시공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -19,20 +19,27 @@
   ],
   "documents": [],
   "eligibility": [
-    "국가유공자, 기초생활수급자, 장기기증자, 주거수급자, 행려사망자, 무연고자, 의사상자"
+    "국가유공자",
+    "기초생활수급자",
+    "장기기증자",
+    "주거수급자",
+    "행려사망자",
+    "무연고자",
+    "의사상자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "af4b4374a0c6f70f",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장사시설이용요금감면목련장미매화",
   "howToApply": [
-    "기타 온라인신청"
+    "E-하늘장사정보(www.15774129.go.kr)에서 화장예약 진행",
+    "직원 확인을 통한 자동 신청"
   ],
   "id": "gov24-O00035000006",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +58,10 @@
   "sourceId": "O00035000006",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "청주도시공사에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 목련공원,장미공원,매화공원 봉안 비용 감면",
-    "신청 기간: 상시신청"
+    "청주도시공사에서 목련, 장미, 매화공원 봉안 비용 감면 사업을 상시 신청받습니다.",
+    "국가유공자, 기초생활수급자, 장기기증자, 주거수급자, 행려사망자, 무연고자, 의사상자 등이 지원 대상입니다.",
+    "E-하늘장사정보에서 화장예약 진행 시 직원 확인을 통해 자동 신청할 수 있습니다."
   ],
   "title": "장사시설 이용요금 감면(목련,장미,매화)",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

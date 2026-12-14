@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 익산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,27 @@
   "eligibility": [
     "관내 기초생활수급자 및 차상위 계층"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "99ea21214bacf90e",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "전기·건축설비 분야의 주거환경개선서비스, LED등·단열·창호·보일러 등의 에너지성능개선서비스, 방범창·누수·누전 등의 방범 및 긴급서비스를 지원합니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "찾아가는주택관리서비스",
   "howToApply": [
-    "방문신청"
+    "주민센터 방문 (신분증 지참)"
   ],
   "id": "gov24-468100000017",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +59,10 @@
   "sourceId": "468100000017",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 익산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ■ 저소득층 주거환경 개선",
-    "신청 기간: 상시신청"
+    "익산시는 저소득층을 위한 찾아가는 주택관리서비스를 제공합니다.",
+    "관내 기초생활수급자 및 차상위 계층을 대상으로 합니다.",
+    "주거환경 및 에너지성능 개선, 방범 및 긴급서비스를 지원합니다."
   ],
   "title": "찾아가는 주택관리서비스",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

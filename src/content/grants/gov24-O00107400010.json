@@ -1,10 +1,10 @@
 {
   "agency": "충청남도천안의료원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,25 +18,27 @@
   "benefitTypes": [
     "housing"
   ],
-  "documents": [],
+  "documents": [
+    "https://ns.service.go.kr/svc/insert/3/2001956?cuGbn=U#"
+  ],
   "eligibility": [
-    "장기요양등급 인지지원 등급, 등급외자(A· B· C), 노인 맟춤형 중점군",
+    "장기요양등급 인지지원 등급, 등급외자(A· B· C), 노인 맞춤형 중점군",
     "만성질환 3개 이상 보유한 사각지대 어르신",
     "급성기 퇴원환자, 노인·장애인 등 복합 욕구자, 요양병원 사회적 입원군",
-    "(만 75세 이상 노인으로 나이 상향 조정)"
+    "만 75세 이상 노인으로 나이 상향 조정"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "17144a98dbf854d5",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "의료돌봄통합지원사업",
   "howToApply": [
-    "방문신청||직접입력"
+    "방문 및 전화 신청"
   ],
   "id": "gov24-O00107400010",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -55,10 +57,10 @@
   "sourceId": "O00107400010",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도천안의료원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 주거, 보건의료, 요양 돌봄 서비스를 지역자원과 연계,통합하여 제공 - 재택의료 방문진료, 전문간호 ",
-    "신청 기간: 상시신청"
+    "충청남도천안의료원에서 의료돌봄 통합지원사업을 상시신청으로 진행합니다.",
+    "주거, 보건의료, 요양 돌봄 서비스를 지역자원과 연계하여 통합 제공합니다.",
+    "방문 및 전화로 신청할 수 있습니다."
   ],
   "title": "의료돌봄 통합지원사업",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

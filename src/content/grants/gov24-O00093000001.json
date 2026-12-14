@@ -1,10 +1,10 @@
 {
   "agency": "전남신용보증재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,28 @@
   "benefitTypes": [
     "loan"
   ],
-  "documents": [],
+  "documents": [
+    "금융복지상담신청서",
+    "개인정보 동의서",
+    "신분증"
+  ],
   "eligibility": [
     "현재 소득으로 본인의 채무를 정상적으로 상환할 수 없는 채무자",
     "법률구조공단 무료지원 대상(기준 중위소득 125% 이하)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "13e2dee3ba645a84",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "무료금융복지상담지원",
   "howToApply": [
-    "기타 온라인신청||방문신청||직접입력"
+    "사전 예약제 (홈페이지 또는 전화를 통한 상담예약)",
+    "전라남도금융복지상담센터 온라인 신청 및 전화 (http://www.jnfwc.or.kr/)"
   ],
   "id": "gov24-O00093000001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +56,10 @@
   "sourceId": "O00093000001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남신용보증재단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 개인파산·개인회생 신청지원, 채권협상 지원, 신용회복 제도안내 및 신용회복위원회 연계",
-    "신청 기간: 상시신청"
+    "전남신용보증재단에서 현재 소득으로 채무를 상환할 수 없는 채무자를 대상으로 무료 금융복지 상담을 지원합니다.",
+    "개인파산 및 개인회생 신청 지원, 채권협상, 신용회복 제도 안내, 서민금융 및 복지자원 연계 등을 제공합니다.",
+    "상시 신청이 가능하며 홈페이지 또는 전화를 통한 사전 예약제로 운영됩니다."
   ],
   "title": "무료 금융복지 상담 지원",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

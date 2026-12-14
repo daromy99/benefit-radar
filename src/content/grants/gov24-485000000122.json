@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 담양군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,25 @@
   "benefitTypes": [
     "housing"
   ],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "대리인인 경우 위임장, 인감증명서(해당자)"
+  ],
   "eligibility": [
     "거주 또는 사용 여부를 확인한 날부터 1년 이상 아무도 거주하지 않거나 사용하지 아니하는 농어촌 주택 소유자 및 관리자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "19ef785f3cd0b296",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "빈집정비지원",
   "howToApply": [
-    "방문신청"
+    "해당 읍면사무소 문의 및 방문신청"
   ],
   "id": "gov24-485000000122",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "485000000122",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 담양군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 농촌 주거환경을 저해하는 등 공익상 유해한 주택의 정비를 통해 농촌의 주거환경을 효율적으로 개선",
-    "신청 기간: 상시신청"
+    "농촌의 주거환경을 저해하는 공익상 유해한 주택의 정비를 지원합니다.",
+    "세대당 300만원의 보조금이 지원됩니다.",
+    "상시 신청이 가능하며 해당 읍면사무소를 통해 방문 신청할 수 있습니다."
   ],
   "title": "빈집 정비 지원",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

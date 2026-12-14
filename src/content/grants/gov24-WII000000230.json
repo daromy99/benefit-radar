@@ -1,10 +1,10 @@
 {
   "agency": "교육부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -19,20 +19,32 @@
   "documents": [],
   "eligibility": [
     "국공립유치원, 초·중·고등학교에 재학 또는 지역아동센터에 소속된 다문화 학생",
-    "국공립유치원, 초·중·고등학교에 재학 중이거나 남북하나재단에 소속된 탈북학생"
+    "국공립유치원, 초·중·고등학교에 재학 중이거나 남북하나재단에 소속된 탈북학생",
+    "멘티: 학교에서 참가 희망 학생을 추천",
+    "멘토: 지도교수 1인 추천을 받은 멘토링 참여 대학 재학생"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "3edc5e0087bb4642",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "1일 8시간, 주당 20시간(단, 방학 40시간), 학기당 520시간 이하(농·어촌 멘토링은 학기당 520시간 이상)입니다.",
+      "q": "활동 시간은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "다문화탈북학생멘토링",
   "howToApply": [
-    "방문신청"
+    "멘티: 소속 기관 및 학교로 신청",
+    "멘토: 소속 대학"
   ],
   "id": "gov24-WII000000230",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +63,10 @@
   "sourceId": "WII000000230",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "교육부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 다문화·탈북학생과 대학생 간의 1:1 멘토링을 통해 다문화·탈북학생 기초학습 및 학교생활 적응을 지원하고 대학생 국가장학금 지원",
-    "신청 기간: 상시신청"
+    "교육부에서 주관하는 다문화·탈북학생 멘토링 사업입니다.",
+    "다문화·탈북학생과 대학생 간의 1:1 멘토링을 통해 기초학습과 학교생활 적응을 지원합니다.",
+    "멘토링 참여 대학생에게는 국가장학금을 지원합니다."
   ],
   "title": "다문화·탈북학생 멘토링",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

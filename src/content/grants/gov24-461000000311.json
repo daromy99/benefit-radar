@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 예산군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,26 @@
   "benefitTypes": [
     "housing"
   ],
-  "documents": [],
+  "documents": [
+    "보험금 청구서(동의서 포함)",
+    "주민등록 초본",
+    "기타서류(농협손해보험 콜센터 1644-9666에 문의)"
+  ],
   "eligibility": [
     "예산군에 주민등록을 두고 거주하는 모든 군민(외국인 포함)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c1e6e644770a2c74",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "안전보험",
   "howToApply": [
-    "신청불필요"
+    "해당 보험사로 청구"
   ],
   "id": "gov24-461000000311",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +54,10 @@
   "sourceId": "461000000311",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 예산군에서 안내하는 지원사업입니다.",
-    "지원 내용: 자연재해(일사병, 열사병, 저체온증 포함)로 사망한 경우 1,500만원",
-    "신청 기간: 상시신청"
+    "예산군에 주민등록을 두고 거주하는 모든 군민과 외국인을 대상으로 합니다.",
+    "자연재해, 사고, 감염병 등 다양한 상황에 대한 보장 내용을 담고 있습니다.",
+    "상시 신청이 가능하며 해당 보험사로 청구할 수 있습니다."
   ],
   "title": "충청남도 예산군 안전보험",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

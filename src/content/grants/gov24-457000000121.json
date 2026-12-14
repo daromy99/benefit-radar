@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 부여군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,37 @@
   "benefitTypes": [
     "housing"
   ],
-  "documents": [],
-  "eligibility": [
-    "기초생활보장 수급자, 차상위계층, 독거노인, 장애인 등 저소득 가구 지원"
+  "documents": [
+    "서비스(수리, 세탁)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "기초생활보장 수급자",
+    "차상위계층",
+    "독거노인",
+    "장애인 등 저소득 가구"
+  ],
+  "enrichedHash": "96dfe7bde84f7e46",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "소규모집수리, 전기시설, 배관시설 등의 생활민원처리서비스와 가정에서 세탁하기 힘든 세탁물에 대한 세탁 지원을 받을 수 있습니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득층생활민원서비스지원행복드림사업",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "읍면 행정복지센터 문의"
   ],
   "id": "gov24-457000000121",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +67,10 @@
   "sourceId": "457000000121",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 부여군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 저소득층 및 독거노인, 장애인 등의 생활민원해결",
-    "신청 기간: 상시신청"
+    "충청남도 부여군에서 저소득층을 위한 생활민원서비스 지원(행복드림 사업)을 상시신청으로 운영합니다.",
+    "기초생활보장 수급자, 차상위계층, 독거노인, 장애인 등 저소득 가구를 지원합니다.",
+    "소규모집수리, 전기시설, 배관시설 등 생활민원처리서비스와 세탁 지원을 제공합니다."
   ],
   "title": "저소득층 생활민원서비스 지원(행복드림 사업)",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

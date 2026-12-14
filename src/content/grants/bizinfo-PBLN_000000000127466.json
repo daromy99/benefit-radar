@@ -1,10 +1,10 @@
 {
   "agency": "교육부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127466",
   "audiences": [
@@ -20,20 +20,35 @@
   ],
   "documents": [],
   "eligibility": [
-    "창업벤처"
+    "공고일 기준 사업자등록증 및 법인 설립등기를 하지 않은 자 (개인 또는 팀)",
+    "소재지: 서천군 및 타지역 거주(재직) 또는 창업 예정자",
+    "아이템: 서천군의 해양자원과 블루바이오를 활용한 뷰티, 바이오, 식품 분야 등 다양한 우수 기술 기반의 창업 아이템 보유자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b14718cb36a5e393",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시 접수입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "개별 예비 창업자당 최대 10,000천원 이내 지원됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "시제품 제작, 창업 컨설팅ㆍ멘토링, 지식재산권 출원, 제품 디자인 및 브랜드(CI/BI) 개발을 지원합니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "서천해양블루바이오신소재기반예비창업자지원프로그램상시모집공고",
   "howToApply": [
-    "이메일 접수 (3479@konyang.ac.kr)"
+    "이메일(3479@konyang.ac.kr) 접수"
   ],
   "id": "bizinfo-PBLN_000000000127466",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +67,10 @@
   "sourceId": "PBLN_000000000127466",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127466",
   "summary3": [
-    "교육부에서 안내하는 지원사업입니다.",
-    "지원 내용: 건양대학교 KY 앵커 사업단에서는 서천군의 우수한 해양자원과 블루바이오 성장 잠재력을 바탕으로 혁신적인 창업 아이디어를 보유한 예비창업자의 성공적인 창업 및 시장 안착을 지원하고자 「2026년도 서천 해양 블루바이오 신소재 기반 예비창업자 지원 프로…",
-    "신청 기간: 상시 접수"
+    "서천 해양 블루바이오 신소재 기반 예비창업자 지원 프로그램 공고입니다.",
+    "서천군의 해양자원과 블루바이오를 활용한 뷰티, 바이오, 식품 분야 등의 예비창업자를 지원합니다.",
+    "상시 접수로 진행되며 이메일(3479@konyang.ac.kr)을 통해 신청할 수 있습니다."
   ],
   "title": "2026년 서천 해양 블루바이오 신소재 기반 예비창업자 지원 프로그램 상시 모집 공고",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

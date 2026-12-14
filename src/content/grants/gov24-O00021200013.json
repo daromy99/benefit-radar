@@ -1,10 +1,10 @@
 {
   "agency": "기장군도시관리공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,22 +18,32 @@
   ],
   "documents": [],
   "eligibility": [
-    "「국민기초생활 보장법」에 의한 국민기초생활보장 수급자",
-    "「부산광역시 기장군 자원봉사활동 지원조례」 우수자원봉사자",
+    "국민기초생활 보장법에 의한 국민기초생활보장 수급자",
+    "부산광역시 기장군 자원봉사활동 지원조례 우수자원봉사자",
+    "국가유공자, 국가보훈대상자",
     "그 밖에 위 각 호에 준하는 사유가 있는 자로서 군수가 필요하다고 인정하는 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d5f790e6ca91aca3",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "각 복지관에 직접 방문하여 신청할 수 있습니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "문화복지시설사용료감면",
   "howToApply": [
-    "방문신청"
+    "각 복지관 직접 방문"
   ],
   "id": "gov24-O00021200013",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +62,10 @@
   "sourceId": "O00021200013",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "기장군도시관리공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 평생교육 프로그램 이용료 감면(100%)",
-    "신청 기간: 상시신청"
+    "문화복지시설 사용료 감면 사업은 기장군도시관리공단에서 주관합니다.",
+    "평생교육 프로그램 이용료를 대상에 따라 100% 또는 50% 감면해 줍니다.",
+    "신청은 상시 가능하며 각 복지관에 직접 방문하여 접수합니다."
   ],
   "title": "문화복지시설 사용료 감면",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

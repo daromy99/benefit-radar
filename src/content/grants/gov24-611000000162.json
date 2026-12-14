@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,28 @@
   "eligibility": [
     "만19세이상 서울시 거주 정신질환자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e7d5dcb18c23e4ce",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "임대보증금, 임차료, 초기 입주비용지원 및 개인별 정신관련 상담, 자립지원 등 사례관리서비스를 지원합니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "정신질환자자립생활주택운영",
   "howToApply": [
-    "방문신청"
+    "이메일로 아래 기관에 접수",
+    "서류합격자에 한해 아래 기관으로 방문하여 면접 진행"
   ],
   "id": "gov24-611000000162",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +60,10 @@
   "sourceId": "611000000162",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 주거지원 및 사례관리서비스",
-    "신청 기간: 상시신청"
+    "서울시는 정신질환자의 자립을 위해 주거지원 및 사례관리서비스를 제공합니다.",
+    "만 19세 이상 서울시 거주 정신질환자를 대상으로 합니다.",
+    "이메일로 접수 후 서류 합격자에 한해 방문 면접을 진행합니다."
   ],
   "title": "서울시 정신질환자 자립생활주택 운영",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

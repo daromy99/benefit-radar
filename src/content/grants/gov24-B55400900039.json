@@ -1,10 +1,10 @@
 {
   "agency": "중소벤처기업진흥공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,31 @@
   "benefitTypes": [
     "loan"
   ],
-  "documents": [],
+  "documents": [
+    "사업자등록증명원 1부",
+    "파견자 이력서 1부",
+    "파견자 재직증명서 1부",
+    "파견자 고용보험 자격이력내역서 출력분 1부",
+    "중소기업확인서 1부",
+    "최근 3개년도 표준재무제표 증명원 각 1부",
+    "국세 및 지방세 납세증명서(기업/개인) 각 1부"
+  ],
   "eligibility": [
     "해외진출을 희망하는 중소벤처기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b91d66a95f353175",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "글로벌비즈니스센터",
   "howToApply": [
-    "기타 온라인신청"
+    "중소벤처기업진흥공단 공식홈페이지 신청(독립실 입주)",
+    "모바일예약시스템을 통한 신청(공유오피스)"
   ],
   "id": "gov24-B55400900039",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +59,10 @@
   "sourceId": "B55400900039",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "중소벤처기업진흥공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 인프라지원",
-    "신청 기간: 상시신청"
+    "중소벤처기업진흥공단의 글로벌비즈니스센터는 해외진출을 희망하는 중소벤처기업을 대상으로 합니다.",
+    "독립 사무공간, 공유오피스, 금융 및 투자, 특화 프로그램, 해외멘토단 등을 지원합니다.",
+    "상시 신청이 가능하며 중소벤처기업진흥공단 공식 홈페이지 및 모바일예약시스템을 통해 신청할 수 있습니다."
   ],
   "title": "글로벌비즈니스센터",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

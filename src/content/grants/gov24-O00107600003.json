@@ -1,10 +1,10 @@
 {
   "agency": "충청남도여성가족청소년사회서비스원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,28 @@
   "eligibility": [
     "15세 이상 24세 이하 학교 밖 청소년"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7333e56db79163fc",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "3단계 직업 기초기술습득을 위한 자격증 및 직업훈련 30시간 후 훈련참여지원비 10만원 지급, 4단계 직장체험 100시간 이수 시 100만원 직장체험지원비가 지급됩니다.",
+      "q": "지원금은 어떻게 지급되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "학교밖청소년직업역량강화프로그램",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "도 내 학교밖청소년지원센터에 방문 및 등록 후 지원 (방문신청)",
+    "학교밖청소년지원센터(www.kdream.or.kr)에 접수 등록 후 지원 (온라인 신청)"
   ],
   "id": "gov24-O00107600003",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +60,10 @@
   "sourceId": "O00107600003",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도여성가족청소년사회서비스원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 진로계획, 직업선택을 위한 다양한 단계별 직업훈련 프로그램",
-    "신청 기간: 상시신청"
+    "충청남도여성가족청소년사회서비스원에서 학교밖청소년 직업역량강화 프로그램을 상시 신청받고 있습니다.",
+    "지원대상은 15세 이상 24세 이하의 학교 밖 청소년입니다.",
+    "진로상담부터 자립동기부여, 자격증 및 직업훈련, 직장체험 등 단계별 프로그램과 지원비가 제공됩니다."
   ],
   "title": "학교밖청소년 직업역량강화 프로그램",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

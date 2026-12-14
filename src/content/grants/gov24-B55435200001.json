@@ -1,10 +1,10 @@
 {
   "agency": "국립호남권생물자원관",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,30 @@
   ],
   "documents": [],
   "eligibility": [
-    "지역아동센터, 도서산간지역 학교"
+    "지역아동센터",
+    "도서산간지역 학교"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "400a7d8bf3c65910",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "교육신청 단체, 학교 방문형 무료 교육으로 지원됩니다.",
+      "q": "참가 비용이 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "교육기부프로그램dreamroad",
   "howToApply": [
-    "방문신청"
+    "국립호남권생물자원관 공문 접수를 통해 방문 신청합니다."
   ],
   "id": "gov24-B55435200001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +60,10 @@
   "sourceId": "B55435200001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "국립호남권생물자원관에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 교육 접근 취약 계층을 대상으로 Dream Road 찾아가는 교육기부프로그램 운영",
-    "신청 기간: 상시신청"
+    "국립호남권생물자원관에서 교육기부프로그램(Dream Road)을 상시신청으로 운영합니다.",
+    "교육 접근 취약 계층을 위해 생물다양성 및 기후환경 분야의 방문형 무료 교육을 지원합니다.",
+    "지역아동센터와 도서산간지역 학교를 대상으로 진행됩니다."
   ],
   "title": "교육기부프로그램(Dream Road)",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

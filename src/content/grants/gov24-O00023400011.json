@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시서대문구도시관리공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,30 @@
   "benefitTypes": [
     "loan"
   ],
-  "documents": [],
-  "eligibility": [
-    "서대문구 장애인, 임산부, 생후 1년 영아 보호자 대상"
+  "documents": [
+    "신분증(필수)",
+    "주민등록등본(필수)",
+    "장애인 복지카드 또는 증명서",
+    "출산 수첩"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "서대문구 장애인",
+    "임산부",
+    "생후 1년 영아 보호자"
+  ],
+  "enrichedHash": "4cce3dd4a4e9c3b3",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "서대문구장애인임산부생후1년영아양육자대상책배달서비스",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "최초 이용 시 자격여부 확인 및 신청서 작성을 위해 서대문구립도서관(이진아, 새롬, 도담) 1회 방문 필수",
+    "서대문구립도서관 홈페이지(https://lib.sdm.or.kr) 로그인 후 도서관서비스 > 재택서비스 > 서대문 책이요 > 신청에서 원하는 일자 선택하여 신청"
   ],
   "id": "gov24-O00023400011",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +60,10 @@
   "sourceId": "O00023400011",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시서대문구도시관리공단에서 안내하는 지원사업입니다.",
-    "지원 내용: 도서관 방문이 어려운 장애인, 임산부, 생후 1년 영아 보호자에게 지식정보 접근 격차 해소를 위해 책꾸러미 또는 원하시는 도서를 무료로 집으로 배달해 드리는 도서 대출 서비스",
-    "신청 기간: 상시신청(매년2~11월)"
+    "서대문구 장애인, 임산부, 생후 1년 영아 양육자를 위한 책배달 서비스입니다.",
+    "원하는 도서나 책꾸러미를 무료로 집에 배달받을 수 있습니다.",
+    "상시신청(매년 2~11월)으로 진행됩니다."
   ],
   "title": "서대문구 장애인, 임산부, 생후 1년 영아 양육자 대상 책배달 서비스",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

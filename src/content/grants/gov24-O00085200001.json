@@ -1,10 +1,10 @@
 {
   "agency": "재단법인노원환경재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,24 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "특정 지원 대상 없음"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "ed0d990c55dc9aa8",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "환경교육서비스",
   "howToApply": [
-    "기타 온라인신청"
+    "각 기관 홈페이지(노원에코센터, 중랑천환경센터) 접속 후 온라인 신청"
   ],
   "id": "gov24-O00085200001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +52,10 @@
   "sourceId": "O00085200001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "재단법인노원환경재단에서 안내하는 지원사업입니다.",
-    "지원 내용: 노원에코센터 기후에너지ㆍ생태환경 교육프로그램, 중랑천환경센터 물환경 교육프로그램",
-    "신청 기간: 상시신청"
+    "노원에코센터에서 기후에너지 및 생태환경 교육프로그램을 제공합니다.",
+    "중랑천환경센터에서 물환경 교육프로그램을 제공합니다.",
+    "각 기관 홈페이지를 통해 상시 온라인 신청이 가능합니다."
   ],
   "title": "환경교육 서비스",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 울진군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,30 @@
   "benefitTypes": [
     "housing"
   ],
-  "documents": [],
-  "eligibility": [
-    "생계급여, 의료급여, 주거급여 수급자, 차상위계층, 가구원 모두 거동이 불편한 가구, 장애인이 있는 가구, 아동 및 노인만으로 구성된 가구, 기타 주거환경 열악한 가구"
+  "documents": [
+    "취약계층 주거청결서비스 신청서 1부",
+    "개인정보 제공 및 활용에 관한 동의서 1부"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "생계급여, 의료급여, 주거급여 수급자",
+    "차상위계층",
+    "가구원 모두 거동이 불편한 가구",
+    "장애인이 있는 가구",
+    "아동 및 노인만으로 구성된 가구",
+    "기타 주거환경 열악한 가구"
+  ],
+  "enrichedHash": "beecdcb689ad19b3",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "취약계층가구주거청결서비스",
   "howToApply": [
-    "방문신청"
+    "관할 읍면동 주민센터에 방문하여 신청"
   ],
   "id": "gov24-525000000121",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +60,10 @@
   "sourceId": "525000000121",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 울진군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 독거노인, 장애인가구 등 주거환경이 열악한 가구에 청소서비스 지원",
-    "신청 기간: 상시신청"
+    "경상북도 울진군에서 주거환경이 열악한 취약계층 가구를 대상으로 청소서비스를 지원합니다.",
+    "생계·의료·주거급여 수급자, 차상위계층, 거동 불편 가구, 장애인 가구 등이 신청할 수 있습니다.",
+    "상시신청 가능하며 관할 읍면동 주민센터를 방문하여 신청할 수 있습니다."
   ],
   "title": "취약계층가구 주거청결 서비스",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

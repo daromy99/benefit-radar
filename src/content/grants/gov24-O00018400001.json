@@ -1,10 +1,10 @@
 {
   "agency": "광주환경공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,7 +18,15 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "지역민 : 신분증 및 (구)광주광역시 거주를 증빙할 수 있는 서류",
+    "장애인 : 장애인 관련 증빙 서류",
+    "국가유공자 및 5.18유공자 : 유공자증",
+    "한부모가족, 국민기초생활수급자 : 한부모가족, 국민기초생활수급자를 증빙할 수 있는 서류",
+    "(구)광주광역시 다자녀 : 다자녀행복카드, 다자녀가정을 증빙할 수 있는 서류",
+    "보훈대상자 : 국가보훈처장이 발행한 유공자증, 장기복무제대군인증 중 택1",
+    "감면사유를 증명할 수 있는 서류 등"
+  ],
   "eligibility": [
     "신분증 등 (구)광주광역시 거주를 증명할 수 있는 서류를 제출한 자",
     "장애인 관련 증빙 서류를 제출한 자",
@@ -27,20 +35,23 @@
     "한부모가족임을 증명할 수 있는 사람",
     "(구)광주광역시 출산 및 양육지원 조례예 따른 다자녀가정 (다자녀행복카드 소지자 및 가족관계증명서를 제출한 다자녀 가정)",
     "보훈대상자임을 증명할 수 있는 사람",
-    "국민기초생활수급자"
+    "국민기초생활수급자",
+    "국가유공자등 예우 및 지원에 관한 법률에 따른 국가유공자",
+    "보훈보상대상자 지원에 따른 법률에 따른 보훈보상대상자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "fcf432cac59a67a8",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "승촌보캠핑장이용요금감면",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인 신청: 승촌보캠핑장 예약사이트 예약 (https://camp.xticket.kr/web/main?shopEncode=a1535c44b7b5b3ab38fd902f0c58f8600f1a57e45999ac4b1a7b8c321f1d2df5)",
+    "방문 신청: 승촌보캠핑장 안내사무소 현장판매 (061-333-9638)"
   ],
   "id": "gov24-O00018400001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -59,10 +70,10 @@
   "sourceId": "O00018400001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "광주환경공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 이용료 감면(30%)",
-    "신청 기간: 상시신청"
+    "광주환경공단은 승촌보 캠핑장 이용요금 감면 사업을 상시신청으로 운영합니다.",
+    "대상자에 따라 이용료 30% 또는 50% 감면 혜택을 제공합니다.",
+    "온라인 예약사이트 또는 방문을 통해 신청할 수 있습니다."
   ],
   "title": "승촌보 캠핑장 이용요금 감면",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

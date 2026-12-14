@@ -1,10 +1,10 @@
 {
   "agency": "충청남도천안의료원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,28 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "만성질환자 및 만성질환에 관심있는 지역주민"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "만성질환자",
+    "만성질환에 관심있는 지역주민"
+  ],
+  "enrichedHash": "8048211054edd1e2",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "만성질환관리사업",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "외래, 입원 의뢰",
+    "지역의원 의뢰",
+    "보건소 의뢰"
   ],
   "id": "gov24-O00107400007",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +56,10 @@
   "sourceId": "O00107400007",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도천안의료원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 외래 및 입원환자를 포함한 만성질환자 일대일 교육",
-    "신청 기간: 상시신청"
+    "충청남도천안의료원에서 만성질환관리사업을 상시 신청으로 진행합니다.",
+    "만성질환자 및 만성질환에 관심있는 지역주민을 대상으로 합니다.",
+    "일대일 교육, 전화상담, 찾아가는 교육 및 검사 연계 등을 지원합니다."
   ],
   "title": "만성질환관리사업",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

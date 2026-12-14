@@ -1,10 +1,10 @@
 {
   "agency": "재단법인충남평생교육진흥원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,34 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "회원가입 시 거주지(충남도민) 인증 필수"
+  ],
   "eligibility": [
     "충남도민 누구나 이용 가능",
-    "충남도내 저학력 성인 및 학력 보완 교육 희망자에게 학력보완 기회 제공"
+    "충남도내 저학력 성인 및 학력 보완 교육 희망자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "378590b1d4d12e47",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "충남도민은 무료로 이용할 수 있습니다.",
+      "q": "비용이 발생하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "문해교육서비스",
   "howToApply": [
-    "신청불필요"
+    "충청남도사이버검정고시학습센터(https://edu.clehrd.or.kr/) 접속 후 온라인 신청"
   ],
   "id": "gov24-O00108700001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +62,10 @@
   "sourceId": "O00108700001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "재단법인충남평생교육진흥원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 충남사이버검정고시학습센터 운영(온라인 교육 제공)",
-    "신청 기간: 상시신청"
+    "충남도민 누구나 초·중·고졸 학력 취득을 위한 온라인 무료 강좌를 이용할 수 있습니다.",
+    "총 66개의 강좌와 1,159개의 동영상을 통해 검정고시 학습을 지원합니다.",
+    "상시 신청이 가능하며 충청남도사이버검정고시학습센터 홈페이지를 통해 온라인으로 신청할 수 있습니다."
   ],
   "title": "문해교육서비스",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

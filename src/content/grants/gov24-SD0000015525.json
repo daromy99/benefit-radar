@@ -1,10 +1,10 @@
 {
   "agency": "경상북도교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,32 @@
   ],
   "documents": [],
   "eligibility": [
-    "기초생활보장 수급자, 법정 차상위, 법정 한부모 등 교육취약계층 학생 지원"
+    "기초생활보장 수급자",
+    "법정 차상위",
+    "법정 한부모 등 교육취약계층 학생"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "68d9b0d929aa2251",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "학습 결손 치유·예방 및 정서발달을 위한 문화 활동 프로그램, 정신건강을 위한 심리·심성 계발 프로그램, 지역자원 연계 프로그램, 사례관리 중심 운영(1:1 학생 맞춤형 프로그램 운영)을 지원합니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "교육복지우선지원",
   "howToApply": [
-    "방문신청"
+    "사업학교별로 참여 학생 모집 시 신청합니다.",
+    "학교별 신청 절차가 다릅니다."
   ],
   "id": "gov24-SD0000015525",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +62,10 @@
   "sourceId": "SD0000015525",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 학습 결손 치유․예방 및 정서발달을 위한 문화 활동 프로그램",
-    "신청 기간: 상시신청"
+    "경상북도교육청에서 교육복지 우선 지원 사업을 상시 신청받고 있습니다.",
+    "기초생활보장 수급자, 법정 차상위, 법정 한부모 등의 교육취약계층 학생을 지원합니다.",
+    "학습 결손 치유, 심리 및 정서발달 프로그램, 지역자원 연계 프로그램 등을 제공합니다."
   ],
   "title": "교육복지 우선 지원",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

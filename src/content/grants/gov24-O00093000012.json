@@ -1,10 +1,10 @@
 {
   "agency": "전남신용보증재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,22 +20,34 @@
     "voucher",
     "startup"
   ],
-  "documents": [],
+  "documents": [
+    "사업자등록증"
+  ],
   "eligibility": [
     "전남광주통합특별시 내 소상공인 및 예비창업자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b178c35aae117faa",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "컨설팅 과정에 별도의 자부담 비용 없이 전액 무료로 진행됩니다.",
+      "q": "컨설팅 비용이 별도로 발생하나요?"
+    },
+    {
+      "a": "3회 방문을 통해 실질적 결과물을 도출합니다.",
+      "q": "컨설팅은 몇 번 방문으로 진행되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "소상공인및예비창업자현장컨설팅",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인 신청: 전남신용보증재단 홈페이지(https://www.jnsinbo.or.kr) 자영업종합지원센터 메뉴의 컨설팅탭을 통해 본인인증 후 접수",
+    "방문 신청: 전남신용보증재단 지점으로 방문하여 접수"
   ],
   "id": "gov24-O00093000012",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +66,10 @@
   "sourceId": "O00093000012",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남신용보증재단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 전남광주통합특별시 소상공인 및 예비창업자를 위한 노무, 세무, 마케팅 현장 컨설팅",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시 소상공인 및 예비창업자를 대상으로 노무, 세무, 마케팅 현장 컨설팅을 지원합니다.",
+    "전문 컨설턴트가 3회 방문하여 맞춤형 컨설팅 및 솔루션을 전액 무료로 제공합니다.",
+    "전남신용보증재단 홈페이지 또는 방문을 통해 상시 신청할 수 있습니다."
   ],
   "title": "소상공인 및 예비창업자 현장 컨설팅",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

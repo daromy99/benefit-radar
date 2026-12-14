@@ -1,10 +1,10 @@
 {
   "agency": "구리도시공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,7 +18,9 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "장애인복지카드 소지자",
     "국가유공자 증서 소지자",
@@ -29,18 +31,19 @@
     "연간 100시간 이상 봉사한 우수자원봉사자로 구리시 종합자원봉사센터에서 인증한 자",
     "환경친화적 자동차"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d82d60945b0a4857",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "공영주차장이용요금감면",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인 신청: guriuc.or.kr 공영주차장 통합예약시스템 홈페이지 신청",
+    "방문 신청: 현장 확인"
   ],
   "id": "gov24-O00005100004",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -59,10 +62,10 @@
   "sourceId": "O00005100004",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "구리도시공사에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 주차요금 면제",
-    "신청 기간: 상시신청"
+    "구리도시공사에서 공영주차장 이용요금 감면 및 면제 사업을 상시 신청받고 있습니다.",
+    "장애인복지카드 소지자, 국가유공자, 다자녀 가정, 경형자동차 및 환경친화적 자동차 등이 감면 대상에 포함됩니다.",
+    "신청은 공영주차장 통합예약시스템 홈페이지를 통한 온라인 신청 또는 현장 확인을 통한 방문 신청으로 가능합니다."
   ],
   "title": "공영주차장 이용요금 감면",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

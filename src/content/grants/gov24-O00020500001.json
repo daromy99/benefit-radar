@@ -1,10 +1,10 @@
 {
   "agency": "부산환경공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,34 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "전 국민 누구나"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "18ba6d42e1152b36",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "부산환경공단 홈페이지 또는 자원순환협력센터 홈페이지에 가입 후 온라인으로 신청할 수 있습니다.",
+      "q": "견학 및 체험을 신청하려면 어디서 해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "환경기초시설견학",
   "howToApply": [
-    "기타 온라인신청"
+    "부산환경공단 홈페이지(https://www.beco.or.kr) 가입 후 온라인 신청",
+    "자원순환협력센터 홈페이지(https://brc.beco.or.kr) 가입 후 온라인 신청(업사이클링 체험 등)"
   ],
   "id": "gov24-O00020500001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +62,10 @@
   "sourceId": "O00020500001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산환경공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 환경기초시설 견학 ",
-    "신청 기간: 상시신청"
+    "부산환경공단은 전 국민을 대상으로 환경기초시설 견학 사업을 상시 운영합니다.",
+    "하수처리, 소각처리, 도로재비산먼지 저감 사업 등 관련 정보를 제공합니다.",
+    "자원순환협력센터에서 업사이클링 교육, 전시, 체험을 진행합니다."
   ],
   "title": "환경기초시설 견학",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

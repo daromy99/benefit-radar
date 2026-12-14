@@ -1,10 +1,10 @@
 {
   "agency": "울주군시설관리공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,26 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "초,중,고등학교 및 특수학교, 소외계층 청소년"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "초,중,고등학교",
+    "특수학교",
+    "소외계층 청소년"
+  ],
+  "enrichedHash": "b157988f338b0734",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "울주군청소년진로직업체험센터서비스",
   "howToApply": [
-    "기타 온라인신청"
+    "꿈길(www.ggoomgil.go.kr) 온라인 신청"
   ],
   "id": "gov24-O00025600004",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +54,10 @@
   "sourceId": "O00025600004",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "울주군시설관리공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 청소년 진로직업체험 및 자유학년제 매칭 지원",
-    "신청 기간: 상시신청"
+    "울주군 청소년 진로직업체험센터 서비스는 청소년의 진로직업체험 및 자유학년제 매칭을 지원하는 사업입니다.",
+    "초·중·고등학교 및 특수학교, 소외계층 청소년을 대상으로 상시신청을 받습니다.",
+    "신청방법은 꿈길 웹사이트(www.ggoomgil.go.kr)를 통해 온라인으로 신청할 수 있습니다."
   ],
   "title": "울주군 청소년 진로직업체험센터 서비스",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

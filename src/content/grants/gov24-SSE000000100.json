@@ -1,10 +1,10 @@
 {
   "agency": "보건복지부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,22 +20,23 @@
   ],
   "documents": [],
   "eligibility": [
-    "노인공익활동사업 : 65세 이상 기초연금수급자",
-    "노인역량활용사업 : 65세 이상(일부 유형 60세 이상)",
-    "민간형 : 60세 이상"
+    "노인공익활동사업: 65세 이상 기초연금수급자",
+    "노인역량활용사업: 65세 이상 (일부 유형 60세 이상)",
+    "민간형: 60세 이상",
+    "각 유형별 선발기준표에 따라 선발"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "99f3cacebffe3587",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "노인일자리및사회활동지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "읍면동 주민센터, 노인복지관, 시니어 클럽, 대한노인회 지회, 한국노인인력개발원(1544-3388) 등에 문의 및 신청"
   ],
   "id": "gov24-SSE000000100",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +55,10 @@
   "sourceId": "SSE000000100",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "보건복지부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 노인공익활동사업 : 노인이 자기만족과 성취감 향상 및 지역사회 공익증진을 위해 자발적으로 참여하는 봉사활동(노노케어, 학교급식지원 봉사 등)",
-    "신청 기간: 상시신청"
+    "보건복지부에서 노인일자리 및 사회활동 지원사업을 상시 신청받고 있습니다.",
+    "지원 유형에 따라 노인공익활동사업, 노인역량활용사업, 민간형 등으로 나뉩니다.",
+    "자세한 사항은 읍면동 주민센터, 노인복지관, 시니어 클럽, 한국노인인력개발원 등으로 문의 및 신청할 수 있습니다."
   ],
   "title": "노인일자리 및 사회활동 지원",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

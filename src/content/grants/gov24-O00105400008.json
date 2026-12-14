@@ -1,10 +1,10 @@
 {
   "agency": "전주정보문화산업진흥원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,37 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "전라북도 도내 학생, 구직자, 창업자, 재직자 등"
+  "documents": [
+    "교육신청서",
+    "지역소재확인서류(주민등록등본 or 재학/졸업증명서 or 재직증명서 등)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "전라북도 도내 학생",
+    "구직자",
+    "창업자",
+    "재직자 등"
+  ],
+  "enrichedHash": "530bbcdc94909356",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "블록체인(BC) 전문인력양성과정(160시간), 데이터 전문인력양성과정(160시간), IoT 전문인력양성과정(160시간)이 있습니다.",
+      "q": "어떤 과정들이 개설되어 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전주ict이노베이션스퀘어블록체인데이터iot전문인력양성과정",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인 신청 (http://jedu.jica.or.kr)"
   ],
   "id": "gov24-O00105400008",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +67,10 @@
   "sourceId": "O00105400008",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전주정보문화산업진흥원에서 안내하는 지원사업입니다.",
-    "지원 내용: 전주ICT이노베이션스퀘어 블록체인(BC) 전문인력양성과정(160시간)",
-    "신청 기간: 상시신청"
+    "전주ICT이노베이션스퀘어에서 블록체인, 데이터, IoT 분야의 전문인력양성과정을 운영합니다.",
+    "각 과정별로 160시간의 교육과 실습이 진행됩니다.",
+    "전라북도 도내 학생, 구직자, 창업자, 재직자 등을 대상으로 합니다."
   ],
   "title": "전주ICT이노베이션스퀘어 블록체인, 데이터, IoT 전문인력양성과정",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 울릉군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,24 @@
   "benefitTypes": [
     "housing"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "울릉군 관내 사회복지시설(노인주거복지 및 의료복지 시설) 입소자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "bb68234ed49e3298",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "사회복지시설입소자명절맞이위문",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음 (별도 신청 절차 없음)"
   ],
   "id": "gov24-526000000110",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +55,10 @@
   "sourceId": "526000000110",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 울릉군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 사회복지시설(노인주거복지 및 의료복지 시설) 입소자에게 명절 위문품 지급(연 2회)",
-    "신청 기간: 개인 신청절차 없음"
+    "경상북도 울릉군에서 사회복지시설 입소자를 대상으로 명절맞이 위문을 진행합니다.",
+    "노인주거복지 및 의료복지 시설 입소자에게 연 2회 명절 위문품을 지급합니다.",
+    "개인 신청 절차는 따로 없습니다."
   ],
   "title": "사회복지시설 입소자 명절맞이 위문",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

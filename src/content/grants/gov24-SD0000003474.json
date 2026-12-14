@@ -1,10 +1,10 @@
 {
   "agency": "성평등가족부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,39 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "지원대상 : 다문화가족, 1인가구, 맞벌이가족, 한부모, 조손가족 등 다양한 모든 가족"
+  "documents": [
+    "참여 프로그램별로 상이하므로 개별 센터 문의"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "다문화가족",
+    "1인가구",
+    "맞벌이가족",
+    "한부모",
+    "조손가족 등 다양한 모든 가족"
+  ],
+  "enrichedHash": "4de55eb2fee91435",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "가족상담 및 전문상담기관 연계, 지속적인 사례관리(학습정서지원, 생활도움지원, 출산·양육지원, 법률지원 등), 부모교육·가족관계·자녀 양육 교육 등 프로그램 및 자조모임, 긴급위기지원(1인가구 병원동행, 긴급돌봄 등)을 지원합니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "온가족보듬사업",
   "howToApply": [
-    "방문신청"
+    "방문 신청 : 시·군·구 가족센터",
+    "온라인 신청 : 패밀리넷(www.familynet.or.kr) 또는 시·군·구 가족센터 홈페이지",
+    "전화 문의 : 가족센터 대표전화(1577-9337)"
   ],
   "id": "gov24-SD0000003474",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +67,10 @@
   "sourceId": "SD0000003474",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "성평등가족부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 사례관리, 상담, 교육, 자원연계 등을 통하여 가족기능회복 및 정서,경제적 자립역량 강화 도모",
-    "신청 기간: 상시신청"
+    "사례관리, 상담, 교육 등을 통해 가족기능 회복과 자립역량 강화를 지원합니다.",
+    "다문화가족, 1인가구, 맞벌이가족, 한부모, 조손가족 등 다양한 모든 가족이 대상입니다.",
+    "방문, 온라인(패밀리넷 및 가족센터 홈페이지), 전화 등을 통해 상시 신청할 수 있습니다."
   ],
   "title": "온가족보듬사업",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

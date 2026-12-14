@@ -1,10 +1,10 @@
 {
   "agency": "전남신용보증재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -23,18 +23,27 @@
   "eligibility": [
     "전남광주통합특별시 내 소상공인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "8841312e9935b8ba",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "전문 교육과 1:1 컨설팅, 광고 및 시설개선 등에 필요한 실비 지원, 수료생 대상 보증지원 우대가 있습니다.",
+      "q": "지원 내용에는 어떤 것들이 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "성장유망기업육성프로그램",
   "howToApply": [
-    "방문신청||직접입력"
+    "자영업종합지원센터(1577-9616) 유선상담"
   ],
   "id": "gov24-O00093000021",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +62,10 @@
   "sourceId": "O00093000021",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남신용보증재단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 전남광주통합특별시 내 성장유망기업에 집중육성 지원",
-    "신청 기간: 상시신청"
+    "전남신용보증재단은 전남광주통합특별시 내 소상공인 중 성장유망기업을 육성합니다.",
+    "선정된 기업에는 전문 교육, 1:1 컨설팅 및 광고·시설개선 실비가 지원됩니다.",
+    "수료생에게는 보증지원 우대 혜택이 주어집니다."
   ],
   "title": "성장유망기업 육성 프로그램",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

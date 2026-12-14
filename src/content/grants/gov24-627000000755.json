@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,27 @@
   "benefitTypes": [
     "housing"
   ],
-  "documents": [],
+  "documents": [
+    "미성년자 기준 기본증명서(특정_친권, 미성년후견 또는 상세) - 주민등록번호 전체 표시, 3개월 이내 발급분",
+    "미성년자 기준 가족관계증명서(일반 또는 상세) - 주민등록번호 전체 표시, 3개월 이내 발급분",
+    "거래인감(서명불가)",
+    "방문하는 법정대리인의 실명확인증표"
+  ],
   "eligibility": [
     "대구광역시에 주소(주민등록)가 있는 0~5세 유아"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "aca295399e77900d",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "아이사랑통장갖기",
   "howToApply": [
-    "방문신청"
+    "아이엠뱅크(IM뱅크) 영업점 방문"
   ],
   "id": "gov24-627000000755",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +55,10 @@
   "sourceId": "627000000755",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: 대구광역시에 주소가 있는 자녀(0~5세) 1인 당 통장 신규 발행 시 1회 1만 원 적립 지원 ",
-    "신청 기간: 상시신청"
+    "대구광역시에 주소가 있는 0~5세 유아를 대상으로 합니다.",
+    "자녀 명의로 통장을 신규 발행할 때 1회 1만 원을 적립 지원합니다.",
+    "아이엠뱅크(IM뱅크) 영업점을 방문하여 상시 신청할 수 있습니다."
   ],
   "title": "아이사랑 통장갖기",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 고성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,24 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "학교별 신청서"
+  ],
   "eligibility": [
     "고성군 관내 고3학생"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "8450daa6826e4574",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "수능이후고3학생프로그램지원",
   "howToApply": [
-    "직접입력"
+    "고등학교별 신청"
   ],
   "id": "gov24-O00060800001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +52,10 @@
   "sourceId": "O00060800001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 고성군에서 안내하는 지원사업입니다.",
-    "지원 내용: 수능이후 시간을 건강하고 유익하게 활용하여 예비 사회인으로서의 준비 기회 제공",
-    "신청 기간: 상시신청"
+    "경상남도 고성군에서 수능 이후 고3 학생을 위한 프로그램을 지원합니다.",
+    "수능 이후 시간을 건강하고 유익하게 활용하여 예비 사회인으로서의 준비 기회를 제공합니다.",
+    "상시 신청이 가능하며 고등학교별로 신청할 수 있습니다."
   ],
   "title": "수능이후 고3학생 프로그램 지원",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

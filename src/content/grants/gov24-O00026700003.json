@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시부평구시설관리공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -22,18 +22,28 @@
     "국민기초생활보장법에 따른 생계, 의료, 주거, 교육급여 수급가구 및 차상위 계층",
     "경찰청 추천 학교, 가정, 성폭력 등 범죄피해가정 유소년 및 청소년"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "3f2b3b5f3aa9fe5a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청으로 진행됩니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "수영, 아쿠아로빅, GX, 다목적체육관, 문화강좌 등을 이용할 수 있습니다.",
+      "q": "어떤 프로그램을 이용할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "스포츠강좌이용권제공인천북부교육문화센터",
   "howToApply": [
-    "기타 온라인신청"
+    "스포츠 강좌이용권(http://svoucher.kspo.or.kr) 사이트 접속",
+    "사이트 내 신청 및 온라인 결제 진행"
   ],
   "id": "gov24-O00026700003",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +62,10 @@
   "sourceId": "O00026700003",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시부평구시설관리공단에서 안내하는 지원사업입니다.",
-    "지원 내용: 부평구 관내 취약계층 유소년, 청소년의 건전한 여가활동을 지원하여 삶의 질 향상과 스포츠 참여 기회를 확대",
-    "신청 기간: 상시신청"
+    "부평구 관내 취약계층 유소년 및 청소년을 위한 스포츠강좌 이용권을 제공합니다.",
+    "만 7~18세의 기초생활수급가구, 차상위계층 및 범죄피해가정 유소년·청소년이 대상입니다.",
+    "상시신청이 가능하며 스포츠 강좌이용권 온라인 사이트를 통해 신청할 수 있습니다."
   ],
   "title": "스포츠강좌 이용권 제공(인천북부교육문화센터)",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "성평등가족부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,24 +16,38 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "레인보우스쿨 등록원서 등",
+    "상담신청서",
+    "상담통역지원 신청서 등"
+  ],
   "eligibility": [
     "만 9세 이상∼만 24세 이주배경(북한 이탈·다문화·중도입국) 청소년",
-    "(일반형) 만 9세 이상∼만 24세 이주배경청소년",
-    "(진로형) 만 16세 이상∼만 24세 이주배경청소년"
+    "일반형: 만 9세 이상∼만 24세 이주배경청소년",
+    "진로형: 만 16세 이상∼만 24세 이주배경청소년"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "80e98959fba6ec07",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "중국어, 베트남어, 러시아어, 몽골어를 지원합니다.",
+      "q": "상담통역지원은 어떤 언어를 지원하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "이주배경청소년지원",
   "howToApply": [
-    "방문신청"
+    "지역별 해당 위탁기관에 직접 신청 (전화, 방문 등)",
+    "전화 및 홈페이지 내 온라인상담신청 (홈페이지(www.rainbowyouth.or.kr)에서 다운로드 가능)"
   ],
   "id": "gov24-SD0000002891",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +66,10 @@
   "sourceId": "SD0000002891",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "성평등가족부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 이주배경청소년 레인보우스쿨 운영",
-    "신청 기간: 상시신청"
+    "성평등가족부에서 이주배경청소년을 위한 지원사업을 상시 신청받습니다.",
+    "레인보우스쿨 운영을 통해 맞춤형 프로그램과 상담 및 상담통역지원을 제공합니다.",
+    "지역별 해당 위탁기관에 직접 신청하거나 온라인을 통해 접수할 수 있습니다."
   ],
   "title": "이주배경청소년지원",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

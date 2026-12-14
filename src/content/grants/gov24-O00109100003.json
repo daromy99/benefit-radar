@@ -1,10 +1,10 @@
 {
   "agency": "충청남도홍성의료원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,22 @@
   ],
   "documents": [],
   "eligibility": [
-    "홍성의료원에 입원한 홍성권 거주 심뇌혈관질환자, 만성질환자"
+    "홍성의료원에 입원한 홍성권 거주 심뇌혈관질환자",
+    "홍성의료원에 입원한 홍성권 거주 만성질환자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "2fe3776686687294",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "퇴원환자지역사회자원연계지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청 불필요",
+    "사업 조건에 부합하는 환자를 원내에서 필터링하여 담당자 방문"
   ],
   "id": "gov24-O00109100003",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +53,10 @@
   "sourceId": "O00109100003",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도홍성의료원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 의사, 간호사, 사회복지사가 환자 대상 맞춤형 퇴원계획 수립",
-    "신청 기간: 별도 신청 필요없음"
+    "홍성의료원에 입원한 홍성권 거주 심뇌혈관질환자 및 만성질환자를 대상으로 합니다.",
+    "의사, 간호사, 사회복지사가 환자 맞춤형 퇴원계획을 수립하고 서비스를 연계합니다.",
+    "별도의 개인 신청 없이 원내 필터링을 통해 진행됩니다."
   ],
   "title": "퇴원환자 지역사회 자원연계 지원",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

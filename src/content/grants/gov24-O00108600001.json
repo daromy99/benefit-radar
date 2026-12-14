@@ -1,10 +1,10 @@
 {
   "agency": "충청남도공주의료원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,34 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "주민등록 상 충청남도에 거주하는 당뇨환자",
     "보건소, 진료과등에서 의뢰되는 환자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "6a8a3a44b1f9640e",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "당뇨환자 교육 및 상담, 합병증 검사를 지원받을 수 있습니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "만성질환관리사업당뇨",
   "howToApply": [
-    "방문신청"
+    "공주의료원 방문 신청 (문의: 041-962-1127)"
   ],
   "id": "gov24-O00108600001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +62,10 @@
   "sourceId": "O00108600001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도공주의료원에서 안내하는 지원사업입니다.",
-    "지원 내용: 당뇨환자 교육 및 상담, 합병증 검사",
-    "신청 기간: 상시신청"
+    "충청남도공주의료원에서 만성질환관리사업(당뇨)을 상시 신청받고 있습니다.",
+    "주민등록상 충청남도에 거주하는 당뇨환자 및 보건소·진료과 등에서 의뢰되는 환자가 대상입니다.",
+    "당뇨환자 교육 및 상담, 합병증 검사 등의 지원을 제공합니다."
   ],
   "title": "만성질환관리사업(당뇨)",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

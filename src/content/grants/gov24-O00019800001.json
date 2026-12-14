@@ -1,10 +1,10 @@
 {
   "agency": "대전광역시시설관리공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,26 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "대전 내 근로능력이 낮은 중증장애인 대상"
+  "documents": [
+    "장애인등록증 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "대전 내 근로능력이 낮은 중증장애인"
+  ],
+  "enrichedHash": "18cc9b3a6dcc06d8",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인작업활동프로그램운영",
   "howToApply": [
-    "방문신청||직접입력"
+    "전화문의",
+    "내방상담",
+    "결정 및 이용"
   ],
   "id": "gov24-O00019800001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +54,10 @@
   "sourceId": "O00019800001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대전광역시시설관리공단에서 안내하는 지원사업입니다.",
-    "지원 내용: 대 상: 근로능력이 낮은 중증장애인",
-    "신청 기간: 상시신청"
+    "대전 내 근로능력이 낮은 중증장애인을 대상으로 장애인 작업 활동 프로그램을 운영합니다.",
+    "치간 칫솔 등 임가공 작업 및 직업준비 적응 훈련, 직무능력 향상 등 재활프로그램을 제공합니다.",
+    "상시신청이 가능하며 전화문의 후 내방상담을 통해 이용 여부가 결정됩니다."
   ],
   "title": "장애인 작업 활동 프로그램 운영",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

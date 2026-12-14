@@ -1,10 +1,10 @@
 {
   "agency": "인천신용보증재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,22 +19,35 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "인천광역시 소재 소상공인·예비창업자"
+  "documents": [
+    "인천 소재 사업자: 사업자등록증"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "인천광역시 소재 소상공인",
+    "인천광역시 소재 예비창업자"
+  ],
+  "enrichedHash": "f15e35f18b1f91af",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "창업환경분석, 기업가정신, 상권분석, 마케팅기초, 브랜드관리, 서비스관리, 노무 및 세무 등이 제공됩니다.",
+      "q": "어떤 교육 과목이 제공되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "소상공인점프업아카데미",
   "howToApply": [
-    "기타 온라인신청"
+    "인천소상공인종합지원포털 성장대로 홈페이지(http://www.icsp.or.kr) 접속",
+    "온라인 접수"
   ],
   "id": "gov24-O00090500001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +66,10 @@
   "sourceId": "O00090500001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천신용보증재단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 경영 관련 온·오프라인 교육으로 '준비된 창업' 및 '경영 개선' 지원",
-    "신청 기간: 상시신청"
+    "인천신용보증재단은 소상공인 점프업 아카데미 사업을 통해 준비된 창업과 경영 개선을 지원합니다.",
+    "인천광역시 소재 소상공인 및 예비창업자를 대상으로 온·오프라인 경영 교육을 제공합니다.",
+    "상시신청이 가능하며 인천소상공인종합지원포털 성장대로 홈페이지에서 온라인으로 접수할 수 있습니다."
   ],
   "title": "소상공인 점프업 아카데미",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

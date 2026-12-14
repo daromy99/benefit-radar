@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,24 @@
   "benefitTypes": [
     "housing"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "시설(퇴소) 및 재가 장애인 중 자립생활 훈련이 필요한 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b55a9561af7cc803",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인자립생활주택지원",
   "howToApply": [
-    "방문신청"
+    "운영기관 방문 신청"
   ],
   "id": "gov24-627000000125",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +52,10 @@
   "sourceId": "627000000125",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 자립을 희망하는 시설 및 재가 장애인에게 독립적인 생활이 가능 한 주거공간을 제공하고, 자립생활 역량강화훈련 제공",
-    "신청 기간: 상시신청"
+    "대구광역시에서 장애인 자립생활주택 지원사업을 상시 신청받습니다.",
+    "자립을 희망하는 시설 및 재가 장애인에게 주거공간과 역량강화훈련을 제공합니다.",
+    "운영기관을 통해 방문 신청할 수 있습니다."
   ],
   "title": "장애인 자립생활주택 지원",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

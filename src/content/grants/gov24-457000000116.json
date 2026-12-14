@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 부여군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,20 +20,24 @@
   ],
   "documents": [],
   "eligibility": [
-    "기초생활보장 수급자, 차상위계층, 독거노인, 장애인 등 저소득 가구 지원"
+    "기초생활보장 수급자",
+    "차상위계층",
+    "독거노인",
+    "장애인 등 저소득 가구"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "9bab9c98c85573e7",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득취약계층주거환경클린케어",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "접수처: 읍면 행정복지센터"
   ],
   "id": "gov24-457000000116",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +56,10 @@
   "sourceId": "457000000116",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 부여군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 주거환경클린케어사업 : 주거공간 확보 위한 생활폐기물 수거 및 청소",
-    "신청 기간: 상시신청"
+    "충청남도 부여군에서 저소득취약계층을 위한 주거환경 클린케어 사업을 상시 신청받습니다.",
+    "주거공간 확보를 위한 생활폐기물 수거 및 청소 서비스를 지원합니다.",
+    "방문 신청을 통해 읍면 행정복지센터에서 접수할 수 있습니다."
   ],
   "title": "저소득취약계층 주거환경 클린케어",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

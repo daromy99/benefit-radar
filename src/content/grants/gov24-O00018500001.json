@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시도시공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,35 @@
   "benefitTypes": [
     "housing"
   ],
-  "documents": [],
-  "eligibility": [
-    "국가유공자,기초생활수급자(의료급여, 생계급여), 장애인, 한부모가족, 아동복지시설퇴소자 등"
+  "documents": [
+    "주민등록등본 1부",
+    "가족관계증명서 상세 1부",
+    "신분증 및 인감도장",
+    "신분증빙서류(수급자 증명서, 한부모가족증명서 등)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "국가유공자",
+    "기초생활수급자(의료급여, 생계급여)",
+    "장애인",
+    "한부모가족",
+    "아동복지시설퇴소자 등",
+    "북한이탈주민"
+  ],
+  "enrichedHash": "c35c1092220a39be",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임대주택임대지원",
   "howToApply": [
-    "방문신청"
+    "광주광역시도시공사 본사 방문 신청",
+    "주민센터 방문 신청",
+    "광주광역시도시공사 본사 방문 및 우편접수",
+    "관리사무소 방문 및 우편 접수"
   ],
   "id": "gov24-O00018500001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +64,10 @@
   "sourceId": "O00018500001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시도시공사에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 기초생활수급자 1순위로 우선입주",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시도시공사에서 임대주택 임대 지원 사업을 상시신청으로 진행합니다.",
+    "기초생활수급자는 1순위로 우선입주할 수 있습니다.",
+    "국가유공자, 북한이탈주민, 장애인, 아동복지시설퇴소자 등은 소득 및 재산 요건 충족 시 1순위로 우선입주가 가능합니다."
   ],
   "title": "임대주택 임대 지원",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

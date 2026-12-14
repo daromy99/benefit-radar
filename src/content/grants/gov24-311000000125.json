@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 은평구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,24 @@
   ],
   "documents": [],
   "eligibility": [
-    "과다채무자, 채무 연체자, 채무로 인한 생계 위기자 등 금융 취약계층, 채무 및 재무상담이 필요한 은평구민"
+    "과다채무자",
+    "채무 연체자",
+    "채무로 인한 생계 위기자 등 금융 취약계층",
+    "채무 및 재무상담이 필요한 은평구민"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7e4a24b219761bea",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "은평금융복지상담센터운영",
   "howToApply": [
-    "직접입력"
+    "운영시간: 월요일~금요일 09:00 ~ 18:00 (공휴일 제외)",
+    "개인별 맞춤 상담 진행으로 방문 전에 전화예약 필요함"
   ],
   "id": "gov24-311000000125",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +54,10 @@
   "sourceId": "311000000125",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 은평구에서 안내하는 지원사업입니다.",
-    "지원 내용: ㅇ 채무조정 상담 ",
-    "신청 기간: 상시신청"
+    "서울특별시 은평구에서 은평금융복지상담센터를 상시 운영합니다.",
+    "채무조정, 가정재무, 복지연계, 현장상담 및 재무교육 등을 지원합니다.",
+    "방문 전 전화예약이 필요합니다."
   ],
   "title": "은평금융복지상담센터 운영",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도강릉의료원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -21,18 +21,28 @@
     "지역사회 거주 주민 중 서비스 의뢰 신청한 개인(병원이용객)",
     "지역사회 유관 시설, 기관에 종사하는 보건인력(간호사, 간병인보건교사 등) 중 서비스 의뢰 신청한 개인, 기관"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d418052f2ce30624",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "해당없음입니다.",
+      "q": "어떤 서류가 필요한가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역주민및보건인력교육",
   "howToApply": [
-    "방문신청||직접입력"
+    "방문 신청: 강원특별자치도강릉의료원 직접 방문",
+    "기타 신청: 전자공문, 전화, 메일, 우편, 팩스 등"
   ],
   "id": "gov24-O00037300003",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +61,10 @@
   "sourceId": "O00037300003",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도강릉의료원에서 안내하는 지원사업입니다.",
-    "지원 내용: 지역사회의 건강증진 및 질병 관리를 위한 병원이용객 보건(건강)교육 제공",
-    "신청 기간: 상시신청"
+    "지역사회의 건강증진과 질병 관리를 위한 보건 교육을 제공합니다.",
+    "지역주민 중 병원이용객과 유관 기관 종사 보건인력이 신청할 수 있습니다.",
+    "상시로 신청이 가능하며 방문이나 전자공문, 전화, 메일 등으로 접수할 수 있습니다."
   ],
   "title": "지역주민 및 보건인력 교육",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

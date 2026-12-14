@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 서산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,27 @@
   "eligibility": [
     "사고당일 서산시에 주민등록을 둔 모든 서산시민"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "79867ec3f20cb9aa",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "NH농협손해보험 직접 유선신청(1644-9666)으로 신청할 수 있습니다.",
+      "q": "어디로 신청해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "서산시민안전보험",
   "howToApply": [
-    "직접입력"
+    "NH농협손해보험 직접 유선신청 (전화번호: 1644-9666)"
   ],
   "id": "gov24-453000000444",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +59,10 @@
   "sourceId": "453000000444",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 서산시에서 안내하는 지원사업입니다.",
-    "지원 내용: (한랭질환 제외) 온열 질환으로 진단 확정된 경우(최초 1회한) 10만",
-    "신청 기간: 상시신청"
+    "서산시민안전보험은 사고 당일 서산시에 주민등록을 둔 모든 서산시민을 대상으로 합니다.",
+    "온열 질환 진단, 자연재해, 화재, 대중교통 사고, 농기계 사고 등 다양한 항목에 대해 지원합니다.",
+    "신청 기간은 상시 신청이며, NH농협손해보험 직접 유선신청으로 진행합니다."
   ],
   "title": "서산시민안전보험",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 천안시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,24 @@
   "benefitTypes": [
     "housing"
   ],
-  "documents": [],
+  "documents": [
+    "신청서"
+  ],
   "eligibility": [
     "천안시 전입 1인 가구 청년 (6개월 이상 거주)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "03bea54a17fd12ee",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청년1인가구안심보안캠",
   "howToApply": [
-    "기타 온라인신청"
+    "온라인 신청 (https://www.ch2030youth.kr/)"
   ],
   "id": "gov24-449000000534",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +54,10 @@
   "sourceId": "449000000534",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 천안시에서 안내하는 지원사업입니다.",
-    "지원 내용: 1인가구 청년의 안전한 주거환경 조성",
-    "신청 기간: 상시신청"
+    "충청남도 천안시에서 청년 1인 가구 안심보안캠 지원사업을 상시 신청받습니다.",
+    "지원 대상은 천안시로 전입한 지 6개월 이상 된 1인 가구 청년입니다.",
+    "무선CCTV, 문열림경보, SOS비상버튼 등 안전한 주거환경 조성을 위한 물품을 지원합니다."
   ],
   "title": "청년 1인 가구 안심보안캠",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

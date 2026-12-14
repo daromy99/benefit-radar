@@ -1,10 +1,10 @@
 {
   "agency": "한국환경공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,35 @@
   "benefitTypes": [
     "housing"
   ],
-  "documents": [],
-  "eligibility": [
-    "라돈 측정을 희망하는 일반 주택 거주자 : 1,700개소/연",
-    "마을회관(경로당 포함) 운영하는 담당자(회장, 총무, 이장 등) : 300개소/연"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "라돈 측정을 희망하는 일반 주택 거주자 (1,700개소/연)",
+    "마을회관(경로당 포함) 운영하는 담당자(회장, 총무, 이장 등) (300개소/연)"
+  ],
+  "enrichedHash": "f515da46624b926c",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "원문에 금액은 (없음)으로 기재되어 있습니다.",
+      "q": "지원 금액이 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "라돈무료측정및저감컨설팅서비스",
   "howToApply": [
-    "기타 온라인신청||방문신청||직접입력"
+    "온라인 신청: 한국환경공단 홈페이지(www.keco.or.kr)에서 라돈 무료측정 신청 (모바일, 인터넷 가능, 주택측정 대상 온라인 개별 신청 접수)",
+    "방문 신청: 연간 2~3개 지자체에서 마을회관별 측정 접수"
   ],
   "id": "gov24-B55258400201",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +63,10 @@
   "sourceId": "B55258400201",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국환경공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 주거공간 중 실내 공기 라돈에 대한 걱정 해소를 위해 라돈 무료 측정 및 라돈 저감관리 지원",
-    "신청 기간: 상시신청"
+    "주거공간의 라돈 걱정을 해소하기 위해 무료 측정 및 저감 컨설팅 서비스를 지원합니다.",
+    "일반 주택과 마을회관을 대상으로 라돈 검출기 제공 및 현장 방문 측정을 진행합니다.",
+    "실내라돈 권장기준 초과 시설에는 라돈 알람 기능 측정기 제공 및 저감시공을 지원합니다."
   ],
   "title": "라돈 무료 측정 및 저감 컨설팅 서비스",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

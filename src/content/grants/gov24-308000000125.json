@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 강북구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,33 @@
   "benefitTypes": [
     "housing"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "강북구 내 주거취약 홀몸어르신"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4f8d9365bd54e0c1",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "정리정돈, 인식개선교육, 가정 내 시설물 교체 및 개보수, 맞춤형 정리정돈 서비스 등을 지원합니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "찾아가는맞춤형주거환경개선지원",
   "howToApply": [
-    "방문신청"
+    "시립강북노인종합복지관 방문 신청"
   ],
   "id": "gov24-308000000125",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +63,10 @@
   "sourceId": "308000000125",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 강북구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지역 내 주거취약계층 어르신의 생활환경 개선 및 지원",
-    "신청 기간: 상시신청"
+    "서울특별시 강북구에서 주거취약 홀몸어르신을 위한 찾아가는 맞춤형 주거환경 개선 지원 사업을 상시 신청받습니다.",
+    "정리정돈, 인식개선교육, 가정 내 시설물 교체 및 개보수, 맞춤형 정리정돈 서비스 등을 지원합니다.",
+    "시립강북노인종합복지관에 방문하여 신청할 수 있습니다."
   ],
   "title": "찾아가는 맞춤형 주거환경 개선 지원",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

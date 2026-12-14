@@ -1,10 +1,10 @@
 {
   "agency": "성평등가족부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -19,20 +19,30 @@
   "documents": [],
   "eligibility": [
     "정서·행동적 문제를 가진 청소년(만 9세 ~ 18세)",
-    "불안/우울 등 심리 정서 문제, 학대 및 학교폭력 피해, 학교 부적응, 주의력결핍과잉행동장애(ADHD), 인터넷‧스마트폰 과의존 청소년 등"
+    "불안/우울 등 심리 정서 문제, 학대 및 학교폭력 피해, 학교 부적응, 주의력결핍과잉행동장애(ADHD), 인터넷‧스마트폰 과의존 청소년 등",
+    "서류심사 및 심층 면접, 입·퇴교 판정위원회 심사를 거쳐 최종 선정"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "df1829530fb4182d",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "국립중앙청소년디딤센터(www.nyhc.or.kr) 또는 국립대구청소년디딤센터(www.youthfly.or.kr) 홈페이지에서 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    },
+    {
+      "a": "개인·집단상담, 음악치료, 모래놀이치료 등의 상담 및 치료와 대안교육, 진로교육, 생활자립 프로그램, 대상별 프로그램(4개월 디딤과정, 1개월 오름과정, 11박12일 대상 특성화캠프, 7박 8일 인터넷·스마트폰 과의존치유 과정 등)이 있습니다.",
+      "q": "지원 프로그램에는 어떤 것들이 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청소년치료재활센터운영지원",
   "howToApply": [
-    "기타 온라인신청"
+    "국립청소년디딤센터 홈페이지에서 상시 신청 가능합니다."
   ],
   "id": "gov24-WII000001440",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +61,10 @@
   "sourceId": "WII000001440",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "성평등가족부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원내용 ",
-    "신청 기간: 상시신청"
+    "정서 및 행동적 문제를 겪는 만 9세부터 18세까지의 청소년을 지원합니다.",
+    "상담, 치료, 대안교육, 진로교육, 보호 프로그램 등이 제공됩니다.",
+    "국립청소년디딤센터 홈페이지를 통해 상시 신청할 수 있습니다."
   ],
   "title": "청소년치료재활센터 운영 지원",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

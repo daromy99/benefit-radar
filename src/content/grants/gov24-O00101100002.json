@@ -1,10 +1,10 @@
 {
   "agency": "재단법인전북특별자치도콘텐츠융합진흥원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,34 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "전북특별자치도민 중 만화,웹툰 분야 (예비)작가 등"
+  "documents": [
+    "전북웹툰캠퍼스 입주작가 모집: 입주신청서, 이력서, 입주활동계획서, 입주작가 지원 포트폴리오, 주민등록등초본, 수상 및 경력 증빙자료, 개인정보 수집 이용제공 동의서, 입주작가 참여제한 체크리스트 등",
+    "지역기반형 웹툰작가 양성사업: 지원사업 지원서, 자기소개서, 참여자격확인 및 서약서, 개인정보 수집 이용 동의서, 주민등록 등본, 졸업(예정)증명서, 건강보험자격득실확인서, 사실증명확인서, 포트폴리오, 웹툰 연재 계약서(기성작가만 제출)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "전북특별자치도민 중 만화, 웹툰 분야 (예비)작가 등"
+  ],
+  "enrichedHash": "df4a71e02ee12628",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "전북특별자치도민 중 만화, 웹툰 분야 (예비)작가 등입니다.",
+      "q": "지원 대상은 누구인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전북웹툰캠퍼스작가양성",
   "howToApply": [
-    "직접입력"
+    "담당자 이메일(mj96@jcon.or.kr) 제출"
   ],
   "id": "gov24-O00101100002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +62,10 @@
   "sourceId": "O00101100002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "재단법인전북특별자치도콘텐츠융합진흥원에서 안내하는 지원사업입니다.",
-    "지원 내용: 1. 전북 웹툰캠퍼스 운영",
-    "신청 기간: 상시신청"
+    "전북웹툰캠퍼스는 입주실 지원과 장비 대여 등을 제공합니다.",
+    "지역기반형 웹툰작가 양성사업을 통해 연재 및 차기 준비 작가를 지원합니다.",
+    "신청은 상시 가능하며 담당자 이메일로 접수합니다."
   ],
   "title": "전북웹툰캠퍼스 작가양성",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

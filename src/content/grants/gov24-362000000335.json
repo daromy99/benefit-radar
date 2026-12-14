@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 북구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,38 @@
   "benefitTypes": [
     "housing"
   ],
-  "documents": [],
-  "eligibility": [
-    "전남광주통합특별시 북구 소재지를 둔 지역 주민 모두(등록 외국인 포함)"
+  "documents": [
+    "병원비 영수",
+    "가족관계증명서",
+    "의사 진단서 또는 의사 소견서",
+    "주민등록 등.초본",
+    "국민기초생활수급자증명서",
+    "장애인증명서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "전남광주통합특별시 북구 소재지를 둔 지역 주민 모두 (등록 외국인 포함)"
+  ],
+  "enrichedHash": "7af626d94a501d48",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "1522-3556으로 문의하면 됩니다.",
+      "q": "상세한 서류에 대해 문의하려면 어디로 연락해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전남광주통합특별시북구민생활안전보험",
   "howToApply": [
-    "직접입력"
+    "메리츠화재해상보험(주)에 신청서류 직접 제출 (문의전화 1522-3556)"
   ],
   "id": "gov24-362000000335",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +66,10 @@
   "sourceId": "362000000335",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 북구에서 안내하는 지원사업입니다.",
-    "지원 내용: 대중교통상해 부상치료비 - 대중교통 이용 중 교통상해를 입는 경우(전세버스 포함, 택시 제외) 100만원 한도",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시 북구에 주민등록을 둔 주민과 등록 외국인을 위한 생활안전보험입니다.",
+    "대중교통상해 부상치료비, 화상수술비, 온열질환 진단비, 상해사망 및 후유장해 등을 지원합니다.",
+    "메리츠화재해상보험에 신청서류를 직접 제출하여 상시로 신청할 수 있습니다."
   ],
   "title": "전남광주통합특별시 북구민 생활안전보험",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

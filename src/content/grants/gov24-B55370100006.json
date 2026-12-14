@@ -1,10 +1,10 @@
 {
   "agency": "서민금융진흥원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -21,21 +21,23 @@
   "documents": [],
   "eligibility": [
     "정책서민금융상품 이용자(미소금융, 햇살론 등)",
-    "정책서민금융 이용 자격요건을 갖춘 저신용 영세자영업자(개인신용평점 하위 100분의 20 및 연간소득 4,500만원 이하/연간소득 3,500만원 이하 영세자영업자)",
-    "※ 단, 소상공인 정책 자금 지원 제외 업종을 영위하는 소상공인은 제외"
+    "정책서민금융 이용 자격요건을 갖춘 저신용 영세자영업자(개인신용평점 하위 100분의 20 및 연간소득 4,500만원 이하/연간소득 3,500만원 이하 영세자영업자)"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "enrichedHash": "8f916f6433b02403",
+  "exclusions": [
+    "소상공인 정책 자금 지원 제외 업종을 영위하는 소상공인"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "자영업컨설팅서비스",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "미소금융재단 방문 신청",
+    "진흥원 홈페이지 온라인 신청(https://www.kinfa.or.kr/cyber/consultingRequest/introduce.do)"
   ],
   "id": "gov24-B55370100006",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +56,10 @@
   "sourceId": "B55370100006",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서민금융진흥원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 정책서민금융상품 이용자 등 금융취약계층 자영업자에게 전문 컨설턴트의 경영진단과 사업 솔루션을 제공하여 경영 개선을 지원",
-    "신청 기간: 상시신청"
+    "정책서민금융상품 이용자 등 금융취약계층 자영업자를 대상으로 경영 개선을 지원합니다.",
+    "전문 컨설턴트가 방문하여 경영진단과 사업 솔루션을 보고서와 함께 제공합니다.",
+    "상시신청이 가능하며 미소금융재단 방문 또는 진흥원 홈페이지를 통해 신청할 수 있습니다."
   ],
   "title": "자영업 컨설팅 서비스",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "충청남도서산의료원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,25 +16,42 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "의뢰서 및 신청서 (별도서식)",
+    "주민등록등본",
+    "가족관계증명서",
+    "수급자증명서",
+    "차상위 본인부담 경감대상자 증명서",
+    "건강보험 자격확인서",
+    "건강보험료 납부확인서 등 (대상자별 상이)"
+  ],
   "eligibility": [
-    "세부사업별 상이",
     "의료급여 수급자",
     "차상위 본인부담 경감 대상자",
-    "기준중위소득 80% 이하인 자 등"
+    "기준중위소득 80% 이하인 자 등 (세부사업별 상이)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "9c424e7409174888",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "심뇌혈관질환센터, 심장내과 등 의료비 및 검진비 지원, 예방 캠페인, 합병증 검진 및 1:1 맞춤형 교육·상담 등을 지원합니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "심뇌혈관질환관리",
   "howToApply": [
-    "방문신청||직접입력"
+    "방문신청: 충청남도서산의료원 공공의료팀(만성질환상담실)",
+    "전화신청: 041-689-7420"
   ],
   "id": "gov24-O00109200003",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +70,10 @@
   "sourceId": "O00109200003",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도서산의료원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 심뇌혈관질환 의료비 및 검진비 지원 : 심뇌혈관질환센터, 심장내과 등 의료비 및 검진비 지원 등",
-    "신청 기간: 상시신청"
+    "충청남도서산의료원에서 심뇌혈관질환 의료비 및 검진비를 지원합니다.",
+    "의료급여 수급자, 차상위 본인부담 경감 대상자, 기준중위소득 80% 이하인 자 등이 신청 대상입니다.",
+    "상시로 방문 및 전화 신청이 가능합니다."
   ],
   "title": "심뇌혈관질환 관리",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

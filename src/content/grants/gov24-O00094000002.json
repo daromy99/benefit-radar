@@ -1,10 +1,10 @@
 {
   "agency": "(재)녹색에너지연구원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,30 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "주민등록등본",
+    "가족관계증명서",
+    "사업참여신청서",
+    "자기소개서",
+    "기타 채용에 필요하다고 판단되는 서류(모집 공고에 명시)"
+  ],
   "eligibility": [
     "전라남도에 거주 중인 만 18세 ~ 39세 청년(거주예정자 가능)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "961e836c4468f4db",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청년일자리매칭및인건비지원",
   "howToApply": [
-    "기타 온라인신청"
+    "전라남도 일자리 통합 정보망(https://job.jeonnam.go.kr/) 가입 후 진행",
+    "해당 사업 클릭 후 참여기업 선택하여 신청",
+    "자기소개 및 세부 사항 입력"
   ],
   "id": "gov24-O00094000002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +60,10 @@
   "sourceId": "O00094000002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "(재)녹색에너지연구원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 전라남도에 거주 중인 만 18세 ~ 39세 청년 대상 인건비 지원 (최대 24개월)",
-    "신청 기간: 상시신청"
+    "전라남도 거주 만 18세~39세 청년을 대상으로 인건비를 최대 24개월간 지원합니다.",
+    "청년근로자 1인당 160만원~190만원의 인건비와 기업 매칭, 교육 네트워킹을 지원합니다.",
+    "전라남도 일자리 통합 정보망을 통해 온라인으로 상시 신청할 수 있습니다."
   ],
   "title": "청년 일자리 매칭 및 인건비 지원",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

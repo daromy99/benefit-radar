@@ -1,10 +1,10 @@
 {
   "agency": "경기도 시흥시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,29 +16,37 @@
   "benefitTypes": [
     "housing"
   ],
-  "documents": [],
+  "documents": [
+    "상담 후 필요 시 별도 제출(신청서, 개인정보 수집, 이용 및 제3자 제공 동의서 등)"
+  ],
   "eligibility": [
-    "이용대상",
-    "돌봄이 필요한 시흥시민",
-    "※ 그 외 대상자는 시 심의를 통해 지원",
-    "자격기준",
-    "아래의 세가지 조건에 모두 해당되는 경우",
+    "돌봄이 필요한 시흥시민 (그 외 대상자는 시 심의를 통해 지원)",
     "혼자 거동하기 어렵거나 독립적인 일상생활 수행이 어려운 경우",
     "수발할 수 있는 가족 등이 부재하거나 수발할 수 없는 경우",
     "공적 돌봄서비스를 이용하지 않거나, 서비스 이용 중 불가피한 공백이 발생한 경우"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e97f8b3505d7482c",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "국민기초생활보장수급자, 차상위, 중위소득120%이하, 국가유공자 본인 및 선순위 유족은 무료이며, 그 외 자부담입니다.",
+      "q": "서비스 비용은 어떻게 되나요?"
+    },
+    {
+      "a": "생활돌봄, 동행돌봄, 주거안전, 식사지원, 일시보호, 재활돌봄, 심리상담, 방문의료(시범운영)의 8대 돌봄서비스가 있습니다.",
+      "q": "지원받을 수 있는 돌봄서비스의 종류는 무엇이 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "시흥돌봄sos센터누구나돌봄돌봄서비스지원",
   "howToApply": [
-    "정부24온라인신청||기타 온라인신청||방문신청"
+    "주소지 동 행정복지센터(시흥돌봄SOS센터) 방문 또는 전화",
+    "누구나 돌봄 플랫폼 온라인신청(https://www.gg.go.kr/ggcare/hmpg/srap/appl/srapInfoForm.do) 가능"
   ],
   "id": "gov24-401000000123",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -57,10 +65,10 @@
   "sourceId": "401000000123",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 시흥시에서 안내하는 지원사업입니다.",
-    "지원 내용: 시흥돌봄SOS센터",
-    "신청 기간: 상시신청"
+    "시흥돌봄SOS센터(누구나돌봄) 돌봄 서비스 지원 사업입니다.",
+    "갑작스럽고 일시적인 위기상황 발생 시 8대 돌봄서비스를 신속 지원합니다.",
+    "상시신청이 가능하며 주소지 동 행정복지센터 방문 또는 전화, 온라인으로 신청할 수 있습니다."
   ],
   "title": "시흥돌봄SOS센터(누구나돌봄) 돌봄 서비스 지원",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

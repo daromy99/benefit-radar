@@ -1,10 +1,10 @@
 {
   "agency": "시흥도시공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,28 @@
   "eligibility": [
     "자격요건없음"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "399223cd29ea8c79",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "별도의 신청절차가 필요없습니다.",
+      "q": "신청 기간은 어떻게 되나요?"
+    },
+    {
+      "a": "해당없음",
+      "q": "필요한 구비서류가 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "공영주차장야간무료개방",
   "howToApply": [
-    "신청불필요"
+    "개인 신청불필요",
+    "수혜대상이 별도의 신청행위를 하지 않음"
   ],
   "id": "gov24-O00007100001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +61,10 @@
   "sourceId": "O00007100001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "시흥도시공사에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 유료 공영주차장(총 63개소) 야간 무료개방 시간 ",
-    "신청 기간: 별도의 신청절차가 필요없음"
+    "시흥도시공사에서 유료 공영주차장 야간 무료개방을 운영합니다.",
+    "총 63개소의 공영주차장에서 시간대별로 야간 무료운영을 실시합니다.",
+    "별도의 신청 절차 없이 이용할 수 있습니다."
   ],
   "title": "공영주차장 야간 무료개방",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

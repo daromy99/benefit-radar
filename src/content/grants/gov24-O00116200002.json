@@ -1,10 +1,10 @@
 {
   "agency": "(재)제천시인재육성재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,27 +20,29 @@
   ],
   "documents": [],
   "eligibility": [
-    "과학·예술 융합 교실(나도 미래의 과학자 in 제천)",
-    "초등학생 150~180명 정도",
-    "제천 청소년 AI-STEAM 축제",
-    "관내 및 인접시·군 학생 및 학부모",
-    "지역 아동들의 종합적 체험 축제 운영을 통해 다양한 교육 기회 제공",
-    "대학입시박람회",
-    "제천·단양 지역 학생 및 학부모 1,000명 정도",
-    "제천․단양 지역의 학생 및 학부모 진학 상담연수를 통한 역량 강화"
+    "과학·예술 융합 교실(나도 미래의 과학자 in 제천): 초등학생 150~180명 정도",
+    "제천 청소년 AI-STEAM 축제: 관내 및 인접시·군 학생 및 학부모",
+    "대학입시박람회: 제천·단양 지역 학생 및 학부모 1,000명 정도"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e1f880b9b4eadee6",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "원문에 따르면 별도의 신청 절차가 없으며, 과학·예술 융합 교실은 관내 초등학교 학교장 추천으로 진행되고 축제와 입시박람회는 별도 신청이 없습니다.",
+      "q": "개인이 직접 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "인재육성교육지원",
   "howToApply": [
-    "신청불필요"
+    "과학·예술 융합 교실(나도 미래의 과학자 in 제천): 관내 초등학교 학교장 추천 (개인 신청 불필요)",
+    "제천 청소년 AI-STEAM 축제: 별도 신청 없음",
+    "대학입시박람회: 별도 신청 없음"
   ],
   "id": "gov24-O00116200002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -60,10 +62,10 @@
   "sourceId": "O00116200002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "(재)제천시인재육성재단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 과학·예술 융합 교실(나도 미래의 과학자 in 제천)",
-    "신청 기간: 별도의 신청절차가 없음"
+    "제천시인재육성재단에서 인재육성 교육 지원 사업을 진행합니다.",
+    "과학·예술 융합 교실, 청소년 AI-STEAM 축제, 대학입시박람회 등을 운영합니다.",
+    "사업별로 별도의 신청 절차가 없거나 학교장 추천 등을 통해 진행됩니다."
   ],
   "title": "인재육성 교육 지원",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

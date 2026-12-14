@@ -1,10 +1,10 @@
 {
   "agency": "신용보증기금",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,39 @@
   "benefitTypes": [
     "loan"
   ],
-  "documents": [],
+  "documents": [
+    "금융약정관련 (대출약정서, 주주협약서 포함)",
+    "사업계획관련 (실시협약서, 사업성평가보고서 포함)",
+    "사업시행자관련 (주주명부, 임대차계약서 포함)"
+  ],
   "eligibility": [
-    "민간투자사업시행자로 지정된 법인기업(외국기업제외)",
+    "민간투자사업시행자로 지정된 법인기업 (외국기업 제외)",
     "민간선투자사업자로 인정된 기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "1736852d22ac124e",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "방문신청으로 가능합니다.",
+      "q": "어떤 방법으로 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "민간투자사업자신용보증",
   "howToApply": [
-    "방문신청"
+    "보증신청 및 상담",
+    "신용조사",
+    "보증심사 및 승인",
+    "약정체결 및 보증서 발급"
   ],
   "id": "gov24-B19001600006",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +69,10 @@
   "sourceId": "B19001600006",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "신용보증기금에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 사회기반시설 확충 및 국민생활 편익 증진",
-    "신청 기간: 상시신청"
+    "신용보증기금에서 민간투자사업자를 대상으로 신용보증을 지원합니다.",
+    "인프라 민간투자사업자가 금융기관 대출이나 사회기반시설채권 발행 시 보증을 지원합니다.",
+    "상시 신청이 가능하며 방문을 통해 신청할 수 있습니다."
   ],
   "title": "민간투자사업자 신용보증",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

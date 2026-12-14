@@ -1,10 +1,10 @@
 {
   "agency": "대전광역시 대덕구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,43 @@
   "benefitTypes": [
     "housing"
   ],
-  "documents": [],
+  "documents": [
+    "서비스 신청서 (동행정복지센터 담당자 확인 후 담당자가 작성)",
+    "임대인 동의서 (임차 가구인 경우)",
+    "현장실태조사 및 케어회의록",
+    "신분증 등 (대리 신청의 경우 대상자 및 대리인 신분증 함께 제출)",
+    "필요 시 타 서류 요청할 수 있음"
+  ],
   "eligibility": [
     "노인거주 가구 중 거동이 불편하여 주거환경개선이 필요한 가구"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "bae61b3c218e257a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "안전손잡이, 미끄럼방지매트 등 낙상예방물품을 제공합니다.",
+      "q": "어떤 물품을 지원받을 수 있나요?"
+    },
+    {
+      "a": "임차 가구인 경우 임대인 동의서가 필요합니다.",
+      "q": "임차 가구의 경우 추가로 필요한 서류가 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "주거튼튼서비스",
   "howToApply": [
-    "방문신청"
+    "각 동 마을돌봄사업 담당자에게 문의",
+    "동 행정복지센터 내방",
+    "서류 작성 및 제출 (신분증 지참)"
   ],
   "id": "gov24-368000000102",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +73,10 @@
   "sourceId": "368000000102",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대전광역시 대덕구에서 안내하는 지원사업입니다.",
-    "지원 내용: 안전손잡이, 미끄럼방지매트 등 낙상예방물품 제공",
-    "신청 기간: 상시신청"
+    "대전광역시 대덕구에서 거동이 불편한 노인거주 가구를 대상으로 주거튼튼서비스를 지원합니다.",
+    "안전손잡이 및 미끄럼방지매트 등의 낙상예방물품을 제공합니다.",
+    "신청은 주민등록주소지 관할 동행정복지센터를 방문하여 상시로 할 수 있습니다."
   ],
   "title": "주거튼튼서비스",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

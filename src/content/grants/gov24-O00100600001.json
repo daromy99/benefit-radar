@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도남원의료원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,24 +16,26 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "퇴원환자 지역사회 연계 사업 대상자",
     "지역주민에게 재활교육",
     "남원시보건소에서 1차 치매검사자 중 이상자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "9194d5d54317ebcd",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "남원권맞춤형재활운동서비스지원",
   "howToApply": [
-    "직접입력"
+    "사업 연계 기관 접수로 해당 기관에 문의"
   ],
   "id": "gov24-O00100600001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +54,10 @@
   "sourceId": "O00100600001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도남원의료원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 재가 방문재활 교육",
-    "신청 기간: 상시신청"
+    "남원권 맞춤형 재활운동 서비스 지원 사업의 신청 기간은 상시신청입니다.",
+    "퇴원환자 지역사회 연계 사업 대상자, 지역주민, 남원시보건소 1차 치매검사 이상자 등을 지원합니다.",
+    "재가 방문재활 교육, 지역주민 재활 보건교육, 치매조기검진 등을 제공합니다."
   ],
   "title": "남원권 맞춤형 재활운동 서비스 지원",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

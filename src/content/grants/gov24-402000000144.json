@@ -1,10 +1,10 @@
 {
   "agency": "경기도 군포시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,41 @@
   "benefitTypes": [
     "loan"
   ],
-  "documents": [],
-  "eligibility": [
-    "군포시에 거주하는 임산부, 생후 12개월 이하 자녀가 있는 보호자"
+  "documents": [
+    "신청자 신분증",
+    "임신 중인 경우 임신확인서 또는 산모수첩",
+    "출산 후에는 등본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "군포시에 거주하는 임산부",
+    "생후 12개월 이하 자녀가 있는 보호자"
+  ],
+  "enrichedHash": "82b04bd10f922feb",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "월 2회 택배 이용이 가능합니다.",
+      "q": "택배 신청은 월 몇 회 가능한가요?"
+    },
+    {
+      "a": "1회 택배 신청 시 5권 대출이 가능하며, 도서관 방문 시 별도 10권 대출이 가능합니다.",
+      "q": "한 번에 몇 권까지 대출할 수 있나요?"
+    },
+    {
+      "a": "대출 기간은 21일이며 택배 발송 및 반송 기간이 포함되고 연장은 불가합니다.",
+      "q": "대출 기간은 얼마나 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "내생애첫도서관운영",
   "howToApply": [
-    "기타 온라인신청"
+    "도서관 홈페이지(www.library.kr) 회원가입",
+    "“내 생애 첫 도서관” 서비스 방문 또는 이메일(신청 도서관 문의) 신청"
   ],
   "id": "gov24-402000000144",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +71,10 @@
   "sourceId": "402000000144",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 군포시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 이용대상 : 군포시에 거주하는 임산부, 생후 12개월 이하 자녀가 있는 보호자",
-    "신청 기간: 상시신청"
+    "군포시에 거주하는 임산부와 생후 12개월 이하 자녀가 있는 보호자를 위한 도서관 서비스입니다.",
+    "상시 신청할 수 있으며 월 2회, 1회당 5권의 도서를 택배로 이용할 수 있습니다.",
+    "대출 기간은 택배 발송 및 반송 기간을 포함하여 21일입니다."
   ],
   "title": "군포시 내 생애 첫 도서관 운영",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

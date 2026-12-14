@@ -1,10 +1,10 @@
 {
   "agency": "대구도시개발공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,25 +16,28 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "할인대상 서류"
+  ],
   "eligibility": [
-    "국가유공자법 제5조에 따른 국가유공자 가족으로 등록된자",
+    "국가유공자법 제5조에 따른 국가유공자 가족으로 등록된 자",
     "장애인(장애가 심한 장애인, 장애가 심하지 않은 장애인)",
     "만5세~만18세 구청에서 선정된 스포츠 바우처 카드 발급된 자",
     "다문화가정 등 취약계층"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a0760218104f20af",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "체육시설이용요금감면",
   "howToApply": [
-    "기타 온라인신청"
+    "www.ulsc.co.kr 에서 회원가입",
+    "할인대상 서류 지참 후 방문 신청"
   ],
   "id": "gov24-O00019400007",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +56,10 @@
   "sourceId": "O00019400007",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구도시개발공사에서 안내하는 지원사업입니다.",
-    "지원 내용: 1개월 시설(골프,수영,헬스)이용시 월기준 요금 감면(할인) 및 스포츠바우처 이용가능",
-    "신청 기간: 상시신청"
+    "대구도시개발공사에서 체육시설 이용요금 감면 사업을 상시 신청받고 있습니다.",
+    "국가유공자 가족, 장애인, 스포츠 바우처 카드 발급자, 취약계층 등을 대상으로 합니다.",
+    "골프, 수영, 헬스 등 1개월 시설 이용 시 월 기준 요금 감면 및 스포츠바우처 이용이 가능합니다."
   ],
   "title": "체육시설 이용요금 감면",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

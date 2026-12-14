@@ -1,10 +1,10 @@
 {
   "agency": "충청남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,37 @@
   "benefitTypes": [
     "housing"
   ],
-  "documents": [],
+  "documents": [
+    "신청서",
+    "등기사항전부증명서(등기부등본)",
+    "건축물대장",
+    "임대인 개보수 동의서(임차인인 경우 한함)",
+    "자격 증명서(수급자, 차상위, 장애인 등)"
+  ],
   "eligibility": [
     "소득인정액이 기준중위소득 50% 이하(수급자, 차상위 등)인 만 65세 이상 고령자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b0697a53258628c4",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "화장실개선, 문턱 낮추기, 미끄럼방지시설, 안전손잡이 설치, 배리어프리분야 등(건축·설비 부문 포함)의 주택 개보수를 가구당 700만원 이내로 지원합니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "고령자주택개조지원사업",
   "howToApply": [
-    "방문신청"
+    "시군에서 주거환경개선사업 신청자를 대상으로 연령, 주택 노후불량정도, 소득수준에 따라 평가하여 선정"
   ],
   "id": "gov24-644000000204",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +67,10 @@
   "sourceId": "644000000204",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 소득인정액이 기준중위소득 50% 이하(수급자, 차상위 등)인 만 65세 이상 고령자에게 주택 개보수 지원",
-    "신청 기간: 상시신청"
+    "충청남도에서 고령자 주택개조 지원사업을 진행합니다.",
+    "기준중위소득 50% 이하인 만 65세 이상 고령자를 대상으로 주택 개보수를 지원합니다.",
+    "신청은 상시 가능하며 시군에서 평가하여 선정합니다."
   ],
   "title": "고령자 주택개조 지원사업",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

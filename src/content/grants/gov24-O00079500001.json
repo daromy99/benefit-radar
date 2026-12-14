@@ -1,10 +1,10 @@
 {
   "agency": "(재)부산경제진흥원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,27 @@
   "benefitTypes": [
     "loan"
   ],
-  "documents": [],
+  "documents": [
+    "사업자등록증",
+    "직전년도 재무제표(또는 부가세확정신고서)",
+    "국세 및 지방세 완납증명서",
+    "4대보험 가입자명부"
+  ],
   "eligibility": [
     "부산시에 본사와 사업장(지사 포함)이 모두 소재하고 있는 중소기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "1f802846fb306004",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "중소기업운전자금지원",
   "howToApply": [
-    "기타 온라인신청"
+    "온라인 신청 (https://capital.bepa.kr/bepa/main/main.do?mId=1)"
   ],
   "id": "gov24-O00079500001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +57,10 @@
   "sourceId": "O00079500001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "(재)부산경제진흥원에서 안내하는 지원사업입니다.",
-    "지원 내용: 운전자금 대출 시 대출이자 일부 지원(1.0%~2.0%)",
-    "신청 기간: 상시신청"
+    "부산시에 본사와 사업장이 모두 소재하는 중소기업을 대상으로 운전자금 대출 이자 일부를 지원합니다.",
+    "지원 내용은 운전자금 대출 시 대출이자의 1.0%~2.0%를 지원하는 것입니다.",
+    "신청 기간은 상시신청으로 진행됩니다."
   ],
   "title": "중소기업 운전자금 지원",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

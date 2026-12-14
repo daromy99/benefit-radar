@@ -1,10 +1,10 @@
 {
   "agency": "경기도 군포시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,40 @@
   ],
   "documents": [],
   "eligibility": [
-    "군포시도서관 도서대출회원(★개인회원으로 로그인)"
+    "군포시도서관 도서대출회원(개인회원으로 로그인)"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "enrichedHash": "85595ce3894fa971",
+  "exclusions": [
+    "홈페이지 회원",
+    "연체 중인 회원",
+    "장기 연체 회원"
+  ],
+  "faq": [
+    {
+      "a": "1인 월 2권까지 신청 가능하며, 대출기간은 14일이고 도서 연장은 불가합니다.",
+      "q": "신청 권수와 대출 기간은 어떻게 되나요?"
+    },
+    {
+      "a": "도서 수령 안내 문자 수신 후 3일 이내에 수령해야 합니다.",
+      "q": "도서 수령은 언제까지 해야 하나요?"
+    },
+    {
+      "a": "명문서점, 산본문고, 열린문고, 자유문고를 이용할 수 있습니다.",
+      "q": "어떤 서점들을 이용할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "동네서점바로대출서비스운영",
   "howToApply": [
-    "기타 온라인신청"
+    "군포시도서관 홈페이지에서 '동네서점 바로대출' 접속 후 희망 도서와 수령 서점 선택하여 신청",
+    "도서 준비(최대 5일 소요) 후 도착 안내 문자 수신",
+    "안내 문자 수신 후 3일 이내에 수령 서점 방문하여 도서 대출",
+    "이용 완료한 도서는 수령 서점으로 반납"
   ],
   "id": "gov24-402000000155",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +70,10 @@
   "sourceId": "402000000155",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 군포시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 이용방법",
-    "신청 기간: 상시신청"
+    "군포시도서관 도서대출회원을 대상으로 동네서점 바로대출 서비스를 상시 신청받습니다.",
+    "1인당 월 2권까지 신청할 수 있으며 대출기간은 14일로 연장이 불가합니다.",
+    "군포시도서관 홈페이지에서 신청 후 도서 수령 안내 문자를 받고 3일 이내에 지정된 서점을 방문하여 수령하면 됩니다."
   ],
   "title": "동네서점 바로대출 서비스 운영",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

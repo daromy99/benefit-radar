@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 중구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,22 @@
   ],
   "documents": [],
   "eligibility": [
-    "취약계층 : 수급자 ,차상위 계층"
+    "수급자",
+    "차상위 계층"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "62ef3d9df63aa9aa",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "취약계층주거환경개선지원",
   "howToApply": [
+    "동주민센터 주거담당자와 상담",
     "방문신청"
   ],
   "id": "gov24-301000000127",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +52,10 @@
   "sourceId": "301000000127",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 중구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 주거환경개선",
-    "신청 기간: 상시신청"
+    "서울특별시 중구에서 취약계층 주거환경 개선 지원 사업을 진행합니다.",
+    "수급자 및 차상위 계층을 대상으로 개별가구 특성에 맞춘 주거환경 개선을 지원합니다.",
+    "상시로 신청할 수 있으며 동주민센터 주거담당자와 상담 후 방문 신청하면 됩니다."
   ],
   "title": "취약계층 주거환경 개선 지원",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

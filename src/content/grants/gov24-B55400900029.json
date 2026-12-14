@@ -1,10 +1,10 @@
 {
   "agency": "중소벤처기업진흥공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,36 @@
   "benefitTypes": [
     "loan"
   ],
-  "documents": [],
+  "documents": [
+    "중소기업 기업진단 및 정책자금 융자신청서",
+    "사업자등록증명원",
+    "3개년 재무제표 등"
+  ],
   "eligibility": [
     "중소기업 정책자금 융자계획 공고에서 정한 정책자금 융자제한기업을 제외한 중소기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d810cac3dd431e7c",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "중소벤처기업진흥공단 홈페이지(www.kosmes.or.kr)에 가입 후 온라인으로 신청할 수 있습니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "중소기업기업진단사업지원",
   "howToApply": [
-    "기타 온라인신청"
+    "중소벤처기업진흥공단 홈페이지(www.kosmes.or.kr) 회원가입",
+    "온라인 신청 진행"
   ],
   "id": "gov24-B55400900029",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +66,10 @@
   "sourceId": "B55400900029",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "중소벤처기업진흥공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 기업진단 지원을 통한 기업경쟁력 향상으로 정책성과 극대화 및 부실률 저감에 따른 중진기금 건전성 제고",
-    "신청 기간: 상시신청"
+    "중소벤처기업진흥공단에서 중소기업을 대상으로 기업진단 사업을 지원합니다.",
+    "기술 및 경영 전문가가 애로사항 파악, 개선로드맵 제시 및 정책사업을 연계 지원합니다.",
+    "신청은 중소벤처기업진흥공단 홈페이지를 통해 상시 온라인으로 진행할 수 있습니다."
   ],
   "title": "중소기업 기업진단 사업 지원",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

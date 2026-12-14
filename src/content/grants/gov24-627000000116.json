@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,20 +20,22 @@
   ],
   "documents": [],
   "eligibility": [
-    "독거노인, 장애인, 소년소녀가정, 재해·재난세대 등 생활이 어려운 세대로 기초생활수급자가 아닌 ‘실제소득이 기준 중위소득의 60% 이하’인 저소득층 세대"
+    "독거노인, 장애인, 소년소녀가정, 재해·재난세대 등 생활이 어려운 세대",
+    "기초생활수급자가 아닌 실제소득이 기준 중위소득의 60% 이하인 저소득층 세대"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "0b7189355b757e56",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "사랑의집고쳐주기",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "별도의 신청없이 이·통장의 현장실사를 통해 읍·면·동장에게 추천"
   ],
   "id": "gov24-627000000116",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +54,10 @@
   "sourceId": "627000000116",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 저소득가구 집수리 지원",
-    "신청 기간: 상시신청"
+    "대구광역시에서 저소득가구를 대상으로 사랑의 집 고쳐주기 사업을 지원합니다.",
+    "기초생활수급자가 아니며 실제소득이 기준 중위소득의 60% 이하인 독거노인, 장애인 등이 대상입니다.",
+    "개인 신청 절차가 없으며 이·통장의 현장실사를 통해 읍·면·동장에게 추천됩니다."
   ],
   "title": "사랑의 집 고쳐주기",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

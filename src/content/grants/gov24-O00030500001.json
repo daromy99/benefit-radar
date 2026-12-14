@@ -1,10 +1,10 @@
 {
   "agency": "제주특별자치도개발공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,33 @@
   "benefitTypes": [
     "housing"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "독거노인, 취약계층 등 복지시설"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "1e59fe360b5839bc",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "환경정화활동, 행복밥차 운영, 주거환경개선 봉사, 물품기부 등 제주 관내 수요에 맞춘 자원봉사활동을 운영합니다.",
+      "q": "어떤 지원 내용을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "삼다수봉사대",
   "howToApply": [
-    "직접입력"
+    "사회공헌팀 전화 문의 (전화 신청)"
   ],
   "id": "gov24-O00030500001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +63,10 @@
   "sourceId": "O00030500001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "제주특별자치도개발공사에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 제주 관내 수요에 맞춘 자원봉사활동 운영",
-    "신청 기간: 상시신청"
+    "제주특별자치도개발공사에서 삼다수봉사대 지원사업을 상시 신청받습니다.",
+    "제주 관내 독거노인, 취약계층 등 복지시설을 대상으로 자원봉사활동을 운영합니다.",
+    "환경정화, 행복밥차, 주거환경개선, 물품기부 등의 지원을 받을 수 있습니다."
   ],
   "title": "삼다수봉사대",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

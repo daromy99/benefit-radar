@@ -1,10 +1,10 @@
 {
   "agency": "보건복지부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,25 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "등록 여성장애인"
+  "documents": [
+    "사업 수행기관별 신청 접수"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "등록 여성장애인",
+    "장애인복지법 제32조(장애인 등록)에 의한 등록 여성장애인"
+  ],
+  "enrichedHash": "46645c2ef7954a61",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "여성장애인교육지원",
   "howToApply": [
-    "방문신청"
+    "읍면동 및 사업 수행기관 방문 신청"
   ],
   "id": "gov24-GMW000000120",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "GMW000000120",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "보건복지부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 역량강화교육 프로그램, 상담·사례관리, 자조모임",
-    "신청 기간: 연중신청가능"
+    "보건복지부에서 여성장애인을 위한 교육지원 사업을 연중 신청 가능으로 운영합니다.",
+    "등록 여성장애인을 대상으로 역량강화교육, 상담·사례관리, 자조모임 등을 지원합니다.",
+    "신청은 읍면동 및 사업 수행기관을 방문하여 하실 수 있습니다."
   ],
   "title": "여성장애인 교육지원",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

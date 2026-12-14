@@ -1,10 +1,10 @@
 {
   "agency": "경기도 군포시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,22 +18,31 @@
   ],
   "documents": [],
   "eligibility": [
-    "신청대상 : 군포시 관내 개별주택(단독 및 다가구 주택 등) 소유자",
-    "※ 아파트, 빌라 등의 공동주택가격은 제공되지 않습니다",
-    "※ 공동주택가격은 부동산공시가격 알리미 사이트((https://wwww.realtyprice.kr/)에서 확인 가능"
+    "군포시 관내 개별주택(단독 및 다가구 주택 등) 소유자"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "enrichedHash": "0aa39ef91d9677e4",
+  "exclusions": [
+    "아파트, 빌라 등의 공동주택"
+  ],
+  "faq": [
+    {
+      "a": "신청일로부터 3년 간 연 2회 발송되며, 3년 경과 시 재신청이 필수입니다.",
+      "q": "서비스 기간은 얼마나 되나요?"
+    },
+    {
+      "a": "3월 말 1차(열람가격, 의견제출 기간 및 방법)와 4월 말 2차(결정·공시가격, 이의신청 기간 및 방법) 알림이 발송됩니다.",
+      "q": "어떤 내용이 발송되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "개별주택가격카카오톡알리미서비스신청",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "군포시청 누리집 ▷ 세금 ▷ 세금이란? ▷ 개별주택가격 ▷ 카카오톡 알리미 서비스 신청"
   ],
   "id": "gov24-402000000153",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +61,10 @@
   "sourceId": "402000000153",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 군포시에서 안내하는 지원사업입니다.",
-    "지원 내용: ● 신청기간: 연중상시",
-    "신청 기간: 상시신청"
+    "군포시 관내 개별주택 소유자를 위한 카카오톡 알리미 서비스입니다.",
+    "신청일로부터 3년간 연 2회 개별주택가격 관련 알림톡이 발송됩니다.",
+    "상시 신청이 가능하며 군포시청 누리집을 통해 접수할 수 있습니다."
   ],
   "title": "개별주택가격 카카오톡 알리미 서비스 신청",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

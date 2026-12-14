@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 하동군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,25 @@
   "benefitTypes": [
     "housing"
   ],
-  "documents": [],
-  "eligibility": [
-    "기초생활수급자, 차상위계층"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "기초생활수급자",
+    "차상위계층"
+  ],
+  "enrichedHash": "e901c8d6f261263e",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "취약계층주거환경정비",
   "howToApply": [
-    "신청불필요"
+    "읍면 추천을 통해 선정"
   ],
   "id": "gov24-544000000103",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "544000000103",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 하동군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 저소득 가구의 창호, 지붕, 화장실 등의 주택 보수",
-    "신청 기간: 상시신청"
+    "경상남도 하동군에서 취약계층 주거환경 정비 사업을 상시신청으로 진행합니다.",
+    "기초생활수급자와 차상위계층을 대상으로 저소득 가구의 주택 보수를 지원합니다.",
+    "읍면 추천을 통해 선정이 이루어집니다."
   ],
   "title": "취약계층 주거환경 정비",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

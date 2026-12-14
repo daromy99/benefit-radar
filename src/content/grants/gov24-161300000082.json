@@ -1,10 +1,10 @@
 {
   "agency": "국토교통부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,25 @@
   "benefitTypes": [
     "housing"
   ],
-  "documents": [],
+  "documents": [
+    "방음 및 냉방시설 설치사업 신청서",
+    "냉방시설 전기료 지원 신청서"
+  ],
   "eligibility": [
     "「공항소음 방지 및 소음대책지역 지원에 관한 법률」에 따라 소음대책 지역(61LdendB 이상)으로 지정·고시된 지역의 주민"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "dd4d205f9b78fb99",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "공항소음대책지역방음시설설치등지원공항소음대책",
   "howToApply": [
-    "기타 온라인신청"
+    "한국공항공사 및 인천국제공항공사에서 상시 신청"
   ],
   "id": "gov24-161300000082",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "161300000082",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "국토교통부에서 안내하는 지원사업입니다.",
-    "지원 내용: 1. 방음시설 및 냉방시설 설치사업",
-    "신청 기간: 상시신청"
+    "국토교통부가 공항 소음대책 지역 주민을 대상으로 방음시설 및 냉방시설 설치 등을 지원합니다.",
+    "방음·냉방시설 설치, 수신료 지원, 전기료 일부 지원 및 손실보상·토지매수가 진행됩니다.",
+    "신청은 한국공항공사 및 인천국제공항공사를 통해 상시 가능합니다."
   ],
   "title": "공항 소음대책 지역 방음시설 설치 등 지원(공항소음대책)",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

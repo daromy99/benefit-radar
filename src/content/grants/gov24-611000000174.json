@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,40 @@
   "benefitTypes": [
     "housing"
   ],
-  "documents": [],
-  "eligibility": [
-    "서울시 수돗물 사용 가구 등"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "서울시 수돗물 사용 가구 등",
+    "노후주택",
+    "민원신청 가구",
+    "수도배관 개선공사 전후",
+    "음수대 등"
+  ],
+  "enrichedHash": "5ea93aa4838b32e6",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "탁도, 잔류염소, 철, 구리, pH입니다.",
+      "q": "검사 항목에는 어떤 것이 있나요?"
+    },
+    {
+      "a": "수도사업소(강서, 서부, 중부, 동부, 강남, 북부, 강동, 남부)에서 실시합니다.",
+      "q": "어디에서 실시하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "아리수품질확인제지원",
   "howToApply": [
-    "기타 온라인신청||방문신청||직접입력"
+    "온라인 (서울특별시 상수도본부 홈페이지 또는 수질검사 신청 페이지)",
+    "120 콜센터",
+    "수도사업소 전화",
+    "방문"
   ],
   "id": "gov24-611000000174",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +68,10 @@
   "sourceId": "611000000174",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 아리수 수돗물 수질 검사 및 부적합 시 원인, 개선 방법 상담 서비스",
-    "신청 기간: 상시신청"
+    "서울특별시에서 아리수 품질 확인제 지원 사업을 상시 신청받고 있습니다.",
+    "서울시 수돗물 사용 가구를 대상으로 수질 검사 및 개선 상담 서비스를 제공합니다.",
+    "온라인, 120, 수도사업소 전화 및 방문을 통해 신청할 수 있습니다."
   ],
   "title": "아리수 품질 확인제 지원",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

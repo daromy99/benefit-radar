@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 성동구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,25 +18,29 @@
   "benefitTypes": [
     "housing"
   ],
-  "documents": [],
+  "documents": [
+    "신청서",
+    "개인정보동의서 등"
+  ],
   "eligibility": [
-    "낙상우려 위험요인으로 주거환경 개선이 필요한 65세이상 어르신",
+    "낙상우려 위험요인으로 주거환경 개선이 필요한 65세 이상 어르신",
     "의료·요양·돌봄 등 복합적인 지원이 필요한 통합돌봄 대상으로 선정된 어르신 및 장애인",
     "기초생활수급자, 차상위계층 등 취약계층 어르신",
     "기타 낙상 방지 등 일상생활의 안전과 주거환경 개선이 시급한 어르신"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "20e6705e85051dca",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "통합돌봄낙상방지홈케어서비스",
   "howToApply": [
-    "방문신청"
+    "통합돌봄 사업 우선 신청 후 낙상방지 홈케어 서비스 의뢰",
+    "관할 주소지 동 주민센터 복지돌봄팀 내방 상담 및 신청"
   ],
   "id": "gov24-303000000344",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -55,10 +59,10 @@
   "sourceId": "303000000344",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 성동구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○가구특성과 주거환경을 고려한 낙상 위험요인 파악 및 주거지원계획 수립",
-    "신청 기간: 상시신청"
+    "서울특별시 성동구에서 65세 이상 어르신 등을 대상으로 낙상방지 홈케어 서비스를 상시 신청받습니다.",
+    "가구 특성과 주거환경을 고려하여 최대 150만 원 이내의 안전용품 및 맞춤형 집수리를 지원합니다.",
+    "관할 주소지 동 주민센터 복지돌봄팀에 방문하여 상담 및 신청할 수 있습니다."
   ],
   "title": "성동구 통합돌봄 낙상방지 홈케어 서비스",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

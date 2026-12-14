@@ -1,10 +1,10 @@
 {
   "agency": "구로문화재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,21 +18,31 @@
   ],
   "documents": [],
   "eligibility": [
-    "구로구 거주가, 구로구 관내 초등학교 3~6학년 지원가능",
+    "구로구 거주자",
+    "구로구 관내 초등학교 3~6학년",
     "음악에 소질이 있고 품행이 단정한 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "8131a2c471752918",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "수업료는 무료입니다.",
+      "q": "수업료는 얼마인가요?"
+    },
+    {
+      "a": "수업료 무료, 공연 혹은 지역행사 참여기회 제공, 합창단복과 수업물품 지원을 받을 수 있습니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "구로구립소년소녀합창단",
   "howToApply": [
-    "직접입력"
+    "이메일(jin@guroartsvalley.or.kr)을 통해 상시 신청"
   ],
   "id": "gov24-O00084400003",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +61,10 @@
   "sourceId": "O00084400003",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "구로문화재단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 수업료 무료",
-    "신청 기간: 상시신청"
+    "구로구립 소년소녀합창단원이 되면 수업료가 무료입니다.",
+    "공연 및 지역행사 참여 기회와 단복, 수업물품을 지원받을 수 있습니다.",
+    "구로구 거주 또는 관내 초등학교 3~6학년 학생이 상시 신청할 수 있습니다."
   ],
   "title": "구로구립 소년소녀합창단",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

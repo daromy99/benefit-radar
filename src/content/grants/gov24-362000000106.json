@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 북구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,24 +16,29 @@
   "benefitTypes": [
     "housing"
   ],
-  "documents": [],
+  "documents": [
+    "신청서",
+    "집수리 동의서 등"
+  ],
   "eligibility": [
     "기초생활수급자",
     "차상위계층",
     "사례관리대상자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "0ccbc7e4ef90b9c9",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "행복둥지사랑의집수리지원",
   "howToApply": [
-    "방문신청"
+    "개인 신청 및 추천, 발굴 진행",
+    "통장단, 자생단체 추천, 동행정복지센터 발굴 및 추천",
+    "동 지역사회보장협의체 회의를 통해 대상 선정"
   ],
   "id": "gov24-362000000106",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +57,10 @@
   "sourceId": "362000000106",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 북구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 노후주택에 거주하는 기초생활수급자 등 주거취약계층에 대해 도배, 장판교체, 욕실개량 등 집수리 지원",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시 북구에서 노후주택에 거주하는 주거취약계층을 위한 집수리 지원 사업을 상시신청으로 진행합니다.",
+    "기초생활수급자, 차상위계층, 사례관리대상자를 대상으로 도배, 장판교체, 욕실개량, 저소득아동 공부방 꾸며주기, 장애인 맞춤형 주거환경개선을 지원합니다.",
+    "신청서와 집수리 동의서 등을 구비하여 개인 신청 또는 추천 및 발굴 방식을 통해 신청할 수 있습니다."
   ],
   "title": "행복둥지 사랑의 집수리 지원",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

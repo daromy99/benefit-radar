@@ -1,10 +1,10 @@
 {
   "agency": "경상북도안동의료원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -21,20 +21,31 @@
   ],
   "documents": [],
   "eligibility": [
-    "경상북도 주민 중 흡연자"
+    "경상북도 주민 중 흡연자",
+    "경상북도안동의료원 연계 협력의료기관 내 입원환자 중 흡연자",
+    "주거, 교육, 근로 환경 등 생활터 금연환경 조성 사업 대상 기관 소속 흡연자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4e117ef6f46028fc",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "전화 접수(080-888-9030)로 신청할 수 있습니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "안동의료원경북금연지원센터",
   "howToApply": [
-    "방문신청||직접입력"
+    "전화 접수(080-888-9030)"
   ],
   "id": "gov24-O00066700001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +64,10 @@
   "sourceId": "O00066700001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도안동의료원에서 안내하는 지원사업입니다.",
-    "지원 내용: 1. 입원환자 금연지원서비스",
-    "신청 기간: 상시신청"
+    "경상북도안동의료원 경북금연지원센터에서 금연지원서비스를 상시신청으로 운영합니다.",
+    "경상북도 주민 중 흡연자를 대상으로 입원환자 금연지원서비스 및 생활터 금연환경 조성을 지원합니다.",
+    "전화 접수(080-888-9030)를 통해 신청할 수 있습니다."
   ],
   "title": "안동의료원 경북금연지원센터",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

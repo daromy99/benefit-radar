@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시부평구시설관리공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,31 @@
   ],
   "documents": [],
   "eligibility": [
-    "만 5세 ~ 69세 장애인(시/군/구청에서 지원대상자로 선정된 장애인)"
+    "만 5세 ~ 69세 장애인",
+    "시/군/구청에서 지원대상자로 선정된 장애인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "df76eae901bcdf12",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "배드민턴 프로그램을 지원합니다.",
+      "q": "어떤 프로그램을 지원하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인스포츠강좌이용권다목적실내체육관",
   "howToApply": [
-    "기타 온라인신청"
+    "장애인스포츠강좌이용권 사이트(https://dvoucher.kspo.or.kr/main.do) 접속",
+    "사이트 내 신청 및 온라인 결제"
   ],
   "id": "gov24-O00026700012",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +61,10 @@
   "sourceId": "O00026700012",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시부평구시설관리공단에서 안내하는 지원사업입니다.",
-    "지원 내용: -부평구 관내 장애인의 건전한 여가활동을 지원하여 삶의 질 향상과 스포츠 참여 기회를 확대",
-    "신청 기간: 상시신청"
+    "부평구 관내 장애인의 건전한 여가활동 지원과 스포츠 참여 기회를 확대하는 사업입니다.",
+    "만 5세부터 69세까지의 장애인이 지원 대상입니다.",
+    "상시 신청이 가능하며 온라인으로 접수할 수 있습니다."
   ],
   "title": "장애인스포츠강좌이용권(다목적실내체육관)",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

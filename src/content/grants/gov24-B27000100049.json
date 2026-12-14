@@ -1,10 +1,10 @@
 {
   "agency": "대한법률구조공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,30 @@
   "benefitTypes": [
     "loan"
   ],
-  "documents": [],
-  "eligibility": [
-    "◯ 기준 중위소득기준 125%이하의 전기통신 금융사기 피해자(보이스피싱 피해자)"
+  "documents": [
+    "전기통신 금융사기 피해자로 인정할 수 있는 판결문",
+    "공소장",
+    "관공서 작성의 범죄피해사실증명원",
+    "사건처분결과통지서",
+    "기타 공신력 있는 서류 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "기준 중위소득기준 125% 이하의 전기통신 금융사기 피해자(보이스피싱 피해자)"
+  ],
+  "enrichedHash": "c38bfddc9d9ccfee",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "무료소송대리서비스전기통신금융사기피해자보이스피싱피해자",
   "howToApply": [
-    "기타 온라인신청||방문신청||직접입력"
+    "온라인 신청: 대한법률구조공단 홈페이지(www.klac.or.kr) 이용",
+    "방문 신청: 예약 후 지부, 출장소, 지소를 방문하여 상담 및 신청",
+    "기타 문의: 전화 (국번없이 132)"
   ],
   "id": "gov24-B27000100049",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +58,10 @@
   "sourceId": "B27000100049",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대한법률구조공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ◯ 사회·경제적 약자에 대한 법률구조서비스 제공으로 법률복지증진",
-    "신청 기간: 상시신청"
+    "대한법률구조공단에서 전기통신 금융사기(보이스피싱) 피해자를 위한 무료소송대리서비스를 상시 신청받습니다.",
+    "기준 중위소득기준 125% 이하의 피해자에게 무료 법률상담 및 무료 소송대리를 제공합니다.",
+    "온라인(홈페이지) 또는 예약 후 방문(지부, 출장소, 지소)하여 신청할 수 있습니다."
   ],
   "title": "무료소송대리서비스(전기통신 금융사기 피해자(보이스피싱 피해자)",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

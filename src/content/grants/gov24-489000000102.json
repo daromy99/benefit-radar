@@ -1,9 +1,9 @@
 {
   "agency": "전남광주통합특별시 보성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
     "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
@@ -16,22 +16,25 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "고등학생 이하 가정위탁아동"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "393c4c00a8b39409",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "가정위탁아동생일선물지원서비스",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "지자체(시군구)에서 대상 아동 선정"
   ],
   "id": "gov24-489000000102",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "489000000102",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 보성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 고등학생 이하 가정위탁아동에게 도서상품권(40,000원/인) 지원",
-    "신청 기간: 상시신청"
+    "보성군에서 고등학생 이하 가정위탁아동을 대상으로 생일 선물 지원서비스를 제공합니다.",
+    "대상 아동에게는 인당 40,000원의 도서상품권이 지원됩니다.",
+    "신청 기간은 상시신청이며 지자체(시군구)에서 대상 아동을 선정하여 방문 신청으로 진행됩니다."
   ],
   "title": "가정위탁아동 생일 선물 지원서비스",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시서해구시설관리공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,25 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "장애인등록증"
+  ],
   "eligibility": [
     "만 18세 이상 ~ 60세 미만의 등록장애인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "115d7ba8460488c1",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인직업재활시설지원",
   "howToApply": [
-    "방문신청"
+    "서해구 구립장애인직업재활시설 직접 방문",
+    "입사 지원 후 직업 능력평가 실시"
   ],
   "id": "gov24-O00027100004",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "O00027100004",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시서해구시설관리공단에서 안내하는 지원사업입니다.",
-    "지원 내용: 장애인 직업재활 프로그램 이용(종량제,마스크 생산, 직무훈련, 작업활동프로그램, 직업적응훈련 등 )",
-    "신청 기간: 상시신청"
+    "인천광역시서해구시설관리공단에서 장애인 직업재활시설 지원 사업을 운영합니다.",
+    "만 18세 이상에서 60세 미만의 등록장애인이 신청할 수 있습니다.",
+    "종량제 및 마스크 생산, 직무훈련, 작업활동프로그램, 직업적응훈련 등을 지원합니다."
   ],
   "title": "장애인 직업재활시설 지원",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "전주시복지재단전주사람",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,43 @@
   "benefitTypes": [
     "loan"
   ],
-  "documents": [],
-  "eligibility": [
-    "지원대상 : 부모 등 사망에 따른 빚(채무)를 대물림받을 위기에 처한 만 24세 이하의 청소년, 청년이 포함된 전주시 등록 가구"
+  "documents": [
+    "신청서",
+    "개인정보제공 및 활용동의서",
+    "가족관계증명서(주민등록등본)",
+    "사망진단서"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "eligibility": [
+    "부모 등 사망에 따른 빚(채무)를 대물림받을 위기에 처한 만 24세 이하의 청소년, 청년이 포함된 전주시 등록 가구"
+  ],
+  "enrichedHash": "303918ea45a4bb59",
+  "exclusions": [
+    "동일한 내용으로 법률구조공단 및 타기관, 단체로부터 법률지원서비스를 받은 경우"
+  ],
+  "faq": [
+    {
+      "a": "전주시금융복지상담소 홈페이지(http://jjfwc.jjwf.or.kr.)에서 다운로드할 수 있습니다.",
+      "q": "신청서는 어디서 받을 수 있나요?"
+    },
+    {
+      "a": "심의 및 법률상담 후 결정됩니다.",
+      "q": "법률서비스 지원 여부는 어떻게 결정되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전주시금융복지상담소빚대물림방지법률서비스지원",
   "howToApply": [
-    "방문신청"
+    "추천: 동, 구청, 민간, 사례관리기관",
+    "신청: 대상자 → 전주시금융복지상담소",
+    "심의 및 결정: 전주시금융복지상담소",
+    "통지: 전주시금융복지상담소 → 대상자",
+    "법률지원: 법률기관 → 대상자",
+    "지급: 전주시금융복지대상자 → 법률기관"
   ],
   "id": "gov24-O00105600001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +73,10 @@
   "sourceId": "O00105600001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전주시복지재단전주사람에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 청소년, 청년 빚 대물림 방지를 위한 법률지원 사업",
-    "신청 기간: 상시신청"
+    "부모 사망에 따른 빚 대물림 위기에 처한 만 24세 이하 청소년·청년이 포함된 전주시 등록 가구를 지원합니다.",
+    "상속포기, 한정승인, 미성년후견인 선임 등 관련 소송 및 법률서비스를 지원합니다.",
+    "상시 신청이 가능하며, 공식 공고에서 최종 확인이 필요합니다."
   ],
   "title": "전주시금융복지상담소 빚대물림방지 법률서비스 지원",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

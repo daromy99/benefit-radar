@@ -1,10 +1,10 @@
 {
   "agency": "산업통상부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128140",
   "audiences": [
@@ -18,20 +18,22 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "중소기업",
+    "해외사업 수행 및 사업비 관리가 가능하고, 베트남 현지에서 공간 조성, 로봇 조달ㆍ설치 및 현지 기관과의 협력업무를 수행할 수 있는 기관",
+    "로봇산업, 국제협력 또는 해외 공간 구축 등 관련 사업 수행경험을 보유한 기관"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "614fd0fc3e1c0cba",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "1차베트남글로벌로봇센터grc구축사업지원과제모집공고",
   "howToApply": [
-    "온라인 접수(한국로봇산업진흥원 사업관리시스템)"
+    "한국로봇산업진흥원 사업관리시스템을 통한 온라인 접수"
   ],
   "id": "bizinfo-PBLN_000000000128140",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +52,10 @@
   "sourceId": "PBLN_000000000128140",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128140",
   "summary3": [
-    "산업통상부에서 안내하는 지원사업입니다.",
-    "지원 내용: 국내 로봇기업의 해외시장 진출 기반 마련을 위해 「베트남 글로벌 로봇센터(GRC) 구축사업 1차」 지원과제를 다음과 같이 모집하오니 참여를 희망하는 기관 및 기업 등은 절차에 따라 신청하여 주시기 바랍니다.",
-    "신청 기간: 2026-12-15 ~ 2026-12-24"
+    "산업통상부에서 국내 로봇기업의 해외시장 진출 기반 마련을 위한 베트남 글로벌 로봇센터(GRC) 구축사업 1차 지원과제를 모집합니다.",
+    "신청기간은 2026-12-15부터 2026-12-24까지입니다.",
+    "GRC 센터 공간 사용권 확보, 사무공간 구축, 로봇 교육 공간 구축을 지원합니다."
   ],
   "title": "2026년 1차 베트남 글로벌 로봇센터(GRC) 구축사업 지원과제 모집 공고",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

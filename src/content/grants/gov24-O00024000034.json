@@ -1,10 +1,10 @@
 {
   "agency": "용산구시설관리공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,31 @@
   ],
   "documents": [],
   "eligibility": [
-    "서울특별시 용산구 청소년시설 설치 및 운영에 관한 조례 제 8조 제6항에 포함되는 청소년"
+    "서울특별시 용산구 청소년시설 설치 및 운영에 관한 조례 제 8조 제6항에 포함되는 청소년",
+    "장애, 수급자, 유공자(자녀) 청소년"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "38c703acf3fc20d1",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "교육강좌 1개 100%, 체육강좌 1개 100% 할인을 받을 수 있습니다.",
+      "q": "어떤 혜택을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "용산청소년센터프로그램할인청소년",
   "howToApply": [
-    "방문신청"
+    "용산청소년센터 직접 방문",
+    "해당 서류 제출"
   ],
   "id": "gov24-O00024000034",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +61,10 @@
   "sourceId": "O00024000034",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "용산구시설관리공단에서 안내하는 지원사업입니다.",
-    "지원 내용: 장애, 수급자, 유공자(자녀) 청소년이 프로그램 등록시 교육강좌 1개 100%, 체육강좌 1개 100% 할인",
-    "신청 기간: 상시신청"
+    "용산청소년센터 프로그램 할인(청소년) 사업은 장애, 수급자, 유공자(자녀) 청소년을 지원합니다.",
+    "프로그램 등록 시 교육강좌 1개 100%, 체육강좌 1개 100% 할인을 받을 수 있습니다.",
+    "신청은 용산청소년센터에 직접 방문하여 해당 서류를 제출하는 방식으로 상시 가능합니다."
   ],
   "title": "용산청소년센터 프로그램 할인(청소년)",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

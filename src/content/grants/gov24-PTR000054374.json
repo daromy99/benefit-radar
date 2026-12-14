@@ -1,10 +1,10 @@
 {
   "agency": "지식재산처",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,26 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "학생, 기업 관련 등 대상 해당자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4a8958c676b01d44",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지식재산디지털교육서비스제공ipacademy",
   "howToApply": [
-    "기타 온라인신청"
+    "IP 아카데미(https://www.ipacademy.net) 접속",
+    "사이트 내 회원가입 메뉴를 통해 회원 가입",
+    "서비스 제공"
   ],
   "id": "gov24-PTR000054374",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +54,10 @@
   "sourceId": "PTR000054374",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "지식재산처에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지식재산 e-러닝 교과과정 운영",
-    "신청 기간: 상시신청"
+    "지식재산 디지털 교육 서비스(IP-Academy)는 지식재산처에서 주관합니다.",
+    "학생, 기업 관련 등 대상 해당자를 위한 지식재산 e-러닝 교과과정을 운영합니다.",
+    "신청기간은 상시신청이며, IP 아카데미 사이트에서 회원가입 후 서비스를 이용할 수 있습니다."
   ],
   "title": "지식재산 디지털 교육 서비스 제공(IP-Academy)",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

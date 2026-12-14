@@ -1,10 +1,10 @@
 {
   "agency": "경기도 김포시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,31 @@
   "benefitTypes": [
     "loan"
   ],
-  "documents": [],
-  "eligibility": [
-    "신청일 현재 관내(김포시) 3개월 이상 사업자등록 한 자",
-    "제외대상 : 지방세 및 세외수입 체납중인 자, 정책자금 지원제외 업종인 자"
+  "documents": [
+    "특례보증지원신청서",
+    "사업자등록증 사본",
+    "재무제표(최근 2년)",
+    "부가가치세 과세표준확인서 사본",
+    "국세 및 지방세 완납증명서"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "eligibility": [
+    "신청일 현재 관내(김포시) 3개월 이상 사업자등록 한 자"
+  ],
+  "enrichedHash": "f08799670717b5df",
+  "exclusions": [
+    "지방세 및 세외수입 체납중인 자",
+    "정책자금 지원제외 업종인 자"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "소상공인특례보증지원",
   "howToApply": [
-    "방문신청"
+    "경기도신용보증재단 김포지점 접수"
   ],
   "id": "gov24-409000000115",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +61,10 @@
   "sourceId": "409000000115",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 김포시에서 안내하는 지원사업입니다.",
-    "지원 내용: 특례보증 : 업체당 5천만원 이내 특례보증 지원",
-    "신청 기간: 상시신청"
+    "김포시 소상공인을 위한 특례보증 지원 사업입니다.",
+    "업체당 5천만 원 이내의 특례보증을 지원합니다.",
+    "신청기간은 상시신청입니다."
   ],
   "title": "김포시 소상공인 특례보증 지원",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

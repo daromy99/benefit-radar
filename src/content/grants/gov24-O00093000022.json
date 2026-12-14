@@ -1,10 +1,10 @@
 {
   "agency": "전남신용보증재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,25 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "전남광주통합특별시 내 소상공인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "492b6844c4150a96",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "위기소상공인지원패키지",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인 신청: 전남신용보증재단 홈페이지(https://www.jnsinbo.or.kr) 자영업종합지원센터 메뉴에서 본인인증 후 접수",
+    "방문 신청: 전남신용보증재단 지점으로 방문하여 접수"
   ],
   "id": "gov24-O00093000022",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +55,10 @@
   "sourceId": "O00093000022",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남신용보증재단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 폐업위기 소상공인에게 정밀 경영진단을 통해 맞춤형 지원 제공",
-    "신청 기간: 상시신청"
+    "폐업위기 소상공인에게 정밀 경영진단을 통한 맞춤형 지원을 제공합니다.",
+    "사업정리 및 재기지원과 관련된 전문 컨설팅과 실비지원이 이루어집니다.",
+    "전남신용보증재단 홈페이지 또는 지점 방문을 통해 상시 신청할 수 있습니다."
   ],
   "title": "위기 소상공인 지원 패키지",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

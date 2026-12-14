@@ -1,10 +1,10 @@
 {
   "agency": "경기도 시흥시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,32 @@
   "benefitTypes": [
     "housing"
   ],
-  "documents": [],
-  "eligibility": [
-    "무료 : 국민기초 생활수급자, 독거노인(만65세이상), 차상위계층(한부모포함), 긴급지원, 무한돌봄, 재난적의료대상자 등",
-    "유료 : 장애인(3만원 초과 자부담)"
+  "documents": [
+    "신분증",
+    "지원대상 확인서류(수급자증명서, 차상위증명서 등)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "무료 대상: 국민기초 생활수급자, 독거노인(만65세이상), 차상위계층(한부모포함), 긴급지원, 무한돌봄, 재난적의료대상자 등",
+    "유료 대상: 장애인(3만원 초과 자부담)"
+  ],
+  "enrichedHash": "3c7a03ca937564a2",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "동네관리소간단집수리지원",
   "howToApply": [
-    "방문신청||직접입력"
+    "동 행정복지센터 또는 각 권역별 동네관리소에 접수",
+    "서비스 가능 여부 확인 및 신청"
   ],
   "id": "gov24-401000000498",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +62,10 @@
   "sourceId": "401000000498",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 시흥시에서 안내하는 지원사업입니다.",
-    "지원 내용: 가정내 경보수 지원",
-    "신청 기간: 상시신청"
+    "시흥시에서 가정 내 경보수를 지원하는 동네관리소 간단 집수리 지원 사업을 안내합니다.",
+    "지원 대상은 무료 대상자와 유료(장애인) 대상자로 나뉘며, 상세 대상은 원문을 확인해야 합니다.",
+    "신청은 동 행정복지센터 또는 각 권역별 동네관리소에서 상시로 접수할 수 있습니다."
   ],
   "title": "동네관리소 간단 집수리 지원",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

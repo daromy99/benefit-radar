@@ -1,10 +1,10 @@
 {
   "agency": "대구도시개발공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,30 @@
   ],
   "documents": [],
   "eligibility": [
-    "「장애인복지법」 제32조에 따라 장애인등록증이 교부된 사람(지적장애인, 정신장애인 및 장애의 정도가 심한 뇌병변장애인의 경우에는 그 배우자를 포함한다)"
+    "「장애인복지법」 제32조에 따라 장애인등록증이 교부된 사람 (지적장애인, 정신장애인 및 장애의 정도가 심한 뇌병변장애인의 경우에는 그 배우자를 포함)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "663363684e3c3456",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "공공분양주택, 분양전환공공임대주택 등을 1차례 해당자에게 우선 공급합니다.",
+      "q": "어떤 주택을 공급하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "특별공급장애인",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "대구시 각 구·군청 직접 방문하여 신청",
+    "청약홈(www.applyhome.co.kr)을 통한 온라인 신청"
   ],
   "id": "gov24-O00019400008",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +60,10 @@
   "sourceId": "O00019400008",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구도시개발공사에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 장애인등록증이 교부된 무주택세대구성원을 대상으로 분양 및 임대주택을 특별공급",
-    "신청 기간: 상시신청"
+    "장애인등록증이 교부된 무주택세대구성원을 대상으로 분양 및 임대주택을 특별공급합니다.",
+    "공공분양주택과 분양전환공공임대주택 등을 1차례 해당자에게 우선 공급합니다.",
+    "신청은 상시 가능하며 시군구청 방문 신청 후 온라인으로 신청할 수 있습니다."
   ],
   "title": "특별공급(장애인)",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

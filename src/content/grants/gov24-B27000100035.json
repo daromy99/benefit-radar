@@ -1,10 +1,10 @@
 {
   "agency": "대한법률구조공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,28 @@
   "eligibility": [
     "주택임대차, 상가건물임대차에 관련된 분쟁 당사자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "14c56f0257d046ac",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "차임 또는 보증금 증감, 임대차 기간, 보증금 또는 임차주택 반환, 유지·수선 의무, 계약 이행 및 해석, 계약 갱신 및 종료, 손해배상청구, 공인중개사 보수 등 비용부담, 주택임대차표준계약서 사용 등에 관한 분쟁을 조정받을 수 있습니다.",
+      "q": "어떤 분쟁을 조정받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "주택임대차상가건물임대차분쟁조정",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인 신청: 주택 임대차분쟁조정위원회 홈페이지(https://www.hldcc.or.kr) 또는 상가건물 임대차분쟁조정위원회 홈페이지(https://www.cbldcc.or.kr) 접속 후 신청",
+    "방문 신청: 임대차분쟁조정위원회 직접 방문(서울, 수원, 대전, 부산, 광주)"
   ],
   "id": "gov24-B27000100035",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +60,10 @@
   "sourceId": "B27000100035",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대한법률구조공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 주택임대차와 상가건물임대차에 관련된 분쟁을 신속하고 합리적으로 조정하여 임대차시장의 안정을 도모 ",
-    "신청 기간: 상시신청"
+    "대한법률구조공단에서 주택임대차 및 상가건물임대차 관련 분쟁 조정을 지원합니다.",
+    "차임, 보증금, 계약 갱신 및 종료 등 임대차 관련 다양한 분쟁 당사자가 신청할 수 있습니다.",
+    "상시 신청이 가능하며 홈페이지 온라인 접수 또는 임대차분쟁조정위원회 방문을 통해 신청할 수 있습니다."
   ],
   "title": "주택임대차·상가건물임대차 분쟁조정",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

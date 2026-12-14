@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 광진구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,32 @@
   "benefitTypes": [
     "housing"
   ],
-  "documents": [],
-  "eligibility": [
-    "화재·재해 등으로 인한 긴급주거상실 저소득 가구(주거위기발생 당시 광진구 거주)"
+  "documents": [
+    "지원신청서",
+    "개인정보제공 및 활용 동의서",
+    "주민등록등본",
+    "원초본",
+    "가족관계등록부",
+    "소득증빙서류(건강보험납입증명서, 재산세 납부 증명서 등)",
+    "수급자 증명서 등 기타 증빙서류"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "화재·재해 등으로 인한 긴급주거상실 저소득 가구",
+    "주거위기발생 당시 광진구 거주"
+  ],
+  "enrichedHash": "28b8181261f5f37a",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "광진119주택지원",
   "howToApply": [
-    "방문신청"
+    "관할 동주민센터 방문",
+    "입주의뢰 신청"
   ],
   "id": "gov24-304000000134",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +60,10 @@
   "sourceId": "304000000134",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 광진구에서 안내하는 지원사업입니다.",
-    "지원 내용: 긴급주거상실(화재, 재해 등)이 발생하는 당시 광진구에 거주하는 저소득 가구에게 임시거소를 무상 공급(공과금 및 관리비는 입주민 부담)",
-    "신청 기간: 상시신청"
+    "화재나 재해 등으로 주거를 잃은 광진구 거주 저소득 가구에게 임시거소를 무상으로 공급합니다.",
+    "신청 기간은 상시신청으로 진행됩니다.",
+    "관할 동주민센터에 방문하여 입주의뢰를 신청할 수 있습니다."
   ],
   "title": "광진119주택 지원",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

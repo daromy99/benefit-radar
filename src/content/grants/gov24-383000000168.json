@@ -1,10 +1,10 @@
 {
   "agency": "경기도 안양시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,20 +20,22 @@
   ],
   "documents": [],
   "eligibility": [
-    "안양시 관내에 사업장을 두고 신용등급이 6~9등급인 소상공인으로, 경기신용보증재단 보증서 발급이 가능한 자"
+    "안양시 관내에 사업장을 둔 소상공인",
+    "신용등급이 6~9등급인 자",
+    "경기신용보증재단 보증서 발급이 가능한 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f26443ab83933b06",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "소상공인이자보전지원",
   "howToApply": [
-    "방문신청"
+    "방문신청: 안양시 관내 협약은행(새안양신협, 미래신협)"
   ],
   "id": "gov24-383000000168",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +54,10 @@
   "sourceId": "383000000168",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 안양시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ (대출자금규모) 10억원",
-    "신청 기간: 상시신청"
+    "안양시 관내 소상공인을 대상으로 이자보전 지원사업을 진행합니다.",
+    "업체당 최고 2천만원 이내로 연 2%, 5년간 이자보전을 지원합니다.",
+    "상시신청 가능하며 안양시 관내 협약은행을 통해 방문 신청할 수 있습니다."
   ],
   "title": "안양시 소상공인 이자보전 지원",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

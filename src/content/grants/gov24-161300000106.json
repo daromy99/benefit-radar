@@ -1,10 +1,10 @@
 {
   "agency": "국토교통부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,22 +18,24 @@
   ],
   "documents": [],
   "eligibility": [
-    "쪽방 고시원 등 주택이외의거처 및 침수우려 반지하 등 3개월 이상 거주자, 아동이 있는 최저주거기준 미달 가구 등",
-    "근거규정 : 주거취약계층 주거지원 업무처리지침(국토부 훈령)",
-    "관련규정 : 주거기본법 제18조(최저주거기준 미달가구에 대한 우선 지원)"
+    "쪽방, 고시원 등 주택 이외의 거처 및 침수 우려 반지하 등 3개월 이상 거주자",
+    "아동이 있는 최저주거기준 미달 가구 등",
+    "무주택세대구성원",
+    "전년도 도시근로자 월평균소득 70% 이하 (1인가구 기준)",
+    "영구임대주택 입주대상 자산기준 충족"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "0dc06e7648dd0b28",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "주거취약계층주거상향지원",
   "howToApply": [
-    "방문신청"
+    "지자체 행정복지센터 또는 LH 마이홈센터 방문 신청 등"
   ],
   "id": "gov24-161300000106",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +54,10 @@
   "sourceId": "161300000106",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "국토교통부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 주거취약계층 주거상향 지원사업",
-    "신청 기간: 상시신청"
+    "국토교통부에서 주거취약계층을 대상으로 공공 또는 민간임대주택 이주를 지원합니다.",
+    "보증금과 이사비를 지원하여 주거취약가구의 이주 부담을 완화합니다.",
+    "신청 기간은 상시 신청으로 진행됩니다."
   ],
   "title": "주거취약계층 주거상향 지원",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }

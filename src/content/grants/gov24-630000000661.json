@@ -1,10 +1,10 @@
 {
   "agency": "대전광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-15",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,23 +20,30 @@
   "benefitTypes": [
     "housing"
   ],
-  "documents": [],
-  "eligibility": [
-    "주거대상 : 대학생, 청년, 신혼부부ㆍ한부모 가정, 주거급여 수급자 산업단지근로자, 고령자",
-    "입주자격(공공주택 특별법 시행규칙 제17조 및 별표5)"
+  "documents": [
+    "모집 공고시 제출요청서류(공고문 참조)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "주거대상: 대학생, 청년, 신혼부부ㆍ한부모 가정, 주거급여 수급자 산업단지근로자, 고령자",
+    "입주자격(공공주택 특별법 시행규칙 제17조 및 별표5)에 해당하는 자",
+    "무주택자 또는 무주택세대구성원",
+    "소득 기준: 전년도 도시근로자 가구원수별 월평균 소득 100% 이하인 자(또는 세대) (대학생 본인+부모, 청년 본인은 100% 이하, 맞벌이 신혼부부 120% 이하 기준 적용)",
+    "자산 기준: 보유 부동산(건물+토지), 자동차, 금융자산, 기타자산의 합계에서 부채를 제외한 금액이 기준액 이하인 자(또는 세대)(공급계층별 상이)",
+    "자동차: 3,803만원 이하 (2025년 기준/공급계층별 상이)"
+  ],
+  "enrichedHash": "dbe1f2115d3a95bb",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임대주택공급",
   "howToApply": [
-    "직접입력"
+    "등기우편접수(공급대상전체)",
+    "현장접수(장애인 또는 65세이상 고령자)"
   ],
   "id": "gov24-630000000661",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-14",
+  "lastSeenAt": "2026-12-15",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -55,10 +62,10 @@
   "sourceId": "630000000661",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대전광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ㅇ 공급기준 및 입주자격",
-    "신청 기간: 수시(공급물량 공고시)"
+    "대전광역시에서 대전형 임대주택 공급 사업을 수시로 진행합니다.",
+    "대학생, 청년, 신혼부부 등 젊은 층에게 80%, 고령자 및 취약계층에게 20% 비율로 공급합니다.",
+    "신청방법은 등기우편접수 및 현장접수(장애인 또는 65세 이상 고령자)로 진행됩니다."
   ],
   "title": "대전형 임대주택 공급",
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-15"
 }
