@@ -1,6 +1,17 @@
 import { describe, expect, it } from 'vitest';
 import { EMPTY_FILTER } from '../src/lib/filter';
-import { coreBusinessTitle, groupRows, localityOf, shouldGroup } from '../src/lib/group';
+import {
+  coreBusinessTitle,
+  groupRegionSummary,
+  groupRows,
+  localityOf,
+  metaLine,
+  orderGroupItems,
+  shortRegionLabel,
+  shortenProvinces,
+  shouldGroup,
+} from '../src/lib/group';
+import { renderCardHtml } from '../src/lib/card-html';
 import { item } from './helpers';
 
 const eochon = (id: string, title: string, region: GrantIndexItem['regions'], detail: string | null = null) =>
@@ -101,5 +112,57 @@ describe('shouldGroup — 필터·검색 중에는 묶지 않는다', () => {
     expect(shouldGroup({ ...EMPTY_FILTER, regions: ['강원'] })).toBe(false);
     expect(shouldGroup({ ...EMPTY_FILTER, q: '청년어촌정착지원' })).toBe(false);
     expect(shouldGroup({ ...EMPTY_FILTER, q: '  ' })).toBe(true);
+  });
+});
+
+describe('shortRegionLabel · metaLine (이슈 #38)', () => {
+  it('시·도 + 시군구 하나만', () => {
+    expect(shortRegionLabel({ regions: ['부산'], regionDetail: '부산광역시 서구' })).toBe('부산 서구');
+    expect(shortRegionLabel({ regions: ['경기'], regionDetail: '포천시' })).toBe('경기 포천시');
+    expect(shortRegionLabel({ regions: ['강원'], regionDetail: null })).toBe('강원');
+    expect(shortRegionLabel({ regions: ['전국'], regionDetail: null })).toBe('전국');
+    expect(shortenProvinces('강원특별자치도')).toBe('강원');
+    expect(shortenProvinces('전북특별자치도')).toBe('전북');
+  });
+  it('전남·광주 통합은 기관명의 시·도를 따른다', () => {
+    const it1 = { agency: '전남광주통합특별시 화순군', regions: ['광주', '전남'] as GrantIndexItem['regions'], regionDetail: '화순군' };
+    expect(shortRegionLabel(it1)).toBe('전남 화순군');
+    expect(metaLine(it1)).toBe('전남광주통합특별시 화순군');
+  });
+  it('기관명과 같은 지역이면 반복하지 않고, 다른 정보면 · 로 잇는다', () => {
+    expect(metaLine({ agency: '강원특별자치도', regions: ['강원'], regionDetail: null })).toBe('강원특별자치도');
+    expect(metaLine({ agency: '부산광역시 서구청', regions: ['부산'], regionDetail: '서구' })).toBe('부산광역시 서구청');
+    expect(metaLine({ agency: '도봉구 청년창업센터', regions: ['서울'], regionDetail: null })).toBe('도봉구 청년창업센터 · 서울');
+  });
+});
+
+describe('groupRegionSummary · orderGroupItems (이슈 #38)', () => {
+  const TODAY = '2026-12-14';
+  const open = { kind: 'fixed' as const, startDate: '2026-12-01', endDate: '2026-12-30' };
+  const closed = { kind: 'fixed' as const, startDate: '2026-10-01', endDate: '2026-11-01' };
+  const gw = (i: number, over: Partial<GrantIndexItem> = {}) =>
+    item({ id: `g${i}`, regions: ['강원'], regionDetail: `시${i}군`, period: open, ...over });
+  it('강원 11개 → 강원 외 10개 지역', () => {
+    const group = Array.from({ length: 11 }, (_, i) => gw(i));
+    expect(groupRegionSummary(group, TODAY)).toEqual({ label: '강원 외 10개 지역', validCount: 11 });
+  });
+  it('마감됨·전국은 지역 수에서 제외, 항목은 지우지 않는다', () => {
+    const group = [
+      ...Array.from({ length: 11 }, (_, i) => gw(i)),
+      gw(98, { period: closed }),
+      gw(99, { regions: ['전국'], regionDetail: null, period: { kind: 'unknown', startDate: null, endDate: null } }),
+    ];
+    expect(groupRegionSummary(group, TODAY).label).toBe('강원 외 10개 지역');
+    const ordered = orderGroupItems(group, TODAY);
+    expect(ordered).toHaveLength(13);
+    expect(ordered.slice(-2).map((o) => o.kind)).toEqual(['national', 'closed']);
+  });
+  it('카드: 전국 (별도 확인) 표기 + meta 요약 + 마감됨 하단', () => {
+    const group = [gw(1), gw(2), gw(3, { id: 'nat', regions: ['전국'], regionDetail: null }), gw(4, { id: 'old', period: closed })];
+    const html = renderCardHtml(group[0], TODAY, group);
+    expect(html).toContain('강원 외 1개 지역');
+    expect(html).toContain('전국 (별도 확인)');
+    expect(html.indexOf('/grants/old')).toBeGreaterThan(html.indexOf('/grants/nat'));
+    expect(html).toContain('grant-card__group-item--closed');
   });
 });

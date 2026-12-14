@@ -339,6 +339,19 @@
   list-style: none;
   border-top: 1px dashed var(--color-line);
 }
+.grant-card__group-item--closed {
+  opacity: 0.55;
+}
+/* 기업·법인 전용 구간 시작 헤더 */
+.grant-list__segment {
+  margin: 0.5rem 0 0.1rem;
+  padding: 0.5rem 0.75rem;
+  border-left: 3px solid var(--color-brand-500);
+  background: var(--color-brand-50);
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--color-brand-900);
+}
 .grant-card__group-more {
   padding: 0.25rem 0.1rem 0;
   color: var(--color-muted);

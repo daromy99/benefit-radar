@@ -9,9 +9,9 @@ vi.mock('../src/lib/benefit-amount', async (importOriginal) => {
   const orig = await importOriginal<typeof import('../src/lib/benefit-amount')>();
   return {
     ...orig,
-    extractBenefitAmount: (g: Parameters<typeof orig.extractBenefitAmount>[0]) => {
+    extractBenefit: (g: Parameters<typeof orig.extractBenefit>[0]) => {
       calls.n += 1;
-      return orig.extractBenefitAmount(g);
+      return orig.extractBenefit(g);
     },
   };
 });
@@ -51,12 +51,13 @@ describe('toIndexItem 금액 추출 캐시', () => {
     expect(calls.n).toBe(50);
   });
 
-  it('amountText 가 있는 공고는 추출하지 않고 금액을 그대로 쓴다', () => {
+  it('amountText 가 있는 공고는 원천 금액을 쓰고, 파생값(입주 부담 포함)은 여전히 id 당 한 번만 계산한다', () => {
     const before = calls.n;
     const g = { ...grant(999), benefit: { headline: '지원', amountText: '100만원', amountMax: 1000000 } } as unknown as Grant;
     const item = toIndexItem(g);
+    toIndexItem(g);
     expect(item.amountText).toBe('100만원');
     expect(item.amountHint).toBeNull();
-    expect(calls.n).toBe(before);
+    expect(calls.n).toBe(before + 1);
   });
 });

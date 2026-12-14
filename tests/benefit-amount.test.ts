@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { extractBenefitAmount, formatKrw, parseKrw } from '../src/lib/benefit-amount';
+import { extractBenefit, extractBenefitAmount, formatKrw, parseKrw } from '../src/lib/benefit-amount';
 
 describe('formatKrw', () => {
   it('만원·억원 단위로 읽기 쉽게 바꾼다', () => {
@@ -109,5 +109,40 @@ describe('extractBenefitAmount — 명백한 수혜 금액만 뽑는다', () => 
   it('요약이 없으면 null (억지 추측 금지)', () => {
     expect(extractBenefitAmount({})).toBeNull();
     expect(extractBenefitAmount({ headline: '지원사업 공고', summary3: [] })).toBeNull();
+  });
+});
+
+describe('extractBenefit — 비금액 라벨 · 비용 분리 · 한도 (이슈 #38)', () => {
+  const eb = (s: string, headline?: string) => extractBenefit({ headline, summary3: [s] });
+  it('비금액 라벨', () => {
+    expect(eb('청년에게 노트북을 무상 대여합니다.').label).toBe('무상 대여');
+    expect(eb('문화시설 무료 이용권을 드립니다.').label).toBe('무료 이용권');
+    expect(eb('수업료를 전액 지원합니다.').label).toBe('전액 지원');
+  });
+  it('화순군 청년하우스: 혜택 라벨 + 입주 부담 분리', () => {
+    const r = eb('', '사업내용 : 보증금 50만원, 임대료 월 1만원 거주 공간 제공');
+    expect(r.amount).toBeNull();
+    expect(r.label).toBe('주거 공간 제공');
+    expect(r.cost).toBe('보증금 50만원 · 월 1만원');
+  });
+  it('지원이 붙지 않은 보증금·임대료는 혜택 금액이 아니라 cost', () => {
+    const r = eb('보증금 50만원, 임대료 월 1만원의 거주 공간을 지원합니다.');
+    expect(r.amount).toBeNull();
+    expect(r.cost).toBe('보증금 50만원 · 월 1만원');
+  });
+  it('지원이 붙으면 혜택 유지', () => {
+    expect(eb('본인부담금 최대 60만원 지원').amount).toBe('최대 60만원');
+    expect(eb('청년 월세를 월세 20만원 지원합니다.')).toMatchObject({ amount: '월세 20만원', cost: null });
+  });
+  it('입주 비용 맥락이 없으면 cost 없음', () => {
+    expect(eb('최대 100만원을 지원합니다.').cost).toBeNull();
+  });
+  it('한도 → 최대', () => {
+    expect(eb('연 10만원 한도로 지원합니다.').amount).toBe('최대 연 10만원');
+    expect(eb('월 20만원 한도 내에서 지원합니다.').amount).toBe('최대 월 20만원');
+    expect(eb('대출 한도 5천만원을 지원합니다.').amount).toBeNull();
+  });
+  it('기존 extractBenefitAmount 는 그대로', () => {
+    expect(extractBenefitAmount({ summary3: ['보증금 50만원, 임대료 월 1만원의 거주 공간을 지원합니다.'] })).toBe('보증금 50만원 · 월 1만원');
   });
 });

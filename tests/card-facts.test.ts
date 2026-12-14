@@ -65,13 +65,14 @@ describe('카드 한눈 요약 (혜택·대상·마감)', () => {
   });
 
   it('대상이 여러 개면 두 개까지 보이고 나머지는 외 N 으로 줄인다', () => {
-    const html = renderCardHtml({ ...base, audiences: ['youth', 'parent', 'worker'] }, TODAY);
+    // 제목에 대상 키워드가 없어야 저장된 audiences 가 그대로 쓰인다 (제목 우선 규칙, 이슈 #38)
+    const html = renderCardHtml({ ...base, title: '생활 지원', audiences: ['youth', 'parent', 'worker'] }, TODAY);
     expect(html).toContain('청년·육아·학부모 외 1');
   });
 
-  it('대상 정보가 없는 공고는 대상 확인 필요로 표시한다', () => {
-    const html = renderCardHtml({ ...base, audiences: [] }, TODAY);
-    expect(html).toContain('대상 확인 필요');
+  it('대상 정보가 없는 공고는 대상 공고 확인으로 표시한다', () => {
+    const html = renderCardHtml({ ...base, title: '생활 지원', audiences: [] }, TODAY);
+    expect(html).toContain('대상 공고 확인');
   });
 
   it('마감 배지는 클라이언트 재계산용 data 속성을 그대로 유지한다', () => {

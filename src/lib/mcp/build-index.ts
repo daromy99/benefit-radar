@@ -4,6 +4,7 @@ import type { Grant, Refund } from '../schema';
 import { normalizeText, sortGrants } from '../filter';
 import { isListed, toIndexItem } from '../grant-index';
 import { getStatus } from '../status';
+import { officialSourceUrl } from '../source-link';
 import { REGION_CODES } from './regions';
 import type { Detail, Meta, RefundDoc } from './types';
 
@@ -75,7 +76,7 @@ export function buildMcpIndex(input: McpIndexInput): Map<string, string> {
       [
         rank.toString(36),
         mask(REGIONS, g.regions).toString(36),
-        mask(AUDIENCES, g.audiences).toString(36),
+        mask(AUDIENCES, it.audiences).toString(36), // 사이트 필터와 같은 '제목 우선' 대상 (toIndexItem)
         mask(BENEFIT_TYPES, g.benefitTypes).toString(36),
         kind,
         ymd8(g.period.startDate),
@@ -95,7 +96,7 @@ export function buildMcpIndex(input: McpIndexInput): Map<string, string> {
       agency: g.agency,
       regions: g.regions,
       regionDetail: g.regionDetail,
-      audiences: g.audiences,
+      audiences: it.audiences,
       benefitTypes: g.benefitTypes,
       amountText: g.benefit.amountText,
       headline: g.benefit.headline.slice(0, 120),
@@ -106,8 +107,8 @@ export function buildMcpIndex(input: McpIndexInput): Map<string, string> {
         ...(g.period.noApply ? { noApply: true as const } : {}),
         rawText: g.period.rawText.slice(0, 80),
       },
-      officialUrl: g.applyUrl ?? g.sourceUrl,
-      sourceUrl: g.sourceUrl,
+      officialUrl: g.applyUrl ?? officialSourceUrl(g),
+      sourceUrl: officialSourceUrl(g),
       source: g.source,
       summarized: g.indexable,
       verifiedAt: g.verifiedAt,

@@ -2,6 +2,7 @@
 // 보수적으로: 시·도 / 시·군·구 접두어, 연도, '모집 공고'류 접미어를 떼어 낸 '핵심 사업명'이
 // 글자 단위로 완전히 같을 때만 묶는다. 비슷한 이름(유사도)으로 묶지 않는다.
 import type { FilterState, GrantIndexItem } from './filter';
+import { getStatus } from './status';
 
 /** 시·도 이름 (접두어로만 떼어 낸다). */
 const PROVINCE =
@@ -177,4 +178,130 @@ export function groupDisplayTitle(title: string, regionDetail?: string | null): 
   }
   text = text.trim();
   return text.length < 4 || text === original ? title : text;
+}
+
+// ---------- 지역 표기 (짧은 라벨 · 기관명 중복 제거 · 묶음 요약) ----------
+
+/** 시·도 긴 표기 → 짧은 표기. 위에서부터 적용한다('전남광주통합특별시'를 '광주…' 규칙보다 먼저). */
+const PROVINCE_LONG_TO_SHORT: Array<[RegExp, string]> = [
+  [/전남광주통합특별시/g, '전남'],
+  [/서울특별시/g, '서울'],
+  [/부산광역시/g, '부산'],
+  [/대구광역시/g, '대구'],
+  [/인천광역시/g, '인천'],
+  [/광주광역시/g, '광주'],
+  [/대전광역시/g, '대전'],
+  [/울산광역시/g, '울산'],
+  [/세종특별자치시/g, '세종'],
+  [/경기도/g, '경기'],
+  [/강원특별자치도|강원도/g, '강원'],
+  [/충청북도/g, '충북'],
+  [/충청남도/g, '충남'],
+  [/전북특별자치도|전라북도/g, '전북'],
+  [/전라남도/g, '전남'],
+  [/경상북도/g, '경북'],
+  [/경상남도/g, '경남'],
+  [/제주특별자치도/g, '제주'],
+];
+
+const SHORT_PROVINCES: readonly string[] = [
+  '서울', '부산', '대구', '인천', '광주', '대전', '울산', '세종',
+  '경기', '강원', '충북', '충남', '전북', '전남', '경북', '경남', '제주',
+];
+
+/** 문자열 속 시·도 긴 이름을 짧게 바꾼다 ('강원특별자치도' → '강원'). */
+export function shortenProvinces(text: string): string {
+  return PROVINCE_LONG_TO_SHORT.reduce((s, [re, short]) => s.replace(re, short), text);
+}
+
+/** 단일 토큰이 시·도 표기이면 짧은 이름, 아니면 null. */
+function provinceToken(token: string): string | null {
+  const t = shortenProvinces(token.trim());
+  return SHORT_PROVINCES.includes(t) ? t : null;
+}
+
+type RegionLike = Pick<GrantIndexItem, 'regions' | 'regionDetail'> & { agency?: string };
+
+/** '{시도} {시군구}' 구성요소. 전국이면 national: true. */
+function regionParts(item: RegionLike): { national: boolean; province: string; sigungu: string } {
+  if (item.regions.includes('전국')) return { national: true, province: '', sigungu: '' };
+  const provinces: string[] = [];
+  let sigungu = '';
+  for (const token of (item.regionDetail ?? '').split(/[\s·,]+/).filter(Boolean)) {
+    const p = provinceToken(token);
+    if (p) {
+      if (!provinces.includes(p)) provinces.push(p);
+    } else if (/(시|군|구)$/.test(token)) sigungu = token;
+  }
+  for (const r of item.regions) {
+    const p = provinceToken(r);
+    if (p && !provinces.includes(p)) provinces.push(p);
+  }
+  // 상세 지역에 시·도가 있으면 그것을, 여러 시·도(예: 전남·광주 통합)면 기관명에 든 시·도를 대표로 쓴다.
+  let province = provinces[0] ?? '';
+  if (provinces.length > 1) {
+    const agency = shortenProvinces(item.agency ?? '');
+    province = provinces.find((p) => agency.includes(p)) ?? provinces.join('·');
+  }
+  return { national: false, province, sigungu };
+}
+
+/**
+ * 카드에 쓰는 짧은 지역 표기 하나.
+ * '부산광역시 서구 · 부산 서구' → '부산 서구', 시·도만 있으면 '강원', 전국은 '전국'.
+ */
+export function shortRegionLabel(item: RegionLike): string {
+  const p = regionParts(item);
+  if (p.national) return '전국';
+  return [p.province, p.sigungu].filter(Boolean).join(' ');
+}
+
+/** 기관명이 이미 같은 지역(시·군·구, 없으면 시·도)을 말하고 있으면 true — 지역 라벨을 반복하지 않는다. */
+export function regionRepeatsAgency(agency: string, item: RegionLike): boolean {
+  const p = regionParts(item);
+  if (p.national) return false;
+  const a = shortenProvinces(agency).replace(/\s+/g, '');
+  if (p.sigungu) return a.includes(p.sigungu);
+  return p.province !== '' && a.includes(p.province);
+}
+
+/** 카드 meta 줄 텍스트: '{agency} · {지역}' (중복이면 agency 만). regionOverride 는 묶음 요약 등 직접 지정할 때. */
+export function metaLine(item: Pick<GrantIndexItem, 'agency' | 'regions' | 'regionDetail'>, regionOverride?: string): string {
+  const label = regionOverride ?? (regionRepeatsAgency(item.agency, item) ? '' : shortRegionLabel(item));
+  return [item.agency, label].filter(Boolean).join(' · ');
+}
+
+export interface GroupRegionSummary {
+  /** '강원 외 10개 지역' — 유효 지역이 1개 이하이면 대표 지역만. */
+  label: string;
+  /** 지역 수에 든 항목 (마감됨·전국 제외). */
+  validCount: number;
+}
+
+/**
+ * 묶음 카드 상단 지역 요약. 지역 개수에서 마감됨(closed)·전국 항목은 뺀다 (항목 자체는 지우지 않는다).
+ * 대표 지역은 유효 항목 중 첫 번째의 시·도.
+ */
+export function groupRegionSummary(group: GrantIndexItem[], today: string): GroupRegionSummary {
+  const valid = group.filter((g) => !g.regions.includes('전국') && getStatus(g.period, today) !== 'closed');
+  const rep = valid[0] ?? group[0];
+  const p = regionParts(rep);
+  const repLabel = p.national ? '전국' : p.province || shortRegionLabel(rep);
+  const label = valid.length >= 2 ? `${repLabel} 외 ${valid.length - 1}개 지역` : repLabel;
+  return { label, validCount: valid.length };
+}
+
+export type GroupItemKind = 'normal' | 'national' | 'closed';
+
+/** 펼침 목록 순서: 일반 → 전국(별도 확인) → 마감됨(맨 아래). 같은 구간 안에서는 원래 순서. */
+export function orderGroupItems<T extends GrantIndexItem>(group: T[], today: string): Array<{ item: T; kind: GroupItemKind }> {
+  const rank: Record<GroupItemKind, number> = { normal: 0, national: 1, closed: 2 };
+  return group
+    .map((item, i) => {
+      const kind: GroupItemKind =
+        getStatus(item.period, today) === 'closed' ? 'closed' : item.regions.includes('전국') ? 'national' : 'normal';
+      return { item, kind, i };
+    })
+    .sort((a, b) => rank[a.kind] - rank[b.kind] || a.i - b.i)
+    .map(({ item, kind }) => ({ item, kind }));
 }

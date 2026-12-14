@@ -1,5 +1,7 @@
 import type { Grant, Refund } from './schema';
-import { AUDIENCE_LABELS, BENEFIT_LABELS } from './labels';
+import { BENEFIT_LABELS } from './labels';
+import { officialSourceUrl } from './source-link';
+import { displayAudiences } from './audience';
 import { SITE_NAME, SITE_URL, absoluteUrl } from './site';
 
 type Json = Record<string, unknown>;
@@ -68,14 +70,14 @@ export function grantLd(g: Grant, path: string): Json {
     inLanguage: 'ko-KR',
     datePublished: g.firstSeenAt,
     dateModified: g.verifiedAt,
-    isBasedOn: g.sourceUrl,
+    isBasedOn: officialSourceUrl(g),
     about: governmentServiceLd({
       name: g.title,
       description: g.benefit.headline,
       agency: g.agency,
       regions: g.regions,
-      serviceUrl: g.applyUrl ?? g.sourceUrl,
-      audienceTypes: g.audiences.map((a) => AUDIENCE_LABELS[a]),
+      serviceUrl: g.applyUrl ?? officialSourceUrl(g),
+      audienceTypes: displayAudiences(g),
       serviceTypes: g.benefitTypes.map((t) => BENEFIT_LABELS[t]),
     }),
   };

@@ -9,7 +9,8 @@ import SubscribeBanner from '../components/SubscribeBanner.astro';
 import { getCollection } from 'astro:content';
 import { sortGuides } from '../lib/guides';
 import { todayKST } from '../lib/date';
-import { sortGrants } from '../lib/filter';
+import { audienceTier, sortGrants } from '../lib/filter';
+import { needsSegmentHeader, segmentHeaderHtml } from '../lib/card-html';
 import { groupRows, listCountLabel, moreLabel } from '../lib/group';
 import { isListed, loadAllGrants, toIndexItem } from '../lib/grants';
 import { organizationLd } from '../lib/jsonld';
@@ -118,6 +119,9 @@ const QUICK_LINKS = [
         {
           initial.map((row, i) => (
             <>
+              {needsSegmentHeader(i > 0 ? audienceTier(initial[i - 1].item) : null, audienceTier(row.item)) && (
+                <Fragment set:html={segmentHeaderHtml()} />
+              )}
               <GrantCard item={row.item} group={row.group.length > 1 ? row.group : undefined} today={today} />
               {(i + 1) % 8 === 0 && (i + 1) / 8 <= 3 && <AdSlot variant="list" slot={`list-${(i + 1) / 8}`} />}
             </>

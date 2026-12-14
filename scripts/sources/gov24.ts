@@ -3,6 +3,7 @@
 // 응답 형태(공개 명세 기준, 필드명은 한글): { page, perPage, totalCount, currentCount, matchCount, data: [...] }
 // 키: DATA_GO_KR_KEY (Decoding 키). 필드명이 바뀌면 아래 Gov24Row 와 toDraft 만 고치면 된다.
 import { mapAudiences, mapBenefitTypes, mapRegions, parsePeriod, stripHtml } from '../lib/normalize';
+import { gov24DetailUrl, isGov24MainUrl } from '../../src/lib/source-link';
 import { fetchJson, normalizeServiceKey, type GrantDraft, type SourceAdapter } from './types';
 
 const BASE = 'https://api.odcloud.kr/api/gov24/v3';
@@ -77,7 +78,7 @@ export const gov24Adapter: SourceAdapter<Gov24Row> = {
     return {
       source: 'gov24',
       sourceId: raw.서비스ID,
-      sourceUrl: raw.상세조회URL || `https://www.gov.kr/portal/rcvfvrSvc/dtlEx/${encodeURIComponent(raw.서비스ID)}`,
+      sourceUrl: isGov24MainUrl(raw.상세조회URL) ? gov24DetailUrl(raw.서비스ID) : (raw.상세조회URL as string),
       applyUrl: raw.온라인신청사이트URL || null,
       title: raw.서비스명.trim(),
       agency,

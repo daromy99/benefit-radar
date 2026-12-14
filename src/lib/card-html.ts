@@ -1,9 +1,10 @@
 // 서버(GrantCard.astro)와 클라이언트(목록 재렌더)가 공유하는 카드 마크업 (한 곳에서만 관리).
 import type { GrantIndexItem } from './filter';
-import { AUDIENCE_LABELS, BENEFIT_LABELS } from './labels';
+import { BENEFIT_LABELS } from './labels';
 import { getStatusView, type PeriodLike } from './status';
 import { formatDotted } from './date';
-import { groupDisplayTitle, localityOf } from './group';
+import { groupDisplayTitle, groupRegionSummary, localityOf, metaLine, orderGroupItems, shortRegionLabel } from './group';
+import { AUDIENCE_UNKNOWN_LABEL, displayAudiences } from './audience';
 
 export function escapeHtml(s: string): string {
   return s
@@ -41,10 +42,19 @@ function deadlineDateText(period: PeriodLike, today: string): string {
   return `${formatDotted(period.endDate).slice(5)} 마감`;
 }
 
-/** 카드에 쓰는 지역 표기 (전국 / 시·도 시·군·구). */
-function regionText(item: GrantIndexItem): string {
-  if (item.regions.includes('전국')) return '전국';
-  return [item.regions.join('·'), item.regionDetail].filter(Boolean).join(' ');
+/** 목록에서 기업·법인 전용 구간이 시작될 때 한 번 넣는 구분 헤더 문구. */
+export const SEGMENT_HEADER_TEXT = '🏢 여기부터 기업·법인 공고';
+
+/**
+ * 구분 헤더가 필요한지. prevTier 는 바로 앞 카드의 audienceTier (첫 카드면 null).
+ * 기업·법인 전용(2) 카드가 개인·미분류(0·1) 카드 뒤, 또는 목록 맨 앞에 처음 나올 때만 true — 연속된 기업 카드에는 한 번만.
+ */
+export function needsSegmentHeader(prevTier: number | null, tier: number): boolean {
+  return tier === 2 && prevTier !== 2;
+}
+
+export function segmentHeaderHtml(): string {
+  return `<div class="grant-list__segment" role="separator" data-segment-header>${escapeHtml(SEGMENT_HEADER_TEXT)}</div>`;
 }
 
 /**
@@ -56,25 +66,30 @@ function regionText(item: GrantIndexItem): string {
 function benefitCellHtml(item: GrantIndexItem): string {
   const amount = item.amountText?.trim() ?? '';
   const derived = amount ? '' : (item.amountHint?.trim() ?? '');
+  const label = amount || derived ? '' : (item.benefitLabel?.trim() ?? '');
   const types = item.benefitTypes.map((t) => BENEFIT_LABELS[t]);
   const typeText = types.length ? escapeHtml(joinLabels(types)) : '';
+  // 혜택에서 뺀 보증금·임대료 등은 버리지 않고 작은 줄로 보여 준다 (입주 비용 맥락이 없으면 줄을 만들지 않는다).
+  const cost = item.costHint?.trim() ? `<span class="fact__sub">입주 부담: ${escapeHtml(item.costHint.trim())}</span>` : '';
 
   if (amount) {
     const sub = types.length ? `<span class="fact__sub">${typeText}</span>` : '';
-    return `<span class="fact__v fact__v--amount">${escapeHtml(amount)}</span>${sub}`;
+    return `<span class="fact__v fact__v--amount">${escapeHtml(amount)}</span>${sub}${cost}`;
   }
   if (derived) {
     const sub = `<span class="fact__sub">요약 기준${types.length ? ` · ${typeText}` : ''}</span>`;
-    return `<span class="fact__v fact__v--amount">${escapeHtml(derived)}</span>${sub}`;
+    return `<span class="fact__v fact__v--amount">${escapeHtml(derived)}</span>${sub}${cost}`;
   }
   const sub = types.length ? `<span class="fact__sub">${typeText}</span>` : '';
-  return `<span class="fact__v fact__v--unknown">금액은 공고에서 확인</span>${sub}`;
+  if (label) return `<span class="fact__v fact__v--label">${escapeHtml(label)}</span>${sub}${cost}`;
+  return `<span class="fact__v fact__v--unknown">금액은 공고에서 확인</span>${sub}${cost}`;
 }
 
-/** 대상 셀. 원천에 대상 정보가 없는 공고는 '대상 확인 필요'로 정직하게 표시한다. */
+/** 대상 셀. 제목 우선으로 정리한 대상을 보여 주고, 정보가 없으면 '대상 공고 확인'을 작게 표시한다. */
 function audienceCellHtml(item: GrantIndexItem): string {
-  if (!item.audiences.length) return `<span class="fact__v fact__v--muted">대상 확인 필요</span>`;
-  return `<span class="fact__v">${escapeHtml(joinLabels(item.audiences.map((a) => AUDIENCE_LABELS[a])))}</span>`;
+  const labels = displayAudiences(item);
+  if (!labels.length) return `<span class="fact__v fact__v--muted">${AUDIENCE_UNKNOWN_LABEL}</span>`;
+  return `<span class="fact__v">${escapeHtml(joinLabels(labels))}</span>`;
 }
 
 /** 접이식 목록에 한 번에 보여 줄 최대 지역 수 (나머지는 '외 N개 지역'으로 표시). */
@@ -86,15 +101,19 @@ const MAX_GROUP_ROWS = 12;
  */
 function groupBlockHtml(group: GrantIndexItem[] | undefined, today: string): string {
   if (!group || group.length < 2) return '';
-  const items = group
+  const items = orderGroupItems(group, today)
     .slice(0, MAX_GROUP_ROWS)
-    .map((g) => {
+    .map(({ item: g, kind }) => {
       const view = getStatusView(g.period, today);
-      // 지역만 다른 공고가 서로 구분되게: 상세 지역이 없으면 제목의 시·군·구 이름을 붙인다.
-      const place = g.regionDetail || localityOf(g.title);
-      const label = [regionText(g), place && !regionText(g).includes(place) ? place : ''].filter(Boolean).join(' ');
+      // 지역만 다른 공고가 서로 구분되게: 시·군·구가 없으면 제목의 시·군·구 이름을 붙인다.
+      const short = shortRegionLabel(g);
+      const place = localityOf(g.title);
+      const label =
+        kind === 'national'
+          ? '전국 (별도 확인)'
+          : [short, place && !short.includes(place) ? place : ''].filter(Boolean).join(' ');
       return (
-        `<li><a href="/grants/${encodeURIComponent(g.id)}">` +
+        `<li${kind === 'closed' ? ' class="grant-card__group-item--closed"' : ''}><a href="/grants/${encodeURIComponent(g.id)}">` +
         `<span class="grant-card__group-region">${escapeHtml(label)}</span>` +
         `<span class="grant-card__group-status">${escapeHtml(view.text)}</span></a></li>`
       );
@@ -124,7 +143,9 @@ export function renderCardHtml(item: GrantIndexItem, today: string, group?: Gran
     `<button type="button" class="fav-btn" data-fav-id="${escapeHtml(item.id)}" aria-pressed="false" aria-label="관심 공고 저장: ${escapeHtml(item.title)}">` +
     `<span class="fav-icon" aria-hidden="true">☆</span></button></div>` +
     `<h3 class="grant-card__title"><a href="/grants/${encodeURIComponent(item.id)}">${escapeHtml(group && group.length > 1 ? groupDisplayTitle(item.title, item.regionDetail) : item.title)}</a></h3>` +
-    `<p class="grant-card__meta">${escapeHtml(item.agency)} · ${escapeHtml(regionText(item))}</p>` +
+    `<p class="grant-card__meta">${escapeHtml(
+      group && group.length > 1 ? metaLine(item, groupRegionSummary(group, today).label) : metaLine(item),
+    )}</p>` +
     `<div class="grant-card__facts">` +
     `<div class="fact fact--benefit"><span class="fact__k"><span class="fact__i" aria-hidden="true">💰</span>혜택</span>${benefitCellHtml(item)}</div>` +
     `<div class="fact fact--who"><span class="fact__k"><span class="fact__i" aria-hidden="true">👤</span>대상</span>${audienceCellHtml(item)}</div>` +

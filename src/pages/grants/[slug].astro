@@ -14,6 +14,8 @@ import { isBuildable, isListed, loadAllGrants, toIndexItem } from '../../lib/gra
 import { breadcrumbLd, faqLd, grantLd } from '../../lib/jsonld';
 import { AUDIENCE_LABELS, BENEFIT_LABELS, SOURCE_ATTRIBUTION, ogImageFor } from '../../lib/labels';
 import { absoluteUrl } from '../../lib/site';
+import { officialSourceUrl } from '../../lib/source-link';
+import { displayAudiences, refineAudiences } from '../../lib/audience';
 import { cityHubByName, hubName, hubPath, regionHubByName } from '../../lib/hubs';
 import type { Grant } from '../../lib/schema';
 
@@ -36,7 +38,9 @@ const newer = findNewerInSeries(
   listed.map((g) => ({ ...toIndexItem(g), seriesKey: g.seriesKey, firstSeenAt: g.firstSeenAt })),
 );
 
-const primaryAudience = grant.audiences[0];
+const officialUrl = officialSourceUrl(grant);
+const audiences = refineAudiences(grant);
+const primaryAudience = audiences[0];
 const audienceLabel = primaryAudience ? AUDIENCE_LABELS[primaryAudience] : '전체';
 const crumbs = [
   { name: '홈', href: '/' },
@@ -111,11 +115,11 @@ const dash = '공식 공고문에서 확인하세요';
         <div class="mt-4 flex flex-wrap items-center gap-2">
           {
             noApply ? (
-              <a class="btn btn-primary" href={grant.applyUrl ?? grant.sourceUrl} target="_blank" rel="noopener noreferrer nofollow">공식 안내 페이지에서 대상 확인 ↗</a>
+              <a class="btn btn-primary" href={grant.applyUrl ?? officialUrl} target="_blank" rel="noopener noreferrer nofollow">공식 안내 페이지에서 대상 확인 ↗</a>
             ) : grant.applyUrl ? (
               <a class="btn btn-primary" href={grant.applyUrl} target="_blank" rel="noopener noreferrer nofollow">공식 신청 페이지로 이동 ↗</a>
             ) : (
-              <a class="btn btn-primary" href={grant.sourceUrl} target="_blank" rel="noopener noreferrer nofollow">공식 상세 페이지에서 확인 ↗</a>
+              <a class="btn btn-primary" href={officialUrl} target="_blank" rel="noopener noreferrer nofollow">공식 상세 페이지에서 확인 ↗</a>
             )
           }
           <ShareButton title={grant.title} url={fullUrl} />
@@ -146,7 +150,7 @@ const dash = '공식 공고문에서 확인하세요';
           <dt>지원 유형</dt>
           <dd>{grant.benefitTypes.length ? grant.benefitTypes.map((t) => BENEFIT_LABELS[t]).join(', ') : dash}</dd>
           <dt>대상</dt>
-          <dd>{grant.audiences.length ? grant.audiences.map((a) => AUDIENCE_LABELS[a]).join(', ') : dash}</dd>
+          <dd>{audiences.length ? displayAudiences(grant).join(', ') : dash}</dd>
           <dt>소관 기관</dt>
           <dd>{grant.agency}</dd>
         </dl>
@@ -206,7 +210,7 @@ const dash = '공식 공고문에서 확인하세요';
       <footer class="mt-8 grid gap-3 text-sm text-muted">
         <p>
           출처: {SOURCE_ATTRIBUTION[grant.source]} ·
-          <a href={grant.sourceUrl} target="_blank" rel="noopener noreferrer nofollow">원문 확인 ↗</a>
+          <a href={officialUrl} target="_blank" rel="noopener noreferrer nofollow">원문 확인 ↗</a>
         </p>
         {
           grant.ai.generated ? (
