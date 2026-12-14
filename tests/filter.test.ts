@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import {
-  EMPTY_FILTER, filterGrants, normalizeText, parseQuery, serializeQuery, sortGrants, toggleChip,
+  EMPTY_FILTER, audienceTier, filterGrants, normalizeText, parseQuery, serializeQuery, sortGrants, toggleChip,
 } from '../src/lib/filter';
 import { item } from './helpers';
 
@@ -74,5 +74,50 @@ describe('URL query', () => {
 describe('sortGrants', () => {
   it('임박 → 접수중 → 상시 → 마감 순', () => {
     expect(sortGrants(list, '2026-11-25').map((g) => g.id)).toEqual(['c', 'a', 'b', 'd']);
+  });
+});
+
+describe('개인 우선 정렬 (personalFirst)', () => {
+  const soon = '2026-11-20';
+  const mixed = [
+    item({ id: 'biz-close', title: '소상공인 자금', audiences: ['business'], period: { kind: 'fixed', startDate: '2026-11-01', endDate: '2026-11-21' } }),
+    item({ id: 'founder-close', title: '창업 패키지', audiences: ['founder'], period: { kind: 'fixed', startDate: '2026-11-01', endDate: '2026-11-22' } }),
+    item({ id: 'youth-open', title: '청년 월세', audiences: ['youth'], period: { kind: 'fixed', startDate: '2026-11-01', endDate: '2026-12-20' } }),
+    item({ id: 'parent-always', title: '육아수당', audiences: ['parent'], period: { kind: 'always', startDate: null, endDate: null } }),
+    item({ id: 'none-always', title: '대상 미분류 사업', audiences: [], period: { kind: 'always', startDate: null, endDate: null } }),
+    item({ id: 'mixed-close', title: '청년 소상공인 응원금', audiences: ['business', 'youth'], period: { kind: 'fixed', startDate: '2026-11-01', endDate: '2026-11-23' } }),
+    item({ id: 'biz-open', title: '중소기업 수출지원', audiences: ['business'], period: { kind: 'fixed', startDate: '2026-11-01', endDate: '2026-12-30' } }),
+  ];
+
+  it('대상 등급: 개인 0 / 미분류 1 / 기업 전용 2', () => {
+    expect(audienceTier({ audiences: ['youth'] })).toBe(0);
+    expect(audienceTier({ audiences: ['business', 'senior'] })).toBe(0); // 혼합은 개인 대상
+    expect(audienceTier({ audiences: [] })).toBe(1);
+    expect(audienceTier({ audiences: ['business'] })).toBe(2);
+    expect(audienceTier({ audiences: ['founder'] })).toBe(2);
+  });
+
+  it('같은 마감 상태 안에서는 개인·가족 대상이 기업 전용보다 앞', () => {
+    const ids = sortGrants(mixed, soon, { personalFirst: true }).map((g) => g.id);
+    expect(ids.indexOf('mixed-close')).toBeLessThan(ids.indexOf('biz-close'));
+    expect(ids.indexOf('youth-open')).toBeLessThan(ids.indexOf('biz-open'));
+  });
+
+  it('마감 임박이 1순위라서 기업 전용 임박 공고가 개인 상시 공고보다 앞 (마감 신호 유지)', () => {
+    const ids = sortGrants(mixed, soon, { personalFirst: true }).map((g) => g.id);
+    expect(ids.indexOf('biz-close')).toBeLessThan(ids.indexOf('parent-always'));
+  });
+
+  it('기업 전용 공고도 목록에서 사라지지 않는다', () => {
+    const ids = sortGrants(mixed, soon, { personalFirst: true }).map((g) => g.id);
+    expect(ids).toContain('biz-close');
+    expect(ids).toContain('founder-close');
+  });
+
+  it('옵션을 주지 않으면 기존 정렬 그대로', () => {
+    const a = sortGrants(mixed, soon).map((g) => g.id);
+    const b = sortGrants(mixed, soon, {}).map((g) => g.id);
+    expect(a).toEqual(b);
+    expect(a).toEqual(['biz-close', 'founder-close', 'mixed-close', 'youth-open', 'biz-open', 'none-always', 'parent-always']);
   });
 });

@@ -18,7 +18,7 @@ import { SITE_DESCRIPTION, SITE_TAGLINE } from '../lib/site';
 const PAGE = 24;
 const today = todayKST();
 const all = (await loadAllGrants()).filter(isListed).map(toIndexItem);
-const sorted = sortGrants(all, today);
+const sorted = sortGrants(all, today, { personalFirst: true });
 const initial = sorted.slice(0, PAGE);
 const allGuides = sortGuides(await getCollection('guides'));
 const featuredGuides = allGuides.slice(0, 6);
@@ -103,10 +103,14 @@ const QUICK_LINKS = [
       <div class="mb-3 flex flex-wrap items-center justify-between gap-2">
         <h2 id="list-h" class="section-title !mb-0">지원사업 목록</h2>
         <div class="flex items-center gap-3">
-          <p data-result-count aria-live="polite" class="text-sm font-semibold text-muted">총 {all.length}개의 지원사업</p>
+          <p data-result-count aria-live="polite" class="text-sm font-semibold text-muted">총 {all.length.toLocaleString('ko-KR')}개의 지원사업</p>
           <button type="button" class="btn btn-secondary !min-h-10 !py-1" data-reset hidden>필터 초기화</button>
         </div>
       </div>
+      <p class="mb-4 text-sm leading-snug text-muted">
+        개인·가족이 신청할 수 있는 공고를 먼저, 마감이 가까운 순서로 보여 드려요. 기업·법인 전용 공고는 위
+        <strong class="text-ink">소상공인·사업자</strong> 필터나 검색으로 모아 볼 수 있습니다.
+      </p>
 
       <div class="grant-list" data-grant-list>
         {
