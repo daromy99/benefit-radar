@@ -4,9 +4,11 @@ import type { GrantIndexItem } from '../lib/filter';
 
 interface Props {
   item: GrantIndexItem;
+  /** 같은 사업으로 묶인 공고 (2건 이상일 때만 넘어온다). */
+  group?: GrantIndexItem[];
   today: string;
 }
-const { item, today } = Astro.props;
+const { item, group, today } = Astro.props;
 ---
 
-<Fragment set:html={renderCardHtml(item, today)} />
+<Fragment set:html={renderCardHtml(item, today, group)} />

@@ -10,6 +10,7 @@ import { getCollection } from 'astro:content';
 import { sortGuides } from '../lib/guides';
 import { todayKST } from '../lib/date';
 import { sortGrants } from '../lib/filter';
+import { groupRows } from '../lib/group';
 import { isListed, loadAllGrants, toIndexItem } from '../lib/grants';
 import { organizationLd } from '../lib/jsonld';
 import { CITY_HUBS, REGION_HUBS, TARGET_HUBS, hubPath } from '../lib/hubs';
@@ -19,7 +20,9 @@ const PAGE = 24;
 const today = todayKST();
 const all = (await loadAllGrants()).filter(isListed).map(toIndexItem);
 const sorted = sortGrants(all, today, { personalFirst: true });
-const initial = sorted.slice(0, PAGE);
+// 같은 사업이 지역만 다르게 올라온 공고는 한 장으로 묶는다(첫 화면 도배 방지).
+const rows = groupRows(sorted);
+const initial = rows.slice(0, PAGE);
 const allGuides = sortGuides(await getCollection('guides'));
 const featuredGuides = allGuides.slice(0, 6);
 const refundCount = (await getCollection('refunds')).length;
@@ -114,9 +117,9 @@ const QUICK_LINKS = [
 
       <div class="grant-list" data-grant-list>
         {
-          initial.map((it, i) => (
+          initial.map((row, i) => (
             <>
-              <GrantCard item={it} today={today} />
+              <GrantCard item={row.item} group={row.group.length > 1 ? row.group : undefined} today={today} />
               {(i + 1) % 8 === 0 && (i + 1) / 8 <= 3 && <AdSlot variant="list" slot={`list-${(i + 1) / 8}`} />}
             </>
           ))
@@ -130,8 +133,8 @@ const QUICK_LINKS = [
       </div>
 
       <div class="mt-6 text-center">
-        <button type="button" class="btn btn-secondary" data-more hidden={all.length <= PAGE}>
-          더 보기 ({Math.max(all.length - PAGE, 0)}개 남음)
+        <button type="button" class="btn btn-secondary" data-more hidden={rows.length <= PAGE}>
+          더 보기 ({Math.max(rows.length - PAGE, 0)}개 남음)
         </button>
       </div>
 
