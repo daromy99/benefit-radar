@@ -38,10 +38,10 @@ const QUICK_LINKS = [
     <section class="bg-brand-50 border-b border-brand-100">
       <div class="container-x py-7 sm:py-10">
         <h1 class="text-[1.6rem] sm:text-4xl font-extrabold leading-tight text-brand-900">
-          정부 지원금부터 숨은 환급금·생활혜택까지,<br class="hidden sm:inline" /> 3초 만에 찾기
+          내 조건에 맞는 숨은 혜택,<br /> 메일로 받고 AI로 10초 정리
         </h1>
         <p class="mt-2 text-muted">
-          대상·지역만 고르면 지금 신청 가능한 지원사업과 숨은 환급금·생활혜택을 바로 찾습니다.
+          {all.length.toLocaleString('ko-KR')}개 지원금 중 새 소식만 아침 메일로 받고, 내 AI에 붙여넣으면 신청할 것만 추려줘요.
         </p>
         <p class="mt-2 text-xs text-muted">
           <span class="whitespace-nowrap">{today} 기준</span> · 정부 지원사업 <strong>{all.length.toLocaleString('ko-KR')}</strong>건 · 숨은 환급금 <strong>{refundCount}</strong>종 · 생활·환급 가이드 <strong>{allGuides.length}</strong>편
@@ -66,7 +66,7 @@ const QUICK_LINKS = [
             data-cta-subscribe
             class="btn btn-primary w-full !min-h-12 !px-5 text-base shadow-sm sm:w-auto"
           >
-            🔔 무료 메일 알림 받기
+            🔔 무료 알림 받고 AI로 정리하기
           </a>
           <p class="text-xs leading-snug text-muted sm:text-sm">
             <strong class="text-brand-900">새 공고·마감 D-3 소식이 있는 날 아침 1통</strong> · 이메일만 입력
