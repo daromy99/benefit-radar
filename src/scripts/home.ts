@@ -127,8 +127,9 @@ function init() {
         history === 'push' ? window.history.pushState(null, '', url) : window.history.replaceState(null, '', url);
       }
     }
-    if (isEmptyFilter(state) && !index) {
-      // 아무 필터도 없고 인덱스도 아직 없으면 SSR 목록을 그대로 둔다.
+    if (isEmptyFilter(state) && !index && root.dataset.today === todayKST()) {
+      // 아무 필터도 없고 SSR 기준일이 오늘이면 SSR 목록을 그대로 둔다.
+      // 기준일이 지나면(배포 후 날짜 경과) 마감된 공고가 첫 화면에 남으므로 클라이언트에서 다시 정렬한다.
       if (stale) location.reload();
       return;
     }
@@ -182,7 +183,7 @@ function init() {
   });
 
   syncUI();
-  if (!isEmptyFilter(state)) void apply('none');
+  if (!isEmptyFilter(state) || root.dataset.today !== todayKST()) void apply('none');
   else {
     // 필터가 없으면 유휴 시간에 인덱스를 미리 받아 '더 보기'를 즉시 동작시킨다.
     const idle = (window as unknown as { requestIdleCallback?: (cb: () => void) => void }).requestIdleCallback;
