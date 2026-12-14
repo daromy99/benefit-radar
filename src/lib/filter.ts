@@ -101,12 +101,43 @@ export function filterGrants<T extends GrantIndexItem>(items: T[], state: Filter
   return items.filter((it) => matchesFilter(it, state, today));
 }
 
+/** 개인이 신청할 수 있는 대상(청년·육아·학부모·직장인·시니어). */
+export const PERSONAL_AUDIENCES: readonly Audience[] = ['youth', 'parent', 'worker', 'senior'];
+/** 기업·법인·사업자 전용 대상. */
+export const BUSINESS_AUDIENCES: readonly Audience[] = ['business', 'founder'];
+
+/**
+ * 대상 정렬 등급 — 0: 개인·가족 대상, 1: 대상 미분류, 2: 기업·법인 전용.
+ * audiences 가 비어 있는 공고는 '기업 전용'이라고 단정할 수 없으므로(원천 데이터에 대상 정보가 없는 경우가 많다)
+ * 개인 대상과 기업 전용 사이다. 억지로 대상 정보를 만들지 않는다.
+ */
+export function audienceTier(item: Pick<GrantIndexItem, 'audiences'>): 0 | 1 | 2 {
+  if (item.audiences.some((a) => PERSONAL_AUDIENCES.includes(a))) return 0;
+  if (item.audiences.some((a) => BUSINESS_AUDIENCES.includes(a))) return 2;
+  return 1;
+}
+
+export interface SortOptions {
+  /**
+   * 개인·가족 대상 공고를 기업·법인 전용 공고보다 앞에 둔다.
+   * 마감 상태(임박 → 접수중 …)가 1순위로 남고, 같은 상태 안에서만 대상 등급을 적용한다
+   * (개인 방문자의 첫 화면에서 기업 공고가 앞자리를 차지하지 않게 하면서, 마감 임박 신호는 그대로 유지).
+   */
+  personalFirst?: boolean;
+}
+
 /** 마감 임박 → 접수중(마감 빠른 순) → 상시/예산 → 예정 → 미정 → 마감. */
-export function sortGrants<T extends GrantIndexItem>(items: T[], today: string): T[] {
+export function sortGrants<T extends GrantIndexItem>(items: T[], today: string, opts: SortOptions = {}): T[] {
+  const personalFirst = opts.personalFirst === true;
   return [...items].sort((a, b) => {
     const sa = getStatus(a.period, today);
     const sb = getStatus(b.period, today);
     if (sa !== sb && statusRank(sa) !== statusRank(sb)) return statusRank(sa) - statusRank(sb);
+    if (personalFirst) {
+      const ta = audienceTier(a);
+      const tb = audienceTier(b);
+      if (ta !== tb) return ta - tb;
+    }
     if (sa === 'closed' && sb === 'closed') {
       const d = (b.period.endDate ?? '').localeCompare(a.period.endDate ?? ''); // 최근 마감 먼저
       if (d) return d;

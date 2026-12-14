@@ -18,6 +18,14 @@ const PAGE = 24;
 const AD_EVERY = 8;
 const AD_MAX = 3;
 
+/**
+ * 개인 우선 정렬은 '전체' 기본 목록에서만 의미가 있다.
+ * 대상을 직접 고르셨거나 검색어가 있으면 입력한 의도를 그대로 따른다.
+ */
+function sortOptions(state: FilterState) {
+  return { personalFirst: state.audiences.length === 0 && !state.q.trim() };
+}
+
 function init() {
   const root = document.querySelector<HTMLElement>('[data-home]');
   if (!root) return;
@@ -74,7 +82,7 @@ function init() {
     });
     list.innerHTML = parts.join('');
     stale = true;
-    countEl.textContent = `${filtered.length}개의 지원사업`;
+    countEl.textContent = `${filtered.length.toLocaleString('ko-KR')}개의 지원사업`;
     emptyEl.hidden = filtered.length > 0;
     list.hidden = filtered.length === 0;
     const remaining = filtered.length - shown;
@@ -106,7 +114,7 @@ function init() {
     try {
       const items = await loadIndex();
       const today = todayKST();
-      filtered = sortGrants(filterGrants(items, state, today), today);
+      filtered = sortGrants(filterGrants(items, state, today), today, sortOptions(state));
       shown = PAGE;
       renderList();
     } catch {
@@ -141,7 +149,7 @@ function init() {
     try {
       const items = await loadIndex();
       const today = todayKST();
-      filtered = sortGrants(filterGrants(items, state, today), today);
+      filtered = sortGrants(filterGrants(items, state, today), today, sortOptions(state));
       shown = Math.max(shown, 0) + PAGE;
       renderList();
     } catch {

@@ -243,32 +243,85 @@
   font-size: 0.85rem;
   color: var(--color-muted);
 }
-.grant-card__headline {
+
+/* ---------- 카드 한눈 요약: 혜택(금액·유형) / 대상 ---------- */
+.grant-card__facts {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.4rem;
+  margin-top: 0.15rem;
+}
+.fact {
+  display: flex;
+  flex-direction: column;
+  gap: 0.05rem;
+  min-width: 0;
+  padding: 0.35rem 0.55rem 0.4rem;
+  border: 1px solid var(--color-line);
+  border-radius: 0.55rem;
+  background: var(--color-surface);
+}
+.fact--benefit {
+  border-color: var(--color-brand-100);
+  background: var(--color-brand-50);
+}
+.fact__k {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.2rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--color-muted);
+  letter-spacing: 0.01em;
+}
+.fact__i {
+  font-size: 0.75rem;
+  line-height: 1;
+}
+.fact__v {
   font-size: 0.92rem;
+  font-weight: 800;
+  line-height: 1.35;
+  color: var(--color-ink);
+}
+.fact__v--amount {
+  color: var(--color-brand-700);
+}
+.fact__v--muted {
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--color-muted);
+}
+.fact__sub {
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--color-muted);
+  line-height: 1.3;
+}
+
+/* 카드 배지·마감일: 스크롤만 해도 눈에 들어오게 조금 크게 */
+.grant-card .status-badge {
+  font-size: 0.86rem;
+  padding: 0.2rem 0.65rem;
+}
+.grant-card__enddate {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--color-muted);
+  white-space: nowrap;
+  margin-right: auto;
 }
 .grant-card__period-note {
   font-size: 0.82rem;
   color: var(--color-muted);
 }
-.grant-card__amount {
-  font-weight: 800;
-  color: var(--color-brand-700);
-}
-.grant-card__tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.3rem;
-  margin-top: auto;
-  padding-top: 0.4rem;
-  list-style: none;
-}
-.tag {
-  padding: 0.05rem 0.5rem;
-  font-size: 0.78rem;
-  border-radius: 0.35rem;
-  background: var(--color-surface);
+.grant-card__headline {
+  font-size: 0.92rem;
   color: var(--color-muted);
-  border: 1px solid var(--color-line);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
 }
 .fav-btn {
   position: relative;
