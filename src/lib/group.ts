@@ -276,7 +276,7 @@ export function metaLine(item: Pick<GrantIndexItem, 'agency' | 'regions' | 'regi
     const a = shortenProvinces(item.agency).replace(/\s+/g, '');
     const p = regionParts(item);
     if (p.province && a === p.province) return shortRegionLabel(item);
-    return item.agency;
+    return shortenProvinces(item.agency);
   }
   const label = regionOverride ?? shortRegionLabel(item);
   return [shortenProvinces(item.agency), label].filter(Boolean).join(' · ');
