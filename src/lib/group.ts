@@ -136,3 +136,45 @@ export function groupRows<T extends GrantIndexItem>(items: T[], regionDetailOf?:
 export function shouldGroup(state: FilterState): boolean {
   return !state.q.trim() && state.regions.length === 0;
 }
+
+const fmt = (n: number) => n.toLocaleString('ko-KR');
+
+/**
+ * 홈 목록 상단 건수 문구. 묶음으로 카드 수가 줄었으면 사업 수를 병기한다.
+ * 예: '총 11,334건 (9,085개 사업으로 묶음)' / '총 11,334건'
+ */
+export function listCountLabel(grants: number, groups: number): string {
+  return groups < grants ? `총 ${fmt(grants)}건 (${fmt(groups)}개 사업으로 묶음)` : `총 ${fmt(grants)}건`;
+}
+
+/** '더 보기' 버튼 문구. 묶음 모드에서는 사업 단위로 센다. */
+export function moreLabel(remaining: number, grouped: boolean): string {
+  return `더 보기 (${fmt(Math.max(remaining, 0))}개${grouped ? ' 사업' : ''} 남음)`;
+}
+
+/**
+ * 묶음 카드의 대표 제목: 앞머리 지역 접두어([강원], (마포구), 강릉시 …)만 뗀다.
+ * 기관명 괄호는 남기고, 결과가 4자 미만이거나 달라지지 않으면 원제목을 쓴다.
+ */
+export function groupDisplayTitle(title: string, regionDetail?: string | null): string {
+  const original = title.normalize('NFC').trim();
+  let text = original;
+  const detail = regionDetail ? stripToken(regionDetail) : '';
+  const isRegion = (t: string) => PROVINCE.test(t) || MUNICIPALITY.test(t) || (detail !== '' && t === detail);
+  for (let changed = true; changed; ) {
+    changed = false;
+    const br = /^[[(]\s*([^\])]+?)\s*[\])]\s*/.exec(text);
+    if (br && isRegion(stripToken(br[1]))) {
+      text = text.slice(br[0].length);
+      changed = true;
+      continue;
+    }
+    const tok = /^(\S+)\s+/.exec(text);
+    if (tok && isRegion(stripToken(tok[1]))) {
+      text = text.slice(tok[0].length);
+      changed = true;
+    }
+  }
+  text = text.trim();
+  return text.length < 4 || text === original ? title : text;
+}

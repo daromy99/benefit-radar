@@ -114,6 +114,25 @@ describe('개인 우선 정렬 (personalFirst)', () => {
     expect(ids).toContain('founder-close');
   });
 
+  // 변경 이유: 예전에는 audienceTier(0/1/2)가 같은 마감 상태 안에서 마감일보다 먼저 적용되어
+  // 대상 미분류(1) D-1 카드가 개인(0) D-6 카드들 뒤로 밀렸다. 이제 개인·미분류는 한 구간, 기업 전용만 뒤 구간.
+  it('개인(0)·미분류(1)는 같은 구간이라 마감일 순 — 미분류 D-1이 개인 D-6보다 앞', () => {
+    const list2 = [
+      item({ id: 'personal-d6', title: '청년 지원 A', audiences: ['youth'], period: { kind: 'fixed', startDate: '2026-11-01', endDate: '2026-11-26' } }),
+      item({ id: 'none-d1', title: '미분류 지원 B', audiences: [], period: { kind: 'fixed', startDate: '2026-11-01', endDate: '2026-11-21' } }),
+      item({ id: 'biz-d2', title: '기업 지원 C', audiences: ['business'], period: { kind: 'fixed', startDate: '2026-11-01', endDate: '2026-11-22' } }),
+    ];
+    const ids = sortGrants(list2, soon, { personalFirst: true }).map((g) => g.id);
+    expect(ids).toEqual(['none-d1', 'personal-d6', 'biz-d2']);
+  });
+
+  it('같은 마감 상태 안에서 기업 전용 이전 구간의 마감일은 단조 증가', () => {
+    const ids = sortGrants(mixed, soon, { personalFirst: true });
+    const close = ids.filter((g) => g.audiences.every((a) => a !== 'business' && a !== 'founder') && g.period.endDate);
+    const dates = close.map((g) => g.period.endDate as string);
+    expect(dates).toEqual([...dates].sort());
+  });
+
   it('옵션을 주지 않으면 기존 정렬 그대로', () => {
     const a = sortGrants(mixed, soon).map((g) => g.id);
     const b = sortGrants(mixed, soon, {}).map((g) => g.id);

@@ -136,8 +136,9 @@ export function sortGrants<T extends GrantIndexItem>(items: T[], today: string, 
     const sb = getStatus(b.period, today);
     if (sa !== sb && statusRank(sa) !== statusRank(sb)) return statusRank(sa) - statusRank(sb);
     if (personalFirst) {
-      const ta = audienceTier(a);
-      const tb = audienceTier(b);
+      // 개인(0)·미분류(1)는 같은 구간, 기업·법인 전용(2)만 뒤 구간. 구간 안에서는 마감일 순.
+      const ta = audienceTier(a) === 2 ? 1 : 0;
+      const tb = audienceTier(b) === 2 ? 1 : 0;
       if (ta !== tb) return ta - tb;
     }
     if (sa === 'closed' && sb === 'closed') {
