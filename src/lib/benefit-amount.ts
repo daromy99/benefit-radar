@@ -80,6 +80,7 @@ export function parseKrw(text: string): number | null {
 }
 
 interface AmountLike {
+  title?: string | null;
   headline?: string | null;
   summary3?: string[];
   benefitTypes?: BenefitType[];
@@ -89,15 +90,34 @@ interface AmountLike {
 const LABEL_RULES: Array<{ re: RegExp; label?: string }> = [
   { re: /(?:거주|주거)\s*공간\s*(?:을\s*)?(?:제공|지원)/, label: '주거 공간 제공' },
   { re: /(?:무상|무료)\s*(?:대여|제공|지원|이용권|이용)|전액\s*(?:지원|무료)|이용권|바우처/ },
+  { re: /입주\s*공간|사무\s*공간/, label: '입주 공간 제공' },
+  { re: /공공\s*임대|주거비/, label: '주거 지원' },
+  { re: /전시회|박람회/, label: '전시회 참가 지원' },
+  { re: /학습비|교육비/, label: '교육비 지원' },
+  { re: /교육|아카데미|컨설팅/, label: '교육·컨설팅 제공' },
+  { re: /인턴십|일자리/, label: '일자리 지원' },
+  { re: /정착\s*지원/, label: '정착 지원' },
+  { re: /냉난방|시설/, label: '시설·장비 지원' },
+  { re: /시술비|의료비/, label: '의료비 지원' },
+];
+
+/** 규칙에 안 걸릴 때 benefitTypes 로 정하는 기본 문구 (앞에서부터 먼저 맞는 것). */
+const TYPE_DEFAULT_LABELS: Array<[BenefitType, string]> = [
+  ['housing', '주거 지원'],
+  ['voucher', '교육·바우처 지원'],
+  ['startup', '창업 지원'],
+  ['cash', '현금·환급 지원'],
 ];
 
 /** 금액이 없어도 혜택임을 알 수 있는 표현을 찾는다 (예: '무상 대여'). 없으면 null. */
 export function extractBenefitLabel(g: AmountLike): string | null {
-  const text = [g.headline ?? '', ...(g.summary3 ?? [])].join(' ').replace(/\s+/g, ' ');
+  const text = [g.title ?? '', g.headline ?? '', ...(g.summary3 ?? [])].join(' ').replace(/\s+/g, ' ');
   for (const rule of LABEL_RULES) {
     const m = rule.re.exec(text);
     if (m) return rule.label ?? m[0].replace(/\s+/g, ' ');
   }
+  const types = g.benefitTypes ?? [];
+  for (const [type, label] of TYPE_DEFAULT_LABELS) if (types.includes(type)) return label;
   return null;
 }
 

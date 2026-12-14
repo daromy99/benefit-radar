@@ -3,7 +3,7 @@ import type { GrantIndexItem } from './filter';
 import { BENEFIT_LABELS } from './labels';
 import { getStatusView, type PeriodLike } from './status';
 import { formatDotted } from './date';
-import { groupDisplayTitle, groupRegionSummary, localityOf, metaLine, orderGroupItems, shortRegionLabel } from './group';
+import { groupDisplayTitle, groupMetaLine, groupRegionSummary, groupToggleLabel, localityOf, metaLine, orderGroupItems, shortRegionLabel } from './group';
 import { AUDIENCE_UNKNOWN_LABEL, displayAudiences } from './audience';
 
 export function escapeHtml(s: string): string {
@@ -101,7 +101,8 @@ const MAX_GROUP_ROWS = 12;
  */
 function groupBlockHtml(group: GrantIndexItem[] | undefined, today: string): string {
   if (!group || group.length < 2) return '';
-  const items = orderGroupItems(group, today)
+  const ordered = orderGroupItems(group, today);
+  const items = ordered
     .slice(0, MAX_GROUP_ROWS)
     .map(({ item: g, kind }) => {
       const view = getStatusView(g.period, today);
@@ -119,11 +120,11 @@ function groupBlockHtml(group: GrantIndexItem[] | undefined, today: string): str
       );
     })
     .join('');
-  const rest = group.length - MAX_GROUP_ROWS;
+  const rest = ordered.length - MAX_GROUP_ROWS;
   const footer = rest > 0 ? `<li class="grant-card__group-more">외 ${rest}개 지역</li>` : '';
   return (
     `<details class="grant-card__group">` +
-    `<summary><span aria-hidden="true">📍</span> ${group.length}개 지역</summary>` +
+    `<summary><span aria-hidden="true">📍</span> ${escapeHtml(groupToggleLabel(groupRegionSummary(group, today)))}</summary>` +
     `<ul>${items}${footer}</ul></details>`
   );
 }
@@ -144,7 +145,7 @@ export function renderCardHtml(item: GrantIndexItem, today: string, group?: Gran
     `<span class="fav-icon" aria-hidden="true">☆</span></button></div>` +
     `<h3 class="grant-card__title"><a href="/grants/${encodeURIComponent(item.id)}">${escapeHtml(group && group.length > 1 ? groupDisplayTitle(item.title, item.regionDetail) : item.title)}</a></h3>` +
     `<p class="grant-card__meta">${escapeHtml(
-      group && group.length > 1 ? metaLine(item, groupRegionSummary(group, today).label) : metaLine(item),
+      group && group.length > 1 ? groupMetaLine(item, group, today) : metaLine(item),
     )}</p>` +
     `<div class="grant-card__facts">` +
     `<div class="fact fact--benefit"><span class="fact__k"><span class="fact__i" aria-hidden="true">💰</span>혜택</span>${benefitCellHtml(item)}</div>` +

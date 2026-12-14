@@ -115,7 +115,7 @@ describe('카드 지역 묶기 배지', () => {
     const html = renderCardHtml(a, TODAY, [a, b]);
     expect(html).toContain('grant-card__group');
     expect(html).toContain('개 지역</summary>');
-    expect(html).toContain('> 2개 지역');
+    expect(html).toContain('> 신청 가능 2개 지역</summary>');
     expect(html).toContain('href="/grants/bizinfo-2"');
     expect(html).toContain('부산 강서구');
   });
@@ -151,7 +151,8 @@ describe('카드 지역 묶기 배지', () => {
       title: `[강원] ${['춘천시', '원주시', '강릉시', '동해시', '태백시', '속초시', '삼척시', '홍천군', '횡성군', '영월군', '평창군', '정선군', '철원군', '화천군', '양구군', '인제군', '고성군', '양양군', '북구', '남구'][i]} 2027년 청년어촌정착지원 사업 모집 공고`,
     }));
     const html = renderCardHtml(many[0], TODAY, many);
-    expect(html).toContain('> 20개 지역');
+    expect(html).toContain('> 신청 가능 20개 지역</summary>');
+    expect(html).toContain('강원 춘천시 외 19개 지역');
     expect(html).toContain('외 8개 지역');
   });
 });

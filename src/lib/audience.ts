@@ -30,8 +30,29 @@ export function refineAudiences(g: { title: string; audiences: Audience[] }): Au
   return fromTitle.length > 0 ? fromTitle : g.audiences;
 }
 
+/** 문구 그대로 대상 라벨로 보여 줄 표현 (제목·헤드라인에서 찾는다). */
+const LITERAL_AUDIENCES = /기초생활\s*보장\s*수급자|저소득층|북한이탈주민|학교\s*밖\s*청소년/g;
+
 /** 카드·상세에 보일 대상 라벨들. 대상이 없으면 []. */
-export function displayAudiences(item: { title: string; audiences: Audience[] }): string[] {
+export function displayAudiences(item: { title: string; audiences: Audience[]; headline?: string | null }): string[] {
+  const text = `${item.title} ${item.headline ?? ''}`.normalize('NFC');
+  const literals: string[] = [];
+  for (const m of text.matchAll(LITERAL_AUDIENCES)) {
+    const label = m[0]
+      .replace(/^학교\s*밖\s*청소년$/, '학교 밖 청소년')
+      .replace(/^기초생활\s*보장\s*수급자$/, '기초생활보장 수급자');
+    if (!literals.includes(label)) literals.push(label);
+  }
   const newcomer = /신입생/.test(item.title);
-  return refineAudiences(item).map((a) => (a === 'parent' && newcomer ? '육아·학부모(신입생)' : AUDIENCE_LABELS[a]));
+  let base = refineAudiences(item);
+  // 제목에서 못 읽으면 헤드라인에서 읽는다.
+  if (titleAudiences(item.title).length === 0 && item.headline) {
+    const fromHeadline = titleAudiences(item.headline);
+    if (fromHeadline.length > 0) base = fromHeadline;
+  }
+  const schoolOut = literals.includes('학교 밖 청소년');
+  const labels = base
+    .filter((a) => !(schoolOut && a === 'youth'))
+    .map((a) => (a === 'parent' && newcomer ? '육아·학부모(신입생)' : AUDIENCE_LABELS[a]));
+  return [...literals, ...labels];
 }

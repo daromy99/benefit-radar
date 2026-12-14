@@ -220,7 +220,7 @@ function provinceToken(token: string): string | null {
   return SHORT_PROVINCES.includes(t) ? t : null;
 }
 
-type RegionLike = Pick<GrantIndexItem, 'regions' | 'regionDetail'> & { agency?: string };
+type RegionLike = Pick<GrantIndexItem, 'regions' | 'regionDetail'> & { agency?: string; title?: string };
 
 /** '{시도} {시군구}' 구성요소. 전국이면 national: true. */
 function regionParts(item: RegionLike): { national: boolean; province: string; sigungu: string } {
@@ -237,6 +237,8 @@ function regionParts(item: RegionLike): { national: boolean; province: string; s
     const p = provinceToken(r);
     if (p && !provinces.includes(p)) provinces.push(p);
   }
+  // 상세 지역에 시·군·구가 없으면 제목의 시·군·구를 쓴다.
+  if (!sigungu && item.title) sigungu = localityOf(item.title);
   // 상세 지역에 시·도가 있으면 그것을, 여러 시·도(예: 전남·광주 통합)면 기관명에 든 시·도를 대표로 쓴다.
   let province = provinces[0] ?? '';
   if (provinces.length > 1) {
@@ -266,36 +268,87 @@ export function regionRepeatsAgency(agency: string, item: RegionLike): boolean {
 }
 
 /** 카드 meta 줄 텍스트: '{agency} · {지역}' (중복이면 agency 만). regionOverride 는 묶음 요약 등 직접 지정할 때. */
-export function metaLine(item: Pick<GrantIndexItem, 'agency' | 'regions' | 'regionDetail'>, regionOverride?: string): string {
+export function metaLine(item: Pick<GrantIndexItem, 'agency' | 'regions' | 'regionDetail'> & { title?: string }, regionOverride?: string): string {
   const label = regionOverride ?? (regionRepeatsAgency(item.agency, item) ? '' : shortRegionLabel(item));
   return [item.agency, label].filter(Boolean).join(' · ');
 }
 
+/** 같은 지역 판별 키 ('부산 서구'). 전국이거나 지역을 확정할 수 없으면 ''. */
+function regionKey(item: RegionLike): string {
+  const p = regionParts(item);
+  if (p.national) return '';
+  return [p.province, p.sigungu].filter(Boolean).join(' ');
+}
+
 export interface GroupRegionSummary {
-  /** '강원 외 10개 지역' — 유효 지역이 1개 이하이면 대표 지역만. */
+  /** '부산 서구 외 1개 지역' — 신청 가능한 지역이 1개 이하이면 대표 지역만. */
   label: string;
-  /** 지역 수에 든 항목 (마감됨·전국 제외). */
+  /** 신청 가능하고 지역이 확정된 서로 다른 지역 수 (같은 지역 중복은 하나). */
   validCount: number;
+  /** 마감된 공고 수. */
+  closedCount: number;
+  /** 신청 가능한 전국 공고 수 (지역 수에 넣지 않고 별도 확인). */
+  nationalCount: number;
+  /** 대표 지역 항목 (신청 가능 지역 중 첫 번째, 없으면 묶음의 첫 항목). */
+  rep: GrantIndexItem;
 }
 
 /**
- * 묶음 카드 상단 지역 요약. 지역 개수에서 마감됨(closed)·전국 항목은 뺀다 (항목 자체는 지우지 않는다).
- * 대표 지역은 유효 항목 중 첫 번째의 시·도.
+ * 묶음 카드 상단 지역 요약. 지역 수는 신청 가능하고 지역이 확정된 서로 다른 지역만 센다.
+ * 마감됨·전국은 closedCount·nationalCount 로 따로 센다 (항목 자체는 지우지 않는다).
  */
 export function groupRegionSummary(group: GrantIndexItem[], today: string): GroupRegionSummary {
-  const valid = group.filter((g) => !g.regions.includes('전국') && getStatus(g.period, today) !== 'closed');
+  const seen = new Set<string>();
+  const valid: GrantIndexItem[] = [];
+  let closedCount = 0;
+  let nationalCount = 0;
+  for (const g of group) {
+    if (getStatus(g.period, today) === 'closed') {
+      closedCount++;
+      continue;
+    }
+    if (g.regions.includes('전국')) {
+      nationalCount++;
+      continue;
+    }
+    const key = regionKey(g);
+    if (!key || seen.has(key)) continue;
+    seen.add(key);
+    valid.push(g);
+  }
   const rep = valid[0] ?? group[0];
-  const p = regionParts(rep);
-  const repLabel = p.national ? '전국' : p.province || shortRegionLabel(rep);
+  const repLabel = shortRegionLabel(rep) || '지역 확인';
   const label = valid.length >= 2 ? `${repLabel} 외 ${valid.length - 1}개 지역` : repLabel;
-  return { label, validCount: valid.length };
+  return { label, validCount: valid.length, closedCount, nationalCount, rep };
+}
+
+/** 묶음 펼침 버튼 문구: '신청 가능 3개 지역 · 마감 1건 · 전국 별도 확인 2건'. */
+export function groupToggleLabel(s: Pick<GroupRegionSummary, 'validCount' | 'closedCount' | 'nationalCount'>): string {
+  return [
+    `신청 가능 ${s.validCount}개 지역`,
+    s.closedCount > 0 ? `마감 ${s.closedCount}건` : '',
+    s.nationalCount > 0 ? `전국 별도 확인 ${s.nationalCount}건` : '',
+  ]
+    .filter(Boolean)
+    .join(' · ');
+}
+
+/** 묶음 카드 meta 줄. 기관명이 이미 대표 지역을 말하면 기관명을 반복하지 않고 지역 요약만 쓴다. */
+export function groupMetaLine(item: GrantIndexItem, group: GrantIndexItem[], today: string): string {
+  const s = groupRegionSummary(group, today);
+  if (regionRepeatsAgency(item.agency, s.rep)) return s.validCount >= 2 ? s.label : item.agency;
+  return metaLine(item, s.label);
 }
 
 export type GroupItemKind = 'normal' | 'national' | 'closed';
 
-/** 펼침 목록 순서: 일반 → 전국(별도 확인) → 마감됨(맨 아래). 같은 구간 안에서는 원래 순서. */
+/**
+ * 펼침 목록 순서: 일반 → 전국(별도 확인) → 마감됨(맨 아래). 같은 구간 안에서는 원래 순서.
+ * 같은 지역(시·도+시·군·구)이 두 번 나오면 먼저 나온 행만 남긴다 (전국 항목은 그대로).
+ */
 export function orderGroupItems<T extends GrantIndexItem>(group: T[], today: string): Array<{ item: T; kind: GroupItemKind }> {
   const rank: Record<GroupItemKind, number> = { normal: 0, national: 1, closed: 2 };
+  const seen = new Set<string>();
   return group
     .map((item, i) => {
       const kind: GroupItemKind =
@@ -303,5 +356,13 @@ export function orderGroupItems<T extends GrantIndexItem>(group: T[], today: str
       return { item, kind, i };
     })
     .sort((a, b) => rank[a.kind] - rank[b.kind] || a.i - b.i)
+    .filter(({ item, kind }) => {
+      if (kind === 'national') return true;
+      const key = regionKey(item);
+      if (!key) return true;
+      if (seen.has(key)) return false;
+      seen.add(key);
+      return true;
+    })
     .map(({ item, kind }) => ({ item, kind }));
 }
