@@ -14,6 +14,8 @@ export interface GrantIndexItem {
   benefitTypes: BenefitType[];
   headline: string;
   amountText: string | null;
+  /** 원천 금액(amountText)이 빈 공고에서 요약문으로 보조 추출한 금액 (예: '월 110만원'). 없으면 null. */
+  amountHint?: string | null;
   period: PeriodLike;
   /** noApply 공고에서만: 공고 원문 기한 텍스트(카드에 그대로 노출) */
   periodNote?: string;

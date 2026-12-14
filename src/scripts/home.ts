@@ -13,6 +13,7 @@ import {
   type FilterState,
   type GrantIndexItem,
 } from '../lib/filter';
+import { groupRows, shouldGroup, type GrantRow } from '../lib/group';
 
 const PAGE = 24;
 const AD_EVERY = 8;
@@ -42,7 +43,7 @@ function init() {
   let state: FilterState = parseQuery(location.search);
   let index: GrantIndexItem[] | null = null;
   let loading: Promise<GrantIndexItem[]> | null = null;
-  let filtered: GrantIndexItem[] = [];
+  let filtered: GrantRow[] = [];
   let shown = list.querySelectorAll('.grant-card').length;
   let stale = false; // SSR 목록이 아닌 클라이언트 목록으로 교체했는가
 
@@ -57,6 +58,11 @@ function init() {
     return loading;
   }
 
+  /** 인덱스 중 '지원사업' 수 (묶인 카드 뒤에 숨은 공고 포함). */
+  function grantCount(rows: GrantRow[]): number {
+    return rows.reduce((n, r) => n + r.group.length, 0);
+  }
+
   function syncUI() {
     chips.forEach((chip) => {
       const group = chip.dataset.group as FilterGroup;
@@ -69,12 +75,20 @@ function init() {
     document.dispatchEvent(new CustomEvent('br:filter', { detail: state })); // 마감 알림 배너가 조건을 따라간다
   }
 
+  /** 필터 결과를 카드 줄로 만든다. 홈 기본 목록에서만 지역만 다른 같은 사업을 한 장으로 묶는다. */
+  function buildRows(items: GrantIndexItem[]): GrantRow[] {
+    const today = todayKST();
+    const sorted = sortGrants(filterGrants(items, state, today), today, sortOptions(state));
+    return shouldGroup(state) ? groupRows(sorted) : sorted.map((it) => ({ item: it, group: [it] }));
+  }
+
   function renderList() {
     const today = todayKST();
     const parts: string[] = [];
     let ads = 0;
-    filtered.slice(0, shown).forEach((it, i) => {
-      parts.push(renderCardHtml(it, today));
+    filtered.slice(0, shown).forEach((row, i) => {
+      const alone = row.group.length < 2;
+      parts.push(renderCardHtml(row.item, today, alone ? undefined : row.group));
       if ((i + 1) % AD_EVERY === 0 && ads < AD_MAX && adTpl) {
         ads++;
         parts.push(adTpl.innerHTML);
@@ -82,7 +96,7 @@ function init() {
     });
     list.innerHTML = parts.join('');
     stale = true;
-    countEl.textContent = `${filtered.length.toLocaleString('ko-KR')}개의 지원사업`;
+    countEl.textContent = `${grantCount(filtered).toLocaleString('ko-KR')}개의 지원사업`;
     emptyEl.hidden = filtered.length > 0;
     list.hidden = filtered.length === 0;
     const remaining = filtered.length - shown;
@@ -113,8 +127,7 @@ function init() {
     }
     try {
       const items = await loadIndex();
-      const today = todayKST();
-      filtered = sortGrants(filterGrants(items, state, today), today, sortOptions(state));
+      filtered = buildRows(items);
       shown = PAGE;
       renderList();
     } catch {
@@ -148,8 +161,7 @@ function init() {
   moreBtn.addEventListener('click', async () => {
     try {
       const items = await loadIndex();
-      const today = todayKST();
-      filtered = sortGrants(filterGrants(items, state, today), today, sortOptions(state));
+      filtered = buildRows(items);
       shown = Math.max(shown, 0) + PAGE;
       renderList();
     } catch {
