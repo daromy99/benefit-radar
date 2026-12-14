@@ -13,7 +13,7 @@ import {
   type FilterState,
   type GrantIndexItem,
 } from '../lib/filter';
-import { groupRows, shouldGroup, type GrantRow } from '../lib/group';
+import { groupRows, listCountLabel, moreLabel, shouldGroup, type GrantRow } from '../lib/group';
 
 const PAGE = 24;
 const AD_EVERY = 8;
@@ -96,12 +96,13 @@ function init() {
     });
     list.innerHTML = parts.join('');
     stale = true;
-    countEl.textContent = `${grantCount(filtered).toLocaleString('ko-KR')}개의 지원사업`;
+    const grouped = shouldGroup(state);
+    countEl.textContent = listCountLabel(grantCount(filtered), grouped ? filtered.length : grantCount(filtered));
     emptyEl.hidden = filtered.length > 0;
     list.hidden = filtered.length === 0;
     const remaining = filtered.length - shown;
     moreBtn.hidden = remaining <= 0;
-    moreBtn.textContent = `더 보기 (${Math.max(remaining, 0)}개 남음)`;
+    moreBtn.textContent = moreLabel(remaining, grouped);
     document.dispatchEvent(new CustomEvent('br:rendered'));
     list.querySelectorAll('ins.adsbygoogle:not([data-adsbygoogle-status])').forEach(() => {
       try {

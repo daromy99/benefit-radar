@@ -3,7 +3,7 @@ import type { GrantIndexItem } from './filter';
 import { AUDIENCE_LABELS, BENEFIT_LABELS } from './labels';
 import { getStatusView, type PeriodLike } from './status';
 import { formatDotted } from './date';
-import { localityOf } from './group';
+import { groupDisplayTitle, localityOf } from './group';
 
 export function escapeHtml(s: string): string {
   return s
@@ -123,7 +123,7 @@ export function renderCardHtml(item: GrantIndexItem, today: string, group?: Gran
     `<div class="grant-card__top">${statusBadgeHtml(item.period, today)}${deadline}` +
     `<button type="button" class="fav-btn" data-fav-id="${escapeHtml(item.id)}" aria-pressed="false" aria-label="관심 공고 저장: ${escapeHtml(item.title)}">` +
     `<span class="fav-icon" aria-hidden="true">☆</span></button></div>` +
-    `<h3 class="grant-card__title"><a href="/grants/${encodeURIComponent(item.id)}">${escapeHtml(item.title)}</a></h3>` +
+    `<h3 class="grant-card__title"><a href="/grants/${encodeURIComponent(item.id)}">${escapeHtml(group && group.length > 1 ? groupDisplayTitle(item.title, item.regionDetail) : item.title)}</a></h3>` +
     `<p class="grant-card__meta">${escapeHtml(item.agency)} · ${escapeHtml(regionText(item))}</p>` +
     `<div class="grant-card__facts">` +
     `<div class="fact fact--benefit"><span class="fact__k"><span class="fact__i" aria-hidden="true">💰</span>혜택</span>${benefitCellHtml(item)}</div>` +

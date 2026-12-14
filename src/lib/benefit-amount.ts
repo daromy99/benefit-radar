@@ -17,11 +17,23 @@ const BENEFIT_CUE = /(지원|지급|수당|보조|바우처|장려금|감면|할
 
 /** 수혜 금액이 아닌 숫자가 나오는 문장 (사업 규모·자격 기준·금융 한도). */
 const NON_BENEFIT_CUE =
-  /(사업비|총예산|예산액|매출|매출액|공사금액|소득|재산|자산|대출|융자|보증|투자|분양|상금|평균|임대료|보증금|연봉|월급|자금)/;
+  /(사업비|총예산|예산액|매출|매출액|공사금액|소득|재산|자산|대출|융자|보증|투자|분양|상금|평균|연봉|월급|자금)/;
+
+/** 보증금·임대료·월세: 주거 지원 맥락이 있을 때만 수혜 금액으로 인정한다 ('보증' 큐에 걸리지 않게 검사 전에 뺀다). */
+const RENT_WORD = /(임대보증금|보증금|임대료|월세)/;
+const RENT_WORD_G = /(임대보증금|보증금|임대료|월세)/g;
+const HOUSING_CUE = /(주거|입주|거주|주택|월세|전세|하우스|기숙사)/;
+
+/** 이용자가 내는 돈(비용 전가) 표현이 있으면 수혜 금액이 아니다. */
+const COST_SHIFT_CUE = /(본인\s*부담|자기\s*부담|자부담|예치금|수수료|관리비)/;
+
+/** '최대 N%' 비율 지원에서 제외할 이자·금리 맥락. */
+const RATE_CUE = /(이자율|금리|수수료|자부담|본인\s*부담)/;
+const PERCENT_RE = /최대\s*(\d{1,3}(?:\.\d+)?)\s*%/;
 
 /** 금액 바로 앞에 붙는 수량·주기 한정어 (예: '월 110만원', '최대 300만원', '인당 50만원'). */
 const AMOUNT_QUALIFIER =
-  /(최대|매월|월|연|1인당|인당|가구당|세대당|기업당|업체당|1개사|개사|사업장당|점포당|명당|건당|대당|회당|1회|년간|월간|분기|차수|가구별|세대별|기업별|업체별|인별|개소당|호당)\s*$/;
+  /(임대보증금|보증금|임대료|월세|최대|매월|월|연|1인당|인당|가구당|세대당|기업당|업체당|1개사|개사|사업장당|점포당|명당|건당|대당|회당|1회|년간|월간|분기|차수|가구별|세대별|기업별|업체별|인별|개소당|호당)\s*$/;
 
 /** 금액 바로 뒤가 기준선(이하·미만)이면 수혜액이 아니라 자격 요건이다. */
 const THRESHOLD_SUFFIX = /^\s*(미만|이하|초과|이상)/;
@@ -74,19 +86,53 @@ export function extractBenefitAmount(g: AmountLike): string | null {
   const sentences = [...splitSentences(g.headline ?? ''), ...(g.summary3 ?? []).flatMap(splitSentences)];
   for (const sentence of sentences) {
     if (!BENEFIT_CUE.test(sentence)) continue;
-    if (NON_BENEFIT_CUE.test(sentence)) continue;
-    const m = AMOUNT_RE.exec(sentence);
-    if (!m) continue;
-    const after = sentence.slice(m.index + m[0].length);
-    if (THRESHOLD_SUFFIX.test(after)) continue;
-    const won = parseKrw(m[0]);
-    if (won === null || won > MAX_BENEFIT_WON) continue;
-    const before = sentence.slice(Math.max(0, m.index - 12), m.index);
-    // '기업 당' 처럼 벌어진 한정어도 알아본다.
-    const qualifier = AMOUNT_QUALIFIER.exec(before.replace(/\s+/g, ''))?.[1] ?? '';
-    const amount = formatKrw(won);
-    if (!amount) continue;
-    return qualifier ? `${qualifier} ${amount}` : amount;
+    if (COST_SHIFT_CUE.test(sentence)) continue;
+    // 보증금·임대료는 '주거 지원' 맥락일 때만 수혜 금액으로 본다. 그 단어를 뺀 나머지로 비수혜 큐를 검사한다.
+    if (RENT_WORD.test(sentence) && !HOUSING_CUE.test(sentence)) continue;
+    if (NON_BENEFIT_CUE.test(sentence.replace(RENT_WORD_G, ' '))) continue;
+
+    const found = collectAmounts(sentence);
+    if (found === 'reject') continue;
+    if (found.length > 0) {
+      const texts = found.map((f) => (f.qualifier ? `${f.qualifier} ${f.text}` : f.text));
+      // 같은 지원의 서로 다른 항목(보증금 + 월 임대료 등)만 최대 2개 결합. 같은 한정어의 반복(1년차·2년차)은 첫 금액만.
+      if (found.length >= 2 && found[0].qualifier !== found[1].qualifier) {
+        const joined = `${texts[0]} · ${texts[1]}`;
+        if (joined.length <= 24) return joined;
+      }
+      return texts[0];
+    }
+    const pct = PERCENT_RE.exec(sentence);
+    if (pct && !RATE_CUE.test(sentence) && !THRESHOLD_SUFFIX.test(sentence.slice(pct.index + pct[0].length))) {
+      const n = Number(pct[1]);
+      if (n > 0 && n <= 100) return `최대 ${pct[1]}%`;
+    }
   }
   return null;
+}
+
+interface FoundAmount {
+  text: string;
+  qualifier: string;
+}
+
+/** 문장 안의 금액을 모은다. 기준선·초과 금액이 하나라도 섞여 있으면 문장 전체를 버린다('reject'). */
+function collectAmounts(sentence: string): FoundAmount[] | 'reject' {
+  const out: FoundAmount[] = [];
+  const re = new RegExp(AMOUNT_RE.source, 'g');
+  let prevEnd = 0;
+  for (let m = re.exec(sentence); m; m = re.exec(sentence)) {
+    const end = m.index + m[0].length;
+    if (THRESHOLD_SUFFIX.test(sentence.slice(end))) return 'reject';
+    const won = parseKrw(m[0]);
+    if (won === null || won > MAX_BENEFIT_WON) return 'reject';
+    const text = formatKrw(won);
+    if (!text) return 'reject';
+    const before = sentence.slice(Math.max(prevEnd, m.index - 12), m.index);
+    // '기업 당' 처럼 벌어진 한정어도 알아본다.
+    const qualifier = AMOUNT_QUALIFIER.exec(before.replace(/\s+/g, ''))?.[1] ?? '';
+    out.push({ text, qualifier });
+    prevEnd = end;
+  }
+  return out;
 }
