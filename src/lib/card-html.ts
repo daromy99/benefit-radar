@@ -85,7 +85,7 @@ function benefitCellHtml(item: GrantIndexItem): string {
   return `<span class="fact__v fact__v--unknown">금액은 공고에서 확인</span>${sub}${cost}`;
 }
 
-/** 대상 셀. 제목 우선으로 정리한 대상을 보여 주고, 정보가 없으면 '대상 공고 확인'을 작게 표시한다. */
+/** 대상 셀. 제목 우선으로 정리한 대상을 보여 주고, 정보가 없으면 '자격 조건 확인 필요'을 작게 표시한다. */
 function audienceCellHtml(item: GrantIndexItem): string {
   const labels = displayAudiences(item);
   if (!labels.length) return `<span class="fact__v fact__v--muted">${AUDIENCE_UNKNOWN_LABEL}</span>`;

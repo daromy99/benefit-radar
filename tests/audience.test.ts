@@ -33,9 +33,9 @@ describe('displayAudiences', () => {
   it('제목에서 대상을 못 읽으면 헤드라인에서 읽는다', () => {
     expect(displayAudiences({ title: '생활안정 지원', headline: '어르신 대상 지원', audiences: [] })).toEqual(['시니어']);
   });
-  it('대상 정보 없음 → 빈 목록, 카드는 대상 공고 확인을 muted 로 표시', () => {
+  it('대상 정보 없음 → 빈 목록, 카드는 자격 조건 확인 필요을 muted 로 표시', () => {
     expect(displayAudiences({ title: '생활안정 지원', audiences: [] })).toEqual([]);
     const html = renderCardHtml(item({ title: '생활안정 지원', audiences: [] }), '2026-12-14');
-    expect(html).toContain('fact__v fact__v--muted">대상 공고 확인');
+    expect(html).toContain('fact__v fact__v--muted">자격 조건 확인 필요');
   });
 });
