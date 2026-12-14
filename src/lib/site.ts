@@ -7,9 +7,9 @@ function env(name: string): string | undefined {
 }
 
 export const SITE_NAME = '혜택레이더';
-export const SITE_TAGLINE = '정부 지원금·숨은 환급금·생활혜택, 메일로 받고 AI로 10초 정리';
+export const SITE_TAGLINE = '정부 지원금·숨은 환급금·생활혜택, 메일로 받고 내 AI로 자동 정리';
 export const SITE_DESCRIPTION =
-  '정부·지자체 지원사업과 숨은 환급금, 카드포인트·건강검진·공과금 감면 같은 생활혜택을 한곳에 모았습니다. 내 조건에 맞는 새 소식만 아침 메일로 받고, 메일을 내 AI에 붙여넣으면 신청할 것만 추려 줍니다.';
+  '정부·지자체 지원사업과 숨은 환급금, 카드포인트·건강검진·공과금 감면 같은 생활혜택을 한곳에 모았습니다. 내 조건에 맞는 새 소식만 아침 메일로 받고, 내 AI에 한 번만 시켜두면 신청할 것만 추려 줍니다.';
 export const SITE_URL = (env('PUBLIC_SITE_URL') ?? 'https://benefit-radar.example.com').replace(/\/$/, '');
 export const IS_PRODUCTION = env('SITE_ENV') === 'production';
 export const ADSENSE_CLIENT = env('PUBLIC_ADSENSE_CLIENT') ?? null;
