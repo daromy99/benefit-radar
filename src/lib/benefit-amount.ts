@@ -30,6 +30,8 @@ function isCostBefore(before: string): boolean {
   const m = COST_BEFORE_RE.exec(before);
   return !!m && !/[을를에]/.test(m[1]);
 }
+/** 부담금 곁의 금액이라도 바로 뒤(같은 절)에 수혜 동사가 오면 부담금 자체가 지원 대상이다. */
+const BENEFIT_VERB_NEAR = /^[^,;.며고]{0,24}?(지원|지급|보조|면제|감면)/;
 const COST_AFTER = new RegExp('^[\\s을를은는이가]{0,3}' + COST_SHIFT);
 
 /** '최대 N%' 비율 지원에서 제외할 이자·금리 맥락. */
@@ -108,7 +110,7 @@ export function extractBenefitAmount(g: AmountLike): string | null {
     if (
       pct &&
       !RATE_CUE.test(sentence) &&
-      !isCostBefore(pctBefore) &&
+      (!isCostBefore(pctBefore) || BENEFIT_VERB_NEAR.test(sentence.slice(pct.index + pct[0].length))) &&
       !COST_AFTER.test(sentence.slice(pct.index + pct[0].length)) &&
       !THRESHOLD_SUFFIX.test(sentence.slice(pct.index + pct[0].length))
     ) {
@@ -142,12 +144,14 @@ function collectAmounts(sentence: string): FoundAmount[] {
     }
     const before = sentence.slice(Math.max(prevEnd, m.index - 12), m.index);
     // '기업 당' 처럼 벌어진 한정어도 알아본다.
-    const qualifier = AMOUNT_QUALIFIER.exec(before.replace(/\s+/g, ''))?.[1] ?? '';
+    let qualifier = AMOUNT_QUALIFIER.exec(before.replace(/\s+/g, ''))?.[1] ?? '';
+    // '100만원 이내로 지원' 은 상한 표현이므로 '최대'를 붙인다.
+    if (!qualifier && /^\s*이내/.test(sentence.slice(end))) qualifier = '최대';
     const rentWord = [...before.matchAll(RENT_WORD_G)].pop()?.[1];
     const rent = rentWord ? (rentWord.includes('보증금') ? 'deposit' : 'rent') : '';
     prevEnd = end;
     // 자부담·수수료 같은 비용 전가 표현에 붙은 금액만 건너뛴다.
-    if (isCostBefore(before) ||COST_AFTER.test(sentence.slice(end))) continue;
+    if ((isCostBefore(before) || COST_AFTER.test(sentence.slice(end))) && !BENEFIT_VERB_NEAR.test(sentence.slice(end))) continue;
     out.push({ text, qualifier, rent });
   }
   return out;
