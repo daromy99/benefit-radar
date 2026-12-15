@@ -27,7 +27,7 @@ permissions:
 
 jobs:
   sync:
-    runs-on: self-hosted
+    runs-on: ubuntu-latest
     timeout-minutes: 60
     env:
       # secrets 는 if: 에서 직접 못 쓰므로 존재 여부만 노출
