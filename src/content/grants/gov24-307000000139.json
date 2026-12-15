@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 성북구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,23 +16,34 @@
     "headline": "○ 어르신 건강주치의 사업"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "필요시 요청"
+  ],
   "eligibility": [
-    "사업대상: 성북구에 주소지를 둔 65세 이상 건강 취약계층 어르신(고혈압, 당뇨 등 만성질환이 있는 어르신) 중",
+    "성북구에 주소지를 둔 65세 이상 건강 취약계층 어르신 (고혈압, 당뇨 등 만성질환이 있는 어르신)",
     "성북구보건소 건강주치의 사업과 협력하고 있는 의료기관 이용자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "339f87df88bb2f48",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "서비스 비용은 무료입니다.",
+      "q": "서비스 이용 비용은 얼마인가요?"
+    },
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "어르신건강주치의사업",
   "howToApply": [
-    "방문신청"
+    "성북구보건소(02-2241-5922~8) 또는 관할 동주민센터로 신청 및 문의"
   ],
   "id": "gov24-307000000139",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +62,10 @@
   "sourceId": "307000000139",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 성북구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 어르신 건강주치의 사업",
-    "신청 기간: 상시신청"
+    "성북구에 주소지를 둔 65세 이상 건강 취약계층 어르신을 위한 건강주치의 사업입니다.",
+    "보건소 전담간호사와 동네의원 건강주치의, 동주민센터 사회복지전담공무원이 맞춤형 서비스를 무료로 제공합니다.",
+    "상시 신청이 가능하며 성북구보건소 또는 관할 동주민센터를 통해 신청 및 문의할 수 있습니다."
   ],
   "title": "성북구 어르신 건강주치의 사업",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

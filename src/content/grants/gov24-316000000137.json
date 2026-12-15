@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 구로구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,35 @@
     "headline": "- 지원대상 : 관내 등록장애인 및 65세 이상 노인 중 전동보장구 이용자(구로구 전입 시 자동가입되며, 전출 시 자동탈퇴 처리)"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "관내 등록장애인 및 65세 이상 노인 중 전동보장구 이용자"
+  "documents": [
+    "보험사와 상담 후 필요서류 안내"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "관내 등록장애인 중 전동보장구 이용자",
+    "65세 이상 노인 중 전동보장구 이용자",
+    "구로구 전입 시 자동가입"
+  ],
+  "enrichedHash": "bcdafbbad4fd3de1",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "피보험자 또는 법정상속인이 보험사에 직접 청구합니다.",
+      "q": "보험금은 어떻게 청구하나요?"
+    },
+    {
+      "a": "DB손해보험입니다.",
+      "q": "어떤 보험사에 가입되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인전동보장구보험지원",
   "howToApply": [
-    "직접입력"
+    "유선 접수 : 02-2038-0828(휠체어코리아닷컴), ARS 1번"
   ],
   "id": "gov24-316000000137",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "316000000137",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 구로구에서 안내하는 지원사업입니다.",
-    "지원 내용: - 지원대상 : 관내 등록장애인 및 65세 이상 노인 중 전동보장구 이용자(구로구 전입 시 자동가입되며, 전출 시 자동탈퇴 처리)",
-    "신청 기간: 상시신청"
+    "구로구에 거주하는 등록장애인과 65세 이상 노인 중 전동보장구 이용자를 대상으로 보험을 지원합니다.",
+    "구로구 전입 시 자동 가입되며 전출 시 자동 탈퇴 처리됩니다.",
+    "전동보장구 운행 중 발생한 제3자의 대인 및 대물 배상 책임을 사고당 5천만 원 한도로 보장합니다."
   ],
   "title": "장애인 전동보장구 보험 지원",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

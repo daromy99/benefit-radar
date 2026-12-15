@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 광진구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,18 +18,27 @@
   "eligibility": [
     "서울 생활권 1인가구"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b69b3fd3cf2bc634",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "개인상담(마음산책), 심리검사(마음건강검진), 집단상담(나다움 너다움), 온라인상담(히어포유)이 있습니다.",
+      "q": "지원받을 수 있는 내용에는 어떤 것이 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "1인가구자기돌봄역량강화상담지원",
   "howToApply": [
-    "직접입력"
+    "현장방문 및 온라인신청"
   ],
   "id": "gov24-304000000239",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +57,10 @@
   "sourceId": "304000000239",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 광진구에서 안내하는 지원사업입니다.",
-    "지원 내용: -개인상담: 개인별 전문 맞춤형 심리상담 '마음산책'",
-    "신청 기간: 상시신청"
+    "서울특별시 광진구에서 1인가구를 위한 자기돌봄 역량강화(상담)지원을 제공합니다.",
+    "개인상담, 심리검사, 집단상담, 온라인상담 등 다양한 프로그램이 준비되어 있습니다.",
+    "서울 생활권 1인가구라면 상시로 현장방문 및 온라인 신청을 통해 참여할 수 있습니다."
   ],
   "title": "1인가구 자기돌봄 역량강화(상담)지원",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "중소벤처기업부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,29 @@
   "benefitTypes": [
     "startup"
   ],
-  "documents": [],
+  "documents": [
+    "기술 지킴서비스 신청서"
+  ],
   "eligibility": [
     "중소기업 기본법 제2조에 따른 중소기업",
-    "중견기업법 시행령 제9조에 따른 중견기업"
+    "중견기업법 시행령 제9조에 따른 중견기업",
+    "유흥, 향락, 부동산 등 산업기술, 영업비밀 보유와 무관한 부적합 업종을 제외한 중소, 중견기업",
+    "중소기업 내 통합보안장비(UTM, IDS, IPS, 방화벽)를 운영해야 서비스 이용 가능",
+    "중소기업 통합보안장비와 기술지킴센터 간 통신 불능일 경우에는 서비스 이용 불가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c8dfcadea919c50c",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "중소기업기술지킴서비스지원",
   "howToApply": [
-    "기타 온라인신청"
+    "가입 신청서 작성",
+    "팩스(02-3489-7053) 또는 이메일(monitor@kaits-info.or.kr)로 기술 지킴센터에 신청"
   ],
   "id": "gov24-PTR000051679",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +59,10 @@
   "sourceId": "PTR000051679",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "중소벤처기업부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 보안관제서비스 제공",
-    "신청 기간: 상시신청"
+    "중소벤처기업부는 중소·중견기업을 대상으로 중소기업기술지킴서비스 지원 사업을 상시 신청받고 있습니다.",
+    "보안관제서비스, 내부정보유출방지서비스, 악성코드탐지서비스, 랜섬웨어탐지서비스 등을 제공합니다.",
+    "기술 지킴서비스 신청서를 작성하여 팩스 또는 이메일로 신청할 수 있습니다."
   ],
   "title": "중소기업기술지킴서비스 지원",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

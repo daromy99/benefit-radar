@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 종로구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,21 +16,30 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "아동학대신고접수된 가구의 가족구성원",
-    "아동학대판단회의를 통해 대상자 선정"
+    "아동학대신고접수된 가구의 가족구성원"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f7cf59f5df963795",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "신청은 불필요하며, 아동학대 신고접수된 가구 중 아동학대 판단회의를 통해 대상자로 선정됩니다.",
+      "q": "어떻게 신청하나요?"
+    },
+    {
+      "a": "아동학대사건 발생 가구의 가구원에 대한 심리검사, 상담, 치료 서비스가 제공됩니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "학대피해아동마음건강지킴이사업",
   "howToApply": [
+    "아동학대 신고접수된 가구 중 아동학대 판단회의를 통해 대상자 선정",
     "신청불필요"
   ],
   "id": "gov24-300000000166",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +59,10 @@
   "sourceId": "300000000166",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 종로구에서 안내하는 지원사업입니다.",
-    "지원 내용: 아동학대사건 발생 가구의 가구원에 대한 심리검사, 상담, 치료 서비스 제공",
-    "신청 기간: 신청불필요"
+    "서울특별시 종로구에서 학대피해아동 마음건강지킴이 사업을 지원합니다.",
+    "아동학대사건 발생 가구의 가구원을 대상으로 심리검사, 상담, 치료 서비스를 제공합니다.",
+    "아동학대 신고접수된 가구 중 아동학대 판단회의를 거쳐 대상자가 선정되므로 별도의 신청은 불필요합니다."
   ],
   "title": "학대피해아동 마음건강지킴이 사업",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

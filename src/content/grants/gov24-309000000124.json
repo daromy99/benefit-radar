@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 도봉구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,27 @@
     "headline": "○ 임신초기검사(모성검사) 시행"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "임신확인증",
+    "임산부 수첩"
+  ],
   "eligibility": [
     "관내 임산부 및 영유아"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "3a7da904355023c4",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "여성과어린이건강증진지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "임신기초검사, 기형아검사 등은 보건소 방문신청 또는 전화상담",
+    "모자건강증진교실은 온라인 신청 또는 전화 상담"
   ],
   "id": "gov24-309000000124",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +55,10 @@
   "sourceId": "309000000124",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 도봉구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 임신초기검사(모성검사) 시행",
-    "신청 기간: 상시신청"
+    "서울특별시 도봉구에서 관내 임산부와 영유아를 위한 여성과 어린이 건강증진 지원사업을 상시 신청받습니다.",
+    "임신초기검사, 쿼드검사 및 출산준비교실과 육아교실 등의 모자건강프로그램이 지원됩니다.",
+    "신청 자격과 구비 서류는 공식 공고에서 최종 확인하시기 바랍니다."
   ],
   "title": "여성과 어린이 건강증진 지원",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

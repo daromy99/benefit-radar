@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 은평구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,30 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "안심이 앱을 가입한 서울시에 거주하는 누구나 이용할 수 있습니다."
+    "안심이 앱을 가입한 서울시에 거주하는 누구나"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4502548de5b342fb",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "긴급신고, 안심귀가 모니터링, 안심귀가 스카우트, 안심귀가택시 서비스를 이용할 수 있습니다.",
+      "q": "어떤 서비스를 이용할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "24시간여성안심망안심이운영",
   "howToApply": [
-    "직접입력"
+    "스마트폰 앱스토어(플레이스토어)에서 '서울시 안심이' 또는 '안심이' 검색 후 다운로드",
+    "앱 실행하여 회원가입"
   ],
   "id": "gov24-311000000155",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +58,10 @@
   "sourceId": "311000000155",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 은평구에서 안내하는 지원사업입니다.",
-    "지원 내용: 스마트폰 앱을 區(구) 통합관제센터에 연계하여 여성의 위기상황 시 실시간 모니터링으로 사용자의 위기상황 극복을 지원하는 여성안심망 안심이 시스템을 운영합니다.",
-    "신청 기간: 상시신청"
+    "서울특별시 은평구에서 24시간 여성안심망 '안심이'를 운영합니다.",
+    "스마트폰 앱을 통해 위기상황 시 실시간 모니터링 및 지원을 받을 수 있습니다.",
+    "서울시에 거주하고 안심이 앱에 가입한 누구나 이용 가능합니다."
   ],
   "title": "24시간 여성안심망 「안심이」운영",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

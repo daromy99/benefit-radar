@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 마포구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,18 +18,29 @@
   "eligibility": [
     "사망일 현재 마포구에 주민등록을 둔 국가보훈대상자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4b5d052376b50653",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "장례용품(250인분), 영정바구니 1개, 마포구 근조기, 장례도우미 1일을 지원합니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국가보훈대상자장례서비스",
   "howToApply": [
-    "직접입력"
+    "평일 09~18시: 복지정책과(☎02-3153-8807) 유선신청",
+    "야간, 주말, 휴일: 당직실(☎02-3153-8100) 유선신청",
+    "신청 당일 중 계약된 업체를 통해 장례용품 등 서비스 지원"
   ],
   "id": "gov24-313000000148",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +59,10 @@
   "sourceId": "313000000148",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 마포구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 장례용품(250인분)",
-    "신청 기간: 상시신청"
+    "사망일 현재 마포구에 주민등록을 둔 국가보훈대상자를 위한 장례서비스 지원사업입니다.",
+    "장례용품 250인분, 영정바구니 1개, 마포구 근조기, 장례도우미 1일을 지원합니다.",
+    "마포구청으로 유선 신청할 수 있으며 상시 신청이 가능합니다."
   ],
   "title": "국가보훈대상자 장례서비스",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

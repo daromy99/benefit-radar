@@ -1,10 +1,10 @@
 {
   "agency": "중소벤처기업부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,24 @@
     "headline": "장애인기업의 제품과 관심분야에 따른 맞춤형 입찰정보를 제공"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "장애인기업확인서"
+  ],
   "eligibility": [
     "장애인기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "8d4183b84daff6ef",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인기업판로지원시스템운영",
   "howToApply": [
-    "직접입력"
+    "온라인 신청"
   ],
   "id": "gov24-142100000018",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +50,10 @@
   "sourceId": "142100000018",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "중소벤처기업부에서 안내하는 지원사업입니다.",
-    "지원 내용: 장애인기업의 제품과 관심분야에 따른 맞춤형 입찰정보를 제공",
-    "신청 기간: 연중수시"
+    "중소벤처기업부에서 장애인기업 판로지원시스템을 연중 수시로 운영합니다.",
+    "장애인기업의 제품과 관심분야에 따른 맞춤형 입찰정보를 제공합니다.",
+    "온라인을 통해 신청할 수 있습니다."
   ],
   "title": "장애인기업 판로지원시스템 운영",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

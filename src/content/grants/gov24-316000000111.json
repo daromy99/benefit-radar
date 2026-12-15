@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 구로구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,25 +16,37 @@
     "headline": "○ 65세 이상 기초생활수급자 및 차상위계층 홀몸 어르신에게 주2회 이상 음료 제공 (한달 30개~ 31개 제공)"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "신청서"
+  ],
   "eligibility": [
-    "아래의 기준을 동시에 충족하여야 함",
     "65세 이상 단독 가구",
     "국민기초생활보장수급권자(생계,의료,주거급여) 및 차상위계층",
     "타 재가서비스 미 이용자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c8a5c00a0e6bfe2b",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "주 2회 이상, 한 달에 30개~31개가 제공됩니다.",
+      "q": "음료는 얼마나 제공되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "홀몸어르신사랑의음료지원",
   "howToApply": [
-    "방문신청"
+    "관할 주민센터 방문 신청",
+    "주민센터에서 방문 상담을 통해 대상자 적격 여부 및 홀몸 여부 등 판단"
   ],
   "id": "gov24-316000000111",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +65,10 @@
   "sourceId": "316000000111",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 구로구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 65세 이상 기초생활수급자 및 차상위계층 홀몸 어르신에게 주2회 이상 음료 제공 (한달 30개~ 31개 제공)",
-    "신청 기간: 상시신청"
+    "구로구에서 65세 이상 홀몸 어르신을 대상으로 사랑의 음료를 지원합니다.",
+    "기초생활수급자 또는 차상위계층에 해당하며 타 재가서비스를 이용하지 않아야 합니다.",
+    "주 2회 이상, 한 달에 30개에서 31개의 음료를 제공합니다."
   ],
   "title": "홀몸 어르신 사랑의 음료 지원",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "해양수산부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,40 @@
     "headline": "○ (해양문화체험프로그램) 해양영토(바닷길, 해양관련 시설 등) 방문(공모 선정)"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "초, 중, 고등학생 및 대학생, 일반인"
+  "documents": [
+    "(해양문화나눔) 기초생활수급증명서 등 사회적 배려층 확인 자료",
+    "(해양문화대장정) 자기소개서",
+    "(해양문화대장정) 참가자격 재학여부 확인 증명서",
+    "(해양문화대장정) 가점 관련 서류(국가유공자 후손, 사회적 배려층 관련 서류 등)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "초, 중, 고등학생",
+    "대학생",
+    "일반인"
+  ],
+  "enrichedHash": "4f06d066f786ae13",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "수시로 신청할 수 있습니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "한국해양재단 홈페이지를 통한 온라인 접수 및 오프라인 접수가 가능합니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "해양문화행사및해양영토대장정",
   "howToApply": [
-    "기타 온라인신청"
+    "참가신청서를 작성하여 제출합니다.",
+    "온라인(한국해양재단 홈페이지) 또는 오프라인으로 접수합니다.",
+    "외부전문가 심사(민간위원 5명 내외)를 통해 수혜자로 선정됩니다."
   ],
   "id": "gov24-119200000176",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +66,10 @@
   "sourceId": "119200000176",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "해양수산부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ (해양문화체험프로그램) 해양영토(바닷길, 해양관련 시설 등) 방문(공모 선정)",
-    "신청 기간: 수시"
+    "해양수산부에서 주관하는 해양문화행사 및 해양영토 대장정 사업입니다.",
+    "초·중·고등학생, 대학생, 일반인을 대상으로 해양영토 방문 체험을 지원합니다.",
+    "참가신청서 제출 후 외부전문가 심사를 거쳐 사업 수혜자를 선정합니다."
   ],
   "title": "해양문화행사 및 해양영토 대장정",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

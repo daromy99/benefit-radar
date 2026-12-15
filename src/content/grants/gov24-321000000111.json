@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 서초구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,22 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "미취학아동, 서초구 만5~6세 아동"
+    "미취학아동",
+    "서초구 만5~6세 아동"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "0094aa6059a2e7c2",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "미취학아동구강관리지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "보건소: 거주지 관할 보건소 방문"
   ],
   "id": "gov24-321000000111",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +50,10 @@
   "sourceId": "321000000111",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 서초구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 개인 및 단체 대상자 충치예방을 위한 불소도포",
-    "신청 기간: 상시신청"
+    "서초구에서 미취학아동을 대상으로 구강관리 지원 사업을 운영합니다.",
+    "개인 및 단체 대상자에게 충치 예방을 위한 불소도포를 지원합니다.",
+    "신청은 상시 가능하며 거주지 관할 보건소를 방문하여 접수합니다."
   ],
   "title": "미취학아동 구강관리 지원",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

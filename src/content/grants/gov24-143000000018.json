@@ -1,10 +1,10 @@
 {
   "agency": "지식재산처",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,24 +14,35 @@
     "headline": "○ 기업이 필요로 하는 IP를 발굴하여 거래하는 중개역할 수행"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "지원 대상 : 기술이전을 필요로 하는 국내 기업",
-    "연령 기준 없음",
-    "소득 인정액 기준 없음"
+  "documents": [
+    "지원신청서",
+    "기업신용-개인정보의 제공 및 활용 동의서 등 첨부서류"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "기술이전을 필요로 하는 국내 기업"
+  ],
+  "enrichedHash": "275dbf2a6adbb25a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "기업이 필요로 하는 IP를 발굴하여 거래하는 중개 역할 수행 및 기업이 거래 IP를 활용할 수 있도록 컨설팅을 지원합니다.",
+      "q": "지원 내용에는 어떤 것이 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지식재산거래지원특허기술거래중개서비스지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "방문 접수: 서울 역삼 한국발명진흥회 지식재산거래소",
+    "온라인 접수: IP-Market"
   ],
   "id": "gov24-143000000018",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +61,10 @@
   "sourceId": "143000000018",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "지식재산처에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 기업이 필요로 하는 IP를 발굴하여 거래하는 중개역할 수행",
-    "신청 기간: 상시신청"
+    "지식재산거래 지원 사업은 기술이전을 필요로 하는 국내 기업을 대상으로 합니다.",
+    "기업이 필요로 하는 IP를 발굴하여 거래하는 중개 역할과 활용 컨설팅을 지원합니다.",
+    "상시신청이 가능하며 방문 또는 온라인으로 접수할 수 있습니다."
   ],
   "title": "지식재산거래 지원(특허기술 거래 중개 서비스 지원)",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

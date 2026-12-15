@@ -1,10 +1,10 @@
 {
   "agency": "중소벤처기업부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,25 @@
   "benefitTypes": [
     "startup"
   ],
-  "documents": [],
+  "documents": [
+    "사업 참여신청서 등"
+  ],
   "eligibility": [
     "국내 중소벤처기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4d2e95a9ef4deb5b",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "해외인력취업매칭지원",
   "howToApply": [
-    "기타 온라인신청"
+    "잡코리아 KTC관(https://www.jobkorea.co.kr/Theme/KTC-partners) 접속",
+    "참여기업 신청하기"
   ],
   "id": "gov24-142100000059",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "142100000059",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "중소벤처기업부에서 안내하는 지원사업입니다.",
-    "지원 내용: 국내 중소벤처기업의 IT 개발 인력난 해소를 위해, 베트남의 우수한 SW 개발자와의 채용매칭 지원함으로써 기업의 인건비 부담 완화",
-    "신청 기간: 상시신청"
+    "국내 중소벤처기업의 IT 개발 인력난 해소를 지원합니다.",
+    "베트남의 우수한 SW 개발자와의 채용매칭을 지원하여 인건비 부담을 완화합니다.",
+    "상시 신청이 가능합니다."
   ],
   "title": "해외인력 취업매칭 지원",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

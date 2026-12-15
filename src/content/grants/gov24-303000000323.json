@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 성동구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,33 @@
     "headline": "- 성동구민을 위한 실내공기질 대여 서비스"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "성동구민(생활권자 포함)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "dcac8a398d25038c",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "최대 7일, 1천원(1박)입니다.",
+      "q": "대여 기간과 비용은 어떻게 되나요?"
+    },
+    {
+      "a": "(초)미세먼지, 이산화단소, 총휘발성유기화합물, 온습도를 측정할 수 있습니다.",
+      "q": "어떤 항목을 측정할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "실내공기질측정기대여",
   "howToApply": [
-    "방문신청"
+    "성동구공유센터 방문접수"
   ],
   "id": "gov24-303000000323",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +59,10 @@
   "sourceId": "303000000323",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 성동구에서 안내하는 지원사업입니다.",
-    "지원 내용: - 성동구민을 위한 실내공기질 대여 서비스",
-    "신청 기간: 상시신청"
+    "성동구민을 위한 실내공기질 측정기 대여 서비스를 제공합니다.",
+    "초미세먼지, 이산화탄소, 총휘발성유기화합물, 온습도 등을 측정할 수 있습니다.",
+    "상시신청 가능하며 성동구공유센터에서 방문 접수합니다."
   ],
   "title": "실내공기질 측정기 대여",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

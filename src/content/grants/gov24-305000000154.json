@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 동대문구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,23 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "관내 소재 초중고교 학생 및 관내 거주 학생"
+    "관내 소재 초중고교 학생",
+    "관내 거주 학생"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "2495d98795746e6a",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "자기주도학습컨설팅",
   "howToApply": [
-    "기타 온라인신청"
+    "동대문구청 홈페이지 접속",
+    "교육정보 > 교육비전센터 > 자기주도학습상담안내 순으로 이동",
+    "온라인신청 및 확인 메뉴를 통해 신청"
   ],
   "id": "gov24-305000000154",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +51,10 @@
   "sourceId": "305000000154",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 동대문구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 자기주도 학습능력 향상을 위한 검사진행",
-    "신청 기간: 상시신청"
+    "동대문구에서 관내 학생들을 대상으로 자기주도학습 컨설팅을 지원합니다.",
+    "MBTI, MLST, HOLLAND, U&I 등의 검사가 진행됩니다.",
+    "상시로 신청할 수 있습니다."
   ],
   "title": "자기주도학습 컨설팅",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

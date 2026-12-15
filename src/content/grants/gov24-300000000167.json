@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 종로구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,21 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "아동학대사건 신고,접수된 피해아동"
+    "아동학대사건 신고, 접수된 피해아동"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c94269c14e375889",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "학대피해아동의료비지원",
   "howToApply": [
-    "신청불필요"
+    "신청 불필요",
+    "아동학대 현장조사 및 학대판단회의를 통해 대상자 선정"
   ],
   "id": "gov24-300000000167",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -49,10 +50,10 @@
   "sourceId": "300000000167",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 종로구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○서비스 목적: 학대피해아동 의료비 지원",
-    "신청 기간: 신청불필요"
+    "아동학대사건으로 신고 및 접수된 피해아동을 대상으로 합니다.",
+    "학대사건으로 인한 의료비, 진단비, 검사비를 지원합니다.",
+    "별도의 신청 없이 현장조사와 학대판단 회의를 통해 대상자를 선정합니다."
   ],
   "title": "학대피해아동 의료비 지원",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

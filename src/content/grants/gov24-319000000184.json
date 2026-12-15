@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 동작구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,23 +16,38 @@
     "headline": "신체적·정신적 질병·장애가 있어 거동불편하거나, 가정 내 대형세탁물 세탁이 어려운 어르신 가구 대상으로 원스톱(수거, 세탁, 배달) 지원"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "어르신 효도세탁 서비스 신청서"
+  ],
   "eligibility": [
     "관내 거동불편한 만 65세 이상 어르신",
-    "※ 기초생활수급자, 차상위계층, 노인맞춤돌봄서비스, 동사례관리대상자 등"
+    "관내 취약계층(기초생활수급자, 차상위) 어르신",
+    "노인맞춤돌봄서비스 대상자",
+    "장기요양등급자",
+    "동사례관리 대상자(독거, 고령부부)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "8ef2cadfb0679477",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "연간 1가구당 10만원 한도 내에서 이불, 패딩, 러그, 커튼 한정 대형세탁품목의 수거·세탁·배달 원스톱 서비스를 제공합니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "효도세탁서비스",
   "howToApply": [
-    "방문신청||직접입력"
+    "방문 신청",
+    "유선 신청"
   ],
   "id": "gov24-319000000184",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +66,10 @@
   "sourceId": "319000000184",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 동작구에서 안내하는 지원사업입니다.",
-    "지원 내용: 신체적·정신적 질병·장애가 있어 거동불편하거나, 가정 내 대형세탁물 세탁이 어려운 어르신 가구 대상으로 원스톱(수거, 세탁, 배달) 지원",
-    "신청 기간: 상시신청"
+    "서울특별시 동작구에서 거동이 불편한 어르신 가구를 대상으로 효도세탁 서비스를 지원합니다.",
+    "연간 1가구당 10만원 한도 내에서 대형세탁물 수거, 세탁, 배달의 원스톱 서비스를 제공합니다.",
+    "상시 신청이 가능하며 방문 또는 유선으로 신청하실 수 있습니다."
   ],
   "title": "동작구 효도세탁 서비스",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

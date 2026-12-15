@@ -1,10 +1,10 @@
 {
   "agency": "중소벤처기업부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,30 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업 기본법 제2조 제1항에 따른 중소기업"
+    "중소기업 기본법 제2조 제1항에 따른 중소기업",
+    "신청기업 중 선정심의위원회를 통해 선정된 기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "752fa8b3f66efb57",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "최대 45만원 한도에서 손해액 산정 소요 비용의 50~90%를 지원하며(부가세 별도 부담), 법원으로부터 피해기업으로 인정된 경우는 100% 지원합니다.",
+      "q": "지원 금액과 비율은 어떻게 되나요?"
+    },
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "중소기업손해액산정지원사업",
   "howToApply": [
-    "기타 온라인신청"
+    "온라인(ultari.go.kr)을 통해 신청"
   ],
   "id": "gov24-142100000042",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +60,10 @@
   "sourceId": "142100000042",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "중소벤처기업부에서 안내하는 지원사업입니다.",
-    "지원 내용: 피해 중소기업을 대상으로 최대 45만원 한도에서 손해액 산정에 소요되는 비용의 50~90% 지원(부가세 별도 부담)",
-    "신청 기간: 상시신청"
+    "중소벤처기업부에서 피해 중소기업을 대상으로 손해액 산정 비용을 지원합니다.",
+    "최대 45만원 한도 내에서 소요 비용의 50~90%를 지원하며, 법원 인정 기업은 100% 지원합니다.",
+    "상시 신청이 가능하며 온라인(ultari.go.kr)을 통해 접수합니다."
   ],
   "title": "중소기업 손해액 산정 지원사업",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 광진구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,24 +14,41 @@
     "headline": "○ 자전거 무료 에어(AIR) 세척 셀프서비스"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "­ 대 상 : 광진구민",
-    "­ 세척대상 : 일반자전거, 산악자전거(MTB), 유아용 자전거 등",
-    "※ 제외대상 : 전기자전거, 전동킥보드, 고가자전거 등"
+  "documents": [
+    "신분증"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "eligibility": [
+    "광진구민"
+  ],
+  "enrichedHash": "9d5daa79335e256a",
+  "exclusions": [
+    "전기자전거",
+    "전동킥보드",
+    "고가자전거 등"
+  ],
+  "faq": [
+    {
+      "a": "무료입니다.",
+      "q": "이용 요금은 얼마인가요?"
+    },
+    {
+      "a": "09:00 ~ 18:00이며, 연중(법정공휴일 휴무) 운영됩니다.",
+      "q": "운영 시간은 어떻게 되나요?"
+    },
+    {
+      "a": "자전거종합서비스센터(구의강변로 84 구의공원 앞)에서 이용할 수 있습니다.",
+      "q": "어디서 이용할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "자전거무료에어air세척셀프서비스",
   "howToApply": [
-    "방문신청"
+    "자전거종합서비스센터 방문 이용"
   ],
   "id": "gov24-304000000197",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +67,10 @@
   "sourceId": "304000000197",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 광진구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 자전거 무료 에어(AIR) 세척 셀프서비스",
-    "신청 기간: 상시신청"
+    "광진구민을 위한 자전거 무료 에어 세척 셀프 서비스가 상시 운영됩니다.",
+    "일반자전거, 산악자전거(MTB), 유아용 자전거 등을 직접 세척할 수 있습니다.",
+    "자전거종합서비스센터에 방문하여 이용하실 수 있습니다."
   ],
   "title": "자전거 무료 에어(AIR) 세척 셀프 서비스",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

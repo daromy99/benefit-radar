@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 은평구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,39 @@
     "headline": "물품 공유로 인한 공유촉진 활성화"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "은평구민 및 관할 동 거주민"
+  "documents": [
+    "신분증"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "은평구민",
+    "관할 동 거주민"
+  ],
+  "enrichedHash": "e5efff9f6b421378",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "전동드릴, 톱, 그라인더 등을 대여할 수 있습니다.",
+      "q": "어떤 공구를 빌릴 수 있나요?"
+    },
+    {
+      "a": "무료로 제공됩니다.",
+      "q": "대여 비용은 얼마인가요?"
+    },
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "생활공구무료대여서비스",
   "howToApply": [
-    "방문신청||직접입력"
+    "관할 동 주민센터 방문",
+    "행정안전부 공유누리 사이트(www.eshare.go.kr) 접속 후 신청"
   ],
   "id": "gov24-311000000135",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +65,10 @@
   "sourceId": "311000000135",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 은평구에서 안내하는 지원사업입니다.",
-    "지원 내용: 물품 공유로 인한 공유촉진 활성화",
-    "신청 기간: 상시신청"
+    "은평구민과 관할 동 거주민을 대상으로 생활공구 무료대여 서비스를 상시 운영합니다.",
+    "은평구 16개동 주민센터의 공구도서관을 통해 전동드릴, 톱, 그라인더 등을 무료로 빌릴 수 있습니다.",
+    "관할 동 주민센터를 방문하거나 행정안전부 공유누리 사이트에서 신청할 수 있습니다."
   ],
   "title": "생활공구 무료대여 서비스",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

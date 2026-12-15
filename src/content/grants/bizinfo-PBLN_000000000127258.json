@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127258",
   "audiences": [
@@ -18,20 +18,33 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "광주광역시 관내 사업자등록증을 보유한 중소 제조업체",
+    "직접생산확인증명서 또는 공장등록증을 보유한 중소 제조업체(생산제품 사진 첨부)",
+    "기업에서 직접 생산한 상품(OEM제품 제외)의 입점을 희망하는 중소 제조업체",
+    "온라인몰 판매에 적합한 제품 입점을 희망하는 중소 제조업체",
+    "26년 이전 온라인 입점기업 중 입점을 희망하는 중소 제조업체(중복 지원 가능) 등"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "855e373b3dda4a50",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시 접수입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "지마켓(옥션), 롯데온, 11번가, 우체국쇼핑 등 쇼핑몰 진출을 지원합니다.",
+      "q": "어떤 쇼핑몰 진출을 지원하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전남광주중소기업온라인몰입점지원사업참여기업모집변경공고",
   "howToApply": [
     "온라인 접수 (전남광주통합특별시 기업지원시스템)"
   ],
   "id": "bizinfo-PBLN_000000000127258",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +64,10 @@
   "sourceId": "PBLN_000000000127258",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127258",
   "summary3": [
-    "전남광주통합특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: 광주광역시에서는 지역 중소기업의 제품 판매 활성화, 신 유통망 구축 및 홍보를 위해 유명 디지털플랫폼 입점 지원사업을 추진하오니, 지마켓(옥션), 롯데온, 11번가, 우체국쇼핑 등 쇼핑몰 진출을 희망하는 기업은 신청하여 주시기 바랍니다.",
-    "신청 기간: 상시 접수"
+    "전남광주통합특별시에서 지역 중소기업의 온라인몰 입점 지원사업 참여기업을 모집합니다.",
+    "지마켓, 롯데온, 11번가, 우체국쇼핑 등 유명 디지털플랫폼 입점을 지원합니다.",
+    "기획전 개설, 배너 노출, 할인쿠폰 프로모션, 입점 교육 등을 지원합니다."
   ],
   "title": "[전남광주] 2026년 중소기업 온라인몰 입점 지원사업 참여기업 모집 변경 공고",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

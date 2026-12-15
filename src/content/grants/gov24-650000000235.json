@@ -1,10 +1,10 @@
 {
   "agency": "제주특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,33 @@
   "benefitTypes": [
     "startup"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "자전거 이용자 누구나"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "3b81e6573121b3a7",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "07시 ~ 24시입니다.",
+      "q": "운영 시간이 어떻게 되나요?"
+    },
+    {
+      "a": "별도 신청 불필요입니다.",
+      "q": "신청 방법이 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "공공자전거스테이션운영",
   "howToApply": [
-    "신청불필요"
+    "별도 신청 불필요"
   ],
   "id": "gov24-650000000235",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +61,10 @@
   "sourceId": "650000000235",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "제주특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 공공자전거 대여 서비스 제공",
-    "신청 기간: 상시신청"
+    "제주특별자치도에서 공공자전거 스테이션 운영 사업을 안내합니다.",
+    "자전거 이용자 누구나 상시 신청 없이 공공자전거 대여 서비스를 이용할 수 있습니다.",
+    "운영 시간은 07시부터 24시까지이며 다양한 위치에 스테이션이 마련되어 있습니다."
   ],
   "title": "공공자전거 스테이션 운영",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

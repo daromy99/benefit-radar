@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 강북구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,28 @@
     "headline": "○ 대상 : 강북구 거주 65세 이상 저소득 독거노인(기초생활수급자, 차상위), 장애정도가 심한 장애인"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "강북구 거주 65세 이상 저소득 독거노인(기초생활수급자, 차상위), 장애정도가 심한 장애인"
+  "documents": [
+    "세탁서비스 신청서",
+    "장애인-복지카드",
+    "독거노인-신분증"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "강북구 거주 65세 이상 저소득 독거노인(기초생활수급자, 차상위)",
+    "장애정도가 심한 장애인"
+  ],
+  "enrichedHash": "15d6fe5fed8992ed",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "찾아가는맞춤형세탁서비스",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 동주민센터 방문신청",
+    "신청인이 직접 세탁소에 수거요청(지원여부 확인)"
   ],
   "id": "gov24-308000000114",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +56,10 @@
   "sourceId": "308000000114",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 강북구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 대상 : 강북구 거주 65세 이상 저소득 독거노인(기초생활수급자, 차상위), 장애정도가 심한 장애인",
-    "신청 기간: 상시신청"
+    "강북구에 거주하는 65세 이상 저소득 독거노인과 장애정도가 심한 장애인을 대상으로 찾아가는 맞춤형 세탁서비스를 지원합니다.",
+    "이불 등 대형세탁물을 무료로 이용할 수 있습니다.",
+    "주소지 관할 동주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "찾아가는 맞춤형 세탁서비스",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

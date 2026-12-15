@@ -1,10 +1,10 @@
 {
   "agency": "산업통상부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126552",
   "audiences": [
@@ -18,9 +18,11 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "중소기업",
+    "중견기업",
+    "첨단소재부품산업(지능형로봇·첨단제조장비·전장시스템·정밀 소재·부품 등) 관련 중소·중견기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a183644d8e6f3a04",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
@@ -29,9 +31,9 @@
     "이메일 접수 (kimgu@kiro.re.kr)"
   ],
   "id": "bizinfo-PBLN_000000000126552",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +52,10 @@
   "sourceId": "PBLN_000000000126552",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126552",
   "summary3": [
-    "산업통상부에서 안내하는 지원사업입니다.",
-    "지원 내용: 2026년도 산업통상부 산업혁신기반구축사업으로 추진 중인 「제조 특화 온디바이스 AI 기반 자율제조 실증 기반 구축사업」의 기업지원 프로그램(애로기술 지원)을 아래와 같이 안내하오니, 해당 프로그램 참여를 희망하는 중소ㆍ중견기업의 많은 신청 바랍니다.",
-    "신청 기간: 상시 접수"
+    "산업통상부에서 중소·중견기업을 대상으로 제조 특화 온디바이스 AI 기반 자율제조 실증 기반 구축사업의 애로기술 지원 수혜기업을 상시 모집합니다.",
+    "첨단소재부품산업 관련 중소·중견기업을 대상으로 온디바이스 AI 현장 적용 애로기술진단 및 맞춤형 기술지도를 500만원 이내로 지원합니다.",
+    "지원을 희망하는 기업은 이메일(kimgu@kiro.re.kr)을 통해 상시 접수할 수 있습니다."
   ],
   "title": "2026년 산업혁신기반구축사업 제조 특화 온디바이스 AI 기반 자율제조 실증 기반 구축사업 기업지원 프로그램(애로기술 지원) 수혜기업 상시모집 공고",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

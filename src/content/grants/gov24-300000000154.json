@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 종로구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,24 @@
     "headline": "○ 종로 복지등기 우편사업"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "복지 사각지대 위기 의심가구"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "9b0e8eeb17dc336d",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "종로복지등기우편사업",
   "howToApply": [
-    "신청불필요"
+    "해당 서비스는 신청없이 자격대상자에게 자동적으로 제공됩니다."
   ],
   "id": "gov24-300000000154",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +50,10 @@
   "sourceId": "300000000154",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 종로구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 종로 복지등기 우편사업",
-    "신청 기간: 연중"
+    "종로 복지등기 우편사업은 복지 사각지대 위기 의심가구를 지원하기 위한 사업입니다.",
+    "집배원이 복지사업 안내정보가 담긴 등기우편을 배달하며 해당 가구의 상황을 파악해 지자체에 전달합니다.",
+    "본 서비스는 별도의 신청 없이 자격대상자에게 자동으로 제공됩니다."
   ],
   "title": "종로 복지등기 우편사업",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 종로구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,24 @@
     "headline": "○ 기간 : 연중"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "부모 및 보호자 신분증"
+  ],
   "eligibility": [
     "만 12세 이하 어린이"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f12cc75e7c8c957b",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "어린이국가예방접종지원",
   "howToApply": [
-    "신청불필요"
+    "별도의 신청 없이 지정 의료기관 및 보건소 방문"
   ],
   "id": "gov24-300000000135",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -49,10 +51,10 @@
   "sourceId": "300000000135",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 종로구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 기간 : 연중",
-    "신청 기간: 신청 없이 지정 의료기관 및 보건소 방문"
+    "만 12세 이하 어린이를 대상으로 국가필수예방접종 19종을 지원합니다.",
+    "주소지와 상관없이 전국 지정 의료기관 및 보건소에서 연중 무료로 받을 수 있습니다.",
+    "별도의 신청 절차 없이 자격대상자에게 자동으로 제공됩니다."
   ],
   "title": "어린이 국가예방접종 지원",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

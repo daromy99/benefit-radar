@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 영등포구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,33 @@
     "headline": "○ EM(유용 미생물) 발효액 보급"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "영등포구 거주 주민"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "6289e0c113b66af2",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "동 주민센터에 방문하여 신청 후 수령할 수 있습니다.",
+      "q": "어떻게 신청하고 받나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "em유용미생물발효액무상배부",
   "howToApply": [
-    "방문신청"
+    "동 주민센터에 방문하여 신청 후 수령"
   ],
   "id": "gov24-318000000409",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +59,10 @@
   "sourceId": "318000000409",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 영등포구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ EM(유용 미생물) 발효액 보급",
-    "신청 기간: 상시신청"
+    "영등포구 거주 주민을 대상으로 EM(유용 미생물) 발효액을 무상으로 배부합니다.",
+    "신청 기간은 상시 신청으로 진행됩니다.",
+    "동 주민센터에 방문하여 신청한 뒤 수령할 수 있습니다."
   ],
   "title": "EM(유용 미생물)발효액 무상 배부",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

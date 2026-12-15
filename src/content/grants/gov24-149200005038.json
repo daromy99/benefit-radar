@@ -1,10 +1,10 @@
 {
   "agency": "고용노동부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -17,23 +17,30 @@
     "headline": "○ 사용 기간 "
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "가족의 질병, 사고, 노령, 또는 자녀의 양육으로 긴급하게 돌봄이 필요한 가족*이 있는 근로자",
-    "조부모, 부모, 배우자, 배우자의 부모, 자녀, 손자녀"
+  "documents": [
+    "신청서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "가족의 질병, 사고, 노령, 또는 자녀의 양육으로 긴급하게 돌봄이 필요한 가족이 있는 근로자",
+    "대상 가족 범위: 조부모, 부모, 배우자, 배우자의 부모, 자녀, 손자녀"
+  ],
+  "enrichedHash": "7c71d725953c6c30",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "연간 최장 10일(연장되는 경우 20일이며, 한부모근로자는 25일)까지 사용할 수 있습니다.",
+      "q": "가족돌봄휴가는 연간 며칠까지 사용할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "가족돌봄휴가제도",
   "howToApply": [
-    "신청불필요"
+    "가족돌봄휴가를 사용하려는 날, 돌보는 대상 가족의 성명·생년월일, 가족돌봄휴가 신청 연월일, 신청인 등에 대한 사항을 적은 문서를 사업주에게 제출"
   ],
   "id": "gov24-149200005038",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +59,10 @@
   "sourceId": "149200005038",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "고용노동부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 사용 기간 ",
-    "신청 기간: 상시신청"
+    "가족의 질병, 사고, 노령 또는 자녀의 양육으로 긴급하게 돌봄이 필요한 근로자를 위한 제도입니다.",
+    "연간 최장 10일(연장 시 20일, 한부모근로자는 25일)의 가족돌봄휴가를 1일 단위로 사용할 수 있습니다.",
+    "상시 신청이 가능하며 신청서를 작성하여 사업주에게 제출하면 됩니다."
   ],
   "title": "가족돌봄휴가 제도",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

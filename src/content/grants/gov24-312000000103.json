@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 서대문구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,29 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "등록장애인(서대문구 주민 우선)"
+    "등록장애인 (서대문구 주민 우선)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7a7203731dfe2b47",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "서대문햇살아래장애인자립생활센터에 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인동료상담지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청 (서대문햇살아래장애인자립생활센터 신청, 문의: 02-720-6698)"
   ],
   "id": "gov24-312000000103",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +57,10 @@
   "sourceId": "312000000103",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 서대문구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 장애인 동료 간 상담을 진행함",
-    "신청 기간: 상시신청"
+    "서울특별시 서대문구에서 장애인 동료 상담 지원 사업을 상시 신청받습니다.",
+    "등록장애인을 대상으로 하며 서대문구 주민을 우선 지원합니다.",
+    "방문 신청으로 접수하며, 서대문햇살아래장애인자립생활센터로 문의하면 됩니다."
   ],
   "title": "장애인 동료 상담 지원",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

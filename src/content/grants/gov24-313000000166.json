@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 마포구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,24 +16,28 @@
     "headline": "○ 무료법률상담서비스"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "상담대상자",
-    "서울특별시 시민, 상공인, 직장인 등 서울특별시에 주소 및 거소를 둔 사람",
-    "'국민기초생활보장법'에 의한 수급권자, 장애인 및 소년소녀가장 등 저소득층 시민에 대해서는 상담을 우선적으로 실시"
+  "documents": [
+    "개인정보수집동의서 (동 주민센터 직접 방문 시)",
+    "법률 상담카드 (동 주민센터 직접 방문 시)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "서울특별시 시민, 상공인, 직장인 등 서울특별시에 주소 및 거소를 둔 사람",
+    "국민기초생활보장법에 의한 수급권자, 장애인 및 소년소녀가장 등 저소득층 시민 (상담 우선 실시)"
+  ],
+  "enrichedHash": "e255b5bb469fb90c",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "마을법무사상담",
   "howToApply": [
-    "기타 온라인신청||방문신청||직접입력"
+    "방문 신청: 동 주민센터 직접 방문",
+    "온라인 신청: 서울특별시 법무행정서비스(https://legal.seoul.go.kr/legal/front/main.html)에서 상담예약",
+    "유선 신청: 동 주민센터로 전화 예약"
   ],
   "id": "gov24-313000000166",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +56,10 @@
   "sourceId": "313000000166",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 마포구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 무료법률상담서비스",
-    "신청 기간: 상시신청"
+    "마포구는 서울시민과 상공인, 직장인을 대상으로 무료법률상담서비스를 제공합니다.",
+    "출생, 상속, 부동산 등기, 파산 등 다양한 분야의 법률 상담을 받을 수 있습니다.",
+    "동 주민센터 방문, 서울특별시 법무행정서비스 온라인 예약, 유선으로 상시 신청이 가능합니다."
   ],
   "title": "마을법무사 상담",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

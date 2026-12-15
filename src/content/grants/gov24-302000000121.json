@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 용산구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,20 +19,36 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "용산구민, 용산구 소재 사업자(근로자), 건축주 용산구청 직원 등"
+    "용산구민",
+    "용산구 소재 사업자 및 근로자",
+    "건축주",
+    "용산구청 직원 등"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "ff732c6618cbd398",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "대면상담은 법률, 세무, 건축, 부동산, 법무 5가지 분야가 가능하며, 온라인상담은 법률, 세무 2가지 분야가 가능합니다.",
+      "q": "어떤 분야의 상담을 받을 수 있나요?"
+    },
+    {
+      "a": "매주 화요일부터 목요일까지 15:00~17:00에 운영되며 1인당 30분씩 진행됩니다.",
+      "q": "상담은 언제 진행되나요?"
+    },
+    {
+      "a": "없음",
+      "q": "필요한 구비 서류가 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전문가무료상담서비스",
   "howToApply": [
-    "정부24온라인신청||기타 온라인신청||방문신청"
+    "유선(02-2199-6524) 또는 온라인(https://www.yongsan.go.kr/portal/bbs/B0000207/selectList.do?menuNo=201024)을 통해 신청합니다."
   ],
   "id": "gov24-302000000121",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +67,10 @@
   "sourceId": "302000000121",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 용산구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 전문가 무료상담 서비스 ",
-    "신청 기간: 상시신청"
+    "용산구민과 관내 사업자 및 근로자 등을 대상으로 전문가 무료상담 서비스를 제공합니다.",
+    "법률, 세무, 건축, 부동산, 법무 등 다양한 분야의 대면 및 온라인 상담을 운영합니다.",
+    "유선 전화 또는 온라인을 통해 상시 신청할 수 있습니다."
   ],
   "title": "전문가 무료상담 서비스",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

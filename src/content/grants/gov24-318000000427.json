@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 영등포구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,36 @@
     "headline": "전력량·조도량을 측정하여 일정시간 변화 없을 시 복지플래너에게 알림을 전송하여 대상자의 안부확인"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "스마트안부확인서비스신청서",
+    "개인정보수집이용제공동의서",
+    "신분증"
+  ],
   "eligibility": [
     "고독사 위험 등 안부 확인이 필요한 고립위험가구"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5f456d8cd98dbfeb",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "주민등록지 동주민센터에 신분증을 지참하여 방문신청 하시면 됩니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "스마트플러그",
   "howToApply": [
-    "방문신청"
+    "신청 기간: 상시신청",
+    "주민등록지 동주민센터 방문신청 (신분증 지참)"
   ],
   "id": "gov24-318000000427",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +62,10 @@
   "sourceId": "318000000427",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 영등포구에서 안내하는 지원사업입니다.",
-    "지원 내용: 전력량·조도량을 측정하여 일정시간 변화 없을 시 복지플래너에게 알림을 전송하여 대상자의 안부확인",
-    "신청 기간: 상시신청"
+    "서울특별시 영등포구에서 고독사 위험 등 안부 확인이 필요한 고립위험가구를 지원합니다.",
+    "전력량과 조도량을 측정해 일정 시간 변화가 없을 경우 복지플래너에게 알림을 전송하여 안부를 확인합니다.",
+    "신청 기간은 상시신청이며, 주민등록지 동주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "스마트플러그",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

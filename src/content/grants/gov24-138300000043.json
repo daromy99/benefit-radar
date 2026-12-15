@@ -1,10 +1,10 @@
 {
   "agency": "성평등가족부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,32 @@
     "headline": "○ 전문 상담 및 피해자 지원 서비스 연계"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "성폭력방지법 제7조의3 등에 따른 디지털 성범죄 피해자"
+  "documents": [
+    "신청서",
+    "개인정보 수집‧이용 및 제삼자 제공 동의서",
+    "신분증",
+    "삭제지원 시 : 대리삭제동의서, 신분증 사본 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "성폭력방지법 제7조의3 등에 따른 디지털 성범죄 피해자",
+    "성폭력방지법 제7조의3 등에 따른 디지털 성범죄 피해자로 피해지원을 요청하는 자"
+  ],
+  "enrichedHash": "497cfe0639a0d636",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역디지털성범죄피해자지원센터",
   "howToApply": [
-    "직접입력"
+    "홈페이지 상담 게시판, 내방 또는 전화로 상담을 요청한다.",
+    "피해 상담 및 지원 내용을 안내받는다.",
+    "피해 영상 삭제지원 필요하면, 증거를 확보하고, 피해 현황 및 확보 증거를 상담원에 공유한다.",
+    "수사 및 법률지원 필요하면, 상담을 통해 법률지원 가능사항을 안내받고 지원받는다.",
+    "심리상담 및 의료지원 필요하면, 상담을 통해 연계기관을 소개받고 지속적인 지원을 받는다."
   ],
   "id": "gov24-138300000043",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +58,10 @@
   "sourceId": "138300000043",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "성평등가족부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 전문 상담 및 피해자 지원 서비스 연계",
-    "신청 기간: 상시신청"
+    "지역디지털성범죄피해자지원센터는 성평등가족부 소관으로 디지털 성범죄 피해자를 지원합니다.",
+    "전문 상담, 삭제 지원, 치유회복프로그램 운영 등의 서비스를 제공합니다.",
+    "신청기간은 상시신청이며, 공식 공고에서 최종 확인이 필요합니다."
   ],
   "title": "지역디지털성범죄피해자지원센터",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

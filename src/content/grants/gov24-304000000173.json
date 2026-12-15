@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 광진구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,38 @@
     "headline": "흉부촬영, 생화학 15종, CBC 10종, 요당, 요단백, 요잠혈, PH, LDL"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신분증"
+  ],
   "eligibility": [
     "20 ~ 64세 광진구민 및 외국인등록을 마친 외국인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "aa114ba7b175dd61",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "검사비용은 5,000원입니다.",
+      "q": "검사 비용은 얼마인가요?"
+    },
+    {
+      "a": "신분증을 지참해야 하며, 검사 전 10시간 금식이 필요합니다.",
+      "q": "신청할 때 무엇을 준비해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "구민건강검진유료",
   "howToApply": [
-    "방문신청"
+    "검사 전 10시간 금식",
+    "보건소 1층 민원실 접수"
   ],
   "id": "gov24-304000000173",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +64,10 @@
   "sourceId": "304000000173",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 광진구에서 안내하는 지원사업입니다.",
-    "지원 내용: 흉부촬영, 생화학 15종, CBC 10종, 요당, 요단백, 요잠혈, PH, LDL",
-    "신청 기간: 상시신청"
+    "서울특별시 광진구에서 구민건강검진(유료)을 상시신청으로 진행합니다.",
+    "흉부촬영, 생화학 15종, CBC 10종, 요검사 및 LDL 등의 건강검진을 지원합니다.",
+    "검사비용은 5,000원이며 방문신청을 통해 참여할 수 있습니다."
   ],
   "title": "구민건강검진(유료)",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

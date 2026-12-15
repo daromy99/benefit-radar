@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 동대문구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,35 @@
     "headline": "ㅇ1인 가구 고독사 예방을 위한 안부살핌 서비스"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "지원대상 : 고독사 고위험 등 안전 확인이 필요한 중장년 1인 가구"
+  "documents": [
+    "신청서 및 개인정보 동의서",
+    "신분증(방문신청 시 지참)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "고독사 고위험 등 안전 확인이 필요한 중장년 1인 가구",
+    "중장년(50~64세) 1인 고독사 위험가구"
+  ],
+  "enrichedHash": "ec11189c57bacd79",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "전력, 통신데이터 사용 패턴을 인공지능 등으로 분석하여 평상시와 다른 패턴이 감지되면 동복지플래너에게 알림을 전송하여 안부를 확인합니다.",
+      "q": "어떤 방식으로 안부를 확인하나요?"
+    },
+    {
+      "a": "별도의 기기나 센서 설치 없이 기설치된 전력 및 통신 인프라를 활용합니다.",
+      "q": "별도의 기기를 집에 설치해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "1인가구고독사예방안부확인서비스",
   "howToApply": [
-    "방문신청"
+    "주민등록지 동주민센터 방문신청"
   ],
   "id": "gov24-305000000150",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +61,10 @@
   "sourceId": "305000000150",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 동대문구에서 안내하는 지원사업입니다.",
-    "지원 내용: ㅇ1인 가구 고독사 예방을 위한 안부살핌 서비스",
-    "신청 기간: 상시신청"
+    "서울특별시 동대문구에서 1인 가구 고독사 예방을 위한 안부확인 서비스를 제공합니다.",
+    "전력 및 통신데이터 사용 패턴을 인공지능으로 분석하여 평상시와 다른 패턴 감지 시 동복지플래너가 안부를 확인합니다.",
+    "상시로 신청할 수 있습니다."
   ],
   "title": "1인 가구 고독사 예방 안부확인 서비스",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

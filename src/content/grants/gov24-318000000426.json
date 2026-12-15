@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 영등포구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,34 @@
     "headline": "AI시스템이 주1회 모니터링 전화 발신, 특이대상자·미수신자에 상담원이 추가 전화·긴급 대응 수행"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "스마트 안부확인서비스 이용 및 개인정보 수집·이용·제공 동의서",
+    "신분증"
+  ],
   "eligibility": [
     "고독사 위험 등 안부 확인이 필요한 고립위험가구"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "28dc03cf622b5fdd",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "신분증과 스마트안부확인 이용 및 개인정보수집이용제공동의서를 지참해야 합니다.",
+      "q": "신청할 때 무엇을 지참해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "ai안부확인서비스",
   "howToApply": [
-    "방문신청"
+    "주민등록지 동주민센터 방문신청"
   ],
   "id": "gov24-318000000426",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +60,10 @@
   "sourceId": "318000000426",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 영등포구에서 안내하는 지원사업입니다.",
-    "지원 내용: AI시스템이 주1회 모니터링 전화 발신, 특이대상자·미수신자에 상담원이 추가 전화·긴급 대응 수행",
-    "신청 기간: 상시신청"
+    "AI시스템이 주1회 모니터링 전화를 발신하여 안부를 확인합니다.",
+    "특이대상자나 미수신자에게는 상담원이 추가 전화 및 긴급 대응을 수행합니다.",
+    "주민등록지 동주민센터에 방문하여 상시 신청할 수 있습니다."
   ],
   "title": "AI안부확인서비스",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

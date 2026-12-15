@@ -1,10 +1,10 @@
 {
   "agency": "중소벤처기업부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,25 @@
     "headline": "기술보호에 대한 법률지원이 필요한 중소기업에 전문가를 일대일로 매칭하여 사전예방부터 사후구제까지 법무 지원(연중수시)"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신청서"
+  ],
   "eligibility": [
     "기술보호에 대한 법률지원이 필요한 중소기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "96ac40d1f17c7ff7",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "중소기업기술보호법무지원단",
   "howToApply": [
-    "기타 온라인신청"
+    "기술보호울타리 내 법무지원단 신청서 양식 다운로드",
+    "신청서 작성 후 제출"
   ],
   "id": "gov24-142100000047",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "142100000047",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "중소벤처기업부에서 안내하는 지원사업입니다.",
-    "지원 내용: 기술보호에 대한 법률지원이 필요한 중소기업에 전문가를 일대일로 매칭하여 사전예방부터 사후구제까지 법무 지원(연중수시)",
-    "신청 기간: 상시신청"
+    "중소벤처기업부에서 기술보호 법률지원이 필요한 중소기업을 대상으로 법무지원단 사업을 진행합니다.",
+    "사전예방부터 사후구제까지 전문가가 일대일로 매칭되어 연중 수시로 법무를 지원합니다.",
+    "상시 신청이 가능하며, 기술보호울타리에서 신청서 양식을 다운로드하여 제출하면 됩니다."
   ],
   "title": "중소기업 기술보호 법무지원단",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

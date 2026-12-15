@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 은평구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,25 @@
     "headline": "○ 보호대상아동 보호조치를 위한 심리·건강검진"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "보호대상아동"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "2e51b2a47c95c985",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "아동보호조치를위한심리건강검진지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "별도 신청 불요"
   ],
   "id": "gov24-311000000112",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +51,10 @@
   "sourceId": "311000000112",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 은평구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 보호대상아동 보호조치를 위한 심리·건강검진",
-    "신청 기간: 상시신청"
+    "서울특별시 은평구에서 보호대상아동을 위한 심리 및 건강 검진을 지원합니다.",
+    "보호대상아동을 대상으로 상시 신청이 가능합니다.",
+    "개인 신청 절차가 없으며 별도로 신청할 필요가 없습니다."
   ],
   "title": "아동보호조치를 위한 심리·건강 검진 지원",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

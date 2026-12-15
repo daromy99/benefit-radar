@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 성북구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,26 @@
     "headline": "하드디스크, SSD, USB 등 저장매체 무료 파기서비스 제공"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "구내 주민"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "enrichedHash": "e269571fd0eacd0e",
+  "exclusions": [
+    "노트북, 휴대폰 등은 파기불가"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "디지털저장매체파기신청",
   "howToApply": [
-    "정부24온라인신청||기타 온라인신청||방문신청"
+    "성북구청 홈페이지 배너>디지털 저장매체 파기 서비스에서 신청"
   ],
   "id": "gov24-307000000189",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +54,10 @@
   "sourceId": "307000000189",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 성북구에서 안내하는 지원사업입니다.",
-    "지원 내용: 하드디스크, SSD, USB 등 저장매체 무료 파기서비스 제공",
-    "신청 기간: 상시신청"
+    "서울특별시 성북구에서 구내 주민을 대상으로 디지털저장매체 파기신청을 접수합니다.",
+    "하드디스크, SSD, USB 등 저장매체 무료 파기서비스를 제공합니다.",
+    "신청은 성북구청 홈페이지 배너를 통해 상시 가능합니다."
   ],
   "title": "디지털저장매체 파기신청",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

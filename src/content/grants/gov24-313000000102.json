@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 마포구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,36 @@
     "headline": "○ 임신확인~12주까지 엽산제 임신주기별 차등 지급, 임신16주~ 분만전까지 철분제 임신주기별 차등 지급"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "임신증빙서류"
+  ],
   "eligibility": [
     "임산부"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "38982eddc7c44f11",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "2개월이며 수급상황에 따라 1개월 연장 가능합니다.",
+      "q": "유축기 대여 기간은 얼마나 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임산부건강관리서비스",
   "howToApply": [
-    "방문신청"
+    "거주지 동 주민센터 방문신청",
+    "거주지 관할 보건소 방문",
+    "정부 24 온라인신청 (https://plus.gov.kr)"
   ],
   "id": "gov24-313000000102",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "313000000102",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 마포구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 임신확인~12주까지 엽산제 임신주기별 차등 지급, 임신16주~ 분만전까지 철분제 임신주기별 차등 지급",
-    "신청 기간: 상시신청"
+    "마포구에서 임산부를 위한 건강관리 서비스를 상시 신청받습니다.",
+    "엽산제와 철분제를 임신 주기별로 차등 지급하며 각종 임신 검사를 지원합니다.",
+    "주민센터와 보건소 방문 또는 정부24 온라인을 통해 신청할 수 있습니다."
   ],
   "title": "임산부 건강관리 서비스",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 동대문구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,26 +14,34 @@
     "headline": "○ 골밀도 검사 및 결과 상담 (진료 지원)"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "골밀도 검사 및 결과 상담",
-    "검사 대상 : 서울특별시 거주 주민 누구나",
-    "유료 : 서울특별시 거주 주민",
-    "무료 : 동대문구에 주민등록이 등재되어 있으며 의료급여법 제3조에 의한 수급권자 및 장애인복지법 시행규칙 제2조에 의한 1급, 2급, 3급 장애인",
-    "검사 수수료 : 5,000원"
+  "documents": [
+    "신분증"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "서울특별시 거주 주민 누구나"
+  ],
+  "enrichedHash": "822697a83dab2ea4",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "검사 수수료는 5,000원이며, 동대문구에 주민등록이 등재된 의료급여 수급권자 및 1급, 2급, 3급 장애인은 무료입니다.",
+      "q": "검사 비용은 얼마인가요?"
+    },
+    {
+      "a": "전화 또는 방문을 통해 골밀도검사대상자를 예약할 수 있습니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "골다공증예방을위한골밀도검사지원",
   "howToApply": [
-    "방문신청||직접입력"
+    "골밀도검사대상자 예약 (전화 또는 방문)",
+    "문의 및 예약 전화: 02-2127-5357, 5358"
   ],
   "id": "gov24-305000000116",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +60,10 @@
   "sourceId": "305000000116",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 동대문구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 골밀도 검사 및 결과 상담 (진료 지원)",
-    "신청 기간: 상시신청"
+    "서울특별시 동대문구에서 골다공증 예방을 위한 골밀도 검사 및 결과 상담을 지원합니다.",
+    "신청 기간은 상시신청이며, 전화 또는 방문을 통해 예약할 수 있습니다.",
+    "구비 서류는 신분증입니다."
   ],
   "title": "골다공증 예방을 위한 골밀도 검사 지원",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

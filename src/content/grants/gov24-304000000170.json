@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 광진구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,18 +18,27 @@
   "eligibility": [
     "광진구 주민 누구나"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d044a2879c1b8181",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "민원 접수 후 3~4일(주말 제외) 이내 처리됩니다.",
+      "q": "신청 후 처리까지 얼마나 걸리나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "방역소독서비스",
   "howToApply": [
-    "직접입력"
+    "120 또는 전화로 신청"
   ],
   "id": "gov24-304000000170",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +57,10 @@
   "sourceId": "304000000170",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 광진구에서 안내하는 지원사업입니다.",
-    "지원 내용: 실외 사계절 종합방제(정화조 모기 유충구제, 바퀴벌레, 쥐 구제 등) 서비스 지원",
-    "신청 기간: 상시신청"
+    "서울특별시 광진구 주민 누구나 상시 신청할 수 있는 방역소독 서비스입니다.",
+    "실외 사계절 종합방제로 정화조 모기 유충구제, 바퀴벌레, 쥐 구제 등을 지원합니다.",
+    "신청방법은 120 또는 전화로 가능하며, 민원 접수 후 3~4일 이내에 처리됩니다."
   ],
   "title": "방역소독 서비스",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

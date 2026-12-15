@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 성동구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,38 @@
     "headline": "○ 활동분야"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "서울시민 누구나"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "9cf03bde9f3fb92b",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "지방세에 한정하며, 청구금액 1천만원 미만인 경우에 지원합니다.",
+      "q": "불복청구 지원의 조건이 있나요?"
+    },
+    {
+      "a": "1차 비대면상담(전화, 팩스, 이메일) 진행 후 필요시 2차 대면상담(마을세무사 사무실 내방 또는 동 주민센터 이용)으로 진행됩니다.",
+      "q": "상담은 어떤 절차로 진행되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "주민들의세금고민을해결해주기위한무료세무상담서비스",
   "howToApply": [
-    "신청불필요"
+    "구청 홈페이지, 리플릿 등을 통해 동별 마을세무사 확인",
+    "마을세무사와 직접 전화, 팩스, 이메일을 통해 상담 진행"
   ],
   "id": "gov24-303000000338",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +64,10 @@
   "sourceId": "303000000338",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 성동구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 활동분야",
-    "신청 기간: 상시신청"
+    "서울특별시 성동구에서 서울시민 누구나 이용할 수 있는 무료 세무상담 서비스를 제공합니다.",
+    "세무 관련 상담과 1천만원 미만의 지방세 불복청구를 지원합니다.",
+    "상시 신청이 가능하며, 구청 홈페이지나 리플릿을 통해 동별 마을세무사를 확인 후 직접 연락하여 진행합니다."
   ],
   "title": "주민들의 세금 고민을 해결해주기 위한 무료 세무상담 서비스",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 성동구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -17,25 +17,43 @@
     "headline": "ㅇ 서비스기간"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "사업자등록증 사본 (성동구 소재 소상공인)",
+    "재직증명서(사원증) (성동구 소재 재직 직장인)",
+    "신청서 (구청 방문 시 작성)"
+  ],
   "eligibility": [
-    "ㅇ 서비스대상",
     "성동구민 (신분증 지참)",
     "성동구 소재 소상공인 (신분증, 사업자등록증 사본 지참)",
     "성동구 소재 재직 직장인 (신분증, 재직증명서(사원증) 지참)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a5d6386e0c57faf0",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "무료입니다.",
+      "q": "파기 비용은 얼마인가요?"
+    },
+    {
+      "a": "1인 10개 이하로 가능하며(10개 이상 파기 시 사전 협의 02-2286-5181), 크기는 가로14cm x 세로18cm x 두께3cm 이하입니다.",
+      "q": "파기 가능한 수량과 크기 제한이 있나요?"
+    },
+    {
+      "a": "개인용 PC 및 노트북용 하드디스크, SSD, USB메모리, 휴대폰(배터리 일체형은 제외) 등을 파기할 수 있습니다.",
+      "q": "어떤 매체들을 파기할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "디지털저장매체파기서비스운영",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인 신청 후 구청을 방문하여 서비스 이용",
+    "구청을 방문하여 신청서 작성 후 서비스 이용"
   ],
   "id": "gov24-303000000343",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +72,10 @@
   "sourceId": "303000000343",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 성동구에서 안내하는 지원사업입니다.",
-    "지원 내용: ㅇ 서비스기간",
-    "신청 기간: 상시신청"
+    "서울특별시 성동구에서 디지털 저장매체 파기서비스를 상시신청으로 운영합니다.",
+    "성동구민, 성동구 소재 소상공인 및 재직 직장인을 대상으로 무료로 파기서비스를 제공합니다.",
+    "온라인 신청 후 구청을 방문하거나 구청을 방문하여 신청서 작성 후 서비스를 이용할 수 있습니다."
   ],
   "title": "디지털 저장매체 파기서비스 운영",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

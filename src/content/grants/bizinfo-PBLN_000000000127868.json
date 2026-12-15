@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127868",
   "audiences": [
@@ -18,9 +18,13 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "도내 소재 근로자 수가 10인 미만인 사업장(사업주)",
+    "근로자의 월 평균 보수 270만원 미만",
+    "1개월 이상 고용유지",
+    "신청일부터 최저임금 준수",
+    "지원 대상 근로자는 정부 두루누리 사회보험 지원을 받고 있어야 함(최대 3년)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "227ecebbc094934e",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
@@ -31,9 +35,9 @@
     "우편 접수처 : 평창군 평창읍 군청길 77 평창군청 경제과 일자리지원팀"
   ],
   "id": "bizinfo-PBLN_000000000127868",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +56,10 @@
   "sourceId": "PBLN_000000000127868",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127868",
   "summary3": [
-    "강원특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: 최저임금 인상에 따른 도내 소재 영세 사업주의 경영 부담을 완화하고 노동자의 고용불안 해소를 위하여 추진하는 「강원특별자치도 사회보험료 지원 사업」을 아래와 같이 공고합니다.",
-    "신청 기간: 상시 접수"
+    "강원특별자치도 평창군에서 사회보험료 지원 사업을 상시 접수합니다.",
+    "도내 소재 근로자 수 10인 미만인 영세 사업장을 대상으로 합니다.",
+    "방문 또는 우편을 통해 신청할 수 있습니다."
   ],
   "title": "[강원] 평창군 사회보험료 지원 공고",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

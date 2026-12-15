@@ -1,10 +1,10 @@
 {
   "agency": "경상남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128376",
   "audiences": [
@@ -18,21 +18,21 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "마을기업"
+    "공고일 기준 지역 내 소재하고 있는 사업장을 기반으로 마을기업 지정(운영)요건을 모두 충족한 법인",
+    "예비는 마을ㆍ단체 포함"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b0fb312189664de7",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-12-15",
   "groupKey": "마을기업모집공고",
   "howToApply": [
-    "방문 또는 우편 접수",
-    "접수처 : 소재지 관할 시ㆍ군 마을기업 담당부서"
+    "소재지 관할 시ㆍ군 마을기업 담당부서에 방문 또는 우편 접수"
   ],
   "id": "bizinfo-PBLN_000000000128376",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +51,10 @@
   "sourceId": "PBLN_000000000128376",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128376",
   "summary3": [
-    "경상남도에서 안내하는 지원사업입니다.",
-    "지원 내용: 경상남도는 지역주민이 각종 지역 자원을 활용한 수익사업을 통해 공동의 지역문제를 해결하고, 소득 및 일자리를 창출하여 지역공동체 이익을 실현할 마을기업(예비, 신규, 재지정, 고도화)을 아래와 같이 모집합니다.",
-    "신청 기간: 2026-12-16 ~ 2026-12-30"
+    "경상남도가 지역 자원을 활용해 공동 문제를 해결하고 소득 및 일자리를 창출할 마을기업을 모집합니다.",
+    "신청 기간은 2026-12-16부터 2026-12-30까지입니다.",
+    "신청방법은 소재지 관할 시ㆍ군 마을기업 담당부서로 방문 또는 우편 접수입니다."
   ],
   "title": "[경남] 2027년 마을기업 모집 공고",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

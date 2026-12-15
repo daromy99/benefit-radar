@@ -1,10 +1,10 @@
 {
   "agency": "지식재산처",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,33 @@
     "headline": "○ 지식재산경영을 모범적으로 수행하고 있는 중소기업을 지식재산처에서 지식재산경영기업으로 인증"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "중소기업 확인서 등"
+  ],
   "eligibility": [
     "중소기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e599439ad04a4349",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "지식재산경영기업 인증, 특허·실용신안·디자인권 4~9년차 연차등록료 70% 감면, 우선심사 대상기업 지정, 지식재산처 지원사업 참여시 가점부여 등이 있습니다.",
+      "q": "지원 내용에는 어떤 것이 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "중소기업지식재산경영인증서비스제공",
   "howToApply": [
-    "기타 온라인신청"
+    "www.ripc.org/ipcert를 통해 상시신청"
   ],
   "id": "gov24-143000000004",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +61,10 @@
   "sourceId": "143000000004",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "지식재산처에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지식재산경영을 모범적으로 수행하고 있는 중소기업을 지식재산처에서 지식재산경영기업으로 인증",
-    "신청 기간: 상시신청"
+    "지식재산경영을 모범적으로 수행하는 중소기업을 지식재산경영기업으로 인증합니다.",
+    "특허, 실용신안, 디자인권의 4~9년차 연차등록료 70% 감면과 우선심사 혜택을 제공합니다.",
+    "상시 신청이 가능하며 www.ripc.org/ipcert를 통해 접수할 수 있습니다."
   ],
   "title": "중소기업 지식재산경영 인증 서비스 제공",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

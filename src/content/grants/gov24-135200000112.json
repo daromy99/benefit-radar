@@ -1,10 +1,10 @@
 {
   "agency": "보건복지부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,37 @@
     "headline": "○ 흡연자가 있는 단체나 기관에 정기적으로 방문해 6개월 간 9회에 걸쳐 방문 및 전화 상담이 이루어지며, 호기 일산화탄소(CO)측정, 금연보조제(위기청소년은 제외), 행동강화 물품 등을 제공"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "장애인, 임대주택 등에 거주하는집단, 금연취약 사업장 등 흡연자"
+  "documents": [
+    "해당 지역금연지원센터로 문의"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "장애인, 임대주택 등에 거주하는 집단, 금연취약 사업장 등 흡연자"
+  ],
+  "enrichedHash": "437a6779ed9d2e92",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "연중신청가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "6개월 간 9회에 걸쳐 방문 및 전화 상담, 호기 일산화탄소(CO) 측정, 금연보조제(위기청소년은 제외), 행동강화 물품 등을 제공합니다.",
+      "q": "지원 내용에는 어떤 것들이 포함되나요?"
+    },
+    {
+      "a": "17 지역금연지원센터에 온, 오프라인(방문, 전화)으로 신청할 수 있습니다.",
+      "q": "신청 방법은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "생활터금연환경조성",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "17 지역금연지원센터에 신청"
   ],
   "id": "gov24-135200000112",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +63,10 @@
   "sourceId": "135200000112",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "보건복지부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 흡연자가 있는 단체나 기관에 정기적으로 방문해 6개월 간 9회에 걸쳐 방문 및 전화 상담이 이루어지며, 호기 일산화탄소(CO)측정, 금연보조제(위기청소년은 제외), 행동강화 물품 등을 제공",
-    "신청 기간: 연중신청가능"
+    "보건복지부에서 생활터 금연환경조성 사업을 연중 신청 가능으로 지원합니다.",
+    "흡연자가 있는 단체나 기관에 정기적으로 방문하여 6개월 간 9회에 걸쳐 방문 및 전화 상담을 진행합니다.",
+    "호기 일산화탄소(CO) 측정, 금연보조제 및 행동강화 물품 등을 제공합니다."
   ],
   "title": "생활터 금연환경조성",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "산업통상부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125916",
   "audiences": [
@@ -18,24 +18,35 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "중소기업",
+    "패션 브랜드 및 디자이너의 디자인 개발 및 샘플 제작에 활용할 원단을 제공할 수 있는 국내 섬유ㆍ의류 소재기업",
+    "디자이너 및 패션 브랜드와의 협업을 통해 자사 원단과 소재의 홍보를 희망하는 기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "df82e1e2767d24cb",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시 접수입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "창업연계 원단지원, 디자이너 연계 원단지원, 패션브랜드 협업 원단지원 및 참여기업의 소재 홍보ㆍ마케팅을 지원합니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "패션브랜드협업활성화원단지원기업모집공고원단제공기업대상디자인협업및홍보마케팅지원",
   "howToApply": [
-    "방문, 이메일, 팩스 접수",
-    "접수처 : (41706) 대구광역시 서구 달서천로 92 DYETEC연구원 섬유패션AX센터",
-    "이메일 : fabricdive@dyetec.or.kr",
-    "팩스 : 053-350-3887",
-    "※ 발송 후 전화 연락 바랍니다"
+    "방문, 이메일, 팩스 중 선택하여 접수",
+    "접수처: (41706) 대구광역시 서구 달서천로 92 DYETEC연구원 섬유패션AX센터",
+    "이메일: fabricdive@dyetec.or.kr",
+    "팩스: 053-350-3887",
+    "발송 후 전화 연락 필수"
   ],
   "id": "bizinfo-PBLN_000000000125916",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +65,10 @@
   "sourceId": "PBLN_000000000125916",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125916",
   "summary3": [
-    "산업통상부에서 안내하는 지원사업입니다.",
-    "지원 내용: 다이텍연구원 미래의류연구소에서는 섬유소재기업과 패션기업의 동반성장과 디자이너의 창작활동을 지원하기 위한 작업 공간을 구축하고 있습니다. 이에 디자인 개발과 샘플 제작용 원단을 확보하고 참여기업의 소재 홍보ㆍ마케팅을 지원하고자 소재지원 기업을 모집하오…",
-    "신청 기간: 상시 접수"
+    "산업통상부 소관 다이텍연구원에서 패션 브랜드와 협업할 원단지원 기업을 모집합니다.",
+    "창업연계, 디자이너 연계, 패션브랜드 협업 원단지원과 소재 홍보·마케팅을 지원합니다.",
+    "신청은 방문, 이메일, 팩스를 통해 상시 접수로 진행됩니다."
   ],
   "title": "패션 브랜드 협업활성화 원단지원 기업 모집 공고(원단 제공기업 대상 디자인 협업 및 홍보ㆍ마케팅 지원)",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

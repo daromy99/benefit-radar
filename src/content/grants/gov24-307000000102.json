@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 성북구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,30 @@
     "headline": "○ 5세이하의 자녀를 둔 미혼 한부모 및 그자녀의 의료비 지원"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "관내 5세이하의 자녀를 둔 미혼한부모 및 그자녀"
+  "documents": [
+    "신청서 및 개인정보 제공 동의서",
+    "의료비 영수증",
+    "진료비 세부내역서(의사소견서, 진료확인서 등)",
+    "주민등록등본, 가족관계증명서(등본상 미혼한부모 가구주일 경우 생략), 혼인관계증명서",
+    "신청자 본인명의 통장사본, 신분증"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "관내 5세 이하의 자녀를 둔 미혼 한부모 및 그 자녀"
+  ],
+  "enrichedHash": "977927e8c72ec52f",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "미혼한부모자녀의료비지원",
   "howToApply": [
-    "정부24온라인신청||방문신청||직접입력"
+    "정부24 온라인신청",
+    "방문 신청 (거주지 관할 보건소 방문)",
+    "우편 신청 (등기신청)"
   ],
   "id": "gov24-307000000102",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +58,10 @@
   "sourceId": "307000000102",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 성북구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 5세이하의 자녀를 둔 미혼 한부모 및 그자녀의 의료비 지원",
-    "신청 기간: 상시신청"
+    "서울특별시 성북구에서 5세 이하 자녀를 둔 미혼 한부모와 그 자녀의 의료비를 지원합니다.",
+    "지원 금액은 한 가정당 연 100만 원 한도입니다.",
+    "신청 기간은 상시 신청 가능합니다."
   ],
   "title": "미혼 한부모 자녀 의료비 지원",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

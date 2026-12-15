@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 성북구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,33 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "장애정도가 심한 장애인, 기초생활수급자, 국가유공자(국가예방접종 사업 대상자 제외, 기초생활수급자의 경우 만 50세 이상)"
+    "장애정도가 심한 장애인",
+    "기초생활수급자 (만 50세 이상)",
+    "국가유공자"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "enrichedHash": "33a38596a2a04399",
+  "exclusions": [
+    "국가예방접종 사업 대상자 제외"
+  ],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "위탁의료기관에 방문하여 신청합니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "취약계층인플루엔자예방접종지원",
   "howToApply": [
-    "방문신청"
+    "위탁의료기관 방문 신청"
   ],
   "id": "gov24-307000000115",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +61,10 @@
   "sourceId": "307000000115",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 성북구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 장애정도가 심한 장애인, 기초생활수급자, 국가유공자 인플루엔자 1회 무료 접종",
-    "신청 기간: 상시신청"
+    "서울특별시 성북구에서 취약계층 인플루엔자 예방접종을 지원합니다.",
+    "장애정도가 심한 장애인, 기초생활수급자, 국가유공자를 대상으로 1회 무료 접종을 제공합니다.",
+    "상시신청으로 위탁의료기관을 방문하여 신청할 수 있습니다."
   ],
   "title": "취약계층 인플루엔자 예방접종 지원",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

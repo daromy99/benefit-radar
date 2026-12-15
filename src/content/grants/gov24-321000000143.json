@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 서초구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,38 @@
     "headline": "○ 이용 대상 : 서초구 주민 및 직장인"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "서초구 주민 및 직장인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "8fcf1e20e302a9cb",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "법률, 세무, 건축, 법무, 노무, 변리, 행정 분야입니다.",
+      "q": "상담 분야는 어떻게 되나요?"
+    },
+    {
+      "a": "방문, 전화, 온라인(서면) 상담이 가능합니다.",
+      "q": "어떤 방법으로 상담을 받을 수 있나요?"
+    },
+    {
+      "a": "평일 10:00~12:00, 14:00~17:00 (공휴일 제외)에 운영됩니다.",
+      "q": "운영 시간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "무료법률상담지원",
   "howToApply": [
-    "기타 온라인신청"
+    "구 홈페이지(온라인) 사전예약",
+    "온라인 이용이 어려운 대상자(노약자·장애인 등 디지털 취약계층)에 한하여 유선신청 지원"
   ],
   "id": "gov24-321000000143",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +66,10 @@
   "sourceId": "321000000143",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 서초구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 이용 대상 : 서초구 주민 및 직장인",
-    "신청 기간: 상시신청"
+    "서초구 주민 및 직장인을 대상으로 무료 법률상담을 지원합니다.",
+    "법률, 세무, 건축 등 다양한 분야의 방문, 전화, 온라인 상담을 제공합니다.",
+    "구 홈페이지를 통한 온라인 사전예약으로 상시 신청할 수 있습니다."
   ],
   "title": "서초구 무료법률상담 지원",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

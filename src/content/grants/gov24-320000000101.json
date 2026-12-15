@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 관악구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -17,9 +17,13 @@
     "headline": "○ 어린이 국가예방접종 19종 지원"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "증빙자료(신증후군출혈열, 장티푸스 접종 시)"
+  ],
   "eligibility": [
-    "어린이 국가예방접종 19종(12세 이하) 및 65세 이상 폐렴구균 접종(위탁의료기관 또는 보건소)",
+    "어린이 국가예방접종 19종(12세 이하)",
+    "65세 이상 폐렴구균 접종(위탁의료기관 또는 보건소)",
     "HPV 예방접종 : 12~17세 여성 청소년, 18~26세 저소득층 여성, 12세 남성 청소년",
     "B형간염 주산기감염 예방접종 : HBsAg 양성 또는 HBeAg 양성 산모로부터 출생한 영유아",
     "B형간염 : 간염 항체 미형성자 중 희망자 유료접종(관악구 보건소 접종, 거주지 무관)",
@@ -27,18 +31,23 @@
     "장티푸스 : 보균자 접촉자, 유행지역 여행자 등 고위험군(증빙자료 지참 후 관악구 보건소 접종, 거주지 무관)",
     "인플루엔자 예방접종 : 14세 이하 어린이, 임신부, 65세 이상 어르신"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "ec03491d1117c5d5",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "'26-'27절기 인플루엔자 예방접종 지침에 따릅니다.",
+      "q": "인플루엔자 예방접종 시기는 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "예방접종지원",
   "howToApply": [
-    "신청불필요"
+    "누리집(nip.kdca.go.kr)을 통해 온라인 신청"
   ],
   "id": "gov24-320000000101",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -58,10 +67,10 @@
   "sourceId": "320000000101",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 관악구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 어린이 국가예방접종 19종 지원",
-    "신청 기간: 신청불필요"
+    "서울특별시 관악구에서 어린이 국가예방접종 19종 및 연령·대상별 예방접종을 지원합니다.",
+    "지원 대상은 어린이, 65세 이상 어르신, 특정 연령 및 고위험군 등입니다.",
+    "신청은 누리집(nip.kdca.go.kr)을 통해 온라인으로 가능합니다."
   ],
   "title": "예방접종 지원",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

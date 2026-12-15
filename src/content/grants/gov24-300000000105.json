@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 종로구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -22,18 +22,28 @@
     "65세 이상 장애인복지법상 등록장애인 중 생활이 어려운 홀몸 어르신",
     "65세 이하 법정 저소득 홀몸 세대로 신체적·정신적으로 정상 생활이 어렵거나 조손 세대로 건강상 사고 발생 우려가 있는 경우 등"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "cd9c38f8af098b44",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "어르신 댁에 주 3회 이상 우유 또는 요구르트를 배달합니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "홀몸어르신건강음료지원",
   "howToApply": [
-    "방문신청"
+    "관할 동주민센터 방문 신청",
+    "전화 신청"
   ],
   "id": "gov24-300000000105",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +62,10 @@
   "sourceId": "300000000105",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 종로구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 어르신 댁에 주 3회 이상 우유 또는 요구르트 배달",
-    "신청 기간: 상시신청"
+    "홀몸 어르신 댁에 주 3회 이상 우유 또는 요구르트를 배달합니다.",
+    "신청 기간은 상시신청입니다.",
+    "관할 동주민센터 방문 또는 전화로 신청할 수 있습니다."
   ],
   "title": "홀몸 어르신 건강음료 지원",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

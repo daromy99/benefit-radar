@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 동작구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,33 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "동작구에 주민등록이 되어 있는 4개월 이하 영아 가정"
+    "동작구에 주민등록이 되어 있는 4개월 이하 영아 가정",
+    "동작구에 주민등록이 되어 있는 영아의 부 또는 모"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "05f9abf1a482f6f4",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청이며, 대여 희망일 전월 첫 평일 오전 10시부터 매월 25일까지 사전예약 접수(선착순 신청)를 받습니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "백일 축하용품, 옷(한복, 정장 및 드레스), 범보의자, 테이블을 대여할 수 있습니다.",
+      "q": "어떤 물품을 대여할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "동작백일축하용품대여",
   "howToApply": [
-    "기타 온라인신청"
+    "대여 희망일 전월 첫 평일 오전 10시~매월 25일 사전예약 접수 (대여 희망일 전월 선착순 신청)",
+    "대한민국동작주식회사 누리집 온라인신청(https://kdongjak.co.kr/)",
+    "자격요건 확인(구청)",
+    "업체 배송 및 회수"
   ],
   "id": "gov24-319000000161",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +61,10 @@
   "sourceId": "319000000161",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 동작구에서 안내하는 지원사업입니다.",
-    "지원 내용: 1. 신청대상 : 동작구에 주민등록이 되어 있는 영아의 부 또는 모",
-    "신청 기간: 상시신청"
+    "동작구에 거주하는 백일을 맞은 영아 가정에 백일 축하용품을 대여합니다.",
+    "신청 자격은 동작구에 주민등록이 되어 있는 영아의 부 또는 모입니다.",
+    "대여 희망일 전월 첫 평일 오전 10시부터 매월 25일까지 대한민국동작주식회사 누리집에서 온라인으로 신청할 수 있습니다."
   ],
   "title": "동작 백일축하용품 대여",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

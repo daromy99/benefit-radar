@@ -1,10 +1,10 @@
 {
   "agency": "경상북도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127029",
   "audiences": [
@@ -18,9 +18,10 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "경산시 내 사업장을 보유한 기업",
+    "외국인 유학생에게 전공·직무와 연계된 현장실습 기회를 제공할 수 있는 기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "ef0f29f5884a41d5",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
@@ -29,9 +30,9 @@
     "이메일 접수 (ksjj0924@ggic.kr)"
   ],
   "id": "bizinfo-PBLN_000000000127029",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +51,10 @@
   "sourceId": "PBLN_000000000127029",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127029",
   "summary3": [
-    "경상북도에서 안내하는 지원사업입니다.",
-    "지원 내용: 경상북도와 경산시, 경북경산산학융합원은 지역 대학 외국인 유학생에게 현장실습 기회를 제공하고, 지역 기업의 인력난 해소와 우수 인재의 지역 정착을 지원하기 위해 「외국인 유학생 산업캠퍼스 실습인턴제」 참여 기업을 다음과 같이 모집합니다.",
-    "신청 기간: 상시 접수"
+    "경상북도와 경산시, 경북경산산학융합원이 외국인 유학생 산업캠퍼스 실습인턴제 참여 기업을 모집합니다.",
+    "경산시 내 사업장을 보유하고 외국인 유학생에게 현장실습 기회를 제공할 수 있는 중소기업이 대상입니다.",
+    "신청은 이메일(ksjj0924@ggic.kr)을 통해 상시 접수로 진행됩니다."
   ],
   "title": "[경북] 경산시 2027년 외국인 유학생 산업캠퍼스 실습인턴제 참여 기업 모집 공고",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

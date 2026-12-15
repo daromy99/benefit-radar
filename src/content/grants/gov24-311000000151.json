@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 은평구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,30 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "만 3개월 ~ 만 18세 이하 아동이 보호자와 함께 이용 가능합니다."
+    "만 3개월 ~ 만 18세 이하 아동이 보호자와 함께 이용 가능"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "08169ac2a7b7bf05",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "평일 9시~18시, 토요일 9시~15시입니다.",
+      "q": "이용시간은 어떻게 되나요?"
+    },
+    {
+      "a": "은평구 공동육아나눔터 녹번점(070-7462-5208) 또는 대조점(070-7464-1004)으로 전화 문의 후 방문하시면 됩니다.",
+      "q": "어디로 연락해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "공동육아나눔터운영",
   "howToApply": [
-    "방문신청||직접입력"
+    "전화문의 후 방문",
+    "최초 방문시 회원가입 후 이용가능"
   ],
   "id": "gov24-311000000151",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +60,10 @@
   "sourceId": "311000000151",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 은평구에서 안내하는 지원사업입니다.",
-    "지원 내용: 자녀들이 안전한 실내 공간에서 장난감과 도서를 마음껏 이용하는 놀이공간을 제공하고 부모들이 육아 관련 경험과 정보를 공유하고 소통하는 공간입니다.",
-    "신청 기간: 상시신청"
+    "서울특별시 은평구에서 공동육아나눔터를 상시 운영합니다.",
+    "만 3개월부터 만 18세 이하 아동이 보호자와 함께 안전한 실내 놀이공간과 장난감, 도서를 이용할 수 있습니다.",
+    "전화 문의 후 방문하여 최초 방문 시 회원가입 후 이용할 수 있습니다."
   ],
   "title": "공동육아나눔터 운영",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

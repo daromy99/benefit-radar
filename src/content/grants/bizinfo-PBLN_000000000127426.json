@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127426",
   "audiences": [
@@ -19,10 +19,14 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "전남광주통합특별시 내 옛 전라남도 지역에 소재할 것",
+    "중소기업기본법 제2조제1항제1호에 따른 기업일 것",
+    "18세 이상 45세 이하의 청년이 대표로서 경영할 것 (2008~1980년생)"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "enrichedHash": "5dee4ec0e751b172",
+  "exclusions": [
+    "옛 광주광역시 소재 기업은 신청 제외대상임"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전남광주청년기업인증계획공고",
@@ -32,9 +36,9 @@
     "이메일 : sys96@korea.kr"
   ],
   "id": "bizinfo-PBLN_000000000127426",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +58,10 @@
   "sourceId": "PBLN_000000000127426",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127426",
   "summary3": [
-    "전남광주통합특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: 「전라남도 청년기업 육성 및 지원 조례」제7조에 따라 전남광주통합특별시 청년기업의 활동을 적극적으로 지원하여 청년 인구 유출을 막고 ‘청년들이 기업하기 좋은 전남광주’ 조성을 위해 2026년도 전남광주통합특별시 청년기업 인증 계획을 다음과 같이 공고…",
-    "신청 기간: 상시 접수"
+    "전남광주통합특별시에서 2026년 청년기업 인증 계획 공고를 상시 접수합니다.",
+    "전남광주통합특별시 내 옛 전라남도 지역에 소재하고 18세 이상 45세 이하의 청년이 대표인 중소기업을 대상으로 합니다.",
+    "청년기업으로 인증되면 융자금 한도 상향 및 이자지원 우대, 각종 지원사업 신청 시 가점 및 기업홍보 등을 지원받습니다."
   ],
   "title": "[전남광주] 2026년 청년기업 인증 계획 공고",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

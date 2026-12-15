@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 도봉구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,25 @@
     "headline": "○ 주소지가 도봉구인 장애인 대상으로 도봉구치과의사회소속 치과의사가 순번제로 치과진료 실시"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "도봉구 관내 장애인(장애인카드 소지자)"
+  "documents": [
+    "장애인 복지카드"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "주소지가 도봉구인 장애인(장애인카드 소지자)"
+  ],
+  "enrichedHash": "1e952729d11bca22",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인무료구강진료",
   "howToApply": [
-    "직접입력"
+    "사전예약제 적용",
+    "유선 예약 또는 보건소 방문 예약"
   ],
   "id": "gov24-309000000131",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +51,10 @@
   "sourceId": "309000000131",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 도봉구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 주소지가 도봉구인 장애인 대상으로 도봉구치과의사회소속 치과의사가 순번제로 치과진료 실시",
-    "신청 기간: 상시신청"
+    "도봉구 관내 장애인을 대상으로 무료 치과진료를 실시합니다.",
+    "충치치료, 잇몸치료, 발치, 구강검진 등을 도봉구치과의사회 소속 치과의사가 순번제로 진행합니다.",
+    "상시로 신청할 수 있으며 사전예약제로 운영됩니다."
   ],
   "title": "장애인 무료 구강진료",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

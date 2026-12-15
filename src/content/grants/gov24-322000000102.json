@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 강남구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,33 @@
     "headline": "○ 저소득 장애인을 대상으로 무료급식을 제공하여 저소득 장애인의 결식해소 및 건강 증진을 도모하고, 장애인들의 만남의 장을 마련하여 소통하는 기회 제공"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "기초생활수급 장애인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "97fc65ec12179b86",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "하상장애인복지관 또는 강남세움복지관으로 방문 신청하시면 됩니다.",
+      "q": "어디로 방문하여 신청해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인무료식당운영지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청 : 하상장애인복지관(02-560-4220), 강남세움복지관(02-2184-8704)"
   ],
   "id": "gov24-322000000102",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +59,10 @@
   "sourceId": "322000000102",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 강남구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 저소득 장애인을 대상으로 무료급식을 제공하여 저소득 장애인의 결식해소 및 건강 증진을 도모하고, 장애인들의 만남의 장을 마련하여 소통하는 기회 제공",
-    "신청 기간: 상시신청"
+    "서울특별시 강남구에서 저소득 장애인을 위한 무료식당 운영을 지원합니다.",
+    "기초생활수급 장애인을 대상으로 무료급식을 제공하여 결식 해소와 건강 증진을 도모합니다.",
+    "상시 신청이 가능하며 방문을 통해 신청할 수 있습니다."
   ],
   "title": "장애인 무료식당 운영 지원",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "교육부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,36 @@
     "headline": "[틈새돌봄] "
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "이용 희망 기관별 확인 필요"
+  ],
   "eligibility": [
     "어린이집, 유치원 재원 유아"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "61db2dbd9036fa7a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "유치원·어린이집 유아 모두 이용 가능합니다.",
+      "q": "야간연장 및 거점형은 누가 이용할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "어린이집유치원틈새돌봄운영기관안내",
   "howToApply": [
-    "기타 온라인신청||직접입력"
+    "우리동네 야간연장 어린이집 찾기: 유보통합포털(enter.childinfo.go.kr) ➡ 통합검색 ➡ 지역/시설명 검색 ➡ 상세검색 ‘야간연장형’ 선택 후 조회",
+    "야간연장 어린이집 신청하기: 야간연장 어린이집 사전 전화 문의 필요 ➡ 아이사랑포털(childcare.go.kr) ➡ 로그인 ➡ 신청서 작성‧제출",
+    "우리동네 거점형 돌봄기관 찾기: 아이누리포털(i-nuri.go.kr/after) ➡ 거점형 돌봄기관 찾기 ➡ 지역‧시간 선택 후 검색",
+    "거점형 돌봄기관 신청하기: 거점형 돌봄기관 사전 전화 문의 필요 ➡ 안내 방법에 따라 신청하기"
   ],
   "id": "gov24-134200005050",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +62,10 @@
   "sourceId": "134200005050",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "교육부에서 안내하는 지원사업입니다.",
-    "지원 내용: [틈새돌봄] ",
-    "신청 기간: 상시신청"
+    "어린이집과 유치원 재원 유아를 위한 틈새돌봄 운영 기관 안내 공고입니다.",
+    "거점형, 연계형, 야간연장, 휴일, 24시간, 토요보육 등 다양한 형태의 돌봄을 제공합니다.",
+    "신청 기간은 상시신청이며, 구체적인 이용 및 신청 방법은 기관별로 다릅니다."
   ],
   "title": "어린이집‧유치원 틈새돌봄 운영 기관 안내",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

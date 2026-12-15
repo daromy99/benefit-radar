@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 강남구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,37 @@
     "headline": "[ 유축기 대여 서비스]"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "유축기 대여 신청서, 개인정보 동의서 (반드시 산모 자필 서명 필수)",
+    "산모 신분증 앞면 사본(본인 확인)",
+    "주민등록등본(산모 강남구민 확인, 출생아 확인용)",
+    "등본에 출생아 이름이 없을 경우 출생증명서 추가 제출"
+  ],
   "eligibility": [
     "주민등록상 주소지가 강남구(산모기준)인 출산부"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "9b25391056671e13",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "유축기 수령일로부터 1개월간 무료 대여가 가능하며, 기간 연장 시 20,000원/월 비용이 발생합니다.",
+      "q": "대여 기간은 얼마나 되나요?"
+    },
+    {
+      "a": "유축기 본체(시밀레 S6)와 소모품(전용 깔대기, 튜브, 젖병)으로 구성되어 있습니다.",
+      "q": "어떤 제품이 대여되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "유축기대여서비스",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "방문 신청 : 관련서류 지참 후 보건소 1층 사랑맘건강센터 방문하여 신청",
+    "온라인신청: 정부24(www.gov.kr) 접속"
   ],
   "id": "gov24-322000000127",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +65,10 @@
   "sourceId": "322000000127",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 강남구에서 안내하는 지원사업입니다.",
-    "지원 내용: [ 유축기 대여 서비스]",
-    "신청 기간: 상시신청"
+    "강남구에 주민등록이 된 출산부를 대상으로 유축기 대여 서비스를 제공합니다.",
+    "유축기 본체와 소모품을 1개월 동안 무료로 대여할 수 있습니다.",
+    "보건소 방문 또는 정부24를 통해 상시 신청이 가능합니다."
   ],
   "title": "유축기 대여 서비스",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

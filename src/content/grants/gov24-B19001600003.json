@@ -1,10 +1,10 @@
 {
   "agency": "신용보증기금",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,28 @@
   "benefitTypes": [
     "startup"
   ],
-  "documents": [],
+  "documents": [
+    "개별 상품별 상이"
+  ],
   "eligibility": [
-    "유망창업기업으로 제조업, 신성장동력산업, 11대 선도기술 활용 기업 등",
+    "유망창업기업",
+    "제조업, 신성장동력산업, 11대 선도기술 활용 기업 등",
     "개별 상품별 지원 대상 상이"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7d99d0ea617a01bc",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "스타트업성장단계별맞춤형지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인 신청 (홈페이지: www.kodit.co.kr)",
+    "방문신청 (영업점 방문)",
+    "이용절차는 상품별 상이하며 홈페이지 참조"
   ],
   "id": "gov24-B19001600003",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +56,10 @@
   "sourceId": "B19001600003",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "신용보증기금에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 스타트업의 성장단계별로 금융·비금융 서비스를 융합하여 지원함으로써 혁신적·도전적 기업을 육성하는 프로그램",
-    "신청 기간: 상시신청"
+    "스타트업의 성장단계별로 금융 및 비금융 서비스를 융합하여 지원하는 프로그램입니다.",
+    "신용보증기금이 소관하는 사업으로 상시 신청이 가능합니다.",
+    "제조업, 신성장동력산업, 11대 선도기술 활용 기업 등 유망창업기업을 대상으로 합니다."
   ],
   "title": "스타트업 성장단계별 맞춤형 지원",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

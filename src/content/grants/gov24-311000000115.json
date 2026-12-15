@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 은평구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,26 +16,27 @@
     "headline": "복지용구를 지원 받지 못하는 거동이 불편한 취약계층 어르신께 보행보조차를 지원하여 활기찬 노후생활 및 사회참여 확대에 기여하고자 함"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "만65세 이상 생계·의료급여수급권자 또는 차상위계층",
-    "대상판정 기준(※ 아래 순서에 의함)",
-    "1. 장기요양등급외 판정자",
-    "2. 장기요양등급 판정 탈락자",
-    "3. 장기요양인정 신청은 안하였으나, 거동불편 의사소견으로 보행기가 필요하다고 인정되는 자"
+  "documents": [
+    "지원신청서 및 첨부서류(의사 소견서 등)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "만 65세 이상 생계·의료급여수급권자 또는 차상위계층",
+    "장기요양등급외 판정자",
+    "장기요양등급 판정 탈락자",
+    "장기요양인정 신청은 안하였으나, 거동불편 의사소견으로 보행기가 필요하다고 인정되는 자"
+  ],
+  "enrichedHash": "0ffe7a4d259230e4",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "어르신보행보조차지원",
   "howToApply": [
-    "방문신청"
+    "관할 주민센터 방문 신청"
   ],
   "id": "gov24-311000000115",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +55,10 @@
   "sourceId": "311000000115",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 은평구에서 안내하는 지원사업입니다.",
-    "지원 내용: 복지용구를 지원 받지 못하는 거동이 불편한 취약계층 어르신께 보행보조차를 지원하여 활기찬 노후생활 및 사회참여 확대에 기여하고자 함",
-    "신청 기간: 상시신청"
+    "서울특별시 은평구에서 거동이 불편한 취약계층 어르신을 대상으로 보행보조차를 지원합니다.",
+    "만 65세 이상 생계·의료급여수급권자 또는 차상위계층이 신청할 수 있습니다.",
+    "신청은 관할 주민센터를 통해 상시 방문 접수로 진행됩니다."
   ],
   "title": "어르신 보행보조차 지원",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

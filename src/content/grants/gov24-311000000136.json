@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 은평구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,18 +18,29 @@
   "eligibility": [
     "여성, 청소년 등 범죄취약 계층을 포함한 은평구민 누구나"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "726d7e27ae0ac49d",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "주 5일, 14시간(월 22:00~24:00/ 화~금 22:00~익일 01:00)이며 기상여건, 접수건수에 따라 변경될 수 있습니다.",
+      "q": "운영시간은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "안심귀가스카우트신청",
   "howToApply": [
-    "직접입력"
+    "전화 신청 (120, 은평구 상황실)",
+    "모바일 신청 (안심이 어플 다운 및 신청)",
+    "현장신청 (거점 장소 및 순찰 중 신청)"
   ],
   "id": "gov24-311000000136",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +59,10 @@
   "sourceId": "311000000136",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 은평구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 사업내용 : 범죄 취약계층에 안전귀가 지원 및 우범지역 순찰",
-    "신청 기간: 상시신청"
+    "여성과 청소년 등 범죄취약 계층을 포함한 은평구민 누구나 신청할 수 있습니다.",
+    "범죄 취약계층의 안전귀가 지원과 우범지역 순찰 서비스를 제공합니다.",
+    "전화, 모바일 안심이 어플, 현장에서 상시 신청할 수 있습니다."
   ],
   "title": "안심귀가스카우트 신청",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 양천구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,20 +17,33 @@
   "documents": [],
   "eligibility": [
     "저소득 1인가구로서 안부확인이 필요한 대상자",
-    "※기존 안부확인 관련 서비스(우유배달, 도시락배달, 밑반찬배달, 스마트 안부확인 등)를 받고 있지 않는 경우"
+    "기존 안부확인 관련 서비스(우유배달, 도시락배달, 밑반찬배달, 스마트 안부확인 등)를 받고 있지 않는 경우"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "355cd1205bac7436",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "동주민센터를 통해 유선 및 방문으로 신청할 수 있습니다.",
+      "q": "어떻게 신청하나요?"
+    },
+    {
+      "a": "안부확인 목적의 음료 배달 서비스(주3회)를 지원합니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득1인가구안부확인을위한건강음료지원",
   "howToApply": [
-    "방문신청"
+    "동주민센터 방문 또는 전화상담을 통한 신청"
   ],
   "id": "gov24-314000000118",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -49,10 +62,10 @@
   "sourceId": "314000000118",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 양천구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 사업 대상 : 저소득 1인가구",
-    "신청 기간: 상시신청"
+    "서울특별시 양천구에서 저소득 1인가구를 위한 건강음료 지원 사업을 상시 접수합니다.",
+    "안부확인 목적으로 주 3회 음료 배달 서비스가 제공됩니다.",
+    "동주민센터를 통해 유선 또는 방문으로 신청할 수 있습니다."
   ],
   "title": "저소득 1인가구 안부확인을 위한 건강음료 지원",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 동대문구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,26 @@
     "headline": "○ 1:1 진학컨설팅"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "관내 소재 중고등학교 학생 및 관내 거주 학생"
+  "documents": [
+    "학교 생활기록부",
+    "자기소개서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "관내 소재 중고등학교 학생",
+    "관내 거주 학생"
+  ],
+  "enrichedHash": "58b736332ab1ab14",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "동대문진학상담센터운영관내중고생에게11맞춤형진학컨설팅",
   "howToApply": [
-    "기타 온라인신청"
+    "동대문 진학상담센터 홈페이지 예약사이트 활용"
   ],
   "id": "gov24-305000000153",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +52,10 @@
   "sourceId": "305000000153",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 동대문구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 1:1 진학컨설팅",
-    "신청 기간: 상시신청"
+    "동대문 진학상담센터에서 관내 중고생을 위한 맞춤형 진학 컨설팅을 제공합니다.",
+    "진학 및 자기소개서, 모의면접 컨설팅과 대입박람회를 지원합니다.",
+    "동대문 진학상담센터 홈페이지 예약사이트를 통해 상시 신청할 수 있습니다."
   ],
   "title": "동대문 진학상담센터 운영(관내 중고생에게 1:1 맞춤형 진학 컨설팅)",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

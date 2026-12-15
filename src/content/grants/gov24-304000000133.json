@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 광진구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,23 +16,25 @@
     "headline": "관내 고독사 위험군 및 사회적 고립 위험가구 안부확인 서비스로 고독사 예방"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "서비스 신청서"
+  ],
   "eligibility": [
     "관내 고독사 위험군 및 사회적 고립 위험가구",
-    "1인가구를 우선적으로 고려하되, 위기 상황 대응이 어려워 사회적 고립이 우려되는 다인 가구 포함(노인, 장애인 돌봄 가구 등)"
+    "1인가구를 우선적으로 고려하며, 위기 상황 대응이 어려워 사회적 고립이 우려되는 다인 가구(노인, 장애인 돌봄 가구 등) 포함"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "54ceb41427432fa0",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "고독사예방똑똑안부확인서비스지원",
   "howToApply": [
-    "방문신청"
+    "관할 동주민센터 및 구청 복지돌봄과 방문신청"
   ],
   "id": "gov24-304000000133",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +53,10 @@
   "sourceId": "304000000133",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 광진구에서 안내하는 지원사업입니다.",
-    "지원 내용: 관내 고독사 위험군 및 사회적 고립 위험가구 안부확인 서비스로 고독사 예방",
-    "신청 기간: 상시신청"
+    "서울특별시 광진구에서 고독사 위험군 및 사회적 고립 위험가구를 위한 똑똑안부확인 서비스 지원 사업을 상시신청 받고 있습니다.",
+    "모바일 수·발신 이력 모니터링과 일정 기간 이력이 없는 경우 안부콜(자동ARS) 발신을 통해 안부를 확인합니다.",
+    "관할 동주민센터 및 구청 복지돌봄과에 방문하여 서비스 신청서를 제출하면 됩니다."
   ],
   "title": "고독사 예방 똑똑안부확인 서비스 지원",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

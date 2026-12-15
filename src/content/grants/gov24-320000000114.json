@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 관악구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,31 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "서울특별시 관악구에 주소 또는 거소를 둔 개인, 법인 및 구 소속공무원 등"
+    "서울특별시 관악구에 주소 또는 거소를 둔 개인",
+    "서울특별시 관악구에 주소 또는 거소를 둔 법인",
+    "구 소속공무원 등"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "41d8d6a67850d5e6",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매달 두 번째, 네 번째 월요일 오후 2시~5시(상담시간 30분 이내)에 진행됩니다.",
+      "q": "상담은 언제 진행되나요?"
+    },
+    {
+      "a": "전화상담으로 진행되며 사전예약이 필수입니다.",
+      "q": "상담 방식은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "무료법률상담",
   "howToApply": [
-    "기타 온라인신청||직접입력"
+    "온라인 또는 전화 예약"
   ],
   "id": "gov24-320000000114",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +59,10 @@
   "sourceId": "320000000114",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 관악구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 상담일시",
-    "신청 기간: 상시신청"
+    "서울특별시 관악구에 주소 또는 거소를 둔 개인, 법인 및 구 소속공무원 등을 위한 무료법률상담을 지원합니다.",
+    "상담은 매달 두 번째, 네 번째 월요일 오후 2시부터 5시까지 전화상담으로 진행됩니다.",
+    "신청방법은 온라인 또는 전화 예약으로 상시 신청이 가능합니다."
   ],
   "title": "관악구 무료법률상담",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

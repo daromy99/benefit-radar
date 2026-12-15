@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 서초구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,31 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "물리치료가 필요한 모든 시민"
+    "물리치료가 필요한 모든 시민",
+    "물리치료를 희망하며 관련 질환을 앓고 있는 시민"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "96365b73c998ef9e",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "언제 신청할 수 있나요?"
+    },
+    {
+      "a": "거주지 관할 보건소에 방문하여 신청할 수 있습니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "재활및통증완화를위한물리치료",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 보건소 방문",
+    "방문 신청"
   ],
   "id": "gov24-321000000128",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +59,10 @@
   "sourceId": "321000000128",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 서초구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 물리치료를 희망하며 관련질환을 앓고 있는 시민에게 서비스 제공",
-    "신청 기간: 상시신청"
+    "서울특별시 서초구에서 물리치료가 필요한 시민을 대상으로 지원합니다.",
+    "관련 질환을 앓고 있으며 물리치료를 희망하는 시민이라면 상시 신청할 수 있습니다.",
+    "거주지 관할 보건소에 방문하여 신청할 수 있습니다."
   ],
   "title": "재활 및 통증 완화를 위한 물리치료",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

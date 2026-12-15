@@ -1,10 +1,10 @@
 {
   "agency": "중소벤처기업부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,23 +16,28 @@
     "headline": "중소기업 기술 분쟁에 대한 조정 및 중재"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "중소기업기본법｣ 제2조 제1항에 따른 중소기업｢중견기업법 시행령｣ 제9조의3에 따른 중견기업*",
-    "단, 「공정거래법」 제14조 1항에 따른 상호출자제한기업집단에 속하는 기업과 관련된 분쟁기술 건에 한정"
+  "documents": [
+    "분쟁조정･중재신청서",
+    "사업자등록증",
+    "증빙자료 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "중소기업기본법 제2조 제1항에 따른 중소기업",
+    "중견기업법 시행령 제9조의3에 따른 중견기업 (단, 공정거래법 제14조 1항에 따른 상호출자제한기업집단에 속하는 기업과 관련된 분쟁기술 건에 한정)"
+  ],
+  "enrichedHash": "4983541e449eb59f",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "중소기업기술분쟁조정중재",
   "howToApply": [
-    "기타 온라인신청"
+    "상시 상담(전화) 진행",
+    "이메일 접수"
   ],
   "id": "gov24-142100000046",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +56,10 @@
   "sourceId": "142100000046",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "중소벤처기업부에서 안내하는 지원사업입니다.",
-    "지원 내용: 중소기업 기술 분쟁에 대한 조정 및 중재",
-    "신청 기간: 상시신청"
+    "중소벤처기업부는 중소기업 기술 분쟁에 대한 조정 및 중재를 상시 지원합니다.",
+    "조정(중재)부 구성 및 회의를 통해 사실관계 확인 후 조정안을 제시하거나 중재를 판정합니다.",
+    "법률대리인 선임비용, 소송비용, 기술가치평가 비용을 지원합니다."
   ],
   "title": "중소기업 기술분쟁 조정중재",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 광진구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,38 @@
     "headline": "내용: 영유아, 어르신, 거동불편 장애인 등 민원취약계층이의"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "영·유아(6세이하), 어르신(75세이상), 거동불편 장애인"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "eligibility": [
+    "영·유아(6세이하)",
+    "어르신(75세이상)",
+    "거동불편 장애인"
+  ],
+  "enrichedHash": "4120f15cc99f4b6b",
+  "exclusions": [
+    "법정대리인 단독방문 신청은 사전예약 대상 아님"
+  ],
+  "faq": [
+    {
+      "a": "최소 방문 4일 전 정부24를 통한 온라인 신청, 유선(02-450-1352), 또는 방문을 통해 예약할 수 있습니다.",
+      "q": "어떻게 예약하나요?"
+    },
+    {
+      "a": "법정대리인 단독방문 신청은 사전예약 대상이 아닙니다.",
+      "q": "법정대리인이 단독으로 방문하여 신청하는 경우도 사전예약이 가능한가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "사회적약자를위한여권민원원스톱서비스",
   "howToApply": [
-    "정부24온라인신청||방문신청||직접입력"
+    "최소 방문 4일 전 인터넷(정부24) 또는 전화(02-450-1352), 방문을 통해 예약",
+    "광진구청 민원여권과 방문"
   ],
   "id": "gov24-304000000244",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +66,10 @@
   "sourceId": "304000000244",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 광진구에서 안내하는 지원사업입니다.",
-    "지원 내용: 내용: 영유아, 어르신, 거동불편 장애인 등 민원취약계층이의",
-    "신청 기간: 상시신청"
+    "광진구는 사회적 약자를 위한 여권민원 원스톱 서비스를 상시 신청으로 운영합니다.",
+    "영유아, 어르신, 거동불편 장애인 등 민원취약계층의 여권발급 신청과 증명서 발급 등을 우선 처리합니다.",
+    "방문 최소 4일 전 인터넷 또는 전화로 예약하여 이용할 수 있습니다."
   ],
   "title": "(광진구) 사회적 약자를 위한 여권민원 원스톱 서비스",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

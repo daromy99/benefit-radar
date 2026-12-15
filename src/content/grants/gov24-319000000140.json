@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 동작구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,34 @@
     "headline": "○ 상담방식 : 대면"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "건축물대장(표제부, 전유부) (위반건축물 양성화 관련 상담 시)",
+    "현황도(배치도, 평면도) (위반건축물 양성화 관련 상담 시)"
+  ],
   "eligibility": [
     "동작구민"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4bdbcee66ca955c3",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "별도 예약 없이 방문 후 상담이 가능합니다.",
+      "q": "상담을 받기 위해 사전에 예약을 해야 하나요?"
+    },
+    {
+      "a": "건축허가ㆍ사용승인ㆍ용도(표시)변경 등 건축행정 절차, 건축법 및 민법 등 관련 법률 사항, 설계ㆍ감리ㆍ시공 등 실제적인 상담, 건축공사 관련 분쟁, 위반건축물 시정방법 및 양성화 상담을 진행합니다.",
+      "q": "어떤 내용을 상담할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "건축사민원상담서비스",
   "howToApply": [
-    "방문신청"
+    "평일 14:00 ~ 17:00 (주말 및 공휴일 제외)에 동작구청 건축과 8층 건축사 민원상담실로 별도 예약 없이 방문"
   ],
   "id": "gov24-319000000140",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +60,10 @@
   "sourceId": "319000000140",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 동작구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 상담방식 : 대면",
-    "신청 기간: 상시신청"
+    "동작구민을 위한 건축사 민원상담 서비스를 상시 운영합니다.",
+    "건축행정 절차, 관련 법률, 분쟁 사항, 위반건축물 등에 대해 대면으로 상담받을 수 있습니다.",
+    "평일 14시부터 17시까지 별도 예약 없이 동작구청 건축과 8층 건축사 민원상담실에 방문하여 상담할 수 있습니다."
   ],
   "title": "건축사 민원상담 서비스",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

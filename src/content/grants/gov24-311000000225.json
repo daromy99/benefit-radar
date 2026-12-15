@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 은평구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,28 @@
     "headline": "은평구로 전입한 청년, 중장년 1인가구에게 안내서와 생활 물품을 포함한 웰컴행복박스 지원"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "타 시도, 타 구에서 은평구로 전입한 청년, 중장년(1961-2006년생) 1인가구"
+  "documents": [
+    "주민등록등본 1부 (세대원, 동거인 포함)",
+    "주민등록초본 1부 (전입일, 전출지, 전입지 포함)",
+    "행정정보 공동이용 동의시 해당 서류제출 제외"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "타 시도, 타 구에서 은평구로 전입한 1인가구",
+    "청년 및 중장년 (1961-2006년생)"
+  ],
+  "enrichedHash": "956b772a657e7e88",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "1인가구전입생활지원은빛sol라이프",
   "howToApply": [
-    "방문신청||직접입력"
+    "동 주민센터 방문 신청",
+    "온라인 신청 (구 누리집 신청링크 확인)"
   ],
   "id": "gov24-311000000225",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +56,10 @@
   "sourceId": "311000000225",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 은평구에서 안내하는 지원사업입니다.",
-    "지원 내용: 은평구로 전입한 청년, 중장년 1인가구에게 안내서와 생활 물품을 포함한 웰컴행복박스 지원",
-    "신청 기간: 상시신청"
+    "서울특별시 은평구는 타 지역에서 전입한 청년 및 중장년 1인가구를 대상으로 지원사업을 운영합니다.",
+    "안내서와 생활 물품이 포함된 웰컴행복박스를 지원합니다.",
+    "상시신청으로 진행되며, 동 주민센터나 온라인을 통해 신청할 수 있습니다."
   ],
   "title": "1인가구 전입 생활 지원 은빛SOL 라이프",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

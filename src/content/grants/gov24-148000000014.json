@@ -1,10 +1,10 @@
 {
   "agency": "기후에너지환경부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,35 @@
     "headline": "○ 수질검사 신청 / 결과확인"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "수돗물을 공급받는 가정"
+  "documents": [
+    "별도 제출 서류 없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "수돗물을 공급받는 가정",
+    "신청자"
+  ],
+  "enrichedHash": "95dd7e58f6b80570",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "별도 제출 서류는 없습니다.",
+      "q": "제출해야 하는 서류가 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "우리집수돗물안심확인제지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "인터넷 신청: 물사랑누리집(http://ilovewater.or.kr) 메인화면에서 '수질검사 신청' 클릭 후 수질검사 가능지역 조회 및 '수질검사 신청하기' 클릭, 이용약관 동의 및 본인 인증, 주소와 검사요청일 기재 후 '신청하기' 클릭",
+    "전화 신청: 서울·인천 120, 부산·대구·광주 121, 대전 042-715-6640, 울산 052-268-5189 (기타 전국단위 시·도·군 연락처는 홈페이지 전화 신청 메뉴 참조)"
   ],
   "id": "gov24-148000000014",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +61,10 @@
   "sourceId": "148000000014",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "기후에너지환경부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 수질검사 신청 / 결과확인",
-    "신청 기간: 상시신청"
+    "수돗물을 공급받는 가정이라면 누구나 우리집 수돗물 안심 확인제를 신청할 수 있습니다.",
+    "수질검사를 신청하여 결과를 확인할 수 있으며, 별도로 제출해야 하는 서류는 없습니다.",
+    "신청은 상시 가능하며 인터넷 물사랑누리집 또는 전화로 접수할 수 있습니다."
   ],
   "title": "우리집 수돗물 안심 확인제 지원",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

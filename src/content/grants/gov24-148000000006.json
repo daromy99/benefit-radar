@@ -1,10 +1,10 @@
 {
   "agency": "기후에너지환경부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,33 @@
     "headline": "○ 악취저감을 위한 진단 및 기술방안 제시"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "악취방지법 시행령 제8조의2제1항에 따라 중소기업기본법 제2조제1항에 따른 중소기업 사업장 중 ①악취배출시설을 설치한 사업장 ② 지방자치단체의 장이 악취저감기술지원을 요청한 사업장 ③ 악취방지법 제16조의7제1항에 따른 생활악취를 유발하는 시설을 설치한 사업장"
+  "documents": [
+    "지원신청서",
+    "악취배출시설의 공정도",
+    "악취물질 처리계통도",
+    "중소기업에 해당됨을 증명하는 자료"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "악취방지법 시행령 제8조의2제1항에 따라 중소기업기본법 제2조제1항에 따른 중소기업 사업장 중 악취배출시설을 설치한 사업장",
+    "지방자치단체의 장이 악취저감기술지원을 요청한 사업장",
+    "악취방지법 제16조의7제1항에 따른 생활악취를 유발하는 시설을 설치한 사업장",
+    "악취기술지원 신청 사업장"
+  ],
+  "enrichedHash": "18e39f9fecf47463",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "악취배출사업장악취저감기술지원",
   "howToApply": [
-    "방문신청||직접입력"
+    "한국환경공단 또는 지자체 환경담당 부서에 악취기술지원 서비스 신청",
+    "신청(사업장) 및 접수(한국환경공단 또는 지자체 환경부서)",
+    "기술지원 대상 확정(한국환경공단)",
+    "서비스 실시(한국환경공단)"
   ],
   "id": "gov24-148000000006",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +61,10 @@
   "sourceId": "148000000006",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "기후에너지환경부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 악취저감을 위한 진단 및 기술방안 제시",
-    "신청 기간: 상시신청"
+    "악취배출사업장의 악취저감을 위한 진단 및 기술방안을 제시합니다.",
+    "상시신청이 가능한 사업입니다.",
+    "한국환경공단 또는 지자체 환경담당 부서에 신청할 수 있습니다."
   ],
   "title": "악취배출사업장 악취저감기술 지원",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

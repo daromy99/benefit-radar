@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 광진구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -17,23 +17,38 @@
     "headline": "○ 장난감ㆍDVD 대여"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "가족관계확인서",
+    "기타 자격확인"
+  ],
   "eligibility": [
     "광진구 영유아(6세 미만 취학전 아동) 가정 및 소재 직장인",
     "광진구 내 어린이집"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "6b6023dbdc81dd03",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "장난감ㆍDVD 대여 및 이동식 장난감 도서관 동별 주민센터 순회를 지원합니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장난감도서관",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "광진구 육아종합지원센터(http://www.gjcare.go.kr) 회원가입 후 서비스 이용",
+    "방문 : 구의1동 장난감도서관(구의1동주민센터 2층)",
+    "이동식 장난감 도서관 : 동별 주민센터 순회일정 확인 요망"
   ],
   "id": "gov24-304000000139",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +67,10 @@
   "sourceId": "304000000139",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 광진구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 장난감ㆍDVD 대여",
-    "신청 기간: 상시신청"
+    "광진구 장난감도서관은 영유아 가정과 어린이집을 대상으로 장난감과 DVD를 대여합니다.",
+    "신청 기간은 상시 신청입니다.",
+    "광진구 육아종합지원센터 회원가입 후 이용할 수 있습니다."
   ],
   "title": "광진구 장난감도서관",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

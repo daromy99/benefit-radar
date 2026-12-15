@@ -1,10 +1,10 @@
 {
   "agency": "기후에너지환경부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127696",
   "audiences": [
@@ -18,22 +18,31 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "중소기업기본법 제2조에 따른 중소기업",
+    "중견기업법 제2조제1항에 따른 중견기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "049566ebae85e202",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시 접수입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "현장진단 컨설팅(재생에너지 사용여건 진단, 기초정보 파악 등)과 이행전략 컨설팅(맞춤형 재생에너지 활용전략 제시, RE100 장기 이행 로드맵 수립 등) 2단계로 지원합니다.",
+      "q": "어떤 내용의 컨설팅을 지원받나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "중소중견기업재생에너지사용컨설팅참여기업상시모집공고",
   "howToApply": [
-    "온라인, 이메일 접수",
-    "온라인 : 기업 재생에너지 지원센터",
-    "이메일 : greenenergy@korcham.net"
+    "온라인 접수: 기업 재생에너지 지원센터",
+    "이메일 접수: greenenergy@korcham.net"
   ],
   "id": "bizinfo-PBLN_000000000127696",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +61,10 @@
   "sourceId": "PBLN_000000000127696",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127696",
   "summary3": [
-    "기후에너지환경부에서 안내하는 지원사업입니다.",
-    "지원 내용: 전문컨설팅 기관이 기업을 방문하여 재생에너지 사용여건 진단, 실무교육, 이행전략 수립 등 재생에너지 사용에 필요한 제반사항을 종합 지원하는 컨설팅에 참여할 기업을 모집합니다.",
-    "신청 기간: 상시 접수"
+    "2026년 중소ㆍ중견기업 재생에너지 사용 컨설팅 참여기업을 상시 모집합니다.",
+    "전문컨설팅 기관이 기업을 방문하여 여건 진단 및 이행전략 수립 등을 종합 지원합니다.",
+    "온라인 또는 이메일을 통해 접수할 수 있습니다."
   ],
   "title": "2026년 중소ㆍ중견기업 재생에너지 사용 컨설팅 참여기업 상시 모집 공고",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

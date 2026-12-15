@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 구로구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,27 @@
     "headline": "1. 안 검진"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "의료지원 신청서 및 개인수집동의서",
+    "행정정보 공동이용 사전동의서",
+    "수술명이 기재된 진단서 또는 소견서",
+    "수급자 증명서"
+  ],
   "eligibility": [
     "국민기초생활보장법에 따른 수급자 또는 차상위계층(60세 이상)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "db9c12a15144f3d5",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득층눈의료비지원",
   "howToApply": [
-    "방문신청"
+    "보건소 방문신청(신분증 지참)"
   ],
   "id": "gov24-316000000163",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +53,10 @@
   "sourceId": "316000000163",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 구로구에서 안내하는 지원사업입니다.",
-    "지원 내용: 1. 안 검진",
-    "신청 기간: 상시신청"
+    "서울특별시 구로구에서 저소득층을 위한 눈 의료비를 지원합니다.",
+    "60세 이상의 국민기초생활보장 수급자 및 차상위계층을 대상으로 안 검진 및 개안 수술비를 지원합니다.",
+    "보건소에 방문하여 신분증과 구비서류를 지참해 상시 신청할 수 있습니다."
   ],
   "title": "저소득층 눈의료비 지원",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

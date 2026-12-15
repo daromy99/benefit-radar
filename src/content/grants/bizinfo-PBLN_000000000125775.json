@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125775",
   "audiences": [
@@ -18,9 +18,11 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "당 사업 지침에서 정한 지역 내 위치한 해양 모빌리티 관련 기업 (군산 국가산업단지 및 연계산단: 익산 제2일반산단, 완주과학산단, 새만금국가산단)",
+    "해양모빌리티 산업과 공정 기술적으로 직접적 연관성이 있거나 제조공정이 유사한 기업",
+    "해양 모빌리티 진출 희망 기업 (수행계획서에 향후 진출ㆍ확대 계획 명시)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a8f140430a1d81ec",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
@@ -29,9 +31,9 @@
     "이메일 접수 (kjiy@jbtp.or.kr)"
   ],
   "id": "bizinfo-PBLN_000000000125775",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +52,10 @@
   "sourceId": "PBLN_000000000125775",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125775",
   "summary3": [
-    "전북특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: 전북테크노파크 전북디지털융합센터에서는 지역 산업단지의 디지털ㆍ인공지능 전환(DXㆍAX) 촉진을 위해 ‘AX실증산단 구축사업’을 수행하고 있습니다. 본 사업의 일환으로 「2026년 인공지능 전환 도입 컨설팅」지원사업을 공고하오니 컨설팅을 희망하는 기업…",
-    "신청 기간: 수시 접수"
+    "전북테크노파크가 지역 산업단지의 인공지능 전환을 촉진하기 위한 '2026년 인공지능 전환 도입 컨설팅' 지원사업을 수시 모집합니다.",
+    "당 사업 지침에서 정한 지역 내 위치한 해양 모빌리티 관련 기업 및 진출 희망 기업을 대상으로 합니다.",
+    "선정된 기업에는 심층진단 및 맞춤형 컨설팅 지원금이 지원됩니다."
   ],
   "title": "[전북] 2026년 3차 인공지능 전환 도입 컨설팅 지원사업 수시 모집 공고(AX실증산단 구축사업)",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 영등포구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,38 @@
     "headline": "• 대여장소: 각 동주민센터(18개소)"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "영등포구 구민"
+  "documents": [
+    "신분증"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "영등포구민 누구나"
+  ],
+  "enrichedHash": "5b1e42708baf36b9",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "무료입니다.",
+      "q": "대여료는 얼마인가요?"
+    },
+    {
+      "a": "2일간 대여할 수 있으며, 1회 연장 가능합니다.",
+      "q": "대여 기간은 며칠인가요?"
+    },
+    {
+      "a": "상시 신청 가능하나 대여는 주민센터 근무 시간 내에 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "생활공구대여서비스",
   "howToApply": [
-    "기타 온라인신청"
+    "공유누리(www.eshare.go.kr)에서 공구 검색 및 예약 후 주민센터 방문",
+    "각 동 주민센터에 전화 문의 후 방문 수령"
   ],
   "id": "gov24-318000000404",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +64,10 @@
   "sourceId": "318000000404",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 영등포구에서 안내하는 지원사업입니다.",
-    "지원 내용: • 대여장소: 각 동주민센터(18개소)",
-    "신청 기간: 상시 신청 가능하나 대여는 주민센터 근무 시간 내에 가능"
+    "영등포구민을 대상으로 생활공구 대여서비스를 무료로 제공합니다.",
+    "망치, 해머드릴, 드릴 드라이버 등의 공구를 2일간(1회 연장 가능) 대여할 수 있습니다.",
+    "공유누리 예약 또는 동주민센터 전화 문의 후 신분증을 지참하여 방문하면 됩니다."
   ],
   "title": "생활공구 대여서비스",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

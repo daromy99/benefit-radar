@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 성북구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,33 @@
     "headline": "○ 공익활동에 관심 있는 변호사와 마을(洞)을 1:1로 연결"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "성북구 거주자 누구나 신청 가능"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "46765bf80aa6a801",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상담비용은 무료입니다.",
+      "q": "상담 비용이 있나요?"
+    },
+    {
+      "a": "법률상담 외 단순 진정이나 민원성 상담을 하지 않습니다.",
+      "q": "어떤 상담을 받을 수 없나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "마을변호사상담",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "방문, 전화, 온라인 신청"
   ],
   "id": "gov24-307000000120",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +59,10 @@
   "sourceId": "307000000120",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 성북구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 공익활동에 관심 있는 변호사와 마을(洞)을 1:1로 연결",
-    "신청 기간: 상시신청"
+    "성북구 거주자 누구나 무료 법률 상담을 받을 수 있는 마을변호사 상담 사업입니다.",
+    "공익활동에 관심 있는 변호사와 마을(洞)을 1:1로 연결하여 상담을 진행합니다.",
+    "신청은 상시 가능하며 방문, 전화, 온라인으로 접수할 수 있습니다."
   ],
   "title": "마을변호사 상담",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

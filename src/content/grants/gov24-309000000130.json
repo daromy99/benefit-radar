@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 도봉구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,20 +19,21 @@
   "documents": [],
   "eligibility": [
     "만65세 이상 기초생활수급자, 차상위",
-    "만65세 이상 기초생활수급자, 독거어르신"
+    "만65세 이상 기초생활수급자, 독거어르신",
+    "치매, 요실금 등의 질환이 있는 취약계층 어르신"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "3df9555e1d1e58c8",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "무의탁독거노인지원",
   "howToApply": [
-    "방문신청"
+    "관할 동주민센터 방문 신청"
   ],
   "id": "gov24-309000000130",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +52,10 @@
   "sourceId": "309000000130",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 도봉구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 치매, 요실금 등의 질환이 있는 취약계층 어르신들에게 위생용품 지원",
-    "신청 기간: 상시신청"
+    "서울특별시 도봉구에서 무의탁 및 독거노인을 위한 지원사업을 상시 신청받습니다.",
+    "치매, 요실금 등 질환이 있는 취약계층 어르신에게 위생용품을 지원합니다.",
+    "독거어르신 가정에는 매일 요구르트를 배달하며 안부를 확인합니다."
   ],
   "title": "무의탁·독거노인 지원",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

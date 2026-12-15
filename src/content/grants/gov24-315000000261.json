@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 강서구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,18 +18,29 @@
   "eligibility": [
     "거주지 및 직장 소재지가 강서구인 사람"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "fc48bfaddd1a8fe7",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "1회 20분입니다.",
+      "q": "상담 시간은 얼마나 되나요?"
+    },
+    {
+      "a": "매월 둘째, 넷째 월요일 오후 2~4시에 진행됩니다.",
+      "q": "대면 상담은 언제 진행되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "강서로콜lawcall무료법률상담",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "대면 상담: 강서구청 홈페이지에서 온라인 예약 후 강서구청 지하 1층 통계상황실 방문",
+    "유선 상담: 법제통계팀(02-2600-6064) 유선 예약 후 상담 진행",
+    "방문 신청: 강서구청 기획예산과 법제통계팀 신청"
   ],
   "id": "gov24-315000000261",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +59,10 @@
   "sourceId": "315000000261",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 강서구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 상담분야: 행정, 민사, 형사, 가사 등 법률 분야 전반",
-    "신청 기간: 상시신청"
+    "강서구는 거주지나 직장 소재지가 강서구인 사람을 대상으로 무료법률상담을 상시 지원합니다.",
+    "상담 분야는 행정, 민사, 형사, 가사 등 법률 분야 전반이며 사전 예약 후 진행됩니다.",
+    "자세한 사항은 강서구청 기획예산과 법제통계팀으로 문의할 수 있습니다."
   ],
   "title": "강서로콜(law-call) 무료법률상담",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

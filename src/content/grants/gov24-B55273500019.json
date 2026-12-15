@@ -1,10 +1,10 @@
 {
   "agency": "창업진흥원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,35 @@
   "benefitTypes": [
     "startup"
   ],
-  "documents": [],
-  "eligibility": [
-    "신청대상 : 법률·규제애로가 있는 예비 창업자 또는 창업기업"
+  "documents": [
+    "자문신청서(질의 및 기업정보 등)",
+    "사업자등록증 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "법률·규제애로가 있는 예비 창업자 또는 창업기업"
+  ],
+  "enrichedHash": "865f91d6b0657811",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청으로, 사업공고 후 연간 수시로 신청할 수 있습니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "창업분야 전문 변호사자문단을 통한 전문가 매칭 및 비대면 법률자문(의견서 등)을 지원받을 수 있습니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "스타트업온라인법률지원",
   "howToApply": [
-    "기타 온라인신청"
+    "K-Startup 누리집(www.kstartup.go.kr) 접속",
+    "온라인 신청"
   ],
   "id": "gov24-B55273500019",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +65,10 @@
   "sourceId": "B55273500019",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "창업진흥원에서 안내하는 지원사업입니다.",
-    "지원 내용: 창업분야 전문 변호사자문단을 구성하여 전문가 매칭 및 법률자문 제공 지원",
-    "신청 기간: 상시신청"
+    "창업 분야 전문 변호사자문단을 통해 전문가 매칭 및 법률자문을 제공하는 사업입니다.",
+    "법률 및 규제 애로가 있는 예비 창업자 또는 창업기업이 신청할 수 있습니다.",
+    "K-Startup 누리집을 통해 연간 수시로 온라인 신청이 가능합니다."
   ],
   "title": "스타트업 온라인 법률지원",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

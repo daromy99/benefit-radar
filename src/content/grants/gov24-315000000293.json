@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 강서구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,34 @@
     "headline": "- 대여 품목: 라돈아이(실내 라돈 농도 간이 측정기)"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신분증"
+  ],
   "eligibility": [
     "강서구민"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "af9b3224d82750cf",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "실내 라돈 농도 간이 측정기인 라돈아이를 대여합니다.",
+      "q": "대여 품목이 무엇인가요?"
+    },
+    {
+      "a": "대여 기간은 2박 3일이며, 대여료는 1천원입니다.",
+      "q": "대여 기간과 비용은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "간이라돈측정기대여업무",
   "howToApply": [
-    "방문신청"
+    "구청 홈페이지 온라인 신청 또는 녹색환경과 유선 및 방문 신청",
+    "강서구 녹색환경과에 방문하여 수령"
   ],
   "id": "gov24-315000000293",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +60,10 @@
   "sourceId": "315000000293",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 강서구에서 안내하는 지원사업입니다.",
-    "지원 내용: - 대여 품목: 라돈아이(실내 라돈 농도 간이 측정기)",
-    "신청 기간: 상시신청"
+    "강서구민을 대상으로 간이 라돈 측정기(라돈아이) 대여 업무를 진행합니다.",
+    "대여 기간은 2박 3일이며 대여료는 1천원입니다.",
+    "강서구청 홈페이지 온라인 신청 또는 녹색환경과 유선 및 방문을 통해 신청할 수 있습니다."
   ],
   "title": "간이 라돈 측정기 대여 업무",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

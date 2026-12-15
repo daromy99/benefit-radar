@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 중구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,34 @@
     "headline": "○ 임산부 등록관리"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "임신확인서(또는 임산부수첩)"
+  ],
   "eligibility": [
     "임산부"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c4e76c84bd3d2c1a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "임산부 등록관리, 주수별 엽산제(최대 3개월) 및 철분제(최대 5개월) 제공, 임신초기검사, 기형아검사(중구민), 임신성 당뇨검사 지원, 유축기 대여, 임신 출산 프로그램 등 안내를 받을 수 있습니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임산부등록관리서비스",
   "howToApply": [
-    "방문신청"
+    "보건소 직접 방문"
   ],
   "id": "gov24-301000000123",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +62,10 @@
   "sourceId": "301000000123",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 중구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 임산부 등록관리",
-    "신청 기간: 상시신청"
+    "서울특별시 중구에서 임산부 등록 관리 서비스를 상시 신청받습니다.",
+    "주수별 엽산제 및 철분제 제공, 각종 검사 지원, 유축기 대여 등의 혜택이 있습니다.",
+    "신분증과 임신확인서 등을 지참하여 보건소에 직접 방문해 신청할 수 있습니다."
   ],
   "title": "임산부 등록 관리 서비스",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

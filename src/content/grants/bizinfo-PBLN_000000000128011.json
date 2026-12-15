@@ -1,10 +1,10 @@
 {
   "agency": "울산광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128011",
   "audiences": [
@@ -18,21 +18,25 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "중소기업",
+    "울산 내 이차전지 관련 전ㆍ후방 중소ㆍ중견기업",
+    "울산광역시 내에 사업장(본사, 공장, 지사, 연구소)를 보유하고 있으며, 전담인력이 상주하여 영업활동을 하고 있는 법인 또는 개인사업자",
+    "이차전지 관련 사업화 가능성이 높은 기술을 보유한 기업",
+    "관외의 경우 울산 내 부설연구소 등 이전확인서 또는 사업자등록증 증빙 필수"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c1f05d8b8b1cc051",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "첨단이차전지특화단지전주기생태계구축사업기업지원수혜기업모집상시공고",
   "howToApply": [
     "온라인 접수 (울산TP 기업지원사업관리시스템)",
-    "※ 주의 : 사전 회원가입 필수, 승인절차 후 접수 가능(승인 1일 소요)"
+    "사전 회원가입 필수, 승인절차 후 접수 가능(승인 1일 소요)"
   ],
   "id": "bizinfo-PBLN_000000000128011",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +55,10 @@
   "sourceId": "PBLN_000000000128011",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128011",
   "summary3": [
-    "울산광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: 울산테크노파크에서는 이차전지 관련 울산지역의 기술력 있는 중소ㆍ중견기업의 지속성장 및 기술혁신을 위하여,「첨단이차전지 특화단지 전주기 생태계 구축사업」의 지원사업을 시행하오니, 지역기업의 많은 참여 바랍니다.",
-    "신청 기간: 상시 접수"
+    "울산시가 이차전지 관련 중소·중견기업의 지속성장과 기술혁신을 위한 지원사업 수혜기업을 상시 모집합니다.",
+    "울산 내 사업장을 보유하고 이차전지 관련 사업화 가능 기술을 가진 법인 또는 개인사업자가 신청할 수 있습니다.",
+    "장비활용 바우처 지원(1개사 최대 6백만원) 등의 혜택이 제공됩니다."
   ],
   "title": "2026년 울산 첨단이차전지 특화단지 전주기 생태계 구축 사업 기업지원 수혜기업 모집 상시 공고",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

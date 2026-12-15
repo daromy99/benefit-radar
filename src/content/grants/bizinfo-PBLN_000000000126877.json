@@ -1,10 +1,10 @@
 {
   "agency": "경상남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126877",
   "audiences": [
@@ -18,22 +18,25 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "중소기업",
+    "관내 의료ㆍ바이오 산업을 영위하고 있는 기업 혹은 전환 예정 전ㆍ후방 기업",
+    "창원시 관내 주사업장(본사, 공장, 연구소)을 보유한 법인기업",
+    "의료바이오 산업 유관 전ㆍ후방(예비)기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "cc90c0877e2c3296",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "창원시창원지능형의료기기지원센터활성화지원사업수정공고ai빅데이터기반의료바이오첨단기기연구제조센터구축사업",
   "howToApply": [
-    "온라인, 이메일 접수(매월 접수)",
-    "온라인 : 창원산업진흥원",
-    "이메일 : horang@cwip.or.kr, hw3473@cwip.or.kr"
+    "온라인 또는 이메일을 통해 상시 접수 (매월 접수)",
+    "온라인 접수처: 창원산업진흥원",
+    "이메일 접수처: horang@cwip.or.kr, hw3473@cwip.or.kr"
   ],
   "id": "bizinfo-PBLN_000000000126877",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +55,10 @@
   "sourceId": "PBLN_000000000126877",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126877",
   "summary3": [
-    "경상남도에서 안내하는 지원사업입니다.",
-    "지원 내용: 산업통상자원부 ⸢AI 빅데이터 기반 의료바이오 첨단기기 연구제조센터 구축사업 ⸥을 통해 창원시가 지원하는 2026년 창원지능형의료기기지원센터 활성화 지원사업을 안내하오니 관심있는 기업들의 많은 참여 바랍니다.",
-    "신청 기간: 상시 접수"
+    "창원시와 경상남도가 2026년 창원지능형의료기기지원센터 활성화 지원사업의 참여 기업을 모집합니다.",
+    "관내 의료 바이오 산업 영위 기업 및 전환 예정 전 후방 기업인 중소기업이 지원 대상입니다.",
+    "3D프린터 활용 샘플 제작, 시험분석 및 인증비, 사용적합성평가비, 멘토링 컨설팅 등을 지원합니다."
   ],
   "title": "[경남] 창원시 2026년 창원지능형의료기기지원센터 활성화 지원사업 수정 공고(AI 빅데이터 기반 의료바이오 첨단기기 연구제조센터 구축사업)",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

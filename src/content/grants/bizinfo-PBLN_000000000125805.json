@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125805",
   "audiences": [
@@ -18,20 +18,30 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
+    "전남 소재 사회연대경제기업 및 신규 창업팀",
     "사회적기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "defbc020d14b7a72",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시 접수입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "서비스 체험존 구축, 서비스 체험 재료비, 서비스 체험 피드백 리포트, 홍보ㆍ마케팅을 지원합니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전남광주사회연대경제서비스체험페어참여기업모집공고",
   "howToApply": [
     "이메일 접수 (sdcenter@jnsec.kr)"
   ],
   "id": "bizinfo-PBLN_000000000125805",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +61,10 @@
   "sourceId": "PBLN_000000000125805",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125805",
   "summary3": [
-    "전남광주통합특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: 전남사회적경제통합지원센터에서는 2026여수세계섬박람회 및 상생팝업스토어와 연계하여「2026년 전라남도 사회연대경제 서비스체험 페어」에 참가할 사회연대경제기업 및 신규 창업팀을 아래와 같이 모집하오니 관심 있는 기업의 많은 참여 바랍니다.",
-    "신청 기간: 상시 접수"
+    "2026년 사회연대경제 서비스체험 페어에 참가할 기업을 모집합니다.",
+    "전남 소재 사회연대경제기업 및 신규 창업팀이 지원할 수 있습니다.",
+    "신청은 이메일(sdcenter@jnsec.kr)을 통해 상시 접수로 진행됩니다."
   ],
   "title": "[전남광주] 2026년 사회연대경제 서비스체험 페어 참여기업 모집 공고",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

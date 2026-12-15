@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 성동구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,24 @@
     "headline": "○ 어린이 국가예방접종 지원사업 "
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신분증 지참"
+  ],
   "eligibility": [
     "성동구 12세 이하 어린이(2013.1.1.이후 출생자)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4401461b1bb4c57c",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "어린이예방접종지원",
   "howToApply": [
-    "방문신청||직접입력"
+    "신분증을 지참하여 위탁의료기관에 방문합니다."
   ],
   "id": "gov24-303000000104",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +50,10 @@
   "sourceId": "303000000104",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 성동구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 어린이 국가예방접종 지원사업 ",
-    "신청 기간: 상시신청"
+    "서울특별시 성동구에서 12세 이하 어린이를 대상으로 예방접종을 지원합니다.",
+    "결핵과 B형간염 등 21종의 백신을 지원합니다.",
+    "상시로 신청할 수 있습니다."
   ],
   "title": "어린이 예방접종 지원",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

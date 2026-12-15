@@ -1,10 +1,10 @@
 {
   "agency": "중소벤처기업부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,7 +18,9 @@
   "benefitTypes": [
     "startup"
   ],
-  "documents": [],
+  "documents": [
+    "기술 자료 임치 신청서"
+  ],
   "eligibility": [
     "기술 자료를 보호하고자 하는 기업",
     "모방 특허 등이 우려되어 특허를 출원하지 않는 기업",
@@ -26,20 +28,30 @@
     "내·외부 관계자에 의해 기술유출이 우려되는 기업",
     "대기업 등 사용 기업에 핵심기술을 요구받고 있는 기업",
     "사용 기업에 기술에 대한 신뢰성을 보장하고 싶은 기업",
-    "중소기업청 기술 개발 지원 사업을 수행한 기업(기관)"
+    "중소벤처기업부 기술 개발 지원 사업을 수행한 기업(기관)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "ddab7c82a10ae3d5",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "과제 종료 후 3개월 이내에 성과물을 임치기관에 임치하여야 합니다.",
+      "q": "중소벤처기업부 기술 개발 지원 사업을 수행한 기업의 의무 사항이 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "기술자료임치지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인 임치계약: 기술 자료 임치센터(www.kescrow.or.kr, www.ts.kibo.or.kr)를 통한 온라인 신청 (기업용 범용 공인인증서 보유 필요, 임치물은 전자파일로 준비)",
+    "오프라인 임치계약: 직접 대면하여 임치물 제출 및 임치계약 체결 (임치물은 동일한 내용으로 2부 준비, 방문 주소: 서울특별시 중구 퇴계로 173, 남산스퀘어빌딩 7층)"
   ],
   "id": "gov24-PTR000051678",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -58,10 +70,10 @@
   "sourceId": "PTR000051678",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "중소벤처기업부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 기술 자료 임치 사업의 필요성",
-    "신청 기간: 상시신청"
+    "중소벤처기업부가 기술 자료 보호를 원하는 기업을 대상으로 기술자료 임치 지원을 상시 신청받고 있습니다.",
+    "기술상 및 경영상 정보 등 임치물을 통해 기술 탈취 방지, 개발 사실 입증, 기술 보호 등의 효과를 얻을 수 있습니다.",
+    "기술 자료 임치센터 온라인 신청 또는 방문을 통한 오프라인 임치계약으로 진행할 수 있습니다."
   ],
   "title": "기술자료 임치 지원",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 중구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,31 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "만65세 미만 등록 중증장애인으로 우선순위에 따라 대상자 100명 선정"
+    "만 65세 미만 등록 중증장애인",
+    "우선순위에 따라 대상자 100명 선정"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "04436a37ba2a6f90",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "저소득 중증장애인에게 주 3회 밑반찬 또는 간편조리식을 지원합니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득장애인무료급식지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "기타 문의 및 접수: 서울중구장애인복지관(02-2235-1329)"
   ],
   "id": "gov24-301000000128",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +59,10 @@
   "sourceId": "301000000128",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 중구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 저소득 중증장애인에게 주 3회 밑반찬 또는 간편조리식 지원",
-    "신청 기간: 상시신청"
+    "서울특별시 중구에서 저소득 장애인을 위한 무료급식 지원 사업을 상시신청으로 진행합니다.",
+    "만 65세 미만 등록 중증장애인을 대상으로 우선순위에 따라 100명을 선정합니다.",
+    "선정된 대상자에게는 주 3회 밑반찬 또는 간편조리식이 지원됩니다."
   ],
   "title": "저소득 장애인 무료급식 지원",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

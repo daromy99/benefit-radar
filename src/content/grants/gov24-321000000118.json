@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 서초구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,24 @@
     "headline": "○ 장애인 치과진료 지원(무료 또는 정액제)"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "장애인복지카드"
+  ],
   "eligibility": [
     "전국 장애인(복지카드 소지자)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "11fb2e9a16f72a4c",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인치과치료지원",
   "howToApply": [
-    "방문신청||직접입력"
+    "서초구 보건소 장애인치과 직접 방문 또는 유선예약"
   ],
   "id": "gov24-321000000118",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +50,10 @@
   "sourceId": "321000000118",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 서초구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 장애인 치과진료 지원(무료 또는 정액제)",
-    "신청 기간: 상시신청"
+    "서초구에서 장애인을 대상으로 치과치료를 지원합니다.",
+    "전국 장애인 복지카드 소지자라면 상시로 신청할 수 있습니다.",
+    "서초구 보건소 장애인치과에 직접 방문하거나 유선으로 예약하여 신청합니다."
   ],
   "title": "장애인 치과치료 지원",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

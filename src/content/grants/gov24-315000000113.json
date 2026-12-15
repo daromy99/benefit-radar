@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 강서구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,24 @@
     "headline": "학대피해아동에 대한 치료비용, 심리치료 및 검사비용"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "별도 구비서류 없음"
+  ],
   "eligibility": [
     "만18세 미만의 학대피해아동"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "06fd6af5256b0828",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "학대피해아동심리검사및의료비지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음(시군구 내부회의를 통해 지원여부 결정)"
   ],
   "id": "gov24-315000000113",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +50,10 @@
   "sourceId": "315000000113",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 강서구에서 안내하는 지원사업입니다.",
-    "지원 내용: 학대피해아동에 대한 치료비용, 심리치료 및 검사비용",
-    "신청 기간: 상시신청"
+    "서울특별시 강서구에서 학대피해아동을 위한 심리검사 및 의료비를 지원합니다.",
+    "만 18세 미만의 학대피해아동이 지원 대상입니다.",
+    "개인 신청 절차 없이 시군구 내부회의를 통해 지원 여부가 결정됩니다."
   ],
   "title": "학대피해아동 심리검사 및 의료비 지원",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

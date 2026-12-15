@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 동대문구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,39 @@
     "headline": "❍ EM발효액 무료보급"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "해당없음",
+    "빈 폐트병(2ℓ) 필요"
+  ],
   "eligibility": [
     "동대문구민"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "27ed05f45d7eda6e",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "용신동·제기동·전농2동·답십리1동·장안1동·휘경2동·이문1동 주민센터, 전일청소년독서실 등 8개소입니다.",
+      "q": "공급 장소는 어디인가요?"
+    },
+    {
+      "a": "1인당 1회 2병으로 제한되며 1회당 1.8ℓ가 배출됩니다.",
+      "q": "제한 사항이 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "em발효액무상보급",
   "howToApply": [
-    "방문신청"
+    "현장에 직접 방문합니다.",
+    "EM 복합기 전면의 공급버튼을 눌러 배출합니다."
   ],
   "id": "gov24-305000000120",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +65,10 @@
   "sourceId": "305000000120",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 동대문구에서 안내하는 지원사업입니다.",
-    "지원 내용: ❍ EM발효액 무료보급",
-    "신청 기간: 상시신청"
+    "서울특별시 동대문구에서 동대문구민을 대상으로 EM발효액을 무상으로 보급합니다.",
+    "지정된 8개소 장소에 현장 직접 방문하여 자율보급 방식으로 이용할 수 있습니다.",
+    "공급 기간은 매주 월요일부터 목요일까지 10:00부터 18:00까지이며 공급량 소진 시 조기 중단될 수 있습니다."
   ],
   "title": "EM발효액 무상 보급",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

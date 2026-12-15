@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 노원구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,18 +20,18 @@
   "eligibility": [
     "노원구에 주민등록 주소지를 둔 임산부"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "703da3066fc55e5b",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임신초기검사및기형아검사지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 보건소 방문신청"
   ],
   "id": "gov24-310000000122",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +50,10 @@
   "sourceId": "310000000122",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 노원구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 임신초기검사 : 임신 10주 이내 진행하는 공복 혈액 및 소변검사",
-    "신청 기간: 상시신청"
+    "노원구에 주소를 둔 임산부를 대상으로 임신초기검사 및 기형아검사를 지원합니다.",
+    "임신 10주 이내에는 공복 혈액 및 소변검사인 임신초기검사를, 임신 16~18주 사이에는 혈액검사인 기형아검사를 진행합니다.",
+    "거주지 관할 보건소에 방문하여 상시 신청할 수 있습니다."
   ],
   "title": "임신초기검사 및 기형아검사 지원",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

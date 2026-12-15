@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 동대문구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,26 +16,27 @@
     "headline": "○ 임산부 당뇨검사 및 풍진검사"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "임신부",
-    "동대문구 거주 : 영양제 및 검사 지원",
-    "동대문구외 거주 : 영양제 지원",
-    "산모 (동대문구 거주)",
-    "유축기 대여"
+  "documents": [
+    "신분증",
+    "임신확인서 또는 모자보건수첩 또는 초음파사진"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "임신부 (동대문구 거주 : 영양제 및 검사 지원)",
+    "임신부 (동대문구외 거주 : 영양제 지원)",
+    "산모 (동대문구 거주 : 유축기 대여)"
+  ],
+  "enrichedHash": "e5981668b7f1a4a9",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임산부등록지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 보건소 방문 신청"
   ],
   "id": "gov24-305000000109",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +55,10 @@
   "sourceId": "305000000109",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 동대문구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 임산부 당뇨검사 및 풍진검사",
-    "신청 기간: 상시신청"
+    "동대문구에서 임산부 등록 지원 사업을 상시 신청받습니다.",
+    "임산부에게는 당뇨검사, 풍진검사, 기형아 검사, 모자건강교실, 영양제를 지원합니다.",
+    "동대문구 거주 산모에게는 유축기 대여를 지원합니다."
   ],
   "title": "임산부 등록 지원",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

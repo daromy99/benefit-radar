@@ -1,9 +1,9 @@
 {
   "agency": "전북특별자치도 김제시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
     "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
@@ -18,20 +18,21 @@
   ],
   "documents": [],
   "eligibility": [
-    "신청일 기준 1년이상 김제시에 외국인등록이 된 자 중 '19.8.7. 이후 국적취득이 된 자 (김제시에서 정한 교육 프로그램 이수 필수)"
+    "신청일 기준 1년 이상 김제시에 외국인등록이 된 자 중 '19.8.7. 이후 국적취득이 된 자",
+    "김제시에서 정한 교육 프로그램 이수 필수"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5ed027c6547147ed",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국적취득자정착지원금지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "거주지 관할 읍면동 주민센터에 방문 신청"
   ],
   "id": "gov24-471000000112",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +51,10 @@
   "sourceId": "471000000112",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 김제시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 김제시에 외국인등록을 1년이상 둔 외국인 국적취득 후 1인당 100만원 지급",
-    "신청 기간: 상시신청"
+    "김제시는 국적취득자를 대상으로 정착지원금을 지원합니다.",
+    "지원 대상은 신청일 기준 1년 이상 김제시에 외국인등록이 되어 있고 '19년 8월 7일 이후 국적을 취득한 자입니다.",
+    "1인당 100만 원이 지급되며 거주지 관할 읍면동 주민센터에서 방문 신청할 수 있습니다."
   ],
   "title": "국적취득자 정착지원금 지원",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 성동구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,33 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "성동구민, 관내 기업체 종사자, 소속 공무원 등"
+    "성동구민",
+    "관내 기업체 종사자",
+    "소속 공무원 등"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "581f9112d391bfb5",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매주 월요일 14:00 ~ 17:00에 진행됩니다.",
+      "q": "상담은 언제 진행되나요?"
+    },
+    {
+      "a": "구청 1층 전문상담실입니다.",
+      "q": "상담 장소가 어디인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "성동구청무료법률상담서비스",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "성동구청 홈페이지 온라인 예약",
+    "방문 예약",
+    "전화 예약"
   ],
   "id": "gov24-303000000320",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -44,14 +57,14 @@
   ],
   "seriesKey": null,
   "source": "gov24",
-  "sourceHash": "a5ee4f1cb6668c99",
+  "sourceHash": "581f9112d391bfb5",
   "sourceId": "303000000320",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 성동구에서 안내하는 지원사업입니다.",
-    "지원 내용: - 무료법률상담",
-    "신청 기간: 상시신청"
+    "성동구청은 성동구민, 관내 기업체 종사자, 소속 공무원 등을 대상으로 무료법률상담 서비스를 제공합니다.",
+    "상시신청이 가능하며 매주 월요일 14시부터 17시까지 구청 1층 전문상담실에서 진행됩니다.",
+    "신청방법은 성동구청 홈페이지 온라인 예약, 방문 및 전화 예약으로 이루어집니다."
   ],
   "title": "성동구청 무료법률상담 서비스",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 광진구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,23 +14,39 @@
     "headline": "○ 관내 거주 백일(돌)을 맞은 영아가정에 백일(돌)상 물품 대여"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "관내 거주 백일(돌)을 맞은 영아가정에 백일(돌)상 물품 대여",
-    "백일상은 4개월 이하, 돌상은 14개월 이하 가정 대상"
+  "documents": [
+    "신분증",
+    "주민등록등본",
+    "대여신청서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "관내 거주 백일(돌)을 맞은 영아가정",
+    "백일상은 4개월 이하 가정 대상",
+    "돌상은 14개월 이하 가정 대상"
+  ],
+  "enrichedHash": "fa18ab3e16506cd6",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "사전예약 후 5일간 대여(목요일 대여, 다음주 화요일 반납)합니다.",
+      "q": "대여 기간은 어떻게 되나요?"
+    },
+    {
+      "a": "기념일이 있는 전월 1일부터 선착순 예약으로 상시신청 가능합니다.",
+      "q": "신청 시기는 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "백일돌상대여서비스",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "기념일이 있는 전월 1일부터 선착순 예약",
+    "방문 신청: 광진장난감도서관 (서울특별시 광진구 광나루로36길 56 구의1동주민센터 청사 2층)",
+    "온라인 신청: http://www.gjcare.go.kr"
   ],
   "id": "gov24-304000000142",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -49,10 +65,10 @@
   "sourceId": "304000000142",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 광진구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 관내 거주 백일(돌)을 맞은 영아가정에 백일(돌)상 물품 대여",
-    "신청 기간: 상시신청"
+    "서울특별시 광진구는 관내 거주 백일 및 돌을 맞은 영아가정에 백일(돌)상 물품 대여 서비스를 제공합니다.",
+    "백일상은 4개월 이하, 돌상은 14개월 이하 가정을 대상으로 사전예약 후 5일간 대여합니다.",
+    "기념일이 있는 전월 1일부터 광진장난감도서관 방문 또는 온라인을 통해 선착순으로 신청할 수 있습니다."
   ],
   "title": "백일(돌)상 대여 서비스",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

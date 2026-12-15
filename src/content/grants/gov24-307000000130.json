@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 성북구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,33 @@
     "headline": "O 만성질환(대사증후군) 예방관리"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "O성북구 구민 20세이상 신청가능"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "성북구 구민 20세 이상"
+  ],
+  "enrichedHash": "bf2ae29d1ae7dffb",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "사전예약 후 검사 전날 10시간 이상 금식을 유지해야 합니다.",
+      "q": "준비사항이 있나요?"
+    },
+    {
+      "a": "단독으로 체성분 측정만은 불가능합니다.",
+      "q": "체성분 측정만 따로 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장위석관보건지소만성질환관리사업",
   "howToApply": [
-    "방문신청"
+    "사전 예약제 운영 (전화 및 방문예약)"
   ],
   "id": "gov24-307000000130",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +59,10 @@
   "sourceId": "307000000130",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 성북구에서 안내하는 지원사업입니다.",
-    "지원 내용: O 만성질환(대사증후군) 예방관리",
-    "신청 기간: 상시신청"
+    "서울특별시 성북구가 장위석관 보건지소 만성질환관리사업을 상시 신청받습니다.",
+    "성북구민 20세 이상 성인을 대상으로 대사증후군 예방관리 및 검진을 지원합니다.",
+    "사전 예약제로 운영되며 전화 및 방문을 통해 신청할 수 있습니다."
   ],
   "title": "장위석관 보건지소 만성질환관리사업",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

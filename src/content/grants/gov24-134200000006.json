@@ -1,10 +1,10 @@
 {
   "agency": "교육부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,25 @@
     "headline": "방과후학교, 돌봄교실, 통학비 및 치료지원비 지원 등 교수학습 활동 지원"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "국립특수학교, 국립대학부설유치원 및 학교 배치 특수교육대상자"
+  "documents": [
+    "관련 증명 서류 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "국립특수학교, 국립대학부설유치원 및 학교 배치 특수교육대상자",
+    "시도교육청 교육감(장)에 의해 선정된 학생"
+  ],
+  "enrichedHash": "47b2501740a73b5b",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국립특수학교및국립부설학교특수학급지원",
   "howToApply": [
-    "방문신청"
+    "유치원 및 학교별 신청"
   ],
   "id": "gov24-134200000006",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +51,10 @@
   "sourceId": "134200000006",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "교육부에서 안내하는 지원사업입니다.",
-    "지원 내용: 방과후학교, 돌봄교실, 통학비 및 치료지원비 지원 등 교수학습 활동 지원",
-    "신청 기간: 상시신청"
+    "국립특수학교 및 국립부설학교의 특수학급을 지원하는 사업입니다.",
+    "방과후학교, 돌봄교실, 통학비 및 치료지원비 등을 지원합니다.",
+    "신청 기간은 상시신청이며 유치원 및 학교별로 신청할 수 있습니다."
   ],
   "title": "국립특수학교 및 국립부설학교 특수학급 지원",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

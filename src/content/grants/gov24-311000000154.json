@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 은평구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,32 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "청소년, 성인(학부모, 청소년지도자 등)이 이용할 수 있습니다."
+    "청소년",
+    "성인(학부모, 청소년지도자 등)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "37e42a29985dcf0d",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청기간은 어떻게 되나요?"
+    },
+    {
+      "a": "월~금요일 09:00~18:00, 토요일 09:00~17:00입니다.",
+      "q": "개인상담 및 집단상담 이용시간은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청소년상담복지센터",
   "howToApply": [
-    "정부24온라인신청||직접입력"
+    "개인상담: 전화예약 후 방문 (02-384-1318 / (02)1388)",
+    "집단상담: 전화 예약 후 방문 (02-381-1318 / (02)1388)",
+    "전화상담: 1388 청소년상담 전화 24시간 운영"
   ],
   "id": "gov24-311000000154",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +62,10 @@
   "sourceId": "311000000154",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 은평구에서 안내하는 지원사업입니다.",
-    "지원 내용: 위기에 노출된 청소년들에게 상담, 심리검사, 다양한 지원서비스(의료, 법률, 자립 등)를 연계하여 청소년들의 건강한 성장을 지원하는 서비스입니다.",
-    "신청 기간: 상시신청"
+    "위기에 노출된 청소년들에게 상담, 심리검사, 의료·법률·자립 등 지원서비스를 연계합니다.",
+    "청소년 및 성인(학부모, 청소년지도자 등)이 이용할 수 있습니다.",
+    "개인상담, 집단상담, 전화상담, 통합지원 서비스를 제공합니다."
   ],
   "title": "은평구 청소년 상담복지센터",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

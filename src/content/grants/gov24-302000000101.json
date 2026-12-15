@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 용산구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,29 @@
     "headline": "○ 건강음료 주 3회 제공"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "생계 의료 수급자중 만 65세이상 홀몸 어르신(용산구 주민)"
+  "documents": [
+    "서비스신청서",
+    "개인정보제공동의서",
+    "생계의료 수급자 증명서 (공무원 확인가능 서류)",
+    "가족관계증명서 (공무원 확인가능 서류)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "생계 의료 수급자중 만 65세이상 홀몸 어르신",
+    "용산구 주민"
+  ],
+  "enrichedHash": "d30bc3dd593d324c",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득어르신건강음료서비스제공",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "동 주민센터 신청"
   ],
   "id": "gov24-302000000101",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +57,10 @@
   "sourceId": "302000000101",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 용산구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 건강음료 주 3회 제공",
-    "신청 기간: 상시신청"
+    "서울특별시 용산구에서 저소득 어르신을 위한 건강음료 서비스 제공 사업을 상시 접수합니다.",
+    "용산구에 거주하는 생계·의료 수급자 중 만 65세 이상 홀몸 어르신을 지원합니다.",
+    "선정되신 분들께는 건강음료가 주 3회 제공됩니다."
   ],
   "title": "저소득 어르신 건강음료 서비스 제공",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 성북구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,23 +14,25 @@
     "headline": "업무용 PC 중 사용연한(5년)이 경과한 장비(중고PC)를 수집하여 정비한 후 무상 제공"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "개인 : 국민기초생활수급자, 장애인, 결혼이민자, 보호대상아동, 국가유공자(1~ 7급 상이등급) 등",
-    "단체 : 비영리 사회복지시설ㆍ법인ㆍ단체"
+  "documents": [
+    "별도 구비서류 없음(전산확인)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "개인: 국민기초생활수급자, 장애인, 결혼이민자, 보호대상아동, 국가유공자(1~ 7급 상이등급) 등",
+    "단체: 비영리 사회복지시설ㆍ법인ㆍ단체"
+  ],
+  "enrichedHash": "eeab4312624e41c3",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "사랑의pc지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "관할 동 주민센터 방문신청 또는 온라인 신청"
   ],
   "id": "gov24-307000000134",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -49,10 +51,10 @@
   "sourceId": "307000000134",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 성북구에서 안내하는 지원사업입니다.",
-    "지원 내용: 업무용 PC 중 사용연한(5년)이 경과한 장비(중고PC)를 수집하여 정비한 후 무상 제공",
-    "신청 기간: 상시신청"
+    "서울특별시 성북구에서 사용연한이 경과한 중고 PC를 정비하여 무상으로 제공합니다.",
+    "개인(국민기초생활수급자, 장애인, 결혼이민자, 보호대상아동, 국가유공자 등) 및 비영리 사회복지시설·법인·단체를 대상으로 합니다.",
+    "상시신청이 가능하며 관할 동 주민센터 방문 또는 온라인으로 신청할 수 있습니다."
   ],
   "title": "사랑의 PC 지원",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

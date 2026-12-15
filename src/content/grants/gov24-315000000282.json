@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 강서구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,35 @@
     "headline": "○ 상담분야: 민사·가사·형사·행정 등 법률 전반"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "개인정보 제공 동의서 (상담 예약 시)"
+  ],
   "eligibility": [
     "관내 주민"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f2fd772c32f6e373",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "민사, 가사, 형사, 행정 등 법률 전반에 대해 상담받을 수 있습니다.",
+      "q": "어떤 분야의 상담을 받을 수 있나요?"
+    },
+    {
+      "a": "20개 동주민센터에서 진행됩니다.",
+      "q": "상담은 어디서 진행되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "마을변호사상담",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "방문: 각 동 주민센터 신청",
+    "유선: 각 동 주민센터",
+    "온라인: 서울특별시 법무행정서비스 마을변호사 홈페이지 예약 (https://legal.seoul.go.kr/legal/front/page/seoulVillageLawyer.html?pAct=village_lawyer)"
   ],
   "id": "gov24-315000000282",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +61,10 @@
   "sourceId": "315000000282",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 강서구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 상담분야: 민사·가사·형사·행정 등 법률 전반",
-    "신청 기간: 상시신청"
+    "서울특별시 강서구 관내 주민을 대상으로 민사, 가사, 형사, 행정 등 법률 전반에 대한 마을변호사 상담을 상시 신청받습니다.",
+    "상담은 각 동별 매월 1회 이상 정기상담일로 지정하여 20개 동주민센터에서 진행됩니다.",
+    "서울시 법무행정서비스 '마을변호사' 홈페이지를 통한 사전 예약, 방문, 유선으로 신청할 수 있습니다."
   ],
   "title": "마을변호사 상담",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

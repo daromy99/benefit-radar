@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125943",
   "audiences": [
@@ -19,22 +19,33 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "동래구에 소재하는 기업",
+    "「중소기업기본법」 제2조제1항제1호에 따른 중소기업",
+    "18~39세 이하의 청년이 대표인 기업",
+    "1년 이상 사업을 운영하고 있는 기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "609760152b51ae6f",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시 접수입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "청년기업 3년간 인증, 인증 청년기업 제품ㆍ서비스 우선 구매ㆍ이용(권고), 구 주요행사 우선 참여권 제공, 구청 홈페이지 '청년기업 인증 현황' 게시 지원이 있습니다.",
+      "q": "지원받는 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "동래구청년기업인증및지원계획공고",
   "howToApply": [
-    "이메일 또는 우편 접수",
-    "이메일: hy0909@korea.kr",
-    "주소: 부산 동래구 충렬대로237번길 93(복천동), 동래구청 일자리경제과"
+    "이메일 접수 (hy0909@korea.kr)",
+    "우편 접수 (부산 동래구 충렬대로237번길 93(복천동), 동래구청 일자리경제과)"
   ],
   "id": "bizinfo-PBLN_000000000125943",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +64,10 @@
   "sourceId": "PBLN_000000000125943",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125943",
   "summary3": [
-    "부산광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: 「부산광역시동래구 청년기업 육성 및 지원에 관한 조례」 제6조에 따라",
-    "신청 기간: 상시 접수"
+    "동래구에 소재하며 18세 이상 39세 이하의 청년이 대표로서 1년 이상 사업을 운영하고 있는 중소기업을 대상으로 합니다.",
+    "청년기업으로 3년간 인증되며, 제품 및 서비스 우선 구매 이용 권고, 구 주요행사 우선 참여권 제공, 구청 홈페이지 게시 지원을 받습니다.",
+    "신청은 상시 접수로 이메일(hy0909@korea.kr) 또는 우편(부산 동래구 충렬대로237번길 93 동래구청 일자리경제과)을 통해 가능합니다."
   ],
   "title": "[부산] 동래구 2026년 청년기업 인증 및 지원 계획 공고",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

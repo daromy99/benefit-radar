@@ -1,10 +1,10 @@
 {
   "agency": "보건복지부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,23 +14,24 @@
     "headline": "○ 실종 예방을 위해 보건복지부-경찰청-민간(SK하이닉스) 협약으로 ’21∼’27년 간 손목시계형 배회감지기를 치매 환자와 발달장애인에게 무상으로 보급"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "배회나 실종 경험 혹은 실종 위험이 있는 치매환자 및 인지저하자*",
-    "선별검사 결과 인지저하로 판정된 자"
+  "documents": [
+    "신청서 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "배회나 실종 경험 혹은 실종 위험이 있는 치매환자 및 인지저하자 (선별검사 결과 인지저하로 판정된 자)"
+  ],
+  "enrichedHash": "fa98a84cf1b5824a",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "배회감지기무상보급",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 치매안심센터에 방문신청"
   ],
   "id": "gov24-135200005053",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -49,10 +50,10 @@
   "sourceId": "135200005053",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "보건복지부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 실종 예방을 위해 보건복지부-경찰청-민간(SK하이닉스) 협약으로 ’21∼’27년 간 손목시계형 배회감지기를 치매 환자와 발달장애인에게 무상으로 보급",
-    "신청 기간: 상시신청"
+    "치매 환자와 발달장애인의 실종 예방을 위해 손목시계형 배회감지기를 무상 보급합니다.",
+    "모바일 앱을 통한 위치 확인, 안심존 설정, SOS 호출 기능을 제공하며 2년 통신비가 무료입니다.",
+    "상시로 주소지 관할 치매안심센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "배회감지기 무상보급",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

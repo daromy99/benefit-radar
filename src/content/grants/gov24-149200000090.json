@@ -1,10 +1,10 @@
 {
   "agency": "고용노동부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,26 @@
     "headline": "전문 컨설턴트가 기업을 방문하여 기업 상황 진단, 문제 해결 및 개선방안 도출 및 제도설계, 정부지원사업 연계 등 이행지원"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "일터혁신 필요성과 의지가 있는 20인 이상 사업장"
+  "documents": [
+    "사업장 정보",
+    "컨설팅 필요 근거 자료 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "일터혁신 필요성과 의지가 있는 20인 이상 사업장",
+    "신청 사업장을 대상으로 기업 여건, 도입 의지, 수행 효과성 등을 심사하여 선정 (컨설팅 유형별 차이 있음)"
+  ],
+  "enrichedHash": "34419de4f49fca66",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "일터혁신컨설팅지원",
   "howToApply": [
-    "직접입력"
+    "일터혁신 플랫폼에서 회원 가입 후 신청"
   ],
   "id": "gov24-149200000090",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +52,10 @@
   "sourceId": "149200000090",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "고용노동부에서 안내하는 지원사업입니다.",
-    "지원 내용: 전문 컨설턴트가 기업을 방문하여 기업 상황 진단, 문제 해결 및 개선방안 도출 및 제도설계, 정부지원사업 연계 등 이행지원",
-    "신청 기간: 상시신청"
+    "고용노동부에서 진행하는 일터혁신 컨설팅 지원 사업입니다.",
+    "전문 컨설턴트가 기업을 방문하여 상황 진단과 문제 해결 등을 지원합니다.",
+    "일터혁신 플랫폼에서 회원 가입 후 상시 신청할 수 있습니다."
   ],
   "title": "일터혁신 컨설팅 지원",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 광진구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,32 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "광진구민, 광진구 소재 사업장에 근무하는 직장인"
+    "광진구민",
+    "광진구 소재 사업장에 근무하는 직장인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "bbb72aa0d2c6247f",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "화요일 15:00~17:00(변호사: 행정·민사·형사·가사사건 등), 수요일 15:00~17:00(법무사: 부동산등기, 생활법률 등), 목요일 15:00~17:00(변호사: 행정·민사·형사·가사사건 등)에 진행됩니다.",
+      "q": "상담 시간은 어떻게 되나요?"
+    },
+    {
+      "a": "광진구청 8층 법률상담실(교통행정과 맞은편)입니다.",
+      "q": "상담 장소는 어디인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "법률상담무료지원",
   "howToApply": [
-    "직접입력"
+    "사전예약 후 전화상담 진행",
+    "전화: 02-450-7264",
+    "FAX: 02-411-1721"
   ],
   "id": "gov24-304000000183",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +62,10 @@
   "sourceId": "304000000183",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 광진구에서 안내하는 지원사업입니다.",
-    "지원 내용: 생활 속 법률 관련 궁금증 및 불편해소를 위해 변호사·법무사와의 법률상담을 무료로 지원",
-    "신청 기간: 상시신청"
+    "생활 속 법률 궁금증 해소를 위해 변호사 및 법무사와의 무료 법률상담을 지원합니다.",
+    "광진구민과 광진구 소재 사업장에 근무하는 직장인이 신청할 수 있습니다.",
+    "사전예약을 통해 전화상담으로 진행됩니다."
   ],
   "title": "법률상담 무료 지원",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

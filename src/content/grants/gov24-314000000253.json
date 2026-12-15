@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 양천구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,18 +18,28 @@
   "eligibility": [
     "서울특별시 양천구에 주소 또는 거소를 둔 주민"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "ef1096b0a22ee4d3",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "법률(변호사) 및 세무(세무사) 분야의 상담을 받을 수 있습니다.",
+      "q": "어떤 분야의 상담을 받을 수 있나요?"
+    },
+    {
+      "a": "1회 20분입니다.",
+      "q": "상담 시간은 얼마나 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "양천구민무료법률상담안내",
   "howToApply": [
-    "기타 온라인신청"
+    "구청홈페이지 내 '무료법률상담'에서 온라인 예약",
+    "유선(02-2620-3188) 예약"
   ],
   "id": "gov24-314000000253",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +58,10 @@
   "sourceId": "314000000253",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 양천구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 상담분야 및 일정 ",
-    "신청 기간: 상시신청"
+    "서울특별시 양천구에 주소 또는 거소를 둔 주민을 위한 무료법률상담 안내입니다.",
+    "법률과 세무 분야에 대해 사전예약 후 방문 또는 전화 상담을 지원합니다.",
+    "구청홈페이지 온라인 예약 또는 유선 전화로 신청할 수 있습니다."
   ],
   "title": "양천구민 무료법률상담 안내",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

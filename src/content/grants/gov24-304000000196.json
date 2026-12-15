@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 광진구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,34 @@
     "headline": "○ 자전거 무료 대여 및 점검·수리"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "­ 대 상 : 광진구민"
+  "documents": [
+    "신분증",
+    "이용대장 작성"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "광진구민"
+  ],
+  "enrichedHash": "9cca97327edeff9e",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "연중(법정공휴일 휴무) 09:00 ~ 18:00에 운영됩니다. (주말 운영, 매주 수요일 수리점 휴무, 매월 마지막 주 수요일 14:00~18:00)",
+      "q": "운영 기간과 시간은 어떻게 되나요?"
+    },
+    {
+      "a": "단순 점검은 무료이나 48개 품목은 실비 징수합니다.",
+      "q": "점검 및 수리 비용이 무료인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "자전거무료대여및점검수리",
   "howToApply": [
-    "방문신청"
+    "자전거종합서비스센터(구의강변로 84 구의공원 앞) 방문 신청"
   ],
   "id": "gov24-304000000196",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +60,10 @@
   "sourceId": "304000000196",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 광진구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 자전거 무료 대여 및 점검·수리",
-    "신청 기간: 상시신청"
+    "광진구민을 대상으로 자전거 무료 대여 및 점검·수리 서비스를 연중 상시 운영합니다.",
+    "법정공휴일은 휴무이며, 매주 수요일은 수리점이 휴무이고 매월 마지막 주 수요일은 14:00~18:00에 운영됩니다.",
+    "이용을 원하시는 분은 자전거종합서비스센터에 신분증을 지참하여 방문 신청하시면 됩니다."
   ],
   "title": "자전거 무료 대여 및 점검·수리",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

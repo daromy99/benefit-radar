@@ -1,10 +1,10 @@
 {
   "agency": "성평등가족부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,31 @@
     "headline": "○ 전문 상담 및 피해자 지원 서비스 연계"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "성폭력방지법제7조의3에 따른 피해자"
+  "documents": [
+    "삭제지원요청자의 신분을 증명하는 서류",
+    "지원 대상자와의 관계를 증명하는 서류(삭제지원요청자가 지원 대상자의 배우자, 직계친족, 형제자매인 경우에만 해당한다)",
+    "지원 대상자가 자필 서명한 위임장 및 지원 대상자의 신분증 사본(삭제지원요청자가 지원 대상자가 지정하는 대리인인 경우에만 해당한다)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "성폭력방지법제7조의3에 따른 피해자",
+    "성폭력방지법제7조의3에 따른 피해자로서 피해지원을 요청하는 자(배우자, 직계가족, 형제자매, 피해자가 지정하는 대리인 포함)"
+  ],
+  "enrichedHash": "4cf4f919ffdf4862",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "중앙디지털성범죄피해자지원센터지원",
   "howToApply": [
-    "기타 온라인신청"
+    "홈페이지 상담 게시판(https://d4u.stop.or.kr/), 전화(1366, 02-735-8994)로 상담을 요청한다.",
+    "피해 상담 및 지원 내용을 안내받는다.",
+    "피해 영상 삭제지원 필요하면, 증거를 확보하고 피해 현황 및 확보 증거를 상담원에 공유한다.",
+    "수사 및 법률지원 필요하면, 상담을 통해 법률지원 가능사항을 안내받고 지원받는다.",
+    "심리상담 및 의료지원 필요하면, 상담을 통해 연계기관을 소개받고 지속적인 지원을 받는다."
   ],
   "id": "gov24-138300000038",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +57,10 @@
   "sourceId": "138300000038",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "성평등가족부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 전문 상담 및 피해자 지원 서비스 연계",
-    "신청 기간: 상시신청"
+    "중앙디지털성범죄피해자지원센터에서 전문 상담 및 피해자 지원 서비스를 연계합니다.",
+    "피해 영상물에 대한 유포 현황 모니터링 및 삭제를 지원합니다.",
+    "신청기간은 상시신청입니다."
   ],
   "title": "중앙디지털성범죄피해자지원센터 지원",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

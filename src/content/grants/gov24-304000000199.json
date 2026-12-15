@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 광진구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,36 @@
     "headline": "○ 접종대상 : 과거 대상포진 접종 이력이 없는 65세 이상 광진구민 (2026년 기준 1961. 12. 31. 이전 출생자)"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "주민등록상 65세 이상 광진구민"
+  "documents": [
+    "신분증",
+    "필요시 주민등록등본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "주민등록상 65세 이상 광진구민",
+    "과거 대상포진 접종 이력이 없는 자",
+    "2026년 기준 1961. 12. 31. 이전 출생자"
+  ],
+  "enrichedHash": "e30ab9282d42a99c",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "보건소에서는 접종하지 않으며, 광진구 지정 위탁의료기관 75개소에서 접종하셔야 합니다.",
+      "q": "보건소에서도 예방접종을 할 수 있나요?"
+    },
+    {
+      "a": "생백신(스카이조스터)은 전액 지원되며, 사백신(싱그릭스)은 1차 접종 시 92,610원이 지원되고 차액은 본인 부담입니다(2차 접종은 전액 본인 부담).",
+      "q": "백신 종류에 따라 지원 내용이 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "65세이상대상포진예방접종지원",
   "howToApply": [
-    "신청불필요"
+    "광진구 내 지정 위탁의료기관 방문"
   ],
   "id": "gov24-304000000199",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +62,10 @@
   "sourceId": "304000000199",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 광진구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 접종대상 : 과거 대상포진 접종 이력이 없는 65세 이상 광진구민 (2026년 기준 1961. 12. 31. 이전 출생자)",
-    "신청 기간: 상시신청"
+    "과거 대상포진 접종 이력이 없는 65세 이상 광진구민을 대상으로 예방접종을 지원합니다.",
+    "접종기간은 2026. 10. 26.(월)부터 예산 소진 시까지이며 광진구 지정 위탁의료기관 75개소에서 진행합니다.",
+    "생백신은 전액 지원하며, 사백신은 일부 지원(1차 접종 92,610원 지원) 및 차액은 본인 부담입니다."
   ],
   "title": "광진구 65세 이상 대상포진 예방접종 지원",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

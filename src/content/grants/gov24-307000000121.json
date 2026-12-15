@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 성북구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-16",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,27 @@
     "headline": "○ 승용차 마일리지 제도"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "자동차등록증",
+    "차량 전면 사진",
+    "차량 계기판 사진"
+  ],
   "eligibility": [
     "서울시에 등록된 12인승 이하 비영업용 승용차 및 승합차"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "bb6f2ce950cee24b",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "승용차마일리지지급",
   "howToApply": [
-    "정부24온라인신청||기타 온라인신청||방문신청"
+    "온라인신청 : 서울시 에코마일리지 홈페이지",
+    "방문신청 : 구청, 동주민센터"
   ],
   "id": "gov24-307000000121",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-15",
+  "lastSeenAt": "2026-12-16",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +53,10 @@
   "sourceId": "307000000121",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 성북구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 승용차 마일리지 제도",
-    "신청 기간: 상시신청"
+    "서울특별시 성북구에서 서울시 대기질 개선을 위한 승용차 마일리지 지급 사업을 상시 신청받습니다.",
+    "서울시에 등록된 12인승 이하 비영업용 승용차 및 승합차를 대상으로 합니다.",
+    "자동차 주행거리를 감축하면 감축률과 감축량에 따라 마일리지를 지급합니다."
   ],
   "title": "승용차 마일리지 지급",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }
