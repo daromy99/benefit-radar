@@ -15,7 +15,7 @@ permissions:
 
 jobs:
   preview:
-    runs-on: ubuntu-latest
+    runs-on: self-hosted
     timeout-minutes: 15
     steps:
       - name: Check Cloudflare secrets (값은 출력하지 않음)
