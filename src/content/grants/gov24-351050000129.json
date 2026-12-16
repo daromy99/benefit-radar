@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시 미추홀구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,40 @@
     "headline": "○ 지원횟수 : 연1회(3개월간)"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "난임진단서(원본 또는 사본)",
+    "정액검사결과지 1부",
+    "AMH 결과지 1부",
+    "개인정보동의서",
+    "사업참여동의서 1부",
+    "사실혼 확인보증서 및 보증인의 신분증 사본 각 1부(사실혼 추가 서류)",
+    "사실혼 혼인관계 당사자의 한의약 난임치료 동의서(사실혼 추가 서류)"
+  ],
   "eligibility": [
     "관내 난임진단을 받은 부부(사실혼도 신청 가능)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "1da0eab56500bb42",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "관내 난임진단을 받은 부부라면 사실혼도 신청 가능합니다.",
+      "q": "사실혼 관계인 부부도 지원을 받을 수 있나요?"
+    },
+    {
+      "a": "연 1회, 3개월간 지원합니다.",
+      "q": "지원 횟수와 기간은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "한의약난임치료지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "방문신청 : 미추홀구보건소 2층 모자보건실 (평일 오전 9시~11시30분/ 오후 13시~17시30분)",
+    "온라인신청 : 정부24(혜택알리미)"
   ],
   "id": "gov24-351050000129",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +66,10 @@
   "sourceId": "351050000129",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시 미추홀구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원횟수 : 연1회(3개월간)",
-    "신청 기간: 상시신청"
+    "미추홀구는 관내 난임진단을 받은 부부를 대상으로 한의약 난임치료를 지원합니다.",
+    "난임치료 한약재를 3개월간 1인당 150만원 범위 내로 지원하며 연 1회 신청할 수 있습니다.",
+    "방문 신청은 미추홀구보건소 2층 모자보건실에서 가능하며 온라인은 정부24에서 신청할 수 있습니다."
   ],
   "title": "[미추홀구] 한의약 난임치료 지원",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

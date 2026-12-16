@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시 동구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,23 +16,27 @@
     "headline": "○ 임신을 원하는 예비(법적)부부 성병검사, B형간염 항원·항체검사, 풍진검사 등 9종"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "임신확인서류",
+    "주민등록등본"
+  ],
   "eligibility": [
     "임신을 원하는 예비(법적)부부",
     "임신 24~28주 임산부"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4edcd34128b8cd57",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "모자보건사업운영지원",
   "howToApply": [
-    "방문신청"
+    "산모 주소지 관할 보건소에 방문"
   ],
   "id": "gov24-342000000106",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +55,10 @@
   "sourceId": "342000000106",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시 동구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 임신을 원하는 예비(법적)부부 성병검사, B형간염 항원·항체검사, 풍진검사 등 9종",
-    "신청 기간: 상시신청"
+    "대구광역시 동구에서 모자보건사업운영 지원을 시행합니다.",
+    "예비(법적)부부와 임신 24~28주 임산부를 대상으로 검사 등을 지원합니다.",
+    "산모 주소지 관할 보건소에 방문하여 상시 신청할 수 있습니다."
   ],
   "title": "모자보건사업운영 지원",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

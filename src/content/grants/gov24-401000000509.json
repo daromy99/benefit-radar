@@ -1,10 +1,10 @@
 {
   "agency": "경기도 시흥시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,18 +20,23 @@
   "eligibility": [
     "전동보장구(전동휠체어 및 스쿠터)를 이용하는 관내 등록 장애인 또는 만 65세 이상 어르신"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d2ad7ce95e20fe59",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "사고당 2,000만원 한도이며, 자부담 5만원이 있습니다. 본인 피해는 보상에서 제외됩니다.",
+      "q": "지원 금액과 본인 부담금이 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인전동보장구배상책임보험",
   "howToApply": [
-    "기타 온라인신청||직접입력"
+    "유선전화 또는 온라인을 통해 상시 신청"
   ],
   "id": "gov24-401000000509",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +55,10 @@
   "sourceId": "401000000509",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 시흥시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 전동보장구 운행 시 발생한 사고 중 제3자에 대한 피해보상금 지원",
-    "신청 기간: 상시신청"
+    "시흥시는 전동보장구를 운행하다가 발생한 사고에 대해 제3자 피해보상금을 지원합니다.",
+    "관내 등록 장애인이나 만 65세 이상 어르신 중 전동보장구를 이용하는 분이 신청 대상입니다.",
+    "상시 신청이 가능하며 유선 전화나 온라인을 통해 접수할 수 있습니다."
   ],
   "title": "장애인 전동보장구 배상책임보험",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

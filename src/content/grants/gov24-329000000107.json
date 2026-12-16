@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시 부산진구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,28 +18,25 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "어린이 국가예방접종지원",
     "12세 이하 어린이",
-    "※사람유두종바이러스예방접종 : 12세~17세 여성청소년, 18~26세 저소득층(기초생활수급자 및 차상위계층) 여성",
-    "임신부인플루엔자 : 임신부",
-    "성인예방접종",
-    "65세이상 인플루에자, 폐렴구균 예방접종비 지원",
-    "B형간염 주산기감염 예방사업",
-    "B형간염 표면항원 또는 e항원 양성 산모로부터",
-    "출생한 영유아"
+    "사람유두종바이러스예방접종 대상: 12세~17세 여성청소년, 18~26세 저소득층(기초생활수급자 및 차상위계층) 여성",
+    "임신부",
+    "65세 이상 성인",
+    "B형간염 표면항원 또는 e항원 양성 산모로부터 출생한 영유아"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "1b1d134ec48c4514",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국가예방접종관련비용지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "별도 신청없이 위탁의료기관 방문하여 무료 접종·검사·상담 가능"
   ],
   "id": "gov24-329000000107",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -58,10 +55,10 @@
   "sourceId": "329000000107",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시 부산진구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 어린이 국가예방접종지원 ",
-    "신청 기간: 상시신청"
+    "부산광역시 부산진구에서 국가예방접종 관련 비용을 지원합니다.",
+    "어린이, 임신부, 65세 이상 성인 등을 대상으로 접종 비용을 지원합니다.",
+    "별도 신청 없이 위탁의료기관을 방문하여 이용할 수 있습니다."
   ],
   "title": "국가예방접종 관련 비용 지원",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

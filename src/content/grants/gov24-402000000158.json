@@ -1,10 +1,10 @@
 {
   "agency": "경기도 군포시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,18 +18,28 @@
   "eligibility": [
     "군포시 인구정책에 관심있는 누구나"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "2826394ccc086652",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "없음",
+      "q": "구비 서류가 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "생애주기인구정책통합안내파일제공",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "군포시청 기획예산실 기획팀 문의(031-390-0052)",
+    "정부24(혜택알리미) 내 온라인 신청"
   ],
   "id": "gov24-402000000158",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +58,10 @@
   "sourceId": "402000000158",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 군포시에서 안내하는 지원사업입니다.",
-    "지원 내용: 생애주기 별 , 분야별 인구정책 통합안내 정보 제공 및 안내 전자파일 제공(신청시)",
-    "신청 기간: 상시신청"
+    "경기도 군포시에서 생애주기별 인구정책 통합안내 파일을 제공합니다.",
+    "군포시 인구정책에 관심있는 누구나 상시 신청할 수 있습니다.",
+    "군포시청 기획예산실 기획팀 문의 또는 정부24 내 온라인으로 신청이 가능합니다."
   ],
   "title": "생애주기 인구정책 통합안내 파일 제공",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

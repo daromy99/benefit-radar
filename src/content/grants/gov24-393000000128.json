@@ -1,10 +1,10 @@
 {
   "agency": "경기도 안산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,37 @@
     "headline": "○ 실종 고위험 발달장애인(지적,자폐성)에게 실종예방 안전단말기 지급"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "실종 고위험 발달장애인(지적,자폐성)"
+  "documents": [
+    "장애인의 복지카드 및 보호자의 신분증 사본(필수서류)",
+    "선정 우선순위를 확인할 수 있는 서류(선택서류): 실종 유경험자 관련 경찰서 발행 실종이력 확인서류",
+    "선정 우선순위를 확인할 수 있는 서류(선택서류): 돌봄공백이 있는 자 관련 재직증명서, 재학증명서, 입원확인서 등 부재사유 확인서류",
+    "선정 우선순위를 확인할 수 있는 서류(선택서류): 초/중/고교에 재학 중인 자 관련 재학증명서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "안산시 거주 지적, 자폐성 장애인",
+    "실종 고위험 발달장애인"
+  ],
+  "enrichedHash": "84e73f04a1e27c79",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "1. 실종 유경험자, 2. 맞벌이, 학교생활 등 가구원의 사회활동과 질환 등으로 돌봄 공백이 있는 자, 3. 초/중/고교에 재학 중인 자입니다. (관련서류 제출 시 인정)",
+      "q": "우선선발 대상은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "발달장애인실종예방안전단말기지원",
   "howToApply": [
-    "직접입력"
+    "신청기간 내 담당자 이메일로 서류 제출"
   ],
   "id": "gov24-393000000128",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +63,10 @@
   "sourceId": "393000000128",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 안산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 실종 고위험 발달장애인(지적,자폐성)에게 실종예방 안전단말기 지급",
-    "신청 기간: 상시신청"
+    "경기도 안산시는 실종 고위험 발달장애인에게 실종예방 안전단말기를 지급합니다.",
+    "안산시에 거주하는 지적 및 자폐성 장애인이 신청할 수 있습니다.",
+    "상시신청 가능하며 담당자 이메일로 서류를 제출하여 신청합니다."
   ],
   "title": "발달장애인 실종예방 안전단말기 지원",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

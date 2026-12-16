@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시 북구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,34 @@
     "headline": "○ 서비스 내용"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "임신주수 24~28주이내 북구 거주 임산부"
+  "documents": [
+    "신분증",
+    "산모수첩(임신확인서)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "임신주수 24~28주 이내 북구 거주 임산부"
+  ],
+  "enrichedHash": "f6656c3285b4e5cb",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "북구보건소에서만 검사가능하며 강북보건지소는 불가합니다.",
+      "q": "어디서 검사를 받을 수 있나요?"
+    },
+    {
+      "a": "검사 전 최소 4시간 공복(물포함)을 유지해야 합니다.",
+      "q": "검사 시 주의사항이 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임신성당뇨검사지원",
   "howToApply": [
-    "정부24온라인신청"
+    "관할 보건소 방문 신청"
   ],
   "id": "gov24-345000000101",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +62,10 @@
   "sourceId": "345000000101",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시 북구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 서비스 내용",
-    "신청 기간: 상시신청"
+    "대구광역시 북구에 거주하는 임신주수 24~28주 이내 임산부를 대상으로 임신성 당뇨검사를 지원합니다.",
+    "북구보건소에서 상시신청 및 검사가 가능하며 방문 전 전화 확인이 필요합니다.",
+    "신분증과 산모수첩 또는 임신확인서를 지참하여 관할 보건소에 방문 신청하면 됩니다."
   ],
   "title": "임신성 당뇨검사 지원",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경기도 시흥시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,18 +18,27 @@
   "eligibility": [
     "거동 불편 등록 장애인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5a66dae6b3a45d31",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "능곡, 목감, 정왕 지역은 특장 버스 1대가, 수도권은 특장 승합차 2대가 무료로 운행됩니다.",
+      "q": "어떤 차량이 지원되나요?"
+    },
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인특별운송",
   "howToApply": [
-    "방문신청||직접입력"
+    "방문 또는 유선 신청"
   ],
   "id": "gov24-401000000508",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +57,10 @@
   "sourceId": "401000000508",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 시흥시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 장애인 이동편의 제공",
-    "신청 기간: 상시신청"
+    "거동이 불편한 등록 장애인을 위한 이동편의를 제공합니다.",
+    "능곡, 목감, 정왕 지역은 특장 버스를, 수도권은 특장 승합차를 무료로 운행합니다.",
+    "상시로 신청할 수 있으며 방문 또는 유선으로 접수 가능합니다."
   ],
   "title": "장애인 특별운송",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

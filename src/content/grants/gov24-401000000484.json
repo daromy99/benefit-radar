@@ -1,10 +1,10 @@
 {
   "agency": "경기도 시흥시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,26 @@
     "headline": "○ 시흥아동확인증 발급"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신청서",
+    "증명사진",
+    "출생증명서"
+  ],
   "eligibility": [
     "대한민국에서 태어났지만 여타의 사정으로 출생 등록을 하지 못하고, 시흥시에 살고 있는 18세 미만 아동"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "24069fc1360f12f8",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출생미등록아동발굴및지원사업",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "유선신청 (031-310-2704)"
   ],
   "id": "gov24-401000000484",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +52,10 @@
   "sourceId": "401000000484",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 시흥시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 시흥아동확인증 발급",
-    "신청 기간: 상시신청"
+    "출생 미등록 아동 발굴 및 지원 사업은 시흥시에서 상시 신청을 받습니다.",
+    "대한민국에서 태어났으나 출생 등록을 하지 못하고 시흥시에 거주하는 18세 미만 아동을 대상으로 합니다.",
+    "시흥아동확인증 발급 및 가구별 맞춤형 사례관리 지원을 제공합니다."
   ],
   "title": "출생 미등록 아동 발굴 및 지원 사업",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

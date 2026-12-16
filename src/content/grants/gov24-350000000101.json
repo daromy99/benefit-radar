@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시 제물포구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,26 @@
     "headline": "○ 소비자 : 구입시 6% 할인 구매"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "제물포구 소재 시장 및 소상공인, 제물포구 및 인근주민"
+  "documents": [
+    "신분증 (판매대행점 방문 시 지참)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "제물포구 소재 시장 및 소상공인",
+    "제물포구 및 인근주민"
+  ],
+  "enrichedHash": "afbc42d347332446",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역화폐제물포구사랑상품권",
   "howToApply": [
-    "신청불필요"
+    "판매대행점(판매 협약된 신협, 새마을금고, 농협) 방문",
+    "결제 시 할인적용"
   ],
   "id": "gov24-350000000101",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +54,10 @@
   "sourceId": "350000000101",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시 제물포구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 소비자 : 구입시 6% 할인 구매",
-    "신청 기간: 상시신청"
+    "인천광역시 제물포구에서 지역화폐(제물포구사랑상품권) 사업을 상시신청으로 진행합니다.",
+    "소비자는 상품권 구입 시 6% 할인 혜택을 받을 수 있습니다.",
+    "관내 판매대행점에 방문하여 신청할 수 있습니다."
   ],
   "title": "지역화폐(제물포구사랑상품권)",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

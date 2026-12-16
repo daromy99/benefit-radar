@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시 서구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,24 @@
     "headline": "○ 만 65세 이상 홀로 어르신(기초생활수급자, 차상위계층 등)에게 주2~3회 요구르트 배달원이 방문하여 대상자에게 직접 전달 및 안부확인"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "만65세이상 독거노인(기초생활수급자, 차상위계층 등)"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "만 65세 이상 독거노인 (기초생활수급자, 차상위계층 등)"
+  ],
+  "enrichedHash": "0778f4bab52fc778",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득노인생활지원",
   "howToApply": [
-    "신청불필요"
+    "해당 서비스는 신청없이 자격대상자에게 자동적으로 제공됩니다."
   ],
   "id": "gov24-343000000103",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +52,10 @@
   "sourceId": "343000000103",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시 서구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 만 65세 이상 홀로 어르신(기초생활수급자, 차상위계층 등)에게 주2~3회 요구르트 배달원이 방문하여 대상자에게 직접 전달 및 안부확인",
-    "신청 기간: 상시신청"
+    "대구광역시 서구에서 저소득 노인생활 지원 사업을 상시 신청으로 진행합니다.",
+    "만 65세 이상 독거노인 중 기초생활수급자 및 차상위계층 등을 대상으로 합니다.",
+    "요구르트 배달원이 주 2~3회 방문하여 직접 전달하며 안부를 확인합니다."
   ],
   "title": "저소득 노인생활 지원",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

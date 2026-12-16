@@ -1,10 +1,10 @@
 {
   "agency": "경기도 군포시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,36 @@
     "headline": "우편으로 집이나 직장에서 군포 소식을 받을 수 있도록 구독 신청 서비스 제공"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "없음"
+  ],
   "eligibility": [
     "군포 시정에 관심이 있는 누구나"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a4061fa53aaa8fca",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "없음",
+      "q": "필요한 서류가 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "군포소식지신청",
   "howToApply": [
-    "정부24온라인신청||기타 온라인신청"
+    "군포시청 누리집 접속",
+    "열린시정 메뉴 선택",
+    "군포알리미, 군포소식 순으로 이동",
+    "구독 신청 진행"
   ],
   "id": "gov24-402000000154",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +62,10 @@
   "sourceId": "402000000154",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 군포시에서 안내하는 지원사업입니다.",
-    "지원 내용: 우편으로 집이나 직장에서 군포 소식을 받을 수 있도록 구독 신청 서비스 제공",
-    "신청 기간: 상시신청"
+    "군포시는 군포 소식지 우편 구독 신청 서비스를 상시로 제공하고 있습니다.",
+    "군포 시정에 관심이 있는 누구나 집이나 직장에서 소식을 받아볼 수 있도록 신청할 수 있습니다.",
+    "구비 서류는 없으며 군포시청 누리집을 통해 신청하실 수 있습니다."
   ],
   "title": "군포 소식지 신청",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

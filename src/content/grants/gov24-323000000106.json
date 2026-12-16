@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 송파구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,26 @@
     "headline": "○ 관내 주민등록을 둔 임산부에게 임신초기검사, 기형아검사, 당뇨검사, 막달검사 등 지원"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "임신확인증(산모수첩) 및 신분증",
+    "외국인(다문화결혼이민자의 경우): 외국인등록증, 배우자 신분증, 가족관계증명서 또는 등본"
+  ],
   "eligibility": [
     "관내 주민등록을 둔 임산부"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "0a8f37910146452a",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임산부건강관리서비스지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "송파산모건강증진센터 직접 방문 또는 전화 예약"
   ],
   "id": "gov24-323000000106",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +54,10 @@
   "sourceId": "323000000106",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 송파구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 관내 주민등록을 둔 임산부에게 임신초기검사, 기형아검사, 당뇨검사, 막달검사 등 지원",
-    "신청 기간: 상시신청"
+    "서울특별시 송파구는 관내 주민등록을 둔 임산부를 대상으로 건강관리 서비스를 지원합니다.",
+    "임신 초기검사, 기형아검사, 당뇨검사, 막달검사 및 엽산제, 철분제, 출산 후 유축기 대여를 제공합니다.",
+    "상시 신청이 가능하며 송파산모건강증진센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "(송파구)임산부 건강관리 서비스 지원",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

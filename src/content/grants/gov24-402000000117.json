@@ -1,10 +1,10 @@
 {
   "agency": "경기도 군포시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,34 @@
     "headline": "○ 지역화폐 발행 인센티브 지원"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "본인 명의의 은행계좌를 가지고 있는 만 14세 이상이면 누구나"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "본인 명의의 은행계좌를 가지고 있는 만 14세 이상 누구나"
+  ],
+  "enrichedHash": "0cb18b5c1017d8b3",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "평시 6-7%(특별이벤트시 10%)의 인센티브가 지원되며, 1인당 월 40만원의 구매한도가 적용됩니다.",
+      "q": "인센티브 비율과 구매한도가 어떻게 되나요?"
+    },
+    {
+      "a": "군포시 관내 카드단말기가 설치되어 있는 연매출 12억 이하 소상공인 점포에서 사용할 수 있습니다.",
+      "q": "어디서 사용할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역화폐",
   "howToApply": [
-    "직접입력"
+    "스마트폰 '경기지역화폐앱' 설치 후 카드발급, 충전",
+    "NH농협은행에서 카드발급, 충전 (지역화폐 카드단말기 설치된 농협)"
   ],
   "id": "gov24-402000000117",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +60,10 @@
   "sourceId": "402000000117",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 군포시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지역화폐 발행 인센티브 지원",
-    "신청 기간: 상시신청"
+    "군포시 지역화폐는 본인 명의의 은행계좌를 가진 만 14세 이상이면 누구나 신청할 수 있습니다.",
+    "선불형 충전식 카드로 발행되며, 평시 6~7%의 인센티브와 월 40만 원의 구매한도가 적용됩니다.",
+    "스마트폰 '경기지역화폐앱'을 설치하거나 NH농협은행을 통해 발급 및 충전할 수 있습니다."
   ],
   "title": "지역화폐(군포시)",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

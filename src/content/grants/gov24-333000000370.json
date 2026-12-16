@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시 해운대구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,23 +16,26 @@
     "headline": "○ 지원대상 : 해운대구에 거주하는 65세 이상 기초수급(생계,의료) 및 차상위계층 노인 중 노인장기요양등급외 자 및 보행불편 노인"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "관내 65세 이상 저소득노인",
-    "기초생활수급자(의료, 생계급여) / 차상위계층"
+  "documents": [
+    "신분증",
+    "장기요양인정 신청결과 통보서 또는 의사 진단서(소견서) (※ 보행이 불편하여 보행기 또는 지팡이가 필요하다는 의견 포함)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "해운대구에 거주하는 65세 이상 기초수급(생계, 의료) 및 차상위계층 노인",
+    "노인장기요양등급외 자 및 보행불편 노인"
+  ],
+  "enrichedHash": "4fa833d9cee357bb",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "노인성인용보행기지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 동행정복지센터에 방문 신청"
   ],
   "id": "gov24-333000000370",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +54,10 @@
   "sourceId": "333000000370",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시 해운대구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상 : 해운대구에 거주하는 65세 이상 기초수급(생계,의료) 및 차상위계층 노인 중 노인장기요양등급외 자 및 보행불편 노인",
-    "신청 기간: 상시신청"
+    "해운대구는 관내 65세 이상 저소득 노인을 대상으로 성인용 보행기 또는 지팡이를 지원합니다.",
+    "신청 기간은 상시신청입니다.",
+    "거주지 관할 동행정복지센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "해운대구 노인 성인용 보행기 지원",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

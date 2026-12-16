@@ -1,10 +1,10 @@
 {
   "agency": "경기도 시흥시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,37 @@
     "headline": "-대상 : 출생일 및 신청일 기준 부 또는 모가 시흥시에 주민등록상 주소를 두고 영아의 출생일이 12개월 이하인 출산가정"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "출생일 및 신청일 기준 부 또는 모가 시흥시에 주민등록상 주소를 두고 영아의 출생일이 12개월 이하인 출산가정"
+  "documents": [
+    "신분증",
+    "출산서비스 통합처리신청서",
+    "주민등록등초본 (행정정보공동이용 사전 동의 필요)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "출생일 및 신청일 기준 부 또는 모가 시흥시에 주민등록상 주소를 둔 자",
+    "영아의 출생일이 12개월 이하인 출산가정"
+  ],
+  "enrichedHash": "ec62a7e4bba1ff4d",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "출생아 1인당 지역화폐 50만원(모바일 시루)을 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "산후조리비지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "방문 신청: 주소지의 동 주민센터",
+    "온라인 신청: 정부24"
   ],
   "id": "gov24-401000000489",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +65,10 @@
   "sourceId": "401000000489",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 시흥시에서 안내하는 지원사업입니다.",
-    "지원 내용: -대상 : 출생일 및 신청일 기준 부 또는 모가 시흥시에 주민등록상 주소를 두고 영아의 출생일이 12개월 이하인 출산가정",
-    "신청 기간: 상시신청"
+    "출생일 및 신청일 기준 부 또는 모가 시흥시에 주민등록상 주소를 둔 출산가정을 지원합니다.",
+    "영아의 출생일이 12개월 이하인 출산가정이 대상입니다.",
+    "출생아 1인당 지역화폐 50만원을 모바일 시루로 지원합니다."
   ],
   "title": "시흥시 산후조리비 지원",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

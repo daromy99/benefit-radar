@@ -1,10 +1,10 @@
 {
   "agency": "경기도 안양시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,25 @@
     "headline": "고위험군 성인 등을 대상으로 B형간염, 신증후군출혈열 유료 예방접종 실시"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신분증"
+  ],
   "eligibility": [
     "고위험군에 해당하는 예방접종 대상자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "1efa98301b389260",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "고위험군성인등유료예방접종",
   "howToApply": [
-    "방문신청"
+    "관할 보건소 전화 문의",
+    "보건소 방문"
   ],
   "id": "gov24-383000000106",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +51,10 @@
   "sourceId": "383000000106",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 안양시에서 안내하는 지원사업입니다.",
-    "지원 내용: 고위험군 성인 등을 대상으로 B형간염, 신증후군출혈열 유료 예방접종 실시",
-    "신청 기간: 상시신청"
+    "경기도 안양시에서 고위험군 성인 등을 대상으로 유료 예방접종을 실시합니다.",
+    "B형간염과 신증후군출혈열 백신을 대상으로 하는 예방접종입니다.",
+    "상시 신청이 가능하며 관할 보건소에 문의 후 방문하여 진행합니다."
   ],
   "title": "고위험군 성인 등 유료 예방접종",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

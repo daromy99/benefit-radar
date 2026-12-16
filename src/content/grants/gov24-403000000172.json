@@ -1,10 +1,10 @@
 {
   "agency": "경기도 의왕시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,34 @@
     "headline": "임산부에게 임신성 당뇨검사 및 빈혈검사 지원"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "임신확인서 또는 산모수첩"
+  ],
   "eligibility": [
     "임신주수 24~28주 이내 의왕시 거주 임산부"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "359d53fc98557394",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청은 언제 할 수 있나요?"
+    },
+    {
+      "a": "신분증, 임신확인서 또는 산모수첩이 필요합니다.",
+      "q": "어떤 서류가 필요한가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임신성당뇨및빈혈검사지원",
   "howToApply": [
-    "방문신청"
+    "관할 보건소 내소 및 방문"
   ],
   "id": "gov24-403000000172",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +62,10 @@
   "sourceId": "403000000172",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 의왕시에서 안내하는 지원사업입니다.",
-    "지원 내용: 임산부에게 임신성 당뇨검사 및 빈혈검사 지원",
-    "신청 기간: 상시신청"
+    "경기도 의왕시에서 임산부를 대상으로 임신성 당뇨검사 및 빈혈검사를 지원합니다.",
+    "신청 기간은 상시 신청입니다.",
+    "관할 보건소에 방문하여 신청할 수 있습니다."
   ],
   "title": "임신성 당뇨 및 빈혈검사 지원",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

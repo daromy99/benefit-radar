@@ -1,10 +1,10 @@
 {
   "agency": "경기도 의왕시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -19,18 +19,27 @@
     "부 또는 모가 의왕시에 주민등록을 두고 의왕시로 출생 신고를 한 세대",
     "부 또는 모가 의왕시에 주민등록을 두고 의왕시로 1년 미만 영아를 입양 신고한 세대"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "063ab69c0c3ccde4",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "동 주민센터에서 출생·입양 신고시 종량제 봉투(10L/120매 또는 20L/60매)를 지급합니다.",
+      "q": "어떤 종량제 봉투를 얼마나 받을 수 있나요?"
+    },
+    {
+      "a": "상시신청 가능하며, 출생일 기준 1년 이내에 신청해야 합니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출생입양신고세대종량제봉투무상지급",
   "howToApply": [
-    "방문신청"
+    "방문신청: 부 또는 모의 주민등록지 동 주민센터에서 출생일 기준 1년 이내 신청"
   ],
   "id": "gov24-403000000157",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -49,10 +58,10 @@
   "sourceId": "403000000157",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 의왕시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 출생·입양 신고세대 종량제봉투 무상지원",
-    "신청 기간: 상시신청"
+    "경기도 의왕시에서 출생 및 입양 신고세대를 대상으로 종량제봉투를 무상으로 지급합니다.",
+    "부 또는 모가 의왕시에 주민등록을 두고 출생 또는 1년 미만 영아 입양 신고를 한 세대가 대상입니다.",
+    "상시로 부 또는 모의 주민등록지 동 주민센터를 방문하여 출생일 기준 1년 이내에 신청할 수 있습니다."
   ],
   "title": "출생·입양 신고세대 종량제봉투 무상지급",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시 서구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,35 @@
     "headline": "○ 무료 건강검진(10종) 실시 및 엽산제 지원(여성)"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "주민등록 등본",
+    "청첩장(예식장 계약서) 등"
+  ],
   "eligibility": [
     "관내 예비부부(부모)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "48ccab32fb78f131",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "B형간염, 에이즈, 매독, 혈액형, 혈색소, 간기능2종, 소변검사, 풍진(여성), 흉부 X-ray 등 10종을 실시합니다.",
+      "q": "어떤 검사를 지원받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "예비부부부모무료건강검진지원",
   "howToApply": [
-    "방문신청"
+    "관할 보건소 모자보건실 방문"
   ],
   "id": "gov24-343000000113",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +61,10 @@
   "sourceId": "343000000113",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시 서구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 무료 건강검진(10종) 실시 및 엽산제 지원(여성)",
-    "신청 기간: 상시신청"
+    "대구광역시 서구에서 관내 예비부부와 예비부모를 대상으로 무료 건강검진을 지원합니다.",
+    "B형간염, 풍진, 흉부 X-ray 등 10종의 검사와 여성 대상 엽산제를 지원합니다.",
+    "신청은 상시 가능하며 관할 보건소 모자보건실에 방문하여 접수할 수 있습니다."
   ],
   "title": "예비부부(부모) 무료 건강검진 지원",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

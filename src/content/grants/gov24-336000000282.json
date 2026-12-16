@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시 강서구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,37 @@
     "headline": "○ 2026년 강서구 구민안전보험(2026. 2. 1.~ 2027. 1. 31.)"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "강서구에 주민등록이 된 모든 구민(등록 외국인, 거소신고 동포 포함)"
+  "documents": [
+    "보험금청구서",
+    "주민등록등(초)본 등",
+    "기타필요서류 (구민안전보험 상담접수센터에 문의)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "강서구에 주민등록이 된 모든 구민",
+    "등록 외국인, 거소신고 동포 포함"
+  ],
+  "enrichedHash": "a61cbb266d6bea88",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "메리츠화재보험 전화(1522-3556) 또는 팩스(0507-774-0662)로 문의하실 수 있습니다.",
+      "q": "보험 청구 문의는 어디로 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "구민안전보험",
   "howToApply": [
-    "직접입력"
+    "강서구청 홈페이지, 구민안전보험에서 서식 다운로드 또는 강서구 행정복지센터에 서류 요청",
+    "메리츠화재해상보험 직접 신청 (전화: 1522-3556, fax: 0507-774-0662)"
   ],
   "id": "gov24-336000000282",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +63,10 @@
   "sourceId": "336000000282",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시 강서구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 2026년 강서구 구민안전보험(2026. 2. 1.~ 2027. 1. 31.)",
-    "신청 기간: 상시신청"
+    "부산광역시 강서구에 주민등록이 된 모든 구민은 상시 신청할 수 있는 구민안전보험의 대상이 됩니다.",
+    "상해사망, 자전거사고, 화상수술비, 개물림 사고 등 다양한 항목에 대해 보장을 지원합니다.",
+    "신청 및 청구는 메리츠화재해상보험 전화 또는 팩스를 통해 진행할 수 있습니다."
   ],
   "title": "부산광역시 강서구 구민안전보험",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

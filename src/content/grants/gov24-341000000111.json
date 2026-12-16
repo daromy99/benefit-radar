@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시 중구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,26 @@
     "headline": "○ 임산부 영유아 지원"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "임신확인서 또는 산모수첩",
+    "신분증"
+  ],
   "eligibility": [
     "대구광역시 중구에 주민등록을 두고 거주하는 임산부"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "9abdcbf0799c39bb",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임산부영유아지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청: 대구광역시 중구보건소 1층 모자보건실 방문",
+    "온라인 신청: 정부24(www.gov.kr) 접속(공동인증서 본인인증) > 임신 지원 서비스 통합 제공 (맘편한 임신)"
   ],
   "id": "gov24-341000000111",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +54,10 @@
   "sourceId": "341000000111",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시 중구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 임산부 영유아 지원",
-    "신청 기간: 상시신청"
+    "대구광역시 중구에 거주하는 임산부를 위한 임산부 영유아 지원 사업입니다.",
+    "신청 기간은 상시신청으로 진행됩니다.",
+    "대구광역시 중구보건소 방문 또는 정부24 온라인을 통해 신청할 수 있습니다."
   ],
   "title": "임산부 영유아 지원",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

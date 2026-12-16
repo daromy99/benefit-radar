@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128329",
   "audiences": [
@@ -18,21 +18,30 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "마을기업"
+    "마을기업",
+    "5인 이상의 지역주민이 포함된(전체 회원의 70% 이상) 법인기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "501e875bdc773592",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "신규 기업별 최대 5천만원, 재지정 기업별 최대 3천만원, 고도화 기업별 최대 2천만원의 사업비가 지원됩니다.",
+      "q": "지원금은 얼마인가요?"
+    },
+    {
+      "a": "2026-12-17 ~ 2026-12-23입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-12-11",
   "groupKey": "마을기업모집공고",
   "howToApply": [
-    "방문 접수",
-    "접수처 : 법인이 소재한 자치구"
+    "방문 접수 (접수처: 법인이 소재한 자치구)"
   ],
   "id": "bizinfo-PBLN_000000000128329",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +60,10 @@
   "sourceId": "PBLN_000000000128329",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128329",
   "summary3": [
-    "서울특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: 서울특별시는 마을주민이 주도하여 지역자원을 활용한 수익사업을 통해 소득과 일자리를 창출하고 지역문제를 자발적으로 해결하여 지역공동체 이익을 효과적으로 실현할 마을기업을 아래와 같이 모집 공고합니다.",
-    "신청 기간: 2026-12-17 ~ 2026-12-23"
+    "서울특별시가 지역자원을 활용해 소득과 일자리를 창출할 2027년 마을기업을 모집합니다.",
+    "신청 기간은 2026-12-17부터 2026-12-23까지입니다.",
+    "신청 방법은 법인이 소재한 자치구에 방문하여 접수하는 것입니다."
   ],
   "title": "[서울] 2027년 마을기업 모집 공고",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

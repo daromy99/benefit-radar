@@ -1,10 +1,10 @@
 {
   "agency": "경기도 수원시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,31 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "수원시 관내 농업인"
+    "수원시에 주소를 두고 관내 농지를 1000㎡ 이상 경작하는 관내 농업인 또는 작목반 단체"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f80d0d28e86e062c",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "관할 구청 또는 농협경제사업장을 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "벼못자리용상토지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "시군구: 관할 구청 방문",
+    "기타: 농협경제사업장"
   ],
   "id": "gov24-374000000139",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +59,10 @@
   "sourceId": "374000000139",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 수원시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 수원시에 주소를 두고 관내 농지를 1000㎡ 이상 경작하는 관내 농업인 또는 작목반 단체을 대상으로 벼 못자리용 상토 구입지원",
-    "신청 기간: 상시신청"
+    "수원시 거주 및 관내 농지 1000㎡ 이상 경작 농업인을 지원합니다.",
+    "벼 못자리용 상토 구입 지원 사업입니다.",
+    "신청 기간은 상시신청입니다."
   ],
   "title": "벼 못자리용 상토 지원",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

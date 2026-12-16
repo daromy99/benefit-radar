@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시 남구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,38 @@
     "headline": "○ 태교ㆍ임신ㆍ출산ㆍ육아 관련 도서 대여 (1인당 최대 3권, 2주간 대여 가능)"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신분증"
+  ],
   "eligibility": [
     "관내 임산부 및 영유아 부모"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b433cdfd8a0a1034",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "1인당 최대 3권까지 대여할 수 있습니다.",
+      "q": "도서는 몇 권까지 대여할 수 있나요?"
+    },
+    {
+      "a": "2주간 대여 가능합니다.",
+      "q": "대여 기간은 얼마나 되나요?"
+    },
+    {
+      "a": "신분증을 지참하여 보건소에 방문하면 도서 열람 및 대여를 할 수 있습니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임산부와영유아를위한건강도서실",
   "howToApply": [
-    "방문신청"
+    "신분증 지참",
+    "보건소 방문을 통한 도서 열람 및 대여"
   ],
   "id": "gov24-344000000113",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +66,10 @@
   "sourceId": "344000000113",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시 남구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 태교ㆍ임신ㆍ출산ㆍ육아 관련 도서 대여 (1인당 최대 3권, 2주간 대여 가능)",
-    "신청 기간: 상시신청"
+    "대구광역시 남구에서 임산부와 영유아 부모를 위한 건강 도서실을 운영합니다.",
+    "태교, 임신, 출산, 육아 관련 도서를 1인당 최대 3권까지 2주간 대여할 수 있습니다.",
+    "상시 신청이 가능하며, 신분증을 지참하여 보건소에 방문하면 됩니다."
   ],
   "title": "임산부와 영유아를 위한 건강 도서실",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

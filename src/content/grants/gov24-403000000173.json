@@ -1,10 +1,10 @@
 {
   "agency": "경기도 의왕시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,39 @@
     "headline": "임산부 자동차 표지 제공"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "자동차 등록증",
+    "신분증",
+    "본인 외의 경우 가족관계증명서"
+  ],
   "eligibility": [
     "보건소 임산부 등록대상"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "48c85ca8a971d339",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "보건소에 방문하여 신청할 수 있습니다.",
+      "q": "신청은 어떻게 하나요?"
+    },
+    {
+      "a": "자동차 등록증, 신분증과 함께 가족관계증명서가 필요합니다.",
+      "q": "본인이 아닌 다른 사람이 방문할 경우 어떤 서류가 필요한가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임산부자동차표지제공",
   "howToApply": [
-    "방문신청"
+    "보건소 방문신청"
   ],
   "id": "gov24-403000000173",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +67,10 @@
   "sourceId": "403000000173",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 의왕시에서 안내하는 지원사업입니다.",
-    "지원 내용: 임산부 자동차 표지 제공",
-    "신청 기간: 상시신청"
+    "경기도 의왕시에서 임산부 자동차표지를 상시 신청받고 있습니다.",
+    "보건소에 임산부로 등록된 대상자에게 자동차 표지를 제공합니다.",
+    "자동차 등록증과 신분증 등을 지참하여 보건소에 방문해 신청하면 됩니다."
   ],
   "title": "임산부 자동차표지 제공",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

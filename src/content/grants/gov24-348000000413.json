@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시 달성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,23 +16,26 @@
     "headline": "o 저소득 취약계층 중 이불 및 의류 빨래가 어려운 가구를 민관이 협력하여 발굴하여 달성지역자활센터와 연계하여 빨래를 수거, 세탁 후 방문 전달"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "1) 기초생활수급자, 차상위계층 중 노인세대이거나 가구원 중 장애인이 포함된 가구",
-    "2) 사례관리 대상자 중 세탁서비스가 필요하다고 추천된 가구"
+  "documents": [
+    "복지서비스 제공(세탁서비스) 및 사례관리를 위한 개인정보 수집,이용 제공동의서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "기초생활수급자, 차상위계층 중 노인세대이거나 가구원 중 장애인이 포함된 가구",
+    "사례관리 대상자 중 세탁서비스가 필요하다고 추천된 가구"
+  ],
+  "enrichedHash": "51111b7fdc2c4b02",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "찾아가는복지세탁소운영",
   "howToApply": [
-    "방문신청"
+    "서비스 필요시 읍면 및 군청 사례관리담당자에게 상담",
+    "읍면 및 군청 사례관리 담당자가 대상자 선정"
   ],
   "id": "gov24-348000000413",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +54,10 @@
   "sourceId": "348000000413",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시 달성군에서 안내하는 지원사업입니다.",
-    "지원 내용: o 저소득 취약계층 중 이불 및 의류 빨래가 어려운 가구를 민관이 협력하여 발굴하여 달성지역자활센터와 연계하여 빨래를 수거, 세탁 후 방문 전달",
-    "신청 기간: 상시신청"
+    "대구광역시 달성군에서 찾아가는 복지세탁소 사업을 운영합니다.",
+    "이불 및 의류 빨래가 어려운 저소득 취약계층을 대상으로 빨래 수거, 세탁, 방문 전달 서비스를 제공합니다.",
+    "상시 신청이 가능합니다."
   ],
   "title": "찾아가는 복지세탁소 운영",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

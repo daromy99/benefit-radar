@@ -1,10 +1,10 @@
 {
   "agency": "경기도 의왕시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,37 @@
     "headline": "◯ 청년 취업(면접)지원 패키지(면접정장 무료대여)"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "◯ 면접을 앞둔 관내 청년(19세 ~ 39세)"
+  "documents": [
+    "신분증(주민 증명)",
+    "면접 증빙 서류(면접자 성명, 면접일시 필수)",
+    "주민등록초본(마이데이터 이용시 미첨부)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "면접을 앞둔 관내 청년(19세 ~ 39세)"
+  ],
+  "enrichedHash": "ececc969f4257f74",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "3박 4일간 대여할 수 있으며, 개인당 연간 10회 이용 가능합니다.",
+      "q": "대여 기간과 이용 횟수가 어떻게 되나요?"
+    },
+    {
+      "a": "온라인 접수만 가능하며 동 주민센터 현장 접수는 불가합니다.",
+      "q": "현장 접수가 가능한가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청년취업면접지원패키지면접정장무료대여",
   "howToApply": [
-    "기타 온라인신청"
+    "잡아바어플라이 통합접수시스템을 통한 온라인 접수 (동 주민센터 현장 접수 불가)",
+    "신청 접수 후 쿠폰 발행(문자 발송)을 기다림",
+    "지정된 업체를 통해 예약 및 이용 (야베스 컬렉션: 02-1833-5389 / 무토벨라: 네이버 예약)"
   ],
   "id": "gov24-403000000128",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +65,10 @@
   "sourceId": "403000000128",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 의왕시에서 안내하는 지원사업입니다.",
-    "지원 내용: ◯ 청년 취업(면접)지원 패키지(면접정장 무료대여)",
-    "신청 기간: 상시신청"
+    "경기도 의왕시는 면접을 앞둔 관내 청년들을 대상으로 면접정장 무료대여를 지원합니다.",
+    "개인당 연간 10회 이용 가능하며 3박 4일간 대여할 수 있습니다.",
+    "잡아바어플라이 통합접수시스템을 통해 온라인으로만 신청할 수 있습니다."
   ],
   "title": "청년 취업(면접) 지원 패키지[면접정장 무료대여]",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경기도 동두천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,21 +18,31 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "출산 축하용품 : 동두천시에 출생신고 가구 대상 신생아별 지원",
-    "돌 축하용품 : 동두천시에 출생신고를 하고 돌까지 거주한 가구 대상 영아별 지원"
+    "출산 축하용품: 동두천시에 출생신고 가구 대상 신생아별 지원",
+    "돌 축하용품: 동두천시에 출생신고를 하고 돌까지 거주한 가구 대상 영아별 지원"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "8cd113aab1d81a43",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "관할 보건소를 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출산및돌축하용품지원",
   "howToApply": [
-    "방문신청"
+    "관할 보건소 방문 신청",
+    "신청 시기: 출생신고 또는 돌 도래 후 한 달 이내"
   ],
   "id": "gov24-392000000109",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +61,10 @@
   "sourceId": "392000000109",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 동두천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 출산 축하용품 : 동두천시에 출생신고 가구 대상 신생아별 지원",
-    "신청 기간: 상시신청"
+    "동두천시에서 출산 및 돌 축하용품을 지원합니다.",
+    "출산 축하용품은 동두천시에 출생신고를 한 가구의 신생아별로 지원합니다.",
+    "돌 축하용품은 동두천시에 출생신고를 하고 돌까지 거주한 가구의 영아별로 지원합니다."
   ],
   "title": "출산 및 돌 축하용품 지원",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

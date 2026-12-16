@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시 옹진군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,25 +16,28 @@
     "headline": "○ 지원목적 : 난청으로 불편을 겪는 저소득 어르신에게 보청기를 지원하여 환자 중심의 의료서비스 제공"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "65세 이상 기초생활수급자",
-    "65세 이상 차상위계층",
-    "65세 이상 기초연금 수급자",
-    "단, 옹진군 거주 1년이상"
+  "documents": [
+    "신청자: 신청서, 통장사본, 신분증",
+    "병원: 청력검사서, 진단서",
+    "보청기 구입처: 거래명세서, 보청기 구입 사진"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "65세 이상 기초생활수급자 중 옹진군 거주 1년 이상",
+    "65세 이상 차상위계층 중 옹진군 거주 1년 이상",
+    "65세 이상 기초연금 수급자 중 옹진군 거주 1년 이상"
+  ],
+  "enrichedHash": "c8c9e8cd16b386ca",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "노인보청기지원사업",
   "howToApply": [
-    "방문신청"
+    "구비서류 확인 후 제출"
   ],
   "id": "gov24-358000000134",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +56,10 @@
   "sourceId": "358000000134",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시 옹진군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원목적 : 난청으로 불편을 겪는 저소득 어르신에게 보청기를 지원하여 환자 중심의 의료서비스 제공",
-    "신청 기간: 상시신청"
+    "인천광역시 옹진군에서 난청으로 불편을 겪는 저소득 어르신을 대상으로 노인 보청기 지원 사업을 상시신청 받고 있습니다.",
+    "지원 내용으로 보청기 구입비 최대 999천원과 후기적합비용 최대 180천원을 지원합니다.",
+    "자세한 사항은 구비서류 확인 후 제출 등 공식 공고를 통해 최종 확인하시기 바랍니다."
   ],
   "title": "노인 보청기 지원 사업",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시 영종구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,28 @@
     "headline": "65세 이상 어르신(중구에 주민등록을 두고 1년이상 거주)에게 대상포진 예방접종 무료접종 시행"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "접종일 현재 중구에 1년 이상 주민등록을 두고 거주하는 65세 이상 지역주민(단, 과거 대상포진 예방접종 이력이 있는 경우는 제외)"
+  "documents": [
+    "신분증",
+    "주민등록초본(주소변동이력포함, 발행 1개월 이내)"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "eligibility": [
+    "접종일 현재 중구에 1년 이상 주민등록을 두고 거주하는 65세 이상 지역주민"
+  ],
+  "enrichedHash": "5a51b6393ce6b864",
+  "exclusions": [
+    "과거 대상포진 예방접종 이력이 있는 사람"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "대상포진예방접종지원",
   "howToApply": [
-    "방문신청"
+    "보건소(원도심, 영종) 및 위탁의료기관에 방문하여 접종",
+    "방문 전 문의전화 권장"
   ],
   "id": "gov24-349000000107",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +54,10 @@
   "sourceId": "349000000107",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시 영종구에서 안내하는 지원사업입니다.",
-    "지원 내용: 65세 이상 어르신(중구에 주민등록을 두고 1년이상 거주)에게 대상포진 예방접종 무료접종 시행",
-    "신청 기간: 상시신청"
+    "인천광역시 영종구에서 65세 이상 어르신을 대상으로 대상포진 예방접종을 무료로 지원합니다.",
+    "신청 기간은 상시신청입니다.",
+    "보건소 및 위탁의료기관에 방문하여 접종할 수 있습니다."
   ],
   "title": "대상포진 예방접종 지원",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

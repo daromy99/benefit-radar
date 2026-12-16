@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시 연수구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,24 @@
     "headline": "○ 기초생활보장수급자에게 쓰레기 종량제 봉투 지원"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "기초생활보장수급자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "fc327caaec8e85e5",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "기초생활보장수급자쓰레기종량제봉투지원",
   "howToApply": [
-    "방문신청"
+    "개인 신청절차 없음 (별도 신청 불요, 생계 및 의료 수급자 선정되면 매월 지급)"
   ],
   "id": "gov24-352000000101",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +50,10 @@
   "sourceId": "352000000101",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시 연수구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 기초생활보장수급자에게 쓰레기 종량제 봉투 지원",
-    "신청 기간: 상시신청"
+    "인천광역시 연수구에서 기초생활보장수급자를 대상으로 쓰레기 종량제 봉투를 지원합니다.",
+    "상시신청이 가능하며 별도의 개인 신청 절차가 없습니다.",
+    "생계 및 의료 수급자로 선정되면 매월 지급됩니다."
   ],
   "title": "기초생활보장수급자 쓰레기 종량제 봉투 지원",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

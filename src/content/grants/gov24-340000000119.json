@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시 기장군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,25 +16,35 @@
     "headline": "○ 의치(틀니)시술비 및 사후관리비 지급"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "주민등록 초본(1년 이내)",
+    "의료급여확인서 또는 차상위 건강보험 확인서",
+    "장애인증명서(해당사항만)",
+    "신분증(또는 장애인증)"
+  ],
   "eligibility": [
     "만 65세 이상 국민기초생활 의료급여 수급자 및 차상위 건강보험 전환자(희귀난치, 중증질환, 만성질환자 관련코드 C,E,F)",
-    "만 50세 이상 국민기초생활 의료급여 수급자 및 차상위 건강보험 전환자 중 장애인",
-    "(단, 자비로 건강보험 및 의료급여 의치(틀니)를 지원을 받은 경우 제외)",
-    "※ 보건소 기 지원 대상자 중 7년 경과 시 재지원 가능"
+    "만 50세 이상 국민기초생활 의료급여 수급자 및 차상위 건강보험 전환자 중 장애인"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "enrichedHash": "480b974efcbc188b",
+  "exclusions": [
+    "자비로 건강보험 및 의료급여 의치(틀니)를 지원을 받은 경우"
+  ],
+  "faq": [
+    {
+      "a": "보건소 기 지원 대상자 중 7년 경과 시 재지원 가능합니다.",
+      "q": "보건소 지원을 받은 적이 있는데 다시 지원받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "노인장애인구강건강관리서비스",
   "howToApply": [
-    "방문신청"
+    "관할 보건소 방문 신청 (본인 방문신청만 가능, 대리인 안됨)"
   ],
   "id": "gov24-340000000119",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +63,10 @@
   "sourceId": "340000000119",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시 기장군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 의치(틀니)시술비 및 사후관리비 지급",
-    "신청 기간: 상시신청"
+    "부산광역시 기장군에서 노인과 장애인을 대상으로 구강건강관리 서비스를 제공합니다.",
+    "의치(틀니)시술비 및 사후관리비를 지원합니다.",
+    "신청기간은 상시신청입니다."
   ],
   "title": "노인·장애인 구강건강관리 서비스",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

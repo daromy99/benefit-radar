@@ -1,10 +1,10 @@
 {
   "agency": "경기도 시흥시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,30 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "보장구수리 및 세척 대여 서비스",
-    "등록 장애인 및 일반 시민 대상",
-    "(국민기초 및 차상위) 연 25만원 한도 부품비 지원"
+    "등록 장애인 및 일반 시민",
+    "국민기초 및 차상위 (연 25만원 한도 부품비 지원)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "ffe364679445ac62",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "보장구수리 및 세척 대여 서비스이며, 국민기초 및 차상위 대상자는 연 25만원 한도 부품비를 지원합니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인보장구수리센터운영",
   "howToApply": [
-    "방문신청"
+    "방문 또는 유선 신청"
   ],
   "id": "gov24-401000000495",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +58,10 @@
   "sourceId": "401000000495",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 시흥시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 보장구수리 및 세척 대여 서비스",
-    "신청 기간: 상시신청"
+    "시흥시에서 장애인보장구수리센터를 운영하며 보장구수리 및 세척 대여 서비스를 제공합니다.",
+    "국민기초 및 차상위 대상자에게는 연 25만원 한도의 부품비를 지원합니다.",
+    "등록 장애인 및 일반 시민을 대상으로 하며 상시 방문 또는 유선으로 신청할 수 있습니다."
   ],
   "title": "장애인보장구수리센터 운영",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

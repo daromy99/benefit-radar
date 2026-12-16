@@ -1,10 +1,10 @@
 {
   "agency": "경기도 하남시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,23 +16,27 @@
     "headline": "○ 만 65세 이상 노인 중 고독사 고위험군 저소득 독거노인 건강음료지원"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "주민등록초본",
+    "주민등록증"
+  ],
   "eligibility": [
-    "만 65세 이상 노인 중 고위험군 저소득 독거노인",
+    "만 65세 이상 노인 중 고위험군 저소득 독거노인"
+  ],
+  "enrichedHash": "33dedcb5c12858a8",
+  "exclusions": [
     "유사·중복 서비스 대상 제외"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "독거노인건강음료비지원",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 읍·면·동 주민센터 방문 신청"
   ],
   "id": "gov24-404000000103",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +55,10 @@
   "sourceId": "404000000103",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 하남시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 만 65세 이상 노인 중 고독사 고위험군 저소득 독거노인 건강음료지원",
-    "신청 기간: 상시신청"
+    "경기도 하남시는 독거노인 건강음료비 지원 사업의 신청을 상시 받고 있습니다.",
+    "만 65세 이상 노인 중 고독사 고위험군 저소득 독거노인이 지원 대상입니다.",
+    "주소지 관할 읍·면·동 주민센터를 방문하여 신청할 수 있습니다."
   ],
   "title": "독거노인 건강음료비 지원",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

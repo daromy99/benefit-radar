@@ -1,10 +1,10 @@
 {
   "agency": "경기도 안양시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,36 @@
     "headline": "○ 내용 : 임산부 1명당 1대의 차량에 한하여, 임산부자동차 표지 발급"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "분만일 확인서류(임신확인서나 산모수첩)",
+    "자동차등록증",
+    "신분증"
+  ],
   "eligibility": [
     "안양시에 주민등록이 되어 있는 임산부 및 분만 후 6개월 미만인 여성"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d4550fc53e3740b4",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "임산부 1명당 1대의 차량에 한하여 발급합니다.",
+      "q": "차량은 몇 대까지 등록할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임산부자동차표지제공",
   "howToApply": [
-    "방문신청"
+    "구비서류 지참",
+    "보건소 또는 동 행정복지센터 방문 신청(거주지 동에 상관없이 안양시 거주여부 확인 후 신청 가능)"
   ],
   "id": "gov24-383000000147",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "383000000147",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 안양시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 내용 : 임산부 1명당 1대의 차량에 한하여, 임산부자동차 표지 발급",
-    "신청 기간: 상시신청"
+    "안양시에 주민등록이 되어 있는 임산부 및 분만 후 6개월 미만인 여성을 위한 사업입니다.",
+    "임산부 1명당 1대의 차량에 한하여 임산부 자동차 표지를 발급합니다.",
+    "임산부 전용주차구역 주차 및 안양시 공공시설 주차장 주차요금 50% 감면 혜택을 제공합니다."
   ],
   "title": "임산부 자동차표지 제공",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

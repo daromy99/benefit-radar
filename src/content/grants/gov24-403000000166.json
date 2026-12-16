@@ -1,10 +1,10 @@
 {
   "agency": "경기도 의왕시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,21 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "의왕시민, 관내 사업체 근로자 등"
+    "의왕시민",
+    "관내 사업체 근로자 등"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "99199a10946a0794",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "무료법률세무상담서비스",
   "howToApply": [
-    "직접입력"
+    "유선신청"
   ],
   "id": "gov24-403000000166",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +51,10 @@
   "sourceId": "403000000166",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 의왕시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 무료 법률상담",
-    "신청 기간: 상시신청"
+    "의왕시에서 의왕시민과 관내 사업체 근로자 등을 대상으로 무료 법률 및 세무상담 서비스를 제공합니다.",
+    "법률상담은 가사, 민형사, 채무, 상속 등 생활법률을 다루며 세무상담은 양도소득세, 상속세, 증여세, 소득세, 부가가치세 등을 지원합니다.",
+    "신청 기간은 상시 신청이며, 유선으로 신청할 수 있습니다."
   ],
   "title": "무료 법률·세무상담 서비스",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

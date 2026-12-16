@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시 연제구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,34 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "연제구 거주 저소득 취약계층"
+    "연제구 거주 저소득 취약계층",
+    "기초수급·차상위 등 저소득 노인, 장애인, 거동불편세대"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "50f07c6ba7c39ff9",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "밑반찬지원서비스, 세탁지원서비스, 난방지원서비스를 지원합니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    },
+    {
+      "a": "거제종합사회복지관(507-8171)으로 문의할 수 있습니다.",
+      "q": "문의는 어디로 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "재가서비스세탁반찬난방지원",
   "howToApply": [
-    "방문신청"
+    "연제구 거제종합사회복지관 방문 신청"
   ],
   "id": "gov24-337000000115",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +62,10 @@
   "sourceId": "337000000115",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시 연제구에서 안내하는 지원사업입니다.",
-    "지원 내용: ❍ 사 업 명 : 거제종합사회복지관 재가지원사업",
-    "신청 기간: 상시신청"
+    "부산광역시 연제구에서 거제종합사회복지관 재가지원사업을 상시 신청받습니다.",
+    "연제구에 거주하는 기초수급·차상위 등 저소득 노인, 장애인, 거동불편세대를 대상으로 합니다.",
+    "밑반찬, 세탁, 난방 지원서비스를 제공하며 거제종합사회복지관에 방문하여 신청할 수 있습니다."
   ],
   "title": "재가서비스(세탁,반찬,난방) 지원",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

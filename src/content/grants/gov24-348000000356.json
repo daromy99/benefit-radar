@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시 달성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,26 @@
     "headline": "○ 아동학대 피해아동 응급의료비 및 심리치료비 지원"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "의료비: 신청서, 진료비영수증, 통장사본",
+    "심리치료비: 신청서, 심리상담검사청구서 또는 내역서(해당서류), 통장사본"
+  ],
   "eligibility": [
     "아동학대 피해아동"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "9581afa27d97f669",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "아동학대피해아동응급의료비지원",
   "howToApply": [
-    "직접입력"
+    "신청서 작성",
+    "아동학대대응 업무매뉴얼 및 지자체 수행지침에 따라 서비스 지원"
   ],
   "id": "gov24-348000000356",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +52,10 @@
   "sourceId": "348000000356",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시 달성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 아동학대 피해아동 응급의료비 및 심리치료비 지원",
-    "신청 기간: 상시신청"
+    "대구광역시 달성군에서 아동학대 피해아동을 대상으로 지원합니다.",
+    "아동학대 피해아동의 응급의료비 및 심리치료비를 지원합니다.",
+    "상시 신청이 가능합니다."
   ],
   "title": "아동학대피해아동 응급의료비 지원",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

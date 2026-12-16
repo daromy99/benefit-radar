@@ -1,10 +1,10 @@
 {
   "agency": "경기도 의왕시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,25 @@
     "headline": "○ 의왕시에서 혼인신고 한 신혼부부에게 기념품 증정"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "혼인신고서 접수 후 지급"
+  ],
   "eligibility": [
     "의왕시에서 혼인신고 한 신혼부부"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7fb73473a14d8ab8",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "혼인신고자기념품증정",
   "howToApply": [
-    "방문신청"
+    "의왕시청 방문",
+    "혼인신고 후 증정"
   ],
   "id": "gov24-403000000113",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +51,10 @@
   "sourceId": "403000000113",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 의왕시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 의왕시에서 혼인신고 한 신혼부부에게 기념품 증정",
-    "신청 기간: 상시신청"
+    "의왕시에서 혼인신고를 한 신혼부부에게 기념품을 증정합니다.",
+    "상시신청으로 진행되는 지원 사업입니다.",
+    "의왕시청을 방문하여 혼인신고 후 기념품을 받을 수 있습니다."
   ],
   "title": "혼인신고자 기념품 증정",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

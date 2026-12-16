@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시 수영구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,30 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "부 또는 모가 수영구에 주민등록주소를 두고 거주하는 관내 출생아동"
+    "부 또는 모가 수영구에 주민등록주소를 두고 거주하는 관내 출생아동",
+    "2023년 이후 출생아로서 2023. 7. 1. 이후 관내에 출생신고된 아동"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a9b9415c7d66f1bc",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "출산가정에서 원할 경우 50천원 상당의 출산선물세트로 대체 지급받을 수 있습니다.",
+      "q": "안심팔찌 대신 다른 선물을 받을 수도 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "수영둥이안심팔찌지원",
   "howToApply": [
-    "방문신청"
+    "거주지 동행정복지센터 출생 신고 시 방문 신청"
   ],
   "id": "gov24-338000000393",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +58,10 @@
   "sourceId": "338000000393",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시 수영구에서 안내하는 지원사업입니다.",
-    "지원 내용: 부 또는 모가 수영구에 주민등록주소를 두고 거주하는 2023년 이후 출생아로서, 2023. 7. 1. 이후 관내에 출생신고된 아동에 출생신고 축하를 위한 미아방지 안심팔찌(은소재) 증정",
-    "신청 기간: 상시신청"
+    "부산광역시 수영구에서 출생신고를 하는 아동을 대상으로 미아방지 안심팔찌를 지원합니다.",
+    "부 또는 모가 수영구에 주민등록주소를 두고 거주하는 2023년 이후 출생아가 대상입니다.",
+    "거주지 동행정복지센터에서 출생 신고 시 방문하여 신청할 수 있습니다."
   ],
   "title": "수영둥이 안심팔찌 지원",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경기도 시흥시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,34 @@
     "headline": "일상 생활에 필요한 공구 무료 대여"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신분증"
+  ],
   "eligibility": [
     "시흥시민 누구나"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a9862eab67e91f79",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "일상 생활에 필요한 공구를 무료 대여합니다.",
+      "q": "공구 대여 비용이 있나요?"
+    },
+    {
+      "a": "상시신청이 가능합니다.",
+      "q": "신청은 언제 할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "동네관리소공구대여지원",
   "howToApply": [
-    "직접입력"
+    "동네관리소 유선 연락후 공구 유무 확인",
+    "현장 방문 수령"
   ],
   "id": "gov24-401000000499",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +60,10 @@
   "sourceId": "401000000499",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 시흥시에서 안내하는 지원사업입니다.",
-    "지원 내용: 일상 생활에 필요한 공구 무료 대여",
-    "신청 기간: 상시신청"
+    "시흥시민 누구나 일상생활에 필요한 공구를 무료로 대여받을 수 있습니다.",
+    "신청 기간은 상시 신청으로 진행됩니다.",
+    "동네관리소에 유선으로 공구 유무를 확인한 뒤 현장 방문하여 수령하면 됩니다."
   ],
   "title": "동네관리소 공구 대여 지원",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

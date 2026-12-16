@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시 달성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,34 @@
     "headline": "○ 엽산제 지원 : 12주 미만 임산부 등록자에게 최대 3통 지원"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신분증 및 임신확인서(산모수첩)"
+  ],
   "eligibility": [
     "관내 등록 임산부"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a8049bdac27a754c",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "임산부 수요 및 예산 여건에 따라 추가수량 지원이 가능합니다.",
+      "q": "다태아 임산부의 경우 철분제를 추가로 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임산부영양제지원",
   "howToApply": [
-    "방문신청"
+    "정부24(www.gov.kr)의 '맘편한 임신'을 통한 온라인 신청",
+    "관할 보건(지)소 방문 신청"
   ],
   "id": "gov24-348000000375",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +62,10 @@
   "sourceId": "348000000375",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시 달성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 엽산제 지원 : 12주 미만 임산부 등록자에게 최대 3통 지원",
-    "신청 기간: 상시신청"
+    "대구광역시 달성군에서 관내 등록 임산부를 대상으로 영양제를 지원합니다.",
+    "12주 미만 임산부 등록자에게는 엽산제를 최대 3통 지원합니다.",
+    "16주 이상 임산부 등록자에게는 철분제를 최대 5통 지원합니다."
   ],
   "title": "임산부 영양제 지원",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

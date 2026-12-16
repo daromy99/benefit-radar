@@ -1,10 +1,10 @@
 {
   "agency": "경기도 안양시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,36 @@
     "headline": "-기초 건강검진 문진표 작성"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "주민등록상 안양시 거주 신혼부부, 예비부부"
+  "documents": [
+    "신혼부부: 주민등록 등본, 신분증",
+    "예비부부: 주민등록 등본, 신분증, 청첩장 또는 예식장 계약서등 증빙서류"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "주민등록상 안양시 거주 신혼부부",
+    "주민등록상 안양시 거주 예비부부"
+  ],
+  "enrichedHash": "5f38859327577006",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "기초 건강검진 문진표 작성, 빈혈, B형간염, 풍진항체(여성) 등 혈액검사, 소변검사, 흉부 X-ray(남자) 검사를 받을 수 있으며 엽산제가 제공됩니다.",
+      "q": "어떤 검사를 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "예비부모건강검진지원만안구",
   "howToApply": [
-    "방문신청"
+    "만안구보건소 모자보건실(031-8045-3040) 방문",
+    "검사가능 시간 전화 문의"
   ],
   "id": "gov24-383000000143",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +62,10 @@
   "sourceId": "383000000143",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 안양시에서 안내하는 지원사업입니다.",
-    "지원 내용: -기초 건강검진 문진표 작성",
-    "신청 기간: 상시신청"
+    "경기도 안양시 만안구에서 주민등록상 안양시 거주 신혼부부와 예비부부를 위한 예비부모 건강검진을 지원합니다.",
+    "기초 건강검진 문진표 작성, 혈액검사, 소변검사, 흉부 X-ray(남자), 엽산제 제공 등의 혜택이 있습니다.",
+    "상시신청 가능하며 만안구보건소 모자보건실을 방문하여 신청할 수 있습니다."
   ],
   "title": "예비부모 건강검진 지원(만안구)",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

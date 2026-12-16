@@ -1,10 +1,10 @@
 {
   "agency": "경기도 군포시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,25 @@
     "headline": "□ 상담일시 : 연중"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "군포시에 주소 또는 거소를 둔 사람 및 군포시 소속 공무원 등으로 한다."
+  "documents": [
+    "전화예약 및 직접예약"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "군포시에 주소 또는 거소를 둔 사람",
+    "군포시 소속 공무원 등"
+  ],
+  "enrichedHash": "d5add8c60a43f02a",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "무료생활법률상담서비스",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "방문 또는 전화예약"
   ],
   "id": "gov24-402000000133",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +51,10 @@
   "sourceId": "402000000133",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 군포시에서 안내하는 지원사업입니다.",
-    "지원 내용: □ 상담일시 : 연중",
-    "신청 기간: 상시신청"
+    "군포시는 주소나 거소가 군포시인 사람 및 군포시 소속 공무원 등을 대상으로 무료 생활법률상담 서비스를 제공합니다.",
+    "상담은 연중 상시로 진행되며 법률, 세무, 손해사정 분야에 대해 회차별 일정에 따라 운영됩니다.",
+    "신청방법은 방문 또는 전화예약을 통해 접수할 수 있습니다."
   ],
   "title": "군포시 무료 생활법률상담 서비스",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

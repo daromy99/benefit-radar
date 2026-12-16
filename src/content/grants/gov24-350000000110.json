@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시 제물포구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -22,18 +22,19 @@
     "진료 및 시술, 투약 : 보건기관 진료비 수가에 의함",
     "의료급여수급권자, 65세이상 어르신, 국가유공자 : 본인부담금 면제"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "831961675fbd1e8d",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "한방진료지원",
   "howToApply": [
-    "방문신청"
+    "보건소 방문 신청",
+    "보건소 방문예약 및 전화예약"
   ],
   "id": "gov24-350000000110",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +53,10 @@
   "sourceId": "350000000110",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시 제물포구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 침, 한방산제 처방 및 투약, 금연침 시술",
-    "신청 기간: 상시신청"
+    "인천광역시 제물포구에서 한방진료 지원 사업을 상시 신청받습니다.",
+    "침, 한방산제 처방 및 투약, 금연침 시술 등을 지원합니다.",
+    "의료급여수급권자, 65세 이상 어르신, 국가유공자는 본인부담금이 면제됩니다."
   ],
   "title": "한방진료 지원",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

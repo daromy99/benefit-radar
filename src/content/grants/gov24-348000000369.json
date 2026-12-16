@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시 달성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,35 @@
     "headline": "3~36개월 자녀가 있는 가정에 유모차 1대 6개월 또는 1년 단위로 무료대여"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "만3~36개월 영유아가 있는 가정"
+  "documents": [
+    "신분증",
+    "장난감도서관 비회원일 경우 가입서류(장난감도서관 문의)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "만 3~36개월 영유아가 있는 가정"
+  ],
+  "enrichedHash": "d993fb804fb55d1e",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "이용료는 무료이나, 장난감도서관 비회원일 경우 연회비 10,000원이 발생할 수 있습니다.",
+      "q": "대여 비용이 있나요?"
+    },
+    {
+      "a": "6개월 또는 1년 단위로 대여할 수 있으며, 영유아가 주민등록상 36개월 종료일까지 대여 가능합니다.",
+      "q": "대여 가능한 기간은 언제까지인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "아기사랑유모차대여서비스",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "달성군 장난감도서관 방문 신청",
+    "온라인 신청(https://dstoy.co.kr/toy/)"
   ],
   "id": "gov24-348000000369",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "348000000369",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시 달성군에서 안내하는 지원사업입니다.",
-    "지원 내용: 3~36개월 자녀가 있는 가정에 유모차 1대 6개월 또는 1년 단위로 무료대여",
-    "신청 기간: 상시신청"
+    "대구광역시 달성군에서 3~36개월 자녀가 있는 가정에 유모차를 무료로 대여합니다.",
+    "대여 기간은 6개월 또는 1년 단위이며, 영유아의 주민등록상 36개월 종료일까지 가능합니다.",
+    "달성군 장난감도서관 방문 또는 온라인 홈페이지를 통해 상시 신청할 수 있습니다."
   ],
   "title": "아기사랑 유모차 대여 서비스",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "시흥도시공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,38 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "관내(시흥시) 시민(청소년,어린이) 무료입장"
+  "documents": [
+    "감면 대상임을 확인할 수 있는 관련 서류 지참 (주민등록증, 복지카드, 주민등록등본 등)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "관내(시흥시) 시민(청소년, 어린이) 무료입장",
+    "시 관내에 주소를 둔 유·청소년 연습 사용료 면제",
+    "단체 입장 10명 이상 사용료 감면",
+    "전액감면 대상(국가·경기도·시 주최 행사, 시 대표 선수 선발경기 등)",
+    "50% 감면 대상(65세 이상 노인, 등록장애인, 국가유공자, 국민기초생활보장법에 따른 수급자, 다자녀 가정 등)",
+    "30% 범위 내 감면 대상(그 밖에 시장이 인정하는 경우)"
+  ],
+  "enrichedHash": "ccd731070204c1d4",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "운영사무실에 직접 방문하여 신청할 수 있습니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "공공체육시설사용료감면",
   "howToApply": [
-    "방문신청"
+    "운영사무실에 직접 방문하여 신청"
   ],
   "id": "gov24-O00007100002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +66,10 @@
   "sourceId": "O00007100002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "시흥도시공사에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 공공체육시설(전용 배드민턴 구장) 이용 감면",
-    "신청 기간: 상시신청"
+    "시흥도시공사에서 공공체육시설 사용료 감면 신청을 상시 접수합니다.",
+    "시흥시 관내 시민 중 청소년과 어린이는 무료입장이 가능합니다.",
+    "자세한 감면 대상 및 내용은 공식 공고에서 최종 확인하시기 바랍니다."
   ],
   "title": "공공체육시설 사용료 감면",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

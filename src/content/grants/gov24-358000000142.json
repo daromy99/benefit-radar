@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시 옹진군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,33 @@
     "headline": "○ 보장대상 : 사고일 기준 옹진군에 주민등록을 둔 모든 군민"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "지역 주민 모두"
+  "documents": [
+    "상해사실을 증빙할 수 있는 서류"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "사고일 기준 옹진군에 주민등록을 둔 모든 군민"
+  ],
+  "enrichedHash": "62f550ed28d9fdf9",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "2026. 5. 1. ~ 2027. 4.30.(매년 갱신)입니다.",
+      "q": "보장 기간은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "군민안전보험",
   "howToApply": [
-    "직접입력"
+    "보험사 유선 신청(1577-5939/한국지방재정공제회)"
   ],
   "id": "gov24-358000000142",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +59,10 @@
   "sourceId": "358000000142",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시 옹진군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 보장대상 : 사고일 기준 옹진군에 주민등록을 둔 모든 군민",
-    "신청 기간: 상시신청"
+    "인천광역시 옹진군은 사고일 기준 옹진군에 주민등록을 둔 모든 군민을 대상으로 하는 군민안전보험을 지원합니다.",
+    "보장기간은 2026년 5월 1일부터 2027년 4월 30일까지이며 매년 갱신됩니다.",
+    "익사사고, 농기계상해, 야생동물 피해 등에 대한 보장 내용을 포함하고 있습니다."
   ],
   "title": "인천광역시 옹진군 군민안전보험",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

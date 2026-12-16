@@ -1,10 +1,10 @@
 {
   "agency": "경기도 남양주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,30 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "기초생활수급자 중 장기요양 등급 외 대상자 중 중풍 ‧ 와상 질환 노인"
+    "기초생활수급자 중 장기요양 등급 외 대상자 중 중풍 ‧ 와상 질환 노인 (1순위)",
+    "기초생활수급자 중 장기요양 등급자 중 생활실태표 상 지원이 현저하게 필요하여 읍면동장이 추천한 노인 (2순위)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "6640aeb555db083e",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "거주지 관할 읍·면·동 주민센터에 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "중풍와상노인생활용품지원기저귀",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍·면·동 주민센터 방문"
   ],
   "id": "gov24-399000000107",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +60,10 @@
   "sourceId": "399000000107",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 남양주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 기초생활수급자 중 중풍 ‧ 와상 질환을 가진 노인",
-    "신청 기간: 상시신청"
+    "경기도 남양주시에서 중풍 및 와상 노인을 위한 생활용품(기저귀) 지원사업을 상시 신청받습니다.",
+    "기초생활수급자 중 중풍 또는 와상 질환을 가진 노인을 대상으로 지원합니다.",
+    "거주지 관할 읍·면·동 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "중풍 ‧ 와상 노인 생활용품 지원(기저귀)",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

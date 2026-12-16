@@ -1,10 +1,10 @@
 {
   "agency": "울산광역시 남구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,25 @@
     "headline": "○ 행려자 발생 시 경찰서, 노숙인자활지원센터 등과의 연계 체계를 기반으로 신속한 보호 및 지원조치 추진"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신분증 등 신원 확인 가능 서류",
+    "본인 상황에 대한 상세한 설명"
+  ],
   "eligibility": [
     "행려자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "6b00d4f9925c2ae7",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "행려자지원서비스",
   "howToApply": [
-    "방문신청"
+    "구청 및 동 행정복지센터 방문 상담"
   ],
   "id": "gov24-370000000131",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +51,10 @@
   "sourceId": "370000000131",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "울산광역시 남구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 행려자 발생 시 경찰서, 노숙인자활지원센터 등과의 연계 체계를 기반으로 신속한 보호 및 지원조치 추진",
-    "신청 기간: 상시신청"
+    "울산광역시 남구에서 행려자 지원 서비스를 상시 신청으로 제공합니다.",
+    "경찰서 및 노숙인자활지원센터 등과 연계하여 신속한 보호와 지원 조치를 추진합니다.",
+    "귀향여비 지급 및 임시숙박 지원 등 상황별 맞춤 대응을 통해 위기상황을 해소합니다."
   ],
   "title": "행려자 지원 서비스",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

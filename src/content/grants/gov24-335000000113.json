@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시 금정구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,31 @@
     "headline": "재난이나 그 밖의 각종 사고로 사람의 생명 · 신체 등에 피해가 발생한 경우,"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "금정구에 주민등록 되어있는 주민 모두"
+  "documents": [
+    "공제금 청구서",
+    "개인(신용)정보 처리 동의서",
+    "사고자 기준 주민등록 등본 또는 초본(주소변동 및 전출입 일자 표시), 외국인은 외국인등록 사실증명서(체류지변동 포함)",
+    "신분증 사본(공제금 수령인)",
+    "통장 사본(공제금 수령인)",
+    "사고자가 미성년자인 경우: 미성년자 본인의 기본증명서 및 가족관계증명서, 법정대리인의 신분증 사본 및 통장 사본 (부모 중 대표 1인에 위임 시 위임장 및 위임하는 자의 인감증명서 원본 추가)",
+    "기타 증빙자료(각 담보별 요청 서류에 따름)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "금정구에 주민등록 되어있는 주민 모두 (등록외국인 포함)"
+  ],
+  "enrichedHash": "cf94ed4b45d55a56",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "구민안전보험",
   "howToApply": [
-    "신청불필요"
+    "가입방법: 별도 신청 절차 불요 (자동 가입)",
+    "청구방법: 구민안전보험 통합 콜센터(☎ 02-2078-4544) 문의"
   ],
   "id": "gov24-335000000113",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +57,10 @@
   "sourceId": "335000000113",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시 금정구에서 안내하는 지원사업입니다.",
-    "지원 내용: 재난이나 그 밖의 각종 사고로 사람의 생명 · 신체 등에 피해가 발생한 경우,",
-    "신청 기간: 상시신청"
+    "금정구에 주민등록이 되어 있는 주민은 별도의 신청 절차 없이 구민안전보험에 자동 가입됩니다.",
+    "재난이나 각종 사고로 생명 및 신체에 피해가 발생한 경우 보장 항목에 한해 피해를 보상합니다.",
+    "공제금 청구와 관련하여 구민안전보험 통합 콜센터(02-2078-4544)로 문의할 수 있습니다."
   ],
   "title": "금정구 구민안전보험",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

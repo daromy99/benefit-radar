@@ -1,10 +1,10 @@
 {
   "agency": "경기도 평택시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,25 @@
     "headline": "○ 저소득 장애인에게 장애인보조기기 수리비용을 지원하여 안정적인 보조기기 사용 도모"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "장애인보조기기수리신청서"
+  ],
   "eligibility": [
     "생계 또는 의료급여 수급자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "99b54855978dc7b1",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인보조기기수리비용지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "거주지 관할 동 행정복지센터 방문",
+    "장애인보조기기수리신청서 제출"
   ],
   "id": "gov24-391000000130",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +51,10 @@
   "sourceId": "391000000130",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 평택시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 저소득 장애인에게 장애인보조기기 수리비용을 지원하여 안정적인 보조기기 사용 도모",
-    "신청 기간: 상시신청"
+    "경기도 평택시에서 저소득 장애인을 대상으로 장애인 보조기기 수리비용을 지원합니다.",
+    "상시로 신청이 가능하며 거주지 관할 동 행정복지센터에 방문하여 신청할 수 있습니다.",
+    "생계 또는 의료급여 수급자가 신청할 수 있습니다."
   ],
   "title": "장애인 보조기기 수리비용 지원",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

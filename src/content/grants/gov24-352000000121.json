@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시 연수구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,29 @@
     "headline": "○ 한의약 난임 치료 지원 : 3개월간 한방 난임 치료 지원(1인 150만원 한도)+3개월 사후관리"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "지원일 기준 5년 이내 난임진단서 1부",
+    "정액검사결과지 1부",
+    "AMH 결과지 1부",
+    "자궁난관조영술 결과지 1부(병원 시술용 진단서로 제출시 생략가능)",
+    "주민등록등본(행정정보공동이용 사전 동의 필요, 공무원 확인가능 서류)"
+  ],
   "eligibility": [
     "관내 난임진단을 받은 부부"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d0486f61c5890708",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-29",
   "groupKey": "마감한의약난임치료지원사업",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "방문신청 : 연수구보건소 1층 모자건강팀(사실혼 부부는 별도문의)",
+    "온라인신청 : 정부24(혜택알리미)"
   ],
   "id": "gov24-352000000121",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +55,10 @@
   "sourceId": "352000000121",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시 연수구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 한의약 난임 치료 지원 : 3개월간 한방 난임 치료 지원(1인 150만원 한도)+3개월 사후관리",
-    "신청 기간: 상시신청"
+    "연수구는 관내 난임진단을 받은 부부를 대상으로 한의약 난임 치료를 지원합니다.",
+    "3개월간의 한방 난임 치료와 3개월의 사후관리를 1인 150만원 한도로 지원합니다.",
+    "방문 또는 정부24를 통해 상시 신청할 수 있습니다."
   ],
   "title": "[2026년 마감][연수구] 한의약 난임치료 지원사업",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

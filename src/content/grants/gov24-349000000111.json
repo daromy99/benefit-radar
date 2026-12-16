@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시 영종구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,21 +17,32 @@
   "documents": [],
   "eligibility": [
     "취약계층 1인 고위험군 가구 중 설치 희망자",
-    "저소득 1인 가구 중 고독사 등 위험도가 높은 대상자 선정)",
-    "주거취약 거주자 우선 선정하되, 그 외 대상자도 고독사 위험도 및 필요성에 따라 선정 가능함. 유사사업 이용자 우선 선정 제외)"
+    "저소득 1인 가구 중 고독사 등 위험도가 높은 대상자",
+    "주거취약 거주자 우선 선정 (그 외 대상자도 고독사 위험도 및 필요성에 따라 선정 가능)"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "enrichedHash": "e4de8b2eec4c4bfc",
+  "exclusions": [
+    "유사사업 이용자 우선 선정 제외"
+  ],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "해당없음",
+      "q": "어떤 서류를 제출해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "돌봄플러그설치지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 행정복지센터에 방문하여 신청"
   ],
   "id": "gov24-349000000111",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +61,10 @@
   "sourceId": "349000000111",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시 영종구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 대상 : 취약계층 1인 가구 ",
-    "신청 기간: 상시신청"
+    "취약계층 1인 가구 중 고독사 위험이 높은 가구를 대상으로 돌봄플러그를 설치합니다.",
+    "돌봄플러그를 통해 전력량과 조도 변화를 감지하고 위험신호 발생 시 안부 확인과 가정방문을 시행합니다.",
+    "거주지 관할 읍면동 행정복지센터에 방문하여 상시 신청할 수 있습니다."
   ],
   "title": "돌봄플러그 설치 지원",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

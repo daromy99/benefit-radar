@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시 달성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,38 @@
     "headline": "○ 달성군 관내에 주민등록주소 및 농경지(원예시설)를 두고 친환경비료를 이용하여 시설원예 작물을 재배하는 농업인에게 시설원예 작물 재배에 필요한 친환경비료 구입 지원"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "농업인, 농업법인"
+  "documents": [
+    "입금통장내역",
+    "통장사본 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "농업인",
+    "농업법인",
+    "달성군 관내에 주민등록주소 및 농경지(원예시설)를 둔 자",
+    "친환경비료를 이용하여 시설원예 작물을 재배하는 자"
+  ],
+  "enrichedHash": "cebd87fbd4021282",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "2,000원/1포(20㎏ 기준) 정액 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "언제 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "시설원예맞춤형비료지원",
   "howToApply": [
-    "방문신청"
+    "달성군 관내 읍면동 주민센터 방문",
+    "사업신청서 제출"
   ],
   "id": "gov24-348000000346",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +64,10 @@
   "sourceId": "348000000346",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시 달성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 달성군 관내에 주민등록주소 및 농경지(원예시설)를 두고 친환경비료를 이용하여 시설원예 작물을 재배하는 농업인에게 시설원예 작물 재배에 필요한 친환경비료 구입 지원",
-    "신청 기간: 상시신청"
+    "달성군 관내에 주소와 농경지를 두고 친환경비료로 시설원예 작물을 재배하는 농업인을 지원합니다.",
+    "20kg 기준 1포당 2,000원의 친환경비료 구입비를 정액 지원합니다.",
+    "상시로 달성군 관내 읍면동 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "시설원예 맞춤형 비료 지원",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

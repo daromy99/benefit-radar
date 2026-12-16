@@ -1,10 +1,10 @@
 {
   "agency": "경기도 안양시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,23 +14,27 @@
     "headline": "○ 환경개선부담금 감면"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "수급자증명서",
+    "국가유공자확인원",
+    "장애인증명서 등"
+  ],
   "eligibility": [
     "국민기초생활 보장법 제2조제1호에 따른 수급권자",
     "대통령령으로 정하는 국가유공자나 장애인(공동명의인 경우에도 감면대상)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a63f9edc66d6920d",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "환경개선부담금감면지원",
   "howToApply": [
-    "직접입력"
+    "평일 업무시간(09:00~18:00) 중 전화신청"
   ],
   "id": "gov24-383000000161",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -49,10 +53,10 @@
   "sourceId": "383000000161",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 안양시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 환경개선부담금 감면",
-    "신청 기간: 상시신청"
+    "경기도 안양시에서 환경개선부담금 감면 지원을 상시 접수합니다.",
+    "국민기초생활수급자, 국가유공자, 장애인 등이 소유한 자동차 1대에 대해 혜택을 제공합니다.",
+    "평일 업무시간 중 전화로 신청할 수 있습니다."
   ],
   "title": "환경개선부담금 감면 지원",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

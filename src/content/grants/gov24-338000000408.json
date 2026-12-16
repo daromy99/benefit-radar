@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시 수영구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,30 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "수영구청 및 관내 행정복지센터에서 출생신고한 수영구민"
+    "수영구청 및 관내 행정복지센터에서 출생신고한 수영구민",
+    "수영구 관내 출생신고 및 주민등록한 출생아"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "cf15a17d8dd4ca62",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "출생신고한 아기의 기본증명서 최초 1회 무료 발급 및 출산시책 안내문이 포함된 출산축하문을 우편으로 받아볼 수 있습니다.",
+      "q": "어떤 혜택을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출생아기본증명서및출산축하문우편송부서비스제공",
   "howToApply": [
-    "직접입력"
+    "관할 행정복지센터에서 자녀 출생신고 시 기본증명서 무료발급 신청(동의)"
   ],
   "id": "gov24-338000000408",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +60,10 @@
   "sourceId": "338000000408",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시 수영구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 출생신고한 아기의 기본증명서 및 출산축하문(출산장려시책 안내 포함)을 각 가정으로 우편 송부하여 출생신고 사항과 기본증명서의 내용 일치 여부를 신고인 당사자가 직접 확인하여 기록 오류에 대한 민원발생을 사전에 예방하고 저출산 시대에 더욱 소중한 …",
-    "신청 기간: 상시신청"
+    "출생신고한 아기의 기본증명서 및 출산축하문을 가정으로 우편 송부하는 서비스입니다.",
+    "수영구청 및 관내 행정복지센터에서 출생신고한 수영구민을 대상으로 합니다.",
+    "상시신청이 가능하며 관할 행정복지센터에서 자녀 출생신고 시 신청할 수 있습니다."
   ],
   "title": "출생아 기본증명서 및 출산축하문 우편송부 서비스 제공",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

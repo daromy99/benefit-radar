@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시 달성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,39 @@
     "headline": "○건강이음 서비스"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "20세 이상 지역주민 및 관내 직장을 둔 근로자"
+  "documents": [
+    "본인임을 증명할 수 있는 서류(신분증 등)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "20세 이상 지역주민",
+    "관내 직장을 둔 근로자"
+  ],
+  "enrichedHash": "1e576e3debb6ee8e",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "혈압·혈당·콜레스테롤 측정, 체성분 검사, 기초체력 측정, 낙상위험도 평가 등 측정 및 검사를 받을 수 있습니다.",
+      "q": "어떤 검사와 측정을 받을 수 있나요?"
+    },
+    {
+      "a": "달성군보건소(053-668-3958) 또는 달성주민건강증진센터(053-668-3848)로 전화하여 사전 예약할 수 있습니다.",
+      "q": "어디로 문의하고 예약해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "건강이음",
   "howToApply": [
-    "직접입력"
+    "전화로 사전 예약",
+    "신분증 지참 후 방문 (달성군보건소 또는 달성주민건강증진센터)"
   ],
   "id": "gov24-348000000400",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +67,10 @@
   "sourceId": "348000000400",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시 달성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○건강이음 서비스",
-    "신청 기간: 상시신청"
+    "대구광역시 달성군에서 20세 이상 지역주민 및 관내 직장 근로자를 대상으로 건강이음 서비스를 상시 지원합니다.",
+    "혈압, 혈당, 콜레스테롤, 체성분, 기초체력, 낙상위험도 등을 측정하고 전문가의 맞춤형 상담과 관리를 받을 수 있습니다.",
+    "전화로 사전 예약 후 신분증을 지참하여 방문하면 신청할 수 있습니다."
   ],
   "title": "건강이음",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

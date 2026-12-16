@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시 달성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,18 +18,28 @@
   "eligibility": [
     "달성군 주민"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "2e20612f86604a5a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "언제 신청할 수 있나요?"
+    },
+    {
+      "a": "8개 읍면행정복지센터 및 서재출장소에서 수령할 수 있습니다.",
+      "q": "어디서 수령할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "em생산및보급사업",
   "howToApply": [
-    "방문신청"
+    "2리터 용기(생수통) 지참",
+    "읍면행정복지센터에 설치된 보급기에서 직접 수령"
   ],
   "id": "gov24-348000000423",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +58,10 @@
   "sourceId": "348000000423",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시 달성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ EM생산 및 보급",
-    "신청 기간: 상시신청"
+    "대구광역시 달성군 주민을 대상으로 EM생산 및 보급사업을 상시 신청받습니다.",
+    "2026년 2월부터 12월까지 8개 읍면행정복지센터 및 서재출장소에서 진행됩니다.",
+    "주민이 직접 2리터 용기(생수통)를 지참하여 보급기에서 수령하는 방식입니다."
   ],
   "title": "EM생산 및 보급사업",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

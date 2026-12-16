@@ -1,10 +1,10 @@
 {
   "agency": "대전광역시 동구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,33 @@
     "headline": "○ 가족없이 홀로 사는 노인에게 생일상 제공 및 필요물품 지원"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "부양의무자가 없는 만70세 이상 맞춤형급여 수급권자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "0b86ff26d8b18dfe",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "언제 신청할 수 있나요?"
+    },
+    {
+      "a": "거주지 관할 주민센터에 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "홀로사는노인생일상차려드리기",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 주민센터에 방문 신청"
   ],
   "id": "gov24-364000000101",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +61,10 @@
   "sourceId": "364000000101",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대전광역시 동구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 가족없이 홀로 사는 노인에게 생일상 제공 및 필요물품 지원",
-    "신청 기간: 상시신청"
+    "대전광역시 동구에서 홀로 사는 노인을 대상으로 생일상과 필요물품을 지원합니다.",
+    "부양의무자가 없는 만 70세 이상 맞춤형급여 수급권자가 대상입니다.",
+    "거주지 관할 주민센터에 방문하여 상시로 신청할 수 있습니다."
   ],
   "title": "홀로사는 노인 생일상 차려드리기",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

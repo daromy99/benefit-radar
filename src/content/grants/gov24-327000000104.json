@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시 동구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,18 +18,31 @@
   "eligibility": [
     "동구 거주 맞벌이, 소외계층 등 돌봄 부재 결식 우려 아동 80명"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "cf336d44ca3bcf7a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "주 1회 저녁 6시 놀이와 돌봄이 있는 공동식사 및 온가족 먹거리 체험 초록꾸러미를 제공합니다.",
+      "q": "어떤 서비스가 제공되나요?"
+    },
+    {
+      "a": "동구 관내 지역별 4개소(부산종합사회복지관 어린이식당 수정점, 동구노인복지관 분관 초량점, 범일비젼센터 범일점, 좌천생활문화센터 좌천점)입니다.",
+      "q": "식사가 제공되는 장소는 어디인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "어린이식당지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청 (기타 : 부산종합사회복지관)"
   ],
   "id": "gov24-327000000104",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +61,10 @@
   "sourceId": "327000000104",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시 동구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 대상 : 동구 거주 맞벌이, 소외계층 돌봄 부재 결식 우려 아동 80명 ",
-    "신청 기간: 상시신청"
+    "동구 거주 맞벌이 및 소외계층 등 돌봄 부재 결식 우려 아동 80명을 대상으로 합니다.",
+    "주 1회 저녁 6시에 놀이와 돌봄이 있는 공동식사 및 온가족 먹거리 체험 초록꾸러미를 제공합니다.",
+    "상시신청 가능하며 부산종합사회복지관을 통해 방문 신청할 수 있습니다."
   ],
   "title": "동구 어린이식당 지원",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

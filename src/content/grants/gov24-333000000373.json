@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시 해운대구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,21 +16,24 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "해운대구에 주민등록 주소를 둔 장애인",
-    "가구당 지원으로 동일가구 2인 등록장애인 추천 불가"
+    "해운대구에 주민등록 주소를 둔 장애인"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "enrichedHash": "410422e3408640aa",
+  "exclusions": [
+    "동일가구 2인 등록장애인 추천 불가"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "사랑의쌀나눔행사지원",
   "howToApply": [
-    "방문신청"
+    "개인 신청절차 없음",
+    "해운대구장애인협회 추천자",
+    "대상자 추천 후 대상자 확인(주소지, 등록 장애인 및 중복 여부) 진행"
   ],
   "id": "gov24-333000000373",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -49,10 +52,10 @@
   "sourceId": "333000000373",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시 해운대구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 해운대구에 거주 중인 저소득 장애인을 대상으로 가구당 백미 지원",
-    "신청 기간: 상시신청"
+    "해운대구에 거주 중인 저소득 장애인을 대상으로 가구당 백미를 지원하는 사업입니다.",
+    "신청기간은 상시신청입니다.",
+    "개인 신청 절차는 없으며 해운대구장애인협회 추천을 통해 진행됩니다."
   ],
   "title": "해운대구 사랑의 쌀 나눔행사 지원",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

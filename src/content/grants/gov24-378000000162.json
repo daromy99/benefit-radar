@@ -1,10 +1,10 @@
 {
   "agency": "경기도 성남시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,30 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "성남시 거주 북한이탈주민"
+    "성남시 거주 북한이탈주민",
+    "하나원 수료 후 성남시에 최초 정착하는 북한이탈주민(세대)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "598c928d93baa9d7",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "성남사랑상품권(지역화폐) 200만원을 1회 지급합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청은 언제 할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "북한이탈주민지역사회정착지원",
   "howToApply": [
-    "신청불필요"
+    "방문 신청 (성남시청 6층 자치행정과 사무실, 주말·공휴일 제외, 평일 12:00~13:00 제외)"
   ],
   "id": "gov24-378000000162",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +58,10 @@
   "sourceId": "378000000162",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 성남시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 하나원 수료 후 성남시에 최초 정착하는 북한이탈주민(세대)에게 성남사랑상품권(지역화폐) 200만원을 지급(1회)",
-    "신청 기간: 상시신청"
+    "하나원 수료 후 성남시에 최초 정착하는 북한이탈주민에게 성남사랑상품권 200만 원을 1회 지급합니다.",
+    "신청 기간은 상시신청이며, 성남시청 자치행정과 사무실로 방문하여 신청할 수 있습니다.",
+    "지원 대상은 성남시에 거주하는 북한이탈주민입니다."
   ],
   "title": "북한이탈주민 지역사회 정착 지원",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

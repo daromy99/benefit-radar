@@ -1,10 +1,10 @@
 {
   "agency": "경기도 안산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,37 @@
     "headline": "○ 장애인이동기기(전동스쿠터, 전동휠체어, 수동휠체어) 수리"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "등록장애인, 노인장기요양보험법에 따른 노인"
+  "documents": [
+    "신청서",
+    "장애인등록",
+    "수급자증명서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "등록장애인",
+    "노인장기요양보험법에 따른 노인"
+  ],
+  "enrichedHash": "5a96d944dbd9c716",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "수급자(차상위)는 연간 30만원 이내 수리비용 전액, 그 외 장애인은 연간 15만원 이내 수리비용 전액을 지원합니다.",
+      "q": "지원 금액은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인이동기기수리지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "기타 문의 및 신청: 장애인이동기기수리센터(031-481-8172)"
   ],
   "id": "gov24-393000000119",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +65,10 @@
   "sourceId": "393000000119",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 안산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 장애인이동기기(전동스쿠터, 전동휠체어, 수동휠체어) 수리",
-    "신청 기간: 상시신청"
+    "경기도 안산시에서 장애인 이동기기 수리 지원 사업을 상시 신청받습니다.",
+    "등록장애인 및 노인장기요양보험법에 따른 노인을 대상으로 합니다.",
+    "수급자 및 차상위는 연간 30만원 이내, 그 외 장애인은 연간 15만원 이내의 수리비용 전액을 지원합니다."
   ],
   "title": "장애인 이동기기 수리 지원",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

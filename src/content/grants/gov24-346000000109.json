@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시 수성구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,18 +18,18 @@
   "eligibility": [
     "생계, 의료, 주거급여 수급자 및 시설수급자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f2dce9044be796cc",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "복지시설및수급자종량제봉투지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음 (신청불필요, 수급자 선정시 자동 지원)"
   ],
   "id": "gov24-346000000109",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +48,10 @@
   "sourceId": "346000000109",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시 수성구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 종량제봉투 지원 : 1인/100ℓ(분기지급)",
-    "신청 기간: 상시신청"
+    "대구광역시 수성구에서 복지시설 및 수급자에게 종량제봉투를 지원합니다.",
+    "지원 내용은 1인당 100ℓ이며 분기별로 지급됩니다.",
+    "개인 신청 절차 없이 수급자 선정 시 자동 지원됩니다."
   ],
   "title": "복지시설 및 수급자 종량제봉투 지원",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

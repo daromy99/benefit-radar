@@ -1,10 +1,10 @@
 {
   "agency": "경기도 안양시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,38 @@
     "headline": "○ 예비부모 및 결혼예정 커플에게 건강검진 및 엽산제를 제공하여 질병예방 및 조기발견으로 건강한 가정 만들기 지원"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "안양시 거주 결혼예정 커플 및 첫 아기를 준비하는 예비부모에게 건강검진을 실시하고 엽산제 지원"
+  "documents": [
+    "신분증",
+    "주민등록등본",
+    "결혼증빙자료(청첩장 또는 예식장 계약서)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "안양시 거주 결혼예정 커플",
+    "첫 아기를 준비하는 예비부모"
+  ],
+  "enrichedHash": "42e3431a7b3ecb48",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "1주일 후 안양시 보건소 홈페이지에서 확인하거나 신분증 지참 후 보건소에 내소하여 확인할 수 있습니다.",
+      "q": "검사 결과는 어떻게 확인할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "예비부모건강검진지원동안구",
   "howToApply": [
-    "방문신청"
+    "8시간 금식하기",
+    "구비서류 지참하기",
+    "모자보건실 방문하여 신청하기"
   ],
   "id": "gov24-383000000155",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +64,10 @@
   "sourceId": "383000000155",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 안양시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 예비부모 및 결혼예정 커플에게 건강검진 및 엽산제를 제공하여 질병예방 및 조기발견으로 건강한 가정 만들기 지원",
-    "신청 기간: 상시신청"
+    "안양시 거주 결혼예정 커플 및 첫 아기를 준비하는 예비부모를 대상으로 건강검진과 엽산제를 지원합니다.",
+    "B형간염, 빈혈, 혈당, 풍진항체(여성), 흉부X선(남성) 등 다양한 검사항목을 제공합니다.",
+    "8시간 금식 후 구비서류를 지참하여 모자보건실을 방문하여 상시 신청할 수 있습니다."
   ],
   "title": "예비부모 건강검진 지원(동안구)",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

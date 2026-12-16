@@ -1,10 +1,10 @@
 {
   "agency": "경기도 오산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,23 +16,36 @@
     "headline": "○ 임신 전, 임신초기 ~ 임신 12주 : 엽산제 지원"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "임신확인서(분만예정일을 확인할 수 있는 초음파 사진, 모자보건수첩으로 대체 가능)",
+    "신분증(본인확인용)"
+  ],
   "eligibility": [
     "오산시 등록 임산부",
-    "오산시 신혼(예비)부부 : 임신 준비중 3개월분 1회 지원"
+    "오산시 신혼(예비)부부 (임신 준비중 3개월분 1회 지원)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e1af7e893d1ca32d",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "임신 전, 임신초기 ~ 임신 12주에는 엽산제, 임신 20주 ~ 출산 후 2개월에는 철분제를 지원하며, 오산시 신혼(예비)부부의 경우 임신 준비중 3개월분 1회를 지원합니다.",
+      "q": "지원받을 수 있는 영양제 종류와 시기는 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임산부영양제지원",
   "howToApply": [
-    "방문신청"
+    "온라인 신청: 정부24 (www.gov.kr)",
+    "방문 신청: 관할 보건소 방문"
   ],
   "id": "gov24-400000000108",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +64,10 @@
   "sourceId": "400000000108",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 오산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 임신 전, 임신초기 ~ 임신 12주 : 엽산제 지원",
-    "신청 기간: 상시신청"
+    "경기도 오산시에서 등록 임산부 및 신혼(예비)부부를 위한 영양제 지원 사업을 상시 신청받습니다.",
+    "임신 전 및 임신 12주까지는 엽산제를, 임신 20주부터 출산 후 2개월까지는 철분제를 지원합니다.",
+    "온라인(정부24) 또는 관할 보건소 방문을 통해 신청할 수 있습니다."
   ],
   "title": "임산부 영양제 지원",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

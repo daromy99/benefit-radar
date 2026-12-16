@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시 강서구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,27 @@
     "headline": "○ 관내 지역농협 조합원인 농업인에게 1인 30만원 한도로 종합건강검진비 지원"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "보조금 청구서",
+    "검진실시자 명단",
+    "검진 실시 결과",
+    "통장사본"
+  ],
   "eligibility": [
     "지역농협 가입되어 있는 관내 조합원"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "dbd7292f56be5c2f",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "농업인종합건강검진비지원",
   "howToApply": [
-    "방문신청"
+    "지역 농협 방문 신청"
   ],
   "id": "gov24-336000000199",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +53,10 @@
   "sourceId": "336000000199",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시 강서구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 관내 지역농협 조합원인 농업인에게 1인 30만원 한도로 종합건강검진비 지원",
-    "신청 기간: 상시신청"
+    "부산광역시 강서구에서 관내 지역농협 조합원인 농업인을 대상으로 농업인 종합건강 검진비를 지원합니다.",
+    "상시신청이 가능하며 1인 30만원 한도로 지원됩니다.",
+    "지역 농협을 통해 방문 신청할 수 있습니다."
   ],
   "title": "농업인 종합건강 검진비 지원",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

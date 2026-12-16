@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시 동구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,26 @@
     "headline": "- 부산광역시 동구에 주민등록을 둔 75세이상 어르신에게 품위유지비 월2만원씩 지급"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "어르신 품위유지비 지급 신청서 및 위임장(대리신청 시)",
+    "신분증(대리신청 시 대리인 신분증 지참)",
+    "휴대폰 지참"
+  ],
   "eligibility": [
     "부산광역시 동구에 주민등록을 둔 75세 이상"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "31c049783bc4dfa9",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "어르신품위유지비지원",
   "howToApply": [
-    "방문신청"
+    "주민등록지 주민센터에 방문 신청합니다."
   ],
   "id": "gov24-327000000114",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +54,10 @@
   "sourceId": "327000000114",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시 동구에서 안내하는 지원사업입니다.",
-    "지원 내용: - 부산광역시 동구에 주민등록을 둔 75세이상 어르신에게 품위유지비 월2만원씩 지급",
-    "신청 기간: 상시신청"
+    "부산광역시 동구에서 75세 이상 어르신에게 품위유지비를 지원합니다.",
+    "지원 금액은 월 2만 원입니다.",
+    "주민등록지 주민센터에 방문하여 상시 신청할 수 있습니다."
   ],
   "title": "어르신 품위유지비 지원",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

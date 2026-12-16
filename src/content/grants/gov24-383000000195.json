@@ -1,10 +1,10 @@
 {
   "agency": "경기도 안양시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,24 +14,27 @@
     "headline": "○ 무료 도서택배서비스"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "⓵ 현재 경기도에 거주 중인 경기도민",
-    "⓶ 거주하는 시·군 공공도서관의 관외대출회원",
-    "⓷ 등록장애인 회원"
+  "documents": [
+    "장애인복지카드 또는 기타 장애인확인서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "현재 경기도에 거주 중인 경기도민",
+    "거주하는 시·군 공공도서관의 관외대출회원",
+    "등록장애인 회원"
+  ],
+  "enrichedHash": "d05fa30848bbc988",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "두루두루",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "경기도서관 홈페이지 회원가입, 안양시 도서관 홈페이지 회원가입",
+    "대상자 확인서류 도서관에 1회 제시"
   ],
   "id": "gov24-383000000195",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "383000000195",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 안양시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 무료 도서택배서비스",
-    "신청 기간: 상시신청"
+    "경기도 안양시 거주 등록장애인 회원을 위한 무료 도서택배서비스입니다.",
+    "경기도서관 홈페이지를 통해 1인당 월 5회 5권까지 신청할 수 있습니다.",
+    "대상자 확인서류를 도서관에 1회 제시해야 합니다."
   ],
   "title": "두루두루",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

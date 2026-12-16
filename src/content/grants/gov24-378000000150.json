@@ -1,10 +1,10 @@
 {
   "agency": "경기도 성남시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,26 @@
     "headline": "○ 부부 중 1명이 성남시 주민등록 주소지인 출산 후 3개월 이내의 산모 대상으로 유축기 수령일로부터 1개월(30일)간 유축기 대여"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "산모 신분증",
+    "주민등록증 등본(아기이름 기재) 또는 출생증명서"
+  ],
   "eligibility": [
     "부부 중 1명이 실거주지 및 수령지 모두 성남시 주민등록 주소지인 출산 후 3개월 이내의 산모"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b4b27814265658f6",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임산부유축기대여지원",
   "howToApply": [
-    "방문신청"
+    "산모 신분증 및 주민등록증 등본(아기이름 기재) 또는 출생증명서를 지참합니다.",
+    "보건소 방문 및 팩스 신청을 진행합니다."
   ],
   "id": "gov24-378000000150",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +54,10 @@
   "sourceId": "378000000150",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 성남시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 부부 중 1명이 성남시 주민등록 주소지인 출산 후 3개월 이내의 산모 대상으로 유축기 수령일로부터 1개월(30일)간 유축기 대여",
-    "신청 기간: 상시신청"
+    "부부 중 1명이 성남시 주민등록 주소지인 출산 후 3개월 이내의 산모를 지원합니다.",
+    "유축기 수령일로부터 1개월(30일)간 유축기를 대여해 드립니다.",
+    "상시 신청이 가능하며 보건소 방문 또는 팩스로 신청할 수 있습니다."
   ],
   "title": "임산부 유축기 대여 지원",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

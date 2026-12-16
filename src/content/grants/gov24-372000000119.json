@@ -1,10 +1,10 @@
 {
   "agency": "울산광역시 북구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,36 @@
     "headline": "○ 10만원 상당 지역생산품(강동 미역, 울산 한우) 지원"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "출생아의 부 또는 모가 출생신고일 전후 1개월 이상 울산 북구에 주민등록을 두고 거주한 자로 출생아의 출생일로부터 6개월 이내 신청"
+  "documents": [
+    "신청서",
+    "출생증명서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "출생아의 부 또는 모가 출생신고일 전후 1개월 이상 울산 북구에 주민등록을 두고 거주한 자",
+    "출생아의 출생일로부터 6개월 이내 신청하는 자"
+  ],
+  "enrichedHash": "26f14fafeaaf5300",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청이며, 출생일로부터 6개월 이내에 신청해야 합니다.",
+      "q": "신청 기간은 언제까지인가요?"
+    },
+    {
+      "a": "10만원 상당의 지역생산품인 강동 미역과 울산 한우를 지원합니다.",
+      "q": "어떤 품목을 지원받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출산축하용품지원",
   "howToApply": [
-    "방문신청"
+    "정부24 온라인 신청 (http://www.gov.kr)",
+    "주소지 관할 읍면동 주민센터 방문 신청"
   ],
   "id": "gov24-372000000119",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "372000000119",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "울산광역시 북구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 10만원 상당 지역생산품(강동 미역, 울산 한우) 지원",
-    "신청 기간: 상시신청"
+    "울산광역시 북구에서 출산축하용품 지원사업을 상시신청으로 진행합니다.",
+    "10만원 상당의 지역생산품인 강동 미역과 울산 한우를 지원합니다.",
+    "온라인(정부24) 또는 주소지 관할 읍면동 주민센터를 통해 신청할 수 있습니다."
   ],
   "title": "출산축하용품 지원",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

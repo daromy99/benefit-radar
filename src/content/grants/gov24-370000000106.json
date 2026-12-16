@@ -1,10 +1,10 @@
 {
   "agency": "울산광역시 남구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,21 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "한센환자 및 접촉자"
+    "한센환자",
+    "접촉자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "da590cc01282b69e",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "한센환자이동진료지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 보건소 방문"
   ],
   "id": "gov24-370000000106",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +49,10 @@
   "sourceId": "370000000106",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "울산광역시 남구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 한센환자 진료, 접촉자 검진",
-    "신청 기간: 상시신청"
+    "울산광역시 남구에서 한센환자 이동진료 지원 사업을 운영합니다.",
+    "한센환자와 접촉자를 대상으로 진료 및 검진을 지원합니다.",
+    "상시로 신청할 수 있으며 거주지 관할 보건소에 방문하여 신청하면 됩니다."
   ],
   "title": "한센환자 이동진료 지원",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

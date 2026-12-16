@@ -1,10 +1,10 @@
 {
   "agency": "울산광역시 중구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,21 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "생계, 의료 수급권자"
+    "생계 수급권자",
+    "의료 수급권자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c9e8be2f3e965e9c",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "기초생활수급자종량제봉투지원",
   "howToApply": [
-    "방문신청"
+    "관할 행정복지센터 방문 신청"
   ],
   "id": "gov24-369000000110",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +49,10 @@
   "sourceId": "369000000110",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "울산광역시 중구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 생계,의료수급자에 대해 월 60리터 상당의 쓰레기봉투(10리터 6매) 제공",
-    "신청 기간: 상시신청"
+    "울산광역시 중구에서 생계 및 의료수급자를 대상으로 종량제 봉투를 지원합니다.",
+    "생계, 의료수급자에게 월 60리터 상당의 쓰레기봉투(10리터 6매)를 제공합니다.",
+    "상시로 관할 행정복지센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "기초생활수급자 종량제 봉투 지원",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

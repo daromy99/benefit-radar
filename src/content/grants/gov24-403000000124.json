@@ -1,10 +1,10 @@
 {
   "agency": "경기도 의왕시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,21 +17,34 @@
   "documents": [],
   "eligibility": [
     "재활물리치료가 필요한 의왕시민 및 타시민",
-    "무료: 만 65세 이상 의왕시민",
-    "유료: 타시민 및 만 65세 미만 의왕시민"
+    "만 65세 이상 의왕시민 (무료)",
+    "타시민 및 만 65세 미만 의왕시민 (유료)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "453fbf455be70f3e",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "재활운동, 물리치료 등을 지원받을 수 있습니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    },
+    {
+      "a": "만 65세 이상 의왕시민은 무료이며, 타시민 및 만 65세 미만 의왕시민은 유료입니다.",
+      "q": "비용은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "재활물리치료서비스",
   "howToApply": [
-    "방문신청"
+    "관할 보건소 방문"
   ],
   "id": "gov24-403000000124",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "403000000124",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 의왕시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상 : 재활이 필요한 시민",
-    "신청 기간: 상시신청"
+    "재활물리치료 서비스는 재활이 필요한 시민을 대상으로 보건소에서 재활운동과 물리치료 등을 제공하는 사업입니다.",
+    "만 65세 이상 의왕시민은 무료로 이용할 수 있으며, 타시민 및 만 65세 미만 의왕시민은 유료로 이용 가능합니다.",
+    "상시로 관할 보건소에 방문하여 신청할 수 있습니다."
   ],
   "title": "재활물리치료 서비스",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

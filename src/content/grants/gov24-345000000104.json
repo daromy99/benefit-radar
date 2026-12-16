@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시 북구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,33 @@
     "headline": "○ 항원항체검사 결과 음성인 접종희망자를 대상으로 유료 B형간염 예방접종 제공"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신분증"
+  ],
   "eligibility": [
     "항원항체검사 결과 음성인 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5b19c4080b9f04f0",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "11세 이상 기준 회당 7,300원이며, 접종 수수료는 변동될 수 있습니다.",
+      "q": "접종 수수료는 얼마인가요?"
+    },
+    {
+      "a": "0~1~6개월 총 3회 접종으로 진행됩니다.",
+      "q": "접종은 어떻게 진행되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "b형간염유료예방접종",
   "howToApply": [
-    "방문신청"
+    "보건소 방문 신청"
   ],
   "id": "gov24-345000000104",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +59,10 @@
   "sourceId": "345000000104",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시 북구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 항원항체검사 결과 음성인 접종희망자를 대상으로 유료 B형간염 예방접종 제공",
-    "신청 기간: 상시신청"
+    "대구광역시 북구에서 항원항체검사 결과 음성인 접종희망자를 대상으로 B형간염 유료 예방접종을 제공합니다.",
+    "총 3회(0~1~6개월)에 걸쳐 접종이 진행됩니다.",
+    "신청방법은 보건소 방문 신청입니다."
   ],
   "title": "B형간염 유료 예방접종",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시 옹진군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,25 +16,29 @@
     "headline": "○ 지원목적 : 시력저하 및 안질환으로 불편을 겪는 저소득 노인들에게 개안시술비를 지원하여 실명을 예방하고 일상생활에 불편을 해소하고 주민의 삶의 질 향상을 도모하고자 함"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신청자: 신청서, 신분증, 통장사본",
+    "병원: 진단서, 수술확인서, 의료비상세내역, 영수증"
+  ],
   "eligibility": [
     "65세 이상 기초생활수급자",
     "65세 이상 차상위계층",
     "65세 이상 기초연금수급자",
-    "단, 1년 이내 안질환 수술 및 시술 후 의료비 청구해야함."
+    "옹진군 거주 1년 이상",
+    "1년 이내 안질환 수술 및 시술 후 의료비 청구"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d857a1d4d2c63ffc",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "노인백내장시술비지원",
   "howToApply": [
-    "방문신청"
+    "보건소 방문 신청"
   ],
   "id": "gov24-358000000135",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +57,10 @@
   "sourceId": "358000000135",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시 옹진군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원목적 : 시력저하 및 안질환으로 불편을 겪는 저소득 노인들에게 개안시술비를 지원하여 실명을 예방하고 일상생활에 불편을 해소하고 주민의 삶의 질 향상을 도모하고자 함",
-    "신청 기간: 상시신청"
+    "인천광역시 옹진군에서 저소득 노인을 대상으로 백내장 시술비를 지원합니다.",
+    "지원 대상은 65세 이상 기초생활수급자, 차상위계층, 기초연금수급자 중 안질환이 있는 옹진군 거주 1년 이상 주민입니다.",
+    "1인당 최대 70만 원까지 지원하며, 보건소에 방문하여 신청할 수 있습니다."
   ],
   "title": "노인 백내장 시술비 지원",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

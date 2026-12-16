@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시 달서구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,24 +16,37 @@
     "headline": "○ 임신기초검사"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "지원대상: 관내 임신부",
-    "임신기초검사: 임신12주 이내",
-    "임신당뇨검사: 임신 24~28주 이내"
+  "documents": [
+    "주민등록등본",
+    "신분증",
+    "산모수첩 또는 임신확인서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "관내 임신부",
+    "임신기초검사: 임신 12주 이내 임산부",
+    "임신당뇨검사: 임신 24~28주 이내 임산부"
+  ],
+  "enrichedHash": "89aeaaccc556772b",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "B형간염항원항체검사, 빈혈, 매독, 에이즈, 소변검사(요당, 요단백)가 있습니다.",
+      "q": "임신기초검사 항목에는 무엇이 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임산부산전관리및검사지원",
   "howToApply": [
-    "방문신청"
+    "관할 보건소 방문"
   ],
   "id": "gov24-347000000113",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +65,10 @@
   "sourceId": "347000000113",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시 달서구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 임신기초검사",
-    "신청 기간: 상시신청"
+    "대구광역시 달서구에서 관내 임신부를 대상으로 산전관리 및 검사를 지원합니다.",
+    "임신기초검사는 임신 12주 이내, 임신당뇨검사는 임신 24~28주 이내의 임산부를 대상으로 합니다.",
+    "신청은 관할 보건소 방문을 통해 상시 가능합니다."
   ],
   "title": "달서구 임산부 산전관리 및 검사 지원",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

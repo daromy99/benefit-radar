@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시 북구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,46 @@
     "headline": "○2026년 북구 구민안전보험(2026. 2. 1.~ 2027. 1. 31.)"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "보험금 청구서",
+    "사고경위서",
+    "개인정보처리동의서",
+    "주민등록등본",
+    "통장사본",
+    "진료비 영수증(급여/ 비급여 확인 가능 영수증 필수)",
+    "초진의무기록지",
+    "사망진단서(사체검안서)",
+    "망인기준의 가족관계 증명서 등",
+    "장례식장/ 화장시설 이용 영수증",
+    "그 외 보험금 상속관련 서류(위임장, 인감증명서 등)",
+    "자녀 기준 가족관계증명서(주민번호 표시)",
+    "자동차보험 보험금지급내역서(부상등급 기재 필수)"
+  ],
   "eligibility": [
     "북구에 주민등록이 된 모든 구민(등록 외국인, 거소신고 동포 포함)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e9722163ae2bcc28",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "하나손해보험(fax: 0505-170-0765 또는 이메일: hanaclaim@hanafn.com)으로 직접 신청할 수 있습니다.",
+      "q": "어디로 신청해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "구민안전보험",
   "howToApply": [
-    "직접입력"
+    "북구청 홈페이지, 구민안전보험에서 서식 다운로드 또는 북구 행정복지센터에 서류 요청",
+    "하나손해보험에 팩스(0505-170-0765) 또는 이메일(hanaclaim@hanafn.com)로 직접 신청"
   ],
   "id": "gov24-332000000106",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +72,10 @@
   "sourceId": "332000000106",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시 북구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○2026년 북구 구민안전보험(2026. 2. 1.~ 2027. 1. 31.)",
-    "신청 기간: 상시신청"
+    "부산광역시 북구에 주민등록이 된 모든 구민은 북구 구민안전보험의 혜택을 받을 수 있습니다.",
+    "신청 기간은 상시신청이며, 상해사고, 자연재난, 사회재난 등에 대한 보장을 제공합니다.",
+    "하나손해보험을 통해 팩스 또는 이메일로 직접 신청할 수 있습니다."
   ],
   "title": "부산광역시 북구 구민안전보험",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

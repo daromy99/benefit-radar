@@ -1,10 +1,10 @@
 {
   "agency": "경기도 안양시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,34 @@
     "headline": "유축기 대여"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "산모 신분증"
+  ],
   "eligibility": [
     "관내 출산 모"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f254c0e3e1ff7bd2",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "대여기간은 2주입니다.",
+      "q": "대여 기간은 얼마나 되나요?"
+    },
+    {
+      "a": "스펙트라입니다.",
+      "q": "유축기 종류는 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "유축기대여서비스제공만안구",
   "howToApply": [
-    "방문신청"
+    "만안구 보건소 모자보건실(031-8045-3040,3172) 유선 확인",
+    "방문하여 수령"
   ],
   "id": "gov24-383000000142",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +62,10 @@
   "sourceId": "383000000142",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 안양시에서 안내하는 지원사업입니다.",
-    "지원 내용: 유축기 대여",
-    "신청 기간: 상시신청"
+    "안양시 만안구에서 관내 출산 모를 대상으로 유축기 대여 서비스를 상시 제공합니다.",
+    "대여 기간은 2주이며 젖병 등 소모품은 개별 구매해야 합니다.",
+    "만안구 보건소 모자보건실에 유선 확인 후 방문하여 수령할 수 있습니다."
   ],
   "title": "유축기 대여 서비스 제공(만안구)",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

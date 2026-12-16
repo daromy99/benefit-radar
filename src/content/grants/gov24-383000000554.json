@@ -1,10 +1,10 @@
 {
   "agency": "경기도 안양시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,30 @@
     "headline": "상해사망(교통상해 제외) 1000 "
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "공제금청구서",
+    "개인(신용)정보 처리 동의서",
+    "사고자 기준 주민등록 등본 또는 초본",
+    "신분증 사본",
+    "통장사본",
+    "그외 보장항목별 청구서류는 시 홈페이지 시민안전보험 청구서류 안내 참조"
+  ],
   "eligibility": [
     "지역 주민 모두"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "eb2368ec8840be35",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "시민안전보험",
   "howToApply": [
-    "직접입력"
+    "전화접수",
+    "일부담보에 한하여 팩스접수 가능"
   ],
   "id": "gov24-383000000554",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +56,10 @@
   "sourceId": "383000000554",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 안양시에서 안내하는 지원사업입니다.",
-    "지원 내용: 상해사망(교통상해 제외) 1000 ",
-    "신청 기간: 상시신청"
+    "경기도 안양시 지역 주민 모두를 위한 시민안전보험 공고입니다.",
+    "상해사망, 자연재해, 화재 및 붕괴, 대중교통 사고 등에 따른 보장을 지원합니다.",
+    "신청 기간은 상시신청이며 전화 등으로 접수할 수 있습니다."
   ],
   "title": "경기도 안양시 시민안전보험",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

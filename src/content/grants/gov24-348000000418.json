@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시 달성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,18 +20,31 @@
   "eligibility": [
     "세무행정에 대한 전문지식이 부족한 취약계층, 영세사업자, 전통시장 상인 등 세무사 이용이 어려운 군민"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "68dfb899839cfea4",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "국세, 지방세 등 세무상담을 제공합니다.",
+      "q": "상담 내용은 무엇인가요?"
+    },
+    {
+      "a": "세무과(053-668-2382)로 문의하시면 됩니다.",
+      "q": "문의는 어디로 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "마을세무사무료세무상담서비스",
   "howToApply": [
-    "방문신청"
+    "달성군청 세무과 방문 신청"
   ],
   "id": "gov24-348000000418",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "348000000418",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시 달성군에서 안내하는 지원사업입니다.",
-    "지원 내용: 경제적, 시간적 여건으로 세무사 이용이 어려운 군민에게 마을세무사와 무료 세무상담을 통하여",
-    "신청 기간: 상시신청"
+    "대구광역시 달성군에서 경제적, 시간적 여건으로 세무사 이용이 어려운 군민을 위해 마을세무사 무료 세무상담 서비스를 상시 신청받습니다.",
+    "국세 및 지방세 등 생활 속 세금고민에 대한 상담을 제공합니다.",
+    "상담은 매월 첫째주 수요일 10:00~12:00에 진행됩니다."
   ],
   "title": "마을세무사 무료 세무상담 서비스",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

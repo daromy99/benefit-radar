@@ -1,10 +1,10 @@
 {
   "agency": "경기도 평택시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,26 @@
     "headline": "○ 대여업체 "
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "주민등록초본(필수 : 신청일 기준 1주일 이내)",
+    "워크넷 구직등록필증",
+    "면접확인 문서"
+  ],
   "eligibility": [
     "평택시 거주 18~39세 청년구직자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "1b28485a5680ca34",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청년면접정장무료대여서비스",
   "howToApply": [
-    "기타 온라인신청"
+    "일자리지원사업 통합접수시스템(apply.jobaba.net/)을 통한 온라인 신청"
   ],
   "id": "gov24-391000000106",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +54,10 @@
   "sourceId": "391000000106",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 평택시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 대여업체 ",
-    "신청 기간: 상시신청"
+    "평택시는 청년 구직자를 대상으로 면접 정장 무료 대여 서비스를 상시 운영합니다.",
+    "지원 대상은 평택시에 거주하는 18~39세 청년 구직자입니다.",
+    "신청은 일자리지원사업 통합접수시스템에서 온라인으로 가능합니다."
   ],
   "title": "청년 면접정장 무료대여 서비스",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

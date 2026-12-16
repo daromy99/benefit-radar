@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시 영도구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,27 @@
     "headline": "고장·노후 지하수 계량기 교체지원"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "지하수이용부담금 부과대상시설 중 고장·노후 지하수 계량기(신규 및 지하수이용부담금 체납 시설 등 제외)"
+  "documents": [
+    "계량기 교체 신청서"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "eligibility": [
+    "지하수이용부담금 부과대상시설 중 고장·노후 지하수 계량기"
+  ],
+  "enrichedHash": "d279046093b8e9c6",
+  "exclusions": [
+    "신규 시설",
+    "지하수이용부담금 체납 시설 등"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "고장노후지하수계량기교체지원사업",
   "howToApply": [
-    "방문신청"
+    "방문 신청: 신청서 첨부"
   ],
   "id": "gov24-328000000122",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +53,10 @@
   "sourceId": "328000000122",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시 영도구에서 안내하는 지원사업입니다.",
-    "지원 내용: 고장·노후 지하수 계량기 교체지원",
-    "신청 기간: 상시신청"
+    "부산광역시 영도구에서 고장·노후 지하수계량기 교체지원사업을 상시신청으로 진행합니다.",
+    "지하수이용부담금 부과대상시설 중 고장·노후 지하수 계량기를 대상으로 교체를 지원합니다.",
+    "계량기 교체 신청서를 작성하여 방문 신청하시면 됩니다."
   ],
   "title": "고장·노후 지하수계량기 교체지원사업",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }

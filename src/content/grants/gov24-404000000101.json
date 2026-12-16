@@ -1,10 +1,10 @@
 {
   "agency": "경기도 하남시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-17",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,23 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "기초생활보장수급자(생계 및 의료급여 수급자), 국가유공자, 의사상자"
+    "기초생활보장수급자(생계 및 의료급여 수급자)",
+    "국가유공자",
+    "의사상자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "3d434ee72ddbec32",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득층및국가유공자등명절위문",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "별도 신청 불필요"
   ],
   "id": "gov24-404000000101",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-16",
+  "lastSeenAt": "2026-12-17",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -49,10 +52,10 @@
   "sourceId": "404000000101",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 하남시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 명절(설, 추석)을 맞이하여 기초생활보장수급자, 국가유공자, 의사상자에게 온누리 상품권 5만원 지급",
-    "신청 기간: 신청불필요"
+    "경기도 하남시는 명절(설, 추석)을 맞이하여 저소득층 및 국가유공자 등을 위문합니다.",
+    "기초생활보장수급자, 국가유공자, 의사상자에게 온누리 상품권 5만원을 지급합니다.",
+    "개인 신청 절차 없이 별도 신청이 불필요합니다."
   ],
   "title": "저소득층 및 국가유공자 등 명절 위문",
-  "verifiedAt": "2026-12-16"
+  "verifiedAt": "2026-12-17"
 }
