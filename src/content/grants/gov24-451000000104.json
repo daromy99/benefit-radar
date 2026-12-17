@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 보령시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,25 @@
     "headline": "○ 모유수유 유축기 수유컵 지원"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "산모수첩 혹은 임신확인서"
+  ],
   "eligibility": [
     "관내 등록 임산부"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d68a2c53631c95aa",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "모유수유유축기수유컵지원",
   "howToApply": [
-    "방문신청"
+    "보건소 방문신청"
   ],
   "id": "gov24-451000000104",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "451000000104",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 보령시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 모유수유 유축기 수유컵 지원",
-    "신청 기간: 상시신청"
+    "보령시 관내 등록 임산부를 대상으로 모유수유 유축기 수유컵을 지원합니다.",
+    "신청 기간은 상시 신청입니다.",
+    "보건소를 직접 방문하여 신청할 수 있습니다."
   ],
   "title": "모유수유 유축기 수유컵 지원",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

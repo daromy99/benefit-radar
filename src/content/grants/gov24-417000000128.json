@@ -1,10 +1,10 @@
 {
   "agency": "경기도 양평군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,21 +16,29 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "관내 축산농가",
-    "※ 양평군낙농연합회 및 대한한돈협회 양평군지부를 통해 사업대상자 추천 및 선정"
+    "관내 축산농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e2b74802aeb2be02",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간이 어떻게 되나요?"
+    },
+    {
+      "a": "양평군낙농연합회 및 대한한돈협회 양평군지부를 통해 사업대상자 추천 및 선정됩니다.",
+      "q": "어떻게 사업대상자가 선정되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "우수능력정액젖소돼지공급",
   "howToApply": [
-    "방문신청"
+    "방문 신청 (양평군낙농연합회 및 대한한돈협회 양평군지부)"
   ],
   "id": "gov24-417000000128",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -49,10 +57,10 @@
   "sourceId": "417000000128",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 양평군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 우수한 정액 공급을 이용한 인공수정 서비스 지원",
-    "신청 기간: 상시신청"
+    "경기도 양평군에서 관내 축산농가를 대상으로 우수 능력 정액 공급을 통한 인공수정 서비스를 지원합니다.",
+    "신청 기간은 상시신청이며, 방문하여 신청할 수 있습니다.",
+    "양평군낙농연합회 및 대한한돈협회 양평군지부를 통해 사업대상자 추천 및 선정이 이루어집니다."
   ],
   "title": "우수 능력 정액(젖소, 돼지) 공급",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

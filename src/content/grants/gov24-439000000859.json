@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 충주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,21 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "안전 확인이 필요한 요보호 홀로노인 중 기초수급자 및 차상위계층 노인"
+    "안전 확인이 필요한 요보호 홀로노인",
+    "기초수급자 및 차상위계층 노인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "368a9681af7e77c2",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "홀로노인돌보미지원",
   "howToApply": [
-    "방문신청"
+    "읍면동 주민센터 방문 신청"
   ],
   "id": "gov24-439000000859",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +51,10 @@
   "sourceId": "439000000859",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 충주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 정기적인 홀로노인 안부전화 및 세대방문 등의 어르신 돌봄활동 추진",
-    "신청 기간: 상시신청"
+    "안전 확인이 필요한 충주시 내 요보호 홀로노인을 위한 돌보미 지원사업입니다.",
+    "기초수급자 및 차상위계층 노인을 대상으로 정기적인 안부전화와 세대방문 돌봄활동을 추진합니다.",
+    "상시 신청이 가능하며 읍면동 주민센터를 방문하여 신청할 수 있습니다."
   ],
   "title": "홀로노인 돌보미 지원",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

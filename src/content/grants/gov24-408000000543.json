@@ -1,10 +1,10 @@
 {
   "agency": "경기도 안성시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,33 @@
     "headline": "○ 지원내용 : 아이돌보미 1인당 50,000원 이내"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "예방접종 및 건강검진 영수증"
+  ],
   "eligibility": [
     "아이돌보미"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "201b8f0a0db5f3e9",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "인플루엔자 예방접종(독감예방) 및 건강검진비입니다.",
+      "q": "지원되는 항목은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "아이돌보미건강증진비지원",
   "howToApply": [
-    "방문신청"
+    "아이돌봄서비스 제공기관에 방문하여 신청"
   ],
   "id": "gov24-408000000543",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +59,10 @@
   "sourceId": "408000000543",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 안성시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원내용 : 아이돌보미 1인당 50,000원 이내",
-    "신청 기간: 상시신청"
+    "경기도 안성시는 아이돌보미를 대상으로 건강증진비를 지원합니다.",
+    "지원 금액은 아이돌보미 1인당 50,000원 이내입니다.",
+    "지원 항목은 인플루엔자 예방접종 및 건강검진비입니다."
   ],
   "title": "아이돌보미 건강증진비 지원",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

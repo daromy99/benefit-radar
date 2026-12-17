@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 서산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,30 @@
     "headline": "- 밑반찬서비스: 식생활에 어려움을 겪고 있는 저소득층에게 월 2회 밑반찬 및 부식 제공"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "기초생활수급자, 차상위계층으로 보호받고 있는 경우 구비서류 생략"
+  ],
   "eligibility": [
     "기초생활수급자(생계급여, 의료급여, 주거급여, 교육급여), 차상위계층, 기타 저소득층 중 읍면동 행정복지센터를 통해 추천 받은 가구"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7ef8437f41e5a4a3",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "밑반찬서비스(월 2회 밑반찬 및 부식 제공), 이동목욕서비스(거동불편 여성 어르신 및 여성 장애인 대상 월 1회 ~ 2회 제공), 이동세탁서비스(월 1회 제공), 사례관리(정기적 상담 및 서비스 연계 제공)가 있습니다.",
+      "q": "어떤 지원 내용이 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "취약계층재가복지서비스지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "관할지역 읍면동행정복지센터에서 추천받은 가구"
   ],
   "id": "gov24-453000000165",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +56,10 @@
   "sourceId": "453000000165",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 서산시에서 안내하는 지원사업입니다.",
-    "지원 내용: - 밑반찬서비스: 식생활에 어려움을 겪고 있는 저소득층에게 월 2회 밑반찬 및 부식 제공",
-    "신청 기간: 상시신청"
+    "충청남도 서산시에서 취약계층을 위한 재가복지서비스 지원 사업을 안내합니다.",
+    "밑반찬, 이동목욕, 이동세탁, 사례관리 등의 서비스가 제공됩니다.",
+    "상시신청으로 진행되며, 관할지역 읍면동행정복지센터를 통해 추천받은 가구를 대상으로 합니다."
   ],
   "title": "취약계층 재가복지서비스 지원",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

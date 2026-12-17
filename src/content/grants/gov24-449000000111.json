@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 천안시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,23 +14,36 @@
     "headline": "○ 관내 지역주민대상으로 혈압기, 혈당기 대여하여 고혈압, 당뇨병 등 예방관리 사업 제공"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "대여신청서"
+  ],
   "eligibility": [
     "서북구 보건소 통합건강상담실(1층)을 방문하는 서북구 관내 주민 중 심뇌혈관질환 관리가 필요한 만 20세 이상 시민",
     "동남구 청수건강생활지원센터(6층) 방문하는 동남구 관내 주민 중 심뇌혈관질환 관리가 필요한 만 20세 이상 시민"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "2e3f75cae29fef51",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "2개월이며 상황에 따라 변동 가능합니다.",
+      "q": "대여 기간은 어떻게 되나요?"
+    },
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "서북구혈압혈당측정기대여서비스",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "서북구 주소지 주민은 서북구보건소 1층 통합건강상담실에 방문하여 신청",
+    "동남구 주소지 주민은 동남구 청수건강생활지원센터(6층)에 방문하여 신청"
   ],
   "id": "gov24-449000000111",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -49,10 +62,10 @@
   "sourceId": "449000000111",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 천안시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 관내 지역주민대상으로 혈압기, 혈당기 대여하여 고혈압, 당뇨병 등 예방관리 사업 제공",
-    "신청 기간: 상시신청"
+    "충청남도 천안시에서 관내 지역주민을 대상으로 혈압기 및 혈당기 대여 서비스를 제공합니다.",
+    "만 20세 이상 시민 중 심뇌혈관질환 관리가 필요한 주민이 신청할 수 있습니다.",
+    "대여 기간은 2개월이며 상황에 따라 변동될 수 있습니다."
   ],
   "title": "(서북구)혈압·혈당 측정기 대여 서비스",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

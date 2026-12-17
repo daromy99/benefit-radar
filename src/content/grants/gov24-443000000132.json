@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 옥천군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,25 +14,38 @@
     "headline": "○ 지원대상 : 결식우려가 있는 18세 미만 취학 및 미취학 아동"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "급식신청서",
+    "기타 대상자선정을 위한 증빙자료(건강보험료 납입증명서, 건강보험증 사본 등)"
+  ],
   "eligibility": [
-    "지원대상 : 결식우려가 있는 18세 미만 취학 및 미취학 아동",
+    "결식우려가 있는 18세 미만 취학 및 미취학 아동",
     "결식우려 있는 수급자·차상위·한부모 등의 아동",
     "결식이 발견 또는 우려되는 아동",
     "아동복지프로그램 이용 아동(지역아동센터, 사회복지관 등)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "35592e61a7e1cd2f",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "1식 10,500원(급식지원 권고 단가 9,500원에 군비 1,000원 추가지원)입니다.",
+      "q": "지원 단가는 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "결식우려아동급식지원",
   "howToApply": [
-    "방문신청"
+    "온라인(복지로) 신청",
+    "읍·면사무소 직접 방문"
   ],
   "id": "gov24-443000000132",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +64,10 @@
   "sourceId": "443000000132",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 옥천군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상 : 결식우려가 있는 18세 미만 취학 및 미취학 아동",
-    "신청 기간: 상시신청"
+    "충청북도 옥천군에서 결식 우려가 있는 아동을 대상으로 급식을 지원합니다.",
+    "지원 대상은 18세 미만의 취학 및 미취학 아동입니다.",
+    "상시 신청이 가능하며 온라인(복지로) 또는 읍·면사무소에 방문하여 신청할 수 있습니다."
   ],
   "title": "결식 우려 아동 급식 지원",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

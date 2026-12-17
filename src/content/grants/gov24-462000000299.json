@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 태안군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,34 @@
     "headline": "○ 엽산제 지원 : 임신 12주 이내"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "산모수첩 또는 임신확인서"
+  ],
   "eligibility": [
     "보건의료원 등록 임산부"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "96133414338587a2",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "임신 12주 이내에 지원합니다.",
+      "q": "엽산제는 언제 지원받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임산부영양제구입지원",
   "howToApply": [
-    "방문신청"
+    "보건의료원 3층 모자보건실 방문"
   ],
   "id": "gov24-462000000299",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +62,10 @@
   "sourceId": "462000000299",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 태안군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 엽산제 지원 : 임신 12주 이내",
-    "신청 기간: 상시신청"
+    "충청남도 태안군에서 임산부 영양제 구입을 지원합니다.",
+    "임신 주수에 따라 엽산제, 비타민D, 철분제를 지원받을 수 있습니다.",
+    "상시 신청이 가능하며 보건의료원 모자보건실을 방문하여 신청합니다."
   ],
   "title": "임산부 영양제 구입 지원",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 태백시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,25 @@
     "headline": "○ 생계유지의 어려움 및 기타 부득이한 사정으로 인해 결식의 우려가 있는 65세 이상 어르신들을 대상으로 무료급식 제공(코로나19로 인한 도시락 배부)"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "결식의 우려가 있는 65세 이상 어르신"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a062ec87b199c7b8",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "경로식당무료급식지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "접수처: 장성중앙쉼터, 태백무료급식소, 동점마을쉼터, 태백지역자활센터"
   ],
   "id": "gov24-422000000122",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "422000000122",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 태백시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 생계유지의 어려움 및 기타 부득이한 사정으로 인해 결식의 우려가 있는 65세 이상 어르신들을 대상으로 무료급식 제공(코로나19로 인한 도시락 배부)",
-    "신청 기간: 상시신청"
+    "강원특별자치도 태백시에서 경로식당 무료급식 지원 사업을 안내합니다.",
+    "생계유지의 어려움 등으로 결식 우려가 있는 65세 이상 어르신을 대상으로 무료급식을 제공합니다.",
+    "신청은 상시 가능하며 방문을 통해 접수할 수 있습니다."
   ],
   "title": "경로식당 무료급식 지원",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경기도 김포시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,42 @@
     "headline": "신청 대상: 김포시에 1년 이상 거주하고 있는 100세 이상의 노인 "
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신청서",
+    "위임장(필요시)",
+    "주민등록증",
+    "가족관계증명서 혹은 주민등록등본 등 가족관계 확인을 위한 서류"
+  ],
   "eligibility": [
     "김포시에 1년 이상 거주하고 있는 100세 이상 어르신"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "enrichedHash": "4689764acedfa279",
+  "exclusions": [
+    "지급일 기준 사망 또는 말소 또는 전출한 경우 등"
+  ],
+  "faq": [
+    {
+      "a": "100세 도래 월부터 1년 이내 신청할 수 있습니다.",
+      "q": "신청 기간은 언제까지인가요?"
+    },
+    {
+      "a": "신청월의 다음 달 말일까지 지급됩니다.",
+      "q": "물품은 언제 지급되나요?"
+    },
+    {
+      "a": "1인당 50만원 상당의 주방, 생활, 건강 가전이 지급됩니다.",
+      "q": "어떤 물품이 지원되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장수축하물품지급",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 행정복지센터 방문 신청(신분증 지참)"
   ],
   "id": "gov24-409000000144",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +70,10 @@
   "sourceId": "409000000144",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 김포시에서 안내하는 지원사업입니다.",
-    "지원 내용: 신청 대상: 김포시에 1년 이상 거주하고 있는 100세 이상의 노인 ",
-    "신청 기간: 상시신청"
+    "김포시에 1년 이상 거주하고 있는 100세 이상 어르신을 대상으로 장수축하물품을 지급합니다.",
+    "1인당 50만원 상당의 주방, 생활, 건강 가전을 지원합니다.",
+    "거주지 관할 읍면동 행정복지센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "장수축하물품 지급",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

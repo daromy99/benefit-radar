@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 동해시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,30 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "만 65세 이상 노인(기초생활수급권자, 차상위계층, 기타 저소득 독거노인)"
+    "만 65세 이상 노인",
+    "기초생활수급권자, 차상위계층, 기타 저소득 독거노인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b53150ecc90e1d8a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청이 가능합니다.",
+      "q": "언제 신청할 수 있나요?"
+    },
+    {
+      "a": "무의탁 노인에 1일 1식 지원 단가 4,500원의 도시락을 지원합니다(토, 일요일 제외).",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "재가노인식사배달",
   "howToApply": [
-    "방문신청"
+    "거주지 행정복지센터 방문 신청"
   ],
   "id": "gov24-421000000637",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +60,10 @@
   "sourceId": "421000000637",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 동해시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 무의탁 노인에 1일1식 지원 단가 4,500원의 도시락 지원(토, 일요일 제외)",
-    "신청 기간: 상시신청"
+    "동해시에서 무의탁 노인을 대상으로 도시락을 지원합니다.",
+    "만 65세 이상 노인 중 기초생활수급권자, 차상위계층, 기타 저소득 독거노인이 신청할 수 있습니다.",
+    "상시로 거주지 행정복지센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "재가노인 식사배달",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

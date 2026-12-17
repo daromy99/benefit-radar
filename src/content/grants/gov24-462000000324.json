@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 태안군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,33 @@
     "headline": "○ 농업경영체를 등록한 군내 고추 농가에 고추세척기 지원"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "농업경영체를 등록한 군내 고추농가"
+  "documents": [
+    "지원신청서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "농업경영체를 등록한 군내 고추 농가"
+  ],
+  "enrichedHash": "4ff3275ce0f2962c",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청은 언제 할 수 있나요?"
+    },
+    {
+      "a": "해당 읍면사무소(주민센터)에 방문하여 신청서를 제출하면 됩니다.",
+      "q": "어디서 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "고추세척기지원",
   "howToApply": [
-    "방문신청"
+    "지원신청서를 작성하여 해당 읍면사무소(주민센터)에 방문 신청"
   ],
   "id": "gov24-462000000324",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +59,10 @@
   "sourceId": "462000000324",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 태안군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 농업경영체를 등록한 군내 고추 농가에 고추세척기 지원",
-    "신청 기간: 상시신청"
+    "농업경영체를 등록한 태안군 내 고추 농가를 대상으로 고추세척기를 지원합니다.",
+    "신청 기간은 상시 신청입니다.",
+    "지원신청서를 작성하여 해당 읍면사무소(주민센터)에 방문하여 신청할 수 있습니다."
   ],
   "title": "고추 세척기 지원",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

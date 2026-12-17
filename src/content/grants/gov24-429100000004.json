@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 정선군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,30 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "정선군에 거주하는 결혼예정인 예비부부, 출산을 준비하는 부모"
+    "정선군에 거주하는 결혼예정인 예비부부",
+    "출산을 준비하는 부모"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "865d55e9a4e20c5f",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "자체검사(일반혈액검사, 간기능 검사, 혈청검사, 신장기능검사, 혈청매독, 요검사 등)와 수탁검사(풍진 IgM/IgG, A형간염 IgM/IgG)가 있습니다.",
+      "q": "검사 항목은 어떻게 되나요?"
+    },
+    {
+      "a": "정선군보건소 또는 고한사북보건지소에 방문하여 신청하실 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "예비부모건강검진",
   "howToApply": [
-    "방문신청"
+    "정선군보건소 또는 고한사북보건지소에 방문신청"
   ],
   "id": "gov24-429100000004",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +60,10 @@
   "sourceId": "429100000004",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 정선군에서 안내하는 지원사업입니다.",
-    "지원 내용: #무료 건강검진",
-    "신청 기간: 상시신청"
+    "정선군은 예비부부와 출산을 준비하는 부모를 대상으로 무료 건강검진을 지원합니다.",
+    "일반혈액, 간기능, 신장기능, 풍진, A형간염 등 다양한 항목의 검사를 받을 수 있습니다.",
+    "신청 기간은 상시 신청이며, 정선군보건소 또는 고한사북보건지소에 방문하여 신청하면 됩니다."
   ],
   "title": "예비부모 건강검진",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 화천군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,18 +20,27 @@
   "eligibility": [
     "식사를 거를 우려가 있는 65세 이상 노인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "0c6f87a22b34a3bd",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "무료급식 제공 시 방문하여 신청할 수 있습니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "경로식당무료급식지원",
   "howToApply": [
-    "방문신청"
+    "무료급식 제공 시 방문 신청"
   ],
   "id": "gov24-431000000105",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +59,10 @@
   "sourceId": "431000000105",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 화천군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 무료급식 제공 : 관내 5개 단체에서 주 1회 또는 월 6회 제공",
-    "신청 기간: 상시신청"
+    "식사를 거를 우려가 있는 65세 이상 노인을 대상으로 무료급식을 지원합니다.",
+    "관내 5개 단체에서 주 1회 또는 월 6회 급식을 제공합니다.",
+    "상시로 방문 신청이 가능합니다."
   ],
   "title": "경로식당 무료급식 지원",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

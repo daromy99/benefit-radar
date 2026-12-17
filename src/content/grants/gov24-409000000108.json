@@ -1,10 +1,10 @@
 {
   "agency": "경기도 김포시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,43 @@
     "headline": "○ 북한이탈주민 건강검진 지원"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "김포시 거주 북한이탈주민 중 희망자 40명 (2025년 수혜자 불가)"
+  "documents": [
+    "지원신청서",
+    "북한이탈주민확인서",
+    "개인정보 이용수집 동의서"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "eligibility": [
+    "김포시 거주 북한이탈주민 중 희망자 40명"
+  ],
+  "enrichedHash": "491f79224973baee",
+  "exclusions": [
+    "2025년 수혜자 불가"
+  ],
+  "faq": [
+    {
+      "a": "1인당 25만원 상당의 종합건강검진 비용이 지원되며, 초과 금액은 개인 결제합니다.",
+      "q": "검진 비용은 얼마까지 지원되나요?"
+    },
+    {
+      "a": "2026년 2월부터 11월까지입니다.",
+      "q": "검진 기간은 언제인가요?"
+    },
+    {
+      "a": "협약병원 개별 예약 후 건강검진을 받으며, 개별 결제 또는 청구는 불필요합니다.",
+      "q": "검진 방법은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "북한이탈주민건강검진지원",
   "howToApply": [
-    "정부24온라인신청||방문신청||직접입력"
+    "방문신청 : 김포시청 자치행정과",
+    "팩스신청 : 031-980-2750",
+    "이메일신청 : hynjl15@korea.kr"
   ],
   "id": "gov24-409000000108",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +69,10 @@
   "sourceId": "409000000108",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 김포시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 북한이탈주민 건강검진 지원",
-    "신청 기간: 상시신청"
+    "경기도 김포시는 북한이탈주민을 대상으로 종합건강검진 비용을 지원합니다.",
+    "지원 대상은 김포시 거주 북한이탈주민 중 희망자 40명이며 2025년 수혜자는 제외됩니다.",
+    "신청 기간은 2026년 2월부터 11월까지 예산 소진 시까지 상시 가능합니다."
   ],
   "title": "북한이탈주민 건강검진 지원",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 괴산군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,29 +16,40 @@
     "headline": "○ A형간염 : 19세 이상 괴산군민 항체 미보유자 / 2회 접종 / 36,000원(1회당)"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "A형간염 : 19세 이상 괴산군민 항체 미보유자",
-    "B형간염 : 항체 미보유자",
-    "Tdap : 괴산군민 접종 희망자",
-    "Td : 접종희망자",
-    "인플루엔자: 14~64세 괴산군 주민등록을 둔 자",
-    "대상포진 : 60세 이상 괴산군 주민등록 1년 이상된 자",
-    "폐렴구균 : 60~64세 괴산군 주민등록 1년 이상된 자",
-    "Tdap(무료) : 괴산군에 주민등록을 둔 임산부, 배우자, 양가 부모"
+  "documents": [
+    "Tdap(무료): 임신확인서, 가족관계 증명서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "A형간염: 19세 이상 괴산군민 항체 미보유자",
+    "B형간염: 항체 미보유자",
+    "Tdap: 괴산군민 접종 희망자",
+    "Td: 접종희망자",
+    "인플루엔자: 14~64세 괴산군 주민등록을 둔 자",
+    "대상포진: 60세 이상 괴산군 주민등록 1년 이상된 자",
+    "폐렴구균: 60~64세 괴산군 주민등록 1년 이상된 자",
+    "Tdap(무료): 괴산군에 주민등록을 둔 임산부, 배우자, 양가 부모"
+  ],
+  "enrichedHash": "a0233b0910649e3e",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "보건소 예방접종실에 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "성인예방접종지원",
   "howToApply": [
-    "방문신청"
+    "보건소 예방접종실 방문"
   ],
   "id": "gov24-446000000109",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -57,10 +68,10 @@
   "sourceId": "446000000109",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 괴산군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ A형간염 : 19세 이상 괴산군민 항체 미보유자 / 2회 접종 / 36,000원(1회당)",
-    "신청 기간: 상시신청"
+    "충청북도 괴산군에서 성인 예방접종 지원 사업을 상시 신청받고 있습니다.",
+    "백신 종류와 연령, 거주 기간 등에 따라 지원 대상과 비용이 다르게 적용됩니다.",
+    "신청은 보건소 예방접종실을 방문하여 진행할 수 있습니다."
   ],
   "title": "성인 예방접종 지원",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

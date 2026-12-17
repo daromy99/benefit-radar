@@ -1,10 +1,10 @@
 {
   "agency": "경기도 양평군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,37 @@
     "headline": "○ 서비스 내용"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "관내 임신 준비 여성 및 임산부"
+  "documents": [
+    "신분증",
+    "임신확인서(임산부 등록 시)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "관내 임신 준비 여성 및 임산부",
+    "예비부부 및 임신준비부부",
+    "임산부"
+  ],
+  "enrichedHash": "0d4f30cbd9c3d236",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "택배수령 시 건강기능식품이 제공되며, 우체국 착불 택배비 3,500원~4,000원은 본인부담입니다.",
+      "q": "택배로 수령할 때 비용이 발생하나요?"
+    },
+    {
+      "a": "가임기 여성은 방문 신청만 가능합니다.",
+      "q": "가임기 여성도 온라인으로 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임산부엽산제및철분제지원",
   "howToApply": [
-    "방문신청"
+    "온라인 신청: 정부24 (맘편한 임신) 또는 e보건소",
+    "방문 신청: 관할 보건소 방문 (가임기 여성은 방문 신청만 가능)"
   ],
   "id": "gov24-417000000111",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +65,10 @@
   "sourceId": "417000000111",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 양평군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 서비스 내용",
-    "신청 기간: 상시신청"
+    "경기도 양평군에서 관내 임신 준비 여성 및 임산부를 대상으로 엽산제 및 철분제를 지원합니다.",
+    "예비부부 및 임신준비부부에게는 엽산제 3개월분(여성)을, 임산부에게는 시기에 따라 엽산제와 철분제를 지원합니다.",
+    "정부24(맘편한 임신) 및 e보건소를 통한 온라인 신청과 관할 보건소 방문 신청이 가능합니다."
   ],
   "title": "임산부 엽산제 및 철분제 지원",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

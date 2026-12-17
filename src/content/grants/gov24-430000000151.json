@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 철원군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,34 @@
     "headline": "○ 관내 초등학생 무상 우유급식지원"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "관내 재학중인 초등학생"
+  "documents": [
+    "학교우유급식 신청서 (민원인 준비서류)",
+    "학교별 신청내역 (공무원 확인서류)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "관내 재학 중인 초등학생"
+  ],
+  "enrichedHash": "5074d2efd92a5a53",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청으로 진행됩니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "재학중인 초등학교에 방문하여 신청하실 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "초등학생무상우유급식",
   "howToApply": [
-    "방문신청"
+    "재학중인 초등학교에 방문 신청"
   ],
   "id": "gov24-430000000151",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +60,10 @@
   "sourceId": "430000000151",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 철원군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 관내 초등학생 무상 우유급식지원",
-    "신청 기간: 상시신청"
+    "강원특별자치도 철원군에서 관내 초등학생을 대상으로 무상우유 급식을 지원합니다.",
+    "신청 기간은 상시신청으로 진행됩니다.",
+    "재학 중인 초등학교에 방문하여 신청할 수 있습니다."
   ],
   "title": "초등학생 무상우유 급식",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

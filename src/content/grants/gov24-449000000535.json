@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 천안시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,24 @@
     "headline": "천안시 전입 후 6개월 이상 거주 1인가구의 청년 대상 행복꾸러미 지원"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신청서"
+  ],
   "eligibility": [
     "천안시 전입 1인가구 청년(6개월 이상 거주)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7547ca19bebf4bca",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "이주청년웰컴키트행복꾸러미",
   "howToApply": [
-    "기타 온라인신청"
+    "온라인신청(https://www.ch2030youth.kr/)"
   ],
   "id": "gov24-449000000535",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +52,10 @@
   "sourceId": "449000000535",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 천안시에서 안내하는 지원사업입니다.",
-    "지원 내용: 천안시 전입 후 6개월 이상 거주 1인가구의 청년 대상 행복꾸러미 지원",
-    "신청 기간: 상시신청"
+    "천안시 전입 후 6개월 이상 거주하는 1인가구 청년을 대상으로 행복꾸러미를 지원합니다.",
+    "상시 신청이 가능하며 신청서 제출을 통해 물품을 발송합니다.",
+    "온라인 신청 페이지를 통해 접수할 수 있습니다."
   ],
   "title": "이주청년 웰컴키트(행복꾸러미)",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

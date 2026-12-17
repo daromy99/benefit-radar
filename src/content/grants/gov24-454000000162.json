@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 논산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,39 @@
     "headline": "○ 보건소에 임산부 등록시 임신 축하 상품권 10만원 지원"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "주민등록등본",
+    "임신확인서"
+  ],
   "eligibility": [
     "논산시 임신부 등록자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "18e146a95f20226c",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "보건소에 임산부 등록 시 임신 축하 상품권 10만 원을 지원합니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    },
+    {
+      "a": "관할 보건소에 방문하여 신청할 수 있습니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "논산맘임신축하꾸러미지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "관할 보건소 방문"
   ],
   "id": "gov24-454000000162",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +65,10 @@
   "sourceId": "454000000162",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 논산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 보건소에 임산부 등록시 임신 축하 상품권 10만원 지원",
-    "신청 기간: 상시신청"
+    "논산시에서 임신부를 대상으로 임신 축하 꾸러미 지원 사업을 상시 신청받습니다.",
+    "보건소에 임산부로 등록하면 10만 원 상당의 임신 축하 상품권을 지원받을 수 있습니다.",
+    "방문 신청 시 신분증, 주민등록등본, 임신확인서를 지참하여 관할 보건소로 가야 합니다."
   ],
   "title": "논산맘 임신축하 꾸러미 지원",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

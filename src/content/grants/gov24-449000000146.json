@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 천안시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,27 @@
     "headline": "▪(주요내용) 첫아이 임신 전 필수 건강검진 비용지원"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "주민등록상 천안시 첫아이 준비 가임여성 (신청일 기준 6개월 전부터 천안 거주)"
+  "documents": [
+    "혼인신고 전: 신분증, 주민등록초본, 가족관계증명서(당일발급-상세), 청첩장 또는 예식장계약서",
+    "혼인신고 후: 신분증, 주민등록초본, 가족관계증명서(당일발급-상세)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "주민등록상 천안시 첫아이 준비 가임여성",
+    "신청일 기준 6개월 전부터 천안 거주"
+  ],
+  "enrichedHash": "2acd565e610b2329",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "천안형첫아이맞이예비맘종합건강검진지원",
   "howToApply": [
-    "방문신청"
+    "구비서류 지참",
+    "예비엄마 주소지 관할 보건소 방문접수"
   ],
   "id": "gov24-449000000146",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +53,10 @@
   "sourceId": "449000000146",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 천안시에서 안내하는 지원사업입니다.",
-    "지원 내용: ▪(주요내용) 첫아이 임신 전 필수 건강검진 비용지원",
-    "신청 기간: 상시신청"
+    "천안시 첫아이 준비 가임여성을 위한 임신 전 필수 건강검진 비용을 지원합니다.",
+    "협약의료기관(20개소)에서 21항목 무료검진을 지원합니다.",
+    "예비엄마 주소지 관할 보건소에 방문하여 신청할 수 있습니다."
   ],
   "title": "천안형 첫아이 맞이 예비맘 종합건강검진 지원",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

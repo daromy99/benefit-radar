@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 익산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,23 +14,35 @@
     "headline": "■ 지급대상 : 전입신고일 기준 1년 이전부터 타 시군구에 주민등록을 두고 있다가 관내로 전입한 세대 및 세대원"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "전입신고일 기준 1년 이전부터 타 시군구에 주민등록을 두고 있다가 관내로 전입한 세대 및 세대원",
-    "※ 재전입자 중 기 지원받은 사실이 있는 경우 지원 불가"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "eligibility": [
+    "전입신고일 기준 1년 이전부터 타 시군구에 주민등록을 두고 있다가 관내로 전입한 세대 및 세대원"
+  ],
+  "enrichedHash": "8196c5ab1899eefa",
+  "exclusions": [
+    "재전입자 중 기 지원받은 사실이 있는 경우"
+  ],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "언제 신청할 수 있나요?"
+    },
+    {
+      "a": "전입세대당 태극기 1세트를 지원합니다.",
+      "q": "무엇을 지원받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전입자태극기지급안내",
   "howToApply": [
-    "방문신청"
+    "전입 시 해당 읍면동행정복지센터 방문"
   ],
   "id": "gov24-468100000024",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -49,10 +61,10 @@
   "sourceId": "468100000024",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 익산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ■ 지급대상 : 전입신고일 기준 1년 이전부터 타 시군구에 주민등록을 두고 있다가 관내로 전입한 세대 및 세대원",
-    "신청 기간: 상시신청"
+    "익산시로 전입하는 세대와 세대원에게 태극기 1세트를 지원합니다.",
+    "전입신고일 기준 1년 이전부터 타 시군구에 주민등록을 두고 있던 경우에 대상이 됩니다.",
+    "전입 시 해당 읍면동행정복지센터에서 방문하여 지급받을 수 있습니다."
   ],
   "title": "전입자 태극기 지급 안내",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

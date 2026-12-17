@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 홍천군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,26 @@
     "headline": "○ 인삼생산자재 지원"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "사업신청서",
+    "농업경영체",
+    "견적서"
+  ],
   "eligibility": [
     "관내 주소를 둔 인삼재배 경작신고 농업인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "0339df8e9a88f8ce",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "인삼생산자재지원",
   "howToApply": [
-    "방문신청"
+    "관할 군청 방문"
   ],
   "id": "gov24-425000000625",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +52,10 @@
   "sourceId": "425000000625",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 홍천군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 인삼생산자재 지원",
-    "신청 기간: 상시신청"
+    "강원특별자치도 홍천군에서 인삼생산자재 지원사업을 상시신청으로 접수합니다.",
+    "관내 주소를 둔 인삼재배 경작신고 농업인이 지원대상입니다.",
+    "해가림자재, 토양개량제 등의 지원이 이루어집니다."
   ],
   "title": "인삼생산자재 지원",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

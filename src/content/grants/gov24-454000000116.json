@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 논산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,21 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "부 또는 모가 논산시에 주소를 두고 , 출생신고시 신생아의 주소를 논산시에 둔 가정"
+    "부 또는 모가 논산시에 주소를 둔 가정",
+    "출생신고 시 신생아의 주소를 논산시에 둔 가정"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4b693b0fc5cf4685",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "논산맘산모사랑꾸러미",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 주민센터 방문 신청"
   ],
   "id": "gov24-454000000116",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +49,10 @@
   "sourceId": "454000000116",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 논산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 출산 산모에게 미역, 소고기, 출산축하 카드 제공",
-    "신청 기간: 상시신청"
+    "논산시는 출산 산모에게 미역, 소고기, 출산축하 카드를 제공합니다.",
+    "부 또는 모가 논산시에 주소를 두고 출생신고 시 신생아 주소를 논산시로 둔 가정이 지원대상입니다.",
+    "신청은 상시 가능하며 거주지 관할 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "논산맘 산모사랑꾸러미",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 예산군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,20 +19,21 @@
   "documents": [],
   "eligibility": [
     "2026년 군내 모든 출생아",
-    "출생아이(예산군 주소지)/ 부모(한 명 이상 자녀 출생등록일 기준 1년(12개월) 전부터 충남도에 주소)"
+    "출생아이(예산군 주소지)",
+    "부모(한 명 이상 자녀 출생등록일 기준 1년(12개월) 전부터 충남도에 주소)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "838aac31c6e98d16",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "영유아교통안전용품지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 행정복지센터 방문 신청"
   ],
   "id": "gov24-461000000298",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +52,10 @@
   "sourceId": "461000000298",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 예산군에서 안내하는 지원사업입니다.",
-    "지원 내용: 사업대상:2026년 군내 모든 출생아",
-    "신청 기간: 상시신청"
+    "2026년 군내 모든 출생아를 대상으로 영유아 교통안전용품을 지원합니다.",
+    "영유아, 주니어, 휴대용 카시트 중 하나를 선택하여 신청할 수 있습니다.",
+    "거주지 관할 읍면동 행정복지센터에 방문하여 상시 신청이 가능합니다."
   ],
   "title": "영유아교통안전용품지원",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

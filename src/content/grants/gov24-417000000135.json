@@ -1,10 +1,10 @@
 {
   "agency": "경기도 양평군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,25 @@
     "headline": "아토피, 천식 예방사업 추진"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "주민등록등본(취약계층은 취약계층 관련 증빙서류)",
+    "진료확인서 및 처방전(아토피피부염 질병코드 L20~ 표기)"
+  ],
   "eligibility": [
     "관내 만 18세 이하 아토피피부염 환아"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5448aca0f359b13e",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "아토피피부염환자보습제지원",
   "howToApply": [
-    "방문신청"
+    "전화 안내(담당자 번호: 031-770-3834) 후 방문 접수"
   ],
   "id": "gov24-417000000135",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +51,10 @@
   "sourceId": "417000000135",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 양평군에서 안내하는 지원사업입니다.",
-    "지원 내용: 아토피, 천식 예방사업 추진",
-    "신청 기간: 상시신청"
+    "경기도 양평군에서 관내 만 18세 이하 아토피피부염 환아를 대상으로 보습제를 지원합니다.",
+    "상시 신청이 가능하며, 전화 안내 후 방문하여 접수할 수 있습니다.",
+    "주민등록등본, 진료확인서 및 처방전 등 필요 서류를 준비해야 합니다."
   ],
   "title": "아토피 피부염 환자 보습제 지원",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

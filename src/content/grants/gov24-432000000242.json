@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 양구군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,38 @@
     "headline": "○ 양구관내 장애인 및 재활기구가 필요한 지역주민에게 휠체어 등 11종 재활기구 무료 대여(최대 6개월)"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "양구관내 장애인 및 지역주민"
+  "documents": [
+    "주민등록증(관내거주확인용)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "양구관내 장애인 및 재활기구가 필요한 지역주민"
+  ],
+  "enrichedHash": "b0313eb6ccb6cd42",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "최대 6개월입니다.",
+      "q": "대여 기간은 최대 얼마나 되나요?"
+    },
+    {
+      "a": "휠체어 등 11종 재활기구를 대여할 수 있습니다.",
+      "q": "어떤 기구를 대여할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인및지역주민재활기구무료대여",
   "howToApply": [
-    "방문신청"
+    "보건소에 방문",
+    "대여 신청서 작성 후 대여"
   ],
   "id": "gov24-432000000242",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +64,10 @@
   "sourceId": "432000000242",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 양구군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 양구관내 장애인 및 재활기구가 필요한 지역주민에게 휠체어 등 11종 재활기구 무료 대여(최대 6개월)",
-    "신청 기간: 상시신청"
+    "양구관내 장애인 및 재활기구가 필요한 지역주민을 대상으로 휠체어 등 11종의 재활기구를 무료로 대여합니다.",
+    "대여 기간은 최대 6개월이며, 상시로 신청할 수 있습니다.",
+    "지원을 원하는 경우 보건소에 방문하여 대여 신청서를 작성하면 됩니다."
   ],
   "title": "장애인 및 지역주민 재활기구 무료대여",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

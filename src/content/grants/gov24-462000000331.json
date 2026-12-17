@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 태안군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,34 @@
     "headline": "○ 자동급이급수시설, 유로휀, 환기순환휀, 안개분무시설, 이송기, 열풍기 지원을 통한 양계농가 육성 지원"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신청서"
+  ],
   "eligibility": [
     "관내 축산업 허가·등록된 닭 사육농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5beccf8abf5015a4",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "매년 2월경 대상자가 선정됩니다.",
+      "q": "대상자는 언제 선정되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "양계농가육성사업지원",
   "howToApply": [
-    "방문신청"
+    "홈페이지 또는 읍면 사무소에서 확인 후 개별 신청서 제출",
+    "방문 신청"
   ],
   "id": "gov24-462000000331",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +60,10 @@
   "sourceId": "462000000331",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 태안군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 자동급이급수시설, 유로휀, 환기순환휀, 안개분무시설, 이송기, 열풍기 지원을 통한 양계농가 육성 지원",
-    "신청 기간: 상시신청"
+    "충청남도 태안군에서 양계농가 육성사업 지원 공고를 안내합니다.",
+    "자동급이급수시설, 유로휀, 환기순환휀, 안개분무시설, 이송기, 열풍기 등을 지원합니다.",
+    "상시신청 가능하며 홈페이지 또는 읍면 사무소에서 확인 후 개별 신청서를 제출할 수 있습니다."
   ],
   "title": "양계농가 육성사업 지원",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

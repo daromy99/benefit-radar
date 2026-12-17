@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 영동군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,33 @@
     "headline": "친환경농약통 구입 지원(농약교반기, 배출밸브 포함)"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신청서"
+  ],
   "eligibility": [
     "영동군에 주소를 둔 농가 또는 생산자단체"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "3e64a39a29877234",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "친환경농약통 구입 지원(농약교반기, 배출밸브 포함)을 지원합니다.",
+      "q": "어떤 내용을 지원하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "친환경농약통지원사업",
   "howToApply": [
-    "방문신청"
+    "주민센터(읍면사무소) 산업팀에 방문하여 신청"
   ],
   "id": "gov24-444000000135",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +59,10 @@
   "sourceId": "444000000135",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 영동군에서 안내하는 지원사업입니다.",
-    "지원 내용: 친환경농약통 구입 지원(농약교반기, 배출밸브 포함)",
-    "신청 기간: 상시신청"
+    "충청북도 영동군에서 친환경 농약통 구입 지원사업을 진행합니다.",
+    "영동군에 주소를 둔 농가 또는 생산자단체가 신청할 수 있습니다.",
+    "주민센터(읍면사무소) 산업팀을 통해 방문 신청이 가능합니다."
   ],
   "title": "친환경 농약통 지원사업",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

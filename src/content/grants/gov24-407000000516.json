@@ -1,10 +1,10 @@
 {
   "agency": "경기도 이천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,33 @@
     "headline": "이천시 거주 장애인 휠체어 등 수리비 지원"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신분증"
+  ],
   "eligibility": [
     "이천시 거주 등록장애인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "744ea0a910a484b1",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "수급자 및 차상위 계층 장애인은 연 30만원, 일반 장애인은 연 20만원입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "휠체어등수리비지원",
   "howToApply": [
-    "방문신청"
+    "주민등록지 읍·면·동 주민센터 방문신청 (신분증 지참)"
   ],
   "id": "gov24-407000000516",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +59,10 @@
   "sourceId": "407000000516",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 이천시에서 안내하는 지원사업입니다.",
-    "지원 내용: 이천시 거주 장애인 휠체어 등 수리비 지원",
-    "신청 기간: 상시신청"
+    "이천시 거주 등록장애인을 대상으로 휠체어 등 수리비를 지원합니다.",
+    "수급자 및 차상위 계층 장애인은 연 30만원, 일반 장애인은 연 20만원까지 지원받을 수 있습니다.",
+    "상시로 주민등록지 읍·면·동 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "휠체어 등 수리비 지원",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

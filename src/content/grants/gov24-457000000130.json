@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 부여군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,30 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "결식위기에 처한 기초수급자, 차상위계층 등 저소득 가구에 지원"
+    "결식위기에 처한 기초수급자",
+    "차상위계층 등 저소득 가구"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "95b3c8dd8f20c60e",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "기부식품과 생활용품을 제공받을 수 있습니다.",
+      "q": "어떤 물품을 지원받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "소외계층기부식품지원",
   "howToApply": [
-    "직접입력"
+    "주민센터(사회복지과 및 읍면) 방문 문의 및 신청"
   ],
   "id": "gov24-457000000130",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +58,10 @@
   "sourceId": "457000000130",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 부여군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 기부식품 등 제공사업의 활성화 및 식품 안전성 확보를 통해 경제적 어려움으로 결식 위기에 처한 가구에 기부식품과 생활용품을 제공",
-    "신청 기간: 상시신청"
+    "충청남도 부여군에서 소외계층을 위한 기부식품 지원사업을 운영합니다.",
+    "경제적 어려움으로 결식 위기에 처한 저소득 가구에게 기부식품과 생활용품을 제공합니다.",
+    "상시로 신청할 수 있으며 주민센터(사회복지과 및 읍면)를 통해 방문 신청하면 됩니다."
   ],
   "title": "소외계층 기부식품 지원",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

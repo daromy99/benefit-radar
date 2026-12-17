@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 태안군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,18 +18,28 @@
   "eligibility": [
     "길고양이 중성화수술에 관심있는 태안군민"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "02786406c40e9f4a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "태안군청 농정과에 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    },
+    {
+      "a": "문의전화는 041-670-2827입니다.",
+      "q": "문의할 수 있는 전화번호가 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "길고양이중성화수술tnr지원",
   "howToApply": [
-    "방문신청"
+    "태안군청 농정과 방문 신청 (예산 소진시 조기 마감)",
+    "포획틀 및 포획안내판 대여"
   ],
   "id": "gov24-462000000337",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +58,10 @@
   "sourceId": "462000000337",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 태안군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 길고양이 중성화수술비 지원을 통한 개체수 조절",
-    "신청 기간: 상시신청"
+    "태안군민을 대상으로 길고양이 중성화수술(TNR) 지원사업을 상시 신청받습니다.",
+    "중성화수술비를 지원하여 개체수를 조절하는 사업입니다.",
+    "태안군청 농정과에 방문하여 신청할 수 있습니다."
   ],
   "title": "길고양이 중성화수술(TNR) 지원",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

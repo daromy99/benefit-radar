@@ -1,10 +1,10 @@
 {
   "agency": "경기도 연천군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,24 @@
     "headline": "○ 우리 군에서는 무료 법률 상담 서비스를 하고 있습니다. 군민 여러분의 많은 이용 바랍니다. "
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "연천군민 누구나"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "8301f12076872656",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "무료법률상담서비스제공",
   "howToApply": [
-    "방문신청||직접입력"
+    "민원지적과 방문 접수 및 유선으로 상담 요청"
   ],
   "id": "gov24-414000000442",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +50,10 @@
   "sourceId": "414000000442",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 연천군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 우리 군에서는 무료 법률 상담 서비스를 하고 있습니다. 군민 여러분의 많은 이용 바랍니다. ",
-    "신청 기간: 상시신청"
+    "연천군은 군민을 대상으로 무료 법률 및 세무 상담 서비스를 제공합니다.",
+    "상시 접수가 가능하며 매월 둘째 주와 넷째 주 월요일에 유선상담으로 진행됩니다.",
+    "방문 접수 또는 전화 상담 후 담당자가 변호사 및 세무사에게 전달하여 직접 전화로 상담을 진행합니다."
   ],
   "title": "연천군 무료법률상담서비스 제공",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 강릉시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,26 @@
     "headline": "○ 연근해 채낚기어선 장비지원(11종)"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "사업신청서",
+    "어선검사증서",
+    "선적증서"
+  ],
   "eligibility": [
     "연근해 채낚기어업허가 소유어선"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "cbe640dde2f1471c",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "연근해채낚기어선장비사업안내",
   "howToApply": [
-    "방문신청"
+    "관할 시청 방문 (방문 신청)"
   ],
   "id": "gov24-420000000172",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +52,10 @@
   "sourceId": "420000000172",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 강릉시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 연근해 채낚기어선 장비지원(11종)",
-    "신청 기간: 상시신청"
+    "강원특별자치도 강릉시에서 연근해 채낚기어선 장비 지원사업을 상시 신청받습니다.",
+    "지원 대상은 연근해 채낚기어업허가를 소유한 어선입니다.",
+    "자동조수기, 인덕션렌지, 선박용 CCTV 등 11종의 장비를 지원합니다."
   ],
   "title": "연근해 채낚기어선 장비 사업 안내",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

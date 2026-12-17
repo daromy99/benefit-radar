@@ -1,10 +1,10 @@
 {
   "agency": "경기도 용인시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,36 @@
     "headline": "출산 후 유축기를 필요로 하는 용인시 기흥구 주소지 산모를 대상으로 유축기 대여 서비스 제공"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "주민등록 주소지가 기흥구인 산모로 출산 후 한 달 이내"
+  "documents": [
+    "산모 신분증",
+    "출생증명서 또는 주민등록등본(출생아 포함)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "주민등록 주소지가 기흥구인 산모",
+    "출산 후 한 달 이내"
+  ],
+  "enrichedHash": "ffb4bfe63011161c",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "1개월입니다.",
+      "q": "유축기 대여 기간은 얼마나 되나요?"
+    },
+    {
+      "a": "기종은 스펙트라 S2+이며 소모품(깔대기, 호스)이 제공됩니다.",
+      "q": "대여되는 유축기 기종과 구성품은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "유축기대여서비스기흥구",
   "howToApply": [
-    "방문신청"
+    "산모 주민등록 주소지 관할 보건소에 사전예약",
+    "보건소 방문 수령"
   ],
   "id": "gov24-405000000670",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "405000000670",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 용인시에서 안내하는 지원사업입니다.",
-    "지원 내용: 출산 후 유축기를 필요로 하는 용인시 기흥구 주소지 산모를 대상으로 유축기 대여 서비스 제공",
-    "신청 기간: 상시신청"
+    "용인시 기흥구 주소지 산모를 대상으로 유축기 대여 서비스를 상시 제공합니다.",
+    "출산 후 한 달 이내의 기흥구 주민등록 산모가 신청할 수 있습니다.",
+    "산모 신분증과 출생증명서 또는 주민등록등본을 지참하여 관할 보건소에 방문 수령합니다."
   ],
   "title": "유축기 대여 서비스(기흥구)",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

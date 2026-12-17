@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 보령시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,30 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "하나원 퇴소 직후 신규 관내 전입자에게 생활용품 지원"
+    "하나원 퇴소 직후 신규 관내 전입자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "0165fa6aa48c1e4f",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "언제 신청할 수 있나요?"
+    },
+    {
+      "a": "보령시청 자치행정과의 방문 신청을 통해 접수할 수 있습니다.",
+      "q": "어디로 신청해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "북한이탈주민생활용품지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "접수처: 보령시청 자치행정과 (전화: 041-930-3228)"
   ],
   "id": "gov24-451000000116",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +58,10 @@
   "sourceId": "451000000116",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 보령시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 하나원 퇴소 직후 신규 관내 전입자에 생활용품 지원",
-    "신청 기간: 상시신청"
+    "보령시에서 북한이탈주민 생활용품 지원 사업을 진행합니다.",
+    "하나원 퇴소 직후 신규 관내 전입자를 대상으로 합니다.",
+    "신청은 상시 가능하며 방문 신청으로 접수합니다."
   ],
   "title": "북한이탈주민 생활용품 지원",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

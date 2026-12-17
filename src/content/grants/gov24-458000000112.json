@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 서천군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,26 +14,39 @@
     "headline": "○ 인플루엔자 예방접종 : 지역주민에 대한 인플루엔자 예방접종 지원"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "관내 지역 주민",
-    "65세이상",
-    "13세미만",
-    "기초생활수급자 및 심한장애인 본인",
-    "국가유공자 본인"
+  "documents": [
+    "신분증",
+    "국가유공자 해당될 경우: 증빙서류",
+    "심한장애인 해당될 경우: 장애인 복지카드",
+    "예방접종 이력 확인 (공무원 확인가능 서류, 예방접종통합관리시스템 이용 사전 동의 필요)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "관내 지역 주민 중 65세 이상",
+    "관내 지역 주민 중 13세 미만",
+    "관내 지역 주민 중 기초생활수급자 및 심한장애인 본인",
+    "관내 지역 주민 중 국가유공자 본인"
+  ],
+  "enrichedHash": "6a4be6bdeec5a8b4",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "보건소에 방문하여 신청합니다.",
+      "q": "어디서 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "인플루엔자예방접종지원",
   "howToApply": [
-    "방문신청"
+    "보건소 방문"
   ],
   "id": "gov24-458000000112",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +65,10 @@
   "sourceId": "458000000112",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 서천군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 인플루엔자 예방접종 : 지역주민에 대한 인플루엔자 예방접종 지원",
-    "신청 기간: 상시신청"
+    "충청남도 서천군에서 지역주민을 대상으로 인플루엔자 예방접종을 지원합니다.",
+    "상시신청으로 진행되며 보건소 방문을 통해 신청할 수 있습니다.",
+    "지원 대상은 65세 이상, 13세 미만, 기초생활수급자 및 심한장애인 본인, 국가유공자 본인입니다."
   ],
   "title": "인플루엔자 예방접종 지원",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

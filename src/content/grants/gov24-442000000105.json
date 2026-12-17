@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 보은군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,22 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "국민기초생활보장수급자, 차상위계층, 독거노인"
+    "국민기초생활보장수급자",
+    "차상위계층",
+    "독거노인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "ed94b96308bc321e",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득재가노인식사배달",
   "howToApply": [
-    "방문신청"
+    "관할 읍면행정복지센터 방문 신청"
   ],
   "id": "gov24-442000000105",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +52,10 @@
   "sourceId": "442000000105",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 보은군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 국민기초생활보장수급자, 차상위계층 등 가정형편이 어렵거나 부득이한 사정으로 식사를 거를 우려가 있는 재가노인들에게 밑반찬 배달 지원",
-    "신청 기간: 상시신청"
+    "충청북도 보은군에서 저소득 재가노인을 위한 식사배달 지원사업을 운영합니다.",
+    "국민기초생활보장수급자, 차상위계층, 독거노인을 대상으로 밑반찬 배달을 지원합니다.",
+    "상시로 신청할 수 있으며 관할 읍면행정복지센터를 방문하여 신청하면 됩니다."
   ],
   "title": "저소득 재가노인 식사배달",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

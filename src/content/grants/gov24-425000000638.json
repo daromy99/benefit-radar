@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 홍천군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,25 @@
     "headline": "○ 거동이 불편하여 경로식당을 이용하지못하는 저소득 재가 결식 노인에게 식사배달을 함으로써 노인의 건강 증진 도모"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "거동이 불편하여 경로식당을 이용하지못하는 저소득 재가 결식 노인"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "거동이 불편하여 경로식당을 이용하지 못하는 저소득 재가 결식 노인"
+  ],
+  "enrichedHash": "7d48b8d948ec8205",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득재가노인식사배달",
   "howToApply": [
-    "방문신청"
+    "개인 신청절차 없음",
+    "읍면 주민센터에서 대상자 선정"
   ],
   "id": "gov24-425000000638",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "425000000638",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 홍천군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 거동이 불편하여 경로식당을 이용하지못하는 저소득 재가 결식 노인에게 식사배달을 함으로써 노인의 건강 증진 도모",
-    "신청 기간: 상시신청"
+    "거동이 불편하여 경로식당을 이용하지 못하는 저소득 재가 결식 노인에게 식사배달을 지원합니다.",
+    "신청 기간은 상시신청입니다.",
+    "개인 신청 절차는 없으며 읍면 주민센터에서 대상자를 선정합니다."
   ],
   "title": "저소득 재가노인 식사배달",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 보령시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,34 @@
     "headline": "한국한센복지협회 이동진료로 보건소 내소 또는 가정방문을 통해 한센병 대상자 및 지역사회 주민 피부과 진료 실시"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "한센병 대상자 및 지역주민"
+  "documents": [
+    "신분증"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "한센병 대상자",
+    "지역주민"
+  ],
+  "enrichedHash": "4c6a2cf0aad9fb99",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "한국한센복지협회 이동진료로 피부과 진료를 실시합니다.",
+      "q": "어떤 진료를 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "한센병환자이동진료서비스",
   "howToApply": [
-    "방문신청"
+    "진료 당일 보건소 방문 접수"
   ],
   "id": "gov24-451000000109",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +60,10 @@
   "sourceId": "451000000109",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 보령시에서 안내하는 지원사업입니다.",
-    "지원 내용: 한국한센복지협회 이동진료로 보건소 내소 또는 가정방문을 통해 한센병 대상자 및 지역사회 주민 피부과 진료 실시",
-    "신청 기간: 상시신청"
+    "보령시는 한센병 대상자 및 지역주민을 대상으로 이동진료서비스를 제공합니다.",
+    "한국한센복지협회 이동진료를 통해 보건소 내소 또는 가정방문으로 피부과 진료를 실시합니다.",
+    "신청은 상시 가능하며 진료 당일 보건소에 방문하여 접수하면 됩니다."
   ],
   "title": "한센병환자 이동진료서비스",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

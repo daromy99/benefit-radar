@@ -1,10 +1,10 @@
 {
   "agency": "경기도 안성시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,24 +16,38 @@
     "headline": "○ 지원내용 : 주 1회 4시간씩(월 4회) 청소 및 세탁 서비스 지원"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "가사돌봄 서비스 신청서 (붙임 1 서식)",
+    "의사진단서 1부 (질병명 및 질병코드 포함, (최초)진단일 및 분만예정일 필수기재)",
+    "주민등록등본",
+    "가족관계증명서 (부부 중 한명이 외국인이거나, 부부가 등본상 주소지 다른 경우)",
+    "신분증 (대리인 신청시 위임장 및 대리인 신분증)"
+  ],
   "eligibility": [
-    "지원대상",
-    "중위소득 150%이하, 만12세 이하 자녀를 양육중인 맞벌이·한부모 가정 등",
+    "중위소득 150% 이하, 만12세 이하 자녀를 양육중인 맞벌이·한부모 가정 등",
     "19대 고위험 임신질환으로 진단받은 임신부"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "880645d782227323",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "월 4만 4천원이며, 고위험 임신부는 무료입니다.",
+      "q": "이용요금은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "안성맞춤가사돌봄지원",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 읍·면·동 주민센터 방문"
   ],
   "id": "gov24-408000000533",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +66,10 @@
   "sourceId": "408000000533",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 안성시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원내용 : 주 1회 4시간씩(월 4회) 청소 및 세탁 서비스 지원",
-    "신청 기간: 상시신청"
+    "안성시에서 중위소득 150% 이하 맞벌이·한부모 가정 및 고위험 임신부에게 가사 돌봄 서비스를 지원합니다.",
+    "주 1회 4시간씩 월 4회의 청소 및 세탁 서비스를 제공합니다.",
+    "신청은 상시 가능하며 주소지 관할 읍·면·동 주민센터에 방문하여 접수할 수 있습니다."
   ],
   "title": "안성 맞춤 가사 돌봄 지원",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

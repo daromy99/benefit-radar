@@ -1,9 +1,9 @@
 {
   "agency": "서울특별시 동작구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
     "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
@@ -14,28 +14,30 @@
     "headline": "○ 보건소 유료 예방접종: 성인B형간염 백신"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "(B형간염 예방접종 시) 항원, 항체 음성 검사결과지"
+  ],
   "eligibility": [
-    "유료 예방접종",
-    "B형간염 : B형간염 항원.항체 검사결과 모두 음성이 확인되었을 경우",
-    "구 자체 인플루엔자 접종",
+    "B형간염: B형간염 항원.항체 검사결과 모두 음성이 확인되었을 경우",
     "동작구민 중 14~64세 기초생활수급자 중 의료 또는 생계 또는 주거급여 수급자, 장애정도가 심한 장애인(기존 장애 1,2,3급), 국가유공자 등",
     "동작구 소재 사회복지시설 종사자",
     "동작구 소재 산후조리원 종사자, 산후조리도우미",
     "환경공무관"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "63f81c68eafb8c3a",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "자체예방접종",
   "howToApply": [
-    "신청불필요"
+    "보건소 유료 예방접종: 성인B형간염",
+    "구 자체 인플루엔자 예방접종: 접종기간 중 위탁의료기관"
   ],
   "id": "gov24-319000000122",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +56,10 @@
   "sourceId": "319000000122",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 동작구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 보건소 유료 예방접종: 성인B형간염 백신",
-    "신청 기간: 상시신청"
+    "서울특별시 동작구에서 자체 예방접종 사업을 상시신청으로 진행합니다.",
+    "보건소 유료 예방접종으로 성인B형간염 백신을 지원합니다.",
+    "구 자체 인플루엔자 예방접종도 함께 지원합니다."
   ],
   "title": "자체 예방접종",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "해양수산부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,33 +17,36 @@
     "cash",
     "loan"
   ],
-  "documents": [],
+  "documents": [
+    "사업신청서",
+    "사업계획서",
+    "신용조사서 등"
+  ],
   "eligibility": [
-    "(대상)「수산업법」제41조에 따라 연근해어업*의 허가를 받은 어업인",
-    "연안어업과 구획어업은 차세대 안전복지형 어선개발(R&D) 사업으로 개발된 업종(연안어업 : 복합·자망·통발·개량안강망, 구획어업 : 패류형망)에 한함",
-    "(자격)",
+    "「수산업법」제41조에 따라 연근해어업의 허가를 받은 어업인",
     "선령 15년 이상(직전 연도말 기준) 연근해어선을 소유한 어업인",
+    "어업허가를 받은 연근해어선이 재난 또는 해양사고로 침몰·훼손되어 사용이 불가능하게 되거나 6개월 이상 행방불명된 경우로서 「수산업법 시행규칙」 제42조에 따라 어업허가의 유예를 받은 자",
     "노후어선 대체건조 비용 융자 신청을 위해 신용상태가 양호한 자",
     "노후어선 대체건조 사업비 총액의 10%에 대한 자부담이 가능한 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "1a0dc2ea892c8a9c",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "안전복지형연근해어선기반구축",
   "howToApply": [
-    "방문신청"
+    "해당 지자체(시·군·구) 방문 신청"
   ],
   "id": "gov24-119200000056",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
     "endDate": null,
-    "kind": "unknown",
-    "rawText": "연초 모집공고에 따름",
+    "kind": "always",
+    "rawText": "연중 모집공고에 따름",
     "startDate": null
   },
   "regionDetail": null,
@@ -52,14 +55,14 @@
   ],
   "seriesKey": null,
   "source": "gov24",
-  "sourceHash": "54e82a5d8179ca47",
+  "sourceHash": "1a0dc2ea892c8a9c",
   "sourceId": "119200000056",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "해양수산부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 연근해어업의 허가를 받은 어선 중 선령 15년 이상 노후어선을 어선원 안전복지 및 에너지 절감 등을 고려한 현대화어선으로 대체 건조",
-    "신청 기간: 연초 모집공고에 따름"
+    "선령 15년 이상인 노후 연근해어선을 안전복지 및 에너지 절감을 고려한 현대화어선으로 대체 건조하도록 지원합니다.",
+    "금융기관 융자 시 발생하는 이자 차액을 지원하며, 융자 90% 및 자부담 10%의 조건으로 진행됩니다.",
+    "연중 모집공고에 따라 해당 지자체(시·군·구)를 방문하여 신청할 수 있습니다."
   ],
   "title": "안전복지형 연근해어선 기반구축",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

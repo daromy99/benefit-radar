@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 충주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,38 @@
     "headline": "○ 기초생활수급권 및 차상위 장애인 보장구 수리비 및 배터리 교체비 지원"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "충주시등록장애인(수급자 및 차상위)"
+  "documents": [
+    "장애인보장구수리신청서",
+    "장애인보장구 등 수리(교체)지원결정서",
+    "청구서(세금계산서, 무통장입금증(엡체로 지급시 계좌입금 의뢰서 및 위임장)",
+    "구입업체 사업자등록증 사본",
+    "견적서 및 납품서",
+    "장애인 은행통장사본(본인신청서)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "충주시 등록장애인(수급자 및 차상위)"
+  ],
+  "enrichedHash": "3e206ec3f44b0f6f",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "기초생활수급권 및 차상위 장애인 보장구 수리비 및 배터리 교체비 지원(장애인보장구 수리비 지원 : 연 300천원이내, 전동보조기구 배터리 교체비 지원 : 연 160천원이내)을 지원합니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "재가장애인지원",
   "howToApply": [
-    "방문신청"
+    "신청기간 주소지 행정복지센터 주민센터 방문 신청"
   ],
   "id": "gov24-439000000865",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +64,10 @@
   "sourceId": "439000000865",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 충주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 기초생활수급권 및 차상위 장애인 보장구 수리비 및 배터리 교체비 지원",
-    "신청 기간: 상시신청"
+    "충청북도 충주시에서 재가장애인 지원 사업을 상시신청으로 접수합니다.",
+    "충주시 등록장애인 중 수급자 및 차상위 계층을 대상으로 보장구 수리비와 배터리 교체비를 지원합니다.",
+    "주민센터 방문을 통해 신청할 수 있습니다."
   ],
   "title": "재가장애인 지원",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

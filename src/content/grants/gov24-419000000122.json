@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 원주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,28 @@
     "headline": "저소득 청각장애인의 인공달팽이관 수술비 및 재활치료비 지원"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "국민기초생활보장수급자 및 법정 차상위계층이면서 시설·재가 청각장애인 중 수술적격자"
+  "documents": [
+    "수술 가능 확인서 1부",
+    "인공달팽이관시술 지원사업 보조금 교부 신청서 및 수행계획서 1부"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "국민기초생활보장수급자 및 법정 차상위계층",
+    "시설·재가 청각장애인 중 수술적격자"
+  ],
+  "enrichedHash": "85c7d602e1a44c01",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청각장애인인공달팽이관수술지원",
   "howToApply": [
-    "방문신청"
+    "시술가능 병원에 수술 적격 여부 사전 검사 신청 (수술전검사)",
+    "시·군·구청에 신청 서류 제출 (수술결정 및 수술)",
+    "재활치료 담당 센터 지정 및 매 3월마다 치료결과 및 발전정도 통보 (수술후 사후관리)"
   ],
   "id": "gov24-419000000122",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +54,10 @@
   "sourceId": "419000000122",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 원주시에서 안내하는 지원사업입니다.",
-    "지원 내용: 저소득 청각장애인의 인공달팽이관 수술비 및 재활치료비 지원",
-    "신청 기간: 상시신청"
+    "강원특별자치도 원주시에서 저소득 청각장애인을 위한 인공달팽이관 수술비 및 재활치료비를 지원합니다.",
+    "국민기초생활보장수급자 및 법정 차상위계층 중 시설·재가 청각장애인으로 수술적격자가 대상입니다.",
+    "상시 신청이 가능하며, 원주시청 장애인복지과로 직접 방문하여 신청할 수 있습니다."
   ],
   "title": "청각장애인 인공달팽이관 수술 지원",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

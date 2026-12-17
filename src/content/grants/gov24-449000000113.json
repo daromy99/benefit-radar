@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 천안시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,34 @@
     "headline": "○ 소비자"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신분증 지참 (방문 신청 시)"
+  ],
   "eligibility": [
     "만 14세 이상이면 누구든지 발급 가능"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "34692f1342df626f",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "결제금액의 1~10% 캐시백이 지급되며, 월 30만원~50만원 한도가 적용됩니다. 단, 시 예산 상황에 따라 변동될 수 있습니다.",
+      "q": "캐시백 지급률과 한도는 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역사랑상품권천안사랑카드",
   "howToApply": [
-    "방문신청||직접입력"
+    "천안시 소재 판매대행점(농협 30개소) 방문 신청 (신분증 지참)",
+    "천안사랑카드 앱을 통한 온라인 신청"
   ],
   "id": "gov24-449000000113",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +60,10 @@
   "sourceId": "449000000113",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 천안시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 소비자",
-    "신청 기간: 상시신청"
+    "천안사랑카드는 만 14세 이상이면 누구나 발급받을 수 있는 지역사랑상품권입니다.",
+    "결제금액의 1~10% 캐시백 지급과 연말정산 시 30% 소득공제 혜택을 제공합니다.",
+    "상시로 신청할 수 있으며, 천안시 소재 판매대행점 방문 또는 천안사랑카드 앱을 통해 신청 가능합니다."
   ],
   "title": "지역사랑상품권(천안사랑카드)",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

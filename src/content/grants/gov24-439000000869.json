@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 충주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,30 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "만60세이상 기초수급자, 차상위계층 거동불편 노인 중 결식우려자"
+    "만 60세 이상 기초수급자",
+    "차상위계층 거동불편 노인 중 결식우려자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d3f2e24447bc762b",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "저소득 재가 어르신 가정에 주 6회 도시락을 배달해 드립니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득재가노인식사배달",
   "howToApply": [
-    "방문신청"
+    "방문 신청 (충주종합사회복지관)"
   ],
   "id": "gov24-439000000869",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +60,10 @@
   "sourceId": "439000000869",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 충주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 저소득 재가 어르신 가정에 주 6회 도시락 배달",
-    "신청 기간: 상시신청"
+    "충청북도 충주시에서 저소득 재가노인을 위한 식사배달 사업을 상시 신청받습니다.",
+    "만 60세 이상 기초수급자 및 차상위계층 중 거동이 불편하고 결식 우려가 있는 어르신을 대상으로 합니다.",
+    "대상자 가정에 주 6회 도시락을 배달하는 지원을 제공합니다."
   ],
   "title": "저소득 재가노인 식사배달",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

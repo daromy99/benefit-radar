@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 단양군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,37 @@
     "headline": "결식의 우려가 있는 재가노인을 대상으로 양질의 밑반찬 및 균형있는 식사배달을 통해 기본적인 생계를 보장하고 삶의 질을 향상"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신청서"
+  ],
   "eligibility": [
     "결식우려 취약계층 노인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a2aac294a3703737",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "결식의 우려가 있는 재가노인을 대상으로 주 5회 양질의 밑반찬 및 균형 있는 식사가 배달됩니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    },
+    {
+      "a": "단양노인복지관에 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득재가노인식사배달",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "단양노인복지관 방문 신청"
   ],
   "id": "gov24-448000000116",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +65,10 @@
   "sourceId": "448000000116",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 단양군에서 안내하는 지원사업입니다.",
-    "지원 내용: 결식의 우려가 있는 재가노인을 대상으로 양질의 밑반찬 및 균형있는 식사배달을 통해 기본적인 생계를 보장하고 삶의 질을 향상",
-    "신청 기간: 상시신청"
+    "충청북도 단양군에서 결식우려 취약계층 노인을 위한 저소득 재가노인 식사배달 사업을 진행합니다.",
+    "결식 우려가 있는 재가노인에게 주 5회 양질의 밑반찬 및 균형 있는 식사를 배달하여 기본적인 생계를 보장합니다.",
+    "신청 기간은 상시 신청이며, 단양노인복지관에 방문하여 신청할 수 있습니다."
   ],
   "title": "저소득 재가노인 식사배달",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 충주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,25 @@
     "headline": "○ 경로식당 무료 중식지원(주 5회)"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "만60세이상 기초수급자, 차상위계층 노인"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "만 60세 이상 기초수급자 노인",
+    "만 60세 이상 차상위계층 노인"
+  ],
+  "enrichedHash": "61c4614cd30d6c32",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "경로식당무료급식지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청 (충주시노인복지관, 충주종합사회복지관)"
   ],
   "id": "gov24-439000000850",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "439000000850",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 충주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 경로식당 무료 중식지원(주 5회)",
-    "신청 기간: 상시신청"
+    "충청북도 충주시에서 경로식당 무료급식 지원 사업을 상시 신청받습니다.",
+    "만 60세 이상 기초수급자와 차상위계층 노인을 대상으로 주 5회 무료 중식을 지원합니다.",
+    "충주시노인복지관 또는 충주종합사회복지관을 방문하여 신청할 수 있습니다."
   ],
   "title": "경로식당 무료급식 지원",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

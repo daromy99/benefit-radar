@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 양양군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,30 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "양양군내 기초생활수급 및 차상위 어르신"
+    "양양군내 기초생활수급 어르신",
+    "양양군내 차상위 어르신"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "eba8c927f72f489e",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "주 5회 경로식당 무료급식(노인복지관)을 지원합니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "경로식당무료급식지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터에 방문 및 전화"
   ],
   "id": "gov24-435000000145",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +60,10 @@
   "sourceId": "435000000145",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 양양군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 주 5회 경로식당 무료급식(노인복지관)",
-    "신청 기간: 상시신청"
+    "양양군에서 기초생활수급 및 차상위 어르신을 대상으로 경로식당 무료급식을 지원합니다.",
+    "주 5회 노인복지관을 통해 무료급식이 제공됩니다.",
+    "거주지 관할 읍면동 주민센터에 방문 또는 전화로 상시 신청할 수 있습니다."
   ],
   "title": "경로식당 무료급식 지원",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

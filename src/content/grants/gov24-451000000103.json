@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 보령시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,28 @@
     "headline": "○ 태아 기형아 검진비, 초음파 검진비 지원"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "산모수첩",
+    "신분증",
+    "임신확인서"
+  ],
   "eligibility": [
     "관내 등록 임산부"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4fca0a6a047de612",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "태아기형아및초음파검진비지원",
   "howToApply": [
-    "방문신청"
+    "보건소 방문신청(신분증, 산모수첩 혹은 임신확인서 지참)",
+    "검진의뢰서 발급",
+    "검진기관에서 검진(초음파, 기형아 검사)"
   ],
   "id": "gov24-451000000103",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +56,10 @@
   "sourceId": "451000000103",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 보령시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 태아 기형아 검진비, 초음파 검진비 지원",
-    "신청 기간: 상시신청"
+    "보령시 관내 등록 임산부를 대상으로 태아 기형아 검진비 및 초음파 검진비를 지원합니다.",
+    "신청 기간은 상시 신청으로 진행됩니다.",
+    "보건소에 방문하여 신분증과 산모수첩 또는 임신확인서를 지참해 신청할 수 있습니다."
   ],
   "title": "태아 기형아 및 초음파 검진비 지원",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

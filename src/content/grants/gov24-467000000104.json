@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 군산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,24 +16,27 @@
     "headline": "○ 임신부 엽산제 지원 : 임산부등록일~12주까지(최대 3개월)"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "엽산제 : 임신 등록일~임신 12주의 임부",
-    "철분제 : 임신 16주~분만 전의 임부",
-    "영양제 지원 : 보건소 등록 임부·60일 이내의 출산부"
+  "documents": [
+    "신분증",
+    "산모수첩(임신확인서로 대체 가능)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "엽산제: 임신 등록일~임신 12주의 임부",
+    "철분제: 임신 16주~분만 전의 임부",
+    "영양제 지원: 보건소 등록 임부·60일 이내의 출산부 (관내 임신·출산부)"
+  ],
+  "enrichedHash": "97cefbf29838afa2",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임산부영양제지원",
   "howToApply": [
-    "방문신청"
+    "보건소 방문 접수"
   ],
   "id": "gov24-467000000104",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +55,10 @@
   "sourceId": "467000000104",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 군산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 임신부 엽산제 지원 : 임산부등록일~12주까지(최대 3개월)",
-    "신청 기간: 상시신청"
+    "군산시에서 관내 임산부를 대상으로 영양제를 지원합니다.",
+    "임신 주수에 따라 엽산제는 임신부 등록일부터 12주까지, 철분제는 임신 16주부터 분만 전까지 지원합니다.",
+    "보건소를 직접 방문하여 신청할 수 있습니다."
   ],
   "title": "임산부 영양제 지원",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

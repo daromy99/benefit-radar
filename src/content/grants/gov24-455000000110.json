@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 금산군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,39 @@
     "headline": "○ 골다공증 검사, 갑상선기능 검사"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "본인 확인을 위한 신분증"
+  ],
   "eligibility": [
     "만 40세 이상 농어촌 여성"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "8631f6aace839ef9",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "골다공증 검사와 갑상선기능 검사를 받을 수 있습니다.",
+      "q": "어떤 검사를 받을 수 있나요?"
+    },
+    {
+      "a": "각 면의 보건지소 및 금산군보건소로 방문하면 됩니다.",
+      "q": "어디로 방문해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "농어촌여성건강검진지원",
   "howToApply": [
-    "방문신청"
+    "별도의 사전 신청 없이 이동건강검진 일정에 맞춰 방문",
+    "방문 장소: 각 면의 보건지소 및 금산군보건소",
+    "방문 일시: 지정된 검진일 및 운영시간"
   ],
   "id": "gov24-455000000110",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +65,10 @@
   "sourceId": "455000000110",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 금산군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 골다공증 검사, 갑상선기능 검사",
-    "신청 기간: 상시신청"
+    "충청남도 금산군은 만 40세 이상 농어촌 여성을 대상으로 건강검진을 지원합니다.",
+    "골다공증 검사와 갑상선기능 검사를 제공합니다.",
+    "상시신청 가능하며 사전 신청 없이 이동건강검진 일정에 맞춰 방문하면 됩니다."
   ],
   "title": "농어촌 여성 건강검진 지원",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

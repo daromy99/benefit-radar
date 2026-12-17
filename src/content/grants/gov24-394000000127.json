@@ -1,9 +1,9 @@
 {
   "agency": "경기도 고양시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
     "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
@@ -16,22 +16,27 @@
     "headline": "○ 임신중 철분제, 엽산제 지원"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "임신확인서",
+    "신분증"
+  ],
   "eligibility": [
     "관내 주소지를 둔 임산부"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "173ab4e891a52ee0",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임신중영양제지원",
   "howToApply": [
-    "방문신청"
+    "보건소 방문 신청: 관할 보건소 방문",
+    "주민센터 신청: 맘편한 임신 서비스로 영양제 지원 신청",
+    "온라인 신청: 맘편한 임신 택배서비스(https://www.gov.kr/portal/fertility.do?Mcode=11169)"
   ],
   "id": "gov24-394000000127",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +55,10 @@
   "sourceId": "394000000127",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 고양시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 임신중 철분제, 엽산제 지원",
-    "신청 기간: 상시신청"
+    "경기도 고양시에서 관내 주소지를 둔 임산부를 대상으로 임신중 철분제 및 엽산제를 지원합니다.",
+    "신청 기간은 상시 신청으로 운영됩니다.",
+    "방문 또는 온라인을 통해 신청할 수 있습니다."
   ],
   "title": "임신중 영양제 지원",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

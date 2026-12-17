@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 군산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,11 +14,14 @@
     "headline": "무료 건강검진 기회 제공으로 주민 스스로 건강 인식 및 자가 건강관리 능력 향상"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "타지역에서 전입한 만 18세 이상 검진 희망자 (전입후 1년이내/1회)"
+  "documents": [
+    "신분증 또는 전입신고 날짜가 표시된 서류 (현 전입 주소 기재)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "타지역에서 전입한 만 18세 이상 검진 희망자",
+    "전입 후 1년 이내, 1회 지원"
+  ],
+  "enrichedHash": "5f2cbbee9b8e5e33",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
@@ -27,9 +30,9 @@
     "방문신청"
   ],
   "id": "gov24-467100000004",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +51,10 @@
   "sourceId": "467100000004",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 군산시에서 안내하는 지원사업입니다.",
-    "지원 내용: 무료 건강검진 기회 제공으로 주민 스스로 건강 인식 및 자가 건강관리 능력 향상",
-    "신청 기간: 상시신청"
+    "타지역에서 전입한 만 18세 이상 검진 희망자에게 무료 건강검진 기회를 제공합니다.",
+    "신청 기간은 상시신청으로 진행됩니다.",
+    "방문 신청을 통해 참여할 수 있습니다."
   ],
   "title": "전입자 무료 건강검진",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

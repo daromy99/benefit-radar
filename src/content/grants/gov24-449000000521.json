@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 천안시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,35 @@
     "headline": "청년 미취업자와 관내 우수한 중견기업의 인턴십 프로그램을 연계하여 인건비지원(최대3개월, 최저임금지원)"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신청서",
+    "개인정보동의서",
+    "자기소개서 등"
+  ],
   "eligibility": [
     "18세~39세 미취업청년"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4a919d76f6d9d6a4",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "청년 미취업자와 관내 우수한 중견기업의 인턴십 프로그램을 연계하여 최대 3개월 동안 최저임금을 지원합니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청년인턴",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "이메일 접수 및 방문접수"
   ],
   "id": "gov24-449000000521",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "449000000521",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 천안시에서 안내하는 지원사업입니다.",
-    "지원 내용: 청년 미취업자와 관내 우수한 중견기업의 인턴십 프로그램을 연계하여 인건비지원(최대3개월, 최저임금지원)",
-    "신청 기간: 상시신청"
+    "충청남도 천안시에서 청년인턴 사업 참여자를 모집합니다.",
+    "청년 미취업자와 관내 우수한 중견기업의 인턴십 프로그램을 연계하여 최대 3개월간 최저임금을 지원합니다.",
+    "상시신청으로 진행되며 이메일 또는 방문을 통해 접수할 수 있습니다."
   ],
   "title": "청년인턴",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

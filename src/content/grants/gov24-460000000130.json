@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 홍성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,35 @@
     "headline": "❍ 지원내용 "
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "첫 아이 출산 전 관내 예비부부 및 신혼부부"
+  "documents": [
+    "예비부부: 신분증(주민등록증), 주민등록등본, 청첩장 또는 예식장계약서 등 결혼예정 증빙 서류",
+    "신혼부부: 신분증(주민등록증), 주민등록등본, 가족관계증명서",
+    "사실혼: 신분증(주민등록증), 주민등록등본(* 등본상 같은 주소지에 기재된 경우만 인정)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "첫 아이 출산 전 관내 예비부부 및 신혼부부 (주민등록상 홍성군 거주자)"
+  ],
+  "enrichedHash": "cf7d222c9b262d25",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "1인 1회(생애 1회 지원)입니다.",
+      "q": "검사 횟수는 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "예비부부건강검진지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "관할 보건소 방문 신청"
   ],
   "id": "gov24-460000000130",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "460000000130",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 홍성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ❍ 지원내용 ",
-    "신청 기간: 상시신청"
+    "홍성군은 관내 예비부부 및 신혼부부를 대상으로 임신 전 건강검진을 무료로 실시합니다.",
+    "검사항목 17종을 1인 1회(생애 1회) 지원하며, 항체 미형성자 예방접종 및 엽산제 3갑을 지원합니다.",
+    "신청은 관할 보건소에 방문하여 상시로 할 수 있습니다."
   ],
   "title": "예비부부 건강검진 지원",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

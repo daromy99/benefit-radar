@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 태안군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,43 @@
     "headline": "○ 친환경농업에 필요한 유기질비료 지원"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "친환경인증을 받은 농가, 인증작목반, 인증농업법인"
+  "documents": [
+    "지원신청서",
+    "친환경인증서 사본",
+    "의무자조금 납부영수증",
+    "견적서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "친환경인증을 받은 농가",
+    "인증작목반",
+    "인증농업법인"
+  ],
+  "enrichedHash": "054926c053007aa8",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "1포당(20kg) 10,000원(보조 50%, 자담 50%)이며, 농가당 최대 5ha까지 지원합니다.",
+      "q": "지원 금액과 조건은 어떻게 되나요?"
+    },
+    {
+      "a": "지원신청서를 작성하여 해당 읍면사무소(주민센터)에 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "친환경인증농가비료지원",
   "howToApply": [
-    "방문신청"
+    "지원신청서를 작성합니다.",
+    "해당 읍면사무소(주민센터)에 방문하여 제출합니다."
   ],
   "id": "gov24-462000000318",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +69,10 @@
   "sourceId": "462000000318",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 태안군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 친환경농업에 필요한 유기질비료 지원",
-    "신청 기간: 상시신청"
+    "충청남도 태안군에서 친환경 인증농가를 대상으로 비료를 지원합니다.",
+    "친환경농업에 필요한 유기질비료를 1포당(20kg) 10,000원(보조 50%, 자담 50%) 지원합니다.",
+    "농가당 최대 5ha까지 지원하며 상시 신청이 가능합니다."
   ],
   "title": "친환경 인증농가 비료 지원",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

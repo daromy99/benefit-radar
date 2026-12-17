@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 옥천군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,33 @@
     "headline": "○ 반찬 및 간식 주 1회 배달"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "수급자 및 차상위계층 증명서 (읍면 행정복지센터에서 확인 가능)"
+  ],
   "eligibility": [
     "저소득재가장애인(수급자 및 차상위계층)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a02e8b86bde15d32",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "반찬 및 간식을 주 1회 배달합니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득재가장애인밑반찬배달",
   "howToApply": [
-    "방문신청"
+    "주소지 읍면 행정복지센터 방문 신청"
   ],
   "id": "gov24-443000000122",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +59,10 @@
   "sourceId": "443000000122",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 옥천군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 반찬 및 간식 주 1회 배달",
-    "신청 기간: 상시신청"
+    "충청북도 옥천군에서 저소득 재가장애인을 위한 밑반찬 배달 사업을 상시신청 받고 있습니다.",
+    "수급자 및 차상위계층에 해당하는 저소득재가장애인에게 반찬 및 간식을 주 1회 배달합니다.",
+    "주소지 읍면 행정복지센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "저소득 재가장애인 밑반찬 배달",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

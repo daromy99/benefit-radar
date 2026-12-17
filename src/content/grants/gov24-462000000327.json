@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 태안군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,21 +16,23 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "동물보호센터 및 유기견 입양 희망자",
+    "동물보호센터",
+    "유기견 입양 희망자",
     "유기견신고인 등"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "206605c365de0c52",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "유기유실동물관리수준개선지원",
   "howToApply": [
-    "방문신청"
+    "유기동물 입양요청시 동물보호센터(최동물병원) 방문",
+    "유기견 발견시 농정과 전화민원 또는 방문민원을 통한 포획 조치"
   ],
   "id": "gov24-462000000327",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -49,10 +51,10 @@
   "sourceId": "462000000327",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 태안군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 유기유실동물 관리수준 개선지원",
-    "신청 기간: 상시신청"
+    "충청남도 태안군에서 유기유실동물 관리수준 개선지원을 상시 신청받습니다.",
+    "지원대상은 동물보호센터, 유기견 입양 희망자, 유기견 신고인 등입니다.",
+    "유기견 포획 및 구조, 동물보호센터 보호 조치, 진료·치료·예방접종 후 입양 절차가 진행됩니다."
   ],
   "title": "유기유실동물 관리수준 개선지원",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

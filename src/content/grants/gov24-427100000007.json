@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 영월군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,24 @@
     "headline": "○ 관내 보건소 등록임산부 대상 유축기 대여(3개월 대여)"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "관내 보건소 등록임산부 대상 유축기 대여(3개월 대여)"
+  "documents": [
+    "유축기 대여 신청서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "관내 보건소 등록임산부"
+  ],
+  "enrichedHash": "68ba1d57e1ff79e9",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "유축기대여",
   "howToApply": [
-    "방문신청"
+    "보건소 방문신청"
   ],
   "id": "gov24-427100000007",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +52,10 @@
   "sourceId": "427100000007",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 영월군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 관내 보건소 등록임산부 대상 유축기 대여(3개월 대여)",
-    "신청 기간: 상시신청"
+    "강원특별자치도 영월군에서 관내 보건소 등록임산부를 대상으로 유축기를 대여합니다.",
+    "대여 기간은 3개월입니다.",
+    "상시로 신청할 수 있습니다."
   ],
   "title": "유축기 대여",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

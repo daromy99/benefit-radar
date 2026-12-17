@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 논산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,26 +16,36 @@
     "headline": "- 전기, 가스, 보일러, 도배, 장판, 방충망 등 수리 및 교체"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "저소득층 생활민원처리서비스 사업비 신청(청구)서"
+  ],
   "eligibility": [
-    ". 기초생활수급자, 차상위, 저소득 노인 등 사회취약계층",
     "국민기초생활수급자 및 차상위계층",
     "65세 이상 저소득 독거노인",
     "한부모가족지원법에 의한 한부모가족",
     "그 밖에 사회취약계층으로 시장이 인정하는 가구"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "8758eee5bc101cfe",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "가구당 최대 100만원(부가세 포함) 지원하며, 100만원 초과분은 대상자가 자부담합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득층생활민원처리서비스",
   "howToApply": [
-    "방문신청"
+    "신청자 주민등록지 읍·면·동 행정복지센터 복지팀 방문 신청 (신분증 지참)"
   ],
   "id": "gov24-454000000184",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +64,10 @@
   "sourceId": "454000000184",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 논산시에서 안내하는 지원사업입니다.",
-    "지원 내용: - 전기, 가스, 보일러, 도배, 장판, 방충망 등 수리 및 교체",
-    "신청 기간: 상시신청"
+    "충청남도 논산시에서 저소득층 생활민원처리서비스를 상시 신청받습니다.",
+    "전기, 가스, 보일러, 도배, 장판, 방충망 등 수리 및 교체를 지원합니다.",
+    "가구당 최대 100만원(부가세 포함)을 지원하며 초과분은 자부담입니다."
   ],
   "title": "저소득층생활민원처리서비스",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

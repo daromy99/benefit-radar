@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 보은군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,11 +14,13 @@
     "headline": "- 축하광고 : 축하 메시지(100자 이내)를 각종 홍보 매체를 통하여 새 생명 탄생 축하 광고"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "아기사진"
+  ],
   "eligibility": [
     "2025. 1. 1. 이후 관내에 출생신고를 한 가정"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e0c58e1a22e98bc1",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
@@ -27,9 +29,9 @@
     "방문신청"
   ],
   "id": "gov24-442000000660",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +50,10 @@
   "sourceId": "442000000660",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 보은군에서 안내하는 지원사업입니다.",
-    "지원 내용: - 축하광고 : 축하 메시지(100자 이내)를 각종 홍보 매체를 통하여 새 생명 탄생 축하 광고",
-    "신청 기간: 상시신청"
+    "보은군에서 2025년 1월 1일 이후 관내에 출생신고를 한 가정을 대상으로 새 생명 탄생 축하광고를 지원합니다.",
+    "소식지, 밴드, 전광판을 통해 신생아 사진과 100자 이내의 축하 메시지가 게시되며 기념품으로 아기띠를 지급합니다.",
+    "신청은 상시 가능하며 방문하여 아기사진을 제출하면 됩니다."
   ],
   "title": "새 생명 탄생 축하광고",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

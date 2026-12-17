@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 공주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -19,18 +19,27 @@
     "만 60세 이상",
     "기준 중위소득 120% 이하인 경우"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5b29b6eb3e268a28",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "치매진단검사(2차)는 상한 15만원 이내, 치매감별검사(3차)는 상한 8만원 이내 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "치매조기검진비지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "거주지 관할 보건소 치매안심센터 방문"
   ],
   "id": "gov24-450000000116",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -49,10 +58,10 @@
   "sourceId": "450000000116",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 공주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 치매조기검진비 지원",
-    "신청 기간: 상시신청"
+    "충청남도 공주시에서 치매 조기검진비를 지원합니다.",
+    "만 60세 이상이면서 기준 중위소득 120% 이하인 분들을 대상으로 합니다.",
+    "거주지 관할 보건소 치매안심센터에 방문하여 상시 신청할 수 있습니다."
   ],
   "title": "치매 조기검진비 지원",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

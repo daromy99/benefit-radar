@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 단양군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,22 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "자·타해 위험이 있다고 의심되는 대상자 및 행정입원지침기준에 적합한 자"
+    "자·타해 위험이 있다고 의심되는 대상자",
+    "행정입원지침기준에 적합한 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f5eb6d4d25808b16",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "정신질환행정응급입원자치료비지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "보건소 사업담당자 직접 신청"
   ],
   "id": "gov24-448000000126",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +50,10 @@
   "sourceId": "448000000126",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 단양군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 자·타해 위험이 있다고 의심되는 환자들에게 최적기의 치료지원을 위한 행정입원 및 응급입원 치료비 지원",
-    "신청 기간: 상시신청"
+    "충청북도 단양군에서 정신질환 행정응급 입원자 치료비를 지원합니다.",
+    "자·타해 위험이 의심되거나 행정입원지침기준에 적합한 자를 대상으로 합니다.",
+    "신청기간은 상시신청이며 보건소 사업담당자가 직접 신청합니다."
   ],
   "title": "정신질환 행정응급 입원자 치료비 지원",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

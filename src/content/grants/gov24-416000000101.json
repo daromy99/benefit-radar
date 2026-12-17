@@ -1,10 +1,10 @@
 {
   "agency": "경기도 가평군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,37 @@
     "headline": "○ 치매환자에게 연 한도 내의 조호물품 제공"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "조호물품 지원 신청서",
+    "개인정보 수집 및 이용,제공 동의서",
+    "국민기초생활수급자 증명서 (공무원 확인가능 서류)",
+    "차상위계층확인서 (공무원 확인가능 서류)",
+    "주민등록표 등,초본 (공무원 확인가능 서류)"
+  ],
   "eligibility": [
     "치매안심센터에 등록된 재가(집에 거주하는) 치매환자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c82150a6bad1dc7a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "관할 보건소에 방문하여 신청할 수 있습니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "치매환자조호물품기저귀지원",
   "howToApply": [
-    "방문신청"
+    "관할 보건소 방문"
   ],
   "id": "gov24-416000000101",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +63,10 @@
   "sourceId": "416000000101",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 가평군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 치매환자에게 연 한도 내의 조호물품 제공",
-    "신청 기간: 상시신청"
+    "경기도 가평군에서 치매환자 조호물품(기저귀) 지원사업을 상시 신청받습니다.",
+    "치매안심센터에 등록된 재가 치매환자에게 연 한도 내의 조호물품을 제공합니다.",
+    "관할 보건소에 방문하여 신청할 수 있으며 공식 공고에서 최종 확인이 필요합니다."
   ],
   "title": "치매환자 조호물품(기저귀) 지원",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

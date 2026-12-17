@@ -1,10 +1,10 @@
 {
   "agency": "경기도 연천군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,30 @@
     "headline": "○ 임산부산전검사(풍진,기형아쿼드, 빈혈)"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "연천군에 주민등록을 두고 거주중인 임산부, 신혼부부 첫아이를 임신계획중인 부부"
+  "documents": [
+    "등본",
+    "등본 대체(가족관계증명서)",
+    "임신확인서 또는 임신수첩",
+    "예비부부(청첩장)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "연천군에 주민등록을 두고 거주 중인 임산부",
+    "신혼부부",
+    "첫아이를 임신 계획 중인 부부"
+  ],
+  "enrichedHash": "ee47144f3032ac9a",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임산부산전검사신혼부부검진",
   "howToApply": [
-    "방문신청"
+    "관할 보건소 방문 신청",
+    "임산부 등록 시 서류 지참"
   ],
   "id": "gov24-414000000117",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +58,10 @@
   "sourceId": "414000000117",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 연천군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 임산부산전검사(풍진,기형아쿼드, 빈혈)",
-    "신청 기간: 상시신청"
+    "연천군에 거주하는 임산부와 신혼부부, 첫아이 임신 계획 중인 부부를 대상으로 산전검사와 예비부부검진을 지원합니다.",
+    "임산부는 풍진, 기형아쿼드, 빈혈 검사를 지원받을 수 있습니다.",
+    "신청은 상시 가능하며 관할 보건소에 방문하여 접수할 수 있습니다."
   ],
   "title": "임산부 산전검사(신혼부부검진)",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

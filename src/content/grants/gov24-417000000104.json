@@ -1,10 +1,10 @@
 {
   "agency": "경기도 양평군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,18 +18,28 @@
   "eligibility": [
     "거리노숙인 및 일시적인 부랑인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "cba776478c8b301f",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "부랑인 귀가여비 및 임시보호 서비스 지원을 받을 수 있습니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "부랑인귀가지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터에 방문 신청",
+    "양평군청 복지정책과 방문 신청"
   ],
   "id": "gov24-417000000104",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +58,10 @@
   "sourceId": "417000000104",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 양평군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 부랑인 귀가여비 및 임시보호 서비스 지원",
-    "신청 기간: 상시신청"
+    "경기도 양평군에서 부랑인 귀가 지원 사업을 상시 신청받습니다.",
+    "거리노숙인 및 일시적인 부랑인을 대상으로 귀가여비와 임시보호 서비스를 지원합니다.",
+    "거주지 관할 읍면동 주민센터 또는 양평군청 복지정책과에 방문하여 신청할 수 있습니다."
   ],
   "title": "부랑인 귀가 지원",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

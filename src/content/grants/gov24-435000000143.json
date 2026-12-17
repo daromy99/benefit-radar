@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 양양군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,41 @@
     "headline": "○ 치매로 등록된 재가치매환자 대상"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "치매진단서 또는 소견서",
+    "가족관계증명서",
+    "신분증",
+    "센터내소 신청서",
+    "대리인인 경우 위임장 및 가족관계증명서"
+  ],
   "eligibility": [
     "치매로 등록된 재가치매 대상자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "98ec8f79715d7279",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "기저귀, 물티슈, 보습제 등 조호물품을 제공하며, 1인당 기저귀 24팩, 물티슈 18개 등으로 1년간 4개월마다 총 3회 분할 지급됩니다.",
+      "q": "어떤 물품을 얼마나 지원받나요?"
+    },
+    {
+      "a": "양양군치매안심센터 방문 또는 팩스 접수가 가능하며, 센터내소 신청서 작성과 구비서류를 제출해야 합니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "재가치매환자조호물품지원",
   "howToApply": [
-    "방문신청"
+    "양양군치매안심센터 방문 또는 팩스 접수"
   ],
   "id": "gov24-435000000143",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +67,10 @@
   "sourceId": "435000000143",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 양양군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 치매로 등록된 재가치매환자 대상",
-    "신청 기간: 상시신청"
+    "양양군에서 재가치매환자를 대상으로 조호물품을 지원합니다.",
+    "치매로 등록된 재가치매 대상자에게 기저귀, 물티슈, 보습제 등의 물품을 제공합니다.",
+    "상시 신청이 가능하며 양양군치매안심센터 방문 또는 팩스로 접수할 수 있습니다."
   ],
   "title": "재가치매환자 조호물품 지원",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

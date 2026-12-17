@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 옥천군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,35 @@
     "headline": "○ 임신 전 : 엽산제 1회 2개월분(최대 2회/1년) 지원"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "옥천군에 주민등록을 두고 거주하는 가임기여성 중 임신 준비중인 여성 및 출산후 2개월 이내 산모"
+  "documents": [
+    "신청인 신분증"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "옥천군에 주민등록을 두고 거주하는 가임기 여성 중 임신 준비 중인 여성",
+    "옥천군에 주민등록을 두고 거주하는 출산 후 2개월 이내 산모"
+  ],
+  "enrichedHash": "cc13c9850e29a597",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "엽산제는 상시신청이 가능합니다.",
+      "q": "엽산제는 언제 신청할 수 있나요?"
+    },
+    {
+      "a": "출산 후 2개월 이내에 신청해야 합니다.",
+      "q": "종합영양제는 언제까지 신청해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임신전산후영양제지원",
   "howToApply": [
-    "방문신청"
+    "보건소 방문",
+    "신청서 작성"
   ],
   "id": "gov24-443000000119",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "443000000119",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 옥천군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 임신 전 : 엽산제 1회 2개월분(최대 2회/1년) 지원",
-    "신청 기간: 엽산제: 상시신청, 종합영양제: 출산 후 2개월 이내"
+    "충청북도 옥천군에서 임신 전·산후 영양제를 지원합니다.",
+    "임신 준비 중인 여성에게는 엽산제, 출산 후 2개월 이내 산모에게는 종합영양제를 지원합니다.",
+    "보건소를 방문하여 신청인 신분증을 지참하고 신청할 수 있습니다."
   ],
   "title": "임신 전·산후 영양제 지원",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

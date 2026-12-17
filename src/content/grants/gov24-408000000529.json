@@ -1,10 +1,10 @@
 {
   "agency": "경기도 안성시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,35 @@
     "headline": "○ 임산부 등록관리"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "임신확인증(임신 진단서 또는 산모수첩)"
+  ],
   "eligibility": [
     "예비 부모 및 임산부"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "981b8fa68c723a30",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "임신 4개월부터 분만 후 3개월까지 지원됩니다.",
+      "q": "철분제는 언제까지 지원받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임산부건강관리서비스",
   "howToApply": [
-    "방문신청"
+    "보건소 방문 신청: 관할 보건소에 유선 등록 후 모자수첩과 신분증 지참하여 방문",
+    "온라인 신청: 정부24(www.gov.kr)를 통해 신청"
   ],
   "id": "gov24-408000000529",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "408000000529",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 안성시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 임산부 등록관리",
-    "신청 기간: 상시신청"
+    "경기도 안성시에서 예비 부모 및 임산부를 위한 임산부 건강관리 서비스를 제공합니다.",
+    "엽산제와 철분제 제공, 혈액 및 뇨 검사, 유축기 무료 대여 등의 혜택을 지원합니다.",
+    "상시 신청이 가능하며 방문 또는 정부24를 통해 온라인으로 신청할 수 있습니다."
   ],
   "title": "임산부 건강관리 서비스",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

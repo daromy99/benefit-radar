@@ -1,10 +1,10 @@
 {
   "agency": "경기도 연천군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,24 @@
     "headline": "○ 신생아 출산용품 지원"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "주민등록 등본(출생아가 등록된 등본)"
+  ],
   "eligibility": [
     "연천군에 출생등록을 한 가정"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7515133737acc125",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "신생아출산용품지원",
   "howToApply": [
-    "방문신청"
+    "관할 보건소 방문"
   ],
   "id": "gov24-414000000436",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +52,10 @@
   "sourceId": "414000000436",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 연천군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 신생아 출산용품 지원",
-    "신청 기간: 상시신청"
+    "경기도 연천군에서 신생아 출산용품 지원사업을 상시 신청으로 진행합니다.",
+    "연천군에 출생등록을 한 가정이라면 신청할 수 있습니다.",
+    "관할 보건소를 방문하여 주민등록 등본을 제출하면 됩니다."
   ],
   "title": "신생아 출산용품 지원",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

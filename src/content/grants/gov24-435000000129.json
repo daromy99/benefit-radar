@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 양양군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,35 @@
     "headline": "○ 관내 주소를 둔 임산부로 임신초기부터 분만까지 엽산제 지원"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "관할 보건소 등록 임신부"
+  "documents": [
+    "임신 확인서",
+    "산모수첩"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "관할 보건소 등록 임신부",
+    "관내 주소를 둔 임산부"
+  ],
+  "enrichedHash": "2ea4798058622327",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "임신초기부터 분만까지 엽산제, 임신 15주부터 분만후 3개월까지 철분제, 임신부터 분만까지 유산균제 및 비타민D를 지원합니다.",
+      "q": "어떤 영양제를 지원받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임산부영양제지원",
   "howToApply": [
-    "방문신청"
+    "관할 보건소 방문 신청"
   ],
   "id": "gov24-435000000129",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "435000000129",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 양양군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 관내 주소를 둔 임산부로 임신초기부터 분만까지 엽산제 지원",
-    "신청 기간: 상시신청"
+    "강원특별자치도 양양군에서 관내 주소를 둔 임산부를 대상으로 영양제를 지원합니다.",
+    "임신 초기부터 분만까지 엽산제, 철분제, 유산균제, 비타민D를 지원합니다.",
+    "관할 보건소에 방문하여 상시 신청할 수 있습니다."
   ],
   "title": "임산부 영양제 지원",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 원주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,23 +14,35 @@
     "headline": "○ 소비자"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "만 19세 이상이면 누구든지 구입 가능",
     "만 14세 이상이면 누구든지 사용 가능"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b85cc8f206be3fa7",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "월 1인 구매한도는 30만 원, 최대 보유한도는 150만 원입니다.",
+      "q": "구매 한도와 보유 한도가 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "원주사랑상품권",
   "howToApply": [
-    "직접입력"
+    "본인 명의 핸드폰에서 지역상품권 chak앱 다운로드 및 회원가입",
+    "카드신청 및 개인정보 등록 후 원주사랑상품권 충전 (일부 구매 지원)"
   ],
   "id": "gov24-419000000129",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -49,10 +61,10 @@
   "sourceId": "419000000129",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 원주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 소비자",
-    "신청 기간: 상시신청"
+    "원주사랑상품권은 지역 내 소비를 촉진하기 위한 상품권입니다.",
+    "만 19세 이상이면 누구나 구입할 수 있고, 만 14세 이상이면 사용 가능합니다.",
+    "지역상품권 구입 시 6%에서 10%의 구매 지원(선 할인) 혜택을 제공합니다."
   ],
   "title": "원주사랑상품권",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 부여군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,35 @@
     "headline": "○ 치료비용 본인부담액과 건강보험 비적용 진료비용, 보호시설 입소자에 대한 검진비, 일반의약품 구입비용, 보호시설 입소 중 발병한 질병 등의 진단비 및 치료비, 출산 진료비 등 의료기관에 지급"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "진료비 명세서 및 소견서",
+    "청구병원 사업자 등록증 및 통장사본",
+    "신청기관(상담소 등) 상담사실확인서"
+  ],
   "eligibility": [
     "가정폭력피해자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a06a965c3e34aca0",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "치료비용 본인부담액, 건강보험 비적용 진료비용, 보호시설 입소자 검진비, 일반의약품 구입비용, 보호시설 입소 중 발병한 질병 등의 진단비 및 치료비, 출산 진료비 등을 의료기관에 지급합니다.",
+      "q": "어떤 비용을 지원받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "가정폭력방지및피해자지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청 (부여성폭력상담소 또는 수사기관)"
   ],
   "id": "gov24-457000000125",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +61,10 @@
   "sourceId": "457000000125",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 부여군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 치료비용 본인부담액과 건강보험 비적용 진료비용, 보호시설 입소자에 대한 검진비, 일반의약품 구입비용, 보호시설 입소 중 발병한 질병 등의 진단비 및 치료비, 출산 진료비 등 의료기관에 지급",
-    "신청 기간: 상시신청"
+    "충청남도 부여군에서 가정폭력피해자를 지원합니다.",
+    "치료비, 비적용 진료비, 검진비 및 출산 진료비 등을 의료기관에 지급합니다.",
+    "신청기간은 상시신청이며 방문 신청이 가능합니다."
   ],
   "title": "가정폭력방지 및 피해자 지원",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 보령시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,34 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "관내 북한이탈주민 중 긴급구호지원·김치나눔(40여명), 긴급지원(위기상황에 놓인자 5명), 취업지원(남한취업이어려운자 5명), 멘토링지원(하나원 퇴소 직후 관내 신규 전입자 1명), 예방접종지원(면역력 낮은 만성질환자 및 노인 20명)"
+    "관내 북한이탈주민",
+    "긴급구호지원·김치나눔: 40여명",
+    "긴급지원: 위기상황에 놓인자 5명",
+    "취업지원: 남한취업이어려운자 5명",
+    "멘토링지원: 하나원 퇴소 직후 관내 신규 전입자 1명",
+    "예방접종지원: 면역력 낮은 만성질환자 및 노인 20명"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e004c5f6348a947e",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "명천종합사회복지관에 방문하여 신청합니다.",
+      "q": "어디로 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "북한이탈주민정착지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청 (명천종합사회복지관)"
   ],
   "id": "gov24-451000000120",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "451000000120",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 보령시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 긴급구호지원, 긴급지원, 취업지원, 멘토링지원, 예방접종지원, 동절기 김치나눔",
-    "신청 기간: 상시신청"
+    "충청남도 보령시에서 북한이탈주민 정착 지원 사업을 상시 신청받고 있습니다.",
+    "긴급구호 및 지원, 취업 지원, 멘토링 지원, 예방접종 지원, 동절기 김치나눔을 제공합니다.",
+    "신청은 명천종합사회복지관을 방문하여 하실 수 있습니다."
   ],
   "title": "북한이탈주민 정착 지원",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

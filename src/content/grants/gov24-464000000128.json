@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 전주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,36 @@
     "headline": "○ 임신 진단～임신 12주 이하 3개월분 엽산제 지원(임신 주수에 따라 차등지원)"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "출산예정일이 기입되어 있는 산모수첩 또는 임신확인서 1부",
+    "신분증 1부",
+    "대리신청의 경우 대리인과 임신부의 관계확인을 위한 서류 1부추가(예: 주민등록등본, 가족관계증명서 등)"
+  ],
   "eligibility": [
     "관내 임신부"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7ca63414b6a1c01c",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "임신 진단~임신 12주 이하 3개월분 엽산제와 임신 16주~분만 전까지 5개월분 철분제를 임신 주수에 따라 차등 지원합니다.",
+      "q": "어떤 영양제를 지원받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임신부영양제지원",
   "howToApply": [
-    "방문신청"
+    "온라인 신청: 정부24(맘편한 임신, www.gov.kr)에서 통합 신청 (택배 또는 직접수령 신청 가능, 택배신청시 요금 발생)",
+    "방문 신청: 전주시보건소(전주시 완산구 전라감영로 33) 방문 신청"
   ],
   "id": "gov24-464000000128",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +62,10 @@
   "sourceId": "464000000128",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 전주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 임신 진단～임신 12주 이하 3개월분 엽산제 지원(임신 주수에 따라 차등지원)",
-    "신청 기간: 상시신청"
+    "전북특별자치도 전주시는 관내 임신부를 대상으로 임신 주수에 따라 엽산제와 철분제를 지원합니다.",
+    "임신 진단부터 임신 12주 이하는 3개월분의 엽산제를, 임신 16주부터 분만 전까지는 5개월분의 철분제를 지원합니다.",
+    "정부24(맘편한 임신)를 통한 온라인 신청 또는 전주시보건소 방문 신청이 가능합니다."
   ],
   "title": "임신부 영양제 지원",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

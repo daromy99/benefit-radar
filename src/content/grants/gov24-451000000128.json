@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 보령시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,23 +14,25 @@
     "headline": "○ B형간염 항체가 없는 미접종자와 B형간염 보균자와 밀접하게 접촉하는 사람에게 0, 1, 6 개월 3회 접종"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신분증"
+  ],
   "eligibility": [
     "B형간염 항체가 없는 미접종자",
     "B형간염 보균자와 밀접하게 접촉하는 사람"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f35d57f6577f7659",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "b형간염유료예방접종",
   "howToApply": [
-    "방문신청"
+    "보건소, 보건지소 방문 신청"
   ],
   "id": "gov24-451000000128",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -49,10 +51,10 @@
   "sourceId": "451000000128",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 보령시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ B형간염 항체가 없는 미접종자와 B형간염 보균자와 밀접하게 접촉하는 사람에게 0, 1, 6 개월 3회 접종",
-    "신청 기간: 상시신청"
+    "충청남도 보령시에서 B형간염 유료예방접종 사업을 상시신청으로 진행합니다.",
+    "B형간염 항체가 없는 미접종자와 B형간염 보균자와 밀접하게 접촉하는 사람이 지원 대상입니다.",
+    "0, 1, 6개월 동안 총 3회 접종을 지원합니다."
   ],
   "title": "B형간염 유료예방접종",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

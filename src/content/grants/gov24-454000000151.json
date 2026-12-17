@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 논산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,25 @@
     "headline": "○ 28주 이상 임산부에게 관내 출산용품점에서 사용가능한 상품권 20만원 제공"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "주민등록등본"
+  ],
   "eligibility": [
     "28주 이상 관내 임산부"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e85e5994ff603b39",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "논산맘출산축하꾸러미지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "관할 보건소 방문"
   ],
   "id": "gov24-454000000151",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "454000000151",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 논산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 28주 이상 임산부에게 관내 출산용품점에서 사용가능한 상품권 20만원 제공",
-    "신청 기간: 상시신청"
+    "논산시는 28주 이상 관내 임산부를 대상으로 출산축하 꾸러미를 지원합니다.",
+    "관내 출산용품점에서 사용할 수 있는 20만 원 상당의 상품권을 제공합니다.",
+    "상시로 관할 보건소에 방문하여 신청할 수 있습니다."
   ],
   "title": "논산맘 출산축하 꾸러미 지원",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

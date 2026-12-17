@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 제천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,35 @@
     "headline": "○ 의료서비스 및 자격증 취득 지원 계획 수립 및 홍보"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "북한이탈주민"
+  "documents": [
+    "자격증 취득비용 지원 시 : 자격증 취득 증빙서류(교재비, 학원수강료, 수험수수료)",
+    "건강검진비용 지원 시 : 건강검진 수검 확인서류(각 의료기관 발급), 검진비 납부 확인서(금액확인이 가능해야함)",
+    "치과진료비용 지원 시 : 진료내역서, 진료비 납부 영수증"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "제천시에 주소를 두고 실제 거주하는 북한이탈주민"
+  ],
+  "enrichedHash": "629e31cf04c84bfc",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "2026. 3월부터 예산 소진 시까지 상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "시군구 자치행정과 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "북한이탈주민의료서비스및자격증취득지원",
   "howToApply": [
-    "방문신청"
+    "자치행정과 방문 신청"
   ],
   "id": "gov24-440000000116",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +61,10 @@
   "sourceId": "440000000116",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 제천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 의료서비스 및 자격증 취득 지원 계획 수립 및 홍보",
-    "신청 기간: 상시신청"
+    "제천시는 북한이탈주민을 대상으로 의료서비스 및 자격증 취득 지원을 추진합니다.",
+    "지원 기간은 2026년 3월부터 예산 소진 시까지 상시 신청으로 진행됩니다.",
+    "의료서비스(건강검진, 치과치료)와 자격증 취득 비용 지원이 포함됩니다."
   ],
   "title": "북한이탈주민 의료서비스 및 자격증 취득 지원",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

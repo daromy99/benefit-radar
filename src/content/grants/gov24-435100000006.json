@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 양양군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,34 @@
     "headline": "○ 장티푸스 예방접종"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "고위험군 성인 및 지역주민"
+  "documents": [
+    "신분증"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "장티푸스: 장티푸스 유행지역으로 여행가는 공무여행객(일반여행객X), 장티푸스 보균자와 밀접하게 접촉하는 사람, 장티푸스균을 취급하는 실험실 요원",
+    "신증후군출혈열: 위험요인 및 접종 환경을 고려하여 제한적으로 접종하는 대상",
+    "B형간염: 과거 감염력 또는 예방 접종 이력이 없는 모든 성인",
+    "인플루엔자: 인플루엔자 국가사업 대상자(65세 이상, 어린이 및 임신부) 외 지역주민",
+    "코로나19: 코로나19 국가사업 대상자(65세 이상 및 6개월 이상 면역저하자, 감염취약시설 입원,입소자)",
+    "대상포진: 과거 대상포진 예방접종 기록이 없는 50세 이상 기초생활 수급자 및 65세 이상 양양군민"
+  ],
+  "enrichedHash": "b4307cd11a73ac3f",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "신분증을 지참하여 양양군 보건소를 방문한 뒤 대상포진 확인증을 발급받고, 신분증 및 확인증을 지참하여 위탁의료기관에 방문 후 접종합니다.",
+      "q": "대상포진 예방접종은 어떻게 신청하고 접종하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "성인예방접종사업",
   "howToApply": [
-    "방문신청"
+    "보건소 직접방문(신분증 지참)"
   ],
   "id": "gov24-435100000006",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +60,10 @@
   "sourceId": "435100000006",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 양양군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 장티푸스 예방접종",
-    "신청 기간: 상시신청"
+    "강원특별자치도 양양군에서 성인예방접종 사업을 상시 신청받습니다.",
+    "장티푸스, 신증후군출혈열, B형간염, 인플루엔자, 코로나19, 대상포진 예방접종을 지원합니다.",
+    "백신 종류와 대상에 따라 보건소 또는 위탁의료기관에서 접종을 진행합니다."
   ],
   "title": "성인예방접종 사업",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

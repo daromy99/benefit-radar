@@ -1,10 +1,10 @@
 {
   "agency": "경기도 파주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,25 @@
     "headline": "○ 소비자"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "본인 명의의 계좌를 가지고 있는 만14세 이상 누구나"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d44375f90d95c23d",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역화폐파주페이",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "방문 신청 (파주시 관내 농협 등)",
+    "경기지역화폐 앱(App) 이용"
   ],
   "id": "gov24-406000000112",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +51,10 @@
   "sourceId": "406000000112",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 파주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 소비자",
-    "신청 기간: 상시신청"
+    "경기도 파주시에서 지역화폐 파주페이를 상시 신청받습니다.",
+    "소비자는 구입 충전 시 상시 10% 인센티브와 연말정산 소득 공제 30% 혜택을 받을 수 있습니다.",
+    "가맹점은 홍보 효과와 매출 증대 효과를 기대할 수 있습니다."
   ],
   "title": "지역화폐(파주페이)",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

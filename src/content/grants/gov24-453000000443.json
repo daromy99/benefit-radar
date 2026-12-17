@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 서산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,23 +16,36 @@
     "headline": "○ 서산시 다자녀 가족 카드"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "가족관계증명서",
+    "주민등록등본"
+  ],
   "eligibility": [
-    "서산시에 주소를 둔 2자녀 이상 양육하는 가정이면서",
+    "신청일 기준 서산시에 주소를 둔 2자녀 이상 양육하는 가정",
     "자녀 중 1명 이상이 18세 이하인 가정"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "0caf38fec6a06f76",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "출산서비스 통합신청서로 대체됩니다.",
+      "q": "2024년 7월 1일 이후 출생신고자는 어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "다자녀가족카드신청",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "방문신청: 읍면동 주민센터(주소지 무관)",
+    "온라인신청: 정부24(www.gov.kr)접속(공동인증서 본인인증)"
   ],
   "id": "gov24-453000000443",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +64,10 @@
   "sourceId": "453000000443",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 서산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 서산시 다자녀 가족 카드",
-    "신청 기간: 상시신청"
+    "서산시가 2자녀 이상 양육하며 1명 이상이 18세 이하인 가정을 대상으로 다자녀 가족 카드를 발급합니다.",
+    "주요 혜택으로 공영주차장 주차요금 감면, 상수도 사용요금 및 제휴업체 할인 등을 제공합니다.",
+    "신청은 읍면동 주민센터 방문 또는 정부24 온라인을 통해 상시로 가능합니다."
   ],
   "title": "서산시 다자녀 가족카드 신청",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

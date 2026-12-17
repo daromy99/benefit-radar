@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 청양군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,35 @@
     "headline": "○ 임신 32주~출산 후 한달 청양군 임산부에게 15만원 상당 출산축하용품 지원"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "등본"
+  ],
   "eligibility": [
     "임신 32주~출산 후 한달 청양군 임산부"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "33974fe6948288db",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "15만원 상당 출산축하용품을 지원합니다.",
+      "q": "지원 금액이나 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출산축하용품지원",
   "howToApply": [
-    "방문신청"
+    "주민센터: 거주지 관할 읍면동 주민센터에 방문 신청 후 의료원 직접 방문 후 수령",
+    "의료원: 청양군 임부등록 또는 맘편한임신, 행복출산 통합처리 신청 후, 청양군보건의료원 방문 수령"
   ],
   "id": "gov24-459000000102",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "459000000102",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 청양군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 임신 32주~출산 후 한달 청양군 임산부에게 15만원 상당 출산축하용품 지원",
-    "신청 기간: 상시신청"
+    "충청남도 청양군에서 임신 32주부터 출산 후 한 달 사이의 임산부를 대상으로 출산축하용품을 지원합니다.",
+    "지원 내용은 15만원 상당의 출산축하용품입니다.",
+    "신청은 상시 가능하며 거주지 관할 읍면동 주민센터나 의료원을 통해 방문 신청할 수 있습니다."
   ],
   "title": "출산축하용품 지원",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

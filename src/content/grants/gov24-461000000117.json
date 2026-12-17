@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 예산군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,25 @@
     "headline": "○ 아기용품상품권(관내 아기용품점 사용) 15만원, 5만원 상당의 소고기 및 미역이 담긴 출산축하바구니 지급"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "출생증명서",
+    "출산서비스통합처리신청서"
+  ],
   "eligibility": [
     "신생아 출생일 기준 부모 모두 6개월 전부터 계속하여 군에 주민등록을 두고 있는 가정"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "50b877a523b194f7",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출산축하바구니지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면행정복지센터에 방문 신청"
   ],
   "id": "gov24-461000000117",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "461000000117",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 예산군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 아기용품상품권(관내 아기용품점 사용) 15만원, 5만원 상당의 소고기 및 미역이 담긴 출산축하바구니 지급",
-    "신청 기간: 상시신청"
+    "충청남도 예산군은 출산축하바구니 지원 사업을 상시 신청 받고 있습니다.",
+    "아기용품상품권 15만 원과 5만 원 상당의 소고기 및 미역이 담긴 바구니를 지급합니다.",
+    "신생아 출생일 기준 부모 모두 6개월 전부터 계속하여 예산군에 주민등록을 둔 가정이 대상입니다."
   ],
   "title": "출산축하바구니 지원",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

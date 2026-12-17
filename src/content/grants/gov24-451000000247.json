@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 보령시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,35 @@
     "headline": "- 내용: 안부확인시스템이 자동전화를 걸어 대상자의 안부를 확인, 이상 징후 발견 시 읍면동 연계 및 대응"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "이용 신청서 1부",
+    "건강(민감)정보 수집․이용, 제공 동의서 1부",
+    "신분증 지참(방문 시)"
+  ],
   "eligibility": [
     "고독사 위험 등 안부 확인이 필요한 고립위험가구"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "38b58c657115b508",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "1~2월 집중신청 기간이 있으며 상시신청이 가능하고 대상자 변동 시 추가 신청자 서비스가 지원됩니다.",
+      "q": "언제 신청할 수 있나요?"
+    },
+    {
+      "a": "신분증을 지참하여 주민등록지 행정복지센터에 방문 신청하시면 됩니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "ai안부살핌서비스",
   "howToApply": [
-    "방문신청"
+    "주민등록지 행정복지센터에 방문하여 신청합니다."
   ],
   "id": "gov24-451000000247",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +61,10 @@
   "sourceId": "451000000247",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 보령시에서 안내하는 지원사업입니다.",
-    "지원 내용: - 내용: 안부확인시스템이 자동전화를 걸어 대상자의 안부를 확인, 이상 징후 발견 시 읍면동 연계 및 대응",
-    "신청 기간: 1~2월 집중신청(상시신청 / 대상자 변동 시 추가 신청자 서비스 지원)"
+    "충청남도 보령시에서 고독사 위험 등 고립위험가구를 대상으로 AI 안부살핌서비스를 지원합니다.",
+    "안부확인시스템이 자동전화를 걸어 안부를 확인하고, 이상 징후 발생 시 읍면동과 연계하여 대응합니다.",
+    "1~2월 집중신청 기간 동안 상시 신청할 수 있으며 대상자 변동 시 추가 신청자도 지원합니다."
   ],
   "title": "AI 안부살핌서비스",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

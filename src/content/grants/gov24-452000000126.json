@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 아산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,26 @@
     "headline": "○ 아산시 난임부부에게 연 2회 엽산영양제 지급(3개월분 상당)"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신분증(부부)",
+    "난임진단서",
+    "주민등록초본"
+  ],
   "eligibility": [
     "아산시 거주 난임부부"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "9abdd028332b6849",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "난임부부엽산영양제지원",
   "howToApply": [
-    "방문신청"
+    "보건소 방문 신청"
   ],
   "id": "gov24-452000000126",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +52,10 @@
   "sourceId": "452000000126",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 아산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 아산시 난임부부에게 연 2회 엽산영양제 지급(3개월분 상당)",
-    "신청 기간: 상시신청"
+    "아산시 거주 난임부부를 대상으로 엽산 영양제를 지원합니다.",
+    "연 2회, 3개월분 상당의 엽산 영양제를 지급합니다.",
+    "보건소에 방문하여 상시로 신청할 수 있습니다."
   ],
   "title": "난임부부 엽산 영양제 지원",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

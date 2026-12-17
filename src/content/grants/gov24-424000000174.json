@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 삼척시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,23 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "카드형",
-    "만 14세 이상 삼척사랑카드 발급 가능",
-    "지류형",
-    "만 14세 이상 삼척사랑상품권 구매 가능"
+    "카드형: 만 14세 이상 삼척사랑카드 발급 가능",
+    "지류형: 만 14세 이상 삼척사랑상품권 구매 가능"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "6b5503fab83ce803",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역화폐삼척사랑상품권",
   "howToApply": [
-    "방문신청||직접입력"
+    "온라인 신청: 스마트폰에서 '그리고' 어플 다운로드 후 회원가입 후 절차에 따라 삼척사랑카드 발급 및 충전 후 사용",
+    "방문 신청 (카드형): 읍면동 행정복지센터 및 삼척시 관내 판매대행점(농협, 새마을금고, 신협) 방문",
+    "방문 신청 (지류형): 삼척시 관내 판매대행점(농협, 새마을금고, 신협) 방문"
   ],
   "id": "gov24-424000000174",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +51,10 @@
   "sourceId": "424000000174",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 삼척시에서 안내하는 지원사업입니다.",
-    "지원 내용: 삼척사랑카드로 결제 시 구매금액의 10% 인센티브 지급(특별상향 15%)",
-    "신청 기간: 상시신청"
+    "삼척사랑카드로 결제 시 구매금액의 10% 인센티브가 지급되며 특별상향 시 15%가 지급됩니다.",
+    "만 14세 이상이면 카드형 및 지류형 삼척사랑상품권을 발급 및 구매할 수 있습니다.",
+    "신청 기간은 상시 신청으로 진행됩니다."
   ],
   "title": "지역화폐(삼척사랑상품권)",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 서산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,27 @@
     "headline": "○ 기초수급자 중증장애인 및 사회복지시설에 명절 위문품 전달"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "기초수급자 중증장애인, 사회복지시설, 노인요양시설 입소 중증장애인"
+  "documents": [
+    "기초생계수급 자격유지"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "기초수급자 중증장애인",
+    "사회복지시설",
+    "노인요양시설 입소 중증장애인"
+  ],
+  "enrichedHash": "3ae08779dea08261",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "명절맞이소외계층위문",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "별도 신청 절차 없이, 대상자 선정하여 지급"
   ],
   "id": "gov24-453000000191",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +55,10 @@
   "sourceId": "453000000191",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 서산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 기초수급자 중증장애인 및 사회복지시설에 명절 위문품 전달",
-    "신청 기간: 상시신청"
+    "충청남도 서산시에서 명절 맞이 소외 계층 위문을 진행합니다.",
+    "기초수급자 중증장애인 및 사회복지시설에 명절 위문품을 전달합니다.",
+    "별도 신청 절차 없이 대상자를 선정하여 지급합니다."
   ],
   "title": "명절 맞이 소외 계층 위문",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

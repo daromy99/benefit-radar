@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 태백시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,34 @@
     "headline": "○ 관내 일정규모이상 가축사육농가 가축분뇨 수분조절재 톱밥 구입 보조"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "일정규모 이상 가축사육농가"
+  "documents": [
+    "세금계산서",
+    "입금영수증"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "일정 규모 이상 가축사육농가"
+  ],
+  "enrichedHash": "bbb49e90391caa8e",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청으로 진행됩니다.",
+      "q": "신청은 언제 할 수 있나요?"
+    },
+    {
+      "a": "농업기술센터에 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "축산농가톱밥지원",
   "howToApply": [
-    "방문신청"
+    "농업기술센터 방문 신청"
   ],
   "id": "gov24-422000000125",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +60,10 @@
   "sourceId": "422000000125",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 태백시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 관내 일정규모이상 가축사육농가 가축분뇨 수분조절재 톱밥 구입 보조",
-    "신청 기간: 상시신청"
+    "태백시에서 관내 일정 규모 이상 가축사육농가를 대상으로 톱밥 구입을 보조합니다.",
+    "신청 기간은 상시신청으로 진행됩니다.",
+    "농업기술센터를 방문하여 신청할 수 있습니다."
   ],
   "title": "축산농가 톱밥 지원",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

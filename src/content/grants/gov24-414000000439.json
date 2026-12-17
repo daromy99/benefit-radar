@@ -1,10 +1,10 @@
 {
   "agency": "경기도 연천군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,24 @@
     "headline": "=연천군에 거주하는 만 100세 이상 장수노인에게 연 1회 10만원 상당의 생필품 지원"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신청 불필요"
+  ],
   "eligibility": [
     "연천군에 주소를 두고 거주하는 만 100세 이상 노인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f9fc512b2e6cb255",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "100세이상장수어르신생필품지원",
   "howToApply": [
-    "신청불필요"
+    "해당 서비스는 신청없이 자격대상자에게 자동적으로 제공됩니다."
   ],
   "id": "gov24-414000000439",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +52,10 @@
   "sourceId": "414000000439",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 연천군에서 안내하는 지원사업입니다.",
-    "지원 내용: =연천군에 거주하는 만 100세 이상 장수노인에게 연 1회 10만원 상당의 생필품 지원",
-    "신청 기간: 상시신청"
+    "연천군은 거주하는 만 100세 이상 장수노인에게 연 1회 10만원 상당의 생필품을 지원합니다.",
+    "연천군에 주소를 두고 거주하는 만 100세 이상 노인이 지원대상입니다.",
+    "별도의 신청이 필요 없으며 자격대상자에게 자동적으로 제공됩니다."
   ],
   "title": "100세 이상 장수어르신 생필품 지원",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

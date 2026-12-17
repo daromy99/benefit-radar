@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 영동군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,22 +17,21 @@
   "documents": [],
   "eligibility": [
     "만 12세 이하 어린이",
-    "확대 사업 대상: HPV 예방접종 지원(건강상담 미지원)",
-    "만 13~17세 여성 청소년(2004.1.1.~ 2008.12.31.)",
-    "만 18~26세(1995.1.1.~ 2003.12.31.) 저소득층(기초생활수급자 및 차상위 계층) 여성"
+    "만 13~17세 여성 청소년 (2004.1.1.~2008.12.31.) - HPV 예방접종 지원",
+    "만 18~26세 (1995.1.1.~2003.12.31.) 저소득층(기초생활수급자 및 차상위 계층) 여성 - HPV 예방접종 지원"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "132891ff8f9e5cec",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "어린이예방접종비지원",
   "howToApply": [
-    "방문신청"
+    "개인 신청절차 없음 (신청 불필요)"
   ],
   "id": "gov24-444000000103",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +50,10 @@
   "sourceId": "444000000103",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 영동군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 국가예방접종(17종)의 민간 의료기관 접종 비용 지원-항목 확대 + 예방접종 시행 비용 지원(본인 부담금 없음)",
-    "신청 기간: 상시신청"
+    "충청북도 영동군에서 어린이 예방접종비를 지원합니다.",
+    "만 12세 이하 어린이를 대상으로 국가예방접종 민간 의료기관 접종 비용을 지원합니다.",
+    "개인 신청 절차 없이 이용할 수 있습니다."
   ],
   "title": "어린이 예방접종비 지원",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 서천군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,33 @@
     "headline": "○ 농업경영체등록 하고 농업에 종사하는 관내 농업인에 곡물건조기 지원"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "농업경영체등록 하고 농업에 종사하는 관내 답작 농업인"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "농업경영체등록을 하고 농업에 종사하는 관내 답작 농업인"
+  ],
+  "enrichedHash": "fc01ea2af8836b13",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "읍면 행정복지센터에 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "농업기계곡물건조기지원",
   "howToApply": [
-    "방문신청"
+    "읍면 행정복지센터 방문 신청"
   ],
   "id": "gov24-458000000102",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +59,10 @@
   "sourceId": "458000000102",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 서천군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 농업경영체등록 하고 농업에 종사하는 관내 농업인에 곡물건조기 지원",
-    "신청 기간: 상시신청"
+    "충청남도 서천군에서 농업기계인 곡물건조기 지원 사업을 진행합니다.",
+    "농업경영체등록을 하고 농업에 종사하는 관내 농업인을 대상으로 합니다.",
+    "신청은 상시 가능하며 읍면 행정복지센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "농업기계(곡물건조기) 지원",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

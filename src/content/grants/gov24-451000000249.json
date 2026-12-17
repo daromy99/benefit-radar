@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 보령시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,24 +16,27 @@
     "headline": "보령시에 주민등록을 둔 임산부 및 배우자, 신생아의 (외)조부모 백일해 예방접종 지원"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "보령시에 주민등록 주소를 둔 임산부 및 배우자",
-    "※ 임산부: 임신 27주 이상이거나 분만후 1개월까지의 보령시민 여성",
-    "맞벌이, 한부모, 다자녀 출산가정의 (외)조부모"
+  "documents": [
+    "(공통) 신분증, 임신확인서 또는 산모수첩 (출산예정일 명시 필수)",
+    "(배우자 신청 시) 가족관계증명서 또는 혼인관계증명서 등 (발급일 1개월 이내)",
+    "(조부모 신청 시) 가족관계증명서, 신생아 부모의 재직증명서 또는 한부모 확인서 등 (발급일 1개월 이내)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "보령시에 주민등록 주소를 둔 임산부 및 배우자 (임신 27주 이상이거나 분만 후 1개월까지의 보령시민 여성)",
+    "맞벌이, 한부모, 다자녀 출산가정의 (외)조부모 (접종 당일 충청남도 내에 주민등록 주소를 두며, 조부모 주민등록 주소지는 보령시에 속해야 함)"
+  ],
+  "enrichedHash": "398e221dd4990cb0",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임산부및배우자등백일해예방접종지원",
   "howToApply": [
-    "방문신청"
+    "방문신청 필수"
   ],
   "id": "gov24-451000000249",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +55,10 @@
   "sourceId": "451000000249",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 보령시에서 안내하는 지원사업입니다.",
-    "지원 내용: 보령시에 주민등록을 둔 임산부 및 배우자, 신생아의 (외)조부모 백일해 예방접종 지원",
-    "신청 기간: 상시신청"
+    "보령시는 임산부와 배우자, 신생아의 (외)조부모를 대상으로 백일해 예방접종을 지원합니다.",
+    "신청 기간은 상시 신청으로 진행됩니다.",
+    "방문 신청이 필수이며, 신분증과 구비서류를 지참해야 합니다."
   ],
   "title": "임산부 및 배우자 등 백일해 예방접종 지원",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

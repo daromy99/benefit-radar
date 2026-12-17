@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 아산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,35 @@
     "headline": "○ 임신 16주~분만 전까지 철분제 지원"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "임신확인증 또는 임산부수첩"
+  ],
   "eligibility": [
     "아산시 거주 임산부"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "8e8bd8f4112e1168",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "최대 5개월분까지 지원되며 소급지원은 불가합니다.",
+      "q": "철분제는 최대 몇 달분까지 지원되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임산부철분제지원",
   "howToApply": [
-    "방문신청"
+    "온라인 신청: 정부24(맘편한 임신 원스톱서비스) www.gov.kr",
+    "방문 신청: 아산시 보건소 모자보건팀"
   ],
   "id": "gov24-452000000169",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "452000000169",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 아산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 임신 16주~분만 전까지 철분제 지원",
-    "신청 기간: 상시신청"
+    "아산시 거주 임산부를 대상으로 임신 16주부터 분만 전까지 철분제를 지원합니다.",
+    "지원 기간은 최대 5개월분이며 소급지원은 불가합니다.",
+    "정부24 온라인 또는 아산시 보건소 모자보건팀에서 방문 신청할 수 있습니다."
   ],
   "title": "임산부 철분제 지원",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

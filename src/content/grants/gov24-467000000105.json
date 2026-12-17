@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 군산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,39 @@
     "headline": "○ 예비맘 산전검사 지원"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "혼인신고 했을 시 : 등본1부, 가족관계증명서1부",
+    "혼인신고 안했을 시 : 등본1부, 청첩장(예식장계약서) 1부"
+  ],
   "eligibility": [
     "군산시 관내에 주민등록을 둔 예비·신혼부부 중 가임기 여성(초산 전)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "2d6f1ac17195da27",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "검사비용은 무료입니다.",
+      "q": "검사 비용은 얼마인가요?"
+    },
+    {
+      "a": "풍진, B형간염 등 32종의 검사를 소변검사와 혈액검사로 진행합니다.",
+      "q": "어떤 검사를 받을 수 있나요?"
+    },
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "예비맘산전검사지원",
   "howToApply": [
-    "방문신청"
+    "예약 후 방문 (전화번호: 063-454-5858)",
+    "보건소 방문 접수"
   ],
   "id": "gov24-467000000105",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +65,10 @@
   "sourceId": "467000000105",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 군산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 예비맘 산전검사 지원",
-    "신청 기간: 상시신청"
+    "군산시 관내에 주민등록을 둔 예비 및 신혼부부 중 가임기 여성(초산 전)을 대상으로 예비맘 산전검사를 지원합니다.",
+    "풍진 및 B형간염 등 32종의 검사를 소변검사와 혈액검사 방식으로 무료로 받을 수 있습니다.",
+    "보건소에 방문하여 신청할 수 있으며 예약 후 방문이 필요합니다."
   ],
   "title": "예비맘 산전검사 지원",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

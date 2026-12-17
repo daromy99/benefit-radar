@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 금산군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,23 +14,25 @@
     "headline": "❍ 대 상 : 20세이상 65세미만 고위험군 군민/400명"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "20세이상 65세미만 고위험군 군민/400명",
-    "고위험군 : 대장암 가족력, 대장질환 의심자 등"
+  "documents": [
+    "신분증"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "20세 이상 65세 미만 고위험군 군민 (선착순 400명)",
+    "고위험군: 대장암 가족력, 대장질환 의심자 등"
+  ],
+  "enrichedHash": "529e99d8fd61688f",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "대장암자가검진키트지급",
   "howToApply": [
-    "방문신청"
+    "신분증 지참 후 금산군보건소 방문보건팀 방문"
   ],
   "id": "gov24-455000000121",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -49,10 +51,10 @@
   "sourceId": "455000000121",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 금산군에서 안내하는 지원사업입니다.",
-    "지원 내용: ❍ 대 상 : 20세이상 65세미만 고위험군 군민/400명",
-    "신청 기간: 상시신청"
+    "충청남도 금산군에서 20세 이상 65세 미만 고위험군 군민을 대상으로 대장암 자가검진 키트를 지급합니다.",
+    "상시로 신청할 수 있으며, 선착순 400명을 대상으로 합니다.",
+    "신분증을 지참하여 금산군보건소 방문보건팀으로 방문하여 신청할 수 있습니다."
   ],
   "title": "대장암 자가검진 키트 지급",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

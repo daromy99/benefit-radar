@@ -1,10 +1,10 @@
 {
   "agency": "경기도 파주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,18 +18,27 @@
   "eligibility": [
     "가축사육업 허가(등록) 득한 젖소사육 농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "94a71c71ada57233",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "낙농농가 헬퍼 지원입니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "낙농전문도우미지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "방문 신청 (축산유관기관)"
   ],
   "id": "gov24-406000000101",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +57,10 @@
   "sourceId": "406000000101",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 파주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 낙농농가 헬퍼 지원",
-    "신청 기간: 상시신청"
+    "경기도 파주시에서 낙농농가를 대상으로 낙농 전문도우미 헬퍼를 지원합니다.",
+    "가축사육업 허가 또는 등록을 득한 젖소사육 농가가 신청할 수 있습니다.",
+    "상시로 방문 신청이 가능하며 축산유관기관을 통해 접수합니다."
   ],
   "title": "낙농 전문도우미 지원",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

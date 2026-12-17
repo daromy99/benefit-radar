@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 논산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,27 @@
     "headline": "○ 축산농가 도우미 지원"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "한우, 젖소(착유) 농가"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "한우 농가",
+    "젖소(착유) 농가"
+  ],
+  "enrichedHash": "ba9bdc7c2275681e",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "축산농가도우미지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "주민센터: 사업장 소재지 읍면동사무소 방문신청",
+    "시군구: 시청 축수산과 방문신청"
   ],
   "id": "gov24-454000000119",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +53,10 @@
   "sourceId": "454000000119",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 논산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 축산농가 도우미 지원",
-    "신청 기간: 상시신청"
+    "충청남도 논산시에서 축산농가 도우미 지원 사업을 안내하고 있습니다.",
+    "지원 대상은 한우 및 젖소(착유) 농가입니다.",
+    "신청 기간은 상시 신청으로 진행됩니다."
   ],
   "title": "축산농가 도우미 지원",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

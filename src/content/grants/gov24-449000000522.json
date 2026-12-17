@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 천안시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,26 @@
     "headline": "① 채용연계 프로그램 : 취업기술 향상 및 직장적응 프로그램 제공 + 기업정보제공 및 정규직채용연계 "
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신청서",
+    "개인정보동의서 등"
+  ],
   "eligibility": [
     "18세~39세 미취업청년"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "79406ebf8503b721",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "천안형청년채용연계프로그램사업",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "방문접수",
+    "온라인접수"
   ],
   "id": "gov24-449000000522",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +54,10 @@
   "sourceId": "449000000522",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 천안시에서 안내하는 지원사업입니다.",
-    "지원 내용: ① 채용연계 프로그램 : 취업기술 향상 및 직장적응 프로그램 제공 + 기업정보제공 및 정규직채용연계 ",
-    "신청 기간: 상시신청"
+    "천안시에서 18세~39세 미취업청년을 위한 천안형 청년 채용연계 프로그램 사업을 상시신청으로 진행합니다.",
+    "취업기술 향상, 직장적응 프로그램, 정규직 채용연계 및 맞춤형 취업지원프로그램을 제공합니다.",
+    "신청은 방문접수 및 온라인접수로 가능합니다."
   ],
   "title": "천안형 청년 채용연계 프로그램 사업",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

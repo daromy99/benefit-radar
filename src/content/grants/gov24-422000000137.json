@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 태백시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,18 +18,31 @@
   "eligibility": [
     "관내 누리과정의 재원아동이 있는 어린이집"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "1f17234806b8fbfe",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "관내 어린이집에 재학중인 누리과정 아동 1명당 50,000원의 특별활동비를 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "해당 서비스는 신청없이 자격대상자에게 자동적으로 제공됩니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "누리과정특별활동비지원",
   "howToApply": [
-    "신청불필요"
+    "해당 서비스는 신청 없이 자격대상자에게 자동적으로 제공됩니다."
   ],
   "id": "gov24-422000000137",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +61,10 @@
   "sourceId": "422000000137",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 태백시에서 안내하는 지원사업입니다.",
-    "지원 내용: 관내 어린이집에 재학중인 누리과정 아동 1명당 50,000원의 특별활동비 지원",
-    "신청 기간: 상시신청"
+    "강원특별자치도 태백시에서 관내 어린이집에 재학 중인 누리과정 아동을 지원합니다.",
+    "누리과정 아동 1명당 50,000원의 특별활동비를 지원합니다.",
+    "별도의 신청 절차 없이 자격 대상자에게 자동으로 제공되는 서비스입니다."
   ],
   "title": "누리과정 특별활동비 지원",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 천안시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-18",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,25 @@
     "headline": "- 타지역 청년의 관내 기업 면접 시 1박 숙박 지원"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "면접자: 면접 일정 확인 문자 또는 이메일 캡쳐본, 주민등록초본(주소 이력 포함, 타지역 증빙)",
+    "취업자: 입사확인서 또는 재직증명서, 주민등록초본(주소 이력 포함, 타지역 증빙)"
+  ],
   "eligibility": [
     "관내 기업 면접 응시 및 취업 확정 전입 청년"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d64e82ce425f67f2",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청년단기숙소지원",
   "howToApply": [
-    "기타 온라인신청"
+    "천안청년센터 이음 홈페이지 구글폼 신청"
   ],
   "id": "gov24-449000000525",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-17",
+  "lastSeenAt": "2026-12-18",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "449000000525",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 천안시에서 안내하는 지원사업입니다.",
-    "지원 내용: - 타지역 청년의 관내 기업 면접 시 1박 숙박 지원",
-    "신청 기간: 상시신청"
+    "충청남도 천안시에서 타지역 청년을 대상으로 단기숙소를 지원합니다.",
+    "관내 기업 면접 시 1박 숙박 지원과 취업 확정 시 최대 3개월 임시 거주를 지원합니다.",
+    "천안청년센터 이음 홈페이지 구글폼을 통해 상시 신청할 수 있습니다."
   ],
   "title": "청년 단기숙소 지원",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }
