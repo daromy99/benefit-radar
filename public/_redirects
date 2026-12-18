@@ -1,3 +1,6 @@
 # @astrojs/sitemap 은 /sitemap-index.xml 만 만든다. 크롤러·검증 도구가 관행적으로 요청하는
 # /sitemap.xml 은 사이트맵 인덱스로 영구 이동시킨다 (404 대신 301).
 /sitemap.xml /sitemap-index.xml 301
+
+# /grants 목록 경로는 없다. 직접 접속은 홈으로 영구 이동 (404 대신 301).
+/grants / 301

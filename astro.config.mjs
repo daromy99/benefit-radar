@@ -4,6 +4,7 @@ import tailwindcss from '@tailwindcss/vite';
 import { readdirSync, readFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { assertNoSampleInProduction } from './scripts/lib/guards.ts';
+import { isThinGrant } from './src/lib/thin.ts';
 
 const site = process.env.PUBLIC_SITE_URL || 'https://benefit-radar.example.com';
 const isProduction = process.env.SITE_ENV === 'production';
@@ -23,7 +24,7 @@ const hasSample = grants.some((g) => g.isSample);
 
 // 인덱싱 가능한 URL만 사이트맵에 넣는다 (noindex 페이지 제외).
 const excluded = new Set(['/saved', '/404']);
-for (const g of grants) if (!g.indexable || g.lifecycle !== 'active') excluded.add(`/grants/${g.id}`);
+for (const g of grants) if (!g.indexable || g.lifecycle !== 'active' || isThinGrant(g)) excluded.add(`/grants/${g.id}`);
 if (existsSync(refundsDir)) {
   for (const f of readdirSync(refundsDir).filter((x) => x.endsWith('.md'))) {
     const body = readFileSync(join(refundsDir, f), 'utf8');
