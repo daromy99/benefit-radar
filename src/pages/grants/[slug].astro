@@ -10,12 +10,12 @@ import Disclaimer from '../../components/Disclaimer.astro';
 import { formatDotted, todayKST } from '../../lib/date';
 import { findNewerInSeries, findSimilar } from '../../lib/similar';
 import { getStatusView } from '../../lib/status';
-import { isBuildable, isListed, loadAllGrants, toIndexItem } from '../../lib/grants';
+import { isBuildable, isListed, loadAllGrants, loadIndexableGrantIds, toIndexItem } from '../../lib/grants';
 import { breadcrumbLd, faqLd, grantLd } from '../../lib/jsonld';
 import { AUDIENCE_LABELS, BENEFIT_LABELS, SOURCE_ATTRIBUTION, ogImageFor } from '../../lib/labels';
 import { absoluteUrl } from '../../lib/site';
 import { extractBenefit } from '../../lib/benefit-amount';
-import { isThinGrant } from '../../lib/thin';
+import { displayBenefitHeadline } from '../../lib/benefit-headline';
 import { officialSourceUrl } from '../../lib/source-link';
 import { displayAudiences, refineAudiences } from '../../lib/audience';
 import { cityHubByName, hubName, hubPath, regionHubByName } from '../../lib/hubs';
@@ -31,6 +31,7 @@ const { grant } = Astro.props as { grant: Grant };
 const today = todayKST();
 const path = `/grants/${grant.id}`;
 const listed = (await loadAllGrants()).filter(isListed);
+const indexableIds = await loadIndexableGrantIds();
 
 const view = getStatusView(grant.period, today);
 const closedAtBuild = view.status === 'closed';
@@ -62,8 +63,9 @@ const periodText =
     ? `${grant.period.startDate ? formatDotted(grant.period.startDate) : ''} ~ ${grant.period.endDate ? formatDotted(grant.period.endDate) : ''}`
     : grant.period.rawText || '공식 공고에서 확인';
 const noApply = grant.period.noApply === true;
-const noindex = !grant.indexable || grant.lifecycle !== 'active' || isThinGrant(grant);
+const noindex = !indexableIds.has(grant.id);
 const description = `${grant.summary3[0]} ${grant.summary3[1]}`.slice(0, 150);
+const benefitHeadline = displayBenefitHeadline(grant);
 const amountText =
   grant.benefit.amountText ??
   extractBenefit({ title: grant.title, headline: grant.benefit.headline, summary3: grant.summary3, benefitTypes: grant.benefitTypes }).amount;
@@ -145,8 +147,8 @@ const amountText =
       <section aria-labelledby="benefit" class="mt-6">
         <h2 id="benefit" class="section-title">지원 내용 및 금액</h2>
         <dl class="facts">
-          <dt>지원 내용</dt>
-          <dd>{grant.benefit.headline}</dd>
+          {benefitHeadline && <dt>지원 내용</dt>}
+          {benefitHeadline && <dd>{benefitHeadline}</dd>}
           {amountText && <dt>지원 금액</dt>}
           {amountText && <dd>{amountText}</dd>}
           <dt>신청 기간</dt>

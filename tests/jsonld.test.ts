@@ -102,6 +102,11 @@ describe('jsonld', () => {
     expect(regional.about.availableChannel.serviceUrl).toBe('https://example.com/src');
   });
 
+  it('깨진 headline 이면 구조화 데이터 설명도 summary3 첫 문장으로 대체한다', () => {
+    const ld = grantLd(grant({ benefit: { headline: '○ 지원내용', amountText: null, amountMax: null }, summary3: ['실제 요약 첫 문장', '둘', '셋'] }), '/grants/x') as any;
+    expect(ld.about.description).toBe('실제 요약 첫 문장');
+  });
+
   it('no invented numeric/monetary keys', () => {
     const s = JSON.stringify([grantLd(grant(), '/g'), refundLd(refund(), '/r')]);
     for (const k of ['offers', 'price', 'amount', 'amountMax']) expect(s).not.toContain(`"${k}"`);
