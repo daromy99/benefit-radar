@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 영암군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,24 +14,38 @@
     "headline": "- 지원대상: 영암에 주소지를 두고 임신 가능성이 없는 가임기 여성 중 풍진 항체검사 음성인 자"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "임신가능성이 없는 가임기 여성으로 풍진항체검사 음성인 군민",
-    "최근 4주이내 생백신 접종 이력이 없어야 함",
-    "임신 가능성이 없는 여성(임신중 예방접종 불가)"
+  "documents": [
+    "주민등록등본",
+    "풍진항체검사결과지",
+    "신분증"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "영암에 주소지를 두고 임신 가능성이 없는 가임기 여성 중 풍진 항체검사 음성인 군민",
+    "최근 4주 이내 생백신 접종 이력이 없는 자",
+    "임신 가능성이 없는 여성 (임신 중 예방접종 불가)"
+  ],
+  "enrichedHash": "7add9429c875887a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "영암군보건소, 삼호보건지소입니다.",
+      "q": "접종 장소는 어디인가요?"
+    },
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "예비맘풍진예방접종지원",
   "howToApply": [
-    "방문신청"
+    "구비서류를 지참하여 방문 신청합니다.",
+    "접종장소인 영암군보건소 또는 삼호보건지소를 이용합니다."
   ],
   "id": "gov24-494000000211",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "494000000211",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 영암군에서 안내하는 지원사업입니다.",
-    "지원 내용: - 지원대상: 영암에 주소지를 두고 임신 가능성이 없는 가임기 여성 중 풍진 항체검사 음성인 자",
-    "신청 기간: 상시신청"
+    "영암군에 주소를 둔 임신 가능성이 없는 가임기 여성 중 풍진 항체검사 음성인 분을 지원합니다.",
+    "풍진(MMR 생백신) 무료 예방접종을 지원하며, 접종 후 3개월간 피임이 필수입니다.",
+    "신청기간은 상시신청이며, 구비서류를 지참하여 방문 신청할 수 있습니다."
   ],
   "title": "예비맘 풍진 예방접종지원",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

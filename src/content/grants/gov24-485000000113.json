@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 담양군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,24 +14,37 @@
     "headline": "○ 2026년 유료예방접종"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "대상포진-만50세이상 담양군 1년이상 거주자",
-    "독감-관내(담양군) 거주자",
-    "B형간염(성인,소아)- 관내(담양군) 거주자"
+  "documents": [
+    "대상포진의 경우 담양군 1년 이상 거주 증빙자료(초본) 또는 행정정보공동이용동의서",
+    "주민등록초본 (대상포진 신청 시 지참)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "대상포진: 만 50세 이상 담양군 1년 이상 거주자 중 미접종자",
+    "독감: 관내(담양군) 거주자 (만 14~59세 접종비 10,000원)",
+    "B형간염(성인, 소아): 관내(담양군) 거주자 (성인 접종비 7,000원, 소아 접종비 4,500원)"
+  ],
+  "enrichedHash": "f8b6e7ceee254bde",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "대상포진 생백신은 본인부담금 20천원이며, 대상포진 사백신은 매회 접종 시 135천원 본인부담금입니다.",
+      "q": "대상포진 접종 시 본인부담금은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "예방접종지원",
   "howToApply": [
-    "방문신청"
+    "보건소 접종실 방문하여 예진표 작성 후 접종",
+    "대상포진은 주민등록초본 지참 후 선택접종신청서 작성"
   ],
   "id": "gov24-485000000113",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "485000000113",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 담양군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 2026년 유료예방접종",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시 담양군에서 2026년 유료예방접종 지원 사업을 상시신청으로 진행합니다.",
+    "대상포진, 독감, B형간염(성인, 소아) 접종비를 지원합니다.",
+    "방문 신청을 통해 보건소 접종실에서 예진표 작성 후 접종할 수 있습니다."
   ],
   "title": "예방접종 지원",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

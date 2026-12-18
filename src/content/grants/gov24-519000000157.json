@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 청도군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,36 @@
     "headline": "․ 기 간 : 연중"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "주민등록등본",
+    "임신확인서"
+  ],
   "eligibility": [
     "관내 주민등록을 둔 임산부 또는 배우자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5d401400831c1cd4",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "분만예정일 전·후 30일 이내에 신청해야 합니다.",
+      "q": "신청 기한이 어떻게 되나요?"
+    },
+    {
+      "a": "A세트(체온계, 콧물흡입기, 아기세제), B세트(태열베개, 분유포트, 손목보호대), C세트(아기띠, 체온계) 중 선택할 수 있습니다.",
+      "q": "어떤 물품을 선택할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출산축하박스지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "방문 신청: 읍·면사무소, 보건소 (신분증, 주민등록등본, 임신확인서 지참)",
+    "온라인 신청: 정부24(행복출산, 맘편한임신)"
   ],
   "id": "gov24-519000000157",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "519000000157",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 청도군에서 안내하는 지원사업입니다.",
-    "지원 내용: ․ 기 간 : 연중",
-    "신청 기간: 상시신청"
+    "경상북도 청도군에서 관내 주민등록을 둔 임산부 또는 배우자를 대상으로 출산 축하박스를 지원합니다.",
+    "출산 축하용품은 세트 선택형(A, B, C세트 중 택일)으로 구성되어 있습니다.",
+    "신청은 상시 가능하며 온라인(정부24) 또는 방문(읍·면사무소, 보건소)으로 접수할 수 있습니다."
   ],
   "title": "출산 축하박스 지원",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

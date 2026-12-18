@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 해남군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,43 @@
     "headline": "65세 이상, 14세 이하 어린이, 임신부는 주소지 관계없이 전국 위탁의료기관 및 보건소에서 무료로 인플루엔자 예방접종을 받을 수 있습니다. 연령별로 접종가능일자가 상이하므로 확인이 필요합니다. "
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "지원대상은(전국 공통) 65세 이상, 14세 이하 어린이, 임신부, (해남군) 기초생활수급자, 장애인, 보훈 대상자, 다문화가정, 사회복지시설 입소자, 축산농가이며, 제외대상(중복수혜 불가)은 그 외 15~64세 인구로, 의료기관에서 유료로 접종 가능합니다. 전국 공통 사업 및 해남군 자체 사업으로 진행됩니다. 자세한 사항은 질병관리청 예방접종도우미( https://nip.kdca.go.kr/irhp/infm/goVcntInfo.do?menuLv=1&menuCd=134)를 참고 바랍니다."
+  "documents": [
+    "본인 신청: 신분증"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "eligibility": [
+    "65세 이상",
+    "14세 이하 어린이",
+    "임신부",
+    "기초생활수급자",
+    "장애인",
+    "보훈 대상자",
+    "다문화가정",
+    "사회복지시설 입소자",
+    "축산농가"
+  ],
+  "enrichedHash": "81550ee384084844",
+  "exclusions": [
+    "그 외 15~64세 인구(의료기관에서 유료로 접종 가능)"
+  ],
+  "faq": [
+    {
+      "a": "주소지 관계없이 전국 위탁의료기관 및 보건소에서 받을 수 있습니다.",
+      "q": "어디서 접종을 받을 수 있나요?"
+    },
+    {
+      "a": "질병관리청 예방접종도우미(https://nip.kdca.go.kr/irhp/infm/goVcntInfo.do?menuLv=1&menuCd=134)를 참고 바랍니다.",
+      "q": "자세한 사항은 어디서 확인할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "인플루엔자예방접종지원",
   "howToApply": [
-    "방문신청"
+    "전국 위탁의료기관 및 보건소 방문 신청"
   ],
   "id": "gov24-493000000107",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +69,10 @@
   "sourceId": "493000000107",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 해남군에서 안내하는 지원사업입니다.",
-    "지원 내용: 65세 이상, 14세 이하 어린이, 임신부는 주소지 관계없이 전국 위탁의료기관 및 보건소에서 무료로 인플루엔자 예방접종을 받을 수 있습니다. 연령별로 접종가능일자가 상이하므로 확인이 필요합니다. ",
-    "신청 기간: 상시신청"
+    "해남군에서 인플루엔자 예방접종 지원 사업을 진행합니다.",
+    "대상자에 해당하면 무료로 예방접종을 받을 수 있습니다.",
+    "연령별로 접종 가능 일자가 다르므로 확인이 필요합니다."
   ],
   "title": "인플루엔자 예방접종 지원",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

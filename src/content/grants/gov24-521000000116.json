@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 성주군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,35 @@
     "headline": "○ 성주사랑상품권 구매시 상시 3% 할인"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "본인명의휴대폰"
+  ],
   "eligibility": [
     "지역화폐 구매고객"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "bb112e848176afdd",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "성주사랑상품권 구매 시 상시 3% 할인되며 특별할인기간에는 10~12% 할인됩니다.",
+      "q": "할인율은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역화폐성주사랑상품권",
   "howToApply": [
-    "방문신청"
+    "방문 구매: 판매대행점(관내 농협, 대구은행, 산림조합, 새마을금고, 성주신협 등) 방문",
+    "온라인 구매: 어플 '지역상품권CHAK' 이용하여 구매"
   ],
   "id": "gov24-521000000116",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +61,10 @@
   "sourceId": "521000000116",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 성주군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 성주사랑상품권 구매시 상시 3% 할인",
-    "신청 기간: 상시신청"
+    "경상북도 성주군에서 지역화폐 성주사랑상품권 구매 고객을 대상으로 지원사업을 운영합니다.",
+    "성주사랑상품권 구매 시 상시 3% 할인 혜택을 제공하며 특별할인기간에는 10~12% 할인이 적용됩니다.",
+    "신청방법은 방문 구매 또는 어플 '지역상품권CHAK'을 이용한 온라인 구매로 진행됩니다."
   ],
   "title": "지역화폐(성주사랑상품권)",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 예천군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,27 @@
     "headline": "임가들의 임산물 생산 및 가공 장비 등 시설 지원"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "사업신청서 및 사업계획서",
+    "농업(임업) 경영체",
+    "견적서"
+  ],
   "eligibility": [
     "임업인 등"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "9b8ebd29c61e769c",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임산물소득증대지원",
   "howToApply": [
-    "방문신청"
+    "방문신청 : 사업예정지 읍면행정복지센터 산업팀 방문 신청",
+    "전자우편접수 (읍면행정복지센터 산업팀 문의)"
   ],
   "id": "gov24-523000000129",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +53,10 @@
   "sourceId": "523000000129",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 예천군에서 안내하는 지원사업입니다.",
-    "지원 내용: 임가들의 임산물 생산 및 가공 장비 등 시설 지원",
-    "신청 기간: 상시신청"
+    "경상북도 예천군에서 임가들의 임산물 생산 및 가공 장비 등 시설을 지원합니다.",
+    "지원 대상은 임업인 등입니다.",
+    "신청 기간은 상시신청입니다."
   ],
   "title": "임산물 소득증대 지원",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

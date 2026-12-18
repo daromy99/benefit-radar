@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 완주군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,25 @@
     "headline": "○ 지원대상 : 임산부 등록자"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "지원대상 : 임산부 등록자"
+  "documents": [
+    "실거주지를 확인 가능한 신분증 또는 등본",
+    "임신을 확인할 수 있는 산모수첩 또는 임신확인서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "임산부 등록자"
+  ],
+  "enrichedHash": "acdffdc210d4fdc3",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임산부건강관리지원",
   "howToApply": [
-    "방문신청"
+    "보건(지)소 방문 신청"
   ],
   "id": "gov24-472000000109",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "472000000109",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 완주군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상 : 임산부 등록자",
-    "신청 기간: 상시신청"
+    "완주군에서 임산부 등록자를 대상으로 건강관리 지원 사업을 상시 신청받습니다.",
+    "임신 1주부터 12주까지는 엽산제를, 임신 16주부터 분만 전까지는 철분제를 제공합니다.",
+    "보건(지)소에 방문하여 신분증(또는 등본)과 산모수첩(또는 임신확인서)을 제출해 신청할 수 있습니다."
   ],
   "title": "임산부 건강관리 지원",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

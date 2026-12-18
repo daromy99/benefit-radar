@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 남원시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -22,18 +22,27 @@
     "한센병 환자와 접촉이 많거나 의료취약계층 지역 거주자",
     "외국인 이주 근로자 등"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b6b4193c808b4a94",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "한센사업대상자 진료를 위한 이동진료사업, 재가 한센인 및 정착마을 한센인에 대한 지원 및 관리입니다.",
+      "q": "지원 내용에는 어떤 것이 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "한센병관리지원",
   "howToApply": [
-    "방문신청"
+    "한국한센복지협회 전북특별자치도지부 사업 수행을 통해 신청"
   ],
   "id": "gov24-470000000105",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +61,10 @@
   "sourceId": "470000000105",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 남원시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 한센사업대상자 진료를 위한 이동진료사업",
-    "신청 기간: 상시신청"
+    "남원시에서 한센병 관리 지원 사업을 상시 신청으로 진행합니다.",
+    "한센사업대상자 진료를 위한 이동진료사업과 재가 및 정착마을 한센인 지원·관리를 제공합니다.",
+    "한국한센복지협회 전북특별자치도지부가 사업을 수행합니다."
   ],
   "title": "한센병 관리 지원",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

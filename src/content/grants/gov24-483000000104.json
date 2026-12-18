@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 나주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,26 @@
     "headline": "○ 지원대상 : 다둥이 육아용품 구입비 지원 대상을 제외한 관내 출생가정 "
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신생아가 등재된 주민등록등본 (방문수령 시)"
+  ],
   "eligibility": [
+    "다둥이 육아용품 구입비 지원 대상을 제외한 관내 출생가정",
     "나주시에 출생신고를 한 출산가정"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "61cef6faad4c54c1",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "행복담은출산축하꾸러미사업",
   "howToApply": [
-    "방문신청"
+    "온라인 신청: 정부24 온라인 행복출산원스톱서비스 신청",
+    "방문신청: 출생신고 후 읍면동 행정복지센터에서 행복출산원스톱서비스 신청서 작성"
   ],
   "id": "gov24-483000000104",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +54,10 @@
   "sourceId": "483000000104",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 나주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상 : 다둥이 육아용품 구입비 지원 대상을 제외한 관내 출생가정 ",
-    "신청 기간: 상시신청"
+    "나주시는 관내 출생가정을 대상으로 행복담은 출산축하꾸러미 사업을 지원합니다.",
+    "다둥이 육아용품 구입비 지원 대상은 제외되며 10만원 상당의 출산축하선물이 택배 배송됩니다.",
+    "정부24 온라인 또는 읍면동 행정복지센터 방문을 통해 신청할 수 있습니다."
   ],
   "title": "행복담은 출산축하꾸러미 사업",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

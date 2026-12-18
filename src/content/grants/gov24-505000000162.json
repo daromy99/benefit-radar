@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 경주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,24 @@
     "headline": "경주시에 주소를 두고 임산부 등록을 하는 경우 임신축하용품 1회 지원"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "경주시에 주소를 두고 임산부 등록을 하는 경우 임신축하용품 1회 지원"
+  "documents": [
+    "임신확인서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "경주시에 주소를 두고 임산부 등록을 하는 경우"
+  ],
+  "enrichedHash": "e21d80da53dcb875",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임신축하용품지원",
   "howToApply": [
-    "방문신청"
+    "임신확인서 지참하여 보건소 방문 신청"
   ],
   "id": "gov24-505000000162",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +52,10 @@
   "sourceId": "505000000162",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 경주시에서 안내하는 지원사업입니다.",
-    "지원 내용: 경주시에 주소를 두고 임산부 등록을 하는 경우 임신축하용품 1회 지원",
-    "신청 기간: 상시신청"
+    "경상북도 경주시는 임신축하용품 지원 사업을 상시신청으로 운영합니다.",
+    "경주시에 주소를 두고 임산부 등록을 하는 경우 임신축하용품을 1회 지원합니다.",
+    "임신확인서를 지참하여 보건소에 방문하여 신청할 수 있습니다."
   ],
   "title": "임신축하용품 지원",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

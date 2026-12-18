@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 봉화군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,33 @@
     "headline": "○ 지역 내 거주하는 모든 장애인에게 점심급식 제공"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "봉화군 관내 등록 장애인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7a5451209c7d703e",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "점심시간은 11시50분부터 12시50분까지 운영됩니다.",
+      "q": "점심시간은 언제인가요?"
+    },
+    {
+      "a": "1식 1,500원 자부담이 있습니다.",
+      "q": "자부담 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인복지센터행복한급식소",
   "howToApply": [
-    "방문신청"
+    "경북지체장애인협회 봉화군지회 방문 신청"
   ],
   "id": "gov24-524000000103",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +59,10 @@
   "sourceId": "524000000103",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 봉화군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지역 내 거주하는 모든 장애인에게 점심급식 제공",
-    "신청 기간: 상시신청"
+    "봉화군 관내에 거주하는 등록 장애인을 대상으로 점심급식을 지원합니다.",
+    "점심시간은 11시 50분부터 12시 50분까지 운영되며 상시 신청이 가능합니다.",
+    "급식 이용 시 1식당 1,500원의 자부담이 발생합니다."
   ],
   "title": "장애인 복지센터 행복한 급식소",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

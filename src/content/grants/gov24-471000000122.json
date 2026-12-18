@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 김제시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,26 @@
     "headline": "○ 관내 임산부 및 영유아 대상자에게 영양제, 보습제 지원 등"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "임신확인서 또는 산모수첩 (임산부 등록 시)",
+    "출생증명서 또는 주민등록등본 (영유아 등록 시)"
+  ],
   "eligibility": [
     "관내 임산부 및 영유아 가정"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c4e33a8aee29e9c1",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임산부및영유아건강관리지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "온라인 및 방문신청"
   ],
   "id": "gov24-471000000122",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +54,10 @@
   "sourceId": "471000000122",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 김제시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 관내 임산부 및 영유아 대상자에게 영양제, 보습제 지원 등",
-    "신청 기간: 상시신청"
+    "전북특별자치도 김제시에서 임산부 및 영유아 건강관리를 지원합니다.",
+    "관내 임산부 및 영유아 가정 대상자에게 영양제와 보습제 등을 지원합니다.",
+    "신청은 상시 가능하며 온라인 및 방문을 통해 신청할 수 있습니다."
   ],
   "title": "임산부 및 영유아 건강관리 지원",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

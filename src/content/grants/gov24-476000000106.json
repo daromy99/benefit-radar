@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 임실군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,18 +18,27 @@
   "eligibility": [
     "관내 축산업 등록·허가 농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "35a6052c0359601d",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "보조 40%, 자담 60%입니다.",
+      "q": "지원 비율은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "축산환경개선",
   "howToApply": [
-    "방문신청"
+    "관할 주소지 읍·면사무소 방문 신청"
   ],
   "id": "gov24-476000000106",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +57,10 @@
   "sourceId": "476000000106",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 임실군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 축산업등록허가농가에 악취저감시설 지원",
-    "신청 기간: 상시신청"
+    "임실군 관내 축산업 등록·허가 농가를 대상으로 악취저감시설을 지원합니다.",
+    "지원 형태는 보조 40%, 자담 60%로 구성됩니다.",
+    "신청 기간은 상시 신청이며, 관할 주소지 읍·면사무소에 방문하여 신청할 수 있습니다."
   ],
   "title": "축산 환경개선",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

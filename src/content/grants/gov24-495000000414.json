@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 무안군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,26 @@
     "headline": "\"○ 관내 초등학교 1학년, 4학년 대상으로 연 최대 4만원 치과의료비 지원"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "초등학생 및 저소득층 아동 치과주치의 의료비 지원사업신청서",
+    "저소득층 증빙자료"
+  ],
   "eligibility": [
+    "관내 초등학교 1학년, 4학년",
     "관내 기초생활수급 및 차상위계층 초등학생"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "9ffa0059f485f726",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "초등학생및저소득층아동치과주치의의료비지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청 (치과진료 전 보건소 신청)"
   ],
   "id": "gov24-495000000414",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +52,10 @@
   "sourceId": "495000000414",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 무안군에서 안내하는 지원사업입니다.",
-    "지원 내용: \"○ 관내 초등학교 1학년, 4학년 대상으로 연 최대 4만원 치과의료비 지원",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시 무안군에서 초등학생 및 저소득층 아동 치과주치의 의료비 지원 사업을 상시 신청받습니다.",
+    "관내 초등학교 1학년, 4학년을 대상으로 연 최대 4만원의 치과의료비를 지원합니다.",
+    "관내 기초생활수급 및 차상위계층 초등학생에게는 초등학교 졸업시까지 연 최대 10만원의 치과의료비를 지원합니다."
   ],
   "title": "초등학생 및 저소득층 아동 치과주치의 의료비 지원",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

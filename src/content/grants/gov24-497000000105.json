@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 영광군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,29 @@
     "headline": "○ 난임 시술비 시술별 30~150만원 이내 지원"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "난임시술 본인부담금 지원 신청서",
+    "원외약품처방전과 영수증",
+    "시술확인서",
+    "진료비세부내역서 및 진료비 영수증",
+    "입금통장사본",
+    "행정정보공동이용동의서"
+  ],
   "eligibility": [
     "시술시작일 기준 1년전부터 부인의 주민등록주소가 영광군인자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "802e39a4186902b5",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "난임부부시술비본인부담금지원추가",
   "howToApply": [
-    "방문신청"
+    "영광군청 인구교육정책실 방문신청"
   ],
   "id": "gov24-497000000105",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +55,10 @@
   "sourceId": "497000000105",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 영광군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 난임 시술비 시술별 30~150만원 이내 지원",
-    "신청 기간: 상시신청"
+    "영광군은 난임부부 시술비 본인부담금 지원 사업을 상시 신청으로 받고 있습니다.",
+    "난임 시술비는 시술별 30~150만원 이내로 지원됩니다.",
+    "시술시작일 기준 1년 전부터 부인의 주민등록주소가 영광군인 자를 대상으로 합니다."
   ],
   "title": "난임부부 시술비 본인부담금 지원(추가)",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

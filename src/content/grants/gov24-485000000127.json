@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 담양군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,23 +16,27 @@
     "headline": "○ 저소득, 독거노인 중 만성질환자, 장애인, 중증질환자 등 건강관리가 필요한 주민을 대상으로 방문건강관리 서비스 제공"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "서비스 참여 및 개인정보 처리 동의서",
+    "주민등록등본(공무원 확인 가능 서류)",
+    "방문건강관리 가구조사표(공무원 확인 가능 서류)"
+  ],
   "eligibility": [
     "담양군 관내 65세 이상 기초수급자/차상위/독거노인 중 건강위험군",
-    "노인건강검진비 지원 : 65세 이상 기초수급권자(예산범위내)"
+    "노인건강검진비 지원의 경우 65세 이상 기초수급권자(예산범위내)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "fa26f849d94e310b",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "방문건강관리지원",
   "howToApply": [
-    "방문신청"
+    "보건소 방문보건팀 문의 후 방문 신청"
   ],
   "id": "gov24-485000000127",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +55,10 @@
   "sourceId": "485000000127",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 담양군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 저소득, 독거노인 중 만성질환자, 장애인, 중증질환자 등 건강관리가 필요한 주민을 대상으로 방문건강관리 서비스 제공",
-    "신청 기간: 상시신청"
+    "담양군 거주 주민을 대상으로 방문건강관리 서비스를 제공합니다.",
+    "저소득, 독거노인 중 만성질환자, 장애인, 중증질환자 등을 지원합니다.",
+    "65세 이상 기초수급권자 등을 대상으로 노인건강검진비를 지원합니다."
   ],
   "title": "방문건강관리 지원",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

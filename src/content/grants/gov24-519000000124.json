@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 청도군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,28 @@
     "headline": "○ 민속채소, 양채류 생산기반지원 - 사업내용 : 내재형하우스설치, 하우스 자동개폐기, PO장기성필름, 이동식저온저장고, 스프링쿨러(노지용) 등 지원 - 지원조건 : 보조 50%, 자부담 50%"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "민속채소·양채류 재배농가, 공선출하조직, 농업법인 등"
+  "documents": [
+    "신청서",
+    "견적서",
+    "농업경영체등록확인서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "민속채소·양채류 재배농가",
+    "공선출하조직",
+    "농업법인 등"
+  ],
+  "enrichedHash": "ab4bcef5ee13118a",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "민속채소및양채류육성지원사업",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "주소지 관할 읍면동 주민센터 방문 신청"
   ],
   "id": "gov24-519000000124",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +54,10 @@
   "sourceId": "519000000124",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 청도군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 민속채소, 양채류 생산기반지원 - 사업내용 : 내재형하우스설치, 하우스 자동개폐기, PO장기성필름, 이동식저온저장고, 스프링쿨러(노지용) 등 지원 - 지원조건 : 보조 50%, 자부담 50%",
-    "신청 기간: 상시신청"
+    "경상북도 청도군에서 민속채소 및 양채류 재배농가 등을 대상으로 생산기반을 지원합니다.",
+    "지원 내용은 내재형하우스 설치, 하우스 자동개폐기, PO장기성필름, 이동식저온저장고, 스프링쿨러 등으로 보조 50%, 자부담 50%의 조건입니다.",
+    "신청은 상시로 주소지 관할 읍면동 주민센터에 방문하여 할 수 있습니다."
   ],
   "title": "민속채소 및 양채류 육성지원사업",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

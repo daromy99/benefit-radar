@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 완도군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,33 @@
     "headline": "○ 영양제(오메가3) 1통 지원(출산 후 2개월분)"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "주민등록등본"
+  ],
   "eligibility": [
     "주민등록상 완도군에 주소를 둔 임신부"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a43d7b9716b60bd0",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "영양제(오메가3) 1통(출산 후 2개월분)을 지원합니다.",
+      "q": "지원받는 영양제는 무엇이며 양은 얼마나 되나요?"
+    },
+    {
+      "a": "읍면보건지소에 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임신부영양제지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청 (접수처: 읍면보건지소)"
   ],
   "id": "gov24-499000000134",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +59,10 @@
   "sourceId": "499000000134",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 완도군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 영양제(오메가3) 1통 지원(출산 후 2개월분)",
-    "신청 기간: 상시신청"
+    "완도군에 주소를 둔 임신부를 대상으로 영양제(오메가3) 1통을 지원합니다.",
+    "신청 기간은 상시신청이며, 주민등록등본을 지참하여 방문 신청하면 됩니다.",
+    "지원 물품인 오메가3는 출산 후 2개월분에 해당합니다."
   ],
   "title": "임신부 영양제 지원",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

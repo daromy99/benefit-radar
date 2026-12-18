@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 구미시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,26 +16,25 @@
     "headline": "○ 복지관 회원 셔틀버스 이용"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "구비서류 없음"
+  ],
   "eligibility": [
     "노인종합복지관 회원",
-    "셔틀버스 복지관 회원,",
-    "급식비지원",
-    "만65세 이상",
-    "기초수급자"
+    "급식비지원: 만 65세 이상"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5ef4a1d052d5aa67",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "복지관이용편의증진지원셔틀버스운영경로식당운영",
   "howToApply": [
-    "방문신청"
+    "노인종합복지관 방문 신청"
   ],
   "id": "gov24-508000000678",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +53,10 @@
   "sourceId": "508000000678",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 구미시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 복지관 회원 셔틀버스 이용",
-    "신청 기간: 상시신청"
+    "경상북도 구미시에서 복지관 이용편의 증진 지원사업을 상시신청으로 진행합니다.",
+    "노인종합복지관 회원을 대상으로 셔틀버스 이용 및 만 65세 이상 어르신에게 2,000원의 급식비를 지원합니다.",
+    "노인종합복지관에 방문하여 신청할 수 있습니다."
   ],
   "title": "복지관 이용편의 증진 지원(셔틀버스 운영, 경로식당 운영)",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

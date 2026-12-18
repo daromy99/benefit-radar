@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 영암군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,36 @@
     "headline": "○ 신생아 출산용품 지원"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "관내 등록거주중인 난임부부, 임산부, 신생아 출산가정"
+  "documents": [
+    "주민등록등본",
+    "임신확인서 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "관내 등록거주중인 난임부부",
+    "관내 등록거주중인 임산부",
+    "관내 등록거주중인 신생아 출산가정"
+  ],
+  "enrichedHash": "6c61a3481c220c74",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "신생아 출산용품 지원, 난임 진단 검진비 지원, 출생아 종량제봉투 지원(20리터), 임부 산전 검진비(초음파 등)지원, 모유유축기 소모품 세트 대여, 임산부 및 영유아 건강관리 약품 및 소모품 제공을 지원합니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "모자보건건강지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 보건소 방문 신청"
   ],
   "id": "gov24-494000000116",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "494000000116",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 영암군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 신생아 출산용품 지원",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시 영암군에서 관내 등록 거주 중인 난임부부, 임산부, 신생아 출산가정을 대상으로 모자보건 건강 지원사업을 상시 신청받습니다.",
+    "신생아 출산용품 및 종량제봉투 지원, 난임 진단 검진비, 임부 산전 검진비, 모유유축기 소모품 세트 대여 등을 지원합니다.",
+    "거주지 관할 보건소에 방문하여 주민등록등본, 임신확인서 등 구비서류를 지참하여 신청할 수 있습니다."
   ],
   "title": "모자보건 건강 지원",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

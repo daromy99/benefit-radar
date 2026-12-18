@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 포항시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,23 +14,37 @@
     "headline": "o 어가도우미 지원사업"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "ㅇ 사업 지원 대상자격을 갖춘 어업경영체(신청인 : 어업경영체에 등록된 경영주)로 경영주 및 경영주외 어업인을 대상으로 함.",
-    "제외대상 : 어업경영체에 등록된 어업법인의 경영주 및 경영주외 어업인 중 어업활동을 하지 않는 자(출하·유통·가공·판매·수출활동으로 고용된 자)는 제외"
+  "documents": [
+    "질병, 출산 등을 증빙할 수 있는 서류",
+    "허가내역 등"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "eligibility": [
+    "사업 지원 대상자격을 갖춘 어업경영체(신청인 : 어업경영체에 등록된 경영주)",
+    "경영주 및 경영주외 어업인"
+  ],
+  "enrichedHash": "d7e7930594a528f5",
+  "exclusions": [
+    "어업경영체에 등록된 어업법인의 경영주 및 경영주외 어업인 중 어업활동을 하지 않는 자(출하·유통·가공·판매·수출활동으로 고용된 자)"
+  ],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "가구당 연간 30일 이내(단, 임산부 및 출산의 경우 60일 이내)입니다.",
+      "q": "지원 기간은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "취약어가인력지원어가도우미지원",
   "howToApply": [
-    "방문신청"
+    "포항시청 어촌활력과 방문신청"
   ],
   "id": "gov24-502000000227",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -49,10 +63,10 @@
   "sourceId": "502000000227",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 포항시에서 안내하는 지원사업입니다.",
-    "지원 내용: o 어가도우미 지원사업",
-    "신청 기간: 상시신청"
+    "경상북도 포항시에서 사고나 질병 등으로 영어활동이 곤란한 어업인을 대신할 어가도우미 임금을 지원합니다.",
+    "신청 기간은 상시신청입니다.",
+    "가구당 연간 30일 이내(단, 임산부 및 출산의 경우 60일 이내)로 지원합니다."
   ],
   "title": "취약어가 인력지원(어가도우미 지원)",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

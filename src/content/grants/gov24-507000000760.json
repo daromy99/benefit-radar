@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 안동시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,24 +16,38 @@
     "headline": "○ 임신 중 신경관결손 및 빈혈 예방을 위하여 주수별 맞춤 엽산제(최대 3개월분), 철분제(최대 6개월분) 지원"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "산모수첩 또는 임신확인서"
+  ],
   "eligibility": [
     "안동시에 주소를 둔 모든 산모 중 관내 등록된 임산부",
-    "엽산제 : 임신일~16주",
-    "철분제 : 임신 16주~출산 전(최대 6개월)"
+    "엽산제: 임신일~16주",
+    "철분제: 임신 16주~출산 전(최대 6개월)",
+    "생후 3개월 ~ 12개월 영아"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "17b31f5f0d7adb03",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "임산부 주수별 맞춤 엽산제(최대 3개월분)와 철분제(최대 6개월분), 생후 3개월~12개월 영아 대상 정장제(2개월분)를 지원합니다.",
+      "q": "어떤 영양제를 지원받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임산부및영유아영양제지원",
   "howToApply": [
-    "방문신청"
+    "방문신청: 주민등록 주소지 관할 읍면동 행정복지센터 또는 관할 보건소 방문",
+    "온라인신청: 정부24 접속 후 공인인증서 본인인증하여 신청"
   ],
   "id": "gov24-507000000760",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +66,10 @@
   "sourceId": "507000000760",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 안동시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 임신 중 신경관결손 및 빈혈 예방을 위하여 주수별 맞춤 엽산제(최대 3개월분), 철분제(최대 6개월분) 지원",
-    "신청 기간: 상시신청"
+    "안동시 거주 관내 등록 임산부와 영유아를 대상으로 영양제를 지원합니다.",
+    "임산부에게는 엽산제와 철분제를, 생후 3개월부터 12개월 영아에게는 정장제를 지원합니다.",
+    "방문 신청 또는 정부24 온라인을 통해 상시 신청할 수 있습니다."
   ],
   "title": "임산부 및 영유아 영양제 지원",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

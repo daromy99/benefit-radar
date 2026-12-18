@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 예천군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,35 @@
     "headline": "○ 대상 : 주민등록상 관내 주소를 둔 임신부 등록자"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "임신확인서 또는 산모수첩",
+    "주민등록등본"
+  ],
   "eligibility": [
     "주민등록상 관내 주소를 둔 임신부 등록자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "25f0c062f4415a86",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "임신초기~12주는 엽산제 2개월분, 16주 이상은 철분제 5개월분을 지원합니다.",
+      "q": "어떤 영양제를 지원받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임신부영양제지원",
   "howToApply": [
-    "방문신청"
+    "정부24(www.gov.kr)를 통한 온라인 신청",
+    "관할 보건소 방문 신청"
   ],
   "id": "gov24-523000000173",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +61,10 @@
   "sourceId": "523000000173",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 예천군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 대상 : 주민등록상 관내 주소를 둔 임신부 등록자",
-    "신청 기간: 상시신청"
+    "경상북도 예천군은 주민등록상 관내 주소를 둔 임신부 등록자를 대상으로 영양제를 지원합니다.",
+    "임신초기부터 12주까지는 엽산제 2개월분을, 16주 이상부터는 철분제 5개월분을 지원합니다.",
+    "신청은 정부24를 통한 온라인 신청 또는 관할 보건소 방문 신청으로 상시 가능합니다."
   ],
   "title": "임신부 영양제 지원",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

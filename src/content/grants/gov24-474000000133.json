@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 무주군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,25 @@
     "headline": "임산부 엽산제 및 철분제(각 3개월 분) 지원"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "임신확인서"
+  ],
   "eligibility": [
     "무주군에 주민등록을 둔 임산부"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4a14dcdc918bc868",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임산부영유아건강관리지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "방문 신청: 관할 읍면사무소(주민센터) 또는 거주지 관할 보건소 방문",
+    "온라인 신청: 정부24-맘편한임신 통합 서비스(https://www.gov.kr/portal/fertility.do)"
   ],
   "id": "gov24-474000000133",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "474000000133",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 무주군에서 안내하는 지원사업입니다.",
-    "지원 내용: 임산부 엽산제 및 철분제(각 3개월 분) 지원",
-    "신청 기간: 상시신청"
+    "무주군에 주민등록을 둔 임산부를 대상으로 엽산제 및 철분제를 지원합니다.",
+    "지원 물품은 각 3개월 분입니다.",
+    "상시 신청이 가능하며 방문 또는 온라인을 통해 접수할 수 있습니다."
   ],
   "title": "임산부.영유아 건강관리 지원",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

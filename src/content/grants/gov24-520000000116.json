@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 고령군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,31 @@
     "headline": "○ 축산농가(한우, 한돈, 낙우) 톱밥 지원"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "보조사업시 정산서류",
+    "청구서",
+    "정산보고서",
+    "세금계산서",
+    "통장사본",
+    "납품서",
+    "견적서",
+    "사업자등록증"
+  ],
   "eligibility": [
     "고령군 관내 주민등록주소지를 둔 축산업을 하는 농가 및 법인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "1cf3952fd85f0ebf",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "축산농가톱밥지원",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 읍면동 주민센터 방문 신청"
   ],
   "id": "gov24-520000000116",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +59,10 @@
   "sourceId": "520000000116",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 고령군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 축산농가(한우, 한돈, 낙우) 톱밥 지원",
-    "신청 기간: 상시신청"
+    "경상북도 고령군에서 축산농가를 대상으로 톱밥을 지원합니다.",
+    "고령군 관내에 주민등록주소지를 두고 축산업을 하는 농가 및 법인이 신청할 수 있습니다.",
+    "주소지 관할 읍면동 주민센터에 방문하여 상시 신청이 가능합니다."
   ],
   "title": "축산농가 톱밥 지원",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

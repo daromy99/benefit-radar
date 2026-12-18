@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 나주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,33 @@
     "headline": "① 13세 이하 어린이: 어린이 국가필수 예방접종 지원 "
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "나주시에 주소를 둔 나주시민"
+  "documents": [
+    "성인 B형간염: 항체 미형성 결과지 1부",
+    "대상포진: 주민등록초본 1부(나주시 1년 이상 거주 확인용)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "나주시에 주소를 둔 나주시민",
+    "13세 이하 어린이",
+    "65세 이상 어르신",
+    "국가(지자체) 지정 대상",
+    "19세 이상 나주 시민 (1개월 이내 B형간염 항체 없다는 결과지 지참, 나주시 보건(지)소에서 접종 이력 없는 사람에 한해 지원)",
+    "50세 이상 나주 시민 (나주시 1년 이상 거주자)"
+  ],
+  "enrichedHash": "66988f97bbbdd46e",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "예방접종지원",
   "howToApply": [
-    "방문신청"
+    "성인 B형간염: 보건소, 보건지소에서만 무료로 접종가능 (1개월 이내의 혈액검사 결과지 지참)",
+    "대상포진: 보건소, 보건지소에서만 접종가능(유료)",
+    "13세 이하 어린이: 위탁의료기관, 보건소에서 접종가능",
+    "65세 이상 어르신: 위탁의료기관, 보건(지)소에서 접종가능"
   ],
   "id": "gov24-483000000117",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +59,10 @@
   "sourceId": "483000000117",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 나주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ① 13세 이하 어린이: 어린이 국가필수 예방접종 지원 ",
-    "신청 기간: 상시신청"
+    "나주시는 나주시민을 대상으로 예방접종 지원 사업을 상시 신청받습니다.",
+    "지원 대상은 13세 이하 어린이, 65세 이상 어르신, 국가 지정 대상, 19세 이상 및 50세 이상 나주시민입니다.",
+    "대상별로 지정된 기관에 방문하여 신청 및 접종을 진행할 수 있습니다."
   ],
   "title": "예방접종 지원",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

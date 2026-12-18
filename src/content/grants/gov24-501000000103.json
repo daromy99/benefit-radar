@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 신안군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,27 @@
     "headline": "○ 신안쌀 지원"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "해당 면 주민, 기초수급자, 차상위 계층 등"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "해당 면 주민",
+    "기초수급자",
+    "차상위 계층 등"
+  ],
+  "enrichedHash": "e22f94566982f2bb",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "정주여건개선쌀지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "해당 면사무소 주민센터에 신청"
   ],
   "id": "gov24-501000000103",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +53,10 @@
   "sourceId": "501000000103",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 신안군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 신안쌀 지원",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시 신안군에서 정주여건 개선을 위한 쌀 지원 사업을 진행합니다.",
+    "신청 기간은 상시 신청으로 운영됩니다.",
+    "해당 면 주민, 기초수급자, 차상위 계층 등을 대상으로 지원합니다."
   ],
   "title": "정주여건 개선 (쌀)지원",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

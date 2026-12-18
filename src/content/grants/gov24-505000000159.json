@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 경주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,34 @@
     "headline": "영구적 불임이 예상되어 가임력 보존이 필요한 남녀(결혼여부 무관)에게 생식세포 냉동·보존비 1회 지원 (여성 최대 200만원, 남성 최대 30만원)"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "영구적 불임 예상 진단을 받고 가임력보존을 필요로 하는 남녀"
+  "documents": [
+    "영구 불임 예상 진단서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "영구적 불임 예상 진단을 받고 가임력 보존을 필요로 하는 남녀 (결혼 여부 무관)"
+  ],
+  "enrichedHash": "2ea2360e057f61a5",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "생식세포 냉동·보존비를 1회 지원하며 여성 최대 200만 원, 남성 최대 30만 원입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "영구적불임예상생식세포동결보존지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "영구 불임 예상 진단서 지참"
   ],
   "id": "gov24-505000000159",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +60,10 @@
   "sourceId": "505000000159",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 경주시에서 안내하는 지원사업입니다.",
-    "지원 내용: 영구적 불임이 예상되어 가임력 보존이 필요한 남녀(결혼여부 무관)에게 생식세포 냉동·보존비 1회 지원 (여성 최대 200만원, 남성 최대 30만원)",
-    "신청 기간: 상시신청"
+    "경상북도 경주시에서 영구적 불임이 예상되는 남녀를 대상으로 생식세포 동결보존비를 지원합니다.",
+    "결혼 여부와 무관하게 생식세포 냉동 및 보존비를 1회 지원하며, 여성은 최대 200만 원, 남성은 최대 30만 원까지 지원받을 수 있습니다.",
+    "2025년 4월 이후 사업 개시 예정이며 상세 내용이 미확정 상태이므로 유선 연락이 필요합니다."
   ],
   "title": "영구적 불임예상 생식세포 동결보존 지원",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

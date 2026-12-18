@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 순창군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,34 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "현재 방치중인 폐축사 보유 농가, 무허가 축사 적법화 포기 농가 등"
+    "현재 방치중인 폐축사 보유 농가",
+    "무허가 축사 적법화 포기 농가 등"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "ed3598523e4c0107",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "756만 원이며 보조 70%, 자담 30%입니다.",
+      "q": "지원 금액과 비율은 어떻게 되나요?"
+    },
+    {
+      "a": "거주지 관할 읍면동 주민센터에 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "폐축사지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터에 방문하여 신청합니다."
   ],
   "id": "gov24-477000000136",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +62,10 @@
   "sourceId": "477000000136",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 순창군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 현재 미사용 축사, 노후된 축사 철거를 통한 쾌적한 농촌 생활환경 조성",
-    "신청 기간: 상시신청"
+    "전북특별자치도 순창군에서 미사용 및 노후 폐축사 철거를 지원합니다.",
+    "방치된 폐축사나 무허가 축사 적법화 포기 농가가 신청할 수 있습니다.",
+    "지원금은 756만 원이며, 보조 70%, 자담 30% 조건으로 상시 신청이 가능합니다."
   ],
   "title": "폐축사 지원",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

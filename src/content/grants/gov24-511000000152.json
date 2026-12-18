@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 상주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,24 @@
     "headline": "○ 65세이상 기초생활수급자 대상포진 무료 예방접종"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "상주시 65세이상 시민 중 기초생활수급자"
+  "documents": [
+    "신분증"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "상주시 65세 이상 시민 중 기초생활수급자"
+  ],
+  "enrichedHash": "0406bd11db7f01c5",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "대상포진무료예방접종",
   "howToApply": [
-    "방문신청"
+    "상주시보건소 예방접종실 및 관내 위탁의료기관 방문"
   ],
   "id": "gov24-511000000152",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +50,10 @@
   "sourceId": "511000000152",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 상주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 65세이상 기초생활수급자 대상포진 무료 예방접종",
-    "신청 기간: 상시신청"
+    "상주시는 65세 이상 기초생활수급자를 대상으로 대상포진 무료 예방접종을 지원합니다.",
+    "신청 기간은 상시 신청입니다.",
+    "신분증을 지참하여 상주시보건소 예방접종실 및 관내 위탁의료기관을 방문하면 됩니다."
   ],
   "title": "대상포진 무료 예방접종",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

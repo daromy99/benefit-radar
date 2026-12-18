@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 임실군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,37 @@
     "headline": "○ 아토피 피부염 환자로 등록된 군민에게 보습제 지원"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "진단서 1부.(최근 1개월 이내, 의료기관: 소아과, 피부과, 한의원)",
+    "입금통장사본 1부.",
+    "건강보험료 납부 확인서 1부.(최근월분 납입액)",
+    "의료급여증 또는 건강보험증 사본 1부.",
+    "주민등록등본 1부.(최근 1개월 이내)"
+  ],
   "eligibility": [
     "임실군민 중 아토피 피부염을 진단받고 등록한 대상자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e72e90283b0b1462",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "보건소(보건의료원)에 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "아토피피부염보습제지원",
   "howToApply": [
-    "방문신청"
+    "보건의료원에 방문하여 신청"
   ],
   "id": "gov24-476000000104",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +63,10 @@
   "sourceId": "476000000104",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 임실군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 아토피 피부염 환자로 등록된 군민에게 보습제 지원",
-    "신청 기간: 상시신청"
+    "임실군민 중 아토피 피부염을 진단받고 등록한 대상자에게 보습제를 지원합니다.",
+    "신청 기간은 상시신청입니다.",
+    "보건의료원에 방문하여 신청할 수 있습니다."
   ],
   "title": "아토피 피부염 보습제 지원",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

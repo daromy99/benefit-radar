@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 고창군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,32 @@
     "headline": "○ 소규모 비닐하우스 지원사업"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "사업신청서",
+    "개인정보제공동의서",
+    "농업경영체등록확인서 (공무원 확인가능 서류)"
+  ],
   "eligibility": [
     "소규모 비닐하우스를 설치하고자 하는 고창군 관내 거주 농업인 등"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "2f767db92fd6ee3d",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "원예작물활성화지원",
   "howToApply": [
-    "방문신청"
+    "지원신청서를 작성합니다.",
+    "해당지역 읍면사무소에 방문하여 제출합니다."
   ],
   "id": "gov24-478000000117",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +58,10 @@
   "sourceId": "478000000117",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 고창군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 소규모 비닐하우스 지원사업",
-    "신청 기간: 상시신청"
+    "고창군에서 원예작물 활성화를 위한 다양한 지원사업을 진행합니다.",
+    "소규모 비닐하우스를 설치하려는 고창군 관내 거주 농업인 등이 신청할 수 있습니다.",
+    "신청은 상시 가능하며 읍면사무소에 방문하여 접수할 수 있습니다."
   ],
   "title": "원예작물 활성화 지원",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

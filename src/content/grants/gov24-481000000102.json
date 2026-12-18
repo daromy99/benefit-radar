@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 여수시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,25 @@
     "headline": "○ 사 업 량 : 주 1회(연간 50회) / 요구르트 2개 "
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "없음(주민등록 등 공부상으로 홀로사는 노인 확인)"
+  ],
   "eligibility": [
     "노인맞춤돌봄서비스 대상자(4,617명)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f12450b691ab9790",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "홀로사는노인안부살피기",
   "howToApply": [
-    "직접입력"
+    "개인 신청절차 없음",
+    "노인맞춤돌봄서비스 대상자 자동 연계"
   ],
   "id": "gov24-481000000102",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "481000000102",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 여수시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 사 업 량 : 주 1회(연간 50회) / 요구르트 2개 ",
-    "신청 기간: 상시신청"
+    "홀로 사는 어르신의 안부를 살피기 위한 지원사업입니다.",
+    "노인맞춤돌봄서비스 대상자를 대상으로 주 1회 요구르트 등을 지원합니다.",
+    "별도의 개인 신청 절차 없이 자동으로 연계됩니다."
   ],
   "title": "홀로사는 노인 안부살피기",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

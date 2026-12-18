@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 강진군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,25 @@
     "headline": "○ 명절 위문품 지급, 시설 아동 결연금 지원"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "아동복지시설 및 시설 아동"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "아동복지시설",
+    "시설 아동"
+  ],
+  "enrichedHash": "e9624c11b2f2838a",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "아동복지시설위문및결연",
   "howToApply": [
-    "신청불필요"
+    "개인신청절차없음"
   ],
   "id": "gov24-492000000122",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +51,10 @@
   "sourceId": "492000000122",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 강진군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 명절 위문품 지급, 시설 아동 결연금 지원",
-    "신청 기간: 상시신청"
+    "아동복지시설과 시설 아동을 대상으로 명절 위문품과 결연금을 지원합니다.",
+    "신청기간은 상시신청입니다.",
+    "개인신청절차는 없습니다."
   ],
   "title": "아동복지시설 위문 및 결연",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

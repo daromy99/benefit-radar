@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 상주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,25 @@
     "headline": "○ 관내 당뇨합병증 위탁의료기관 안저검진비용 지급"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "보건소 등록 방문대상자 중 당뇨병 투약자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f53179cfb1a75b93",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "당뇨합병증예방지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "보건소, 보건지소, 보건진료소 방문하여 안저검사 무료쿠폰 발급"
   ],
   "id": "gov24-511000000108",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +51,10 @@
   "sourceId": "511000000108",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 상주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 관내 당뇨합병증 위탁의료기관 안저검진비용 지급",
-    "신청 기간: 상시신청"
+    "상주시는 관내 당뇨합병증 위탁의료기관에서 안저검진비용을 지급합니다.",
+    "신청 기간은 상시신청입니다.",
+    "방문 신청을 통해 보건소, 보건지소, 보건진료소에서 안저검사 무료쿠폰을 발급받을 수 있습니다."
   ],
   "title": "당뇨합병증 예방 지원",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

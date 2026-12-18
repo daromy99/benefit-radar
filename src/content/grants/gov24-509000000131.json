@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 영주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,27 @@
     "headline": "유모차, 보행기 등 출산 육아용품 무료 대여코너 운영"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "영주시에 주소를 두고 36개월 미만 아기를 둔 가정"
+  "documents": [
+    "신분증",
+    "관내 거주 증명서(주민등록등본 등)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "영주시에 주소를 둔 가정",
+    "36개월 미만 아기를 둔 가정"
+  ],
+  "enrichedHash": "ad5869d2a20d0fe4",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "육아용품대여실운영",
   "howToApply": [
-    "방문신청"
+    "신분증 및 주민등록등본 등 관내 거주 증명서를 지참합니다.",
+    "방문하여 신청합니다."
   ],
   "id": "gov24-509000000131",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +55,10 @@
   "sourceId": "509000000131",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 영주시에서 안내하는 지원사업입니다.",
-    "지원 내용: 유모차, 보행기 등 출산 육아용품 무료 대여코너 운영",
-    "신청 기간: 상시신청"
+    "경상북도 영주시에서 육아용품 대여실을 상시 운영합니다.",
+    "영주시에 주소를 두고 36개월 미만 아기를 둔 가정에 유모차, 보행기 등을 무료로 대여합니다.",
+    "신분증과 관내 거주 증명서를 지참하여 방문 신청할 수 있습니다."
   ],
   "title": "육아용품 대여실 운영",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

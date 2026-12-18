@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 영광군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,18 +18,27 @@
   "eligibility": [
     "원하는 사람 누구나"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "423485d3a69066b0",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "결핵검진(흉부엑스선 및 객담검사) 및 잠복결핵검사 등 결핵 검진을 지원합니다.",
+      "q": "어떤 검사를 지원받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "결핵검진및진단지원",
   "howToApply": [
-    "신청불필요"
+    "관할 보건소 방문 접수 후 검사"
   ],
   "id": "gov24-497000000113",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +57,10 @@
   "sourceId": "497000000113",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 영광군에서 안내하는 지원사업입니다.",
-    "지원 내용: 결핵검진(흉부엑스선 및 객담검사) 및 잠복결핵검사 등 결핵 검진",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시 영광군에서 결핵검진 및 진단지원 사업을 상시신청으로 진행합니다.",
+    "지원대상은 원하는 사람 누구나 해당됩니다.",
+    "관할 보건소에 방문 접수 후 결핵검진을 받으실 수 있습니다."
   ],
   "title": "결핵검진 및 진단지원",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

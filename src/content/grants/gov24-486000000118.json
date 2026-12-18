@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 곡성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,18 +18,27 @@
   "eligibility": [
     "만 30세 이상 고혈압, 당뇨병 환자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "ff15a5bbc6159c7f",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "연 1회 5만원 이하 검사비를 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "고혈압당뇨합병증검사검사비지원",
   "howToApply": [
-    "방문신청"
+    "관할 보건소 방문 신청"
   ],
   "id": "gov24-486000000118",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +57,10 @@
   "sourceId": "486000000118",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 곡성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 관내 30세 이상 고혈압, 당뇨병 등록 환자에게 연 1회 5만원 이하 검사비 지원",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시 곡성군에서 고혈압·당뇨 합병증 검사비를 지원합니다.",
+    "관내 30세 이상 고혈압, 당뇨병 등록 환자에게 연 1회 5만원 이하를 지원합니다.",
+    "상시 방문 신청으로 접수하며, 예산 소진 시 서비스가 종료됩니다."
   ],
   "title": "고혈압·당뇨 합병증 검사 검사비 지원",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

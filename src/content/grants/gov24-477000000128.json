@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 순창군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,23 +14,27 @@
     "headline": "○ 100세 이상자 생일상 차림"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "100세이상자",
-    "주민등록상과 실거주지가 '순창'인 자"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "100세 이상자",
+    "주민등록상과 실거주지가 '순창'인 자",
+    "주민등록지 및 실거주지가 관내인 100세 이상 어르신 (중복지원 불가)"
+  ],
+  "enrichedHash": "a68f4c35845b7ced",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "100세이상자생일상차림",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터에 방문하여 상시 신청",
+    "전년도 9월 중 지원 희망자 수요조사 실시"
   ],
   "id": "gov24-477000000128",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -49,10 +53,10 @@
   "sourceId": "477000000128",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 순창군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 100세 이상자 생일상 차림",
-    "신청 기간: 상시신청"
+    "순창군은 100세 이상 어르신을 대상으로 생일상 차림을 지원합니다.",
+    "천수패 제작, 생일상, 큰절 올리기, 중식 등이 제공됩니다.",
+    "상시로 거주지 관할 읍면동 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "100세 이상자 생일상 차림",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

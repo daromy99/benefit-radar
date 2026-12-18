@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 경산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,34 @@
     "headline": "○ 정착지원시설로부터 경산시로 전입한 북한이탈주민에게 기초생활물품을 제공"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "경산시로 전입한 북한이탈주민"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "1dd81d2102820de9",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "개인 신청절차가 없으며, 정착지원시설 또는 경산경찰서로부터 통보온 주민을 대상으로 경산경찰서 안보자문협의회가 신청합니다.",
+      "q": "개인이 직접 신청해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "북한이탈주민기초생활물품지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "북한이탈주민이 경산시로 전입할 경우 정착지원시설 또는 경산경찰서로부터 통보온 주민을 대상으로 경산경찰서 안보자문협의회가 기초물품 신청"
   ],
   "id": "gov24-513000000105",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +60,10 @@
   "sourceId": "513000000105",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 경산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 정착지원시설로부터 경산시로 전입한 북한이탈주민에게 기초생활물품을 제공",
-    "신청 기간: 상시신청"
+    "정착지원시설에서 경산시로 전입한 북한이탈주민에게 기초생활물품을 지원합니다.",
+    "지원 기준은 1세대당 100만원 이내입니다.",
+    "개인 신청 절차가 없으며 관련 기관 통보 후 관계 기관에서 신청합니다."
   ],
   "title": "북한이탈주민 기초생활 물품 지원",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 경산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,18 +18,28 @@
   "eligibility": [
     "신생아 출생일을 기준으로 부 또는 모가 경산시에 주민등록을 두고 경산시에 출생신고 한 둘째아 이상 출생아 또는 입양아"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "580a72c38f3a7f51",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "월 27,000원 이내 36회 지원 (보험사 용역 - 보장성 보험 3년납 10년 만기)입니다.",
+      "q": "지원 내용은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "둘째아이상출생아건강보험지원",
   "howToApply": [
-    "방문신청"
+    "읍면동행정복지센터에서 출생신고 시 행복출산원스톱서비스 신청",
+    "출생신고 한 날로부터 6개월 이내 개인별 신청"
   ],
   "id": "gov24-513000000366",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +58,10 @@
   "sourceId": "513000000366",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 경산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 둘째아 이상 출생아 건강보험 지원",
-    "신청 기간: 상시신청"
+    "경상북도 경산시는 둘째아 이상 출생아를 대상으로 건강보험 지원 사업을 진행합니다.",
+    "월 27,000원 이내로 36회 동안 보장성 보험이 지원됩니다.",
+    "출생신고 시 행복출산원스톱서비스로 신청하거나 출생신고일로부터 6개월 이내에 신청할 수 있습니다."
   ],
   "title": "둘째아 이상 출생아 건강보험 지원",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

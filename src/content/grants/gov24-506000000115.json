@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 김천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,34 @@
     "headline": "○ 기저귀 중형 2팩 지원"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "주민등록상 신생아를 김천시로 출생신고한 가정으로 실제 출생일로부터 현재까지 부 또는 모가 김천시에 주민등록을 두고 실제 거주하는 가정"
+  "documents": [
+    "출산서비스 통합처리 신청서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "주민등록상 신생아를 김천시로 출생신고한 가정",
+    "실제 출생일로부터 현재까지 부 또는 모가 김천시에 주민등록을 두고 실제 거주하는 가정"
+  ],
+  "enrichedHash": "3434bfd67d4132e6",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "기저귀 중형 2팩(5만 원 이하, 1회)을 지원합니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출생아가정용품지원",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 읍면동 주민센터에 방문하여 신청"
   ],
   "id": "gov24-506000000115",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +60,10 @@
   "sourceId": "506000000115",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 김천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 기저귀 중형 2팩 지원",
-    "신청 기간: 상시신청"
+    "경상북도 김천시에서 출생아 가정을 위한 가정용품 지원 사업을 상시 신청받습니다.",
+    "주민등록상 신생아를 김천시로 출생신고하고 부 또는 모가 김천시에 거주하는 가정이 대상입니다.",
+    "기저귀 중형 2팩(5만 원 이하, 1회)을 지원합니다."
   ],
   "title": "출생아 가정용품 지원",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

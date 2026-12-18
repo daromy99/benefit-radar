@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 화순군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,27 @@
     "headline": "○ 출산일 기준 부모 중 1명 이상 및 자녀가 관내 주민등록을 두고 실제 거주하고 있는 가정의 둘째아 이상 출산 여성"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "출산서비스 통합처리 신청서(읍면신청)"
+  ],
   "eligibility": [
     "출산일 기준 부모 중 1명 이상 및 자녀가 관내 주민등록을 두고 실제 거주하고 있는 가정의 둘째아 이상 출산 여성"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4ce8a9bc65a51205",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "둘째아이상출산여성산후보약지원",
   "howToApply": [
-    "신청불필요"
+    "출생신고 후 출산통합처리서비스(행복출산)를 통해 함께 신청 (해당 서비스 신청 시 별도 신청 불필요)",
+    "방문 신청: 관할 행정복지센터 방문하여 출산통합처리신청서(행복출산-지방자치단체서비스란 체크) 작성",
+    "온라인 신청: 정부24(www.gov.kr) 행복출산 메뉴 이용",
+    "읍면에서 발행한 첩약증서를 가지고 신청한의원 방문"
   ],
   "id": "gov24-490000000117",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +55,10 @@
   "sourceId": "490000000117",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 화순군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 출산일 기준 부모 중 1명 이상 및 자녀가 관내 주민등록을 두고 실제 거주하고 있는 가정의 둘째아 이상 출산 여성",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시 화순군은 둘째아 이상 출산을 한 여성에게 산후 보약을 지원합니다.",
+    "출산일 기준으로 부모 중 1명 이상과 자녀가 화순군에 주민등록을 두고 실제 거주해야 합니다.",
+    "산모 1인당 첩약 1제가 지원되며 상시로 신청할 수 있습니다."
   ],
   "title": "둘째아 이상 출산여성 산후 보약 지원",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

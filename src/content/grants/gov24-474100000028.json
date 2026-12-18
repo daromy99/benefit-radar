@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 무주군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,31 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "전입신고일 기준 1년 이전부터 타 시군구에 주민등록을 두고 있다가 관내로 전입한 세대원",
-    "※ 재전입자 중 기 지원받은 사실이 있는 경우 지원 불가",
-    "(세대당 1회에 한하여 지급)"
+    "전입신고일 기준 1년 이전부터 타 시군구에 주민등록을 두고 있다가 관내로 전입한 세대원"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "enrichedHash": "ea9257043c2035f5",
+  "exclusions": [
+    "재전입자 중 기 지원받은 사실이 있는 경우 지원 불가"
+  ],
+  "faq": [
+    {
+      "a": "세대당 1회에 한하여 20리터 종량제봉투 50장이 지급됩니다.",
+      "q": "종량제봉투는 얼마나 지급되나요?"
+    },
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전입세대종량제봉투지원",
   "howToApply": [
-    "방문신청"
+    "주소전입 시 해당 읍면행정복지센터 방문신청"
   ],
   "id": "gov24-474100000028",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +59,10 @@
   "sourceId": "474100000028",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 무주군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상 : 전입신고일 기준 1년 이전부터 타 시군구에 주민등록을 두고 있다가 관내로 전입한 세대원",
-    "신청 기간: 상시신청"
+    "무주군으로 전입한 세대를 대상으로 종량제봉투를 지원합니다.",
+    "세대당 1회에 한하여 20리터 종량제봉투 50장을 지급합니다.",
+    "주소 전입 시 해당 읍면 행정복지센터에서 방문하여 신청 및 지급받을 수 있습니다."
   ],
   "title": "무주군 전입세대 종량제봉투 지원",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 영양군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,24 @@
     "headline": "○ 영양제 연 3통 제공"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "관내 주민등록을 둔 만3세 ~ 5세 유아(36개월이상 71개월이하)"
+  "documents": [
+    "주민등록표등본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "관내 주민등록을 둔 만 3세 ~ 5세 유아 (36개월 이상 71개월 이하)"
+  ],
+  "enrichedHash": "13b87be4c88c8796",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "영유아영양제지원",
   "howToApply": [
-    "방문신청"
+    "보건소 방문 신청 (상시신청)"
   ],
   "id": "gov24-517000000110",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +52,10 @@
   "sourceId": "517000000110",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 영양군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 영양제 연 3통 제공",
-    "신청 기간: 상시신청"
+    "경상북도 영양군에서 관내 유아를 대상으로 영양제를 지원합니다.",
+    "만 3세부터 만 5세(36개월 이상 71개월 이하)의 관내 주민등록을 둔 유아가 대상입니다.",
+    "연간 3통의 영양제를 제공하며 보건소에 방문하여 상시 신청할 수 있습니다."
   ],
   "title": "영유아 영양제 지원",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

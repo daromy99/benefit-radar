@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 장성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,24 @@
     "headline": "○ 노인맞춤돌봄서비스 대상자 안부 확인 및 안부물품 전달"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "노인맞춤돌봄서비스 대상자(만 65세 이상 기초수급자, 차상위계층 또는 기초연금수급자로 유사중복사업 (장기요양급여 등) 자격에 해당되지 않은 자"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "노인맞춤돌봄서비스 대상자(만 65세 이상 기초수급자, 차상위계층 또는 기초연금수급자로 유사중복사업 자격에 해당되지 않은 자)"
+  ],
+  "enrichedHash": "362df0d180d12a9d",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "노인맞춤돌봄서비스대상자안부살피기",
   "howToApply": [
-    "방문신청"
+    "관할 읍면 행정복지센터 방문 신청"
   ],
   "id": "gov24-498000000108",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +52,10 @@
   "sourceId": "498000000108",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 장성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 노인맞춤돌봄서비스 대상자 안부 확인 및 안부물품 전달",
-    "신청 기간: 상시신청"
+    "노인맞춤돌봄서비스 대상자를 위한 안부살피기 사업이 진행됩니다.",
+    "매주 1회 이상 방문하여 안부를 확인하고 1인당 월 6천 원 상당의 유제품 및 음료 등 지원물품을 전달합니다.",
+    "상시 신청이 가능하며 관할 읍면 행정복지센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "노인맞춤돌봄서비스 대상자 안부살피기",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

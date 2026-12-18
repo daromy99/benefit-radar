@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 남원시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,36 @@
     "headline": "○ 한방난임치료비 지원"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "1년이상 자연임신이 되지 않는 남원시 주민등록 난임부부"
+  "documents": [
+    "주민등록 등본",
+    "난임진단서",
+    "한방난임치료 신청서",
+    "필요시 혼인관계 증명서 또는 가족관계 증명서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "1년 이상 자연임신이 되지 않는 남원시 주민등록 난임부부"
+  ],
+  "enrichedHash": "4f3744f256294a7d",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청이 가능합니다.",
+      "q": "언제 신청할 수 있나요?"
+    },
+    {
+      "a": "거주지 관할 보건소에 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "한방난임치료지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "거주지 관할 보건소 방문"
   ],
   "id": "gov24-470000000110",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +62,10 @@
   "sourceId": "470000000110",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 남원시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 한방난임치료비 지원",
-    "신청 기간: 상시신청"
+    "남원시 거주 난임부부를 대상으로 한방난임치료비를 지원합니다.",
+    "1년 이상 자연임신이 되지 않는 부부가 신청할 수 있습니다.",
+    "거주지 관할 보건소에 방문하여 상시 신청이 가능합니다."
   ],
   "title": "한방 난임 치료 지원",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

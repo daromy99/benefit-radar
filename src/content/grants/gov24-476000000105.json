@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 임실군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,25 @@
     "headline": "○ 무제초제 토양증진 지원 : 친환경농법의 벼재배 농가에 우렁이(유패/종패) 지원"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신청: 사업신청서",
+    "완료: 청구서, 공급확인서 및 검수조서, 세금계산서(공급업체 발행), 입금확인서, 공급사진대지, 통장사본, 사업자등록증(공급업체)"
+  ],
   "eligibility": [
     "관내 제초제 미사용 벼재배 농가 및 생산자 단체"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "6997309d816089c5",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "무제초제토양증진지원",
   "howToApply": [
-    "방문신청"
+    "관할 읍ㆍ면 주민센터 방문 신청"
   ],
   "id": "gov24-476000000105",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +51,10 @@
   "sourceId": "476000000105",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 임실군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 무제초제 토양증진 지원 : 친환경농법의 벼재배 농가에 우렁이(유패/종패) 지원",
-    "신청 기간: 상시신청"
+    "임실군에서 제초제를 사용하지 않는 벼 재배 농가 및 생산자 단체를 지원합니다.",
+    "친환경농법 벼 재배 농가에 우렁이(유패 및 종패)를 지원합니다.",
+    "신청은 관할 읍·면 주민센터를 통해 상시 방문 신청할 수 있습니다."
   ],
   "title": "무제초제 토양증진 지원",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

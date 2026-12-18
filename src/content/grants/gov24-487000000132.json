@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 구례군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,24 +14,34 @@
     "headline": "○ 여성청소년에게 위생용품 분기별로 지원"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "대상 : 구례군에 주소를 둔 여성청소년",
-    "연령 : 11세~18세로",
-    "2014년생일이 지난자 ~ 2007년 생일 전까지 (2025년 기준)"
+  "documents": [
+    "여성청소년 위생용품 지원신청서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "구례군에 주소를 둔 여성청소년",
+    "11세~18세 (2025년 기준 2014년생일이 지난자 ~ 2007년 생일 전까지)"
+  ],
+  "enrichedHash": "8663df11b77a74c6",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "연 12만원 상당의 위생용품을 분기별로 지원합니다.",
+      "q": "얼마나 지원되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "여성청소년위생용품지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "읍면사무소 방문 신청 (연중)"
   ],
   "id": "gov24-487000000132",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +60,10 @@
   "sourceId": "487000000132",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 구례군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 여성청소년에게 위생용품 분기별로 지원",
-    "신청 기간: 상시신청"
+    "구례군에 주소를 둔 11세에서 18세 사이의 여성청소년을 대상으로 위생용품을 지원합니다.",
+    "연간 12만 원 상당의 위생용품을 분기별로 지원받을 수 있습니다.",
+    "상시 신청이 가능하며 읍면사무소에 방문하여 신청할 수 있습니다."
   ],
   "title": "구례군 여성청소년 위생용품 지원",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

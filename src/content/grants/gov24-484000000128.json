@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 광양시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,26 @@
     "headline": "○ 농어촌민박 소방안전시설 지원"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "지원 신청서",
+    "농어촌민박 인허가증",
+    "견적서"
+  ],
   "eligibility": [
     "농어촌민박 사업자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "efad03dc7a575b74",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "농어촌민박소방안전시설지원",
   "howToApply": [
-    "방문신청"
+    "신청기간에 농어촌민박 소재지 읍면동사무소에 방문 신청"
   ],
   "id": "gov24-484000000128",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +54,10 @@
   "sourceId": "484000000128",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 광양시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 농어촌민박 소방안전시설 지원",
-    "신청 기간: 상시신청"
+    "광양시에서 농어촌민박 사업자를 대상으로 소방안전시설 지원사업을 상시 신청받습니다.",
+    "지원 내용은 개소당 최대 50만 원의 소방안전시설 지원입니다.",
+    "신청은 농어촌민박 소재지의 읍면동사무소에 방문하여 진행할 수 있습니다."
   ],
   "title": "농어촌민박 소방안전시설 지원",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

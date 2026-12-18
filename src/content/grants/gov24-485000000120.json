@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 담양군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,28 @@
     "headline": "○ 가정폭력 피해자 의료비 및 간병비 지원 (진료비, 약제비, 임상심리검사비 등)"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "신청서",
+    "통장사본",
+    "진료비 영수증",
+    "진료비 세부 내역서"
+  ],
   "eligibility": [
     "가정폭력피해자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "0646f7ca25ad7ca2",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "가정폭력피해자의료비지원",
   "howToApply": [
-    "방문신청"
+    "방문신청 : 담양인권지원상담소(성폭력상담소)"
   ],
   "id": "gov24-485000000120",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +54,10 @@
   "sourceId": "485000000120",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 담양군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 가정폭력 피해자 의료비 및 간병비 지원 (진료비, 약제비, 임상심리검사비 등)",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시 담양군에서 가정폭력피해자 의료비를 지원합니다.",
+    "지원 대상은 가정폭력피해자이며, 상시 신청이 가능합니다.",
+    "진료비, 약제비, 임상심리검사비 및 간병비를 지원합니다."
   ],
   "title": "가정폭력피해자 의료비 지원",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 구례군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,33 @@
     "headline": "○ 읍면사무소담당자 생일 전날 축하 떡 상자(25,000상자) 직접 전달"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신분증"
+  ],
   "eligibility": [
     "장수노인 만 90세 이상"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f366227cf9daa45b",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "신분증을 지참하여 해당 읍면사무소에 방문하여 신청할 수 있습니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장수노인생신떡지원",
   "howToApply": [
-    "정부24온라인신청||신청불필요"
+    "해당 읍면사무소 방문신청(신분증 필요)"
   ],
   "id": "gov24-487000000115",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +61,10 @@
   "sourceId": "487000000115",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 구례군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 읍면사무소담당자 생일 전날 축하 떡 상자(25,000상자) 직접 전달",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시 구례군에서 만 90세 이상 장수노인을 대상으로 생신떡을 지원합니다.",
+    "상시신청이 가능하며 읍면사무소 담당자가 생일 전날 축하 떡 상자를 직접 전달합니다.",
+    "신분증을 지참하여 해당 읍면사무소에 방문하여 신청할 수 있습니다."
   ],
   "title": "장수노인 생신떡 지원",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

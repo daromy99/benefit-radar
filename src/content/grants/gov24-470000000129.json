@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 남원시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,35 @@
     "headline": "○ 남원시 등록 예비부부, 임산부 대상 영양제(엽산제, 철분제) 지원"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "남원시 주민등록 예비부부 및 임산부"
+  "documents": [
+    "최초 임산부 등록시 임신확인서 또는 모자보건수첩"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "남원시 주민등록 예비부부",
+    "남원시 주민등록 임산부"
+  ],
+  "enrichedHash": "5800fa21eb78673f",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "건강기능식품 영양제가 택배로 제공되며, 택배비는 자부담입니다.",
+      "q": "온라인으로 영양제를 신청하면 어떻게 받나요?"
+    },
+    {
+      "a": "예비부부 엽산제 3개월분, 임신부 엽산제 3개월분, 임산부 철분제 6개월분이 지원됩니다.",
+      "q": "지원되는 영양제의 양은 얼마나 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임산부영양제철분제엽산제지원",
   "howToApply": [
-    "방문신청"
+    "온라인 신청: 정부24 www.gov.kr(맘편한 임신) 이용",
+    "방문 신청: 관할 보건소 방문"
   ],
   "id": "gov24-470000000129",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "470000000129",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 남원시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 남원시 등록 예비부부, 임산부 대상 영양제(엽산제, 철분제) 지원",
-    "신청 기간: 상시신청"
+    "남원시 등록 예비부부와 임산부를 대상으로 영양제를 지원합니다.",
+    "예비부부와 임신부에게는 엽산제 3개월분을, 임산부에게는 철분제 6개월분을 지원합니다.",
+    "정부24(맘편한 임신)를 통한 온라인 신청 또는 관할 보건소 방문 신청이 가능합니다."
   ],
   "title": "임산부 영양제(철분제, 엽산제) 지원",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

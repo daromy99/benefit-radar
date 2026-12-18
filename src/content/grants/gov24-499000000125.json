@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 완도군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,24 @@
     "headline": "○ 풍진항체 무료 검사 지원 : 보건의료원 방문 검사"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "주민등록 등본"
+  ],
   "eligibility": [
     "주민등록상 완도군에 주소를 둔 가임기 여성"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e6466800903d012e",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "가임기여성풍진항체무료검사서비스",
   "howToApply": [
-    "방문신청"
+    "완도군보건의료원 모자보건실 방문 신청"
   ],
   "id": "gov24-499000000125",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +50,10 @@
   "sourceId": "499000000125",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 완도군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 풍진항체 무료 검사 지원 : 보건의료원 방문 검사",
-    "신청 기간: 상시신청"
+    "완도군에 주소를 둔 가임기 여성을 대상으로 풍진항체 무료검사 서비스를 제공합니다.",
+    "상시신청이 가능하며, 완도군보건의료원 모자보건실을 방문하여 신청할 수 있습니다.",
+    "방문 신청 시 주민등록 등본을 구비하여야 합니다."
   ],
   "title": "가임기 여성 풍진항체 무료검사 서비스",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

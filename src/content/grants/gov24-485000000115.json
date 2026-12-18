@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 담양군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,23 +16,40 @@
     "headline": "○ 관내 60세 이상 노인 백내장 수술비, 진료비, 약제비, 사후관리비 지원"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "담양주민 60세 이상 노인 중 백내장 유소견자 및 수술희망자로 전년도 지방세 과세 5만원이하 인자",
-    "(백내장으로 시력 0.3이하 등 정도가 심하여 일상생활이 불편한 분)"
+  "documents": [
+    "신분증",
+    "백내장 수술신청서",
+    "의사진단서 또는 소견서",
+    "주민등록등본(공무원 확인 가능 서류, 행정정보 공동이용 사전동의 필요)",
+    "지방세 세목별과세 증명서(공무원 확인 가능 서류, 행정정보 공동이용 사전동의 필요)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "담양주민 60세 이상 노인 중 백내장 유소견자 및 수술희망자",
+    "전년도 지방세 과세 5만원 이하인 자",
+    "백내장으로 시력 0.3이하 등 정도가 심하여 일상생활이 불편한 분"
+  ],
+  "enrichedHash": "ba0b0df12b7c1c98",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "백내장 수술비, 진료비, 약제비, 사후관리비를 지원합니다.",
+      "q": "지원받을 수 있는 비용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득노인백내장수술지원",
   "howToApply": [
-    "방문신청"
+    "보건소 방문",
+    "구비서류(백내장 진단서 및 수술신청서 등) 제출"
   ],
   "id": "gov24-485000000115",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +68,10 @@
   "sourceId": "485000000115",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 담양군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 관내 60세 이상 노인 백내장 수술비, 진료비, 약제비, 사후관리비 지원",
-    "신청 기간: 상시신청"
+    "담양군은 관내 60세 이상 노인을 대상으로 백내장 수술비 등을 지원합니다.",
+    "신청 자격은 백내장 유소견자 및 수술 희망자 중 전년도 지방세 과세 5만 원 이하인 자입니다.",
+    "상시 신청이 가능하며 보건소에 방문하여 신청할 수 있습니다."
   ],
   "title": "저소득 노인 백내장수술 지원",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

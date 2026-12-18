@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 안동시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,37 @@
     "headline": "○ 염소사료급이기 및 급수기, 송풍기 약 20대 지원"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "보조금 청구서",
+    "사업완료확인서",
+    "견적서",
+    "세금계산서",
+    "자부담 입금증 등 보조금청구서류"
+  ],
   "eligibility": [
     "염소사육 농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e615359b3b90166a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "염소사료급이기 및 급수기, 송풍기 약 20대를 지원합니다.",
+      "q": "어떤 물품을 지원받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "염소농가기자재지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터 방문 신청"
   ],
   "id": "gov24-507000000745",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +63,10 @@
   "sourceId": "507000000745",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 안동시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 염소사료급이기 및 급수기, 송풍기 약 20대 지원",
-    "신청 기간: 상시신청"
+    "경상북도 안동시에서 염소 농가를 대상으로 기자재를 지원합니다.",
+    "염소사료급이기, 급수기, 송풍기 약 20대를 지원합니다.",
+    "거주지 관할 읍면동 주민센터에 방문하여 상시 신청할 수 있습니다."
   ],
   "title": "염소 농가 기자재 지원",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

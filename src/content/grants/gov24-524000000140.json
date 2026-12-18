@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 봉화군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,30 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "봉화군 관내 등록 장애인"
+    "봉화군 관내 등록 장애인 (중증장애인 우선)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "fe7caed55782b2d6",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "기본거리(10km 이내)는 1,000원 자부담이며, 기본거리(10km 이내) 이상 이용 시 1km당 200원씩 추가 부과됩니다.",
+      "q": "이용 요금은 어떻게 되나요?"
+    },
+    {
+      "a": "054-673-2744로 문의하실 수 있습니다.",
+      "q": "문의 전화번호는 어디인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인복지콜",
   "howToApply": [
-    "방문신청"
+    "경북지체장애인협회 봉화군지회 방문 신청",
+    "팩스, 메일 사전예약"
   ],
   "id": "gov24-524000000140",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +58,10 @@
   "sourceId": "524000000140",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 봉화군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지역내 등록장애인 중 중증장애인을 우선으로 휠체어 및 전동휠체어 사용 장애인이 이용하기 용이한 리프트 차량 제공 ",
-    "신청 기간: 상시신청"
+    "봉화군 관내 등록 장애인을 대상으로 리프트 차량을 제공하는 사업입니다.",
+    "중증장애인을 우선으로 휠체어 및 전동휠체어 사용 장애인이 이용하기 용이합니다.",
+    "상시신청이 가능하며 경북지체장애인협회 봉화군지회로 방문하여 신청할 수 있습니다."
   ],
   "title": "장애인 복지콜",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 진안군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,21 +17,21 @@
   "documents": [],
   "eligibility": [
     "자살고위험군(자살시도자) 중 당해년도 기준 중위소득 140%이내의 자",
-    "(1순위) 정신건강복지센터 등록된 자살시도자",
-    "(2순위) 정신건강복지센터 미등록된 자살시도자로 '일반상담 지속관리대상'"
+    "1순위: 정신건강복지센터 등록된 자살시도자",
+    "2순위: 정신건강복지센터 미등록된 자살시도자로 '일반상담 지속관리대상'"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b37066f58008283e",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "자살예방심리치유지원",
   "howToApply": [
-    "방문신청"
+    "정신건강복지센터 방문 신청"
   ],
   "id": "gov24-473000000118",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +50,10 @@
   "sourceId": "473000000118",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 진안군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 치료비지원 : 1인 100만원 이내",
-    "신청 기간: 상시신청"
+    "진안군에서 자살예방 심리치유 지원 사업을 상시 신청으로 진행합니다.",
+    "자살고위험군(자살시도자) 중 당해년도 기준 중위소득 140% 이내인 자를 지원합니다.",
+    "치료비는 1인 100만원 이내, 맞춤형 프로그램비는 연 20만원 이내로 지원합니다."
   ],
   "title": "자살예방 심리치유 지원",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

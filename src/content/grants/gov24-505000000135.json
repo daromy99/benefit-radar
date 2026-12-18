@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 경주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,25 +14,38 @@
     "headline": "○쓰레기종량제봉투 전입세대 무상지급"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "경주시 관외전입자 세대원당 1인/240ℓ (20ℓ봉투기준 12매) 무상지급",
-    "지급제외대상자",
-    "ㆍ경주시 관내에서 전ㆍ출입한 자",
-    "ㆍ경주시에 전입세대에 대한 봉투를 받은지 6개월이 경과하지 아니한 세대가 타 시도 전ㆍ출입등의 사유로 인하여 재 신청한 경우"
+  "documents": [
+    "신분증",
+    "전입세대 쓰레기봉투 무상지급 신청서 (읍/면/동 행정복지센터에 구비)"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "eligibility": [
+    "경주시 관외전입자 세대"
+  ],
+  "enrichedHash": "8af676d51768db11",
+  "exclusions": [
+    "경주시 관내에서 전ㆍ출입한 자",
+    "경주시에 전입세대에 대한 봉투를 받은지 6개월이 경과하지 아니한 세대가 타 시도 전ㆍ출입등의 사유로 인하여 재 신청한 경우"
+  ],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "전입세대 세대원당 1인/240ℓ(20ℓ봉투기준 12매)가 무상지급됩니다.",
+      "q": "지원되는 종량제봉투 양은 얼마나 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전입세대종량제봉투지급",
   "howToApply": [
-    "방문신청"
+    "주민등록지 읍/면/동 행정복지센터에 신분증을 지참하여 방문 신청",
+    "현장에서 지급"
   ],
   "id": "gov24-505000000135",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +64,10 @@
   "sourceId": "505000000135",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 경주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○쓰레기종량제봉투 전입세대 무상지급",
-    "신청 기간: 상시신청"
+    "경상북도 경주시에서 관외전입자 세대에게 쓰레기종량제봉투를 무상으로 지급합니다.",
+    "세대원당 1인/240ℓ(20ℓ봉투기준 12매)를 상시 신청할 수 있습니다.",
+    "주민등록지 읍/면/동 행정복지센터에 신분증을 지참하여 방문 신청하면 현장에서 지급받을 수 있습니다."
   ],
   "title": "전입세대 종량제봉투 지급",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

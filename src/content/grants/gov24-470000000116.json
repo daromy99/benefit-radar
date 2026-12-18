@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 남원시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,25 @@
     "headline": "양봉 사육에 필요한 기자재 지원"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신청공문에 명시된 신청서 및 첨부서류"
+  ],
   "eligibility": [
     "관내 양봉 등록하여 사육하고 있는 농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a268622edd07eea5",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "양봉기자재지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "관할 주민센터 신청"
   ],
   "id": "gov24-470000000116",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +51,10 @@
   "sourceId": "470000000116",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 남원시에서 안내하는 지원사업입니다.",
-    "지원 내용: 양봉 사육에 필요한 기자재 지원",
-    "신청 기간: 상시신청"
+    "전북특별자치도 남원시에서 양봉기자재 지원 사업을 진행합니다.",
+    "관내 양봉 등록하여 사육하고 있는 농가를 대상으로 합니다.",
+    "신청은 상시 가능하며 방문 신청으로 진행됩니다."
   ],
   "title": "양봉기자재 지원",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

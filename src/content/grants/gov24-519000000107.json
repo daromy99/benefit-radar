@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 청도군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,26 +16,37 @@
     "headline": "○ 12세 이하 어린이 무료 예방접종 실시"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "아기수첩"
+  ],
   "eligibility": [
     "12세 이하(2012. 1. 1. 이후 출생) 어린이",
     "65세 이상(1960. 12. 31. 이전 출생) 어르신",
-    "HPV예방접종",
-    "12-17세 여성청소년(2007-2013년생 출생자)",
-    "18-26세 저소득층여성(1998-2006년생) : 접종당일 자격확인 필요"
+    "HPV예방접종: 12-17세 여성청소년(2007-2013년생 출생자)",
+    "HPV예방접종: 18-26세 저소득층여성(1998-2006년생, 접종당일 자격확인 필요)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f5a63d344475575a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "관할 보건소 및 지정위탁의료기관을 방문하시면 됩니다.",
+      "q": "어떤 곳으로 방문해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국가예방접종실시",
   "howToApply": [
-    "방문신청"
+    "관할 보건소 및 지정위탁의료기관 방문"
   ],
   "id": "gov24-519000000107",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +65,10 @@
   "sourceId": "519000000107",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 청도군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 12세 이하 어린이 무료 예방접종 실시",
-    "신청 기간: 상시신청"
+    "경상북도 청도군에서 국가예방접종을 상시 신청으로 실시합니다.",
+    "12세 이하 어린이, 65세 이상 어르신 등을 대상으로 무료 및 지원 예방접종을 제공합니다.",
+    "관할 보건소 및 지정위탁의료기관에 방문하여 신청할 수 있습니다."
   ],
   "title": "국가예방접종 실시",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

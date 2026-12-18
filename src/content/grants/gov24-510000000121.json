@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 영천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,21 +16,24 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "만 65세 이상 기초생활수급자로 신청일 기준 경상북도에 1년이상 거주하고 있는 경우로 한정",
-    "(대상포진 예방접종력이 있는 경우 제외)"
+    "만 65세 이상 기초생활수급자",
+    "신청일 기준 경상북도에 1년 이상 거주하고 있는 경우"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "enrichedHash": "dab0b21e0a00ad48",
+  "exclusions": [
+    "대상포진 예방접종력이 있는 경우"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "대상포진예방접종지원",
   "howToApply": [
-    "방문신청"
+    "보건소 및 의료기관에서 접종력 유무 및 대상자 확인",
+    "기초생활수급자 및 주소지 확인 후 보건소 및 관내 위탁 의료기관 이용(신분증 지참 필수)"
   ],
   "id": "gov24-510000000121",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -49,10 +52,10 @@
   "sourceId": "510000000121",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 영천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 만 65세 이상 기초생활수급자 대상으로 대상포진 예방접종 지원",
-    "신청 기간: 상시신청"
+    "만 65세 이상 기초생활수급자를 대상으로 대상포진 예방접종을 지원합니다.",
+    "신청일 기준 경상북도에 1년 이상 거주해야 하며 상시 신청이 가능합니다.",
+    "생애 1회 지원하며, 예방접종력이 있는 경우는 제외됩니다."
   ],
   "title": "대상포진 예방접종 지원",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

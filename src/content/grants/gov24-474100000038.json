@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 무주군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,34 @@
     "headline": "무주군에 주민등록을 둔 출산가정에 유축기, 수유시트, 젖병소독기, 이유식제조기 무료 대여 (6개월) - 대기자가 없을 시 3개월씩 연장 가능"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신분증 또는 주민등록등본 지참",
+    "출산육아용품 대여 신청서"
+  ],
   "eligibility": [
     "무주군에 주민등록을 둔 출산가정"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "73394d63604559b1",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "6개월간 대여 가능하며, 대기자가 없을 시 3개월씩 연장 가능합니다.",
+      "q": "대여 기간은 얼마나 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출산육아용품무료대여서비스지원",
   "howToApply": [
-    "방문신청"
+    "무주군 보건의료원 방문하여 신청"
   ],
   "id": "gov24-474100000038",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +62,10 @@
   "sourceId": "474100000038",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 무주군에서 안내하는 지원사업입니다.",
-    "지원 내용: 무주군에 주민등록을 둔 출산가정에 유축기, 수유시트, 젖병소독기, 이유식제조기 무료 대여 (6개월) - 대기자가 없을 시 3개월씩 연장 가능",
-    "신청 기간: 상시신청"
+    "무주군에 주민등록을 둔 출산가정에 출산·육아용품을 무료로 대여합니다.",
+    "대여 가능한 품목은 유축기, 수유시트, 젖병소독기, 이유식제조기입니다.",
+    "기본 대여 기간은 6개월이며, 대기자가 없으면 3개월씩 연장할 수 있습니다."
   ],
   "title": "출산·육아용품 무료 대여 서비스 지원",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

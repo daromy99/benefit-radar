@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 김천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,21 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "노인맞춤돌봄서비스 대상자"
+    "노인맞춤돌봄서비스 대상자",
+    "만65세 이상 국민기초생활수급자, 차상위계층 또는 기초연금 수급자로서 유사 중복사업 자격에 해당되지 않는 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4e07f6a01ac88871",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "독거노인기초생활용품지원",
   "howToApply": [
-    "방문신청"
+    "주민센터에 방문하여 노인맞춤돌봄서비스 대상자 방문 신청"
   ],
   "id": "gov24-506000000109",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +51,10 @@
   "sourceId": "506000000109",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 김천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 사업목적 : 저소득 독거노인에게 기초생활용품을 지원(설, 추석명절 총 2회)",
-    "신청 기간: 상시신청"
+    "저소득 독거노인에게 설과 추석 명절 총 2회에 걸쳐 기초생활용품을 지원합니다.",
+    "노인맞춤돌봄서비스와 연계하여 추진되는 사업입니다.",
+    "상시로 방문 신청이 가능합니다."
   ],
   "title": "독거노인 기초생활용품 지원",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

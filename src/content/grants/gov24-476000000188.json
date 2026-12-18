@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 임실군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,23 +16,25 @@
     "headline": "○ 출산축하용품지원"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "출산축하용품지원",
-    "임실군 출산가정에게 1회 출산용품 지원(150,000원 상당)"
+  "documents": [
+    "신분증",
+    "주민등록 등본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "임실군 출산가정"
+  ],
+  "enrichedHash": "2ff73354a4b9ea50",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출산축하용품지원",
   "howToApply": [
-    "방문신청"
+    "임실군청 복지환경국 여성가족과 방문신청"
   ],
   "id": "gov24-476000000188",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +53,10 @@
   "sourceId": "476000000188",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 임실군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 출산축하용품지원",
-    "신청 기간: 상시신청"
+    "임실군 출산가정을 대상으로 150,000원 상당의 출산축하용품을 1회 지원합니다.",
+    "출산축하세트에는 전동 콧물 흡인기, 속싸개, 손목 보호대, 온습도계, 방수요 등이 포함됩니다.",
+    "상시신청이 가능하며 임실군청 복지환경국 여성가족과를 방문하여 신청할 수 있습니다."
   ],
   "title": "출산축하용품지원",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 목포시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,46 @@
     "headline": "○ 목포시에 주소를 두고 1년이상 임신이 되지 않은 법적혼인 부부에게 난임진단 검진비 지원"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "목포시에 주소를 두고 1년이상 임신이 되지 않은 법적혼인 부부(부부 다 목포시에 주민등록을 두어야 함)"
+  "documents": [
+    "신청인 신분증",
+    "난임진단서",
+    "주민등록등본",
+    "혼인관계증명서",
+    "가족관계증명서",
+    "진료비영수증",
+    "진료비 세부내역서",
+    "통장사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "목포시에 주소를 둔 부부",
+    "1년 이상 임신이 되지 않은 부부",
+    "법적 혼인 부부 (부부 모두 목포시에 주민등록을 두어야 함)"
+  ],
+  "enrichedHash": "adabe539644cba6c",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "부부합산 최대 30만원, 1회 지원합니다.",
+      "q": "얼마나 지원받을 수 있나요?"
+    },
+    {
+      "a": "목포시보건소 모자보건실에 방문하여 신청합니다.",
+      "q": "어디서 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "난임진단검진비지원",
   "howToApply": [
-    "방문신청"
+    "목포시보건소 모자보건실 방문"
   ],
   "id": "gov24-480000000110",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +72,10 @@
   "sourceId": "480000000110",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 목포시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 목포시에 주소를 두고 1년이상 임신이 되지 않은 법적혼인 부부에게 난임진단 검진비 지원",
-    "신청 기간: 상시신청"
+    "목포시에 주소를 두고 1년 이상 임신이 되지 않은 법적 혼인 부부에게 난임 진단 검진비를 지원합니다.",
+    "부부 합산 최대 30만 원을 1회 지원합니다.",
+    "상시 신청이 가능하며 목포시보건소 모자보건실을 방문하여 신청할 수 있습니다."
   ],
   "title": "난임 진단 검진비 지원",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 완주군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,35 @@
     "headline": "○ 지원대상 : 신생아 출생일 당일 완주군 관내에 주소를 둔 임산부와 신생아"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "지원대상 : 신생아 출생일 당일 완주군 관내에 주소를 둔 임산부와 신생아"
+  "documents": [
+    "신분증",
+    "신청서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "신생아 출생일 당일 완주군 관내에 주소를 둔 임산부와 신생아"
+  ],
+  "enrichedHash": "e64853253c26af50",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "육아관련 용품, 소고기 및 산모미역을 지원합니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출산축하용품지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 행정복지센터 방문 신청",
+    "행정복지센터 신청 후 관할보건(지)소에서 직접 수령"
   ],
   "id": "gov24-472000000113",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "472000000113",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 완주군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상 : 신생아 출생일 당일 완주군 관내에 주소를 둔 임산부와 신생아",
-    "신청 기간: 상시신청"
+    "완주군에서 출산축하 용품을 지원하는 사업입니다.",
+    "신생아 출생일 당일 완주군에 주소를 둔 임산부와 신생아가 대상입니다.",
+    "거주지 관할 행정복지센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "출산축하 용품 지원",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 광양시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,39 @@
     "headline": "○ 최초 난임진단검사비 부부당 최대 20만원 지원"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "난임진단서 또는 소견서",
+    "난임 진단 검사비 영수증 및 세부내역서",
+    "사업자등록증명원 또는 위촉증명서 등(자영업자 또는 지역가입자)",
+    "휴직증명서(1개월 이상 휴직시), 급여명세서(1개월 이상 유급휴직시)",
+    "가족관계증명서(주소지 다를경우)",
+    "통장사본"
+  ],
   "eligibility": [
     "광양시에 주민등록을 둔 난임부부"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "ad9afdaa61b9e2c0",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "최초 난임진단검사비 부부당 최대 20만원 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "난임진단검사비지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "광양시보건소 또는 중마통합보건지소 방문 신청",
+    "온라인(정부24) 신청"
   ],
   "id": "gov24-484000000119",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +65,10 @@
   "sourceId": "484000000119",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 광양시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 최초 난임진단검사비 부부당 최대 20만원 지원",
-    "신청 기간: 상시신청"
+    "광양시 거주 난임부부에게 최초 난임진단검사비를 부부당 최대 20만원까지 지원합니다.",
+    "상시로 신청할 수 있으며, 광양시보건소나 중마통합보건지소를 방문하거나 정부24에서 온라인으로 신청할 수 있습니다.",
+    "신청 시 난임진단서, 검사비 영수증, 통장사본 등의 구비서류가 필요합니다."
   ],
   "title": "광양시 난임 진단 검사비 지원",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

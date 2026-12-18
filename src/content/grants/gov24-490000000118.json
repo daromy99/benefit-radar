@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 화순군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,25 @@
     "headline": "○ 모유수유를 위한 유축기 대여(최대 2개월, 소모품 제공)"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "산모 신분증(외국인인 경우 가족관계증명서와 외국인 등록증)",
+    "출생증명서"
+  ],
   "eligibility": [
     "화순군보건소 등록 임산부"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "403cebd7e820909d",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "모유수유를위한유축기대여",
   "howToApply": [
-    "방문신청"
+    "보건소 방문신청"
   ],
   "id": "gov24-490000000118",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "490000000118",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 화순군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 모유수유를 위한 유축기 대여(최대 2개월, 소모품 제공)",
-    "신청 기간: 상시신청"
+    "화순군보건소 등록 임산부를 대상으로 모유수유를 위한 유축기를 대여합니다.",
+    "대여 기간은 최대 2개월이며 소모품이 함께 제공됩니다.",
+    "상시로 보건소를 방문하여 신청할 수 있습니다."
   ],
   "title": "모유수유를 위한 유축기 대여",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

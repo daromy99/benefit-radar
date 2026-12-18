@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 고흥군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,30 @@
     "headline": "○ 저소득 이웃 700가구에 명절위문품 지원"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "기초생활수급대상자, 차상위계층, 독거노인 등 생활이 어려운 이웃 700가구"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "54c34969d62a6427",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "개인 신청절차는 없으며 보훈단체 및 읍면장 추천으로 진행됩니다.",
+      "q": "개인이 직접 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "명절설추석어려운이웃위문",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "보훈단체 및 읍면장 추천"
   ],
   "id": "gov24-488000000135",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +58,10 @@
   "sourceId": "488000000135",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 고흥군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 저소득 이웃 700가구에 명절위문품 지원",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시 고흥군에서 명절 어려운 이웃 위문 사업을 진행합니다.",
+    "기초생활수급대상자, 차상위계층, 독거노인 등 생활이 어려운 이웃 700가구에 명절위문품을 지원합니다.",
+    "상시신청으로 진행되며 개인 신청 절차는 없고 보훈단체 및 읍면장 추천으로 이루어집니다."
   ],
   "title": "명절(설,추석) 어려운 이웃 위문",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

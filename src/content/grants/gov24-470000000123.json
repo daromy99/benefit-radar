@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 남원시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,36 @@
     "headline": "○ 아이돌봄서비스 본인부담금 무료 지원"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "남원시 관내 주소를 둔 12세 이하 둘째아이 이상 가정"
+  "documents": [
+    "아이돌봄서비스 무료지원 신청서 1부.",
+    "개인정보처리 동의서 1부.",
+    "가족관계증명서 또는 등본 1부.",
+    "예금통장 사본 1부."
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "남원시 관내 주소를 둔 12세 이하 둘째 아이 이상 가정"
+  ],
+  "enrichedHash": "f8ef9bd5cad2c209",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "주소지 행정복지센터를 직접 방문하여 신청할 수 있습니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "둘째아이이상아이돌봄서비스무료지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "주소지 행정복지센터 직접 방문 신청"
   ],
   "id": "gov24-470000000123",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +62,10 @@
   "sourceId": "470000000123",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 남원시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 아이돌봄서비스 본인부담금 무료 지원",
-    "신청 기간: 상시신청"
+    "전북특별자치도 남원시에서 둘째 아이 이상 가정에 아이돌봄서비스 본인부담금을 무료로 지원합니다.",
+    "남원시 관내에 주소를 둔 12세 이하 둘째 아이 이상 가정이 신청할 수 있습니다.",
+    "상시 신청이 가능하며 주소지 행정복지센터를 직접 방문하여 접수할 수 있습니다."
   ],
   "title": "둘째 아이 이상 아이돌봄서비스 무료지원",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

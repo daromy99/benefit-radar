@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 정읍시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,24 +16,38 @@
     "headline": "정읍시에 거주하는 취업 면접에 필요한 정장 대여비 지원"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신청서",
+    "서약서",
+    "면접 증빙 서류"
+  ],
   "eligibility": [
     "정읍시 거주",
     "18~45세 청년",
     "취업 면접을 준비"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "dff30521fd575409",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청은 가능하나, 최소 면접 2일전 신청 요망",
+      "q": "언제까지 신청해야 하나요?"
+    },
+    {
+      "a": "정장, 셔츠, 넥타이, 벨트, 구두 포함",
+      "q": "어떤 물품을 대여받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청년면접정장무료대여서비스",
   "howToApply": [
-    "방문신청||직접입력"
+    "오프라인 신청: 필수서류 지참하여 읍면동 행정복지센터 방문",
+    "온라인 신청: 필수서류 지참하여 시 담당자 이메일 발송"
   ],
   "id": "gov24-469100000023",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +66,10 @@
   "sourceId": "469100000023",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 정읍시에서 안내하는 지원사업입니다.",
-    "지원 내용: 정읍시에 거주하는 취업 면접에 필요한 정장 대여비 지원",
-    "신청 기간: 상시신청은 가능하나, 최소 면접 2일전 신청 요망"
+    "정읍시는 청년들의 취업 면접을 돕기 위해 정장 무료 대여 서비스를 지원합니다.",
+    "정읍시에 거주하는 18~45세 청년 중 취업 면접을 준비하는 이들이 신청할 수 있습니다.",
+    "상시 신청이 가능하며 최소 면접 2일 전에 읍면동 행정복지센터 방문 또는 담당자 이메일로 신청해야 합니다."
   ],
   "title": "정읍시 청년 면접 정장 무료대여서비스",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

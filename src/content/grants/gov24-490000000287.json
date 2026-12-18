@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 화순군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,23 +16,24 @@
     "headline": "출산준비용품 지원(손목보호대 외)"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "화순군보건소 등록 임산부",
-    "(임신 36~37주 출산전 방문)"
+  "documents": [
+    "임산부 신분증"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "화순군보건소 등록 임산부 (임신 36~37주 출산전 방문)"
+  ],
+  "enrichedHash": "345ec785c40d6917",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출산준비용품지원",
   "howToApply": [
-    "방문신청"
+    "임산부 주민등록지 관할 보건소 방문신청"
   ],
   "id": "gov24-490000000287",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +52,10 @@
   "sourceId": "490000000287",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 화순군에서 안내하는 지원사업입니다.",
-    "지원 내용: 출산준비용품 지원(손목보호대 외)",
-    "신청 기간: 상시신청"
+    "화순군보건소에 등록된 임산부를 대상으로 출산 준비용품을 지원합니다.",
+    "임신 36주에서 37주 사이에 출전 전 방문하여 신청할 수 있습니다.",
+    "임산부 신분증을 지참하여 주민등록지 관할 보건소에 방문하여 신청합니다."
   ],
   "title": "출산 준비용품 지원",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 진주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,25 @@
     "headline": "○ 한센병 예방 및 치료사업(투약치료, 재발관리, 후유장애 관리 등)"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "1. 한센인 피해사건 피해자 지원사업: 위로지원금 지급 신청서, 피해자결정통지서, 피해자 본인 명의 계좌(통장사본), 주민등록등(초)본",
+    "2. 재가한센인 생계비 지원: 재가한센인생계비 지원 제공 신청서, 재가한센인생계비 개인정보제공 동의서, 소득재산 정보 제공 동의서, 임대차계약서(해당자에 한함), 신청자(지원대상자) 통장 사본, 소득 재산신고서(해당자에 한함), 고용 임금확인서(해당자에 한함), 무료임대확인서(해당자에 한함), 근로활동 및 소득신고서(해당자에 한함), 주민등록등본"
+  ],
   "eligibility": [
     "한센병 진단 받은 환자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7c110353789aa3b5",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "한센병관리지원",
   "howToApply": [
-    "방문신청"
+    "보건소 방문 신청 (한센병 진단 의료기관에서 안내)"
   ],
   "id": "gov24-531000000104",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +51,10 @@
   "sourceId": "531000000104",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 진주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 한센병 예방 및 치료사업(투약치료, 재발관리, 후유장애 관리 등)",
-    "신청 기간: 상시신청"
+    "경상남도 진주시는 한센병 예방 및 치료 사업을 상시 지원합니다.",
+    "지원 대상은 한센병 진단을 받은 환자 등입니다.",
+    "신청 방법은 보건소 방문 신청입니다."
   ],
   "title": "한센병 관리 지원",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 상주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,23 +14,26 @@
     "headline": "○ 상주시가족센터 상담취업보조 인력(1명)을 통해 상담취업보조 서비스 제공"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "기본증명서",
+    "가족관계증명서 등 다문화가족임이 증명가능한 서류"
+  ],
   "eligibility": [
     "상주시가족센터 이용자",
     "결혼이민여성 및 중도입국여성 등"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "9fc73eb12368138f",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "다문화가정상담취업보조서비스",
   "howToApply": [
-    "방문신청"
+    "방문 신청 (상주시 가족센터)"
   ],
   "id": "gov24-511000000102",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -49,10 +52,10 @@
   "sourceId": "511000000102",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 상주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 상주시가족센터 상담취업보조 인력(1명)을 통해 상담취업보조 서비스 제공",
-    "신청 기간: 상시신청"
+    "상주시는 다문화가정 상담·취업보조 서비스를 제공합니다.",
+    "상주시가족센터 이용자인 결혼이민여성 및 중도입국여성 등을 대상으로 합니다.",
+    "상시신청으로 방문 접수가 가능합니다."
   ],
   "title": "다문화가정 상담·취업보조 서비스",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

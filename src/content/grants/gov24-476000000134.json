@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 임실군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,34 @@
     "headline": "○ 산전관리 영양제 지원"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "산모 신분증",
+    "임신확인서 또는 산모수첩(분만예정일 명시)"
+  ],
   "eligibility": [
     "임실군에 주민등록을 두고 있는 산모"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a66cea4c18108625",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "엽산제는 12주 이내(3개월 분), 철분제는 20주 이후(5개월 분) 지원됩니다.",
+      "q": "엽산제와 철분제는 언제부터 얼마나 지원되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임산부철분제엽산제구입지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "산모 신분증과 산모수첩 또는 임신확인서 소지 후 보건의료원 방문 신청"
   ],
   "id": "gov24-476000000134",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +62,10 @@
   "sourceId": "476000000134",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 임실군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 산전관리 영양제 지원",
-    "신청 기간: 상시신청"
+    "임실군에 주민등록을 두고 있는 산모를 대상으로 산전관리 영양제를 지원합니다.",
+    "엽산제는 12주 이내(3개월 분), 철분제는 20주 이후(5개월 분)로 지원됩니다.",
+    "신청은 상시 가능하며 산모 신분증과 임신확인서 또는 산모수첩을 지참해 방문해야 합니다."
   ],
   "title": "임산부 철분제·엽산제 구입 지원",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 완도군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,25 @@
     "headline": "○ 임신부 검사 지원 : 보건의료원 방문 검사"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "주민등록상 완도군에 주소를 둔 임신초기(12주이내) / 임신말기(34주이후) 임산부"
+  "documents": [
+    "임신확인서",
+    "주민등록등본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "주민등록상 완도군에 주소를 둔 임신초기(12주이내) 또는 임신말기(34주이후) 임산부"
+  ],
+  "enrichedHash": "d0378b879b94437f",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임신부무료건강검진지원",
   "howToApply": [
-    "방문신청"
+    "완도군보건의료원 모자보건실 방문신청"
   ],
   "id": "gov24-499000000144",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "499000000144",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 완도군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 임신부 검사 지원 : 보건의료원 방문 검사",
-    "신청 기간: 상시신청"
+    "주민등록상 완도군에 주소를 둔 임신 초기 및 말기 임산부를 대상으로 무료 건강검진을 지원합니다.",
+    "보건의료원 모자보건실을 방문하여 상시로 신청할 수 있습니다.",
+    "신청 시 임신확인서와 주민등록등본을 구비해야 합니다."
   ],
   "title": "임신부 무료건강검진 지원",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

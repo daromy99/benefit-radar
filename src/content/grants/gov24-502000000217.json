@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 포항시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,25 @@
     "headline": "○ 한센병예방 및 치료사업, 한센병신환자 발견 등"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "한센인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c200557c6f831be9",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "한센사업대상자관리",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "기타 : 한국한센복지협회 (한센병 감염인으로 신고 된 자가 한국한센복지협회 신청)"
   ],
   "id": "gov24-502000000217",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +51,10 @@
   "sourceId": "502000000217",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 포항시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 한센병예방 및 치료사업, 한센병신환자 발견 등",
-    "신청 기간: 상시신청"
+    "경상북도 포항시에서 한센사업대상자를 관리합니다.",
+    "한센병 예방 및 치료사업, 신환자 발견 등을 지원합니다.",
+    "상시로 방문 신청할 수 있습니다."
   ],
   "title": "한센사업대상자 관리",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

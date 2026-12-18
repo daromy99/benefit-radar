@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 청도군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -21,18 +21,23 @@
     "빝작물 지원 : 재배면적 1,000㎡ 이상",
     "버섯 지원 : 재배사 660㎡ 이상"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "54bbb469c3c0d9f2",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "보조 50%, 자부담 50%입니다.",
+      "q": "지원 조건은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "원예소득작목육성지원사업",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 읍면동 주민센터에 방문하여 신청"
   ],
   "id": "gov24-519000000111",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +56,10 @@
   "sourceId": "519000000111",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 청도군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 원예소득작목육성지원",
-    "신청 기간: 상시신청"
+    "경상북도 청도군에서 원예소득작목육성지원사업을 상시 신청받습니다.",
+    "채소·특용작물 재배 농가, 공선출하조직, 농업법인 등을 대상으로 합니다.",
+    "내재형하우스설치, 이동식저온저장고 등을 지원하며 보조 50%, 자부담 50%의 조건입니다."
   ],
   "title": "원예소득작목육성지원사업",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

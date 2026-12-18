@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 포항시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,35 @@
     "headline": "○ 포항시에 거주하는 결혼이민여성으로 당해 출산자 및 출산 후 1년 이내 신청자에게 출산용품 지원"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "포항시에 거주하는 결혼이민여성으로 당해 출산자 및 출산 후 1년 이내 신청자"
+  "documents": [
+    "가족관계증명서 또는 출생증명서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "포항시에 거주하는 결혼이민여성",
+    "당해 출산자 및 출산 후 1년 이내 신청자"
+  ],
+  "enrichedHash": "bb0df8dd17f4a9ae",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "아기띠, 젖병, 수면조끼, 방수요, 내의, 손수건, 손/발싸개 세트가 지원됩니다.",
+      "q": "어떤 물품을 지원받을 수 있나요?"
+    },
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "다문화가족출산용품지원",
   "howToApply": [
-    "방문신청"
+    "포항시 건강가정다문화가족지원센터 방문 신청",
+    "신청서 제출 후 방문 수령"
   ],
   "id": "gov24-502000000206",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "502000000206",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 포항시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 포항시에 거주하는 결혼이민여성으로 당해 출산자 및 출산 후 1년 이내 신청자에게 출산용품 지원",
-    "신청 기간: 상시신청"
+    "포항시에 거주하는 결혼이민여성 중 당해 출산자 및 출산 후 1년 이내 신청자를 대상으로 출산용품을 지원합니다.",
+    "지원 물품은 아기띠, 젖병, 수면조끼, 방수요, 내의, 손수건, 손/발싸개 세트입니다.",
+    "가족관계증명서 또는 출생증명서를 지참하여 포항시 건강가정다문화가족지원센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "다문화가족 출산용품 지원",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

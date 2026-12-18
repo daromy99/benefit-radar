@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 장수군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,21 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "식사를 거를 우려가 있는 65세 이상 저소득 노인(수급자, 차상위계층, 저소득 독거노인 등)"
+    "식사를 거를 우려가 있는 65세 이상 저소득 노인 (수급자, 차상위계층, 저소득 독거노인 등)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "ffc340e8b0f900a6",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "거동불편재가노인식사배달",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "실태조사를 통해 결식우려가 확인된 대상자에게 지원"
   ],
   "id": "gov24-475000000216",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +51,10 @@
   "sourceId": "475000000216",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 장수군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 저소득노인에게 도시락 및 반찬 등 제공(360일)",
-    "신청 기간: 상시신청"
+    "장수군에서 거동이 불편한 저소득 노인을 대상으로 식사배달 지원사업을 운영합니다.",
+    "식사를 거를 우려가 있는 65세 이상 저소득 노인을 대상으로 도시락 및 반찬 등을 제공합니다.",
+    "개인 신청 절차는 없으며, 실태조사를 통해 결식우려가 확인된 대상자에게 지원합니다."
   ],
   "title": "거동불편 재가노인 식사배달",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

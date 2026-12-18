@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 구례군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,31 @@
     "headline": "○ 읍면사무소담당자 난방비, 난방유, 이불, 방한용품 등 직접 전달"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "기준 중위소득 60%이내 저소득가구 지원"
+  "documents": [
+    "신분증",
+    "신청서 작성"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "기준 중위소득 60%이내 저소득가구"
+  ],
+  "enrichedHash": "8df7cc083f058216",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "읍면사무소 담당자가 난방비, 난방유, 이불, 방한용품 등을 직접 전달합니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득층월동난방비지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터 주민생활지원팀 및 맞춤형복지팀 방문",
+    "방문 신청 (상시신청)"
   ],
   "id": "gov24-487000000118",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +57,10 @@
   "sourceId": "487000000118",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 구례군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 읍면사무소담당자 난방비, 난방유, 이불, 방한용품 등 직접 전달",
-    "신청 기간: 상시신청"
+    "구례군에서 저소득층을 대상으로 월동난방비를 지원합니다.",
+    "기준 중위소득 60% 이내의 저소득가구를 지원 대상으로 합니다.",
+    "거주지 관할 읍면동 주민센터를 방문하여 상시 신청할 수 있습니다."
   ],
   "title": "저소득층 월동난방비 지원",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

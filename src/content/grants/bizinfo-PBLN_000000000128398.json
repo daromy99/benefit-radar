@@ -1,9 +1,9 @@
 {
   "agency": "중소벤처기업부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
     "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128398",
@@ -20,22 +20,31 @@
   ],
   "documents": [],
   "eligibility": [
-    "소상공인"
+    "25년 연 매출액 0원 초과 1억 400만원 미만이며, 영업중인 소상공인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "138a079e69ff044e",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "공과금, 4대 보험료, 차량연료비, 전통시장 화재공제료에 사용할 수 있습니다.",
+      "q": "바우처 사용처는 어디인가요?"
+    },
+    {
+      "a": "2027년 2월 26일(금)까지입니다.",
+      "q": "바우처 사용 기한은 언제까지인가요?"
+    }
+  ],
   "firstSeenAt": "2026-12-16",
   "groupKey": "소상공인경영안정바우처지원사업시행수정공고",
   "howToApply": [
     "온라인 접수(소상공인 24 또는 소상공인경영안정바우처.kr)",
-    "※ (2부제 운영) 원활한 신청을 위해 2월 9일(월) ~ 10일(화), 2일간은 사업자등록번호 끝자리 기준으로 2부제 운영(홀ㆍ짝제)",
-    "※ 2월 11일(수)부터는 사업자등록번호와 관계 없이 자유롭게 신청 가능"
+    "2월 9일(월) ~ 10일(화), 2일간은 사업자등록번호 끝자리 기준으로 2부제 운영(홀ㆍ짝제)",
+    "2월 11일(수)부터는 사업자등록번호와 관계 없이 자유롭게 신청 가능"
   ],
   "id": "bizinfo-PBLN_000000000128398",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +63,10 @@
   "sourceId": "PBLN_000000000128398",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128398",
   "summary3": [
-    "중소벤처기업부에서 안내하는 지원사업입니다.",
-    "지원 내용: 소상공인의 경영부담 완화를 위한「소상공인 경영안정 바우처 지원사업」시행계획을 다음과 같이 수정 공고합니다.",
-    "신청 기간: 예산 소진시까지"
+    "소상공인의 경영부담 완화를 위한 경영안정 바우처 지원사업의 수정 공고입니다.",
+    "25년 연 매출액 0원 초과 1억 4천4백만 원 미만이며 영업 중인 소상공인을 대상으로 1개사당 25만 원 한도로 바우처를 지원합니다.",
+    "신청 기간은 예산 소진 시까지이며, 접수 마감일은 2026년 12월 31일 목요일 18시까지입니다."
   ],
   "title": "소상공인 경영안정 바우처 지원사업 시행 수정 공고",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

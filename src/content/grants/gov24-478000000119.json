@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 고창군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,35 @@
     "headline": "○ 식사를 거를 우려가 있는 저소득 어르신들에게 식사 또는 도시락 지원"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신청서",
+    "저소득층 증명서류(해당시)"
+  ],
   "eligibility": [
     "식사를 거를 우려가 있는 만65세 이상 저소득 어르신"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a8944bfb405d110a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "고창군 원광노인복지센터 또는 고창기쁨노인대학에 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "무료경로식당운영및도시락배달",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "접수처: 고창군 원광노인복지센터, 고창기쁨노인대학"
   ],
   "id": "gov24-478000000119",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "478000000119",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 고창군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 식사를 거를 우려가 있는 저소득 어르신들에게 식사 또는 도시락 지원",
-    "신청 기간: 상시신청"
+    "식사를 거를 우려가 있는 저소득 어르신들에게 식사 또는 도시락을 지원합니다.",
+    "신청 기간은 상시신청입니다.",
+    "방문 신청을 통해 접수할 수 있습니다."
   ],
   "title": "무료경로식당 운영 및 도시락 배달",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

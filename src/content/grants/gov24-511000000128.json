@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 상주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,24 +14,37 @@
     "headline": "○ 인플루엔자 무료 예방접종"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "가족관계증명서(백일해 가족접종의 경우)"
+  ],
   "eligibility": [
-    "인플루엔자 : 기초수급자, 장애인, 국가유공자, 가금류농장종사자",
+    "인플루엔자: 기초수급자, 장애인, 국가유공자, 가금류농장종사자",
     "대상포진: 65세 이상 상주시 시민",
     "백일해: 상주시에 등록된 27~36주 임신부 및 그 가족(배우자, 아이기준 (외)조부모)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "29abcd19d7e983ea",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "10월~익년 4월입니다.",
+      "q": "인플루엔자 예방접종 신청 기간은 언제인가요?"
+    },
+    {
+      "a": "연중입니다.",
+      "q": "대상포진 및 백일해 예방접종 신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "취약계층대상예방접종지원",
   "howToApply": [
-    "방문신청"
+    "관내 위탁의료기관 방문 신청(인플루엔자, 대상포진)",
+    "상주시보건소 방문 신청(백일해, 대상포진)"
   ],
   "id": "gov24-511000000128",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "511000000128",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 상주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 인플루엔자 무료 예방접종",
-    "신청 기간: 인플루엔자(10월~익년 4월), 대상포진 및 백일해(연중)"
+    "경상북도 상주시에서 취약계층을 대상으로 예방접종을 지원합니다.",
+    "인플루엔자, 대상포진, 백일해 접종이 지원되며 항목별 대상과 기간이 다릅니다.",
+    "자세한 사항은 관내 위탁의료기관 또는 상주시보건소에 방문하여 신청할 수 있습니다."
   ],
   "title": "취약계층 대상 예방접종 지원",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

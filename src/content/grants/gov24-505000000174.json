@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 경주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,26 @@
     "headline": "해당 영유아, 초등학생에게 연령에 맞춰 단계별로 그림책이 든 가방을 선물"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "해당 영유아, 초등학생의 주민등록등본 또는 가족관계증명서",
+    "보호자 신분증"
+  ],
   "eligibility": [
     "경주시 관내 신생아 ~ 초등학교 1~2학년"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "dcecda8916f5b910",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "북스타트책꾸러미제공",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "경주시립도서관 홈페이지 회원가입(영유아, 초등학생 명의)",
+    "필요서류를 지참하여 경주시립도서관 방문 수령"
   ],
   "id": "gov24-505000000174",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +52,10 @@
   "sourceId": "505000000174",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 경주시에서 안내하는 지원사업입니다.",
-    "지원 내용: 해당 영유아, 초등학생에게 연령에 맞춰 단계별로 그림책이 든 가방을 선물",
-    "신청 기간: 상시신청"
+    "경주시 관내 신생아부터 초등학교 1~2학년을 대상으로 연령별 단계별 그림책이 든 가방을 선물합니다.",
+    "상시신청이 가능하며, 공식 공고에서 최종 확인이 필요합니다.",
+    "경주시립도서관 홈페이지 회원가입 후 필요서류를 지참하여 방문 수령합니다."
   ],
   "title": "북스타트 책꾸러미 제공",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

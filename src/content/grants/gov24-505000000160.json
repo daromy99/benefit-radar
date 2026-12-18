@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 경주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,37 @@
     "headline": "냉동난자 해동, 체외수정 신선배아 시술비 부부당 최대 2회, 1회에 최대 100만원 지원"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "지원신청서(개인정보 제공동의서)",
+    "주민등록등본",
+    "부부 모두의 건강보험증 사본 또는 건강보험 자격확인서",
+    "생식세포(난자) 동결보존 동의서 사본",
+    "해당 생식세포 냉동·해동 방법을 적은 동결보존 생식세포 소견서"
+  ],
   "eligibility": [
     "냉동난자를 사용하여 임신출산을 시도하는 부부(난임부부 포함)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "95485c3fd5a03e78",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "부부당 최대 2회, 1회에 최대 100만원 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "냉동난자사용보조생식술지원",
   "howToApply": [
-    "방문신청"
+    "사후 신청 (사실혼 또는 난임진단 받은 경우 ‘난임부부 시술비 지원’ 신청 필요)"
   ],
   "id": "gov24-505000000160",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +65,10 @@
   "sourceId": "505000000160",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 경주시에서 안내하는 지원사업입니다.",
-    "지원 내용: 냉동난자 해동, 체외수정 신선배아 시술비 부부당 최대 2회, 1회에 최대 100만원 지원",
-    "신청 기간: 상시신청"
+    "경상북도 경주시에서 냉동난자사용 보조생식술 지원 사업을 상시신청으로 접수합니다.",
+    "냉동난자를 사용하여 임신출산을 시도하는 부부(난임부부 포함)를 대상으로 합니다.",
+    "냉동난자 해동 및 체외수정 신선배아 시술비를 부부당 최대 2회, 1회 최대 100만 원까지 지원합니다."
   ],
   "title": "냉동난자사용 보조생식술 지원",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

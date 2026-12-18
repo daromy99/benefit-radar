@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 담양군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,34 @@
     "headline": "○ 가정위탁아동 등 보호아동 대상 케이크 지원"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "가정위탁아동 등 보호아동 또는 저소득아동"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "가정위탁아동 등 보호아동",
+    "저소득아동"
+  ],
+  "enrichedHash": "188897a0e2dcc21f",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "가정위탁아동 등 보호아동 대상 케이크 지원 및 저소득 아동 기초학습능력 신장을 위한 학습지 지원이 있습니다.",
+      "q": "지원 내용이 무엇인가요?"
+    },
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득아동지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청 (주민센터: 연초 읍면 신청접수 - 관심아동 학습향상을 위한 학습지지원)"
   ],
   "id": "gov24-485000000107",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +60,10 @@
   "sourceId": "485000000107",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 담양군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 가정위탁아동 등 보호아동 대상 케이크 지원",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시 담양군에서 저소득 아동지원을 위한 사업을 상시신청으로 진행합니다.",
+    "가정위탁아동 등 보호아동에게는 케이크를 지원하며, 저소득 아동에게는 기초학습능력 신장을 위한 학습지를 지원합니다.",
+    "신청방법은 방문 신청으로, 학습지 지원의 경우 연초에 읍면 주민센터에서 신청 접수를 받습니다."
   ],
   "title": "저소득 아동지원",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

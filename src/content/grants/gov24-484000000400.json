@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 광양시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,42 @@
     "headline": "○ 장난감도서관 회원가입 서비스"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "일반회원, 감면회원: 부모 또는 보호자 신분증(주민등록증 또는 운전면허증)",
+    "일반회원, 감면회원: 주민등록등본(최근 1개월 이내)",
+    "국민기초생활보장수급자: 기초생활보장수급자 증명서",
+    "차상위계층: 차상위계층 증명서",
+    "등록장애인: 복지카드 또는 장애인증명서",
+    "법적 한부모가정: 한부모가정 증명서",
+    "두자녀이상의 가정: 가족관계증명서",
+    "다문화가정: 외국인등록증, 국적취득자의 경우-등본+대상부모의 기본증명서",
+    "국가유공자, 보훈유공자: 유공자증",
+    "외국인 부모: 국내거소신고 사실증명서"
+  ],
   "eligibility": [
     "광양시에 주소를 두고 거주하는 취학 전 아동"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "ddd8b550238de0db",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "광양시에 주소를 두고 거주하는 취학 전 아동입니다.",
+      "q": "지원 대상은 누구인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장난감도서관운영서비스",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "광양시 장난감도서관(중마, 희망, 용강) 방문 신청"
   ],
   "id": "gov24-484000000400",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +68,10 @@
   "sourceId": "484000000400",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 광양시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 장난감도서관 회원가입 서비스",
-    "신청 기간: 상시신청"
+    "광양시는 취학 전 아동을 대상으로 장난감 도서관 운영 서비스를 제공합니다.",
+    "장난감도서관 회원가입 및 장난감 대여 예약 서비스를 이용할 수 있습니다.",
+    "신청은 상시 가능하며 광양시 장난감도서관(중마, 희망, 용강)에서 접수합니다."
   ],
   "title": "광양시 장난감 도서관 운영 서비스",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

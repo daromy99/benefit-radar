@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시 군위군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,26 @@
     "headline": "○ 관내 주소를 둔 돼지 사육 및 축산농가에 돼지 인공수정 및 톱밥 지원"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "관내 축산농가"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "관내 축산농가",
+    "관내 주소를 둔 돼지 사육 및 축산농가"
+  ],
+  "enrichedHash": "e0af65a42a30c58c",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "양돈분야지원",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 읍면동 주민센터에 방문 신청",
+    "관할 군청 방문 신청"
   ],
   "id": "gov24-514000000114",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +52,10 @@
   "sourceId": "514000000114",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시 군위군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 관내 주소를 둔 돼지 사육 및 축산농가에 돼지 인공수정 및 톱밥 지원",
-    "신청 기간: 상시신청"
+    "대구광역시 군위군에서 관내 주소를 둔 돼지 사육 및 축산농가를 지원합니다.",
+    "돼지 인공수정 및 톱밥을 지원하는 사업입니다.",
+    "상시로 신청할 수 있습니다."
   ],
   "title": "양돈분야 지원",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

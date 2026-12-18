@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 해남군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,27 @@
     "headline": "○ 길고양이 중성화 지원사업"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "세대 당 1인 신청가능(신청 마릿수 제한 없음)"
+  "documents": [
+    "신청서"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "eligibility": [
+    "세대 당 1인 신청가능",
+    "2kg 이상 길고양이 (단, 수태 혹은 포유가 확인된 개체는 제외)"
+  ],
+  "enrichedHash": "4d027b45f93fe05c",
+  "exclusions": [
+    "수태 혹은 포유가 확인된 개체"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "길고양이중성화지원",
   "howToApply": [
-    "방문신청"
+    "주소지 읍·면사무소 방문 신청"
   ],
   "id": "gov24-493000000270",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +53,10 @@
   "sourceId": "493000000270",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 해남군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 길고양이 중성화 지원사업",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시 해남군에서 길고양이 중성화 지원사업을 상시 신청받습니다.",
+    "세대 당 1인이 신청할 수 있으며 신청 마릿수에는 제한이 없습니다.",
+    "주소지 읍·면사무소에 방문하여 신청서를 제출하면 됩니다."
   ],
   "title": "길고양이 중성화 지원",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

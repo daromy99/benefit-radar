@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 통영시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,24 +16,29 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "장애인 대상 재활서비스 제공을 통한 건강관리",
-    "대상 : 등록 장애인",
-    "건강관리서비스 지원",
-    "신규 재활관리 발굴 및 관리",
-    "중증 재가장애인 대상 방문 재활운동 및 장애관리 등 맞춤형 건강관리서비스 제공"
+    "등록 장애인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "330ed7c9539087c4",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "관할 보건소에 방문하여 신청할 수 있습니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역사회중심재활서비스",
   "howToApply": [
-    "방문신청"
+    "관할 보건소 방문 신청"
   ],
   "id": "gov24-533000000102",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +57,10 @@
   "sourceId": "533000000102",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 통영시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 재활 서비스 제공을 통한 장애인 건강관리",
-    "신청 기간: 상시신청"
+    "통영시는 지역사회중심재활 서비스를 통해 장애인의 건강관리를 지원합니다.",
+    "등록 장애인과 중증 재가장애인을 대상으로 맞춤형 재활관리 서비스를 제공합니다.",
+    "상시로 관할 보건소에 방문하여 신청할 수 있습니다."
   ],
   "title": "지역사회중심재활 서비스",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

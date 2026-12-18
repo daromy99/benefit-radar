@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시 군위군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,26 @@
     "headline": "○ 관내학교 후식지원"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "관내학교 학생대상"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "관내학교 학생대상",
+    "관내 10개교(초, 중, 고등학교) 학생 전원"
+  ],
+  "enrichedHash": "b3e2e5e039646492",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "학교급식후식지원",
   "howToApply": [
-    "방문신청"
+    "군위 농업기술센터 방문 신청",
+    "상시신청"
   ],
   "id": "gov24-514000000116",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +52,10 @@
   "sourceId": "514000000116",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시 군위군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 관내학교 후식지원",
-    "신청 기간: 상시신청"
+    "대구광역시 군위군에서 관내 학교 학생을 대상으로 학교급식 후식을 지원합니다.",
+    "관내 10개 초·중·고등학교 학생 전원을 대상으로 후식용 제철과일을 주 2회 공급합니다.",
+    "군위 농업기술센터를 통해 상시 방문 신청이 가능합니다."
   ],
   "title": "학교급식 후식 지원",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

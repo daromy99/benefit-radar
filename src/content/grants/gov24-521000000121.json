@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 성주군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,36 @@
     "headline": "○ 7년 보장 질병,상해 보험가입 지원"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "영아의 출생신고 주소를 성주군으로 하고 신청일 기준 6개월 전부터 관내 주민등록을 두고 있는 영아의 부 또는 모의 출생아"
+  "documents": [
+    "주민등록등본 1부",
+    "부모의 주민등록주소지가 다른 경우 : 가족관계증명서 1부"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "영아의 출생신고 주소를 성주군으로 한 출생아",
+    "신청일 기준 6개월 전부터 성주군 관내에 주민등록을 두고 있는 영아의 부 또는 모의 출생아"
+  ],
+  "enrichedHash": "2ecd09bf476a717d",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "7년 보장 질병, 상해 보험가입을 지원합니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "성주아기보험가입지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "온라인 신청: 정부24 (www.gov.kr)",
+    "방문 신청: 읍면 행정복지센터"
   ],
   "id": "gov24-521000000121",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +62,10 @@
   "sourceId": "521000000121",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 성주군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 7년 보장 질병,상해 보험가입 지원",
-    "신청 기간: 상시신청"
+    "성주군은 영아의 출생신고 주소가 성주군인 출생아를 대상으로 7년 보장 질병 및 상해 보험가입을 지원합니다.",
+    "신청일 기준 6개월 전부터 관내에 주민등록을 두고 있는 영아의 부 또는 모의 출생아가 대상입니다.",
+    "신청 기간은 상시 신청 가능하며, 정부24 온라인 또는 읍면 행정복지센터 방문을 통해 신청할 수 있습니다."
   ],
   "title": "성주 아기보험가입 지원",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

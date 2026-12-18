@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 울릉군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,18 +18,24 @@
   "eligibility": [
     "관내 저소득 장애인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d927a598c847e680",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "개인 신청절차는 없으며 읍면에서 저소득층을 추천합니다.",
+      "q": "개인이 직접 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인의날저소득층위문품지급",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "읍면에서 저소득층 추천"
   ],
   "id": "gov24-526000000101",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -49,10 +55,10 @@
   "sourceId": "526000000101",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 울릉군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 저소득층 관내 장애인들에게 장애인의 날을 맞이하여 위문품 지급",
-    "신청 기간: 개인신청절차없음"
+    "경상북도 울릉군에서 장애인의 날을 맞아 저소득층 관내 장애인에게 위문품을 지급합니다.",
+    "개인 신청 절차가 따로 없고 읍면에서 저소득층을 추천하여 진행됩니다.",
+    "지원 금액과 구비 서류는 별도로 없습니다."
   ],
   "title": "장애인의날 저소득층 위문품 지급",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

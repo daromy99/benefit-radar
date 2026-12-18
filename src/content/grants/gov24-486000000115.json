@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 곡성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,18 +18,28 @@
   "eligibility": [
     "상수도 옥내급수관 누수 발생 수용가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "aad756975e0d6180",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "누수 복구공사 비용은 본인 부담하여야 합니다.",
+      "q": "누수 복구공사 비용은 누가 부담하나요?"
+    },
+    {
+      "a": "각 수용가 1년에 1회에 한하여 서비스가 제공됩니다.",
+      "q": "누수탐사 서비스는 1년에 몇 번까지 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "옥내급수관누수탐사무료서비스",
   "howToApply": [
-    "방문신청||직접입력"
+    "옥내 수도꼭지를 모두 잠그고 계량기판의 별표(*) 회전 및 숫자 상승을 통해 옥내 수도관 누수를 확인합니다.",
+    "곡성군 상하수도사업소(061-360-8188)에 방문 또는 전화로 신청합니다."
   ],
   "id": "gov24-486000000115",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +58,10 @@
   "sourceId": "486000000115",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 곡성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 상수도 옥내급수관 누수 의심 가구에 대한 누수탐사 무료 서비스 제공",
-    "신청 기간: 상시신청"
+    "상수도 옥내급수관 누수 의심 가구를 대상으로 누수탐사 무료 서비스를 제공합니다.",
+    "신청은 곡성군 상하수도사업소에 방문 또는 전화로 상시 가능합니다.",
+    "누수탐사 서비스는 각 수용가 1년에 1회에 한하여 제공됩니다."
   ],
   "title": "옥내급수관 누수탐사 무료 서비스",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

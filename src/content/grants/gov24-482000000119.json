@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 순천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,24 +14,26 @@
     "headline": "○ 등록 장애인 보장구 수리비 지원"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "보장구 수리 : 등록 장애인",
-    "보장구 소모품 교체비 지원 : 저소득 등록 장애인",
-    "보장구 무료대여 : 일반시민"
+  "documents": [
+    "장애인등록카드 (※ 무료대여는 구비서류 없음)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "보장구 수리: 등록 장애인",
+    "보장구 소모품 교체비 지원: 저소득 등록 장애인",
+    "보장구 무료대여: 일반시민"
+  ],
+  "enrichedHash": "7dcebf284cef826f",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인보장구수리및대여사업",
   "howToApply": [
-    "방문신청"
+    "장애인의 주민등록상 주소지 행정복지센터 방문"
   ],
   "id": "gov24-482000000119",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +52,10 @@
   "sourceId": "482000000119",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 순천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 등록 장애인 보장구 수리비 지원",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시 순천시에서 장애인 보장구 수리 및 대여사업을 상시 신청받습니다.",
+    "등록 장애인과 저소득 등록 장애인에게 보장구 수리비 및 소모품 교체비를 지원합니다.",
+    "일시적으로 이동기기가 필요한 일반시민을 대상으로 보장구 무료대여를 진행합니다."
   ],
   "title": "장애인 보장구 수리 및 대여사업",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

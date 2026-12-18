@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 포항시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,38 @@
     "headline": "○ 출산가정당 15만원 상당의 육아용품으로 구성된 출산축하박스 지원 "
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "포항시에 출생등록을 하고 거주하는 출산 가정 (부모 중 한명 포항시 주민등록 주소지를 두고 있는 가정)"
+  "documents": [
+    "출생아가 등재된 주민등록 등본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "포항시에 출생등록을 하고 거주하는 출산 가정",
+    "부모 중 한 명이 포항시 주민등록 주소지를 두고 있는 가정"
+  ],
+  "enrichedHash": "7aa80c409926c863",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "출생등록 후 4주 이내에 지원받을 수 있습니다.",
+      "q": "언제까지 신청해야 하나요?"
+    },
+    {
+      "a": "출산가정으로 택배 배송됩니다.",
+      "q": "어떻게 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출산축하박스지원",
   "howToApply": [
-    "방문신청||직접입력"
+    "정부24 온라인 신청 또는 구비서류 지참 후 관할 보건소 방문 신청"
   ],
   "id": "gov24-502000000250",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +66,10 @@
   "sourceId": "502000000250",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 포항시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 출산가정당 15만원 상당의 육아용품으로 구성된 출산축하박스 지원 ",
-    "신청 기간: 상시신청"
+    "포항시에 출생등록을 하고 거주하는 출산 가정을 대상으로 15만원 상당의 육아용품으로 구성된 출산축하박스를 지원합니다.",
+    "출생등록 후 4주 이내에 신청할 수 있으며, 출산가정으로 택배 배송됩니다.",
+    "정부24 온라인 신청 또는 관할 보건소 방문 신청이 가능합니다."
   ],
   "title": "포항시 출산축하박스 지원",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

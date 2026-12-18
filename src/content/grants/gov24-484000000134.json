@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 광양시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,34 @@
     "headline": "○ 광양시에 주민등록을 두고 거주 중인 등록 임신부에게 기형아, 초음파 검사 2회 무료지원"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "산모수첩",
+    "신분증"
+  ],
   "eligibility": [
     "광양시 주민등록을 둔 등록임신부"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "eca0cd947e5b1b11",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "기형아, 초음파 검사 2회 무료지원을 받을 수 있습니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임산부산전무료검진지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 보건소 방문"
   ],
   "id": "gov24-484000000134",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +62,10 @@
   "sourceId": "484000000134",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 광양시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 광양시에 주민등록을 두고 거주 중인 등록 임신부에게 기형아, 초음파 검사 2회 무료지원",
-    "신청 기간: 상시신청"
+    "광양시는 주민등록을 둔 등록 임신부에게 산전무료검진을 지원합니다.",
+    "기형아 검사와 초음파 검사 2회를 무료로 지원받을 수 있습니다.",
+    "신청은 상시 가능하며 거주지 관할 보건소에 방문하여 접수합니다."
   ],
   "title": "임산부 산전무료검진 지원",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

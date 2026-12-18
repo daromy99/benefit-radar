@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 진안군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,18 +20,28 @@
   "eligibility": [
     "가정형편이 어렵거나 부득이한 사정으로 식사를 거를 우려가 있는 저소득계층 노인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "9e625c2b31bff2b7",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "저소득 독거노인에게 연 12회 밑반찬을 제공합니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득층밑반찬지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "수행기관: 진안군여성일자리지원센터"
   ],
   "id": "gov24-473000000103",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +60,10 @@
   "sourceId": "473000000103",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 진안군에서 안내하는 지원사업입니다.",
-    "지원 내용: 저소득 독거노인 연12회 밑반찬 제공",
-    "신청 기간: 상시신청"
+    "전북특별자치도 진안군에서 저소득층 밑반찬 지원 사업을 안내합니다.",
+    "가정형편이 어렵거나 식사를 거를 우려가 있는 저소득계층 노인을 대상으로 합니다.",
+    "저소득 독거노인에게 연 12회 밑반찬을 제공합니다."
   ],
   "title": "저소득층 밑반찬 지원",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

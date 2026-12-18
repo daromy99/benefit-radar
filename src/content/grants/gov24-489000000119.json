@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 보성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,37 @@
     "headline": "전립선 특이항원검사(PSA) 검사비용 지원"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "보성군에 주소를 두고 있는 50세 이상 남성"
+  "documents": [
+    "신분증",
+    "전립선 질환 무료검진 참여 신청서 및 전립선 기능 상태 평가표 (보건소 1층 민원실 작성)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "보성군에 주소를 두고 있는 50세 이상 남성",
+    "만50세 이상 남성"
+  ],
+  "enrichedHash": "019e2e8d1e7576a5",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "전립선 특이항원검사(PSA) 검사비용을 지원합니다.",
+      "q": "어떤 검사를 지원받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전립선질환무료검진지원",
   "howToApply": [
-    "방문신청"
+    "보건소 또는 보건지소 방문 신청",
+    "보성군보건소 1층 민원실에서 전립선 질환 무료검진 참여 신청서 및 전립선 기능 상태 평가표 작성",
+    "2층 임상병리실에서 전립선 암 조기발견을 위한 채혈(PSA) 검사 진행"
   ],
   "id": "gov24-489000000119",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +63,10 @@
   "sourceId": "489000000119",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 보성군에서 안내하는 지원사업입니다.",
-    "지원 내용: 전립선 특이항원검사(PSA) 검사비용 지원",
-    "신청 기간: 상시신청"
+    "보성군은 50세 이상 남성을 대상으로 전립선질환 무료검진 지원 사업을 상시 신청받습니다.",
+    "지원 내용은 전립선 특이항원검사(PSA) 검사비용 지원입니다.",
+    "신청을 원하시는 분은 신분증을 지참하여 보건소나 보건지소에 방문하시면 됩니다."
   ],
   "title": "전립선질환 무료검진 지원",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }

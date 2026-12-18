@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 영주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-19",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,25 @@
     "headline": "소중한 아기의 출생을 기념하기 위한 출생축하증 발급"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "사진(jpg파일) 1매",
+    "발급 신청서"
+  ],
   "eligibility": [
     "영주시를 주소지로 출생신고한 아기"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f3069008a9ede7be",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "아기주민등록증발급",
   "howToApply": [
-    "방문신청"
+    "출생신고 시 발급 희망자 방문접수"
   ],
   "id": "gov24-509000000132",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-18",
+  "lastSeenAt": "2026-12-19",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +51,10 @@
   "sourceId": "509000000132",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 영주시에서 안내하는 지원사업입니다.",
-    "지원 내용: 소중한 아기의 출생을 기념하기 위한 출생축하증 발급",
-    "신청 기간: 상시신청"
+    "영주시에서 출생신고를 한 아기를 위한 아기주민등록증 발급 사업입니다.",
+    "소중한 아기의 출생을 기념하기 위한 출생축하증을 발급해 드립니다.",
+    "신청 기간은 상시 신청 가능합니다."
   ],
   "title": "아기주민등록증 발급",
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-19"
 }
