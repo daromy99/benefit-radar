@@ -2,8 +2,9 @@
 interface Props {
   slug: string;
   items: string[];
+  officialUrl?: string;
 }
-const { slug, items } = Astro.props;
+const { slug, items, officialUrl } = Astro.props;
 ---
 
 {
@@ -22,6 +23,8 @@ const { slug, items } = Astro.props;
       <p class="text-sm text-muted">체크 상태는 이 기기의 브라우저에만 저장됩니다.</p>
     </>
   ) : (
-    <p class="text-muted">원문에 필요 서류가 정리되어 있지 않습니다. 공식 공고문에서 구비서류를 확인하세요.</p>
+    <p>
+      <a href={officialUrl} target="_blank" rel="noopener noreferrer nofollow">원문에서 확인하기 ↗</a>
+    </p>
   )
 }

@@ -14,6 +14,8 @@ import { isBuildable, isListed, loadAllGrants, toIndexItem } from '../../lib/gra
 import { breadcrumbLd, faqLd, grantLd } from '../../lib/jsonld';
 import { AUDIENCE_LABELS, BENEFIT_LABELS, SOURCE_ATTRIBUTION, ogImageFor } from '../../lib/labels';
 import { absoluteUrl } from '../../lib/site';
+import { extractBenefit } from '../../lib/benefit-amount';
+import { isThinGrant } from '../../lib/thin';
 import { officialSourceUrl } from '../../lib/source-link';
 import { displayAudiences, refineAudiences } from '../../lib/audience';
 import { cityHubByName, hubName, hubPath, regionHubByName } from '../../lib/hubs';
@@ -60,9 +62,11 @@ const periodText =
     ? `${grant.period.startDate ? formatDotted(grant.period.startDate) : ''} ~ ${grant.period.endDate ? formatDotted(grant.period.endDate) : ''}`
     : grant.period.rawText || '공식 공고에서 확인';
 const noApply = grant.period.noApply === true;
-const noindex =!grant.indexable || grant.lifecycle !== 'active';
+const noindex = !grant.indexable || grant.lifecycle !== 'active' || isThinGrant(grant);
 const description = `${grant.summary3[0]} ${grant.summary3[1]}`.slice(0, 150);
-const dash = '공식 공고문에서 확인하세요';
+const amountText =
+  grant.benefit.amountText ??
+  extractBenefit({ title: grant.title, headline: grant.benefit.headline, summary3: grant.summary3, benefitTypes: grant.benefitTypes }).amount;
 ---
 
 <BaseLayout
@@ -143,14 +147,14 @@ const dash = '공식 공고문에서 확인하세요';
         <dl class="facts">
           <dt>지원 내용</dt>
           <dd>{grant.benefit.headline}</dd>
-          <dt>지원 금액</dt>
-          <dd>{grant.benefit.amountText ?? dash}</dd>
+          {amountText && <dt>지원 금액</dt>}
+          {amountText && <dd>{amountText}</dd>}
           <dt>신청 기간</dt>
           <dd>{periodText}</dd>
           <dt>지원 유형</dt>
-          <dd>{grant.benefitTypes.length ? grant.benefitTypes.map((t) => BENEFIT_LABELS[t]).join(', ') : dash}</dd>
+          <dd>{grant.benefitTypes.length ? grant.benefitTypes.map((t) => BENEFIT_LABELS[t]).join(', ') : <a href={officialUrl} target="_blank" rel="noopener noreferrer nofollow">원문에서 확인하기 ↗</a>}</dd>
           <dt>대상</dt>
-          <dd>{audiences.length ? displayAudiences(grant).join(', ') : dash}</dd>
+          <dd>{audiences.length ? displayAudiences(grant).join(', ') : <a href={officialUrl} target="_blank" rel="noopener noreferrer nofollow">원문에서 확인하기 ↗</a>}</dd>
           <dt>소관 기관</dt>
           <dd>{grant.agency}</dd>
         </dl>
@@ -181,14 +185,14 @@ const dash = '공식 공고문에서 확인하세요';
           grant.howToApply.length ? (
             <ol class="prose-kr">{grant.howToApply.map((s) => <li>{s}</li>)}</ol>
           ) : (
-            <p class="text-muted">원문에 신청 방법이 정리되어 있지 않습니다. 공식 신청 페이지에서 확인하세요.</p>
+            <p><a href={officialUrl} target="_blank" rel="noopener noreferrer nofollow">원문에서 확인하기 ↗</a></p>
           )
         }
       </section>
 
       <section aria-labelledby="docs" class="mt-6">
         <h2 id="docs" class="section-title">필요 서류 체크리스트</h2>
-        <DocChecklist slug={grant.id} items={grant.documents} />
+        <DocChecklist slug={grant.id} items={grant.documents} officialUrl={officialUrl} />
       </section>
 
       <AdSlot variant="detail" slot="in-article-2" />
