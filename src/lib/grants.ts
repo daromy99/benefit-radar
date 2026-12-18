@@ -2,6 +2,7 @@
 import { getCollection } from 'astro:content';
 import type { Grant } from './schema';
 import { diffDays } from './date';
+import { indexableGrantIds } from './dedupe';
 
 const REMOVED_KEEP_DAYS = 365; // 엣지케이스 #10: removed 후 12개월 경과 공고는 빌드 제외
 
@@ -16,3 +17,15 @@ export function isBuildable(g: Grant, today: string): boolean {
 }
 
 export { isListed, toIndexItem } from './grant-index';
+
+/**
+ * 색인 가능한 공고 id 집합(활성·indexable·비얇음 + 같은 groupKey 대표 1장).
+ * 페이지 수만큼 반복 계산하지 않도록 빌드 1회 동안 캐시한다.
+ */
+let indexableIdsPromise: Promise<Set<string>> | null = null;
+export function loadIndexableGrantIds(): Promise<Set<string>> {
+  if (!indexableIdsPromise) {
+    indexableIdsPromise = loadAllGrants().then((all) => indexableGrantIds(all));
+  }
+  return indexableIdsPromise;
+}

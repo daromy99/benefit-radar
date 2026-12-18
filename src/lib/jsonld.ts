@@ -2,6 +2,7 @@ import type { Grant, Refund } from './schema';
 import { BENEFIT_LABELS } from './labels';
 import { officialSourceUrl } from './source-link';
 import { displayAudiences } from './audience';
+import { displayBenefitHeadline } from './benefit-headline';
 import { SITE_NAME, SITE_URL, absoluteUrl } from './site';
 
 type Json = Record<string, unknown>;
@@ -73,7 +74,7 @@ export function grantLd(g: Grant, path: string): Json {
     isBasedOn: officialSourceUrl(g),
     about: governmentServiceLd({
       name: g.title,
-      description: g.benefit.headline,
+      description: displayBenefitHeadline(g) || g.benefit.headline,
       agency: g.agency,
       regions: g.regions,
       serviceUrl: g.applyUrl ?? officialSourceUrl(g),
