@@ -35,8 +35,17 @@ function add(
 }
 
 function setup(over: Partial<AdminDeps> = {}, db = memDb()) {
-  const deps: AdminDeps = { db, adminToken: TOKEN, now: () => NOW, ...over };
+  const deps: AdminDeps = { db, adminToken: TOKEN, siteUrl: SITE, now: () => NOW, ...over };
   return { db, call: (r: Request) => handleAdmin(r, deps) };
+}
+
+/** 리터럴 `Origin: null` 등 req() 헬퍼가 기본으로 넣지 않는 헤더를 직접 넣은 POST 요청. */
+function postWithHeaders(headers: Record<string, string>, opts: { url?: string; token?: string } = {}) {
+  return new Request(opts.url ?? `${SITE}/admin`, {
+    method: 'POST',
+    headers: { 'content-type': 'application/x-www-form-urlencoded', ...headers },
+    body: new URLSearchParams({ token: opts.token ?? TOKEN }),
+  });
 }
 
 const bearer = (t = TOKEN, path = '/admin') => req(path, { headers: { authorization: `Bearer ${t}` } });
@@ -108,6 +117,68 @@ describe('/admin 접근 제어', () => {
       req('/admin', { method: 'POST', origin: 'https://evil.example', body: new URLSearchParams({ token: TOKEN }) }),
     );
     expect(res.status).toBe(403);
+  });
+
+  it('회귀: Referrer-Policy: no-referrer 문서의 Chromium — Origin: null + Sec-Fetch-Site: same-origin 은 통과한다', async () => {
+    // 실제 Chrome 158 캡처: referrer-policy: no-referrer 페이지에서 폼 POST → `origin: null`,
+    // `sec-fetch-site: same-origin`. (수정 전에는 403 잘못된 요청 출처였음)
+    const s = setup();
+    const res = await s.call(postWithHeaders({ origin: 'null', 'sec-fetch-site': 'same-origin' }));
+    expect(res.status).toBe(303);
+    expect(res.headers.get('set-cookie')).toMatch(/br_admin=/);
+
+    const logout = await s.call(
+      new Request(`${SITE}/admin`, {
+        method: 'POST',
+        headers: { origin: 'null', 'sec-fetch-site': 'same-origin', 'content-type': 'application/x-www-form-urlencoded' },
+        body: new URLSearchParams({ action: 'logout' }),
+      }),
+    );
+    expect(logout.status).toBe(303);
+    expect(logout.headers.get('set-cookie')).toMatch(/Max-Age=0/);
+  });
+
+  it('Origin: null 이라도 same-origin 이 아니거나 표식이 없으면 403', async () => {
+    const s = setup();
+    const cases: Record<string, string>[] = [
+      { origin: 'null' }, // Sec-Fetch-Site 없음 — 확인 불가
+      { origin: 'null', 'sec-fetch-site': 'cross-site' },
+      { origin: 'null', 'sec-fetch-site': 'same-site' }, // 하위 도메인도 같은 출처가 아니다
+      { origin: 'null', 'sec-fetch-site': 'none' },
+    ];
+    for (const headers of cases) {
+      const res = await s.call(postWithHeaders(headers));
+      expect(res.status, JSON.stringify(headers)).toBe(403);
+      expect(await res.text()).toContain('잘못된 요청 출처입니다.');
+    }
+  });
+
+  it('www 변형·스킴 차이(프록시)·로컬 개발 오리진도 같은 사이트면 통과, 닮은꼴 호스트는 403', async () => {
+    const s = setup();
+    // www 변형 (siteUrl = https://mybenefitradar.com)
+    expect((await s.call(req('/admin', { method: 'POST', origin: 'https://www.mybenefitradar.com', body: new URLSearchParams({ token: TOKEN }) }))).status).toBe(303);
+    // TLS 종단 프록시 뒤: request.url 은 http, 브라우저 Origin 은 https
+    expect((await s.call(postWithHeaders({ origin: 'https://mybenefitradar.com' }, { url: 'http://mybenefitradar.com/admin' }))).status).toBe(303);
+    // 로컬 개발: Worker(http://localhost:8787) ↔ Vite(http://localhost:4321) 처럼 포트만 다름
+    expect((await s.call(postWithHeaders({ origin: 'http://localhost:4321' }, { url: 'http://localhost:8787/admin' }))).status).toBe(303);
+    expect((await s.call(postWithHeaders({ origin: 'http://127.0.0.1:4321' }, { url: 'http://localhost:8787/admin' }))).status).toBe(303);
+
+    for (const origin of [
+      'https://mybenefitradar.com.evil.example',
+      'https://evilmybenefitradar.com',
+      'https://mybenefitradar-eviltwin.com',
+      'http://localhost.evil.example',
+      'https://evil.example',
+    ]) {
+      expect((await s.call(postWithHeaders({ origin }))).status, origin).toBe(403);
+    }
+    // Sec-Fetch-Site 가 cross-site 면 Origin 이 맞아 보여도 거부
+    expect((await s.call(postWithHeaders({ origin: 'https://mybenefitradar.com', 'sec-fetch-site': 'cross-site' }))).status).toBe(403);
+  });
+
+  it('관리자 응답은 Referrer-Policy: same-origin — no-referrer 로 되돌리면 Chromium 이 다시 Origin: null 을 보낸다', async () => {
+    const res = await setup().call(req('/admin'));
+    expect(res.headers.get('referrer-policy')).toBe('same-origin');
   });
 
   it('쿠키 위조·만료·다른 토큰으로 서명한 값은 거부', async () => {

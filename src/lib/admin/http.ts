@@ -4,6 +4,7 @@
 // 쿠키 값은 `<만료 epoch초>.<HMAC-SHA256(토큰, 만료)>` 이며 토큰이 바뀌면 자동으로 무효가 된다.
 // 개인정보 보호: 이메일은 기본 마스킹이고, `?full=1` 일 때만 전체를 보여준다. 모든 응답은 noindex·no-store.
 import { AUDIENCES, BENEFIT_TYPES } from '../constants';
+import { isSameOriginRequest } from '../http/origin';
 import { AUDIENCE_LABELS, BENEFIT_LABELS } from '../labels';
 import { kstDate } from '../stats/http';
 import { selectionValues } from '../subscribe/selection';
@@ -20,7 +21,9 @@ const HEADERS = {
   'cache-control': 'no-store',
   'x-robots-tag': 'noindex',
   'x-content-type-options': 'nosniff',
-  'referrer-policy': 'no-referrer',
+  // referrer-policy 는 same-origin — 외부로는 Referer 를 보내지 않되, 같은 출처 폼 POST 에서 브라우저가
+  // Origin 헤더를 정상 값으로 보내게 한다 (no-referrer 문서에서는 Chromium 이 Origin: null 을 보내 CSRF 검사가 막았음).
+  'referrer-policy': 'same-origin',
   'content-security-policy': "default-src 'none'; style-src 'unsafe-inline'; form-action 'self'; base-uri 'none'; frame-ancestors 'none'",
 } as const;
 
@@ -29,6 +32,8 @@ export interface AdminDeps {
   adminToken?: string | null;
   /** ADMIN_TOKEN 이 없을 때 쓰는 폴백 */
   statsToken?: string | null;
+  /** 서비스 대표 URL (www 변형도 같은 출처로 허용) */
+  siteUrl?: string | null;
   now?: () => number;
 }
 
@@ -263,9 +268,12 @@ export async function handleAdmin(request: Request, deps: AdminDeps): Promise<Re
   const cookie = (v: string, maxAge: number) => `${COOKIE_NAME}=${v}; Path=${ADMIN_PATH}; HttpOnly; SameSite=Strict; Max-Age=${maxAge}${secure}`;
 
   if (request.method === 'POST') {
-    // 로그인·로그아웃 CSRF 방어: 같은 출처에서 온 폼만 허용 (Origin 이 있으면 반드시 일치).
-    const origin = request.headers.get('origin');
-    if (origin && origin !== url.origin) return page('거부', '<p>잘못된 요청 출처입니다.</p>', 403);
+    // 로그인·로그아웃 CSRF 방어: 같은 출처에서 온 폼만 허용.
+    // Referrer-Policy: no-referrer 문서의 Chromium 이 보내는 `Origin: null` + `Sec-Fetch-Site: same-origin` 도
+    // 같은 출처 제출로 인정한다 (isSameOriginRequest 참고). Origin 헤더가 없는 비브라우저 요청은 기존처럼 통과.
+    if (!isSameOriginRequest(request, { siteUrl: deps.siteUrl, allowMissingOrigin: true })) {
+      return page('거부', '<p>잘못된 요청 출처입니다.</p>', 403);
+    }
     let form: FormData;
     try {
       form = await request.formData();
