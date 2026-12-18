@@ -41,7 +41,12 @@ async function route(request: Request, env: Env, url: URL): Promise<Response> {
   }
   if (url.pathname === ADMIN_PATH || url.pathname === `${ADMIN_PATH}/`) {
     if (!env.DB) return new Response('Service unavailable', { status: 503, headers: { 'cache-control': 'no-store', 'x-robots-tag': 'noindex' } });
-    return handleAdmin(request, { db: d1Db(env.DB), adminToken: env.ADMIN_TOKEN, statsToken: env.STATS_TOKEN });
+    return handleAdmin(request, {
+      db: d1Db(env.DB),
+      adminToken: env.ADMIN_TOKEN,
+      statsToken: env.STATS_TOKEN,
+      siteUrl: env.SITE_URL,
+    });
   }
   if ((SUBSCRIBE_PATHS as readonly string[]).includes(url.pathname)) {
     if (!env.DB) return new Response('Service unavailable', { status: 503, headers: { 'cache-control': 'no-store' } });

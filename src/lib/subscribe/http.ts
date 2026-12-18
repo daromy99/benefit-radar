@@ -1,4 +1,5 @@
 // /api/subscribe · /api/verify · /api/unsubscribe. 요청 본문·IP 원문은 저장하지 않는다.
+import { isSameOriginRequest } from '../http/origin';
 import { digestMailFooterNote } from './notes';
 import { verificationMail } from './mail';
 import { allow } from './ratelimit';
@@ -76,10 +77,8 @@ async function clientKey(request: Request, salt: string): Promise<string> {
 }
 
 function sameOrigin(request: Request, siteUrl: string): boolean {
-  const origin = request.headers.get('origin');
-  if (!origin) return false;
-  const allowed = new Set([new URL(siteUrl).origin, new URL(request.url).origin]);
-  return allowed.has(origin);
+  // Origin 필수. same-origin 문서에서 Referrer-Policy 때문에 Origin: null 이 온 경우는 Sec-Fetch-Site 로 확인한다.
+  return isSameOriginRequest(request, { siteUrl, allowMissingOrigin: false });
 }
 
 async function readJson(request: Request): Promise<Record<string, unknown> | null> {

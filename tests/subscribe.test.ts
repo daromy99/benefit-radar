@@ -48,6 +48,29 @@ describe('POST /api/subscribe', () => {
     expect(s.rows()).toHaveLength(0);
   });
 
+  it('Origin: null + Sec-Fetch-Site: same-origin 은 출처 검사를 통과한다 (Referrer-Policy: no-referrer 문서)', async () => {
+    const s = setup();
+    // 본문이 JSON 이 아니면 400 — 403(출처 거부)이 아니면 출처 검사는 통과한 것
+    const res = await s.call(
+      req('/api/subscribe', {
+        method: 'POST',
+        origin: null,
+        headers: { origin: 'null', 'sec-fetch-site': 'same-origin' },
+        body: 'email=a@example.com',
+      }),
+    );
+    expect(res.status).toBe(400);
+    const blocked = await s.call(
+      req('/api/subscribe', {
+        method: 'POST',
+        origin: null,
+        headers: { origin: 'null', 'sec-fetch-site': 'cross-site' },
+        body: 'email=a@example.com',
+      }),
+    );
+    expect(blocked.status).toBe(403);
+  });
+
   it('허니팟이 채워지면 성공처럼 응답하되 저장·발송 없음', async () => {
     const s = setup();
     expect((await s.call(sub('bot@example.com', { website: 'http://spam' }))).status).toBe(200);
