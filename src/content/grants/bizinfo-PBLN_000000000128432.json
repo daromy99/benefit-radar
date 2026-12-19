@@ -1,10 +1,10 @@
 {
   "agency": "충청북도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-20",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128432",
   "audiences": [
@@ -18,24 +18,32 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
+    "사업공고일 기준 충북도 내 본사 또는 사업장(본사, 공장, 연구소)을 보유한 기업",
     "중소기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "0363e9fb0c937dcf",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "2026-12-21 ~ 2027-01-06입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "2027 Inter Battery 전시회 참가 지원입니다.",
+      "q": "어떤 전시회 참가 지원인가요?"
+    }
+  ],
   "firstSeenAt": "2026-12-18",
   "groupKey": "이차전지기술시장경쟁력강화지원사업interbattery참가기업모집공고",
   "howToApply": [
-    "방문 또는 우편 접수",
-    "접수처 : 충북 청주시 청원구 오창읍 연구단지로 163 충북테크노파크 배터리제조검증지원센터 2층 배터리산업팀",
-    "※ 원본서류는 우편 또는 방문 제출",
-    "※ 기타서류는 이메일(ygkim@cbtp.or.kr) 제출",
-    "※ 자세한 신청방법 공고문 참조"
+    "원본서류는 우편 또는 방문 제출 (접수처: 충북 청주시 청원구 오창읍 연구단지로 163 충북테크노파크 배터리제조검증지원센터 2층 배터리산업팀)",
+    "기타서류는 이메일(ygkim@cbtp.or.kr) 제출",
+    "자세한 신청방법 공고문 참조"
   ],
   "id": "bizinfo-PBLN_000000000128432",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-20",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +62,10 @@
   "sourceId": "PBLN_000000000128432",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128432",
   "summary3": [
-    "충청북도에서 안내하는 지원사업입니다.",
-    "지원 내용: 충청북도와 (재)충북테크노파크에서는 이차전지 기술시장 경쟁력강화를 위한「2027 Inter Battery」전시회 참가 지원을 다음과 같이 공고하오니 많은 참여 바랍니다.",
-    "신청 기간: 2026-12-21 ~ 2027-01-06"
+    "충청북도와 충북테크노파크가 '2027 Inter Battery' 전시회 참가 기업을 모집합니다.",
+    "충북도 내 본사나 사업장을 둔 중소기업을 대상으로 공동 홍보관 구성 및 부스·비품을 지원합니다.",
+    "신청기간은 2026-12-21부터 2027-01-06까지이며 방문 또는 우편으로 접수할 수 있습니다."
   ],
   "title": "[충북] 2027년 이차전지 기술시장 경쟁력강화 지원 사업 Inter Battery 참가기업 모집 공고",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-20"
 }

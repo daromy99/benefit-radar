@@ -1,10 +1,10 @@
 {
   "agency": "경기도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-20",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000124471",
   "audiences": [
@@ -22,20 +22,31 @@
   ],
   "documents": [],
   "eligibility": [
-    "창업벤처"
+    "공고일('26.5.22.) 기준 경기도 거주자",
+    "도내 창업을 희망하는 만 40세 이상인 자",
+    "예비창업자: 국세청 사업자등록(법인ㆍ일반ㆍ간이 등) 등록 이력이 없는 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "76a07ed79dbac8ad",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "국세청 사업자등록 이력이 없는 자가 대상이며, 무매출 사업자, 임대사업자, 공고일 기준 최초 사업개시일 이전 사업자, 비영리단체 대표는 예외 사항에 해당합니다.",
+      "q": "사업자등록 이력이 있어도 신청할 수 있나요?"
+    },
+    {
+      "a": "창업 교육(4회), 컨설팅(최대 5회), 사업화지원(최대 1천만원 이내), 홍보마케팅, 창업자금 이자비 지원(최대 1백만원) 등을 지원합니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-12-06",
   "groupKey": "생애최초경영안정화교육지원모집공고중장년최초창업지원",
   "howToApply": [
-    "온라인 접수 (경기바로)"
+    "경기바로를 통해 온라인 접수"
   ],
   "id": "bizinfo-PBLN_000000000124471",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-20",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +65,10 @@
   "sourceId": "PBLN_000000000124471",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000124471",
   "summary3": [
-    "경기도에서 안내하는 지원사업입니다.",
-    "지원 내용: 경기도와 경기도시장상권진흥원에서는 실습중심 창업 교육ㆍ컨설팅ㆍ창업자금ㆍ이자비 지원 등을 지원하는 [경기도 중장년 최초 창업 지원] 「2026년 생애 최초 경영안정화 교육지원」 사업 모집공고를 아래와 같이 진행하오니 만40세 이상 중장년층 예비창업자의…",
-    "신청 기간: 모집 완료시"
+    "경기도와 경기도시장상권진흥원이 실습 중심의 창업 교육, 컨설팅, 창업자금, 이자비 등을 지원합니다.",
+    "공고일 기준 경기도에 거주하며 도내 창업을 희망하는 만 40세 이상의 예비창업자를 대상으로 합니다.",
+    "신청 기간은 모집 완료시까지이며, 경기바라를 통해 온라인으로 접수할 수 있습니다."
   ],
   "title": "[경기] 2026년 생애 최초 경영안정화 교육지원 모집 공고(경기도 중장년 최초 창업 지원)",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-20"
 }

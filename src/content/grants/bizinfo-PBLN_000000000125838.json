@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-20",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125838",
   "audiences": [
@@ -18,22 +18,24 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "공고일 기준 사업자등록증 상 대구에 소재한 사업체(중소기업)",
+    "공고일 기준 최근 1년간 식품위생법 위반에 따른 영업정지 이상의 처분을 받은 이력이 없는 음식점",
+    "한식음식점업(일반음식점)(5611), 외국식 음식점업(5612), 피자, 햄버거 및 치킨 전문점(5616), 김밥 및 기타 간이 음식점업(5619), 커피전문점업(5621), 기타 비알코올 음료점업(5622), 기타 주점업(56219) 등 식사 및 음료 판매업(2024년 제11차 한국표준산업분류 기준)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5030b02934c2da11",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "qr다국어메뉴판제작사업참여사업체모집공고",
   "howToApply": [
-    "온라인, 오프라인(우편 또는 방문) 접수",
-    "접수처 : (41920) 대구시 중구 달성로22길 31-12, 대구예술발전소 관광본부(5층)",
-    "온라인 : 구글폼"
+    "온라인 또는 오프라인(우편 또는 방문) 접수",
+    "온라인 접수는 구글폼 이용",
+    "오프라인 접수처: (41920) 대구시 중구 달성로22길 31-12, 대구예술발전소 관광본부(5층)"
   ],
   "id": "bizinfo-PBLN_000000000125838",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-20",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +54,10 @@
   "sourceId": "PBLN_000000000125838",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125838",
   "summary3": [
-    "대구광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: 대구광역시와 대구문화예술진흥원은 대구를 찾는 외국인 ",
-    "신청 기간: 모집 완료시까지"
+    "대구광역시는 외국인 관광객의 편의를 위해 QR 다국어 메뉴판 제작사업 참여 사업체를 모집합니다.",
+    "공고일 기준 대구에 소재한 식사 및 음료 판매업 중소기업을 대상으로 합니다.",
+    "매장별 5개 언어 메뉴판 무상 제작 및 사용료 1년을 지원합니다."
   ],
   "title": "[대구] QR 다국어 메뉴판 제작사업 참여 사업체 모집 공고",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-20"
 }

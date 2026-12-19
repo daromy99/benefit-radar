@@ -1,10 +1,10 @@
 {
   "agency": "산업통상부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-20",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127116",
   "audiences": [
@@ -18,20 +18,30 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "기업, 대학, 연구기관, 의료기관",
+    "국내 주관연구개발기관은 기업만 가능하며, 대기업이 주관일 경우 공동연구개발기관 포함 필수"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e1db2f4405918600",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "유레카 글로벌스타(일본) 프로그램 과제당 연 5억원 이내(최대 3년)로 지원됩니다.",
+      "q": "지원 금액과 기간은 어떻게 되나요?"
+    },
+    {
+      "a": "세부사업별로 상이합니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "일본다자간국제공동기술개발사업eurekaglobalstarscallwithjapan공고",
   "howToApply": [
-    "온라인 접수 (한국산업기술진흥원 과제관리시스템)"
+    "한국산업기술진흥원 과제관리시스템을 통한 온라인 접수"
   ],
   "id": "bizinfo-PBLN_000000000127116",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-20",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +60,10 @@
   "sourceId": "PBLN_000000000127116",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127116",
   "summary3": [
-    "산업통상부에서 안내하는 지원사업입니다.",
-    "지원 내용: 우리 산업의 글로벌 혁신 역량을 제고하기 위해 국내 산학연과 일본 등 해외 우수 연구개발기관과의 공동R&D를 지원하는 「2026년 일본 다자간 국제공동기술개발사업 (Eureka Globalstars Call with Japan)」을 다음과 같이 공고…",
-    "신청 기간: 세부사업별 상이"
+    "산업통상부에서 2026년 일본 다자간 국제공동기술개발사업(Eureka Globalstars Call with Japan)을 공고합니다.",
+    "국내 산학연과 일본 등 해외 우수 연구개발기관과의 공동 R&D를 지원합니다.",
+    "한국산업기술진흥원 과제관리시스템을 통해 온라인으로 접수할 수 있습니다."
   ],
   "title": "2026년 일본 다자간 국제공동기술개발사업 (Eureka Globalstars Call with Japan) 공고",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-20"
 }

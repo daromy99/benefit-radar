@@ -1,10 +1,10 @@
 {
   "agency": "경상남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-20",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128187",
   "audiences": [
@@ -18,20 +18,22 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "중소기업기본법 제2조에 따른 중소기업",
+    "지역 전략산업(자동차, 조선, 항공ㆍ우주, 나노, 스마트공장) 영위기업 및 침해사고 피해기업 등",
+    "컨설팅이 가능한 ICT인프라를 보유한 10인 이상의 기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7554b84df88e7f3c",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-12-01",
   "groupKey": "2차ict중소기업정보보호지원사업정보보호컨설팅수요기업추가모집공고",
   "howToApply": [
-    "온라인 접수(한국인터넷진흥원 지역정보보호지원센터)"
+    "한국인터넷진흥원 지역정보보호지원센터를 통한 온라인 접수"
   ],
   "id": "bizinfo-PBLN_000000000128187",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-20",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +52,10 @@
   "sourceId": "PBLN_000000000128187",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128187",
   "summary3": [
-    "경상남도에서 안내하는 지원사업입니다.",
-    "지원 내용: 최근 사이버보안 위협이 고도화ㆍ지능화됨에 따라 기업의 규모와 관계없이 침해사고가 발생하고 있으나, 중소기업은 보안 인력 및 투자 여력 부족으로 대응 역량 확보에 어려움을 겪고 있습니다. 이에 침해사고 피해 중소기업(보안위협 탐지, 피해기업 등), 지…",
-    "신청 기간: 모집 완료시까지"
+    "경남 지역 중소기업을 대상으로 정보보호 컨설팅 및 IT 보안 패키지 이용 지원 사업 수요기업을 추가 모집합니다.",
+    "모집 기간은 모집 완료시까지입니다.",
+    "신청 방법은 한국인터넷진흥원 지역정보보호지원센터를 통한 온라인 접수입니다."
   ],
   "title": "[경남] 2026년 2차 ICT 중소기업 정보보호 지원 사업 정보보호 컨설팅 수요기업 추가 모집 공고",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-20"
 }

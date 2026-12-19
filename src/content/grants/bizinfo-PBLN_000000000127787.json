@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-20",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127787",
   "audiences": [
@@ -18,21 +18,24 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "사회적기업"
+    "사회적기업",
+    "마을기업 육성 및 지원에 관한 법률에 따른 마을기업",
+    "협동조합 기본법에 따른 협동조합",
+    "고용 10인 미만의 사회연대경제 관련 비영리법인ㆍ단체"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e1a4e824d833633e",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "사회연대경제청년일경험사업참여기업수시모집공고",
   "howToApply": [
-    "이메일 접수(son120@bepa.kr, jinuk245@bepa.kr)",
-    "※ 메일 발송 후 확인 전화 요망"
+    "이메일 접수 (son120@bepa.kr, jinuk245@bepa.kr)",
+    "메일 발송 후 확인 전화 요망"
   ],
   "id": "bizinfo-PBLN_000000000127787",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-20",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +54,10 @@
   "sourceId": "PBLN_000000000127787",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127787",
   "summary3": [
-    "부산광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: 행정안전부의 “사회연대경제 청년 일경험 사업‘’ 기간 연장을 확정함에 따라, 지역 청년들에게 지속적인 직무 경험을 제공하고, 지역 사회연대경제 기업의 우수 인재 확보를 적기 지원하고자 본 사업의 참여 기업을 다음과 같이 모집하오니 많은 신청 바랍니다.",
-    "신청 기간: 모집 완료시까지"
+    "부산시에서 2026년 사회연대경제 청년 일경험사업 참여기업을 수시 모집합니다.",
+    "참여기업에는 청년 임금 월 최대 234만원, 4대보험료, 기업운영비, 기업멘토수당이 지원됩니다.",
+    "신청은 모집 완료시까지 이메일 접수로 진행됩니다."
   ],
   "title": "[부산] 2026년 사회연대경제 청년 일경험사업 참여기업 수시 모집 공고",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-20"
 }

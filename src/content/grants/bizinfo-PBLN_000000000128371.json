@@ -1,10 +1,10 @@
 {
   "agency": "해양수산부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-20",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128371",
   "audiences": [
@@ -18,20 +18,32 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "중소기업",
+    "국가연구개발혁신법 제2조제3호 및 같은 법 시행령 제2조제1항에 해당하는 경우",
+    "해양수산과학기술 육성법 제8조제1항 및 같은 법 시행령 제6조에 해당하는 경우",
+    "연구개발과제 내 주관연구개발기관, 공동연구개발기관, 위탁연구개발기관은 모두 다른 기관으로 구성"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "65d43d78bb287b22",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "세부사업별로 상이합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "25개 사업 37개 과제 898.18억원 이내 연구개발비 지원(세부사업별 상이)",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-12-15",
   "groupKey": "해양수산연구개발사업신규과제통합공고",
   "howToApply": [
-    "온라인 접수(범부처통합연구지원시스템)"
+    "범부처통합연구지원시스템을 통한 온라인 접수"
   ],
   "id": "bizinfo-PBLN_000000000128371",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-20",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +62,10 @@
   "sourceId": "PBLN_000000000128371",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128371",
   "summary3": [
-    "해양수산부에서 안내하는 지원사업입니다.",
-    "지원 내용: 「국가연구개발혁신법「제9조(예고 및 공모 등) 및「해양수산 연구개발사업 운영규정」제18조(예고 및 공모)에 따라, 2027년도 해양수산 연구개발사업 신규과제를 다음과 같이 사전 공고합니다.",
-    "신청 기간: 세부사업별 상이"
+    "2027년도 해양수산연구개발사업 신규과제 통합 공고가 사전 공고되었습니다.",
+    "25개 사업 37개 과제에 대해 898.18억원 이내의 연구개발비가 지원될 예정입니다.",
+    "신청 자격 및 기간은 세부사업별로 상이하므로 공고문을 참조해야 합니다."
   ],
   "title": "2027년 해양수산연구개발사업 신규과제 통합 공고",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-20"
 }

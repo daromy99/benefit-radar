@@ -1,10 +1,10 @@
 {
   "agency": "경상남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-20",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128442",
   "audiences": [
@@ -18,21 +18,23 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "2026. 12. 31. 기준 진주시에 거주하고 농업경영체 등록된 경영주",
+    "농가(개인)사업: 2025 ~ 2026년 작기 중 수출실적이 있어야 함 (경영체 기준)",
+    "농단(법인)사업: 법인 운영 기간이 최소 1년 이상이어야 함"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "9d3ac043489a4f16",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-12-18",
   "groupKey": "진주시k농산물생산농가농단지원사업추진계획공고",
   "howToApply": [
     "방문 접수",
-    "접수처 : 농지 소재지 읍ㆍ면사무소, 동 행정복지센터"
+    "접수처: 농지 소재지 읍ㆍ면사무소, 동 행정복지센터"
   ],
   "id": "bizinfo-PBLN_000000000128442",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-20",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +53,10 @@
   "sourceId": "PBLN_000000000128442",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128442",
   "summary3": [
-    "경상남도에서 안내하는 지원사업입니다.",
-    "지원 내용: 진주시에 거주하고 농업 경영체 등록 된 경영주 등을 대상으로 K-농산물 생산농가(농단)를 지원해드리는 사업입니다.",
-    "신청 기간: 2026-12-28 ~ 2027-01-15"
+    "진주시는 K-농산물 생산농가 및 농단 지원사업 추진계획을 공고했습니다.",
+    "신청 기간은 2026-12-28부터 2027-01-15까지입니다.",
+    "농지 소재지 읍ㆍ면사무소 및 동 행정복지센터를 통해 방문 접수할 수 있습니다."
   ],
   "title": "[경남] 진주시 2027년 K-농산물 생산농가(농단) 지원사업 추진계획 공고",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-20"
 }

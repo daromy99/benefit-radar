@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-20",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000124693",
   "audiences": [
@@ -18,23 +18,33 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "소상공인"
+    "소상공인",
+    "일반ㆍ휴게음식점, 제과점, 집단급식소(위탁급식영업) 중 식품안심업소 지정 희망업소"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "916c85178d85b2c1",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "모집 완료시까지입니다.",
+      "q": "신청 기간은 언제까지인가요?"
+    },
+    {
+      "a": "위생등급 평가 전반 교육, 영업장 위생 수준 진단ㆍ평가, 맞춤형 기술지원, 관리 미흡 사항 보완 및 위생관리 일지 제공, 위생등급 지정 신청 등을 지원합니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-12-02",
   "groupKey": "전남광주광양시2차식품안심업소음식점위생등급지정컨설팅참여업소모집공고",
   "howToApply": [
     "유선, 방문 및 팩스 접수",
-    "접수처 : 광양시 광양읍 인덕로 1100, 광양시 보건소 식품위생과, 3층",
-    "유선 : 061-797-4144",
-    "팩스 : 061-797-4158"
+    "접수처: 광양시 광양읍 인덕로 1100, 광양시 보건소 식품위생과, 3층",
+    "유선: 061-797-4144",
+    "팩스: 061-797-4158"
   ],
   "id": "bizinfo-PBLN_000000000124693",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-20",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +64,10 @@
   "sourceId": "PBLN_000000000124693",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000124693",
   "summary3": [
-    "전남광주통합특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: 음식점의 위생 수준을 평가하여 우수한 업소에 위생등급을 부여하는 식품안심업소(음식점 위생등급) 지정 컨설팅 참여업소를 아래와 같이 모집 공고합니다.",
-    "신청 기간: 모집 완료시"
+    "광양시는 2026년 2차 식품안심업소(음식점 위생등급) 지정 컨설팅 참여업소를 모집합니다.",
+    "일반ㆍ휴게음식점, 제과점, 집단급식소 중 위생등급 지정 희망업소를 대상으로 맞춤형 컨설팅을 지원합니다.",
+    "신청은 모집 완료시까지 유선, 방문 및 팩스로 접수할 수 있습니다."
   ],
   "title": "[전남광주] 광양시 2026년 2차 식품안심업소(음식점 위생등급) 지정 컨설팅 참여업소 모집 공고",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-20"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "울산광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-20",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125225",
   "audiences": [
@@ -18,21 +18,24 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "사회적기업"
+    "사회적기업",
+    "마을기업 육성 및 지원에 관한 법률에 따른 마을기업",
+    "협동조합 기본법에 따른 협동조합",
+    "고용 10인 미만의 사회연대경제 관련 비영리법인ㆍ단체"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "04b0abd1d858959a",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-12-01",
   "groupKey": "5차사회연대경제청년일경험시범사업참여기업추가모집공고",
   "howToApply": [
     "이메일 접수 (swork@ubpi.or.kr)",
-    "※ 제출서류를 1개의 파일로 만들어 제출"
+    "제출서류를 1개의 파일로 만들어 제출"
   ],
   "id": "bizinfo-PBLN_000000000125225",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-20",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +54,10 @@
   "sourceId": "PBLN_000000000125225",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125225",
   "summary3": [
-    "울산광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: 미취업 청년에게 사회연대경제 분야 일경험 기회를 제공하여 직무 역량 강화 등 진입 기반을 마련하고 사회연대경제 분야에 대한 청년의 관심을 높이기 위한 「2026년 사회연대경제 청년 일경험 시범사업」의 참여기업을 다음과 같이 5차 추가 모집 공고합니다.",
-    "신청 기간: 모집 완료시"
+    "울산광역시에서 2026년 5차 사회연대경제 청년 일경험 시범사업 참여기업을 추가 모집합니다.",
+    "사회적기업, 마을기업, 협동조합, 고용 10인 미만 비영리법인 및 단체가 지원 대상입니다.",
+    "신청은 이메일(swork@ubpi.or.kr)을 통해 접수할 수 있습니다."
   ],
   "title": "[울산] 2026년 5차 사회연대경제 청년 일경험 시범사업 참여기업 추가 모집 공고",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-20"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "세종특별자치시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-20",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128427",
   "audiences": [
@@ -18,9 +18,13 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "마을기업"
+    "공동체성, 공공성, 지역성, 기업성 4가지 원칙을 고루 갖춘 법인",
+    "회원이 최소 5인 이상의 지역주민(읍ㆍ면 단위, 동지역)으로 구성된 법인",
+    "신규(1회차) 마을기업 : 공고일 기준 최소 5개월 이상 법인을 설립ㆍ운영한 실적이 있는 기업",
+    "재지정(2회차) 마을기업 : 신규 마을기업 보조금 정산이 완료되었고, 운영실적이 우수한 마을기업",
+    "고도화(3회차) 마을기업 : 재지정 마을기업 보조금 정산이 완료되었고, 운영실적이 우수한 마을기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "39f905b2db88efb0",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-12-17",
@@ -30,9 +34,9 @@
     "접수처 : 세종시청 기업지원과(세종시 시청대로 180, 세종우체국 2층)"
   ],
   "id": "bizinfo-PBLN_000000000128427",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-20",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +55,10 @@
   "sourceId": "PBLN_000000000128427",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128427",
   "summary3": [
-    "세종특별자치시에서 안내하는 지원사업입니다.",
-    "지원 내용: 「세종특별자치시 사회적경제 육성 지원에 관한 조례」제9조 및 행정안전부「2027년 마을기업 육성사업 시행지침」에 따라, 2027년 마을기업 육성 사업에 참여할 (예비)마을기업을 지정하고자 아래와 같이 모집 공고합니다.",
-    "신청 기간: 2026-12-21 ~ 2026-12-28"
+    "세종특별자치시는 2027년 마을기업 육성 사업에 참여할 (예비)마을기업을 모집합니다.",
+    "공동체성, 공공성, 지역성, 기업성 원칙을 갖추고 회원이 최소 5인 이상인 법인이 신청할 수 있습니다.",
+    "신청 방법은 방문 접수로, 세종시청 기업지원과로 접수하면 됩니다."
   ],
   "title": "[세종] 2027년 (예비)마을기업 모집 공고",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-20"
 }

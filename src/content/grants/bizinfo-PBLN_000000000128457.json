@@ -1,10 +1,10 @@
 {
   "agency": "경상남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-20",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128457",
   "audiences": [
@@ -18,20 +18,21 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "경상남도 내에 본사 또는 공장이 소재하는 농수산 식품 분야 중소기업",
+    "대상 품목: 신선 농산물, 음료, 육가공, 유제품 등 농식품 전반"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "40c21aedb729d261",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-12-19",
   "groupKey": "일본동경국제식품박람회참가지원사업참가업체모집공고",
   "howToApply": [
-    "온라인 접수(경상남도 해외마케팅 사업지원시스템)"
+    "경상남도 해외마케팅 사업지원시스템을 통한 온라인 접수"
   ],
   "id": "bizinfo-PBLN_000000000128457",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-20",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +51,10 @@
   "sourceId": "PBLN_000000000128457",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128457",
   "summary3": [
-    "경상남도에서 안내하는 지원사업입니다.",
-    "지원 내용: 경상남도 내에 경쟁력 있는 농수산 식품 분야 중소기업을 대상으로 해외 신규 바이어를 발굴하고, 수출 시장을 확대의 기회를 제공하고자,「2027 일본 동경 국제식품박람회」에 참가할 기업을 아래와 같이 모집하오니 많은 신청 바랍니다.",
-    "신청 기간: 2026-12-21 ~ 2027-01-03"
+    "경상남도 내 농수산 식품 분야 중소기업을 대상으로 2027 일본 동경 국제식품박람회 참가 기업을 모집합니다.",
+    "부스 임차료 및 장치비, 통역비 50%, 편도 항공료(1사 1인)를 지원합니다.",
+    "신청기간은 2026-12-21부터 2027-01-03까지이며, 경상남도 해외마케팅 사업지원시스템을 통해 온라인 접수할 수 있습니다."
   ],
   "title": "[경남] 2027년 일본 동경 국제식품박람회 참가 지원 사업 참가 업체 모집 공고",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-20"
 }

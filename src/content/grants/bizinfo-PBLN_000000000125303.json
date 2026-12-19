@@ -1,10 +1,10 @@
 {
   "agency": "경기도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-20",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125303",
   "audiences": [
@@ -18,9 +18,10 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "중소기업",
+    "경기도 내 위치한 정비업체"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d61558526eb51877",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-12-01",
@@ -29,9 +30,9 @@
     "이메일 접수 (mscs8808@gyef.or.kr)"
   ],
   "id": "bizinfo-PBLN_000000000125303",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-20",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +51,10 @@
   "sourceId": "PBLN_000000000125303",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125303",
   "summary3": [
-    "경기도에서 안내하는 지원사업입니다.",
-    "지원 내용: 경기도 노사민정협의회는 기존 내연기관 중심의 자동차 정비업체의 경쟁력 강화와 친환경차 전환 지원을 위해 사업장 진단 분석을 통한 맞춤형 무료 컨설팅을 제공하오니, 관심있는 도내 자동차 정비업 관계자분들의 많은 참여 부탁드립니다. ",
-    "신청 기간: 모집 완료시"
+    "경기도는 내연기관 중심 자동차 정비업체의 친환경차 전환과 경쟁력 강화를 지원합니다.",
+    "사업장 진단 분석을 통해 인력, 시설, 장비, 경영, 노무, 세무 등 맞춤형 무료 컨설팅을 제공합니다.",
+    "신청은 모집 완료시까지 이메일(mscs8808@gyef.or.kr)로 접수할 수 있습니다."
   ],
   "title": "[경기] 2026년 친환경차 전환 진단 컨설팅 참여기업 모집 공고",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-20"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경기도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-20",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126279",
   "audiences": [
@@ -18,9 +18,11 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "반도체 포함 국가첨단전략기술 산업 분야 관련 중소ㆍ중견기업",
+    "용인에 본사 또는 공장 등록 기업",
+    "소재ㆍ부품ㆍ장비 제조기업, 서비스 제공기업 등"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "be0903fd0866b705",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
@@ -29,9 +31,9 @@
     "온라인 접수(용인기업지원시스템)"
   ],
   "id": "bizinfo-PBLN_000000000126279",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-20",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +52,10 @@
   "sourceId": "PBLN_000000000126279",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126279",
   "summary3": [
-    "경기도에서 안내하는 지원사업입니다.",
-    "지원 내용: 용인시산업진흥원에서는 한국산업기술보호협회와 함께「용인특례시 반도체기업 기술보호 지원」사업을 다음과 같이 진행하고자 하오니 많은 관심과 참여 바랍니다.",
-    "신청 기간: 모집 완료시"
+    "용인특례시 반도체기업 기술보호 지원사업의 추가 모집 공고입니다.",
+    "반도체 등 국가첨단전략기술 산업 분야 관련 중소·중견기업을 대상으로 합니다.",
+    "기술유출방지서비스 도입 및 기초컨설팅을 기업당 120만원 이내로 지원합니다."
   ],
   "title": "[경기] 용인특례시 반도체기업 기술보호 지원사업 추가 모집공고",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-20"
 }

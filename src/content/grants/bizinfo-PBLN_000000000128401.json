@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-20",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128401",
   "audiences": [
@@ -20,23 +20,24 @@
   ],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "중소기업",
+    "강원특별자치도에 본사를 둔 기업",
+    "본사가 국방벤처센터가 미 운용중인 지역(서울, 세종, 대구, 제주)에 있으면서 강원특별자치도에 기업부설연구소 또는 공장(사업장)이 있는 중소·벤처 기업",
+    "국방분야에 적용 가능한 기술이나 품목을 보유하고 군 사업화를 추진 또는 희망하는 기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "30e7084eac4916fc",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-12-16",
   "groupKey": "국방기술진흥연구소강원국방벤처센터협약기업모집공고",
   "howToApply": [
-    "이메일 접수 후 우편 또는 방문 접수",
-    "이메일 : choimr68@krit.re.kr",
-    "접수처 : 국방기술진흥연구소 강원국방벤처센터(강원특별자치도 강원대학교 집현관 201호, 강원국방벤처센터)",
-    "※ 작성파일(PDF)은 이메일 제출하고 전화로 확인 요망용량이 15Mb 이상일 경우 접수오류가 발생할 수 있으니 주의바랍니다."
+    "작성파일(PDF)을 이메일(choimr68@krit.re.kr)로 접수하고 전화로 확인 요망",
+    "우편 또는 방문 접수 (접수처: 강원특별자치도 강원대학교 집현관 201호, 강원국방벤처센터)"
   ],
   "id": "bizinfo-PBLN_000000000128401",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-20",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -55,10 +56,10 @@
   "sourceId": "PBLN_000000000128401",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128401",
   "summary3": [
-    "강원특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: 국방 기술기획ㆍ관리ㆍ평가, 방위산업육성을 통한 수출지원 업무를 수행하고 있는 국방기술진흥연구소에서 강원특별자치도, 춘천시, 강원대학교와 협력하여 지역 소재 중소ㆍ벤처기업의 국방시장 진출 및 육성을 위해 2024년 12월부터 강원 국방벤처센터를 운영 …",
-    "신청 기간: 2027-01-11 ~ 2027-01-22"
+    "강원국방벤처센터에서 지역 소재 중소·벤처기업을 대상으로 협약기업을 모집합니다.",
+    "신청 기간은 2027년 1-11부터 2027년 01-22까지입니다.",
+    "군사업화과제 발굴 및 기술개발, 마케팅 지원 등의 혜택을 제공합니다."
   ],
   "title": "[강원] 2027년 국방기술진흥연구소 강원국방벤처센터 협약기업 모집 공고",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-20"
 }

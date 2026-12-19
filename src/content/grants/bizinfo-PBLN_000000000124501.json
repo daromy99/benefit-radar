@@ -1,10 +1,10 @@
 {
   "agency": "충청북도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-20",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000124501",
   "audiences": [
@@ -18,22 +18,27 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "사회적기업"
+    "사회적기업",
+    "마을기업",
+    "협동조합",
+    "고용 10인 미만의 사회연대경제 관련 비영리 법인·단체",
+    "모집지역: 8개 시·군별(청주, 충주, 보은, 영동, 증평, 괴산, 음성, 단양)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4f9bc6a7836ce0a4",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-12-06",
   "groupKey": "2차사회연대경제청년일경험시범사업참여기업추가모집공고",
   "howToApply": [
-    "방문, 우편, 이메일 접수",
-    "접수처 : (28542) 충북 청주시 상당구 사북로 164(우민타워), 5층 충북청년희망센터 사회연대경제 청년 일경험 지원사업 담당자 앞",
-    "이메일 : cbabio@naver.com"
+    "접수 방법: 방문, 우편, 이메일 접수",
+    "접수처: (28542) 충북 청주시 상당구 사북로 164(우민타워), 5층 충북청년희망센터 사회연대경제 청년 일경험 지원사업 담당자 앞",
+    "이메일 접수처: cbabio@naver.com",
+    "신청 기간: 모집 완료시까지"
   ],
   "id": "bizinfo-PBLN_000000000124501",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-20",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +57,10 @@
   "sourceId": "PBLN_000000000124501",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000124501",
   "summary3": [
-    "충청북도에서 안내하는 지원사업입니다.",
-    "지원 내용: 충청북도 내 11개 시ㆍ군과 충북기업진흥원은 청년의 경제활동 참여 및 지역경제 활성화를 위한 「2026 사회연대경제 청년 일경험 시범사업」을 추진하오니 많은 관심과 참여 바랍니다.",
-    "신청 기간: 모집 완료시까지"
+    "충청북도와 충북기업진흥원은 '2026 사회연대경제 청년 일경험 시범사업' 참여기업을 추가 모집합니다.",
+    "사회적기업, 마을기업, 협동조합, 고용 10인 미만의 사회연대경제 관련 비영리 법인·단체 등이 신청할 수 있습니다.",
+    "신청 방법은 방문, 우편, 이메일 접수가 가능하며 모집 완료시까지 진행됩니다."
   ],
   "title": "[충북] 2026년 2차 사회연대경제 청년 일경험 시범사업 참여기업 추가모집 공고",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-20"
 }

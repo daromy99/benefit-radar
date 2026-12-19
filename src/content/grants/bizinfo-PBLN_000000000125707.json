@@ -1,10 +1,10 @@
 {
   "agency": "고용노동부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-20",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125707",
   "audiences": [
@@ -20,20 +20,30 @@
   ],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "충청권(충남, 충북, 대전, 세종) 소재 중소기업 중상시근로자 20인 이상인 기업",
+    "AI 활용 의지가 강하거나 데이터 기반 업무가 있는 20인 미만 기업(예: AI 기반 스타트업 등)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "1136ceedff9b0162",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "모집 완료시까지입니다.",
+      "q": "신청 기간은 언제까지인가요?"
+    },
+    {
+      "a": "AI 활용 의지가 강하거나 데이터 기반 업무가 있는 경우 20인 미만인 기업도 가능합니다.",
+      "q": "상시근로자 20인 미만인 기업도 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "충남충북대전세종중소기업ai훈련확산센터참여기업모집공고",
   "howToApply": [
     "온라인 접수 (구글폼)"
   ],
   "id": "bizinfo-PBLN_000000000125707",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-20",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +62,10 @@
   "sourceId": "PBLN_000000000125707",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125707",
   "summary3": [
-    "고용노동부에서 안내하는 지원사업입니다.",
-    "지원 내용: 한국생산성본부는 고용노동부와 한국산업인력공단이 주관하는 2026년 중소기업 AI훈련확산센터의 수행기관으로, 중소기업의 AI 도입 및 실무 역량 강화를 지원하고 있습니다. 맞춤형 AI 훈련과정 개발 및 무료훈련 지원 프로그램에 참여할 기업을 모집합니다.",
-    "신청 기간: 모집 완료시"
+    "고용노동부와 한국산업인력공단이 주관하는 2026년 중소기업 AI훈련확산센터 참여기업을 모집합니다.",
+    "충청권(충남, 충북, 대전, 세종)에 위치한 중소기업을 대상으로 맞춤형 AI 훈련과정 개발 및 무료훈련을 지원합니다.",
+    "신청기간은 모집 완료시까지이며, 구글폼을 통한 온라인 접수로 진행됩니다."
   ],
   "title": "[충남ㆍ충북ㆍ대전ㆍ세종] 2026년 중소기업 AI훈련확산센터 참여기업 모집 공고",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-20"
 }

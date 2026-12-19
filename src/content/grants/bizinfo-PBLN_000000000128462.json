@@ -1,10 +1,10 @@
 {
   "agency": "해양수산부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-20",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128462",
   "audiences": [
@@ -18,20 +18,22 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "중소·중견기업",
+    "다수 기관의 컨소시엄으로 지원 시 주관기관은 민간기업",
+    "대학·연구소·기업·공기업 등 참여기관으로 참여 가능"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "9dc7aad52b04044c",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-12-19",
   "groupKey": "항만자율하역이송장비ax실증사업선정계획공고",
   "howToApply": [
-    "온라인 접수 (바다봄)"
+    "바다봄을 통한 온라인 접수"
   ],
   "id": "bizinfo-PBLN_000000000128462",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-20",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +52,10 @@
   "sourceId": "PBLN_000000000128462",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128462",
   "summary3": [
-    "해양수산부에서 안내하는 지원사업입니다.",
-    "지원 내용: 「해양수산발전 기본법」 제23조(해운항만산업의 경쟁력 강화 등), 「항만기술산업의 육성 및 지원에 관한 법률」 제3조(국가와 지방자치 단체의 책무) 등에 따라, “항만 자율하역이송장비 AX 실증사업”의 수행기관을 선정하고자 다음과 같이 공고하오니 많…",
-    "신청 기간: 2026-12-28 ~ 2027-01-11"
+    "해양수산부가 항만 자율하역이송장비 AX 실증사업 수행기관을 선정합니다.",
+    "중소·중견기업이 지원할 수 있으며 컨소시엄 구성 시 주관기관은 민간기업이어야 합니다.",
+    "신청은 2026-12-28부터 2027-01-11까지 온라인(바다봄)을 통해 가능합니다."
   ],
   "title": "항만 자율하역이송장비 AX 실증사업 선정계획 공고",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-20"
 }

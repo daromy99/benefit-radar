@@ -1,10 +1,10 @@
 {
   "agency": "대전광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-20",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128379",
   "audiences": [
@@ -18,22 +18,29 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "마을기업"
+    "공통 지정요건인 공동체성, 공공성, 지역성, 기업성 모두 충족하는 기업",
+    "예비마을기업: 마을 또는 단체(5인 이상 참여하는 非법인 공동체) 등도 가능(단, 약정 체결 후 2개월 이내 법인을 설립해야 함)",
+    "신규ㆍ재지정ㆍ고도화 마을기업: 의무교육 이수(1회차 입문교육, 2회차 전문교육) 및 지정요건 충족한 1~3회차(신규ㆍ재지정ㆍ고도화) 신청을 요청한 마을기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "04571c253c0f89c5",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "예비 지원없음, 신규 5천만원, 재지정 3천만원, 고도화 2천만원 지원됩니다.",
+      "q": "지원 금액은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-12-15",
   "groupKey": "마을기업지정신청기업모집공고",
   "howToApply": [
     "방문 접수",
-    "접수처 : 소재지 관할 구청",
-    "※ 전화문의 후 방문 접수(문의처 공고문 참조)"
+    "접수처: 소재지 관할 구청",
+    "전화문의 후 방문 접수(문의처 공고문 참조)"
   ],
   "id": "bizinfo-PBLN_000000000128379",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-20",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +59,10 @@
   "sourceId": "PBLN_000000000128379",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128379",
   "summary3": [
-    "대전광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: 2027년 마을기업 지정 추진계획 및 2027년 마을기업 육성사업 시행지침(행정안전부)에 따라 각종 지역자원을 활용한 수익사업을 통해 공동의 지역 문제를 해결하고, 소득 및 일자리를 창출하여 지역공동체 이익을 실현할 2027년 마을기업(예비, 신규,…",
-    "신청 기간: 2026-12-22 ~ 2026-12-29"
+    "대전광역시에서 2027년 마을기업 지정 신청기업을 모집합니다.",
+    "신청기간은 2026년 12월 22일부터 2026년 12월 29일까지입니다.",
+    "공동체성, 공공성, 지역성, 기업성을 모두 충족하는 기업을 대상으로 합니다."
   ],
   "title": "[대전] 2027년 마을기업 지정 신청기업 모집 공고",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-20"
 }

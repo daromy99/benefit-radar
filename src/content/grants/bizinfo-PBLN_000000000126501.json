@@ -1,10 +1,10 @@
 {
   "agency": "충청북도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-20",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126501",
   "audiences": [
@@ -18,23 +18,33 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "충북 청주, 충주, 제천, 진천, 음성 지역 내 소재한 건설현장 및 사업장",
+    "과제1(건설업): 공사금액 7억 미만 소규모 건설공사 현장",
+    "과제2(제조업): 설립 10년 이상 노후 시설을 보유한 상시 근로자 30인미만 화재·폭발·누출·질식 위험 보유 영세 사업장",
+    "과제3(외국인/제조업): 50인 미만 제조업 중 외국인 근로자 비중이 20% 이상인 영세 사업장"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "44f46614b62c9a49",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "모집 완료시까지입니다.",
+      "q": "신청 기간은 언제까지인가요?"
+    },
+    {
+      "a": "안전진단(위험성평가 기반), 맞춤형 개선(공학적/관리적 지원), 역량 확보(교육·훈련 및 사후관리)로 이어지는 종합 패키지 형태 지원을 받습니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역중대재해예방사각지대해소사업대상기업모집변경공고중대재해4각지대해소3중안전방호망구축사업",
   "howToApply": [
-    "이메일 또는 온라인 접수",
-    "이메일 : sdm04195@ksise.co.kr",
-    "온라인 : 구글폼",
-    "※ 자세한 신청방법 공고문 참조"
+    "이메일 접수 (sdm04195@ksise.co.kr)",
+    "온라인 접수 (구글폼)"
   ],
   "id": "bizinfo-PBLN_000000000126501",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-20",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +63,10 @@
   "sourceId": "PBLN_000000000126501",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126501",
   "summary3": [
-    "충청북도에서 안내하는 지원사업입니다.",
-    "지원 내용: 충청북도와 총괄 사업 운영기관인 한국표준협회는 도내 중대재해 사각지대에 놓인 영세ㆍ소규모 사업장의 자율 예방체계 구축 및 중대재해 예방을 위해 「충북 중대재해 4각지대 해소, 3중 안전 방호망 구축 사업」을 추진하고 있습니다. 이에 대상기업 모집기준…",
-    "신청 기간: 모집 완료시까지"
+    "충청북도와 한국표준협회는 도내 영세·소규모 사업장의 중대재해 예방을 위한 대상기업을 모집합니다.",
+    "청주, 충주, 제천, 진천, 음성 지역 내 건설현장 및 제조사업장을 대상으로 합니다.",
+    "안전진단, 맞춤형 개선, 역량 확보 등 종합 패키지 형태로 지원합니다."
   ],
   "title": "[충북] 2026년 지역 중대재해 예방 사각지대 해소사업 대상기업 모집 변경 공고(충북 중대재해 4각지대 해소ㆍ3중 안전 방호망 구축 사업)",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-20"
 }

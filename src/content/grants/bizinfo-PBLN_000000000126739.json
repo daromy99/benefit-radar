@@ -1,10 +1,10 @@
 {
   "agency": "경상북도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-20",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126739",
   "audiences": [
@@ -18,21 +18,22 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "소상공인"
+    "소상공인 보호 및 지원에 관한 법률 제2조에 따른 소상공인 사업",
+    "경주시, 안동시, 울진군, 예천군, 청송군 지역에 소재하고 있는 소상공인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7125261bcb437334",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "상인소상공인ai코칭지원사업참여자모집변경공고",
   "howToApply": [
     "이메일 접수 (hjlee@gepa.kr)",
-    "※ 신청 후 접수 확인전화 필수"
+    "신청 후 접수 확인전화 필수"
   ],
   "id": "bizinfo-PBLN_000000000126739",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-20",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +52,10 @@
   "sourceId": "PBLN_000000000126739",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126739",
   "summary3": [
-    "경상북도에서 안내하는 지원사업입니다.",
-    "지원 내용: 경상북도와 진흥원은 소상공인의 AI 기반 경영혁신을 지원하기 위해 한수원 관련지역 소상공인을 대상으로 AI 보급 및 현장코칭을 지원하는「2026년 상인 · 소상공인 AI코칭 지원사업」참여자 모집공고와 관련하여 신청서류 간소화를 위해 제출 서류 일부를…",
-    "신청 기간: 모집 완료시"
+    "경상북도와 진흥원은 소상공인의 AI 기반 경영혁신을 지원하기 위해 상인·소상공인 AI코칭 지원사업 참여자를 모집합니다.",
+    "경주시, 안동시, 울진군, 예천군, 청송군 소재 소상공인을 대상으로 AI교육, 현장코칭, 에이전트 사용료를 지원합니다.",
+    "신청은 이메일(hjlee@gepa.kr) 접수로 진행되며, 신청 후 접수 확인전화가 필수입니다."
   ],
   "title": "[경북] 2026년 상인ㆍ소상공인 AI코칭 지원사업 참여자 모집 변경 공고",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-20"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "충청북도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-20",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128447",
   "audiences": [
@@ -18,21 +18,32 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "마을기업"
+    "예비 마을기업: 마을 또는 단체(5인 이상 참여하는 非법인 공동체)",
+    "신규 마을기업: 의무교육 이수 및 지정요건 충족한 마을기업 중 1회차 신청을 요청한 마을기업",
+    "재지정 마을기업: 의무교육 이수 및 지정요건 충족한 마을기업 중 2회차 신청을 요청한 마을기업",
+    "고도화 마을기업: 의무교육 이수 및 지정요건 충족한 마을기업 중 3회차 신청을 요청한 마을기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "6a40997b0eb4f081",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "2026-12-21 ~ 2026-12-31입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "예비 미지원, 신규 5천만원, 재지정 3천만원, 고도화 2천만원 지원 (자세한 지원내용 공고문 참조)",
+      "q": "지원 내용은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-12-18",
   "groupKey": "마을기업육성사업모집공고",
   "howToApply": [
-    "방문 접수",
-    "접수처 : 법인 소재지 관할 시군 마을기업 담당부서(공고문 참조)"
+    "법인 소재지 관할 시군 마을기업 담당부서에 방문 접수"
   ],
   "id": "bizinfo-PBLN_000000000128447",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-20",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +62,10 @@
   "sourceId": "PBLN_000000000128447",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128447",
   "summary3": [
-    "충청북도에서 안내하는 지원사업입니다.",
-    "지원 내용: 지역자원을 활용하여 지역 일자리와 수익을 창출하고, 지역공동체 활성화를 도모하고자 충청북도에서는 2027년도 마을기업 육성사업 시행지침(행정안전부)에 의거「2027년 마을기업 육성사업」을 아래와 같이 모집 공고하오니 많은 참여 바랍니다.",
-    "신청 기간: 2026-12-21 ~ 2026-12-31"
+    "충청북도에서 2027년 마을기업 육성사업 참여 기업을 모집합니다.",
+    "예비, 신규, 재지정, 고도화 마을기업을 대상으로 지원합니다.",
+    "법인 소재지 관할 시군 마을기업 담당부서에 방문하여 접수할 수 있습니다."
   ],
   "title": "[충북] 2027년 마을기업 육성사업 모집 공고",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-20"
 }

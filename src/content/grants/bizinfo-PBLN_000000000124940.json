@@ -1,10 +1,10 @@
 {
   "agency": "산업통상부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-20",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000124940",
   "audiences": [
@@ -18,9 +18,11 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "중소기업",
+    "접수 마감일 기준 대구지역혁신융복합단지 지구 지번 내 사업장(본사, 공장, 연구소 등)이 소재하거나 지원기간 내 이전 예정인 기업",
+    "대구지역혁신클러스터 코드 20개 중 해당하는 특화산업(모빌리티 부품ㆍSW 분야) 기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "903f2576f3b743a4",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-12-02",
@@ -29,9 +31,9 @@
     "온라인 접수 (지역산업진흥원 기업지원접수시스템)"
   ],
   "id": "bizinfo-PBLN_000000000124940",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-20",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +52,10 @@
   "sourceId": "PBLN_000000000124940",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000124940",
   "summary3": [
-    "산업통상부에서 안내하는 지원사업입니다.",
-    "지원 내용: 산업통상부와 대구광역시가 지원하는「2026년 대경권 지역혁신클러스터육성(비R&D)」기업지원 프로그램 수혜기업을 상시 모집하오니 모빌리티 부품ㆍSW 분야 대구 지역기업의 많은 관심과 신청바랍니다.",
-    "신청 기간: 모집 마감시"
+    "산업통상부와 대구광역시가 지원하는 2026년 대경권 지역혁신클러스터육성(비R&D) 기업지원 수혜기업을 상시 모집합니다.",
+    "모빌리티 부품ㆍSW 분야의 대구 지역 중소기업을 대상으로 합니다.",
+    "온라인 지역산업진흥원 기업지원접수시스템을 통해 신청할 수 있습니다."
   ],
   "title": "2026년 대경권(대구) 지역혁신클러스터육성(비R&D) 기업지원 수혜기업 상시 모집 공고",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-20"
 }

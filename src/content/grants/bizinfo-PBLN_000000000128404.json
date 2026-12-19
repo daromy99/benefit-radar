@@ -1,10 +1,10 @@
 {
   "agency": "보건복지부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-20",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128404",
   "audiences": [
@@ -18,20 +18,31 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "중소기업",
+    "비영리기관(대학, 연구소, 병원) 등",
+    "※ 세부사업별 지원대상 상이하므로 자세한 사항 공고문 참조"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "654da1e98ff752e2",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "2027-01-02 ~ 2027-01-14입니다.",
+      "q": "신청기간은 언제인가요?"
+    },
+    {
+      "a": "신약 기반 확충 연구, 신약 R&D 생태계 구축 연구, 신약 임상개발 과제비 지원 등이 있으며 자세한 지원내용은 공고문을 참조해야 합니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-12-16",
   "groupKey": "1차국가신약개발사업신규지원대상과제통합공고",
   "howToApply": [
     "온라인 접수 (범부처통합연구지원시스템)"
   ],
   "id": "bizinfo-PBLN_000000000128404",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-20",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +61,10 @@
   "sourceId": "PBLN_000000000128404",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128404",
   "summary3": [
-    "보건복지부에서 안내하는 지원사업입니다.",
-    "지원 내용: 2027년도 제1차 국가신약개발사업의 신규지원 대상과제를 다음과 같이 공고하오니 해당 연구개발과제를 수행하고자 하는 기관은 관련 규정에 따라 신청하여 주시기를 바랍니다.",
-    "신청 기간: 2027-01-02 ~ 2027-01-14"
+    "보건복지부는 2027년 1차 국가신약개발사업 신규지원 대상과제 통합 공고를 발표했습니다.",
+    "중소기업 및 비영리기관 등이 신청할 수 있으며, 세부사업별 지원대상은 상이합니다.",
+    "신청방법은 범부처통합연구지원시스템을 통한 온라인 접수입니다."
   ],
   "title": "2027년 1차 국가신약개발사업 신규지원 대상과제 통합 공고",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-20"
 }

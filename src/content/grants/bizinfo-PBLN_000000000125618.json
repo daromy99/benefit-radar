@@ -1,10 +1,10 @@
 {
   "agency": "경상북도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-20",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125618",
   "audiences": [
@@ -18,9 +18,10 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "본사 또는 공장이 경주시에 소재한 중소기업",
+    "전시품목: 자동차부품(애프터마켓 부품, 자동차 액세서리, 유지보수 제품, 정비 서비스 등)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "bb0c77abad898f39",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-12-01",
@@ -29,9 +30,9 @@
     "이메일 접수 (summerseol@gepa.kr)"
   ],
   "id": "bizinfo-PBLN_000000000125618",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-20",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +51,10 @@
   "sourceId": "PBLN_000000000125618",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125618",
   "summary3": [
-    "경상북도에서 안내하는 지원사업입니다.",
-    "지원 내용: 경주시와 경상북도경제진흥원은 전 세계 유력 자동차 부품 바이어가 참가하는 애프터마켓 전문 국제 전시회 참가를 통한 해외 네트워크 구축과 신규 판로 개척을 희망하는 경주시 소재 수출 기업을 다음과 같이 추가 모집하오니, 많은 참여 바랍니다.",
-    "신청 기간: 모집 완료시"
+    "경주시와 경상북도경제진흥원은 2026년 두바이 자동차부품전 공동관 참가기업을 추가 모집합니다.",
+    "본사 또는 공장이 경주시에 소재한 중소기업을 대상으로 전시 참가 및 부스 운영비 일부, 통역 등을 지원합니다.",
+    "신청은 모집 완료시까지 이메일(summerseol@gepa.kr)을 통해 접수할 수 있습니다."
   ],
   "title": "[경북] 경주시 2026년 두바이 자동차부품전(Automechanika Dubai) 공동관 참가기업 추가 모집 공고",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-20"
 }

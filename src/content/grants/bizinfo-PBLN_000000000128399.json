@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-20",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128399",
   "audiences": [
@@ -18,23 +18,28 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "중소기업",
+    "농업인, 농업인단체, 마을, 농업법인 등",
+    "주민등록상 주소와 사업신청 대상지가 여수시에 있는 자",
+    "세금(지방세, 세외수입) 체납이 없는 자",
+    "시범사업에 제시된 일정한 재배면적과 규모를 갖춘 자",
+    "시범요인을 성실히 수행할 수 있고 자부담이 확보된 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "20bd9e1933ab7753",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-12-16",
   "groupKey": "전남광주여수시농업기술보급시범사업신청공고",
   "howToApply": [
     "방문, 이메일, 팩스 접수",
-    "접수처 : (돌산읍, 소라면, 율촌면, 화양면) 관할 농업인상담소 / (기타ㆍ동지역) 농업기술센터 기술보급과",
-    "이메일 : kty1109@korea.kr",
-    "팩스 : 061-659-5845"
+    "접수처: (돌산읍, 소라면, 율촌면, 화양면) 관할 농업인상담소 / (기타ㆍ동지역) 농업기술센터 기술보급과",
+    "이메일: kty1109@korea.kr",
+    "팩스: 061-659-5845"
   ],
   "id": "bizinfo-PBLN_000000000128399",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-20",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +59,10 @@
   "sourceId": "PBLN_000000000128399",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128399",
   "summary3": [
-    "전남광주통합특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: 우리지역에 필요한 새로운 농업기술의 현장실용화와 친환경 영농기술 보급을 통해 농가 소득증대 및 경쟁력 강화를 위한「2027년도 농업기술보급 시범사업」신청을 다음과 같이 공고합니다.",
-    "신청 기간: 2027-01-05 ~ 2027-01-19"
+    "여수시는 2027년 농업기술보급 시범사업 신청을 공고합니다.",
+    "새로운 농업기술의 현장실용화와 친환경 영농기술 보급을 지원합니다.",
+    "신청 기간은 2027-01-05부터 2027-01-19까지입니다."
   ],
   "title": "[전남광주] 여수시 2027년 농업기술보급 시범사업 신청 공고",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-20"
 }

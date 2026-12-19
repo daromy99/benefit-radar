@@ -1,10 +1,10 @@
 {
   "agency": "경기도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-20",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128395",
   "audiences": [
@@ -19,23 +19,31 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "소상공인"
+    "광명시 관내 소상공인, 예비창업자 등 (사업별 지원대상 상이)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c59142bc2acca73e",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "세부사업별 상이합니다.",
+      "q": "신청기간은 언제인가요?"
+    },
+    {
+      "a": "핵점포 육성사업, 메뉴개발 지원사업, 장인대학 2기 운영, 찾아가는 온라인 마케팅 지원이 있습니다.",
+      "q": "지원하는 세부 사업에는 어떤 것이 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-12-16",
   "groupKey": "광명시상권친화형도시조성지원사업사업소상공인분야변경공고",
   "howToApply": [
     "방문 또는 이메일 접수",
-    "접수처 : 광명시청 일자리경제과 소상공인지원팀 (현대테라타워광명 301호)",
-    "이메일 : hyojj0902@korea.kr",
-    "※ 이메일 접수 시 메일 제목 및 파일명 ‘사업명_이름’"
+    "접수처: 광명시청 일자리경제과 소상공인지원팀 (현대테라타워광명 301호)",
+    "이메일: hyojj0902@korea.kr (이메일 접수 시 메일 제목 및 파일명 '사업명_이름')"
   ],
   "id": "bizinfo-PBLN_000000000128395",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-20",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +62,10 @@
   "sourceId": "PBLN_000000000128395",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128395",
   "summary3": [
-    "경기도에서 안내하는 지원사업입니다.",
-    "지원 내용: 2026년 경기도 상권친화형 도시조성 사업의 원활한 추진을 위해 소상공인 분야 지원사업을 다음과 같이 변경 공고하오니, 사업 참여를 희망하는 소상공인께서는 많은 관심과 참여 바랍니다.",
-    "신청 기간: 세부사업별 상이"
+    "경기도와 광명시는 2026년 상권친화형 도시조성 지원사업 소상공인 분야 변경 공고를 안내합니다.",
+    "광명시 관내 소상공인과 예비창업자 등을 대상으로 하며 세부 사업별로 지원 대상과 내용이 다릅니다.",
+    "신청 방법은 방문 또는 이메일 접수로 진행됩니다."
   ],
   "title": "[경기] 광명시 2026년 상권친화형 도시조성 지원사업 사업 소상공인 분야 변경 공고",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-20"
 }
