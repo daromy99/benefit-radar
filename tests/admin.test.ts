@@ -12,6 +12,7 @@ import {
   type AdminDeps,
   type SubscriberRow,
 } from '../src/lib/admin/http';
+import { isSameOriginRequest } from '../src/lib/http/origin';
 import { SITE, legacyDb, memDb, req } from './sub-helpers';
 
 const TOKEN = 'admin-token-abcdefghijkl';
@@ -174,6 +175,52 @@ describe('/admin 접근 제어', () => {
     }
     // Sec-Fetch-Site 가 cross-site 면 Origin 이 맞아 보여도 거부
     expect((await s.call(postWithHeaders({ origin: 'https://mybenefitradar.com', 'sec-fetch-site': 'cross-site' }))).status).toBe(403);
+  });
+
+  it('비로컬 호스트는 https 기본 포트(443) 오리진만 허용 — http·비표준 포트는 403, 로컬 개발은 http·임의 포트 유지', async () => {
+    const s = setup();
+    const status = async (origin: string, url = `${SITE}/admin`) => (await s.call(postWithHeaders({ origin }, { url }))).status;
+    // 정상: 기본 포트 명시(443)도 동일 오리진, TLS 종단 프록시(request.url=http)에서도 https Origin 은 통과
+    expect(await status('https://mybenefitradar.com')).toBe(303);
+    expect(await status('https://mybenefitradar.com:443')).toBe(303);
+    expect(await status('https://www.mybenefitradar.com')).toBe(303);
+    expect(await status('https://mybenefitradar.com', 'http://mybenefitradar.com/admin')).toBe(303);
+    // 차단: 스킴·포트 불일치 (request.url 이 http 여도 Origin 이 http 면 거부)
+    for (const origin of [
+      'http://mybenefitradar.com',
+      'http://www.mybenefitradar.com',
+      'https://mybenefitradar.com:8443',
+      'https://www.mybenefitradar.com:8443',
+      'http://mybenefitradar.com:443',
+    ]) {
+      expect(await status(origin), origin).toBe(403);
+      expect(await status(origin, 'http://mybenefitradar.com/admin'), `${origin} (proxy)`).toBe(403);
+    }
+    // 로컬 개발: http·임의 포트·IPv6 모두 유지
+    for (const origin of ['http://localhost:4321', 'http://localhost', 'https://localhost:8443', 'http://127.0.0.1:8787', 'http://[::1]:4321']) {
+      expect(await status(origin, 'http://localhost:8787/admin'), origin).toBe(303);
+    }
+  });
+
+  it('X-Forwarded-Host 는 신뢰하지 않는다 — 위조 헤더 + 같은 Origin 조합은 403', async () => {
+    const s = setup();
+    for (const xfh of ['evil.example', 'evil.example:443', 'evil.example, mybenefitradar.com']) {
+      const res = await s.call(postWithHeaders({ origin: 'https://evil.example', 'x-forwarded-host': xfh }));
+      expect(res.status, xfh).toBe(403);
+    }
+    // 정상 Origin 은 X-Forwarded-Host 가 있어도 영향 없음
+    expect((await s.call(postWithHeaders({ origin: 'https://mybenefitradar.com', 'x-forwarded-host': 'evil.example' }))).status).toBe(303);
+  });
+
+  it('isSameOriginRequest 단위: 구독 API 처럼 siteUrl 만 주어진 경우도 스킴·포트·X-Forwarded-Host 규칙이 같다', () => {
+    const mk = (headers: Record<string, string>, url = `${SITE}/api/subscribe`) => new Request(url, { method: 'POST', headers });
+    const ok = (h: Record<string, string>, url?: string) => isSameOriginRequest(mk(h, url), { siteUrl: SITE });
+    expect(ok({ origin: 'https://mybenefitradar.com' })).toBe(true);
+    expect(ok({ origin: 'http://mybenefitradar.com' })).toBe(false);
+    expect(ok({ origin: 'https://mybenefitradar.com:8443' })).toBe(false);
+    expect(ok({ origin: 'https://evil.example', 'x-forwarded-host': 'evil.example' })).toBe(false);
+    expect(ok({ origin: 'null', 'sec-fetch-site': 'same-origin' })).toBe(true);
+    expect(ok({ origin: 'http://localhost:4321' }, 'http://localhost:8787/api/subscribe')).toBe(true);
   });
 
   it('관리자 응답은 Referrer-Policy: same-origin — no-referrer 로 되돌리면 Chromium 이 다시 Origin: null 을 보낸다', async () => {

@@ -7,6 +7,14 @@
 //   `403 잘못된 요청 출처입니다.` 로 막았다(curl 처럼 Referrer-Policy 영향을 받지 않는 클라이언트는 통과).
 // → 여기서는 호스트 기준 허용 목록(요청 호스트·siteUrl·www 변형·로컬 개발)으로 출처를 비교하고,
 //   `Origin: null` 은 브라우저가 함께 붙이는 `Sec-Fetch-Site: same-origin` 일 때만 통과시킨다.
+//
+// 후속 보강(스킴·포트, X-Forwarded-Host):
+//   - 비로컬 호스트는 호스트만 같아서는 부족하다 — 공개 사이트는 `https` + 기본 포트(443) 오리진만 허용한다
+//     (`http://mybenefitradar.com`, `https://mybenefitradar.com:8443` 은 403). 스킴·포트는 TLS 종단 프록시 때문에
+//     `request.url` 이 아니라 브라우저가 보낸 Origin 자체를 공개 호스트(siteUrl) 기준으로 판정한다.
+//   - 로컬 개발(localhost·127.0.0.1·::1)은 기존처럼 http·임의 포트를 허용한다.
+//   - `X-Forwarded-Host` 는 클라이언트가 임의로 넣을 수 있는 헤더라 허용 목록에서 뺐다
+//     (`X-Forwarded-Host: evil.example` + `Origin: https://evil.example` 조합이 통과하던 문제).
 
 const LOCAL_HOSTNAMES = new Set(['localhost', '127.0.0.1', '::1']);
 
@@ -31,7 +39,7 @@ export function hostnameOfOrigin(value: string | null | undefined): string | nul
   }
 }
 
-/** Host / X-Forwarded-Host 헤더 값(포트·콤마 목록 포함 가능)에서 호스트 이름을 뽑는다. */
+/** Host 헤더 값(포트·콤마 목록 포함 가능)에서 호스트 이름을 뽑는다. */
 function hostnameOfHostHeader(value: string | null | undefined): string | null {
   const first = (value ?? '').split(',')[0]?.trim();
   if (!first) return null;
@@ -44,8 +52,9 @@ function hostnameOfHostHeader(value: string | null | undefined): string | null {
 
 /**
  * 이 요청에서 "같은 사이트"로 볼 수 있는 호스트 이름 집합.
- * 요청 URL 호스트 + Host / X-Forwarded-Host 헤더 + siteUrl(및 www 변형) + 로컬 개발 호스트.
- * (TLS 종단 프록시 뒤에서 request.url 이 http 여도 Host 헤더의 공개 호스트를 함께 본다)
+ * 요청 URL 호스트 + Host 헤더 + siteUrl(및 www 변형) + 로컬 개발 호스트.
+ * (TLS 종단 프록시 뒤에서 request.url 이 http 여도 Host 헤더의 공개 호스트를 함께 본다.
+ *  X-Forwarded-Host 는 클라이언트가 위조할 수 있어 신뢰하지 않는다)
  */
 export function allowedOriginHostnames(request: Request, siteUrl?: string | null): Set<string> {
   const hosts = new Set<string>();
@@ -58,7 +67,6 @@ export function allowedOriginHostnames(request: Request, siteUrl?: string | null
     /* 잘못된 URL 은 무시 */
   }
   add(hostnameOfHostHeader(request.headers.get('host')));
-  add(hostnameOfHostHeader(request.headers.get('x-forwarded-host')));
   const siteHost = hostnameOfOrigin(siteUrl);
   if (siteHost) {
     add(siteHost);
@@ -84,8 +92,9 @@ export interface SameOriginOptions {
  * - `Sec-Fetch-Site: cross-site | same-site` 는 즉시 거부 (하위 도메인도 같은 출처가 아니다)
  * - `Origin: null` — Referrer-Policy: no-referrer 문서에서 브라우저가 폼 POST 에 붙여 보낸다.
  *   이때는 `Sec-Fetch-Site: same-origin` 이 있을 때만 통과시킨다.
- * - 그 밖의 Origin 은 http/https 오리진의 호스트가 허용 목록에 있어야 한다
- *   (스킴 차이 http↔https 는 호스트가 같으면 허용 — TLS 종단 프록시·로컬 개발 환경).
+ * - 그 밖의 Origin 은 http/https 오리진의 호스트가 허용 목록에 있어야 하고,
+ *   비로컬 호스트는 추가로 `https` + 기본 포트(443) 여야 한다. 로컬 개발 호스트는 http·임의 포트 허용.
+ *   (스킴·포트는 request.url 이 아니라 Origin 자체로 판정 — TLS 종단 프록시가 request.url 을 http 로 보이게 하므로)
  */
 export function isSameOriginRequest(request: Request, opts: SameOriginOptions = {}): boolean {
   const { siteUrl = null, allowMissingOrigin = false } = opts;
@@ -98,5 +107,17 @@ export function isSameOriginRequest(request: Request, opts: SameOriginOptions = 
   if (trimmed === '' || trimmed.toLowerCase() === 'null') return fetchSite === 'same-origin';
 
   const host = hostnameOfOrigin(trimmed);
-  return host !== null && allowedOriginHostnames(request, siteUrl).has(host);
+  if (host === null || !allowedOriginHostnames(request, siteUrl).has(host)) return false;
+  if (LOCAL_HOSTNAMES.has(host)) return true;
+  return isDefaultHttpsOrigin(trimmed);
+}
+
+/** 비로컬 오리진은 `https` + 기본 포트(443, URL 파서가 빈 문자열로 정규화)만 허용한다. */
+function isDefaultHttpsOrigin(value: string): boolean {
+  try {
+    const u = new URL(value);
+    return u.protocol === 'https:' && u.port === '';
+  } catch {
+    return false;
+  }
 }
