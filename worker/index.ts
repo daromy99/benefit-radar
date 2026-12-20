@@ -4,6 +4,7 @@
 import { ADMIN_PATH, handleAdmin } from '../src/lib/admin/http';
 import { handleMcp } from '../src/lib/mcp/http';
 import { recordMcpMetrics } from '../src/lib/mcp/metrics';
+import { handleRegistryAuth, MCP_REGISTRY_AUTH_PATH } from '../src/lib/mcp/registry-auth';
 import { createStore } from '../src/lib/mcp/store';
 import { withHostNoindex } from '../src/lib/seo/host';
 import { STATS_PATH, handleStatsApi } from '../src/lib/stats/http';
@@ -51,6 +52,9 @@ async function route(request: Request, env: Env, url: URL, ctx?: ExecutionContex
               if (ctx?.waitUntil) ctx.waitUntil(p);
             },
     });
+  }
+  if (url.pathname === MCP_REGISTRY_AUTH_PATH) {
+    return handleRegistryAuth(request);
   }
   if (url.pathname === STATS_PATH) {
     // 읽기 전용 통계. STATS_TOKEN 이 없으면 핸들러가 503 으로 끈다.
