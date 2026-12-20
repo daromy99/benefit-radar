@@ -1,10 +1,10 @@
 {
   "agency": "경상북도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,33 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "쌀 전업농 등 농업인, 농업법인, 쌀 생산자 단체"
+    "쌀 전업농 등 농업인",
+    "농업법인",
+    "쌀 생산자 단체"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4801f0fc1bc91be7",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "보조 50%, 자부담 50%이며, 육묘장 신설(대형 140백만원, 소형 42백만원), 개보수(대형 30백만원, 소형 8백만원), 녹화장 설치(대규모 20백만원, 소규모 11백만원)로 구성됩니다.",
+      "q": "지원 비율과 금액은 어떻게 되나요?"
+    },
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "벼육묘장신설및개보수녹화장설치지원",
   "howToApply": [
-    "방문신청"
+    "시군청(주소지 읍면동사무소) 방문 신청"
   ],
   "id": "gov24-647000000167",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -48,10 +59,10 @@
   "sourceId": "647000000167",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 벼 육묘장 신설 및 개보수, 녹화장 설치 지원",
-    "신청 기간: 상시신청"
+    "경상북도에서 벼 육묘장 신설 및 개보수, 녹화장 설치 지원사업을 진행합니다.",
+    "지원 비율은 보조 50%, 자부담 50%이며 세부 규모별 지원 기준이 있습니다.",
+    "상시신청이 가능하며 주소지 읍면동사무소 등 시군청을 방문하여 신청할 수 있습니다."
   ],
   "title": "벼 육묘장 신설 및 개보수,  녹화장 설치 지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

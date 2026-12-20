@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 창원시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,24 +16,38 @@
     "headline": "○ 취약계층(기초생활수급자, 차상위계층) 및 셋째아이상 출산 가정에 창원사랑모바일상품권 50만원 지원(다태아의 경우 출생아 수에 따라 50만원 배수로 지급)"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "출생일 기준 창원시에 1년이상 주소를 둔 취약계층(기초생활수급 및 차상위)및 셋째아 이상 출산가정"
+  "documents": [
+    "자격증명 서류(기초생활수급 및 차상위 증명서)",
+    "주민등록등본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "출생일 기준 창원시에 1년 이상 주소를 둔 취약계층(기초생활수급 및 차상위)",
+    "출생일 기준 창원시에 1년 이상 주소를 둔 셋째아 이상 출산가정"
+  ],
+  "enrichedHash": "cf532f19e0c02cd4",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "창원사랑모바일상품권 50만원이 지원되며, 다태아의 경우 출생아 수에 따라 50만원 배수로 지급됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "출생일로부터 4개월 이내에 관할 보건소에 신청해야 합니다.",
+      "q": "언제까지 신청해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "취약계층및셋째아이상산후조리비용지원",
   "howToApply": [
-    "방문신청"
+    "관할 보건소 방문 신청",
+    "출생일로부터 4개월 이내 신청"
   ],
   "id": "gov24-567000000102",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -50,10 +64,10 @@
   "sourceId": "567000000102",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 창원시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 취약계층(기초생활수급자, 차상위계층) 및 셋째아이상 출산 가정에 창원사랑모바일상품권 50만원 지원(다태아의 경우 출생아 수에 따라 50만원 배수로 지급)",
-    "신청 기간: 상시신청"
+    "경상남도 창원시에서 취약계층 및 셋째아 이상 출산 가정을 지원합니다.",
+    "창원사랑모바일상품권 50만원을 지원하며, 다태아의 경우 출생아 수에 따라 배수로 지급됩니다.",
+    "출생일로부터 4개월 이내에 관할 보건소를 방문하여 상시 신청할 수 있습니다."
   ],
   "title": "취약계층 및 셋째아 이상 산후조리비용 지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "세종특별자치시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,24 +16,34 @@
     "headline": "○ 신혼부부 건강검진 검사항목 : 매독, 에이즈, 혈액형, B형간염, 헤모글로빈, 풍진항체검사(여성한정)"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신혼부부 건강검진 필요서류 : 신분증, 주민등록등본(개인정보 동의 신청 시 생략 가능), 가족관계 증명서(배우자와 주소지가 다른 경우), 결혼예정자는 청첩장 또는 예식장계약서",
+    "초기임신부 건강검진 필요서 : 신분증, 주민등록등본(개인정보 동의 신청 시 생략 가능), 임신확인서 또는 산모수첩"
+  ],
   "eligibility": [
     "세종시 거주 임신 준비 중인 신혼부부 및 임신 12주 이내 임산부"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b38dfd15bdee8fc0",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "방문(검진일로부터 7일 후 보건소 방문, 신분증 지참 필수) 또는 온라인(G-health(공공보건포털)접속→ 온라인민원서비스→ 통합검사결과조회 → 주민번호 입력 → 산전검사결과 조회, https://www.g-health.kr/)을 통해 확인할 수 있습니다.",
+      "q": "검사 결과는 어떻게 확인할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "신혼부부초기임신부건강검진",
   "howToApply": [
-    "방문신청"
+    "신청장소: 남부통합보건지소 (새롬동종합복지센터 3층 313호) 아동모성담당 방문신청",
+    "검사장소: 남부통합보건지소 3층 임상병리실",
+    "검사방법: 남부통합보건지소 아동모성담당 방문신청 후 임상병리실에서 채혈 후 귀가"
   ],
   "id": "gov24-569000000401",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -50,10 +60,10 @@
   "sourceId": "569000000401",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "세종특별자치시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 신혼부부 건강검진 검사항목 : 매독, 에이즈, 혈액형, B형간염, 헤모글로빈, 풍진항체검사(여성한정)",
-    "신청 기간: 상시신청"
+    "세종시 거주 임신 준비 중인 신혼부부 및 임신 12주 이내 임산부를 대상으로 건강검진을 지원합니다.",
+    "신청 기간은 상시 신청입니다.",
+    "남부통합보건지소 방문 신청 후 임상병리실에서 검사를 진행할 수 있습니다."
   ],
   "title": "신혼부부, 초기임신부 건강검진",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

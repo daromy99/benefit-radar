@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 함양군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,20 +20,30 @@
     "어린이예방접종 : 출생시~14세 이하",
     "성인예방접종 : 65세 이상 및 해당 접종 고위험군"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "64d13e14d77733ca",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "관할 보건소 또는 전국 지정 의료기관을 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국가예방접종지원",
   "howToApply": [
-    "방문신청"
+    "관할 보건소 방문",
+    "전국 지정 의료기관 방문"
   ],
   "id": "gov24-546000000106",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -50,10 +60,10 @@
   "sourceId": "546000000106",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 함양군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 어린이 예방접종(19종) ",
-    "신청 기간: 상시신청"
+    "함양군민을 대상으로 국가예방접종을 지원합니다.",
+    "어린이와 65세 이상 및 고위험군이 지원 대상에 해당합니다.",
+    "관할 보건소 또는 전국 지정 의료기관을 방문하여 신청할 수 있습니다."
   ],
   "title": "국가예방접종 지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

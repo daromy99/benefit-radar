@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,24 +14,46 @@
     "headline": "○ (지원내용) 국비지원(임신 사전건강관리 지원) 항목을 제외한 나머지 검진항목 지원 "
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "도내 주민등록을 두고 첫 임신을 계획중인 예비부부 또는 혼인신고 3년 이내 부부"
+  "documents": [
+    "신혼(예비)부부 건강검진 지원 신청서",
+    "개인정보제공 동의서",
+    "주민등록등본",
+    "진료내역서(본인부담금 확인가능서류)",
+    "진료비계산서 영수증",
+    "통장사본",
+    "혼인관계증명서",
+    "가족관계증명서(주소가 다를 경우)",
+    "예식장계약서(예비부부인 경우)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "도내 주민등록을 두고 첫 임신을 계획 중인 예비부부",
+    "혼인신고 3년 이내 부부"
+  ],
+  "enrichedHash": "d5539d530be8ffa7",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "주요 주기별(29세 이하 제1주기, 30~34세 제2주기, 35~49세 제3주기) 1회, 최대 3회 지원합니다.",
+      "q": "지원 횟수는 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "신혼예비부부건강검진비지원",
   "howToApply": [
-    "방문신청"
+    "건강검진을 받습니다.",
+    "영수증 등 신청서류를 지참합니다.",
+    "보건소에 방문하여 접수합니다."
   ],
   "id": "gov24-646000000117",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -49,10 +71,10 @@
   "sourceId": "646000000117",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ (지원내용) 국비지원(임신 사전건강관리 지원) 항목을 제외한 나머지 검진항목 지원 ",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시에서 신혼 및 예비부부를 대상으로 건강검진비를 지원합니다.",
+    "국비지원 항목을 제외한 나머지 검진항목을 주기별 1회, 최대 3회 지원합니다.",
+    "건강검진 후 영수증 등 구비서류를 지참하여 보건소에 방문하여 신청할 수 있습니다."
   ],
   "title": "신혼(예비)부부 건강검진비 지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

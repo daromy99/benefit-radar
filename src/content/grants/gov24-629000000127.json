@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -22,20 +22,20 @@
     "장애인복지법 제2조에 따른 장애인으로 같은법 제32조에 따라 등록한 장애인이 임신한 경우",
     "출산일 기준 주민등록상 6개월 이상 거주자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5c1b35c1d56f3b7b",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인임산부산전검진및산후관리비용지원",
   "howToApply": [
-    "방문신청"
+    "관할 보건소 방문"
   ],
   "id": "gov24-629000000127",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -53,10 +53,10 @@
   "sourceId": "629000000127",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 장애인임산부 산전검진비 지원",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시 거주 장애인 임산부를 대상으로 산전검진비와 산후관리 비용을 지원합니다.",
+    "산전검진비는 장애 정도에 따라 50만원 또는 100만원 한도 내에서 의료비 본인부담금을 지원합니다.",
+    "산후관리 비용은 정부지원액 외 본인부담금의 일부를 지원합니다."
   ],
   "title": "장애인임산부산전검진및산후관리비용지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

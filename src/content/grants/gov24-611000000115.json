@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,22 +19,32 @@
   "documents": [],
   "eligibility": [
     "65세 이상 어르신",
-    "건강 취약계층 : 빈곤위기가구(기초생활수급자, 차상위계층), 독거노인, 장애인, 한부모가구, 조손가정, 다문화가정, 북한이탈주민 등"
+    "건강 취약계층 (빈곤위기가구(기초생활수급자, 차상위계층), 독거노인, 장애인, 한부모가구, 조손가정, 다문화가정, 북한이탈주민 등)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "1d7db0b03e4e7cac",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "없음",
+      "q": "구비서류가 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "동행센터방문건강관리서비스",
   "howToApply": [
-    "방문신청"
+    "25개구 시군구별 동주민센터 동행센터 방문간호사 사전신청",
+    "방문일정 조율 등 반드시 사전확인 필요"
   ],
   "id": "gov24-611000000115",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -51,10 +61,10 @@
   "sourceId": "611000000115",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 65세 이상 어르신 및 건강취약계층 등록 및 건강서비스 제공 : 건강스크리닝을 통한 건강 고위험군 발굴 및 맞춤형 건강서비스 제공",
-    "신청 기간: 상시신청"
+    "65세 이상 어르신 및 건강취약계층을 대상으로 방문건강관리서비스가 제공됩니다.",
+    "건강스크리닝과 맞춤형 건강서비스, 건강프로그램 및 지역자원 연계서비스가 지원됩니다.",
+    "신청기간은 상시신청이며 주민센터 방문간호사를 통해 사전신청할 수 있습니다."
   ],
   "title": "동행센터 방문건강관리서비스",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

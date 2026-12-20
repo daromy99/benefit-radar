@@ -1,10 +1,10 @@
 {
   "agency": "경기도 여주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,25 +14,30 @@
     "headline": "○ 대상포진 예방접종 지원 "
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신분증"
+  ],
   "eligibility": [
     "여주시 거주 60세 이상 취약계층(수급자, 차상위계층)",
     "여주시에 1년 이상 주민등록을 두고 실제로 거주하는 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f12334214bc441d0",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "대상포진예방접종지원",
   "howToApply": [
-    "방문신청"
+    "실시기관(보건소 및 위탁의료기관)에 사전 전화상담 필수",
+    "구비서류를 지참하여 보건소 방문(화, 목 오전 09:00~11:30, 오후 13:00~15:00)",
+    "의사 진료 후 대상포진 예방접종 실시",
+    "접종 후 15~30분 정도 급성 이상반응 확인 후 귀가"
   ],
   "id": "gov24-570000000130",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -49,10 +54,10 @@
   "sourceId": "570000000130",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 여주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 대상포진 예방접종 지원 ",
-    "신청 기간: 상시신청"
+    "경기도 여주시에서 60세 이상 취약계층을 대상으로 대상포진 예방접종을 지원합니다.",
+    "여주시에 1년 이상 주민등록을 두고 실제로 거주하는 기초생활수급자 및 차상위계층이 지원 대상입니다.",
+    "신분증을 지참하여 보건소 또는 위탁의료기관을 통해 신청 및 접종을 진행할 수 있습니다."
   ],
   "title": "대상포진 예방접종 지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

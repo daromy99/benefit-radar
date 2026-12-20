@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 당진시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,24 +14,27 @@
     "headline": "○ 축산업에 필요한 물품, 시설 지원"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신청서",
+    "견적서 등"
+  ],
   "eligibility": [
     "축산업 허가 등록된 축산농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "3d6b2032a780675a",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "한우농가지원",
   "howToApply": [
-    "방문신청"
+    "읍면동 행정복지센터 방문 신청"
   ],
   "id": "gov24-568000000125",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -48,10 +51,10 @@
   "sourceId": "568000000125",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 당진시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 축산업에 필요한 물품, 시설 지원",
-    "신청 기간: 상시신청"
+    "충청남도 당진시에서 한우농가를 지원합니다.",
+    "축산업에 필요한 물품과 시설을 지원합니다.",
+    "상시로 신청할 수 있습니다."
   ],
   "title": "한우농가 지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

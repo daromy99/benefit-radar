@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 청주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,24 +14,27 @@
     "headline": "사업기간 : 연중"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "청주시 거주 또는 소재 대학생"
+  "documents": [
+    "학생증 등 관련 서류"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "청주시 거주 대학생",
+    "청주시 소재 대학생"
+  ],
+  "enrichedHash": "d390737046188772",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청주시립예술단공연대학생할인",
   "howToApply": [
-    "신청불필요"
+    "티켓 발부 시 대학생(학생증 소지자)에 대하여 할인 적용"
   ],
   "id": "gov24-571000000217",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -48,10 +51,10 @@
   "sourceId": "571000000217",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 청주시에서 안내하는 지원사업입니다.",
-    "지원 내용: 사업기간 : 연중",
-    "신청 기간: 상시신청"
+    "청주시립예술단 공연 및 기획공연 입장료를 50% 할인합니다.",
+    "대상은 청주시 거주 또는 소재 대학생입니다.",
+    "티켓 발부 시 학생증 등 관련 서류를 제출하여 할인받을 수 있습니다."
   ],
   "title": "청주시립예술단 공연 대학생 할인",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

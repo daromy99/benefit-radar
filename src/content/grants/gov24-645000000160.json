@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,32 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "초식가축 사육 전업규모이상 축산농가(한우,젖소 등)"
+    "초식가축 사육 전업규모이상 축산농가 (한우, 젖소 등)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "92b90fa6bc67fa17",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "해당 읍면동 주민센터를 방문하거나 시군 축산과로 문의하여 신청할 수 있습니다.",
+      "q": "어디에 신청해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "사료자가배합장비지원",
   "howToApply": [
-    "방문신청"
+    "주민센터(해당 읍면동) 방문 신청",
+    "시군구(시군 축산과 문의) 방문 신청"
   ],
   "id": "gov24-645000000160",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -48,10 +58,10 @@
   "sourceId": "645000000160",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 초식가축 사육 전업규모이상 축산농가(한우,젖소 등) 대상",
-    "신청 기간: 상시신청"
+    "전북특별자치도에서 초식가축 사육 전업규모이상 축산농가를 대상으로 사료 자가배합 장비 지원 사업을 진행합니다.",
+    "생산비 절감을 위해 조사료 및 부존 사료 등을 이용한 자가 배합사료 구입을 지원합니다.",
+    "신청은 상시 가능하며 방문 신청으로 접수할 수 있습니다."
   ],
   "title": "사료 자가배합 장비 지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

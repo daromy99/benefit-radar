@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 거제시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,24 +16,37 @@
     "headline": "○ 임산부 영양제(철분제 외 2종) 지급"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "임산부 신분증",
+    "출산예정일이 기재되어 있는 산모수첩 또는 임신확인서"
+  ],
   "eligibility": [
     "거제시 관내 등록 임신부"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a697feab6dbb5ca0",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "임신 12주 미만은 엽산제, 임신 16주부터 분만까지는 철분제, 임신 24주 이상은 종합영양제가 제공됩니다.",
+      "q": "어떤 영양제를 지원받을 수 있나요?"
+    },
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임산부영양제철분제외2종지원",
   "howToApply": [
-    "방문신청"
+    "정부24(www.gov.kr)를 통한 온라인 신청",
+    "관내 보건소 방문신청"
   ],
   "id": "gov24-537000000127",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -50,10 +63,10 @@
   "sourceId": "537000000127",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 거제시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 임산부 영양제(철분제 외 2종) 지급",
-    "신청 기간: 상시신청"
+    "경상남도 거제시에서 관내 등록 임신부를 대상으로 임산부 영양제(철분제 외 2종)를 지원합니다.",
+    "임신 주수에 따라 엽산제, 철분제, 종합영양제가 차등 지급됩니다.",
+    "상시신청이 가능하며 정부24를 통한 온라인 신청 또는 관내 보건소 방문 신청이 가능합니다."
   ],
   "title": "임산부 영양제(철분제 외 2종) 지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경상남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,21 @@
   "eligibility": [
     "도내 한육우, 젖소, 돼지, 닭 사육농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5af4ac54653aef76",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "축산농가사료첨가제지원",
   "howToApply": [
-    "방문신청"
+    "주민센터: 거주지 관할 읍면동 주민센터에 방문 신청",
+    "시군구: 관할 시군 방문"
   ],
   "id": "gov24-648000001016",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -48,10 +49,10 @@
   "sourceId": "648000001016",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 축산농가 사료첨가제 구입비 지원",
-    "신청 기간: 상시신청"
+    "경상남도에서 축산농가를 대상으로 사료첨가제 구입비를 지원합니다.",
+    "도내 한육우, 젖소, 돼지, 닭 사육농가가 신청할 수 있습니다.",
+    "상시로 거주지 관할 읍면동 주민센터 또는 시군구에 방문하여 신청할 수 있습니다."
   ],
   "title": "축산농가 사료첨가제 지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

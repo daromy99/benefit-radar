@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 증평군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,40 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "기초생활수급자, 차상위, 건강보험 하위 20% 등",
-    "다문화가족, 독거노인, 한부모 가족, 조손 가족, 장애인 가족, 암 질환 가족 등"
+    "기초생활수급자",
+    "차상위",
+    "건강보험 하위 20%",
+    "다문화가족",
+    "독거노인",
+    "한부모 가족",
+    "조손 가족",
+    "장애인 가족",
+    "암 질환 가족"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d2f9c602620a4539",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "보건소에 방문하여 신청할 수 있으며, 보건소로 문의하면 됩니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "방문건강관리서비스제공",
   "howToApply": [
-    "방문신청"
+    "보건소 방문 신청",
+    "보건소 문의"
   ],
   "id": "gov24-557000000109",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -51,10 +68,10 @@
   "sourceId": "557000000109",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 증평군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 취약계층 대상 가정방문을 통한 취약계층의 건강 인식 제고, 자가건강관리능력 향상, 건강상태 유지 및 개선",
-    "신청 기간: 상시신청"
+    "충청북도 증평군에서 취약계층을 위한 방문 건강 관리 서비스를 상시 신청받습니다.",
+    "기초생활수급자, 차상위, 독거노인, 장애인 가족 등이 지원 대상에 해당합니다.",
+    "보건소를 통해 방문하여 신청할 수 있습니다."
   ],
   "title": "방문 건강 관리 서비스 제공",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

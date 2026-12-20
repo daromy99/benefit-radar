@@ -1,10 +1,10 @@
 {
   "agency": "충청남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,24 +16,36 @@
     "headline": "○ 마음치유 힐링캠프 등 예방 프로그램 운영, 청년 정신건강 검진(우울, 자살 등) 시행, 고위험군 발견 즉시 개입(상담, 치료), 치료비 지원과의 체계적 연계"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "만 19세 ~ 39세, 정신 건강 검진 및 심리 지원이 필요한 도 내 청년"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "만 19세 ~ 39세 청년",
+    "정신 건강 검진 및 심리 지원이 필요한 도 내 청년"
+  ],
+  "enrichedHash": "28ca95267ecfd14b",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "충남광역정신건강복지센터 누리집(https://www.chmhc.or.kr/)에서 온라인으로 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청년자살예방조기검진",
   "howToApply": [
-    "기타 온라인신청"
+    "충남광역정신건강복지센터 누리집(https://www.chmhc.or.kr/)을 통한 온라인신청"
   ],
   "id": "gov24-644000000857",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -50,10 +62,10 @@
   "sourceId": "644000000857",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 마음치유 힐링캠프 등 예방 프로그램 운영, 청년 정신건강 검진(우울, 자살 등) 시행, 고위험군 발견 즉시 개입(상담, 치료), 치료비 지원과의 체계적 연계",
-    "신청 기간: 상시신청"
+    "충청남도에서 청년 자살예방 조기검진 사업을 상시신청으로 진행합니다.",
+    "마음치유 힐링캠프 운영 및 청년 정신건강 검진, 고위험군 상담 및 치료 연계를 지원합니다.",
+    "충남광역정신건강복지센터 누리집을 통해 온라인으로 신청할 수 있습니다."
   ],
   "title": "청년 자살예방 조기검진",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

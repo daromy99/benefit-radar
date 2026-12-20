@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,37 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
+    "부산광역시에 주소 또는 거소를 둔 사람",
     "법률 상담이 필요한 부산 시민"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7944a19b58fea89e",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매주 화요일과 목요일에 오전(10:00∼12:00)과 오후(14:00∼16:00)로 운영됩니다.",
+      "q": "언제 상담을 받을 수 있나요?"
+    },
+    {
+      "a": "부산광역시청 1층 무료법률상담실입니다.",
+      "q": "상담 장소는 어디인가요?"
+    },
+    {
+      "a": "아니오, 안내된 번호는 상담 예약 전용이며 해당 번호로는 법률상담이 진행되지 않습니다.",
+      "q": "예약 번호로 직접 법률상담을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "부산시민무료법률상담서비스",
   "howToApply": [
-    "직접입력"
+    "사전예약 필수",
+    "예약접수: 부산시 법무담당관실(☎888-2297, 2296, 2299)"
   ],
   "id": "gov24-626000000664",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -48,10 +63,10 @@
   "sourceId": "626000000664",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 운영일시 : 매주 화요일ㆍ목요일",
-    "신청 기간: 상시신청"
+    "법률 상담이 필요한 부산 시민을 위한 무료법률상담서비스입니다.",
+    "매주 화요일과 목요일에 부산광역시청 1층 무료법률상담실에서 진행됩니다.",
+    "전화 또는 방문 상담을 원하시는 경우 사전예약이 필수입니다."
   ],
   "title": "부산시민 무료법률상담서비스",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

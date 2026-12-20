@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,24 +16,28 @@
     "headline": "○ 장애인 가정의 임신, 출산, 자녀 양육 지원을 위한 홈헬퍼 무료 파견을 통해 장애인 가정의 안정적인 가족생활 도모"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "서울시에 거주하는 장애인복지법상 등록장애인으로 임신 및 출산 예정 또는 만 9세 미만 자녀를 양육하고 있는 장애인 가구 중 기준 중위소득 120%이하 가정"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "서울시에 거주하는 장애인복지법상 등록장애인",
+    "임신 및 출산 예정 또는 만 9세 미만 자녀를 양육하고 있는 장애인 가구",
+    "기준 중위소득 120% 이하 가정"
+  ],
+  "enrichedHash": "7eba1a35dd7067c8",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인가정홈헬퍼지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청 (사업수행기관 16개소: 북부장애인종합복지관, 노원시각장애인복지관, 다운복지관, 성북시각장애인복지관, 강북장애인종합복지관, 성동장애인종합복지관, 서부장애인종합복지관, 서대문장애인종합복지관, 마포장애인종합복지관, 기쁜우리복지관, 성프란치스꼬장애인종합복지관, 에덴장애인종합복지관, 서울장애인종합복지관, 방이복지관, 성모자애복지관, 시립영등포장애인복지관)"
   ],
   "id": "gov24-611000000153",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -50,10 +54,10 @@
   "sourceId": "611000000153",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 장애인 가정의 임신, 출산, 자녀 양육 지원을 위한 홈헬퍼 무료 파견을 통해 장애인 가정의 안정적인 가족생활 도모",
-    "신청 기간: 상시신청"
+    "장애인 가정의 임신, 출산, 자녀 양육 지원을 위해 홈헬퍼를 무료로 파견합니다.",
+    "서울시에 거주하며 임신·출산 예정이거나 만 9세 미만 자녀를 양육하는 기준 중위소득 120% 이하 등록장애인 가구가 대상입니다.",
+    "신청은 상시 가능하며 사업수행기관 16개소에 방문하여 신청할 수 있습니다."
   ],
   "title": "장애인가정 홈헬퍼 지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

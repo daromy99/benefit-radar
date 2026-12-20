@@ -1,10 +1,10 @@
 {
   "agency": "세종특별자치시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,25 +16,30 @@
     "headline": "현장 방문 면접 정장 대여(정장대여실 운영)"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "주민등록초본",
+    "면접증빙자료",
+    "워크넷 구직등록증"
+  ],
   "eligibility": [
     "세종시 거주 중인 19세~39세 미취업 청년 중 워크넷 구직 등록자",
-    "관내 직업계 고등학교 졸업예정자 및 대학(원)생 중 졸업(예정)자"
+    "관내 직업계 고등학교 졸업예정자",
+    "대학(원)생 중 졸업(예정)자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "bcc370ec105d31c5",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "정장대여지원",
   "howToApply": [
-    "기타 온라인신청"
+    "잡아람(http://www.jobaram.com)을 통해 상시 신청"
   ],
   "id": "gov24-569000000391",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -51,10 +56,10 @@
   "sourceId": "569000000391",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "세종특별자치시에서 안내하는 지원사업입니다.",
-    "지원 내용: 현장 방문 면접 정장 대여(정장대여실 운영)",
-    "신청 기간: 상시신청"
+    "세종시는 미취업 청년과 졸업예정자를 대상으로 면접 정장 대여 지원사업을 상시 신청받습니다.",
+    "세종시 거주 19세에서 39세 사이의 워크넷 구직 등록자 및 관내 직업계 고등학교, 대학(원) 졸업(예정)자가 지원대상입니다.",
+    "신청은 잡아람 웹사이트를 통해 가능합니다."
   ],
   "title": "세종시 정장대여 지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

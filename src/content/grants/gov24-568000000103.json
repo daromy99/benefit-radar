@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 당진시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,24 +14,28 @@
     "headline": "1. 서비스정의: 당진시 관내 거주하는 재가한센병 환자들에게 영양제를 지원하여 환자의 건강을 유지하고 건강한 생활 유지에 기여를 위함"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "관내 한센병 등록환자"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "관내 한센병 등록환자",
+    "당진시 관내 거주하는 재가한센병환자"
+  ],
+  "enrichedHash": "d73ba1a5a52eeccd",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "한센병환자영양제지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "신청 불필요"
   ],
   "id": "gov24-568000000103",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -48,10 +52,10 @@
   "sourceId": "568000000103",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 당진시에서 안내하는 지원사업입니다.",
-    "지원 내용: 1. 서비스정의: 당진시 관내 거주하는 재가한센병 환자들에게 영양제를 지원하여 환자의 건강을 유지하고 건강한 생활 유지에 기여를 위함",
-    "신청 기간: 상시신청"
+    "당진시 관내 거주하는 재가한센병 환자들에게 영양제를 지원합니다.",
+    "짝수달 보건소 이동진료 시 유산균과 관절 영양제 2종을 지원합니다.",
+    "개인 신청 절차 없이 상시로 지원받을 수 있습니다."
   ],
   "title": "한센병환자 영양제 지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

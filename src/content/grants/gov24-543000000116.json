@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 남해군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,25 +18,24 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "개인 1,500명 정도",
-    "저소득 세대(기초수급자 포함), 보훈가족 등",
-    "시설 6개소 내외",
-    "아동, 장애인, 노인 등 사회복지시설"
+    "개인 1,500명 정도: 저소득 세대(기초수급자 포함), 보훈가족 등",
+    "시설 6개소 내외: 아동, 장애인, 노인 등 사회복지시설"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "1083d1d2046a3c92",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "어려운계층위문지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "별도 신청 없는 직접 지원"
   ],
   "id": "gov24-543000000116",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -53,10 +52,10 @@
   "sourceId": "543000000116",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 남해군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 설, 추석 명절 위문품 전달",
-    "신청 기간: 상시신청"
+    "경상남도 남해군에서 어려운 계층을 위한 위문 지원 사업을 안내합니다.",
+    "설과 추석 명절에 쌀, 과일, 생필품 등의 위문품을 현물로 전달합니다.",
+    "개인은 별도의 신청 절차 없이 직접 지원되며, 사회복지시설도 대상에 포함됩니다."
   ],
   "title": "어려운 계층 위문 지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

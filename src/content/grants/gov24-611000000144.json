@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,25 +16,29 @@
     "headline": "- 1회에 3박 4일간, 1인당 연 10회까지 대여 가능"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "서울시 거주 청년(고교졸업예정자 ~ 39세 이하)",
-    "※ 주민등록지가 서울인 청년 및 추가증빙을 통하여 서울에 거소를 두고 있음이 확인된 청년"
+  "documents": [
+    "예약신청 시 면접사실 증빙자료 첨부 필수",
+    "대여업체 방문 시 서울시 거주 증빙 필수"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "서울시 거주 청년 (고교졸업예정자 ~ 39세 이하)",
+    "주민등록지가 서울인 청년 및 추가증빙을 통하여 서울에 거소를 두고 있음이 확인된 청년"
+  ],
+  "enrichedHash": "162eb996cf59e404",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "취업날개서비스",
   "howToApply": [
-    "기타 온라인신청"
+    "서울시 홈페이지(www.seoul.go.kr)에서 통합회원 가입",
+    "서울일자리포털(job.seoul.go.kr)에서 취업날개 서비스 온라인 신청"
   ],
   "id": "gov24-611000000144",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -51,10 +55,10 @@
   "sourceId": "611000000144",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: - 1회에 3박 4일간, 1인당 연 10회까지 대여 가능",
-    "신청 기간: 상시신청"
+    "서울시 거주 청년들을 대상으로 면접용 정장을 무료로 대여해 주는 취업날개 서비스를 제공합니다.",
+    "1회에 3박 4일간, 1인당 연 10회까지 대여가 가능하며 서울시 내 12개 대여업체에서 이용할 수 있습니다.",
+    "서울시 홈페이지 및 서울일자리포털을 통해 상시 신청할 수 있습니다."
   ],
   "title": "취업날개 서비스",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

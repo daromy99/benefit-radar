@@ -1,9 +1,9 @@
 {
   "agency": "충남신용보증재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
     "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
@@ -20,25 +20,36 @@
   ],
   "documents": [],
   "eligibility": [
-    "금융취약계층(다중채무, 채무연체, 휴폐업, 기초생활 수급자 등)으로",
-    "1. 충청남도 내 주소지 둔 개인 또는",
-    "2. 충청남도 내 개인 사업자",
+    "금융취약계층(다중채무, 채무연체, 휴폐업, 기초생활 수급자 등)",
+    "충청남도 내 주소지 둔 개인",
+    "충청남도 내 개인 사업자"
+  ],
+  "enrichedHash": "69841df76e8df1e1",
+  "exclusions": [
     "법인 제외"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "법인은 제외됩니다.",
+      "q": "법인도 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "금융복지지원사업",
   "howToApply": [
-    "직접입력"
+    "1차 전화상담 필수 (서부: 041-530-3876~3877, 동부: 041-559-3931~3934)",
+    "2차 방문상담 진행 (서부 센터 또는 동부 센터 방문)"
   ],
   "id": "gov24-O00107800009",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -55,10 +66,10 @@
   "sourceId": "O00107800009",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충남신용보증재단에서 안내하는 지원사업입니다.",
-    "지원 내용: 1. 금융복지 종합상담",
-    "신청 기간: 상시신청"
+    "충청남도 금융복지 지원사업은 금융취약계층을 대상으로 금융복지 종합상담, 채무조정 컨설팅, 일자리 복지 연계를 지원합니다.",
+    "충청남도 내 주소지를 둔 개인 또는 충청남도 내 개인 사업자가 신청할 수 있습니다.",
+    "1차 전화상담을 필수로 거친 후 2차 방문상담을 진행하는 방식으로 상시 신청이 가능합니다."
   ],
   "title": "충청남도 금융복지 지원사업",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

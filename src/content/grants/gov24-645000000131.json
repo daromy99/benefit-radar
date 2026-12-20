@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,24 +14,32 @@
     "headline": "○ 염소 등록 농가 대상으로 축사 바닥재, 환축격리실, 축사 울타리, 사료급이기 지원"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "가축사육업 등록한 염소사육농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e485e5552a96308e",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "염소경쟁력강화지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터에 방문 신청",
+    "관할 군청 방문"
   ],
   "id": "gov24-645000000131",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -48,10 +56,10 @@
   "sourceId": "645000000131",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 염소 등록 농가 대상으로 축사 바닥재, 환축격리실, 축사 울타리, 사료급이기 지원",
-    "신청 기간: 상시신청"
+    "전북특별자치도에서 염소 경쟁력 강화 지원 사업을 안내합니다.",
+    "가축사육업을 등록한 염소 사육 농가를 대상으로 합니다.",
+    "축사 바닥재, 환축격리실, 축사 울타리, 사료급이기를 지원합니다."
   ],
   "title": "염소 경쟁력 강화 지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "충청남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,23 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "무상급식 식품비 지원 : 도내에 재학중인 유치원, 초등학교, 중학교, 고등학교. 특수학교 학생",
-    "친환경 식재료 차액지원 : 도내에 재학중인 어린이집, 유치원, 초등학교, 중학교, 고등학교, 특수학교 학생"
+    "무상급식 식품비 지원: 도내에 재학 중인 유치원, 초등학교, 중학교, 고등학교, 특수학교 학생",
+    "친환경 식재료 차액지원: 도내에 재학 중인 어린이집, 유치원, 초등학교, 중학교, 고등학교, 특수학교 학생"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "ee8fdd82ade90107",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "유초중고특수학교무상급식식품비지원",
   "howToApply": [
-    "신청불필요"
+    "해당 서비스는 신청 없이 자격대상자에게 자동적으로 제공됩니다."
   ],
   "id": "gov24-644000000836",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -49,10 +49,10 @@
   "sourceId": "644000000836",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도에서 안내하는 지원사업입니다.",
-    "지원 내용: 무상급식 식품비 지원(유·초·중·고·특수학교 대상)",
-    "신청 기간: 상시신청"
+    "충청남도 내 유·초·중·고·특수학교 학생을 대상으로 무상급식 식품비가 지원됩니다.",
+    "도내에 재학 중인 어린이집, 유치원, 초등학교, 중학교, 고등학교, 특수학교 학생에게 친환경 식재료 차액 지원 및 현물 지원이 이루어집니다.",
+    "해당 서비스는 별도의 신청 없이 자격 대상자에게 자동으로 제공됩니다."
   ],
   "title": "충청남도 유·초·중·고·특수학교 무상급식 식품비 지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

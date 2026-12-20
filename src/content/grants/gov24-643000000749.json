@@ -1,10 +1,10 @@
 {
   "agency": "충청북도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,24 +14,27 @@
     "headline": "소규모 농가 대상으로 수의사를 동원하여 럼피스킨 예방접종 하는데 소요되는 비용 지원"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "소 사육농가"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "소 사육농가",
+    "소규모 농가"
+  ],
+  "enrichedHash": "668c9bb448425845",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "럼피스킨예방접종시술비지원",
   "howToApply": [
-    "방문신청"
+    "관할 시군구 신청"
   ],
   "id": "gov24-643000000749",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -48,10 +51,10 @@
   "sourceId": "643000000749",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도에서 안내하는 지원사업입니다.",
-    "지원 내용: 소규모 농가 대상으로 수의사를 동원하여 럼피스킨 예방접종 하는데 소요되는 비용 지원",
-    "신청 기간: 상시신청"
+    "충청북도에서 소규모 농가를 대상으로 럼피스킨 예방접종 시술비를 지원합니다.",
+    "수의사를 동원하여 럼피스킨 예방접종을 진행하는 데 소요되는 비용을 지원합니다.",
+    "신청은 상시 가능하며 관할 시군구에 신청할 수 있습니다."
   ],
   "title": "럼피스킨 예방접종 시술비 지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

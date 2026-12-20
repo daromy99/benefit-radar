@@ -1,10 +1,10 @@
 {
   "agency": "경기도 광주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,24 +14,31 @@
     "headline": "○기간 : 연중(예산소진시까지)"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "지역아동센터: 신청서, 동의서, 행태조사설문지(센터 취합 제출)",
+    "개인/드림스타트: 국민기초생활수급자, 차상위 증명서",
+    "치과 의료기관: 비용 청구서, 진료기록부 사본, 통장사본, 사업자등록증"
+  ],
   "eligibility": [
     "관내 만 18세 미만 취약계층아동(국민기초생활수급자, 차상위, 지역아동센터 아동)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "6c8e974fffb6614d",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "건강치아멘토링아동치과주치의사업",
   "howToApply": [
-    "직접입력"
+    "광주시보건소 구강보건센터 전화 신청(031-760-2429)",
+    "대상자 확인(광주시보건소 담당자 전화 상담) 및 사업참여 치과 의료기관 연계",
+    "치과 의료기관 방문 진료",
+    "보건소가 치과 의료기관에 의료비 지급"
   ],
   "id": "gov24-554000000122",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -48,10 +55,10 @@
   "sourceId": "554000000122",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 광주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○기간 : 연중(예산소진시까지)",
-    "신청 기간: 상시신청"
+    "경기도 광주시에서 건강치아멘토링 아동치과주치의사업을 상시 신청받고 있습니다.",
+    "관내 만 18세 미만 취약계층 아동을 대상으로 치과 진료비를 1인 최대 40만원까지 지원합니다.",
+    "신청을 원하시는 경우 광주시보건소 구강보건센터로 전화 신청하시면 됩니다."
   ],
   "title": "건강치아멘토링 아동치과주치의사업",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

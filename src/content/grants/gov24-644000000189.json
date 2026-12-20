@@ -1,10 +1,10 @@
 {
   "agency": "충청남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,26 +14,38 @@
     "headline": "○ 지원내용 : 잠수어업인이 잠수어업활동으로 발생하는 잠함(감압)병 진료비 중 본인부담금 지원"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "잠수어업인등록증"
+  ],
   "eligibility": [
-    "지원대상 : 충청남도에 주민등록이 되어있고 잠수 어업인으로 등록된 충남도민으로서 한국표준질병사인분류상 잠함(감압)병 질환자",
+    "충청남도에 주민등록이 되어 있는 사람",
+    "잠수 어업인으로 등록된 충남도민으로서 한국표준질병사인분류상 잠함(감압)병 질환자",
     "수산업법에 따른 어업허가를 받은 근해잠수기어업에 종사하는 잠수사",
     "어업신고를 하고 나잠어업에 종사하는 사람"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c792b49cd52e1e1c",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "개인별 월 3회까지 본인부담금 전액을 지원하며, 4회부터는 50%를 지원합니다.",
+      "q": "진료비는 어떻게 지원되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "잠수어업인진료비지원",
   "howToApply": [
-    "직접입력"
+    "홍성의료원 고압산소치료센터 방문 신청 (전화: 041-630-6583, 주소: 충남 홍성군 홍성읍 조양로 224)"
   ],
   "id": "gov24-644000000189",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -50,10 +62,10 @@
   "sourceId": "644000000189",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원내용 : 잠수어업인이 잠수어업활동으로 발생하는 잠함(감압)병 진료비 중 본인부담금 지원",
-    "신청 기간: 상시신청"
+    "충청남도는 잠수어업활동으로 발생하는 잠함(감압)병 진료비 중 본인부담금을 지원합니다.",
+    "충청남도에 주민등록이 되어 있고 잠수 어업인으로 등록된 질환자가 지원 대상입니다.",
+    "상시 신청이 가능하며 방문 신청으로 접수할 수 있습니다."
   ],
   "title": "잠수어업인 진료비 지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

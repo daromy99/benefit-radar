@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,26 +16,32 @@
     "headline": "‐ 여성장애인의 임신·출산, 자녀양육 및 가사지원을 위한 도우미 파견"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "복지카드",
+    "임신확인서",
+    "주민등록등본",
+    "가족관계증명서 등"
+  ],
   "eligibility": [
     "전남광주통합특별시에 거주하는 장애인복지법상 등록 여성장애인",
     "임신·출산 또는 9세미만 자녀 양육중인 여성장애인",
     "가족 등 지원체계가 없는 중증 여성장애인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "385fcbe4b3c50d60",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "여성장애인가사도우미지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청 (광주서구장애인복지관)",
+    "팩스 신청 (062-710-3024)"
   ],
   "id": "gov24-629000000181",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -53,10 +59,10 @@
   "sourceId": "629000000181",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: ‐ 여성장애인의 임신·출산, 자녀양육 및 가사지원을 위한 도우미 파견",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시에 거주하는 여성장애인을 대상으로 도우미 파견을 지원합니다.",
+    "임신·출산, 9세 미만 자녀 양육, 또는 가사지원이 필요한 중증 여성장애인이 대상입니다.",
+    "상시 신청이 가능하며 방문 또는 팩스를 통해 접수할 수 있습니다."
   ],
   "title": "여성장애인 가사도우미 지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

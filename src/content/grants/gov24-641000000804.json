@@ -1,10 +1,10 @@
 {
   "agency": "경기도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -17,25 +17,41 @@
     "headline": "○ 경기도 기업옴부즈만 기업애로 현장컨설팅"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "기업옴부즈만 상담 및 현장컨설팅",
-    "대상 : 도 내 소재한 중소기업, 예비창업자 등"
+  "documents": [
+    "기업애로 상담신청서 (현장방문 상담 요청 시 현장방문 상담 신청서)",
+    "개인정보 수집·이용·활용 및 제3자 정보제공 동의서, 기업지원정보 활용 동의서 등",
+    "사업자등록증명원, 중소기업확인서 등 (현장방문 상담 신청 시)",
+    "사업자등록 사실 여부 증명서 (현장방문 상담 신청 시 예비창업자, 단 해당없을 경우 미제출)",
+    "필요시 기타 증빙서류"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "도 내 소재한 중소기업, 예비창업자 등"
+  ],
+  "enrichedHash": "c069c9f8c2ee9c2e",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청으로 진행됩니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "전액 무료로 지원됩니다.",
+      "q": "지원 비용이 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "기업옴부즈만현장컨설팅지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인: 기업SOS(https://www.giupsos.or.kr/) 접속 후 '현장방문신청'에 기업애로(현장방문) 요구사항 기재",
+    "전화: 기업애로 고객센터(1533-1472) 전화 후 '전문가 상담 4번' 연결",
+    "방문: 경기도경제과학진흥원 기업애로 원스톱종합지원센터 내 방문"
   ],
   "id": "gov24-641000000804",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -52,10 +68,10 @@
   "sourceId": "641000000804",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 경기도 기업옴부즈만 기업애로 현장컨설팅",
-    "신청 기간: 상시신청"
+    "경기도는 도 내 중소기업과 예비창업자를 대상으로 기업애로 현장컨설팅을 지원합니다.",
+    "기업애로 해소를 위한 맞춤형 상담과 현장컨설팅을 전액 무료로 제공합니다.",
+    "신청은 상시 가능하며 기업SOS 누리집, 전화, 방문을 통해 접수할 수 있습니다."
   ],
   "title": "경기도 기업옴부즈만 현장컨설팅 지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

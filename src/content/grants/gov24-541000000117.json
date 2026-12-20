@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 창녕군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,24 +14,32 @@
     "headline": "○ 출입국 사무소, 군청, 행정복지센터에서도 외국인 체류지 변경신고 가능"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "외국인, 외국국적 동포"
+  "documents": [
+    "신고서",
+    "신분증 (외국인등록증, 거소 신고증, 여권 등)",
+    "체류지 입증 서류 (주민등록등본, 임대차계약서, 기숙사입주확인서, 숙소제공확인서, 기타 숙박료 납입영수증 등)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "외국인",
+    "외국국적 동포"
+  ],
+  "enrichedHash": "5a5cf745387a3483",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "외국인체류지변경신고절차간소화",
   "howToApply": [
-    "방문신청"
+    "구비서류를 갖춘 후 주민센터 및 군청 내방",
+    "신청인 신분 확인 후 신청서 접수 및 구비서류 검토",
+    "외국인등록시스템에서 체류지변경 입력",
+    "외국인등록증 주소 기재 후 교부"
   ],
   "id": "gov24-541000000117",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -48,10 +56,10 @@
   "sourceId": "541000000117",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 창녕군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 출입국 사무소, 군청, 행정복지센터에서도 외국인 체류지 변경신고 가능",
-    "신청 기간: 상시신청"
+    "경상남도 창녕군은 외국인 체류지변경신고 절차를 간소화하여 지원합니다.",
+    "외국인은 출입국 사무소, 군청, 행정복지센터에서도 체류지 변경신고가 가능합니다.",
+    "신청기간은 상시신청으로 진행됩니다."
   ],
   "title": "외국인 체류지변경신고 절차 간소화",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,29 @@
   "eligibility": [
     "전북특별자치도 및 14개 시군 학교밖청소년지원센터에 등록된 청소년(센터이용 3개월이상)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "aa9e234e90f6c549",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "1인 월 3만원씩, 연 최대 10회 지원합니다.",
+      "q": "지원 금액과 횟수가 어떻게 되나요?"
+    },
+    {
+      "a": "상시신청이나 예산에 따라 조기마감될 수 있습니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "학교밖청소년교통카드지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청 (전북특별자치도 및 14개 시군 학교밖청소년지원센터)"
   ],
   "id": "gov24-645000000104",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -48,10 +57,10 @@
   "sourceId": "645000000104",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원내용 : 전북특별자치도 학교 밖 청소년 지원센터를 이용하는 학교 밖 청소년에게 충전식 교통카드를 발급하여 학교 밖 청소년 교통비 지원",
-    "신청 기간: 상시신청(단, 예산에 따라 조기마감될 수 있음)"
+    "전북특별자치도 내 학교 밖 청소년 지원센터를 이용하는 청소년에게 교통카드를 지원합니다.",
+    "지원 기준은 1인 월 3만원씩, 연 최대 10회입니다.",
+    "상시 신청이 가능하며 예산에 따라 조기 마감될 수 있습니다."
   ],
   "title": "전북특별자치도 학교밖청소년 교통카드 지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

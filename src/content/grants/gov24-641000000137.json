@@ -1,10 +1,10 @@
 {
   "agency": "경기도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,28 +14,32 @@
     "headline": "○ 출산가정의 경제적 부담완화 및 산모신생아 건강보호를 위하여 경기도 거주 출산가정에 출생아 1인당 50만원의 지역화폐를 지원"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "주민등록등본",
+    "주민등록초본",
+    "가족관계증명서 (출생등록 시 신청하는 경우 출생증명서)"
+  ],
   "eligibility": [
-    "부 또는 모가 다음의 요건을 모두 충족하는 경우",
-    "출생일 및 신청일 현재 경기도에 주민등록을 두고 있을 것",
+    "부 또는 모가 출생일 및 신청일 현재 경기도에 주민등록을 두고 있을 것",
     "신청일 현재 실제 도에 거주하고 있을 것",
     "신청일 현재 영아의 출생일이 12개월이 지나지 않았을 것",
     "경기도에 출생등록이 되어야 함"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d55e4b243cd1ca03",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "경기도산후조리비지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청 : 출생아 첫 주소지 관할 주민센터",
+    "온라인신청 : 출생신고 완료 후 '경기민원24(https://gg24.gg.go.kr)'에서 신청"
   ],
   "id": "gov24-641000000137",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -52,10 +56,10 @@
   "sourceId": "641000000137",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 출산가정의 경제적 부담완화 및 산모신생아 건강보호를 위하여 경기도 거주 출산가정에 출생아 1인당 50만원의 지역화폐를 지원",
-    "신청 기간: 상시신청"
+    "경기도는 출산가정의 경제적 부담을 덜고 산모와 신생아의 건강을 보호하기 위해 지원사업을 운영합니다.",
+    "경기도에 거주하며 요건을 충족하는 출산가정에 출생아 1인당 50만 원의 지역화폐를 지원합니다.",
+    "신청은 상시 가능하며 방문 또는 온라인을 통해 접수할 수 있습니다."
   ],
   "title": "경기도산후조리비지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

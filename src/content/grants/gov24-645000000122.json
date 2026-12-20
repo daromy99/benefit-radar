@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,24 +14,35 @@
     "headline": "○ 아토피피부염 예방관리 및 진단등록자 지원"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "진단서 1부(상병코드 L20 반드시 기재)",
+    "의료급여증 또는 건강보험증 사본 1부",
+    "통장사본 1부",
+    "주민등록등본 1부(단, 부부 또는 직계비속이 별도의 주민등록지에 거주하고 있을 경우 가족관계 증명서 1부)"
+  ],
   "eligibility": [
     "기준중위소득 100%(4인가구 5,121,080원)이하 가정의 아토피 피부염 진단자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a4ecd7b4f07393b6",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "아토피예방관리",
   "howToApply": [
-    "방문신청"
+    "피부과 전문의 또는 소아청소년과 전문의가 있는 의료기관 및 한방의료기관에서 진단 및 치료를 받습니다.",
+    "해당 보건소에 방문하여 등록 청구합니다."
   ],
   "id": "gov24-645000000122",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -48,10 +59,10 @@
   "sourceId": "645000000122",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 아토피피부염 예방관리 및 진단등록자 지원",
-    "신청 기간: 상시신청"
+    "전북특별자치도에서 아토피 예방관리 및 진단등록자를 지원합니다.",
+    "기준중위소득 100% 이하 가정의 아토피 피부염 진단자가 대상입니다.",
+    "방문 신청으로 보건소에 등록 청구할 수 있습니다."
   ],
   "title": "아토피 예방관리",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

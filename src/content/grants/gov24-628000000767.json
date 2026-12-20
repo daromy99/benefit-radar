@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,24 +14,28 @@
     "headline": "대상포진 예방접종 비용(백신비 및 위탁의료기관 시행비) 지원"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "주민등록초본(최근 1년 이내 주소변동 사항 포함)",
+    "수급자증명서"
+  ],
   "eligibility": [
     "65세 이상 기초생활보장수급자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "9201ac1226b93b50",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "대상포진예방접종지원",
   "howToApply": [
-    "신청불필요"
+    "신청 없이 자격대상자에게 자동적으로 제공됩니다."
   ],
   "id": "gov24-628000000767",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -48,10 +52,10 @@
   "sourceId": "628000000767",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: 대상포진 예방접종 비용(백신비 및 위탁의료기관 시행비) 지원",
-    "신청 기간: 상시신청"
+    "인천광역시에서 65세 이상 기초생활보장수급자를 대상으로 대상포진 예방접종 비용을 지원합니다.",
+    "백신비와 위탁의료기관 시행비가 지원됩니다.",
+    "해당 서비스는 별도의 신청 없이 자격대상자에게 자동적으로 제공됩니다."
   ],
   "title": "대상포진 예방접종 지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

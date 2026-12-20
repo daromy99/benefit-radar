@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -17,24 +17,35 @@
     "headline": "○ 만 60세 이상 어르신 생활용품 지원"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "지원이 필요한 전남광주통합특별시 거주 북한이탈주민(어르신, 임산부, 아동청소년 등)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "523ca5b838723e10",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "만 60세 이상 어르신 생활용품 지원, 북한이탈주민 가정 자녀의 학습교재 및 문화활동 지원, 출산용품지원, 가족캠프 비용 지원(1박2일), 가족나들이 지원, 지역사회 문화체험 지원이 있습니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "북한이탈주민사회정착지원",
   "howToApply": [
-    "방문신청"
+    "전남하나센터 방문 신청"
   ],
   "id": "gov24-646000000159",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -52,10 +63,10 @@
   "sourceId": "646000000159",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 만 60세 이상 어르신 생활용품 지원",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시 거주 북한이탈주민을 대상으로 사회정착을 지원합니다.",
+    "만 60세 이상 어르신 생활용품, 자녀 학습교재 및 문화활동, 출산용품 등을 지원합니다.",
+    "신청은 전남하나센터에 방문하여 상시로 할 수 있습니다."
   ],
   "title": "북한이탈주민 사회정착 지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

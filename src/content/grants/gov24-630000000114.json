@@ -1,10 +1,10 @@
 {
   "agency": "대전광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,24 +14,33 @@
     "headline": "○ 각 명절(설,추석)에 기초생활수급자(세대별 상품권 2만원), 시설생활자(쇠고기, 과일 등) 지원"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "국민기초생활보장 수급자(생계급여, 의료급여), 시설생활자"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "국민기초생활보장 수급자(생계급여, 의료급여)",
+    "시설생활자"
+  ],
+  "enrichedHash": "742201193102123a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "신청 불필요 및 개인 신청절차가 없습니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "수급자및시설생활자위문",
   "howToApply": [
-    "신청불필요"
+    "신청 불필요",
+    "개인 신청절차 없음"
   ],
   "id": "gov24-630000000114",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -49,10 +58,10 @@
   "sourceId": "630000000114",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대전광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 각 명절(설,추석)에 기초생활수급자(세대별 상품권 2만원), 시설생활자(쇠고기, 과일 등) 지원",
-    "신청 기간: 신청 불필요"
+    "대전광역시에서 수급자 및 시설생활자를 위한 명절 위문 사업을 안내합니다.",
+    "각 명절(설, 추석)에 기초생활수급자에게는 세대별 상품권 2만원을 지원합니다.",
+    "시설생활자에게는 쇠고기, 과일 등을 지원하며 별도의 개인 신청 절차는 없습니다."
   ],
   "title": "수급자 및 시설생활자 위문",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

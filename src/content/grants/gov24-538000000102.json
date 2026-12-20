@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 양산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,24 +16,35 @@
     "headline": "○ 영양결핍이 우려되는 저소득 가정에 주 1회 밑반찬, 주 5회 도시락을 제공함으로써 식생활개선 및 건강증진 도모"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "독거노인, 한부모가족, 장애인 등 영양결핍이 우려되는 저소득 가정"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "2a17cdb7d0d9b842",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "양산시 노인장애인과로 문의하시면 됩니다.",
+      "q": "어디로 문의해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득밑반찬및식사배달",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터에 방문 신청"
   ],
   "id": "gov24-538000000102",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -50,10 +61,10 @@
   "sourceId": "538000000102",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 양산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 영양결핍이 우려되는 저소득 가정에 주 1회 밑반찬, 주 5회 도시락을 제공함으로써 식생활개선 및 건강증진 도모",
-    "신청 기간: 상시신청"
+    "경상남도 양산시에서 영양결핍이 우려되는 저소득 가정을 대상으로 사업을 진행합니다.",
+    "주 1회 밑반찬과 주 5회 도시락을 제공하여 식생활 개선과 건강 증진을 도모합니다.",
+    "상시 신청이 가능하며 거주지 관할 읍면동 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "저소득 밑반찬 및 식사배달",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

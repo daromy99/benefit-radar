@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 당진시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,24 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "당진시 전입세대",
-    "지원제외 : 타 시 · 도, 타 시 · 군 ·구 로 전출 후 5년 이내에 재전입한 경우 제외"
+    "당진시 전입세대"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "enrichedHash": "11f317629912d1fe",
+  "exclusions": [
+    "타 시·도, 타 시·군·구로 전출 후 5년 이내에 재전입한 경우"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전입가정지원",
   "howToApply": [
-    "방문신청"
+    "읍면동 행정복지센터 방문 신청"
   ],
   "id": "gov24-568000000117",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -49,10 +50,10 @@
   "sourceId": "568000000117",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 당진시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 당진시 전입세대에 한하여 상품권 및 태극기 지급",
-    "신청 기간: 상시신청"
+    "당진시로 전입한 세대를 대상으로 상품권과 태극기를 지급합니다.",
+    "상시 신청이 가능하며 읍면동 행정복지센터를 방문하여 신청할 수 있습니다.",
+    "타 시·도 및 타 시·군·구로 전출 후 5년 이내에 재전입한 경우는 지원에서 제외됩니다."
   ],
   "title": "전입가정 지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

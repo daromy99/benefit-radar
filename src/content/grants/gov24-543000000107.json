@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 남해군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,33 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "거동이 불편하여 식사를 준비할 수 없고 경로식당 이용이 어려운 저소득 고령의 어르신으로 유사서비스 미수혜자"
+    "거동이 불편하여 식사를 준비할 수 없는 사람",
+    "경로식당 이용이 어려운 저소득 고령의 어르신",
+    "유사서비스 미수혜자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "cd58c869b89f8007",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "주 3회 식사 및 1회 식사대용식 배달과 어르신 안부 확인을 제공합니다.",
+      "q": "어떤 서비스를 제공하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득재가노인식사배달",
   "howToApply": [
-    "방문신청"
+    "주민센터 방문 신청 (거주 읍면 맞춤형복지팀 문의)"
   ],
   "id": "gov24-543000000107",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -50,10 +61,10 @@
   "sourceId": "543000000107",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 남해군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 대상자",
-    "신청 기간: 상시신청"
+    "경상남도 남해군에서 저소득 재가노인을 위한 식사배달 지원사업을 상시 신청받습니다.",
+    "거동이 불편하고 경로식당 이용이 어려운 저소득 어르신을 대상으로 주 3회 식사 및 식사대용식을 배달하며 안부를 확인합니다.",
+    "거주지 읍면 맞춤형복지팀에 방문하여 신청할 수 있습니다."
   ],
   "title": "저소득 재가노인 식사배달",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

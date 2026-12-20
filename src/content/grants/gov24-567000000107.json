@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 창원시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,24 +14,34 @@
     "headline": "○ 재활치료실 운영(물리치료실,운동치료실)"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "창원시 진해구 등록 장애인(*정신장애 제외)"
+  "documents": [
+    "장애인 복지카드"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "eligibility": [
+    "창원시 진해구 등록 장애인"
+  ],
+  "enrichedHash": "ab5906a91232bd1c",
+  "exclusions": [
+    "정신장애 제외"
+  ],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역사회중심재활사업",
   "howToApply": [
-    "방문신청||직접입력"
+    "재활치료실 이용 신청: 매주 화요일 방문 접수 (점심시간 12:00 ~13:00 제외, 장애인 복지카드 및 운동용 실내화 또는 운동화 지참)",
+    "방문재활 및 편의시설 설치지원 등: 전화로 우선 상담 실시"
   ],
   "id": "gov24-567000000107",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -48,10 +58,10 @@
   "sourceId": "567000000107",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 창원시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 재활치료실 운영(물리치료실,운동치료실)",
-    "신청 기간: 상시신청"
+    "경상남도 창원시에서 지역사회중심재활사업을 상시 신청받습니다.",
+    "창원시 진해구 등록 장애인을 대상으로 재활치료실 운영 및 운동기구 대여 등을 지원합니다.",
+    "매주 화요일 방문 접수 또는 전화 상담을 통해 신청할 수 있습니다."
   ],
   "title": "지역사회중심재활사업",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

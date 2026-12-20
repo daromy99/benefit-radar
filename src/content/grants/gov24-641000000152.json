@@ -1,10 +1,10 @@
 {
   "agency": "경기도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,24 +14,35 @@
     "headline": "○ 한우 사육 및 개량을 위한 물품, 서비스 지원"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "도내 31개 시군"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "eed0ffa17d9dcc9d",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "관할 군청을 방문하여 신청할 수 있습니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "경기한우명품화지원",
   "howToApply": [
-    "방문신청"
+    "관할 군청 방문"
   ],
   "id": "gov24-641000000152",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -48,10 +59,10 @@
   "sourceId": "641000000152",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 한우 사육 및 개량을 위한 물품, 서비스 지원",
-    "신청 기간: 상시신청"
+    "경기도에서 도내 31개 시군을 대상으로 한우 사육 및 개량을 위한 물품과 서비스를 지원합니다.",
+    "신청 기간은 상시신청으로 진행됩니다.",
+    "관할 군청에 방문하여 신청할 수 있습니다."
   ],
   "title": "경기한우명품화지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

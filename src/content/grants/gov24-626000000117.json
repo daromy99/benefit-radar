@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,24 +14,37 @@
     "headline": "○ 경도인지장애 노인 대상 한의원에서 6개월간 한약처방 및 침(약침)치료"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "만 60세 이상자 치매안심센터 또는 지정 한의원에서 치매선별검사 및 경도인지장애평가 실시, 부산시한의사회에서 200여명 최종선정"
+  "documents": [
+    "사업신청서 및 정보제공 동의서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "만 60세 이상자",
+    "치매안심센터 또는 지정 한의원에서 치매선별검사 및 경도인지장애평가 실시한 자"
+  ],
+  "enrichedHash": "cc0a7d523cd523e5",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "개인 신청절차는 없으며, 치매안심센터(또는 지정 한의원)에서 선별검사 후 부산시한의사회에서 선정합니다.",
+      "q": "어떻게 신청하나요?"
+    },
+    {
+      "a": "경도인지장애 노인을 대상으로 한의원에서 6개월간 한약처방 및 침(약침)치료를 지원합니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "한의치매예방지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "치매안심센터(또는 지정 한의원)에서 선별검사 후 부산시한의사회에서 선정"
   ],
   "id": "gov24-626000000117",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -48,10 +61,10 @@
   "sourceId": "626000000117",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 경도인지장애 노인 대상 한의원에서 6개월간 한약처방 및 침(약침)치료",
-    "신청 기간: 상시신청"
+    "부산시는 경도인지장애 노인을 대상으로 한의원 6개월간 한약처방 및 침(약침)치료를 지원합니다.",
+    "신청기간은 상시신청이며, 부산시한의사회에서 200여명을 최종 선정합니다.",
+    "개인 신청절차가 없으며 치매안심센터 또는 지정 한의원에서 선별검사 후 선정됩니다."
   ],
   "title": "부산시 한의 치매 예방 지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

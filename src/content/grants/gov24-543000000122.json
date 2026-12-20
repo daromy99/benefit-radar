@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 남해군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,24 +14,29 @@
     "headline": "○ 외래치료 지원"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "의료급여 수급자 또는 건강보험료 납부액 중위소득 120%이내인 자(보건복지부 정신질환자 치료비 지원 기준에 준함)"
+  "documents": [
+    "진단서 또는 처방전",
+    "건강보험 납부 내역 확인서",
+    "신분증",
+    "통장사본 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "의료급여 수급자 또는 건강보험료 납부액 중위소득 120% 이내인 자(보건복지부 정신질환자 치료비 지원 기준에 준함)"
+  ],
+  "enrichedHash": "c34e1a508468fc19",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "정신질환자의료비지원",
   "howToApply": [
-    "방문신청"
+    "관할 보건소 방문 신청"
   ],
   "id": "gov24-543000000122",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -48,10 +53,10 @@
   "sourceId": "543000000122",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 남해군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 외래치료 지원",
-    "신청 기간: 상시신청"
+    "경상남도 남해군에서 정신질환자를 대상으로 의료비를 지원합니다.",
+    "급성 정신질환자 또는 정신건강복지센터 등록자를 대상으로 외래치료 진료비 및 약제비를 1인당 연간 최대 40만원 지원합니다.",
+    "상시로 관할 보건소에 방문하여 신청할 수 있습니다."
   ],
   "title": "정신질환자 의료비 지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

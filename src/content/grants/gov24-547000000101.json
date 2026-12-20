@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 거창군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,24 +14,26 @@
     "headline": "○ 전입축하기념품 2만원 상당 지원"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "전입일 기준 2년이상 다른 시군구에 주민등록을 두고 있다가 3개월이상 군내에 정착하기 위하여 전입하는 세대"
+  "documents": [
+    "신분증"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "전입일 기준 2년 이상 다른 시군구에 주민등록을 두고 있다가 3개월 이상 군내에 정착하기 위하여 전입하는 세대"
+  ],
+  "enrichedHash": "743232f66e67d1de",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전입축하기념품지원",
   "howToApply": [
-    "방문신청"
+    "읍면 주민센터 방문 신청"
   ],
   "id": "gov24-547000000101",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -48,10 +50,10 @@
   "sourceId": "547000000101",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 거창군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 전입축하기념품 2만원 상당 지원",
-    "신청 기간: 상시신청"
+    "경상남도 거창군에서 전입 축하기념품 지원사업을 상시신청으로 진행합니다.",
+    "2만 원 상당의 전입축하기념품을 지원합니다.",
+    "읍면 주민센터를 방문하여 신청할 수 있습니다."
   ],
   "title": "전입 축하기념품 지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,24 +16,42 @@
     "headline": "○ 임산부의 산전진찰 및 분만 이송 교통비 지원"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "지원대상 : 분만취약지역(7개 군) 임산부(주민등록등본 확인)"
+  "documents": [
+    "이송비지원 신청서",
+    "신분증",
+    "의료기관 진료 영수증",
+    "통장사본 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "분만취약지역(7개 군) 임산부 (주민등록등본 확인)"
+  ],
+  "enrichedHash": "cb3099f8692eb3d5",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "완주군, 진안군, 무주군, 장수군, 임실군, 순창군, 부안군 등 7개 군입니다.",
+      "q": "출산취약지역에 해당하는 지역은 어디인가요?"
+    },
+    {
+      "a": "산전교통비는 1회당 4만원, 최대 15회까지 지원되며 분만교통비는 1회 10만원이 지원됩니다.",
+      "q": "교통비는 얼마나 지원되나요?"
+    },
+    {
+      "a": "거주지 관할 보건소를 방문하여 신청하실 수 있습니다.",
+      "q": "신청은 어떻게 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출산취약지역임산부이송지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 보건소 방문 신청"
   ],
   "id": "gov24-645000000112",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -50,10 +68,10 @@
   "sourceId": "645000000112",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 임산부의 산전진찰 및 분만 이송 교통비 지원",
-    "신청 기간: 상시신청"
+    "전북특별자치도에서 출산취약지역 임산부의 산전진찰 및 분만 이송 교통비를 지원합니다.",
+    "산전교통비는 1회당 4만원씩 최대 15회, 분만교통비는 1회 10만원이 지원됩니다.",
+    "신청기간은 상시신청이며, 거주지 관할 보건소에 방문하여 신청할 수 있습니다."
   ],
   "title": "출산취약지역 임산부 이송 지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

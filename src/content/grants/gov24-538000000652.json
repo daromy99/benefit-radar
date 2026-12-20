@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 양산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,24 +16,26 @@
     "headline": "관내 청년구직자 대상 면접정장 무료대여(연3회 한도)"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "면접 관련 서류"
+  ],
   "eligibility": [
     "양산시에 주소를 둔 만 고등학교 졸업예정자~39세 이하 취업면접예정자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a050880689314891",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청년면접정장대여",
   "howToApply": [
-    "기타 온라인신청"
+    "온라인을 통한 신청"
   ],
   "id": "gov24-538000000652",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -50,10 +52,10 @@
   "sourceId": "538000000652",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 양산시에서 안내하는 지원사업입니다.",
-    "지원 내용: 관내 청년구직자 대상 면접정장 무료대여(연3회 한도)",
-    "신청 기간: 상시신청"
+    "양산시는 관내 청년구직자를 대상으로 면접정장을 무료로 대여합니다.",
+    "지원 대상은 양산시에 주소를 둔 고등학교 졸업예정자부터 만 39세 이하의 취업면접예정자입니다.",
+    "대여는 연 3회 한도로 제공되며, 온라인을 통해 상시 신청할 수 있습니다."
   ],
   "title": "양산시 청년 면접정장 대여",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,24 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "산란계 사육농가"
+    "산란계 사육농가",
+    "도내 산란계 농장"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "005282cb29d097c5",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "가금농장해충구제지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "시군구 : 해당 시군 방문"
   ],
   "id": "gov24-645000000141",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -48,10 +50,10 @@
   "sourceId": "645000000141",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ❍ 사업기간 : ’26. 1.~12월(연중)",
-    "신청 기간: 상시신청"
+    "전북특별자치도는 산란계 사육농가를 대상으로 해충구제 지원사업을 진행합니다.",
+    "지원 기간은 '26년 1월부터 12월까지 연중 운영되며, 사업량은 15호입니다.",
+    "신청 방법은 해당 시군구에 방문하여 신청할 수 있습니다."
   ],
   "title": "가금농장 해충구제 지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

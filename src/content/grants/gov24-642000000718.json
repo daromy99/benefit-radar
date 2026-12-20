@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,28 +14,37 @@
     "headline": "○ 꿀벌 사육농가에 면역증강제 및 방제약품 지원"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "(꿀벌 면역증강제) 도내 양봉농가 등록자 또는 해당 시‧군에 주소를 두고 실거주하며 벌 사육을 하는 농가",
-    "토종벌 농가 (꿀벌 질병(전염병)으로 피해를 본 농가 우선)",
-    "고정식 서양벌 농가(꿀벌 질병(전염병)으로 피해를 본 농가 우선)",
-    "기타 꿀벌사육 농가",
-    "※ 농장주소 기준이며 농장만 강원특별자치도에 있고 실거주지 주소 및 생활이 타시도이면 지원불가"
+  "documents": [
+    "신분증",
+    "사업신청서(해당 시군에서 제공하는 양식)",
+    "그 외 사업대상자 선정을 위해 요구하는 서류",
+    "주민등록등본 (공무원 확인가능 서류)",
+    "기본증명서(상세) (공무원 확인가능 서류)",
+    "가족관계증명서 (공무원 확인가능 서류)",
+    "외국인등록사실증명서 (공무원 확인가능 서류)"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "eligibility": [
+    "도내 양봉농가 등록자 또는 해당 시‧군에 주소를 두고 실거주하며 벌 사육을 하는 농가",
+    "토종벌 농가",
+    "고정식 서양벌 농가",
+    "기타 꿀벌사육 농가"
+  ],
+  "enrichedHash": "8a15adff5a0975d3",
+  "exclusions": [
+    "농장만 강원특별자치도에 있고 실거주지 주소 및 생활이 타시도인 경우"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "꿀벌사육농가면역증강제지원",
   "howToApply": [
-    "방문신청"
+    "해당 시군 동물방역부서 문의 및 방문 신청"
   ],
   "id": "gov24-642000000718",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -52,10 +61,10 @@
   "sourceId": "642000000718",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 꿀벌 사육농가에 면역증강제 및 방제약품 지원",
-    "신청 기간: 상시신청"
+    "강원특별자치도에서 꿀벌 사육농가를 대상으로 면역증강제 및 방제약품을 지원합니다.",
+    "신청 기간은 상시신청입니다.",
+    "해당 시군 동물방역부서에 방문하여 신청할 수 있습니다."
   ],
   "title": "꿀벌 사육농가 면역증강제 지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

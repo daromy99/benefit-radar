@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,24 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "축산업 허가(등록)된 축산농가, 자원화조직체, 축산관련시설·업체"
+    "축산업 허가(등록)된 축산농가",
+    "자원화조직체",
+    "축산관련시설·업체"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "fdb83040bfa1a8f0",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "축산농장악취저감시설지원",
   "howToApply": [
-    "방문신청"
+    "해당 시군 축산부서 문의 및 방문 신청"
   ],
   "id": "gov24-646000000154",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -49,10 +51,10 @@
   "sourceId": "646000000154",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 개방형 퇴비사, 액비저장조 밀폐시설 및 악취저감시설 지원",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시에서 축산농장을 대상으로 악취저감시설 지원사업을 상시 신청받습니다.",
+    "개방형 퇴비사, 액비저장조 밀폐시설 및 악취저감시설을 지원합니다.",
+    "지원한도는 호당 5,000만원이며 보조 60%, 자담 40%로 구성됩니다."
   ],
   "title": "축산농장 악취저감시설 지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

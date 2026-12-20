@@ -1,10 +1,10 @@
 {
   "agency": "대전광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,27 +14,31 @@
     "headline": "○ 사업내용 : 근교농업 육성을 위한 농자재 등 지원"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "대전광역시에 주소지와 사업장 소재지를 두고 농업경영체에 등록된 농업인으로, 자부담 능력이 있으며 사업 의욕이 강한 자",
-    "소유 또는 임차하여 자경하는 농지 규모가 1,000㎡ 이상인 농가",
-    "최근 5년 이내에 농업기술센터 또는 행정기관(구청)에서 지방보조사업비 (시설, 기계·장비에 한정하며, 소모성 사업은 제외) 지원을 받은 농가는 지원 제한*",
-    "5년 이내 보조금(500만원 이상 / 회당)을 3회 이상 수혜 농가(공동이용시설 지원자는 제외)"
+  "documents": [
+    "신청서 1부",
+    "견적서 등 1부"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "eligibility": [
+    "대전광역시에 주소지와 사업장 소재지를 두고 농업경영체에 등록된 농업인",
+    "자부담 능력이 있으며 사업 의욕이 강한 자",
+    "소유 또는 임차하여 자경하는 농지 규모가 1,000㎡ 이상인 농가"
+  ],
+  "enrichedHash": "c6e447e613cd10d6",
+  "exclusions": [
+    "최근 5년 이내에 농업기술센터 또는 행정기관(구청)에서 지방보조사업비(시설, 기계·장비에 한정하며, 소모성 사업은 제외) 지원을 받은 농가 중 5년 이내 보조금(500만원 이상 / 회당)을 3회 이상 수혜 농가 (공동이용시설 지원자는 제외)"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "근교농업육성지원",
   "howToApply": [
-    "방문신청"
+    "농지 소재지 자치구 농정부서에 방문하여 신청서 제출"
   ],
   "id": "gov24-630000000143",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -51,10 +55,10 @@
   "sourceId": "630000000143",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대전광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 사업내용 : 근교농업 육성을 위한 농자재 등 지원",
-    "신청 기간: 상시신청"
+    "대전광역시에서 근교농업 육성을 위한 농자재 등을 지원합니다.",
+    "신청기간은 상시신청입니다.",
+    "농지 소재지 자치구 농정부서에 방문하여 신청할 수 있습니다."
   ],
   "title": "근교농업육성지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

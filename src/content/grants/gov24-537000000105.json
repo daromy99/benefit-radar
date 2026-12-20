@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 거제시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,24 +16,34 @@
     "headline": "○ 설, 추석 등 명절을 맞아 사회복지시설, 어려운 이웃에게 위문품(거제사랑상품권) 전달"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "사회복지시설, 독거노인, 저소득 장애인 등 소외된 이웃"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "사회복지시설",
+    "독거노인",
+    "저소득 장애인 등 소외된 이웃"
+  ],
+  "enrichedHash": "acc3a4284a52764d",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "개인 신청절차가 없으며 서비스 수혜자는 면동에서 추천합니다.",
+      "q": "개인이 직접 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "사회복지시설및어려운세대위문품지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "서비스 수혜자 면동에서 추천"
   ],
   "id": "gov24-537000000105",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -51,10 +61,10 @@
   "sourceId": "537000000105",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 거제시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 설, 추석 등 명절을 맞아 사회복지시설, 어려운 이웃에게 위문품(거제사랑상품권) 전달",
-    "신청 기간: 신청불필요"
+    "경상남도 거제시에서 설과 추석 등 명절을 맞아 사회복지시설과 어려운 이웃에게 위문품을 지원합니다.",
+    "지원하는 위문품은 거제사랑상품권입니다.",
+    "개인 신청 절차는 없으며 서비스 수혜자는 면동에서 추천합니다."
   ],
   "title": "사회복지시설 및 어려운 세대 위문품 지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

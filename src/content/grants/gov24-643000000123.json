@@ -1,10 +1,10 @@
 {
   "agency": "충청북도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,25 +14,35 @@
     "headline": "○ 가축 기후변화 대응시설 지원"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "가축 기후변화 대응시설 지원",
-    "지원대상 : 축산업 허가(등록) 농가"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "축산업 허가(등록) 농가"
+  ],
+  "enrichedHash": "5cb887f885dc2479",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "1,500만원/호 입니다.",
+      "q": "지원 기준은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "가축기후변화대응시설지원",
   "howToApply": [
-    "방문신청"
+    "관할 시군청으로 방문 신청"
   ],
   "id": "gov24-643000000123",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -49,10 +59,10 @@
   "sourceId": "643000000123",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 가축 기후변화 대응시설 지원",
-    "신청 기간: 상시신청"
+    "충청북도에서 가축 기후변화 대응 시설 지원사업을 안내합니다.",
+    "축산업 허가 또는 등록 농가를 대상으로 축사 온도조절 관련 설비 시공을 지원합니다.",
+    "상시 신청이 가능하며 관할 시군청으로 방문하여 신청할 수 있습니다."
   ],
   "title": "가축 기후변화 대응 시설 지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

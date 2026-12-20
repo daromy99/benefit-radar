@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,24 +14,31 @@
     "headline": "○ 내마음의 보석찾기 프로그램"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "회원가입 신청서",
+    "사진",
+    "주민등록 등본",
+    "호적 등본",
+    "장애인 복지카드"
+  ],
   "eligibility": [
     "프로그램에 참여하여 만남과 결혼을 원하는 장애인, 비장애인 누구나"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "3514b1d601c68990",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인결혼상담서비스",
   "howToApply": [
-    "방문신청"
+    "전화로 상담 예약 신청 (장애인 결혼상담소 051-868-6004)",
+    "상담소 방문하여 상세한 내용 상담"
   ],
   "id": "gov24-626000000656",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -48,10 +55,10 @@
   "sourceId": "626000000656",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 내마음의 보석찾기 프로그램",
-    "신청 기간: 상시신청"
+    "부산광역시에서 만남과 결혼을 원하는 장애인과 비장애인을 위한 장애인 결혼상담서비스를 제공합니다.",
+    "내마음의 보석찾기 프로그램을 통해 화요일에 만나요, 계절여행, 합동결혼식, 개인상담 및 미팅 주선 등을 운영합니다.",
+    "상시신청이 가능하며, 전화로 상담 예약 후 상담소를 방문하여 상세한 내용을 상담할 수 있습니다."
   ],
   "title": "장애인 결혼상담서비스",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

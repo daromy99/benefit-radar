@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 거창군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,25 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "생계급여, 의료급여, 주거급여, 교육급여, 차상위계층 및 기준중위소득 100% 이하"
+    "생계급여, 의료급여, 주거급여, 교육급여 수급자",
+    "차상위계층",
+    "기준중위소득 100% 이하"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f8574958fb89ec21",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "어려운이웃명절위문품지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청 절차 없음",
+    "개인신청 불필요"
   ],
   "id": "gov24-547000000106",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -48,10 +51,10 @@
   "sourceId": "547000000106",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 거창군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 국민기초생활수급자, 차상위계층 등 어려운 이웃에게 명절 위문품 지원",
-    "신청 기간: 상시신청"
+    "경상남도 거창군에서 어려운 이웃을 위한 명절 위문품 지원 사업을 안내합니다.",
+    "국민기초생활수급자, 차상위계층 등이 지원 대상에 포함됩니다.",
+    "개인 신청 절차 없이 진행되는 사업입니다."
   ],
   "title": "어려운 이웃 명절 위문품 지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "충청남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,33 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "만 29세 이하 신진 예술가, 만 39세 이하 예술가",
-    "※ 생애 최초 창작 지원은 만 29세 이하"
+    "만 29세 이하 신진 예술가",
+    "만 39세 이하 예술가",
+    "생애 최초 창작 지원은 만 29세 이하"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "69db434d00f91f50",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "문화예술프로그램 기획 및 자료집 발간, 청년예술인 행사 개최, 역량 강화 및 네트워킹 강화, 청년예술인 주도 연합 공연·전시회를 지원합니다.",
+      "q": "어떤 활동을 지원하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "충남예술인지원",
   "howToApply": [
-    "기타 온라인신청"
+    "충남문화관광재단 누리집(https://www.cacf.or.kr/site/board/index.php?table_nm=tbl_culture)을 통한 온라인 신청"
   ],
   "id": "gov24-644000000856",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -49,10 +59,10 @@
   "sourceId": "644000000856",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 청년예술인 창작, 발표 활동 지원 ",
-    "신청 기간: 상시신청"
+    "충청남도에서 청년예술인을 위한 창작 및 발표 활동을 지원합니다.",
+    "만 29세 이하 또는 만 39세 이하 예술가가 지원 대상입니다.",
+    "신청은 충남문화관광재단 누리집을 통해 상시 가능합니다."
   ],
   "title": "충남예술인지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

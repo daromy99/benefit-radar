@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 함양군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,30 @@
   "eligibility": [
     "관내 축산농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7dea998d30ebf870",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "보조 50%, 자부담 50%이며 사업별 지원조건 재확인이 필요합니다.",
+      "q": "지원 조건은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "가축사육생산기반확충기반지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "해당 읍면 산업경제담당 방문 신청"
   ],
   "id": "gov24-546000000124",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -48,10 +58,10 @@
   "sourceId": "546000000124",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 함양군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 사업대상 : 관내 축산농가",
-    "신청 기간: 상시신청"
+    "경상남도 함양군에서 관내 축산농가를 대상으로 가축사육 생산기반확충 기반 지원사업을 상시 신청받습니다.",
+    "한우, 낙농, 양돈, 양계 등 가축사육기반 개선 및 축산선진화 기반구축 등을 지원합니다.",
+    "지원 조건은 보조 50%, 자부담 50%이나 사업별 지원조건의 재확인이 필요합니다."
   ],
   "title": "가축사육 생산기반확충 기반 지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

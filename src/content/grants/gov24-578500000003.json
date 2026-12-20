@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 여수시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,24 +14,28 @@
     "headline": "❍ 대상사무 : 경제적·시간적 비용이 많이 수반되는 민원 25종(8개 부서)"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "ㅇ 법정민원 중 정식으로 신청할 경우 토지매입 등이 필요하여 민원인에게 경제적으로 많은 비용이 수반되는 민원"
+  "documents": [
+    "사전심사청구서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "법정민원 중 정식으로 신청할 경우 토지매입 등이 필요하여 민원인에게 경제적으로 많은 비용이 수반되는 민원"
+  ],
+  "enrichedHash": "524d6e2990553836",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "법정민원사전심사청구",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "민원지적과 접수",
+    "처리부서 사전심사",
+    "결과통보"
   ],
   "id": "gov24-578500000003",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -48,10 +52,10 @@
   "sourceId": "578500000003",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 여수시에서 안내하는 지원사업입니다.",
-    "지원 내용: ❍ 대상사무 : 경제적·시간적 비용이 많이 수반되는 민원 25종(8개 부서)",
-    "신청 기간: 상시신청"
+    "여수시는 경제적·시간적 비용이 많이 수반되는 민원 25종에 대해 사전심사청구를 상시 운영합니다.",
+    "정식민원 신청 전 약식서류를 통해 사전심사를 거치고 결과를 통보받을 수 있습니다.",
+    "신청방법은 방문접수 및 유선문의(061-659-3337)로 진행됩니다."
   ],
   "title": "여수시 법정민원 사전심사청구",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경기도 화성시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,24 +14,35 @@
     "headline": "○ 사업개요 : 소상공인 매출증대 및 지역경제 선순환을 위하여 화성시 가맹점에서만 사용할 수 있는 충전식 선불카드"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "희망화성지역화폐 이용자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "8f986c03eac34d0c",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "인센티브는 10%, 구매한도는 100만원이며 예산 및 정책방향에 따라 변경될 수 있습니다.",
+      "q": "인센티브와 구매한도는 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "희망화성지역화폐",
   "howToApply": [
-    "기타 온라인신청"
+    "경기지역화폐 앱을 통해 희망화성지역화폐 충전 시 인센티브 지급"
   ],
   "id": "gov24-553000000126",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -48,10 +59,10 @@
   "sourceId": "553000000126",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 화성시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 사업개요 : 소상공인 매출증대 및 지역경제 선순환을 위하여 화성시 가맹점에서만 사용할 수 있는 충전식 선불카드",
-    "신청 기간: 상시신청"
+    "희망화성지역화폐는 소상공인 매출 증대와 지역경제 선순환을 위한 충전식 선불카드입니다.",
+    "충전식 선불카드형과 모바일 간편결제 형태로 이용할 수 있습니다.",
+    "상시 신청이 가능하며 경기지역화폐 앱을 통해 충전 시 인센티브가 지급됩니다."
   ],
   "title": "희망화성지역화폐",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

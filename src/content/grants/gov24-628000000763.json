@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,26 +16,30 @@
     "headline": "○ 지원내용 : 어르신이 병원 내원시 자원봉사자가 무료로 병원까지 이동(자원봉사자 자차 또는 택시)시켜 드리고 접수, 수납, 처방약 수령 등을 도와 드림 (월 4회 이내)"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "대 상 : 65세 이상 기초 연금대상자 (단, 거동이 불편하여 서비스 제공이 어렵거나, 유사 복지 서비스 이용자는 제외)",
-    "거동불편 예) 장기요양 1~3등급",
-    "유사 복지 서비스 예) 노인장기요양보험 동행서비스, 장애인 활동지원사업, 국가보훈처 보훈재가 복지서비스, 가사 간병 방문지원 사업 등"
+  "documents": [
+    "사진이 포함된 신분증"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "eligibility": [
+    "65세 이상 기초 연금대상자"
+  ],
+  "enrichedHash": "7bc572d8e4c4514d",
+  "exclusions": [
+    "거동이 불편하여 서비스 제공이 어려운 자 (예: 장기요양 1~3등급)",
+    "유사 복지 서비스 이용자 (예: 노인장기요양보험 동행서비스, 장애인 활동지원사업, 국가보훈처 보훈재가 복지서비스, 가사 간병 방문지원 사업 등)"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "자원봉사와함께하는병원동행서비스",
   "howToApply": [
-    "방문신청"
+    "신분증 등을 지참합니다.",
+    "거주지 행정복지센터 또는 기초 자원봉사센터에 방문하여 신청합니다."
   ],
   "id": "gov24-628000000763",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -52,10 +56,10 @@
   "sourceId": "628000000763",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원내용 : 어르신이 병원 내원시 자원봉사자가 무료로 병원까지 이동(자원봉사자 자차 또는 택시)시켜 드리고 접수, 수납, 처방약 수령 등을 도와 드림 (월 4회 이내)",
-    "신청 기간: 상시신청"
+    "인천광역시는 65세 이상 기초 연금대상자를 위해 병원동행 서비스를 상시 지원합니다.",
+    "자원봉사자가 무료로 병원 이동을 돕고 접수, 수납, 처방약 수령 등을 지원합니다.",
+    "월 4회 이내로 이용할 수 있습니다."
   ],
   "title": "자원봉사와 함께하는 병원동행 서비스",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

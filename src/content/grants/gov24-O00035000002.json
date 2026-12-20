@@ -1,10 +1,10 @@
 {
   "agency": "청주도시공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -19,22 +19,39 @@
   ],
   "documents": [],
   "eligibility": [
-    "국가유공자, 기초생활수급자, 장기기증자, 주거수급자, 행려사망자, 무연고자, 의사상자"
+    "국민기초생활보장 수급자",
+    "국가보훈 기본법에 따른 희생, 공헌자(국가유공자)",
+    "무연고 행려사망자",
+    "사회복지시설 수용자 중 무연고자",
+    "시장이 시행하는 사업장에 발생하는 무연분묘",
+    "시에 주소를 둔 장기 등 인체조직 기증자(장기기증자)",
+    "시에 주소를 둔 의료기관 및 교육기관의 연구용 시신",
+    "군 복무 중 사망한 경우",
+    "청주시 의사상자 등 예우 및 지원에 관한 조례에 따른 의사상자",
+    "매화공원 내 분묘를 개장한 유골 또는 사용허가 받은 미사용 반환자",
+    "전액감면대상자 외의 수급자(주거수급자)",
+    "시 외 주소를 둔 국가유공자 등 예우 및 지원에 관한 법률 제4조제1항에 따른 국가유공자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "0f952b27c90762a1",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "별도의 신청 절차가 없으며, E-하늘장사정보(www.15774129.go.kr) 화장예약 진행 시 직원 확인을 통해 자동 신청됩니다.",
+      "q": "신청 방법이 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장사시설이용요금감면화장",
   "howToApply": [
-    "신청불필요"
+    "E-하늘장사정보(www.15774129.go.kr) 화장예약 진행",
+    "직원 확인을 통한 자동 신청(개인 신청 불필요)"
   ],
   "id": "gov24-O00035000002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -52,10 +69,10 @@
   "sourceId": "O00035000002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "청주도시공사에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 화장 비용 감면(100%)",
-    "신청 기간: 별도의 신청절차가 없음"
+    "청주도시공사에서 장사시설 이용요금 감면(화장) 지원 사업을 안내합니다.",
+    "국가유공자, 기초생활수급자, 장기기증자 등 대상에 따라 화장 비용 및 분묘 사용료를 감면합니다.",
+    "별도의 신청 절차가 없으며 화장 예약 시 직원 확인을 통해 자동 신청됩니다."
   ],
   "title": "장사시설 이용요금 감면(화장)",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

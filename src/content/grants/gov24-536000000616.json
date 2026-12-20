@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 밀양시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,27 +14,38 @@
     "headline": "○ 검진 대상: 검사희망자"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신분증(주민등록증, 운전면허증, 외국인등록증 등) (※ 단, HIV 익명검사는 예외)"
+  ],
   "eligibility": [
-    "검진대상 : 검사를 희망하는 시민",
+    "검사를 희망하는 시민",
     "정기 건강진단 대상자",
     "산전검사 대상자",
     "본인희망 대상자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d7581039235501d2",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "검사비용은 무료입니다.",
+      "q": "검사 비용은 얼마인가요?"
+    },
+    {
+      "a": "검사기간은 평일 기준 3~5일입니다.",
+      "q": "검사 결과가 나오는 데 얼마나 걸리나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "에이즈및성병검사",
   "howToApply": [
-    "방문신청"
+    "밀양시보건소 방문신청 (성병 검사는 본관 1층 민원실, HIV 익명검사는 본관 2층 임상병리실)"
   ],
   "id": "gov24-536000000616",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -51,10 +62,10 @@
   "sourceId": "536000000616",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 밀양시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 검진 대상: 검사희망자",
-    "신청 기간: 상시신청"
+    "밀양시에서 검사를 희망하는 시민을 대상으로 에이즈 및 성병 검사 지원사업을 상시 신청받습니다.",
+    "검사 항목은 HIV, 매독, 임질, 클라미디아이며 검사 비용은 무료입니다.",
+    "밀양시보건소에 방문하여 신청할 수 있으며, 검사 기간은 평일 기준 3~5일 소요됩니다."
   ],
   "title": "에이즈 및 성병 검사",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

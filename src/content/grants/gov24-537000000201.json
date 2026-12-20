@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 거제시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,20 @@
   "eligibility": [
     "거제시 거주 독립유공자 유족 및 배우자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "8f571604de5ad67c",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "독립유공자및유족의료비지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음 (지정의료기관에서 독립유공자 진료비 및 약제비를 시군구에 청구)"
   ],
   "id": "gov24-537000000201",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -48,10 +48,10 @@
   "sourceId": "537000000201",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 거제시에서 안내하는 지원사업입니다.",
-    "지원 내용: 관내 독립유공자(유족) 의료비 지원",
-    "신청 기간: 상시신청"
+    "경상남도 거제시에서 관내 독립유공자 및 유족을 위한 의료비를 지원합니다.",
+    "거제시에 거주하는 독립유공자 유족 및 배우자가 지원 대상입니다.",
+    "상시 신청이 가능하며 개인 신청 절차는 없고 지정의료기관에서 청구합니다."
   ],
   "title": "독립유공자 및 유족 의료비 지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

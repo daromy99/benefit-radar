@@ -1,10 +1,10 @@
 {
   "agency": "경기도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,24 +16,37 @@
     "headline": "○ 섬유,가죽제품 KC인증을 위한 품질 안전검사 시험분석 비용 지원"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "경기도 소재 섬유관련 중소기업, 소기업."
+  "documents": [
+    "지원신청서 서식(한국섬유소재연구원 www.koteri.re.kr 참조)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "경기도 소재 섬유관련 중소기업",
+    "경기도 소재 소기업"
+  ],
+  "enrichedHash": "80e80e6f031f187f",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "섬유 및 가죽제품 KC인증을 위한 품질 안전검사 시험분석 비용 지원, 제품안전 개선 및 신뢰성 확보를 위한 섬유제품 안전 요구사항 분석 및 유해물질 검출 제품의 원인분석, 솔루션을 제공합니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "섬유분야유해물질시험분석및인증지원",
   "howToApply": [
-    "방문신청||직접입력"
+    "한국섬유소재연구원(www.koteri.re.kr)에서 지원신청서 서식을 확인합니다.",
+    "방문, 우편, 택배 등을 통해 접수합니다."
   ],
   "id": "gov24-641000000812",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -50,10 +63,10 @@
   "sourceId": "641000000812",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 섬유,가죽제품 KC인증을 위한 품질 안전검사 시험분석 비용 지원",
-    "신청 기간: 상시신청"
+    "경기도 소재 섬유관련 중소기업 및 소기업을 대상으로 합니다.",
+    "섬유 및 가죽제품 KC인증을 위한 품질 안전검사 시험분석 비용 등을 지원합니다.",
+    "신청기간은 상시신청이며 방문, 우편, 택배 등으로 접수합니다."
   ],
   "title": "섬유분야 유해물질 시험분석 및 인증지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 창녕군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,24 +16,35 @@
     "headline": "○ 독거노인에게 내의, 양말, 장갑 등 월동용품 지원"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "만65세 이상 독거노인"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "만 65세 이상 독거노인"
+  ],
+  "enrichedHash": "f362fb18d6079b92",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "내의, 양말, 장갑 등 월동용품을 지원합니다.",
+      "q": "어떤 물품을 지원받나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "독거어르신월동용품지원",
   "howToApply": [
-    "방문신청"
+    "새마을운동 창녕군지회 방문 신청 또는 전화 문의"
   ],
   "id": "gov24-541000000109",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -50,10 +61,10 @@
   "sourceId": "541000000109",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 창녕군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 독거노인에게 내의, 양말, 장갑 등 월동용품 지원",
-    "신청 기간: 상시신청"
+    "경상남도 창녕군에서 독거어르신을 위한 월동용품 지원사업을 진행합니다.",
+    "지원 대상은 만 65세 이상 독거노인입니다.",
+    "내의, 양말, 장갑 등의 월동용품을 지원합니다."
   ],
   "title": "독거어르신 월동용품 지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

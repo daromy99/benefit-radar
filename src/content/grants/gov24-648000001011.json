@@ -1,10 +1,10 @@
 {
   "agency": "경상남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,24 +14,31 @@
     "headline": "○ 경남 도내 거주하는 난임부부"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "경남 도내 거주하는 난임부부(기질적 이상소견이 없는 부부)"
+  "documents": [
+    "난임부부 한의치료 지원사업 신청서",
+    "난임사업 참여 서약서",
+    "난임부부 한의치료 청구서",
+    "진료비(약제비) 납입 확인서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "경남 도내 거주하는 난임부부",
+    "기질적 이상소견이 없는 부부",
+    "사실혼관계 포함 (신청 전 주소지 관할 보건소에 사전 문의하여 증빙 서류 등 확인 필요)"
+  ],
+  "enrichedHash": "7383c3a8bd522151",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "난임부부한의치료지원",
   "howToApply": [
-    "방문신청"
+    "관할 보건소 방문"
   ],
   "id": "gov24-648000001011",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -48,10 +55,10 @@
   "sourceId": "648000001011",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 경남 도내 거주하는 난임부부",
-    "신청 기간: 상시신청"
+    "경상남도에서 도내 거주하는 난임부부를 대상으로 한의 치료를 지원합니다.",
+    "신청 기간은 상시 신청으로 운영됩니다.",
+    "관할 보건소에 방문하여 신청할 수 있습니다."
   ],
   "title": "난임부부 한의 치료 지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 여수시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,24 +14,39 @@
     "headline": "❍ 대상사무 : 시에서 처리하는 단순·복합민원 등"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "민원 사전상담 예약 신청서",
+    "사전심사 청구제 연계 시 사전심사 청구서, 사업계획서, 사용내용 첨부"
+  ],
   "eligibility": [
     "모든 시민"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "22122fec8f773818",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "방문(민원지적과 4번 창구), 유선(061-659-3337), 여수시 누리집을 통해 신청할 수 있습니다.",
+      "q": "어떤 방법으로 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "민원사전상담예약",
   "howToApply": [
-    "정부24온라인신청||기타 온라인신청||방문신청"
+    "상담신청 (방문: 민원지적과 4번 창구, 유선: 061-659-3337, 온라인: 여수시 누리집 > 전자민원 > 온라인 민원신청 > 민원사전상담예약)",
+    "담당부서 및 담당자 지정",
+    "상담일정 조율",
+    "사전상담 진행"
   ],
   "id": "gov24-578500000001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -48,10 +63,10 @@
   "sourceId": "578500000001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 여수시에서 안내하는 지원사업입니다.",
-    "지원 내용: ❍ 대상사무 : 시에서 처리하는 단순·복합민원 등",
-    "신청 기간: 상시신청"
+    "여수시에서 단순 및 복합민원 처리를 위한 민원 사전상담 예약을 상시 운영합니다.",
+    "민원 신청 전에 담당부서, 처리절차, 구비서류 등에 대해 미리 상담을 받을 수 있습니다.",
+    "방문, 전화, 여수시 누리집을 통해 신청할 수 있습니다."
   ],
   "title": "여수시 민원 사전 상담 예약",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

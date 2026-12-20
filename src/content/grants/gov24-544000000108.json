@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 하동군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,26 +14,38 @@
     "headline": "○ 무료 예방접종"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "무료 예방접종",
-    "인플루엔자 : 하동군 주소지를 둔 60~64세, 수급자, 장애인, 국가유공자 본인",
-    "대상포진(생백신) : 하동군에 1년 이상 주민등록을 두고 거주하는 대상포진 예방접종력이 없는 65세 이상 기초생활수급자"
+  "documents": [
+    "신분증",
+    "대상자 확인 서류"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "인플루엔자: 하동군 주소지를 둔 60~64세, 수급자, 장애인, 국가유공자 본인",
+    "대상포진(생백신): 하동군에 1년 이상 주민등록을 두고 거주하는 대상포진 예방접종력이 없는 65세 이상 기초생활수급자"
+  ],
+  "enrichedHash": "57aa24939efba334",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "신분증 및 대상자 확인 서류를 소지하고 보건소에 방문하여 신청합니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지자체예방접종지원",
   "howToApply": [
-    "방문신청"
+    "신분증 및 대상자 확인 서류 소지",
+    "보건소 방문"
   ],
   "id": "gov24-544000000108",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -50,10 +62,10 @@
   "sourceId": "544000000108",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 하동군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 무료 예방접종",
-    "신청 기간: 상시신청"
+    "경상남도 하동군에서 지자체 예방접종 지원 사업을 상시 신청받습니다.",
+    "인플루엔자 및 대상포진 무료 예방접종을 지원합니다.",
+    "신분증과 대상자 확인 서류를 지참하여 보건소에 방문하여 신청할 수 있습니다."
   ],
   "title": "지자체 예방접종 지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경상북도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,25 +16,26 @@
     "headline": "○아픈아이 병원진료동행서비스"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "가족관계증명서(한부모, 다자녀가정)"
+  ],
   "eligibility": [
-    "아픈아이 병원진료동행서비스",
     "맞벌이·한부모·다자녀(2명 이상)가정의 4세 이상 유아 ~ 초등학생"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "1c5640faebf3bbe8",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "아픈아이병원진료동행서비스",
   "howToApply": [
-    "직접입력"
+    "경상북도 모이소 모바일 앱 설치 및 신청"
   ],
   "id": "gov24-647000000169",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -51,10 +52,10 @@
   "sourceId": "647000000169",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○아픈아이 병원진료동행서비스",
-    "신청 기간: 상시신청"
+    "맞벌이, 한부모, 다자녀 가정의 아이들을 위한 병원진료 동행서비스를 제공합니다.",
+    "도내 9개 시군에서 상시로 신청할 수 있습니다.",
+    "서비스 이용료는 무료이며 진료비 및 약제비는 본인 부담입니다."
   ],
   "title": "아픈아이 병원진료 동행서비스",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

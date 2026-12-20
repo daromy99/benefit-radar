@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 당진시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,32 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "청년(18세 이상 39세 이하)이 과반수인 모임"
+    "청년(18세 이상 39세 이하)이 과반수인 모임",
+    "2인 이상 부터 가능"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "bbb14f882b4a41de",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "대관일 한 달 전 ~ 전일까지 하루 최대 4시간 예약 가능합니다.",
+      "q": "대관 시간은 얼마나 이용할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청년타운나래스터디룸대관지원",
   "howToApply": [
-    "기타 온라인신청"
+    "청년타운 나래 홈페이지 신청"
   ],
   "id": "gov24-568000000340",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -50,10 +60,10 @@
   "sourceId": "568000000340",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 당진시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 신청 가능 일자 : 대관일 한 달 전 ~ 전일까지 하루 최대 4시간 예약 가능",
-    "신청 기간: 상시신청"
+    "충청남도 당진시에서 청년타운 나래 스터디룸 대관 지원 사업을 상시 신청받습니다.",
+    "청년이 과반수인 2인 이상의 모임이라면 대관일 한 달 전부터 전일까지 하루 최대 4시간 예약할 수 있습니다.",
+    "신청은 청년타운 나래 홈페이지를 통해 가능합니다."
   ],
   "title": "청년타운 나래 스터디룸 대관 지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

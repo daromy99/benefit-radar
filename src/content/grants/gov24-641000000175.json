@@ -1,10 +1,10 @@
 {
   "agency": "경기도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,26 +14,35 @@
     "headline": "○ 난임부부에게 한방 의료를 통한 난임치료 지원"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "(거주기준) 부부(사실상 혼인관계*에 있는 경우 포함) 중 한사람이 지원신청일 현재 경기도에 거주",
-    "(여성기준) 난임시술 의료기관에서 발급한 ‘난임진단서’ 제출자",
-    "(남성기준) 여성지원자의 배우자로서 정액검사 이상 소견자"
+  "documents": [
+    "2024년 경기도 난임부부 한의약 지원사업 신청서 1부",
+    "2024년 경기도 난임부부 한의약 지원사업 개인정보 제공 동의서 1부",
+    "2024년 대상자 치료 서약서 1부",
+    "2024년 경기도 난임부부 한의약 지원사업 사전설문지 1부",
+    "주민등록등본 1부 (2024년 1월 1일 이후 발급분)",
+    "난임진단서 또는 KCD상병명 기재된 진료확인서 1부 (2022년 1월 1일 이후 발급분)",
+    "정액검사 결과지 1부 (남편, 2022년 1월 1일 이후 발급분)",
+    "사실혼관계 입증서류"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "부부 중 한사람이 지원신청일 현재 경기도에 거주",
+    "난임시술 의료기관에서 발급한 난임진단서 제출자 (여성)",
+    "여성지원자의 배우자로서 정액검사 이상 소견자 (남성)"
+  ],
+  "enrichedHash": "42a3e68616d89879",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "한방난임사업지원",
   "howToApply": [
-    "기타 온라인신청"
+    "경기도 한의사회 온라인 신청 (https://www.ggakomny.or.kr/)"
   ],
   "id": "gov24-641000000175",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -50,10 +59,10 @@
   "sourceId": "641000000175",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 난임부부에게 한방 의료를 통한 난임치료 지원",
-    "신청 기간: 상시신청"
+    "경기도는 난임부부에게 한방 의료를 통한 난임치료를 지원합니다.",
+    "신청 기간은 상시신청입니다.",
+    "신청 방법은 경기도 한의사회 온라인 신청입니다."
   ],
   "title": "한방난임사업 지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 사천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,24 +16,28 @@
     "headline": "관내 주민등록을 두고 거주하는 출산 세대를 대상으로 주소지 관할 읍면동에서 출생 신고 시 출산축하용품 지원"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "당해연도 관내 출생신고한 모든 출생아"
+  "documents": [
+    "출생증명서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "당해연도 관내 출생신고한 모든 출생아",
+    "관내 주민등록을 두고 거주하는 출산 세대"
+  ],
+  "enrichedHash": "4c59b3733b7ce846",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출산축하용품지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "거주지 관할 읍면동 주민센터에 방문합니다.",
+    "출생 신고 시 방문하여 신청합니다."
   ],
   "id": "gov24-534000000132",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -50,10 +54,10 @@
   "sourceId": "534000000132",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 사천시에서 안내하는 지원사업입니다.",
-    "지원 내용: 관내 주민등록을 두고 거주하는 출산 세대를 대상으로 주소지 관할 읍면동에서 출생 신고 시 출산축하용품 지원",
-    "신청 기간: 상시신청"
+    "경상남도 사천시에서 출산축하용품 지원 사업을 상시신청 받고 있습니다.",
+    "당해연도 관내에 출생신고를 한 모든 출생아가 지원 대상입니다.",
+    "주소지 관할 읍면동 주민센터에 방문하여 출생 신고 시 신청할 수 있습니다."
   ],
   "title": "출산축하용품 지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

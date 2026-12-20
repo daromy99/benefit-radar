@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 계룡시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,24 +14,27 @@
     "headline": "계룡시민이 자연재해(일사병, 열사병포함)로 사망한 경우(만 15세미만자 제외) 2000"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "보험금 청구서",
+    "주민등록등(초)본 등 기타 필요서류"
+  ],
   "eligibility": [
     "지역 주민 모두"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7283b9cd508d2f8d",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "시민안전보험",
   "howToApply": [
-    "신청불필요"
+    "해당 서비스는 신청없이 자격대상자에게 자동적으로 제공됩니다."
   ],
   "id": "gov24-558000000306",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -48,10 +51,10 @@
   "sourceId": "558000000306",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 계룡시에서 안내하는 지원사업입니다.",
-    "지원 내용: 계룡시민이 자연재해(일사병, 열사병포함)로 사망한 경우(만 15세미만자 제외) 2000",
-    "신청 기간: 상시신청"
+    "계룡시 시민안전보험은 지역 주민 모두를 대상으로 상시 신청을 받습니다.",
+    "자연재해, 화재, 대중교통 이용 중 사고, 농기계 사고 등 다양한 피해에 대해 보장을 제공합니다.",
+    "해당 서비스는 신청 절차 없이 자격대상자에게 자동으로 제공됩니다."
   ],
   "title": "계룡시 시민안전보험",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

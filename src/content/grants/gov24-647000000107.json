@@ -1,10 +1,10 @@
 {
   "agency": "경상북도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,27 +14,29 @@
     "headline": "○ 65세 이상 어르신(기초생활수급자)에게 대상포진 예방접종지원"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "대상포진 예방접종지원",
-    "대상 : 65세 이상 기초생활수급자",
-    "접종기관 : 보건소 또는 위탁의료기관",
-    "※ 신청일 기준 대상자가 도에 주소를 두고 1년이상 거주하고 있는 경우로 한정함"
+  "documents": [
+    "신분증",
+    "주민등록등본",
+    "선택예방접종 신청서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "65세 이상 기초생활수급자",
+    "신청일 기준 도에 주소를 두고 1년 이상 거주하고 있는 경우"
+  ],
+  "enrichedHash": "6c7626e358288c31",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "선택예방접종지원",
   "howToApply": [
-    "방문신청"
+    "관할 보건소 방문 신청"
   ],
   "id": "gov24-647000000107",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -51,10 +53,10 @@
   "sourceId": "647000000107",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 65세 이상 어르신(기초생활수급자)에게 대상포진 예방접종지원",
-    "신청 기간: 상시신청"
+    "경상북도에서 65세 이상 어르신(기초생활수급자)에게 대상포진 예방접종을 지원합니다.",
+    "신청일 기준 도에 주소를 두고 1년 이상 거주하고 있어야 합니다.",
+    "관할 보건소에 방문하여 신청할 수 있습니다."
   ],
   "title": "선택예방접종지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

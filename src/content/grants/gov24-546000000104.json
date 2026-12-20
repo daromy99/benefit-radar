@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 함양군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,30 +14,40 @@
     "headline": "○ 산부인과 외래진료"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신분증(주민등록증, 운전면허증, 건강보험증 등)"
+  ],
   "eligibility": [
     "함양군 지역주민",
     "산전진찰이 필요한 임신부",
     "각종 여성질환 상담을 원하는 가임, 비가임 여성",
     "초음파, 호르몬 등 각종 검사를 원하는 주민",
     "청소년 상담",
-    "그 외 진료를 받고 싶은 주민",
-    "제외대상(해당없음)"
+    "그 외 진료를 받고 싶은 주민"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "02fda6011f2ffa9c",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "보건소 방문접수 또는 전화예약으로 신청할 수 있습니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "산부인과서비스지원",
   "howToApply": [
-    "방문신청"
+    "보건소 방문접수 또는 전화예약 (평일 09:00 ~ 18:00, 점심시간 12:00 ~ 13:00 제외)"
   ],
   "id": "gov24-546000000104",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -54,10 +64,10 @@
   "sourceId": "546000000104",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 함양군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 산부인과 외래진료",
-    "신청 기간: 상시신청"
+    "경상남도 함양군에서 지역주민을 대상으로 산부인과 서비스 지원 사업을 상시 신청받습니다.",
+    "산전진찰이 필요한 임신부, 여성질환 상담을 원하는 여성, 각종 검사를 원하는 주민 등이 대상입니다.",
+    "신분증을 지참하여 보건소에 방문 접수하거나 전화로 예약하여 신청할 수 있습니다."
   ],
   "title": "산부인과 서비스 지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

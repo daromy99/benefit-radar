@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 양산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,24 +16,39 @@
     "headline": "○ 양산시에 주민등록을 둔 보건소 등록 임신부"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "양산시보건소 모자보건사업 홈페이지(https://www.yangsan.go.kr/health/contents.do?mId=0401000000) 참조"
+  ],
   "eligibility": [
+    "양산시에 주민등록을 둔 보건소 등록 임신부",
     "관내 거주 임산부 등록을 한 임신부"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "06bcd17b468d4d4c",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "임신 12주 이하 임신부는 엽산제 최대 2개월분, 임신 40주 이하 임신부는 철분제 최대 5개월분을 지원받을 수 있습니다.",
+      "q": "얼마나 지원받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임산부엽산제및철분제제공",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "정부24(www.gov.kr) 맘편한 임신 통합서비스 온라인 신청 (택배 배송 시 배송비 본인부담)",
+    "복지로(http://www.bokjiro.go.kr) 온라인 신청",
+    "거주지 관할 읍면동 행정복지센터 방문 신청",
+    "관할 보건소 방문 신청"
   ],
   "id": "gov24-538000000118",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -50,10 +65,10 @@
   "sourceId": "538000000118",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 양산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 양산시에 주민등록을 둔 보건소 등록 임신부",
-    "신청 기간: 상시신청"
+    "양산시에 주민등록을 두고 보건소에 등록한 임신부를 대상으로 엽산제 및 철분제를 지원합니다.",
+    "임신 12주 이하 임신부에게는 엽산제를 최대 2개월분 지원합니다.",
+    "임신 40주 이하 임신부에게는 철분제를 최대 5개월분 지원합니다."
   ],
   "title": "임산부 엽산제 및 철분제 제공",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

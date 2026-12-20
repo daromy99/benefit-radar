@@ -1,10 +1,10 @@
 {
   "agency": "충청남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,24 +16,27 @@
     "headline": "○ 무료경로식당 및 저소득 재가노인 식사배달 사업을 통해 저소득 독거노인들에게 식사를 제공"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "저소득층 독거노인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "1ee67a7866debc4a",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "무료경로식당및저소득재가노인식사배달",
   "howToApply": [
-    "방문신청"
+    "주민센터 방문 신청",
+    "읍면동주민센터 노인복지담당자에게 신청"
   ],
   "id": "gov24-644000000220",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -50,10 +53,10 @@
   "sourceId": "644000000220",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 무료경로식당 및 저소득 재가노인 식사배달 사업을 통해 저소득 독거노인들에게 식사를 제공",
-    "신청 기간: 상시신청"
+    "저소득 독거노인들에게 무료경로식당 및 식사배달을 지원합니다.",
+    "충청남도에서 주관하며 상시신청이 가능합니다.",
+    "방문을 통해 읍면동주민센터 노인복지담당자에게 신청할 수 있습니다."
   ],
   "title": "무료경로식당 및 저소득 재가노인 식사배달",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

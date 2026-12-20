@@ -1,10 +1,10 @@
 {
   "agency": "울산광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,24 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "가임여성 및 보건소 등록 임산부"
+    "가임여성 및 보건소 등록 임산부",
+    "풍진검사: 가임여성 및 임신 12주 이내 보건소 등록 임신부",
+    "통합 기형아 선별검사: 임신초기(10~13주) 및 중기(14~22주) 임신부"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "9ad3f8db671cc649",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "풍진및기형아검사",
   "howToApply": [
-    "방문신청"
+    "관할보건소 방문 신청"
   ],
   "id": "gov24-631000000104",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -50,10 +52,10 @@
   "sourceId": "631000000104",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "울산광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: 관내 거주 임산부에 검사 지원",
-    "신청 기간: 상시신청"
+    "울산광역시에서 관내 거주 임산부를 대상으로 풍진 및 기형아 검사를 지원합니다.",
+    "신청 기간은 상시 신청으로 진행됩니다.",
+    "관할 보건소를 방문하여 신청할 수 있습니다."
   ],
   "title": "풍진 및 기형아 검사",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

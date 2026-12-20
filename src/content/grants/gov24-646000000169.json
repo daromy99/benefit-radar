@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,25 +14,38 @@
     "headline": "○ 비테인 및 비타민C 제제 등 고온 스트레스완화제 지원"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "가축 사육농가(염소, 사슴은 별도 지원으로 제외)",
-    "단, 염소와 사슴의 경우 2024년 염소 생산성 향상 지원사업으로 지원받지 못한 농가는 지원 가능"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "eligibility": [
+    "가축 사육농가",
+    "염소와 사슴 농가의 경우 2024년 염소 생산성 향상 지원사업으로 지원받지 못한 농가 지원 가능"
+  ],
+  "enrichedHash": "86211911bbf08923",
+  "exclusions": [
+    "염소, 사슴은 별도 지원으로 제외 (단, 2024년 염소 생산성 향상 지원사업으로 지원받지 못한 농가는 제외 대상에서 제외됨)"
+  ],
+  "faq": [
+    {
+      "a": "지원단가는 150만원/호(보조 100%)이며 초과 금액은 자부담입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "비테인 및 비타민C 제제 등 고온 스트레스완화제가 지원됩니다.",
+      "q": "어떤 품목이 지원되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "폭염대비고온스트레스완화제지원",
   "howToApply": [
-    "방문신청"
+    "읍·면 주민센터 방문신청 (상시신청)"
   ],
   "id": "gov24-646000000169",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -50,10 +63,10 @@
   "sourceId": "646000000169",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 비테인 및 비타민C 제제 등 고온 스트레스완화제 지원",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시에서 폭염 대비 고온 스트레스 완화제를 지원합니다.",
+    "가축 사육농가를 대상으로 하며, 염소와 사슴은 특정 조건에 해당하는 경우만 지원이 가능합니다.",
+    "지원을 원하는 경우 읍·면 주민센터를 방문하여 상시 신청할 수 있습니다."
   ],
   "title": "폭염 대비 고온 스트레스 완화제 지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 함양군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,24 +14,27 @@
     "headline": "○ 취약계층(재가암환자, 재가장애인 등) 건강관리 서비스 제공"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "방문건강관리사업 서비스 참여 및 개인정보 처리 동의서"
+  ],
   "eligibility": [
     "주민등록상 함양군에 거주하는 취약계층(재가암환자, 재가장애인 등) 중 방문건강관리 대상자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "07ceb25ca78c45f5",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "재가환자및방문건강관리지원",
   "howToApply": [
-    "방문신청"
+    "온라인 신청: 불가",
+    "방문 신청: 관할 보건소 방문"
   ],
   "id": "gov24-546000000118",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -48,10 +51,10 @@
   "sourceId": "546000000118",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 함양군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 취약계층(재가암환자, 재가장애인 등) 건강관리 서비스 제공",
-    "신청 기간: 상시신청"
+    "경상남도 함양군에서 취약계층을 위한 재가환자 및 방문건강관리 지원사업을 상시 신청받습니다.",
+    "주민등록상 함양군 거주 취약계층 중 방문건강관리 대상자를 대상으로 상담 후 필요 서비스를 제공합니다.",
+    "신청은 관할 보건소에 방문하여 필수 서류를 제출하여 진행할 수 있습니다."
   ],
   "title": "재가환자 및 방문건강관리 지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

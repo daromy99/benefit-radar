@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 거창군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,24 +14,42 @@
     "headline": "치매환자 조호물품"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신청서",
+    "치매약 처방전 (질병분류코드 기재/ F00~F03 또는 G30)",
+    "가정배송서비스 신청서 (택배수령신청시)",
+    "개인정보활용동의서",
+    "행정정보활용동의서",
+    "위임장 (본인외 대리신청서)",
+    "가족관계증명서 (가족신청시)"
+  ],
   "eligibility": [
     "치매안심시스템에 등록된 치매환자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "876b5841a02562ed",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "기저귀(팬티형, 밴드형)를 지원합니다.",
+      "q": "어떤 물품을 지원하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "치매환자조호물품",
   "howToApply": [
-    "방문신청"
+    "방문신청",
+    "팩스 신청"
   ],
   "id": "gov24-547000000148",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -48,10 +66,10 @@
   "sourceId": "547000000148",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 거창군에서 안내하는 지원사업입니다.",
-    "지원 내용: 치매환자 조호물품",
-    "신청 기간: 상시신청"
+    "경상남도 거창군에서 치매환자 조호물품 지원사업을 상시 신청받습니다.",
+    "지원대상은 치매안심시스템에 등록된 치매환자입니다.",
+    "기저귀(팬티형, 밴드형) 등의 조호물품을 지원합니다."
   ],
   "title": "치매환자 조호물품",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

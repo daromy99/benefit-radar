@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 당진시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,24 +16,42 @@
     "headline": "○ 대여 기간 : 6박 7일(1인당 연 3회 가능)"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "신청일 기준 당진시 거주 또는 학교, 직장 등의 소재지가 당진인 만 18~39세 청년"
+  "documents": [
+    "신분증",
+    "18~39세 청년임을 증빙할 수 있는 자료(주민등록증, 여권 등)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "신청일 기준 당진시 거주자",
+    "학교, 직장 등의 소재지가 당진인 만 18~39세 청년"
+  ],
+  "enrichedHash": "351c8c6ab6127669",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "6박 7일입니다.",
+      "q": "대여 기간은 며칠인가요?"
+    },
+    {
+      "a": "1인당 연 3회 가능합니다.",
+      "q": "연간 이용 횟수 제한이 있나요?"
+    },
+    {
+      "a": "1회 최대 5개 용품 대여가 가능합니다.",
+      "q": "한 번에 몇 개까지 대여할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "나래만물상청년생활용품대여",
   "howToApply": [
-    "기타 온라인신청"
+    "온라인 신청",
+    "당일 예약의 경우 전화 문의"
   ],
   "id": "gov24-568000000339",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -50,10 +68,10 @@
   "sourceId": "568000000339",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 당진시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 대여 기간 : 6박 7일(1인당 연 3회 가능)",
-    "신청 기간: 상시신청"
+    "당진시 거주 또는 생활권이 있는 만 18~39세 청년을 위한 생활용품 대여 사업입니다.",
+    "대여 기간은 6박 7일이며, 1인당 연 3회까지 이용할 수 있습니다.",
+    "1회 최대 5개의 용품을 대여할 수 있으며 당진청년타운나래에서 방문 수령합니다."
   ],
   "title": "나래만물상(청년생활용품 대여)",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

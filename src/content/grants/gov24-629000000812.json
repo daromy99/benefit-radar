@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,25 +16,29 @@
     "headline": "○ 카드발급 안내"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "주민등록등본",
+    "가족관계증명서"
+  ],
   "eligibility": [
     "개인 본인회원(19세 이상) 및 가족회원(배우자)",
     "전남광주통합특별시에 거주하고 2자녀 이상 가정으로 막내가 18세 이하인 가정"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "41888dda9bd63500",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "다자녀행복카드운영",
   "howToApply": [
-    "방문신청||직접입력"
+    "광주은행 영업점 방문 신청",
+    "광주은행 앱(광주와뱅크)에서 다자녀행복카드 검색 후 가입하기(비대면발급)"
   ],
   "id": "gov24-629000000812",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -52,10 +56,10 @@
   "sourceId": "629000000812",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 카드발급 안내",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시에 거주하며 2자녀 이상이고 막내가 18세 이하인 가정을 대상으로 다자녀 행복카드를 발급합니다.",
+    "상시 신청이 가능하며 광주은행 영업점 방문 또는 광주은행 앱(광주와뱅크)을 통해 신청할 수 있습니다.",
+    "주유, 병원, 학원, 대중교통 및 철도, 커피, 쇼핑 등 다양한 영역에서 캐시백 혜택을 제공합니다."
   ],
   "title": "다자녀 행복카드 운영",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

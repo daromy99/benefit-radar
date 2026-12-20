@@ -1,10 +1,10 @@
 {
   "agency": "충청남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,24 +14,29 @@
     "headline": "○ 양돈농가 모돈 갱신 사업"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "돼지 사육농가"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "돼지 사육농가",
+    "양돈농가 중 모돈 350두 이하 사육농가 (사업비 잔액 발생 시 350두 초과 농가 지원 가능)",
+    "도내 양돈농가"
+  ],
+  "enrichedHash": "39c000dbb2b89a09",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "양돈농가육성지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터에 방문하여 신청",
+    "해당 시군 축산부서 문의 및 방문 신청"
   ],
   "id": "gov24-644000000235",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -48,10 +53,10 @@
   "sourceId": "644000000235",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 양돈농가 모돈 갱신 사업",
-    "신청 기간: 상시신청"
+    "충청남도에서 양돈농가를 대상으로 육성지원 사업을 진행합니다.",
+    "모돈 갱신 및 가축 사양관리 개선을 위한 시설·장비를 지원합니다.",
+    "신청은 상시 가능하며 관할 읍면동 주민센터나 시군구 축산부서에 방문하여 접수합니다."
   ],
   "title": "양돈농가 육성지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

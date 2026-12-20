@@ -1,10 +1,10 @@
 {
   "agency": "경기도 화성시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,24 +16,37 @@
     "headline": "○ 지원내용"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "화성시 모든 출산가정에 산모신생아 건강관리사업을 지원함"
+  "documents": [
+    "산모신분증",
+    "산모수첩 또는 진단서(출산예정일 증빙) 및 출생증명서(단, 출생신고 후 생략)",
+    "건강보험증, 건강보험납부학인서, 주민등록등본",
+    "가족관계증명서: 결혼이민자 가정, 주민등록등본 분리가정",
+    "휴직증명서 및 전월분 급여명세서: 산모 또는 배우자가 휴직 1개월 이상일 때",
+    "미숙아 입원 시 입퇴원 확인서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "화성시 모든 출산가정"
+  ],
+  "enrichedHash": "b4047c22d9027c17",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "출산일로부터 90일 이내이며, 경과하면 바우처가 소멸됩니다. 단, 미숙아, 선천성 이상아 출산 등으로 입원한 경우는 퇴원일로부터 90일 이내입니다.",
+      "q": "바우처 유효기간은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "산모신생아건강관리지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "출산예정일 40일 전부터 출산일로부터 60일까지 신청합니다.",
+    "미숙아인 경우 입원 시 퇴원일로부터 30일 이내에 신청합니다."
   ],
   "id": "gov24-553000000579",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -50,10 +63,10 @@
   "sourceId": "553000000579",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 화성시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원내용",
-    "신청 기간: 상시신청"
+    "화성시는 모든 출산가정을 대상으로 산모신생아 건강관리 지원사업을 상시 신청받습니다.",
+    "출산예정일 40일 전부터 출산일로부터 60일까지 신청할 수 있습니다.",
+    "산모 식사, 신생아 돌보기 보조, 건강관리 및 정서적 지지 등의 서비스를 제공합니다."
   ],
   "title": "산모신생아 건강관리 지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

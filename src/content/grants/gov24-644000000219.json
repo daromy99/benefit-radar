@@ -1,10 +1,10 @@
 {
   "agency": "충청남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,24 +14,42 @@
     "headline": "○ 지원대상 : 치매안심센터에 등록된 재가(집에 거주하는)치매환자"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "치매상담센터 등록자 중 재가(집에 거주하는) 치매환자"
+  "documents": [
+    "조호물품지원신청서",
+    "행정정보 공동이용 사전 동의서 (필요시)"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "eligibility": [
+    "치매안심센터에 등록된 재가(집에 거주하는) 치매환자"
+  ],
+  "enrichedHash": "28701c071d888d4a",
+  "exclusions": [
+    "한달 이상 입소, 입원 시 해당 기간에 대해서는 물품을 제공하지 않음"
+  ],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "신청일 기준 최대 1년까지 제공 가능하며, 기초생활수급자 및 차상위계층 대상자는 제공기간 적용이 제외됩니다.",
+      "q": "제공 기간은 얼마나 되나요?"
+    },
+    {
+      "a": "인지강화·재활 용품, 미끄럼방지용품, 약달력, 약보관함, 기저귀 및 위생관리용품, 물티슈, 방수매트, 위생매, 욕창예방용품 등 조호물품을 지급합니다.",
+      "q": "어떤 물품을 지원받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "치매환자관리지원",
   "howToApply": [
-    "방문신청"
+    "보건소(치매안심센터) 방문 신청"
   ],
   "id": "gov24-644000000219",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -48,10 +66,10 @@
   "sourceId": "644000000219",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상 : 치매안심센터에 등록된 재가(집에 거주하는)치매환자",
-    "신청 기간: 상시신청"
+    "충청남도에서 치매안심센터에 등록된 재가 치매환자를 대상으로 관리지원을 제공합니다.",
+    "인지강화·재활 용품, 조호물품 등을 지급하며 신청일 기준 최대 1년까지 제공 가능합니다.",
+    "보건소(치매안심센터) 방문을 통해 상시 신청할 수 있습니다."
   ],
   "title": "치매환자 관리지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

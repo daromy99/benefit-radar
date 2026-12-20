@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,29 @@
   "eligibility": [
     "통합복지카드를 소지한 강원특별자치도 거주 장애인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d1e92bfc9f4f239f",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "하이나비(1599-4660) 또는 하이원(1899-6804)을 통해 유선으로 신청할 수 있습니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인차량하이패스감면단말기설치지원",
   "howToApply": [
-    "직접입력"
+    "유선 신청 (하이나비 1599-4660 또는 하이원 1899-6804)"
   ],
   "id": "gov24-642000000717",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -48,10 +57,10 @@
   "sourceId": "642000000717",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: 강원특별자치도 거주 등록장애인 대상 하이패스 감면단말기 구입비 전액 무상 지원",
-    "신청 기간: 상시신청"
+    "강원특별자치도 거주 등록장애인을 대상으로 하이패스 감면단말기 구입비를 전액 무상 지원합니다.",
+    "통합복지카드를 소지한 강원특별자치도 거주 장애인이 신청할 수 있습니다.",
+    "상시신청으로 진행되며 유선으로 신청 가능합니다."
   ],
   "title": "장애인 차량 하이패스 감면단말기 설치 지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

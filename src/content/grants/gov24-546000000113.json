@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 함양군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,25 +14,39 @@
     "headline": "○ 주민등록상 함양군에 거주하는 만 40세 이상 고혈압·당뇨·이상지질혈증 환자에게 안질환검진 제공"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "주민등록상 함양군에 거주하는 40세 이상 고혈압, 당뇨, 이상지질혈증 환자",
-    "연 1회 지원"
+  "documents": [
+    "만성질환 합병증 검진 신청서 및 개인정보 제공 동의서",
+    "고혈압, 당뇨, 이상지질혈증 진단을 증명할 수 있는 진료확인서, 처방전 등",
+    "처방전·진단서·소견서 중 1부",
+    "신분증"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "주민등록상 함양군에 거주하는 만 40세 이상 고혈압, 당뇨, 이상지질혈증 환자"
+  ],
+  "enrichedHash": "ba8002a0bb50719e",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "연 1회 지원 및 제공됩니다.",
+      "q": "지원 횟수는 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "만성질환합병증검진지원",
   "howToApply": [
-    "방문신청"
+    "온라인 신청: 불가",
+    "협약기관(병원) 방문신청 (기타: 함양안과)"
   ],
   "id": "gov24-546000000113",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -49,10 +63,10 @@
   "sourceId": "546000000113",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 함양군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 주민등록상 함양군에 거주하는 만 40세 이상 고혈압·당뇨·이상지질혈증 환자에게 안질환검진 제공",
-    "신청 기간: 상시신청"
+    "경상남도 함양군은 만성질환 합병증 검진 지원사업을 상시 신청받습니다.",
+    "함양군에 거주하는 만 40세 이상 고혈압, 당뇨, 이상지질혈증 환자에게 안질환검진을 연 1회 제공합니다.",
+    "협약기관인 함양안과에 방문하여 신청할 수 있습니다."
   ],
   "title": "만성질환 합병증 검진 지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

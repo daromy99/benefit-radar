@@ -1,10 +1,10 @@
 {
   "agency": "경기도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,24 +14,40 @@
     "headline": "○ 악취·파리 문제 해소 및 축산환경 개선을 위해 축산농가에는 파리 천적벌과 수분조절재(톱밥·왕겨·피트모스), "
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "축산농가 및 축분비료공장"
+  "documents": [
+    "견적서",
+    "계약서",
+    "공급확인서",
+    "세금계산서",
+    "입금내역서 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "축산농가",
+    "축분비료공장"
+  ],
+  "enrichedHash": "09d9876c9990dbdd",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "시군 축산담당으로 문의하시기 바랍니다.",
+      "q": "자세한 사항은 어디로 문의해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "축산환경개선지원",
   "howToApply": [
-    "방문신청"
+    "시군 축산담당부서 방문 신청"
   ],
   "id": "gov24-641000000169",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -48,10 +64,10 @@
   "sourceId": "641000000169",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 악취·파리 문제 해소 및 축산환경 개선을 위해 축산농가에는 파리 천적벌과 수분조절재(톱밥·왕겨·피트모스), ",
-    "신청 기간: 상시신청"
+    "경기도에서 축산농가와 축분비료공장을 대상으로 축산환경개선 지원사업을 상시 신청받습니다.",
+    "축산농가에는 파리 천적벌, 수분조절재, 환경개선제를 공급하고 축분비료공장에는 톱밥을 지원합니다.",
+    "신청방법은 시군 축산담당부서로 방문하여 신청할 수 있습니다."
   ],
   "title": "축산환경개선 지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경기도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,27 +14,39 @@
     "headline": "○ 자살고위험군 치료비 지원"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "자살고위험군 치료비 지원",
-    "경기도민, 센터에 등록된 회원",
-    "자살시도력 있는 경우, 자타해 위험 높은 경우",
-    "※ 신청 및 자세한 문의는 주소지 관할 경기도 내 자살예방센터를 통해 확인 후 도움 받으시길 바랍니다."
+  "documents": [
+    "https://www.mentalhealth.or.kr/Community_N/Notice/read.asp?id=32849"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "경기도민, 센터에 등록된 회원",
+    "자살시도력이 있는 경우",
+    "자타해 위험이 높은 경우",
+    "경기도민 중 자살시도자 및 자살 고위험군"
+  ],
+  "enrichedHash": "d152f467f178eb66",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "연 40만원입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "자살고위험군치료비지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청 (시군 자살예방센터)",
+    "주소지 관할 경기도 내 자살예방센터를 통해 확인 후 신청"
   ],
   "id": "gov24-641000000156",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -51,10 +63,10 @@
   "sourceId": "641000000156",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 자살고위험군 치료비 지원",
-    "신청 기간: 상시신청"
+    "경기도민 중 자살고위험군을 대상으로 치료비를 지원합니다.",
+    "지원 내용은 자살시도로 인한 입원비 및 진료비 등으로 연 40만원입니다.",
+    "상시 신청이 가능하며 방문 신청으로 진행됩니다."
   ],
   "title": "자살고위험군 치료비 지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

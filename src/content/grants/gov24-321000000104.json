@@ -1,9 +1,9 @@
 {
   "agency": "서울특별시 서초구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
     "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
@@ -14,24 +14,35 @@
     "headline": "○ 만 15세 이상 진료를 원하는 시민에게 양·한방 진료, 의료서비스 제공"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신분증(주민등록증, 건강보험증, 운전면허증, 여권, 모바일신분증 중 하나)"
+  ],
   "eligibility": [
     "만 15세 이상 시민"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "979399f710cf35e0",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "고혈압, 당뇨, 고지혈증 진료 및 처방증 발행, 금연약 처방, 성병검사, 당화혈색소 검사 등을 지원합니다.",
+      "q": "어떤 진료와 의료서비스를 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "양한방진료지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 보건소 방문"
   ],
   "id": "gov24-321000000104",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -48,10 +59,10 @@
   "sourceId": "321000000104",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 서초구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 만 15세 이상 진료를 원하는 시민에게 양·한방 진료, 의료서비스 제공",
-    "신청 기간: 상시신청"
+    "서울특별시 서초구에서 양·한방 진료 지원 사업을 상시 신청받습니다.",
+    "만 15세 이상 진료를 원하는 시민에게 양·한방 진료와 의료서비스를 제공합니다.",
+    "거주지 관할 보건소에 방문하여 신청할 수 있습니다."
   ],
   "title": "양·한방 진료 지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

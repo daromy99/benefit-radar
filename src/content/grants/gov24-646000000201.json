@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,29 @@
   "eligibility": [
     "한육우, 젖소, 돼지, 닭, 오리, 메추리, 사슴, 흑염소, 말 사육 축산농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5706cae17dda8dae",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "지원단가는 12만원/set이며, 지원한도는 180만원/호(보조 80%, 자담 20%)입니다.",
+      "q": "지원 금액과 조건은 어떻게 되나요?"
+    },
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "친환경천적이용해충구제지원",
   "howToApply": [
-    "방문신청"
+    "해당 시·군 축산부서 문의 및 방문 신청"
   ],
   "id": "gov24-646000000201",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -49,10 +58,10 @@
   "sourceId": "646000000201",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 축사 내 파리 등 해충 구제로 깨끗한 사육환경 조성",
-    "신청 기간: 상시신청"
+    "축사 내 파리 등 해충 구제로 깨끗한 사육환경을 조성하는 지원사업입니다.",
+    "한육우, 젖소, 돼지, 닭, 오리, 메추리, 사슴, 흑염소, 말 사육 축산농가를 대상으로 합니다.",
+    "신청 기간은 상시신청이며, 해당 시·군 축산부서에 방문하여 신청할 수 있습니다."
   ],
   "title": "친환경 천적이용 해충구제 지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

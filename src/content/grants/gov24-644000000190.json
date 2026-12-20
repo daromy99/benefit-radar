@@ -1,10 +1,10 @@
 {
   "agency": "충청남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,24 +14,26 @@
     "headline": "○ 지원대상 : 도내 쌀 생산 농업인, 영농법인, 생산자단체 등"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "도내 쌀 생산 농업인, 영농법인, 생산자단체 등"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "273c6aae4deef67d",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "식량작물생산비절감지원",
   "howToApply": [
-    "방문신청"
+    "소재지 읍면동 행정복지센터 방문 신청"
   ],
   "id": "gov24-644000000190",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -48,10 +50,10 @@
   "sourceId": "644000000190",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상 : 도내 쌀 생산 농업인, 영농법인, 생산자단체 등",
-    "신청 기간: 상시신청"
+    "충청남도는 쌀 생산 농업인, 영농법인, 생산자단체 등을 대상으로 식량작물 생산비 절감 지원사업을 진행합니다.",
+    "볏짚환원, 벼 공동육묘장 지원, 농기자재 지원, 생산장비 자율사업 등을 지원합니다.",
+    "신청은 소재지 읍면동 행정복지센터를 방문하여 상시로 할 수 있습니다."
   ],
   "title": "식량작물 생산비 절감 지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

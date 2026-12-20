@@ -1,10 +1,10 @@
 {
   "agency": "울산광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,32 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "관내 주소지인 예비부모, 임산부"
+    "관내 주소지인 예비부모",
+    "관내 주소지인 임산부 (임신 12주 이내 임신부)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "790658a9d09c3fb3",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "임신 12주 이내 임신부 및 예비부모를 대상으로 빈혈, 매독, 에이즈, B형간염 등의 혈액검사를 지원하며 보건소별로 상이할 수 있습니다.",
+      "q": "어떤 검사를 지원받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "모자보건임산부건강검진지원",
   "howToApply": [
-    "방문신청"
+    "관할 보건소 방문신청"
   ],
   "id": "gov24-631000000127",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -50,10 +60,10 @@
   "sourceId": "631000000127",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "울산광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: 임신 12주 이내 임신부 및 예비부모 대상으로 혈액검사 지원(빈혈, 매독, 에이즈, B형간염 등 보건소별 상이)",
-    "신청 기간: 상시신청"
+    "울산광역시에서 관내 주소지를 둔 예비부모와 임산부를 대상으로 임신 12주 이내 혈액검사를 지원합니다.",
+    "지원 내용에는 빈혈, 매독, 에이즈, B형간염 등이 포함되며 보건소별로 상이할 수 있습니다.",
+    "신청 기간은 상시 신청이며, 관할 보건소에 방문하여 신청할 수 있습니다."
   ],
   "title": "모자보건(임산부 건강검진 지원)",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

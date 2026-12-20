@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,24 +14,29 @@
     "headline": "○ 지원대상 : 인천시 신체변형 중증장애인(영유아, 아동, 청소년, 성인)"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "장애인증 등"
+  ],
   "eligibility": [
+    "인천시 신체변형 중증장애인 (영유아, 아동, 청소년, 성인)",
     "인천시 중증장애인 척추 등 신체변형 대상자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "02166957dc0fe64c",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인이동기기자세유지기구보급",
   "howToApply": [
-    "방문신청"
+    "전화상담 (☎032-540-8941)",
+    "방문 신청"
   ],
   "id": "gov24-628000000149",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -48,10 +53,10 @@
   "sourceId": "628000000149",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상 : 인천시 신체변형 중증장애인(영유아, 아동, 청소년, 성인)",
-    "신청 기간: 상시신청"
+    "인천시는 신체변형 중증장애인을 대상으로 이동기기 및 자세유지 기구를 보급합니다.",
+    "개인별 맞춤형 기구 제작, 교부, 사후관리를 지원합니다.",
+    "신청은 상시 가능하며 전화 상담 후 방문하여 신청할 수 있습니다."
   ],
   "title": "장애인 이동기기‧자세유지 기구 보급",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

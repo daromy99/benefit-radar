@@ -1,10 +1,10 @@
 {
   "agency": "충청남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,24 +16,38 @@
     "headline": "취학전(만 0세~5세)자녀를 둔 충청남도 내 가정에 장난감, 도서, 에어바운스,돌백일상 대여 등과 같은 서비스를 제공"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "취학전(0세~만5세)자녀를 둔 충청남도 내 가정"
+  "documents": [
+    "회원가입 신청서",
+    "3개월 이내에 발부한 주민등록등본",
+    "보호자 신분증"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "취학 전(0세~만 5세) 자녀를 둔 충청남도 내 가정"
+  ],
+  "enrichedHash": "ff07e8a5c4d3ee0b",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "장난감, 도서, 에어바운스, 돌백일상 대여 등의 서비스를 제공합니다.",
+      "q": "어떤 서비스를 이용할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "키움노리운영장난감도서대여",
   "howToApply": [
-    "방문신청"
+    "'충남아이키움포털' 홈페이지 가입 후 예약",
+    "키움노리로 직접 방문하여 회원가입 신청서 작성 및 구비서류 제출"
   ],
   "id": "gov24-644000000852",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -50,10 +64,10 @@
   "sourceId": "644000000852",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도에서 안내하는 지원사업입니다.",
-    "지원 내용: 취학전(만 0세~5세)자녀를 둔 충청남도 내 가정에 장난감, 도서, 에어바운스,돌백일상 대여 등과 같은 서비스를 제공",
-    "신청 기간: 상시신청"
+    "충청남도 내 취학 전 자녀를 둔 가정을 대상으로 장난감, 도서, 에어바운스, 돌백일상 대여 서비스를 제공합니다.",
+    "상시 신청이 가능하며, '충남아이키움포털' 홈페이지 예약 후 직접 방문하여 신청할 수 있습니다.",
+    "신청 시 3개월 이내 발부한 주민등록등본과 보호자 신분증을 지참해야 합니다."
   ],
   "title": "키움노리 운영(장난감 도서 대여)",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

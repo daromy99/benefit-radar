@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 창녕군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,26 +16,42 @@
     "headline": "○ 지원내용"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "어르신 폐렴구균 백신 무료 접종 대상",
-    "만65세 이상 어르신(1961. 12. 31. 이전 출생자)",
-    "만65세 이상 폐렴23가 백신 미접종자"
+  "documents": [
+    "주민등록번호를 확인할 수 있는 신분증 등",
+    "예방접종 예진표"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "만 65세 이상 어르신 (1961. 12. 31. 이전 출생자)",
+    "만 65세 이상 폐렴 23가 백신 미접종자"
+  ],
+  "enrichedHash": "90a6a2c60182af4a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "연중 상시 접종 가능합니다.",
+      "q": "접종 기간은 언제인가요?"
+    },
+    {
+      "a": "23가 폐렴구균 백신을 접종합니다.",
+      "q": "어떤 백신을 맞게 되나요?"
+    },
+    {
+      "a": "보건소 및 보건지소, 지정 의료기관에서 접종 가능합니다.",
+      "q": "어디서 접종할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "어르신폐렴구균예방접종사업",
   "howToApply": [
-    "신청불필요"
+    "해당 서비스는 별도의 신청 없이 자격대상자에게 자동적으로 제공됩니다.",
+    "보건소, 보건지소, 지정 의료기관을 방문하여 접종을 받습니다."
   ],
   "id": "gov24-541000000131",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -52,10 +68,10 @@
   "sourceId": "541000000131",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 창녕군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원내용",
-    "신청 기간: 상시신청"
+    "경상남도 창녕군에서 만 65세 이상 어르신을 대상으로 폐렴구균 예방접종을 지원합니다.",
+    "만 65세 이상이면서 폐렴 23가 백신을 접종하지 않은 분들이 대상입니다.",
+    "연중 상시로 보건소, 보건지소, 지정 의료기관에서 무료로 접종받을 수 있습니다."
   ],
   "title": "어르신 폐렴구균 예방접종사업",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

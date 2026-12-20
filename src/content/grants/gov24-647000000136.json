@@ -1,10 +1,10 @@
 {
   "agency": "경상북도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,25 +14,37 @@
     "headline": "○ 친환경 축산물 인증비 지원"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "인증기관으로부터 유기축산물 또는 무항생제 도내축산농가, 영농조합법인",
     "도내 축산농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "3e4723c3972056b6",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "친환경 축산물 인증비 지원 및 친환경 악취저감제 지원을 받을 수 있습니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "친환경축산지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "시군구: 해당시군 축산부서 문의 및 신청"
   ],
   "id": "gov24-647000000136",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -49,10 +61,10 @@
   "sourceId": "647000000136",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 친환경 축산물 인증비 지원",
-    "신청 기간: 상시신청"
+    "경상북도에서 친환경 축산 지원사업을 상시 신청받고 있습니다.",
+    "친환경 축산물 인증비와 친환경 악취저감제를 지원합니다.",
+    "방문을 통해 해당 시군 축산부서에 문의 및 신청할 수 있습니다."
   ],
   "title": "친환경 축산 지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

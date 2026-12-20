@@ -1,10 +1,10 @@
 {
   "agency": "경기도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,24 +16,27 @@
     "headline": "○ 가구 인증 시험분석에 따라 발생하는 시험수수료 지원 - KS, KC생활용품,어린이 제품인증, 단체표준, 조달청 적격성 평가시험, 환경유해물질 방출량 시험지원 등"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "경기가구인증센터 홈페이지(www.gfcc.or.kr) 참조"
+  ],
   "eligibility": [
     "경기도 가구관련 중소기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "bfbb99148d7ea0c1",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "가구인증사업지원",
   "howToApply": [
-    "기타 온라인신청"
+    "경기가구인증센터 홈페이지(www.gfcc.or.kr) 접속",
+    "시험의뢰 바로가기"
   ],
   "id": "gov24-641000000821",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -50,10 +53,10 @@
   "sourceId": "641000000821",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 가구 인증 시험분석에 따라 발생하는 시험수수료 지원 - KS, KC생활용품,어린이 제품인증, 단체표준, 조달청 적격성 평가시험, 환경유해물질 방출량 시험지원 등",
-    "신청 기간: 상시신청"
+    "경기도 내 가구 관련 중소기업을 대상으로 가구 인증 시험수수료를 지원합니다.",
+    "KS, KC생활용품, 어린이 제품인증, 단체표준, 조달청 적격성 평가시험 등을 지원합니다.",
+    "신청기간은 상시신청으로 진행됩니다."
   ],
   "title": "가구 인증사업 지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

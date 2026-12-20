@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,9 +18,10 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "관내 거동불편 저소득 재가노인대상자, 수행기관 16개소"
+    "관내 거동불편 저소득 재가노인대상자",
+    "수행기관 16개소"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e56cdf47e6837ddf",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
@@ -29,11 +30,11 @@
     "방문신청"
   ],
   "id": "gov24-628000000127",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -50,10 +51,10 @@
   "sourceId": "628000000127",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 거동불편 저소득(기초생활수급자, 차상위계층, 독거노인 등) 노인에게 도시락을 배달하는 서비스로 수행기관에 1인당 급식비 지원",
-    "신청 기간: 상시신청"
+    "인천광역시에서 거동이 불편한 저소득 재가노인을 위해 식사 배달 서비스를 지원합니다.",
+    "수행기관에 1인당 급식비를 지원하며, 상시로 신청할 수 있습니다.",
+    "관내 거동불편 저소득 재가노인 대상자 및 수행기관 16개소를 대상으로 합니다."
   ],
   "title": "거동불편 저소득 재가노인 식사배달",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

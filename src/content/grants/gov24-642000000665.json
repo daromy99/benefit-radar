@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,24 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "도내 가축사육업 허가‧등록된 50두 이상 사육 소농가",
-    "※ 지원제외 : 구제역 등 방역규정 위반 과태료 처분 농가"
+    "도내 가축사육업 허가‧등록된 50두 이상 사육 소농가"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "enrichedHash": "d73d320517825ac6",
+  "exclusions": [
+    "구제역 등 방역규정 위반 과태료 처분 농가"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전업농가구제역백신접종시술비지원",
   "howToApply": [
-    "방문신청"
+    "해당 시군 동물방역부서 방문 신청"
   ],
   "id": "gov24-642000000665",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -49,10 +50,10 @@
   "sourceId": "642000000665",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 소 전업규모이상 사육농가에 전문요원을 통한 구제역 접종 시술 지원",
-    "신청 기간: 상시신청"
+    "강원특별자치도에서 전업농가 구제역백신접종시술비를 지원합니다.",
+    "도내 가축사육업 허가 및 등록된 50두 이상 사육 소농가를 대상으로 합니다.",
+    "해당 시군 동물방역부서에 방문하여 상시 신청할 수 있습니다."
   ],
   "title": "전업농가 구제역백신접종시술비 지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

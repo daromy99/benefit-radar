@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,23 +17,36 @@
   "documents": [],
   "eligibility": [
     "전남광주통합특별시 난임여성 중 난임시술 건강보험 적용 횟수 종료자",
-    "건강보험 적용 횟수 : 체외수정(신선배아 , 동결배아) 20회, 인공수정 5회",
+    "체외수정(신선배아, 동결배아) 20회, 인공수정 5회의 건강보험 적용 횟수를 소진한 자",
     "신청일 기준 주민등록상 1년 이상 거주 난임 여성"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "cb7af2920c7a19ea",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "소득별·시술별로 난임시술비가 차등 지원되며 최대 20~150만원입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "연 최대 4회 지원됩니다.",
+      "q": "지원 횟수는 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "난임부부확대지원",
   "howToApply": [
-    "방문신청"
+    "관할 보건소 방문"
   ],
   "id": "gov24-629000000158",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -51,10 +64,10 @@
   "sourceId": "629000000158",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 난임시술비 추가 지원 : 연 최대 4회, 소득별·시술별 난임시술비 차등 지원",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시 난임부부 확대 지원 사업입니다.",
+    "난임시술 건강보험 적용 횟수 종료자를 대상으로 연 최대 4회의 난임시술비를 추가 지원합니다.",
+    "관할 보건소를 통해 방문 신청할 수 있습니다."
   ],
   "title": "난임부부 확대 지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

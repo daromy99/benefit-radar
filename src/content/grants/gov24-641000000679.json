@@ -1,10 +1,10 @@
 {
   "agency": "경기도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,24 +16,37 @@
     "headline": "○ 사업내용 : AI상담원이 주1회(약 3분) 말벗서비스 제공"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신청서(개인정보 활용 동의서)",
+    "신분증(주소) 확인"
+  ],
   "eligibility": [
     "도내 안부확인이 필요한 65세 이상 노인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5ae9a74385a8e808",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "AI상담원이 주1회(약 3분) 말벗서비스를 제공하며, 전담인력의 통화내용 모니터링 및 위기징후 감지 시 직접상담, 미수신자 및 복지서비스 필요 시 시군을 연계합니다.",
+      "q": "지원 내용이 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "ai노인말벗서비스",
   "howToApply": [
-    "방문신청"
+    "주민등록 주소지 행정복지센터 신청",
+    "경기도 누구나돌봄 플랫폼(AI노인말벗 서비스) 온라인 신청(https://www.gg.go.kr/ggcare/hmpg/main.do)"
   ],
   "id": "gov24-641000000679",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -50,10 +63,10 @@
   "sourceId": "641000000679",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 사업내용 : AI상담원이 주1회(약 3분) 말벗서비스 제공",
-    "신청 기간: 상시신청"
+    "경기도는 도내 안부확인이 필요한 65세 이상 노인을 대상으로 AI 노인말벗서비스를 제공합니다.",
+    "AI상담원이 주 1회 약 3분 동안 말벗 서비스를 제공하며, 위기 징후 감지 시 전담인력이 직접 상담을 진행합니다.",
+    "주민등록 주소지 행정복지센터를 방문하거나 경기도 누구나돌봄 플랫폼을 통해 상시 신청할 수 있습니다."
   ],
   "title": "경기도 AI 노인말벗서비스",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

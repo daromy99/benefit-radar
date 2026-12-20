@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,26 +16,38 @@
     "headline": "○ 결식 우려 거동불편 노인에게 식사 및 밑반찬 배달 무료급식 제공"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "(경로식당) 60세이상 저소득 노인",
-    "(식사배달) 65세이상 거동불편노인",
-    "(밑반찬배달) 65세이상 거동불편 노인 중 가정에서 조리가능한 자"
+  "documents": [
+    "거주지 관할구청 담당부서 또는 구군별 지정한 노인무료 급식기관에 관련 구비서류 문의"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "경로식당: 60세 이상 저소득 노인",
+    "식사배달: 65세 이상 거동불편 노인",
+    "밑반찬배달: 65세 이상 거동불편 노인 중 가정에서 조리가 가능한 자"
+  ],
+  "enrichedHash": "7688497e4308ca9f",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "거주지 관할 구청에 문의하여 지원 가능한 급식기관 및 신청방법 안내를 받아 방문 신청합니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "노인급식지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 구청에 문의",
+    "지원 가능한 급식기관 및 신청방법 안내를 받아 신청"
   ],
   "id": "gov24-626000000128",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -52,10 +64,10 @@
   "sourceId": "626000000128",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 결식 우려 거동불편 노인에게 식사 및 밑반찬 배달 무료급식 제공",
-    "신청 기간: 상시신청"
+    "결식 우려가 있는 거동불편 노인 등에게 무료로 식사 및 밑반찬 배달을 지원합니다.",
+    "신청 기간은 상시신청입니다.",
+    "거주지 관할 구청에 방문하여 신청할 수 있습니다."
   ],
   "title": "노인급식지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

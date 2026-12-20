@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,32 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "부산시 등록장애인 중 장애인보조기기 이용자(소득별 차등지원)"
+    "부산시 등록장애인 중 장애인보조기기 이용자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "856966b93b30f816",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "연간/인당 40만원 이내 수리비가 소득별로 차등 지원됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "주민등록상 주소지 관할 장애인 보조기기 수리지원 사업수행기관으로 유선 또는 방문 신청할 수 있습니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인보조기기수리지원",
   "howToApply": [
-    "방문신청||직접입력"
+    "주민등록상 주소지 관할 장애인 보조기기 수리지원 사업수행기관 확인",
+    "유선 또는 방문을 통한 신청"
   ],
   "id": "gov24-626000000120",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -48,10 +58,10 @@
   "sourceId": "626000000120",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상 : 부산시 등록장애인",
-    "신청 기간: 상시신청"
+    "부산시 등록장애인 중 장애인보조기기 이용자를 대상으로 수리 비용을 지원합니다.",
+    "연간 및 인당 40만원 이내의 수리비를 소득 수준에 따라 차등 지원합니다.",
+    "주민등록상 주소지 관할 사업수행기관에 유선 또는 방문으로 상시 신청할 수 있습니다."
   ],
   "title": "장애인보조기기 수리 지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

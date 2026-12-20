@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 무주군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,24 +14,34 @@
     "headline": "과수 개화기 안정생산을 위한 정형과 생산율 향상 자재 지원"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "영농조합 등 단체, 관내 농업인(농업경영체 등록)"
+  "documents": [
+    "농업경영체등록확인서",
+    "단체 신청자 명단"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "영농조합 등 단체",
+    "관내 농업인(농업경영체 등록)"
+  ],
+  "enrichedHash": "1205ad2296d24e34",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "사과 인공수분 자재, 복숭아 인공수분 자재, 과수 수정벌통 자재를 지원받을 수 있습니다.",
+      "q": "어떤 자재를 지원받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "과수안전결실관리시범사업안내",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "주민센터 방문 신청",
+    "서면 신청(사업단체 제출)"
   ],
   "id": "gov24-474000000131",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": "2027-01-21",
     "kind": "fixed",
@@ -48,10 +58,10 @@
   "sourceId": "474000000131",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 무주군에서 안내하는 지원사업입니다.",
-    "지원 내용: 과수 개화기 안정생산을 위한 정형과 생산율 향상 자재 지원",
-    "신청 기간: 2026.12.20.~ 2027. 1. 21."
+    "과수 개화기 안정생산을 위한 정형과 생산율 향상 자재를 지원합니다.",
+    "신청 기간은 2026년 12월 20일부터 2027년 1월 21일까지입니다.",
+    "방문 또는 서면을 통해 주민센터나 사업단체에 신청할 수 있습니다."
   ],
   "title": "과수 안전결실 관리 시범사업 안내",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경상북도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -21,20 +21,21 @@
     "조사료전문단지조성 사업자로 선정된 농업경영체 및 생산자 단체",
     "벼재배농가 및 생산자단체"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "0186391dd0005828",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "조사료생산지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "시군구: 해당시군 축산부서 문의 및 신청"
   ],
   "id": "gov24-647000000116",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -51,10 +52,10 @@
   "sourceId": "647000000116",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 조사료전문단지 육성",
-    "신청 기간: 상시신청"
+    "경상북도에서 조사료생산지원 사업을 상시신청으로 진행합니다.",
+    "조사료전문단지조성 사업자로 선정된 농업경영체, 생산자 단체, 벼재배농가가 지원대상입니다.",
+    "조사료전문단지 육성과 벼재배농가 사료작물 지원을 내용으로 합니다."
   ],
   "title": "조사료생산지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

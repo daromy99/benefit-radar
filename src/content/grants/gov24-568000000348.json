@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 당진시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,32 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "당진시에 주민등록이 되어 있는 모든 시민(등록된 외국인 포함)"
+    "당진시에 주민등록이 되어 있는 모든 시민",
+    "등록된 외국인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "2373741210297383",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "폭발, 화재, 붕괴, 산사태 사망 2,000만원, 사회재난 사망(감염병 제외) 2,000만원, 자연재해 사망(일사병, 열사병 포함) 2,000만원 등이 있습니다.",
+      "q": "어떤 지원 내용이 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "시민안전보험안내",
   "howToApply": [
-    "방문신청"
+    "당진시청 안전총괄과 방문 접수 또는 보험회사 팩스 직접 접수"
   ],
   "id": "gov24-568000000348",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -48,10 +58,10 @@
   "sourceId": "568000000348",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 당진시에서 안내하는 지원사업입니다.",
-    "지원 내용: 폭발,화재,붕괴,산사태 사망 2,000만원",
-    "신청 기간: 상시신청"
+    "당진시는 주민등록이 되어 있는 모든 시민과 등록된 외국인을 대상으로 시민안전보험을 안내합니다.",
+    "폭발, 화재, 붕괴, 산사태, 사회재난, 자연재해 등으로 인한 사망 및 후유장해 등을 지원합니다.",
+    "신청은 당진시청 안전총괄과 방문 접수 또는 보험회사 팩스 직접 접수를 통해 상시 가능합니다."
   ],
   "title": "당진시 시민안전보험 안내",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

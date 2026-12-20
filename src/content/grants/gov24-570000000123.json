@@ -1,10 +1,10 @@
 {
   "agency": "경기도 여주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,25 +16,29 @@
     "headline": "○ 목욕비 및 이미용비 지원('24년 4월부터 이미용비 확대 시행)"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "여주시에 주민등록을 두고 거주하는 만 75세 이상 목욕비 및 이미용비 지원 희망 어르신",
-    "※ 노인의료복지시설 등으로부터 목욕 및 이미용 서비스를 무료로 제공받는 자 제외"
+  "documents": [
+    "본인신청 : 신분증, 신청서",
+    "대리신청 : 신청서, 위임장, 신청인의 신분증 및 도장, 대리인의 신분증"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "eligibility": [
+    "여주시에 주민등록을 두고 거주하는 만 75세 이상 목욕비 및 이미용비 지원 희망 어르신"
+  ],
+  "enrichedHash": "b48ae1ded141d02f",
+  "exclusions": [
+    "노인의료복지시설 등으로부터 목욕 및 이미용 서비스를 무료로 제공받는 자"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "고령노인목욕비및이미용비지원",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 읍·면·동 주민센터 방문"
   ],
   "id": "gov24-570000000123",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -51,10 +55,10 @@
   "sourceId": "570000000123",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 여주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 목욕비 및 이미용비 지원('24년 4월부터 이미용비 확대 시행)",
-    "신청 기간: 상시신청"
+    "여주시는 만 75세 이상 어르신을 대상으로 목욕비 및 이미용비를 지원합니다.",
+    "여주사랑카드로 연 최대 84천원이 지원됩니다.",
+    "상시로 주소지 관할 읍·면·동 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "고령노인 목욕비 및 이미용비 지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

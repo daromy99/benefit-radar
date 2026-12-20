@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,24 +14,39 @@
     "headline": "○ 부부 모두 도내 6개월 이상 주민등록을 둔 난임부부 또는 여성으로 정부형 난임 시술비 정부 지원 제외자에게 난임 시술비 1회당 30~150만원 지원(횟수제한 없음)"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "부부 모두 도내 6개월 이상 주민등록을 둔 난임부부 또는 여성으로 정부형 난임 시술비 정부 지원 제외자(건강보험 적용횟수 종료자)"
+  "documents": [
+    "전남형 난임치료 지원신청서",
+    "난임진단서 원본",
+    "부부 모두의 건강보험증 사본",
+    "주민등록등본(부부 세대분리 시 가족관계증명서 추가)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "부부 모두 도내 6개월 이상 주민등록을 둔 난임부부 또는 여성",
+    "정부형 난임 시술비 정부 지원 제외자(건강보험 적용횟수 종료자)"
+  ],
+  "enrichedHash": "8921db30f56f921b",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "횟수 제한 없음",
+      "q": "지원 횟수 제한이 있나요?"
+    },
+    {
+      "a": "상시신청",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "난임부부시술비지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 보건소 방문"
   ],
   "id": "gov24-646000000188",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -49,10 +64,10 @@
   "sourceId": "646000000188",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 부부 모두 도내 6개월 이상 주민등록을 둔 난임부부 또는 여성으로 정부형 난임 시술비 정부 지원 제외자에게 난임 시술비 1회당 30~150만원 지원(횟수제한 없음)",
-    "신청 기간: 상시신청"
+    "부부 모두 도내 6개월 이상 주민등록을 둔 난임부부 또는 여성으로 정부형 난임 시술비 정부 지원 제외자에게 지원합니다.",
+    "난임 시술비 1회당 30~150만원을 지원하며 횟수 제한은 없습니다.",
+    "신청은 상시 가능하며 거주지 관할 보건소에 방문하여 신청할 수 있습니다."
   ],
   "title": "전남형 난임부부 시술비 지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

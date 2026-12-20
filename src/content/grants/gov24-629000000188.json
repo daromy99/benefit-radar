@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,24 +16,26 @@
     "headline": "○ 사업목적 : 가정형편이 어렵거나 부득이한 사정으로 식사를 거를 우려가 있는 노인들에게 무료로 식사를 제공하여 기본적 영양보장 및 복지 증진 도모"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "만60세이상 기초수급자, 차상위계층, 저소득 독거노인 등 결식우려노인 지원"
+  "documents": [
+    "지원대상 증빙서류(기초수급자 증명서 등)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "만 60세 이상 기초수급자, 차상위계층, 저소득 독거노인 등 결식우려노인"
+  ],
+  "enrichedHash": "27fe1a0d0b78b127",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "결식우려노인무료급식지원",
   "howToApply": [
-    "방문신청"
+    "해당 자치구 및 주민센터, 무료급식기관 방문 신청"
   ],
   "id": "gov24-629000000188",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -51,10 +53,10 @@
   "sourceId": "629000000188",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 사업목적 : 가정형편이 어렵거나 부득이한 사정으로 식사를 거를 우려가 있는 노인들에게 무료로 식사를 제공하여 기본적 영양보장 및 복지 증진 도모",
-    "신청 기간: 상시신청"
+    "결식우려노인무료급식지원 사업은 가정형편 등으로 식사를 거를 우려가 있는 노인에게 무료 식사를 제공합니다.",
+    "만 60세 이상 기초수급자, 차상위계층, 저소득 독거노인 등이 지원 대상입니다.",
+    "상시로 해당 자치구, 주민센터, 무료급식기관을 방문하여 신청할 수 있습니다."
   ],
   "title": "결식우려노인무료급식지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

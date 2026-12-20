@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 함안군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,24 +14,28 @@
     "headline": "○ 관내 중증장애인 대상 치과진료비(틀니,임플란트, 보철, 레진 시술비 및 틀니 사후관리비) 지원"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "복지카드",
+    "의료급여 수급자 증명서"
+  ],
   "eligibility": [
     "함안군에 거주 중인 중증장애인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "0be0c53d717333c2",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인의치보철지원",
   "howToApply": [
-    "방문신청"
+    "보건소로 장애인 의치보철 지원사업 신청접수"
   ],
   "id": "gov24-540000000113",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -48,10 +52,10 @@
   "sourceId": "540000000113",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 함안군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 관내 중증장애인 대상 치과진료비(틀니,임플란트, 보철, 레진 시술비 및 틀니 사후관리비) 지원",
-    "신청 기간: 상시신청"
+    "함안군은 관내 중증장애인을 대상으로 치과진료비를 지원합니다.",
+    "지원 항목은 틀니, 임플란트, 보철, 레진 시술비 및 틀니 사후관리비입니다.",
+    "신청은 상시 가능하며 보건소로 접수하면 됩니다."
   ],
   "title": "장애인 의치보철 지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

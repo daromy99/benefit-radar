@@ -1,10 +1,10 @@
 {
   "agency": "경기도 광주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,24 +14,43 @@
     "headline": "○ 치매환자 조호물품 제공"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "치매안심센터에 등록된 치매환자(시설입소자 제외)"
+  "documents": [
+    "대상자 및 신청자 신분증",
+    "가족관계증명서",
+    "치매진단서 또는 처방전",
+    "조호물품 지원 신청서",
+    "장기요양등급 인정서 (기저귀 신청 시)",
+    "수급자 증명서 또는 차상위계층 확인서 (자격 해당 시)"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "eligibility": [
+    "치매안심센터에 등록된 치매환자"
+  ],
+  "enrichedHash": "e42ee269a30bd029",
+  "exclusions": [
+    "시설입소자"
+  ],
+  "faq": [
+    {
+      "a": "장기요양등급 인정자만 해당됩니다.",
+      "q": "기저귀 지원은 누가 받을 수 있나요?"
+    },
+    {
+      "a": "자격 증명 시 연 1회 제공됩니다 (신청자에 한함).",
+      "q": "기초생활수급자 및 차상위계층의 조호물품 제공 주기는 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "치매환자조호물품제공",
   "howToApply": [
-    "방문신청"
+    "사전 유선 문의 (031-760-8725)",
+    "방문 신청"
   ],
   "id": "gov24-554000000126",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -48,10 +67,10 @@
   "sourceId": "554000000126",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 광주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 치매환자 조호물품 제공",
-    "신청 기간: 상시신청"
+    "치매안심센터에 등록된 치매환자에게 돌봄에 필요한 각종 조호물품을 최초 1회 제공합니다.",
+    "기저귀는 장기요양등급 인정자만 해당되며, 기초생활수급자 및 차상위계층은 자격 증명 시 연 1회 제공됩니다.",
+    "신청 전 유선 문의 후 방문하여 신청할 수 있습니다."
   ],
   "title": "치매환자 조호물품 제공",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

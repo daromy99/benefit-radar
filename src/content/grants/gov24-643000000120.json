@@ -1,10 +1,10 @@
 {
   "agency": "충청북도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,25 +18,25 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "도내 주소를 둔 치매환자로 아래사항 충족",
-    "중위소득 140%이하",
+    "도내 주소를 둔 치매환자",
+    "중위소득 140% 이하",
     "치매진단을 받고 치매안심센터에 등록된 자",
-    "노인장기요양등급 신청대기자 또는 인지지원등급 판정을 받은자"
+    "노인장기요양등급 신청대기자 또는 인지지원등급 판정을 받은 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "3a8375afff827807",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "치매환자돌봄재활지원",
   "howToApply": [
-    "방문신청"
+    "보건소 치매안심센터 방문상담 신청"
   ],
   "id": "gov24-643000000120",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -53,10 +53,10 @@
   "sourceId": "643000000120",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 치매환자에 대한 주간보호, 방문요양, 단기보호 서비스 일부 지원",
-    "신청 기간: 상시신청"
+    "충청북도에서 치매환자를 위한 주간보호, 방문요양, 단기보호 서비스 일부를 지원합니다.",
+    "도내 주소를 두고 중위소득 140% 이하이면서 치매진단을 받고 센터에 등록된 분 등이 신청할 수 있습니다.",
+    "보건소 치매안심센터를 방문하여 상담 후 신청하실 수 있습니다."
   ],
   "title": "치매환자 돌봄재활 지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

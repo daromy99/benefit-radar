@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,24 +14,27 @@
     "headline": "○ 단체급식소, 도시락배달, 급식카드 등을 이용한 급식지원"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "급식신청서",
+    "기타 대상자선정을 위한 증빙자료 등"
+  ],
   "eligibility": [
     "저소득층 결식우려 아동"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "2e7c10fa37bd8e4b",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "결식아동급식지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터 방문 신청"
   ],
   "id": "gov24-611000000150",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -48,10 +51,10 @@
   "sourceId": "611000000150",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 단체급식소, 도시락배달, 급식카드 등을 이용한 급식지원",
-    "신청 기간: 상시신청"
+    "서울특별시에서 저소득층 결식우려 아동을 대상으로 급식지원을 상시 접수합니다.",
+    "단체급식소, 도시락배달, 급식카드 등을 통해 급식을 지원합니다.",
+    "거주지 관할 읍면동 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "결식 아동 급식지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,33 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "외로움을 느끼는 일반 시민, 고립 당사자 및 가족·이웃 등"
+    "외로움을 느끼는 일반 시민",
+    "고립 당사자 및 가족·이웃 등"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "0f5c0b73414adb38",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "24시간 365일 언제나 이용할 수 있습니다.",
+      "q": "언제 이용할 수 있나요?"
+    },
+    {
+      "a": "외로움 대화 및 서비스 연계를 위한 기초 상담, 접수·대화, 상담·연계, 위기·대응 서비스를 받을 수 있습니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "외로움안녕120",
   "howToApply": [
-    "직접입력"
+    "다산콜센터 120으로 전화 연결 후 ARS 안내에 따라 5번 누르기",
+    "외로움안녕120 카카오톡 채널 이용"
   ],
   "id": "gov24-611000019639",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -48,10 +59,10 @@
   "sourceId": "611000019639",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 이용방법 : 다산콜센터 120으로 전화 연결 후 ARS 안내에 따라 5번 누르면 외로움안녕120으로 연결",
-    "신청 기간: 상시신청"
+    "외로움을 느끼는 일반 시민, 고립 당사자 및 가족·이웃 등을 위한 외로움안녕120 사업입니다.",
+    "24시간 365일 언제나 외로움 대화 및 서비스 연계를 위한 기초 상담 등을 지원합니다.",
+    "신청 기간은 상시신청이며, 다산콜센터 120 또는 카카오톡 채널을 통해 이용할 수 있습니다."
   ],
   "title": "외로움안녕120",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

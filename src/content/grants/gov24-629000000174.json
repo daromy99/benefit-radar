@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,27 +14,41 @@
     "headline": "○ 지원내용 : 저소득층 가정 아동들이 건강하게 자랄 수 있도록 급식을 지원하여 결식예방 및 성장기 아동의 정상적인 신체발달 도모"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "급식신청서",
+    "기타 대상자 선정을 위한 증빙자료"
+  ],
   "eligibility": [
-    "지원대상 : 18세 미만 (미)취학 아동",
+    "18세 미만 (미)취학 아동",
     "결식우려가 있는 수급자·차상위·한부모 가정 등 저소득층 아동",
     "교사, 사회복지사, 통장 등에 의하여 결식 또는 결식우려가 발견되는 아동",
     "지역아동센터 등 아동복지프로그램 이용아동 등"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "3f2dc1086c035303",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "1식당 10,000원이며, 지역아동센터는 1식당 9,000원입니다.",
+      "q": "지원 단가는 얼마인가요?"
+    },
+    {
+      "a": "아동급식카드 발급, 도시락 배달, 지역아동센터 이용 방법이 있습니다.",
+      "q": "지원 방법에는 어떤 것이 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "토공휴일결식아동급식",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인 신청: 복지로(http://www.bokjiro.go.kr)",
+    "방문 신청: 거주지 관할 읍면동 주민센터에 방문",
+    "기타: 우편 신청"
   ],
   "id": "gov24-629000000174",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -52,10 +66,10 @@
   "sourceId": "629000000174",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원내용 : 저소득층 가정 아동들이 건강하게 자랄 수 있도록 급식을 지원하여 결식예방 및 성장기 아동의 정상적인 신체발달 도모",
-    "신청 기간: 상시신청"
+    "저소득층 가정 아동들의 결식 예방과 정상적인 신체발달을 위해 토·공휴일 급식을 지원합니다.",
+    "18세 미만 (미)취학 아동 중 결식우려가 있는 수급자·차상위·한부모 가정 아동 등을 지원합니다.",
+    "상시 신청이 가능하며 아동급식카드 발급, 도시락 배달, 지역아동센터 이용 등으로 지원됩니다."
   ],
   "title": "토ㆍ공휴일 결식 아동급식",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,24 +14,41 @@
     "headline": "○ 정기적립식 : “「희망찬 미래로」가계우대 정기적금” (우대금리 적용 기간 최대 3년)"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "통장 개설 신청서",
+    "신분증"
+  ],
   "eligibility": [
     "차상위계층"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "1fa1d8ebc650e438",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "정기적립식(희망찬 미래로 가계우대 정기적금) 또는 자유적립식(희망찬 미래로 부산사랑 자유적금) 상품에 일반 고시 금리에 연 3% 추가 금리가 적용됩니다.",
+      "q": "어떤 혜택을 받을 수 있나요?"
+    },
+    {
+      "a": "신청인 주소지 읍면동 행정복지센터에서 자격을 확인받은 후 부산은행 전 지점에 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "차상위계층특별우대통장",
   "howToApply": [
-    "방문신청"
+    "신청인 주소지 읍면동 행정복지센터에서 법정 차상위계층 자격 확인",
+    "통장 개설 신청서 및 신분증 지참하여 부산은행 전 지점 방문 후 신청"
   ],
   "id": "gov24-626000000658",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -48,10 +65,10 @@
   "sourceId": "626000000658",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 정기적립식 : “「희망찬 미래로」가계우대 정기적금” (우대금리 적용 기간 최대 3년)",
-    "신청 기간: 상시신청"
+    "부산광역시에서 차상위계층을 대상으로 특별우대 통장 가입을 지원합니다.",
+    "정기적금과 자유적금 상품에 일반 고시 금리 대비 연 3%의 추가 우대금리가 적용됩니다.",
+    "신청을 원하시는 분은 주소지 읍면동 행정복지센터에서 자격 확인 후 부산은행을 방문하여 신청할 수 있습니다."
   ],
   "title": "차상위계층 특별우대 통장",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

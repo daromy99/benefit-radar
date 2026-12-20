@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,20 +20,21 @@
   "eligibility": [
     "군·구별 재활용품 수집 노인 및 장애인 지원 신청자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a988bcba1676c6b6",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "재활용품수집노인및장애인안전장비지원",
   "howToApply": [
-    "방문신청"
+    "주민센터 방문 신청",
+    "지원신청서 작성하여 읍면동(행정복지센터) 신청"
   ],
   "id": "gov24-628000000164",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -50,10 +51,10 @@
   "sourceId": "628000000164",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 안전보호 장구(조끼, 장갑, 방한용품) 등 필요 물품 지원",
-    "신청 기간: 상시신청"
+    "인천광역시에서 재활용품을 수집하는 노인과 장애인을 대상으로 안전장비를 지원합니다.",
+    "안전보호 장구인 조끼, 장갑, 방한용품 등 필요 물품을 지원합니다.",
+    "신청 기간은 상시 신청이며, 방문을 통해 접수할 수 있습니다."
   ],
   "title": "재활용품수집 노인 및 장애인 안전장비 지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "충청북도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,25 +14,35 @@
     "headline": "○ 사슴개량(인공수정) 사업"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "사슴개량(인공수정) 사업",
-    "지원대상 : 엘크사슴 사육농가"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "엘크사슴 사육농가"
+  ],
+  "enrichedHash": "a6d57ee00d776695",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "인공수정 시술료 및 정액지원을 하며, 지원기준은 60만원/두(시술료, 정액비 각 30만원)입니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "사슴개량인공수정지원",
   "howToApply": [
-    "방문신청"
+    "관할 시군청으로 방문 신청"
   ],
   "id": "gov24-643000000137",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -49,10 +59,10 @@
   "sourceId": "643000000137",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 사슴개량(인공수정) 사업",
-    "신청 기간: 상시신청"
+    "충청북도가 엘크사슴 사육농가를 대상으로 사슴 개량(인공수정) 사업을 지원합니다.",
+    "인공수정 시술료 및 정액을 지원하며, 지원기준은 60만원/두입니다.",
+    "신청은 상시 가능하며 관할 시군청으로 방문하여 신청할 수 있습니다."
   ],
   "title": "사슴 개량(인공수정) 지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

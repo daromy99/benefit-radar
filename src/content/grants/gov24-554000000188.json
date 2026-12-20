@@ -1,10 +1,10 @@
 {
   "agency": "경기도 광주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,24 +14,27 @@
     "headline": "○ 개인, 집단상담 "
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "광주시 관내 심리적·정서적 지원이 필요한 위기 청소년"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "52457ad62933ab30",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청소년상담복지센터상담지원",
   "howToApply": [
-    "방문신청"
+    "온라인신청: 정부24 접속 후 공동인증서를 통한 본인인증",
+    "방문신청: 광주시 청소년상담복지센터"
   ],
   "id": "gov24-554000000188",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -48,10 +51,10 @@
   "sourceId": "554000000188",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 광주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 개인, 집단상담 ",
-    "신청 기간: 상시신청"
+    "경기도 광주시에서 청소년상담복지센터 상담지원 사업을 상시신청으로 진행합니다.",
+    "광주시 관내 심리적·정서적 지원이 필요한 위기 청소년을 대상으로 합니다.",
+    "개인 및 집단상담, 미술놀이치료, 멘토링 프로그램 등을 지원합니다."
   ],
   "title": "청소년상담복지센터 상담지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

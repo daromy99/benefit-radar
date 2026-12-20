@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,24 +14,42 @@
     "headline": "○ 한방난임치료 1인당 180만원 상당 지원"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "도내 6개월 이상 주민등록을 둔 가정(사실혼 포함) 중 1년 이상(35세 이상 6개월 이상) 임신이 안되고 있는 여성 또는 난임부부"
+  "documents": [
+    "사업 신청서",
+    "설문지",
+    "개인정보동의서",
+    "신청인 신분증",
+    "주민등록등본(부부 세대 분리 시 가족관계증명서 추가)",
+    "(사실혼) 사실혼 증명 서류",
+    "(만45세 이상 여성) 호르몬 검사 결과지",
+    "(남성) 정액검사 결과지"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "도내 6개월 이상 주민등록을 둔 가정(사실혼 포함) 중 1년 이상(35세 이상 6개월 이상) 임신이 안 되고 있는 여성 또는 난임부부"
+  ],
+  "enrichedHash": "d81e407a8acb89c8",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "한방난임치료 1인당 180만원 상당 지원(한방치료(한약) 4개월분, 추적조사 2개월)을 지원합니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "한방난임치료지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 보건소 방문"
   ],
   "id": "gov24-646000000143",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -49,10 +67,10 @@
   "sourceId": "646000000143",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 한방난임치료 1인당 180만원 상당 지원",
-    "신청 기간: 상시신청"
+    "전남광주통합특별시에서 한방 난임 치료 지원 사업을 상시 신청받습니다.",
+    "도내에 거주하며 임신이 안 되는 여성 또는 난임부부에게 1인당 180만 원 상당의 한방 난임 치료를 지원합니다.",
+    "거주지 관할 보건소에 방문하여 신청할 수 있습니다."
   ],
   "title": "한방 난임 치료 지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

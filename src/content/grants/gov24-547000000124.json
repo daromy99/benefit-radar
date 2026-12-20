@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 거창군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,33 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "기초생활수급자 및 장애인"
+    "기초생활수급자",
+    "장애인 (생계·의료 수급자, 장애인 가구)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "dbc225c87fbb670a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "신청 불필요하며, 관할 주민센터에서 대상 가구를 선정합니다.",
+      "q": "개인이 직접 신청해야 하나요?"
+    },
+    {
+      "a": "반기당 18매, 월 3매의 종량제봉투가 지급됩니다.",
+      "q": "지원되는 쓰레기봉투는 얼마나 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "기초생활수급자및장애인쓰레기봉투지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청 절차 없음",
+    "관할 주민센터에서 대상 가구 선정 (개인신청 불필요)"
   ],
   "id": "gov24-547000000124",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -49,10 +60,10 @@
   "sourceId": "547000000124",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 거창군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 기초생활수급자 및 장애인 쓰레기봉투지원 ",
-    "신청 기간: 신청불필요"
+    "경상남도 거창군에서 기초생활수급자와 장애인을 대상으로 쓰레기봉투를 지원합니다.",
+    "생계·의료 수급자 및 장애인 가구에 반기당 18매, 월 3매의 종량제봉투를 지급합니다.",
+    "개인 신청 절차 없이 관할 주민센터에서 대상 가구를 선정하므로 별도의 신청이 불필요합니다."
   ],
   "title": "기초생활수급자 및 장애인 쓰레기봉투지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

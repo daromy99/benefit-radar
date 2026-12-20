@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 창녕군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,24 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "전입일을 기준으로 2년 이전부터 다른 시․군․구에 주민등록을 하고 있다가 군내에 정착하기 위하여 전입한 사람으로 전입신고를 하고 창녕군 버킷리스트를 수행하면서 1년 이상 실제 거주하는 사람",
-    "※ 창녕군 버킷리스트의 60% 이상을 수행해야 함."
+    "전입일을 기준으로 2년 이전부터 다른 시․군․구에 주민등록을 하고 있다가 군내에 정착하기 위하여 전입한 사람",
+    "전입신고를 하고 창녕군 버킷리스트를 수행하면서 1년 이상 실제 거주하는 사람",
+    "창녕군 버킷리스트의 60% 이상을 수행해야 함"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e83bac6c33f959dd",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "버킷리스트인증",
   "howToApply": [
-    "방문신청"
+    "주소지 읍면사무소 방문신청 (신분증 지참)"
   ],
   "id": "gov24-541000000156",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -49,10 +50,10 @@
   "sourceId": "541000000156",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 창녕군에서 안내하는 지원사업입니다.",
-    "지원 내용: 1인당 50만원(모바일 창녕사랑상품권)",
-    "신청 기간: 상시신청"
+    "창녕군 버킷리스트 인증 지원사업은 전입 후 1년 이상 거주하며 버킷리스트를 수행한 사람을 대상으로 합니다.",
+    "선정 시 1인당 50만원의 모바일 창녕사랑상품권을 지원합니다.",
+    "상시신청 가능하며 주소지 읍면사무소에 방문하여 신청할 수 있습니다."
   ],
   "title": "창녕군 버킷리스트 인증",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

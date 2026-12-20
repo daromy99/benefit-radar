@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 김해시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,24 +14,27 @@
     "headline": "○ 인공달팽이관 수술비 및 매핑치료비, 언어치료비 지원"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "수술가능확인서",
+    "수술지원사업 수행계획서"
+  ],
   "eligibility": [
     "기준중위소득 100% 이하인 만18세 미만의 청각장애인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "2cebdc3f3fd7e4bd",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청각장애인인공달팽이관수술비지원",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 읍면동 주민센터 방문 신청"
   ],
   "id": "gov24-535000000148",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -48,10 +51,10 @@
   "sourceId": "535000000148",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 김해시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 인공달팽이관 수술비 및 매핑치료비, 언어치료비 지원",
-    "신청 기간: 상시신청"
+    "경상남도 김해시에서 청각장애인 인공달팽이관 수술비 지원사업을 상시 신청받습니다.",
+    "기준중위소득 100% 이하인 만 18세 미만의 청각장애인이 신청 대상입니다.",
+    "수술비, 매핑치료비, 언어치료비를 지원하며 주소지 관할 읍면동 주민센터에 방문하여 신청합니다."
   ],
   "title": "청각장애인 인공달팽이관 수술비 지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

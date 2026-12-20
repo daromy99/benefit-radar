@@ -1,10 +1,10 @@
 {
   "agency": "대전광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,32 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "대전광역시에 주소를 둔 독립유공자"
+    "대전광역시에 주소를 둔 독립유공자",
+    "대전광역시에 주소를 둔 독립유공자의 선순위유족"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d73756ae56abedbb",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "생존독립유공자는 설, 3.1절, 광복절, 추석 등 1년 4회이며, 독립유공자 선순위유족은 3.1절, 광복절 등 1년 2회입니다.",
+      "q": "위문은 언제 이루어지나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "독립유공자위문지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음"
   ],
   "id": "gov24-630000000128",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -48,10 +58,10 @@
   "sourceId": "630000000128",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대전광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 애국지사 위문 : 대전시에 주소를 둔 생존독립유공자 대상, 1년 4회(설, 3.1절, 광복절, 추석) ",
-    "신청 기간: 상시신청"
+    "대전광역시는 독립유공자와 그 유족을 대상으로 위문 지원을 실시합니다.",
+    "생존독립유공자는 연 4회, 독립유공자 선순위유족은 연 2회 위문 대상이 됩니다.",
+    "상시 신청으로 진행되며 별도의 개인 신청 절차는 없습니다."
   ],
   "title": "독립유공자 위문 지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

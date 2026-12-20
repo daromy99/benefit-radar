@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 당진시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,32 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "당진관내 70세 이상 기초수급자, 차상위 계층 어르신"
+    "당진관내 70세 이상 기초수급자 어르신",
+    "당진관내 70세 이상 차상위 계층 어르신"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "6fbeb5768727bb0d",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "1인당 1년간 144,000원(반기별 72,000원)이 지급됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "언제 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "노인목욕비및이미용지원",
   "howToApply": [
-    "방문신청"
+    "주소지 읍면동 행정복지센터 방문 신청"
   ],
   "id": "gov24-568000000107",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -50,10 +60,10 @@
   "sourceId": "568000000107",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 당진시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 70세 이상 기초수급자, 차상위계층에게 목욕비 및 이미용비 용도의 노인복지카드 지급(1인당 1년간 144,000원 지급/ 반기별 72,000원 지급)",
-    "신청 기간: 상시신청"
+    "당진시에 거주하는 70세 이상 기초수급자와 차상위계층을 대상으로 합니다.",
+    "목욕비 및 이·미용비 용도의 노인복지카드가 1인당 1년간 144,000원 지급됩니다.",
+    "상시로 주소지 읍면동 행정복지센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "당진시 노인목욕비 및 이·미용지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

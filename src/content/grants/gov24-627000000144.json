@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,32 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "10개소(무료급식소 6, 경로식당 4)"
+    "노인 무료급식 사업 수행기관",
+    "무료급식소 6개소 및 경로식당 4개소 (총 10개소)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "858bddb6d5d17f3f",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "경로무료급식소 식재료 구입비 지원입니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "경로무료급식소",
   "howToApply": [
-    "신청불필요"
+    "방문 신청"
   ],
   "id": "gov24-627000000144",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -48,10 +58,10 @@
   "sourceId": "627000000144",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: 경로무료급식소 식재료 구입비 지원",
-    "신청 기간: 상시신청"
+    "대구광역시에서 경로무료급식소 식재료 구입비를 지원합니다.",
+    "지원 대상은 무료급식소 6개소와 경로식당 4개소를 포함한 총 10개소입니다.",
+    "신청 기간은 상시신청이며, 방문 신청으로 접수할 수 있습니다."
   ],
   "title": "경로무료급식소",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

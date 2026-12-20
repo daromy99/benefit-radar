@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,24 +16,38 @@
     "headline": "○ 면접정장 무료대여 연 최대 5회(1회 3박4일)"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "고교졸업예정자~39세 인천시 구직청년 및 관내대학 재학생"
+  "documents": [
+    "면접예정 증빙자료(면접공고문, 응시표 등)",
+    "(관내대학재학생) 재학증명서",
+    "(의무복부 제대군인) 주민등록초본(병역사항 포함) 또는 병적증명서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "고교졸업예정자~39세 인천시 구직청년",
+    "관내대학 재학생"
+  ],
+  "enrichedHash": "1b5a0ea09fc9b22f",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "연 최대 5회(1회 3박4일)까지 대여 가능합니다.",
+      "q": "면접정장 대여는 연간 몇 회까지 가능합니까?"
+    },
+    {
+      "a": "인천청년포털을 통해 온라인으로 상시 신청할 수 있습니다.",
+      "q": "신청은 어디서 할 수 있습니까?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "드림나래",
   "howToApply": [
-    "기타 온라인신청||직접입력"
+    "인천청년포털을 통한 온라인신청"
   ],
   "id": "gov24-628000000752",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -50,10 +64,10 @@
   "sourceId": "628000000752",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 면접정장 무료대여 연 최대 5회(1회 3박4일)",
-    "신청 기간: 상시신청"
+    "인천광역시에서 구직청년과 관내대학 재학생을 대상으로 면접정장을 무료로 대여합니다.",
+    "연 최대 5회 대여 가능하며, 1회당 3박 4일 동안 이용할 수 있습니다.",
+    "인천청년포털을 통해 상시로 온라인 신청을 할 수 있습니다."
   ],
   "title": "드림나래",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

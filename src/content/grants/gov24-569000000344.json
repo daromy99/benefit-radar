@@ -1,10 +1,10 @@
 {
   "agency": "세종특별자치시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,24 +16,30 @@
     "headline": "○ 세종시에 주민등록한 임산부 영양제 지원(엽산제, 철분제)"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "세종특별자치시에 주민등록 및 보건소 등록 임신부"
+  "documents": [
+    "신분증(주민등록증, 운전면허증)",
+    "임신확인서(= 임신·출산 진료비 지원신청서) 또는 산모수첩",
+    "배우자 신청 시, 배우자 신분증 지참"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "세종특별자치시에 주민등록 및 보건소 등록 임신부",
+    "엽산제 지원: 임신 12주 미만의 남부통합보건지소 등록 임신부 (3갑 이내 지급)",
+    "철분제 지원: 임신 16주~분만 전까지의 남부통합보건지소 등록 임신부 (5갑 이내 지급)"
+  ],
+  "enrichedHash": "341045833b0ceb55",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임산부영양제지원",
   "howToApply": [
-    "방문신청"
+    "세종시남부통합보건지소 내방하여 임산부 등록"
   ],
   "id": "gov24-569000000344",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -50,10 +56,10 @@
   "sourceId": "569000000344",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "세종특별자치시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 세종시에 주민등록한 임산부 영양제 지원(엽산제, 철분제)",
-    "신청 기간: 상시신청"
+    "세종특별자치시에 주민등록을 두고 보건소에 등록한 임신부에게 영양제(엽산제, 철분제)를 지원합니다.",
+    "신청 기간은 상시 신청입니다.",
+    "세종시남부통합보건지소에 직접 방문하여 임산부 등록 후 신청할 수 있습니다."
   ],
   "title": "임산부 영양제 지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 고성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,33 @@
   "eligibility": [
     "소 사육농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "09799d6d35d5a9b7",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "한우 및 낙농 농가의 사고, 입원, 경조사, 여행 등 노동환경 개선을 위한 대체인력이 공급됩니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    },
+    {
+      "a": "축협을 통해 방문 신청할 수 있습니다.",
+      "q": "어디서 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "한우헬퍼지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청 (축협)"
   ],
   "id": "gov24-542000000105",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -48,10 +61,10 @@
   "sourceId": "542000000105",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 고성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 한우/낙농 농가 헬퍼 지원",
-    "신청 기간: 상시신청"
+    "경상남도 고성군에서 소 사육농가를 위한 한우 헬퍼 지원사업을 안내합니다.",
+    "한우 및 낙농 농가의 사고, 입원, 경조사, 여행 등 노동환경 개선을 위해 대체인력을 공급합니다.",
+    "신청은 상시 가능하며 축협을 통해 방문 신청할 수 있습니다."
   ],
   "title": "한우 헬퍼 지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

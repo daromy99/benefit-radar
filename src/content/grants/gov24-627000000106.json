@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,24 +16,28 @@
     "headline": "○ 급식대상 : 거동불편 등으로 결식이 우려되는 저소득 노인 "
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "거동불편 등으로 결식이 우려되는 저소득 노인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "cf93f098e4bb654f",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득재가노인식사배달",
   "howToApply": [
-    "방문신청"
+    "대구광역시 지정 재가노인돌봄센터 방문 신청",
+    "구군 또는 사업기관으로 지원 신청",
+    "신청대상자 검토 및 지원내용 결정"
   ],
   "id": "gov24-627000000106",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -50,10 +54,10 @@
   "sourceId": "627000000106",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 급식대상 : 거동불편 등으로 결식이 우려되는 저소득 노인 ",
-    "신청 기간: 상시신청"
+    "대구광역시에서 저소득 재가노인을 위한 식사배달 사업을 상시 신청받고 있습니다.",
+    "거동불편 등으로 결식이 우려되는 저소득 노인을 대상으로 대상자 상황에 따라 도시락 또는 밑반찬을 지원합니다.",
+    "대구광역시 지정 재가노인돌봄센터를 방문하여 신청할 수 있습니다."
   ],
   "title": "저소득 재가노인 식사배달",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경상남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-21",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,24 +14,27 @@
     "headline": "○ 낙농헬퍼의 목장관리 인건비 지원"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "지원사업 신청서",
+    "이용 접수대장"
+  ],
   "eligibility": [
     "낙농헬퍼 사업 희망하는 낙농 관련단체 및 조합"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "dec4697f17ade695",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "낙농헬퍼지원",
   "howToApply": [
-    "방문신청"
+    "주민센터(거주지 관할 읍면동 주민센터에 방문 신청) 또는 시군구(관할 시군 방문)를 통해 방문 신청"
   ],
   "id": "gov24-648000001017",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-19",
+  "lastSeenAt": "2026-12-21",
   "lifecycle": "active",
-  "missCount": 1,
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "always",
@@ -48,10 +51,10 @@
   "sourceId": "648000001017",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 낙농헬퍼의 목장관리 인건비 지원",
-    "신청 기간: 상시신청"
+    "경상남도에서 낙농헬퍼의 목장관리 인건비를 지원하는 사업입니다.",
+    "낙농헬퍼 사업을 희망하는 낙농 관련단체 및 조합이 신청할 수 있습니다.",
+    "신청기간은 상시신청이며, 방문 신청으로 접수할 수 있습니다."
   ],
   "title": "낙농헬퍼 지원",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-21"
 }
