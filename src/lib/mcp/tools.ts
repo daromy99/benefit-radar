@@ -5,11 +5,14 @@ import { isValidYmd } from '../date';
 import { AUDIENCE_LABELS, BENEFIT_LABELS, SOURCE_ATTRIBUTION } from '../labels';
 import { normalizeText } from '../filter';
 import { getStatusView } from '../status';
-import { listUrgentDeadlines, searchBenefits } from './search';
+import { findGrantById, findGrantByTitle, listUrgentDeadlines, searchBenefits } from './search';
 import type { RankedDetail } from './search';
 import type { Store } from './store';
 import { RpcError } from './types';
-import type { Meta } from './types';
+import type { Detail, Meta } from './types';
+
+/** 이 서버가 제공하는 도구 이름 (호출 계측의 허용 목록으로도 쓰인다). */
+export const TOOL_NAMES = ['search_benefits', 'get_grant_detail', 'get_refund_detail', 'list_urgent_deadlines'] as const;
 
 export interface ToolContext {
   store: Store;
@@ -86,7 +89,7 @@ export function looksLikePii(text: string): boolean {
 
 // ---------- 출력 ----------
 
-function regionText(d: RankedDetail): string {
+function regionText(d: Pick<Detail, 'regions' | 'regionDetail'>): string {
   if (d.regions.includes('전국')) return '전국';
   const base = d.regions.join('·');
   return d.regionDetail ? `${base} ${d.regionDetail}` : base;
@@ -110,6 +113,38 @@ function grantItem(d: RankedDetail, today: string, siteUrl: string) {
     summarized: d.summarized,
     url: `${siteUrl}/grants/${d.id}`,
     officialUrl: d.officialUrl,
+  };
+}
+
+/** get_grant_detail 응답: 목록 항목 + 공개 상세 서술(요약 3줄·자격·제외·서류·신청 방법·FAQ). */
+function grantDetailItem(d: Detail, today: string, siteUrl: string) {
+  const view = getStatusView(d.period, today);
+  return {
+    id: d.id,
+    title: d.title,
+    agency: d.agency,
+    region: regionText(d),
+    regionDetail: d.regionDetail,
+    audiences: d.audiences.map((a) => AUDIENCE_LABELS[a]),
+    benefitTypes: d.benefitTypes.map((t) => BENEFIT_LABELS[t]),
+    amount: d.amountText,
+    summary: d.headline,
+    summary3: d.summary3,
+    eligibility: d.eligibility,
+    exclusions: d.exclusions,
+    documents: d.documents,
+    howToApply: d.howToApply,
+    faq: d.faq,
+    period: { startDate: d.period.startDate, endDate: d.period.endDate, text: d.period.rawText },
+    status: view.text,
+    dDay: view.dDay,
+    noApply: view.noApply,
+    summarized: d.summarized,
+    verifiedAt: d.verifiedAt,
+    url: `${siteUrl}/grants/${d.id}`,
+    officialUrl: d.officialUrl,
+    sourceUrl: d.sourceUrl,
+    source: d.source,
   };
 }
 
@@ -180,6 +215,39 @@ const COMMON_OUTPUT_PROPS = {
 } as const;
 const COMMON_REQUIRED = ['basedOn', 'today', 'notice', 'attribution'];
 
+const GRANT_DETAIL_SCHEMA = {
+  type: 'object',
+  properties: {
+    ...GRANT_ITEM_SCHEMA.properties,
+    regionDetail: { type: ['string', 'null'] },
+    summary3: { type: 'array', items: { type: 'string' }, description: '핵심 요약 3줄' },
+    eligibility: { type: 'array', items: { type: 'string' }, description: '신청 자격' },
+    exclusions: { type: 'array', items: { type: 'string' }, description: '지원 제외 대상' },
+    documents: { type: 'array', items: { type: 'string' }, description: '준비 서류' },
+    howToApply: { type: 'array', items: { type: 'string' }, description: '신청 방법' },
+    faq: {
+      type: 'array',
+      items: { type: 'object', properties: { q: { type: 'string' }, a: { type: 'string' } }, required: ['q', 'a'] },
+      description: '자주 묻는 질문',
+    },
+    verifiedAt: { type: 'string' },
+    sourceUrl: { type: 'string' },
+    source: { type: 'string' },
+  },
+  required: [
+    ...GRANT_ITEM_SCHEMA.required,
+    'summary3',
+    'eligibility',
+    'exclusions',
+    'documents',
+    'howToApply',
+    'faq',
+    'verifiedAt',
+    'source',
+    'sourceUrl',
+  ],
+} as const;
+
 export interface ToolDefinition {
   name: string;
   title: string;
@@ -222,6 +290,31 @@ export function listTools(meta?: Meta): ToolDefinition[] {
           ...COMMON_OUTPUT_PROPS,
         },
         required: ['count', 'hasMore', 'items', ...COMMON_REQUIRED],
+      },
+      annotations: ANNOTATIONS,
+    },
+    {
+      name: 'get_grant_detail',
+      title: '지원금 공고 상세',
+      description:
+        '공고 ID 또는 제목으로 핵심 요약(summary3), 신청 자격(eligibility), 제외 대상(exclusions), 준비 서류(documents), 신청 방법(howToApply), FAQ를 포함한 상세 정보를 반환합니다. search_benefits로 찾은 공고의 id로 조회하는 것이 가장 정확하며, 마감되지 않은 공고만 제공합니다.',
+      inputSchema: {
+        type: 'object',
+        properties: {
+          id: { type: 'string', maxLength: 100, description: 'search_benefits가 반환한 공고 ID' },
+          title: { type: 'string', maxLength: 200, description: '공고 제목 또는 제목 일부 (공백으로 구분한 단어를 모두 포함하는 제목 중 1건)' },
+        },
+        anyOf: [{ required: ['id'] }, { required: ['title'] }],
+        additionalProperties: false,
+      },
+      outputSchema: {
+        type: 'object',
+        properties: {
+          matchedBy: { type: 'string', enum: ['id', 'title'] },
+          ...GRANT_DETAIL_SCHEMA.properties,
+          ...COMMON_OUTPUT_PROPS,
+        },
+        required: ['matchedBy', ...GRANT_DETAIL_SCHEMA.required, ...COMMON_REQUIRED],
       },
       annotations: ANNOTATIONS,
     },
@@ -383,10 +476,45 @@ async function runUrgent(rawArgs: unknown, ctx: ToolContext): Promise<ToolResult
   });
 }
 
+async function runGrantDetail(rawArgs: unknown, ctx: ToolContext): Promise<ToolResult> {
+  const a = asArgs(rawArgs, ['id', 'title']);
+  if (typeof a === 'string') return errorResult(a);
+  for (const key of ['id', 'title'] as const) {
+    if (a[key] !== undefined && a[key] !== null && typeof a[key] !== 'string') {
+      return errorResult(`${key} 는 문자열이어야 합니다.`);
+    }
+  }
+  const id = typeof a.id === 'string' ? a.id.trim() : '';
+  const title = typeof a.title === 'string' ? a.title.trim() : '';
+  if (id && title) return errorResult('id 또는 title 중 하나만 입력하세요.');
+  if (!id && !title) return errorResult('id 또는 title 이 필요합니다. search_benefits로 공고를 먼저 검색해 보세요.');
+  if (id.length > 100) return errorResult('id 는 100자 이하여야 합니다.');
+  if (title.length > 200) return errorResult('title 은 200자 이하여야 합니다.');
+
+  if (id) {
+    const d = await findGrantById(ctx.store, id);
+    if (!d) {
+      return errorResult(`공고를 찾을 수 없습니다: ${id}. 마감되었거나 더 이상 제공하지 않는 공고일 수 있습니다. search_benefits로 검색해 보세요.`);
+    }
+    const meta = await ctx.store.meta();
+    return wrap(meta, ctx.today, { matchedBy: 'id', ...grantDetailItem(d, ctx.today, meta.siteUrl) });
+  }
+
+  if (looksLikePii(title)) return errorResult(PII_MESSAGE);
+  const d = await findGrantByTitle(ctx.store, title, ctx.today);
+  if (!d) {
+    return errorResult('제목으로 공고를 찾지 못했습니다. search_benefits로 검색해 id로 조회해 보세요.');
+  }
+  const meta = await ctx.store.meta();
+  return wrap(meta, ctx.today, { matchedBy: 'title', ...grantDetailItem(d, ctx.today, meta.siteUrl) });
+}
+
 export async function callTool(name: string, args: unknown, ctx: ToolContext): Promise<ToolResult> {
   switch (name) {
     case 'search_benefits':
       return runSearch(args, ctx);
+    case 'get_grant_detail':
+      return runGrantDetail(args, ctx);
     case 'get_refund_detail':
       return runRefund(args, ctx);
     case 'list_urgent_deadlines':

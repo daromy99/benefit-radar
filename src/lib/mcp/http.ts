@@ -1,5 +1,6 @@
 // Streamable HTTP 전송 (stateless, JSON 응답만). 요청 본문·인자는 어디에도 기록하지 않는다.
 import { todayKST } from '../date';
+import { metricEventsFor } from './metrics';
 import { handleRpc, rpcError, SUPPORTED_PROTOCOL_VERSIONS } from './protocol';
 import type { Store } from './store';
 
@@ -8,6 +9,11 @@ export const MAX_BODY_BYTES = 16384;
 export interface McpDeps {
   store: Store;
   now?: () => Date;
+  /**
+   * 호출 계측 콜백(선택). 메서드·도구명 이벤트 이름만 넘긴다 — 요청 인자(검색어 등)는 넘기지 않는다.
+   * 콜백에서 예외가 나도 응답에는 영향이 없다.
+   */
+  onEvents?: (events: string[], date: string, nowMs: number) => void;
 }
 
 const BASE_HEADERS: Record<string, string> = {
@@ -63,7 +69,16 @@ export async function handleMcp(request: Request, deps: McpDeps): Promise<Respon
   if (Array.isArray(msg)) return json(400, rpcError(null, -32600, 'Batch requests are not supported'));
   if (typeof msg !== 'object' || msg === null) return json(400, rpcError(null, -32600, 'Invalid Request'));
 
-  const today = todayKST(deps.now?.() ?? new Date());
+  const now = deps.now?.() ?? new Date();
+  const today = todayKST(now);
+  const events = metricEventsFor(msg);
+  if (events.length && deps.onEvents) {
+    try {
+      deps.onEvents(events, today, now.getTime());
+    } catch {
+      // 계측 실패는 본 응답에 영향을 주지 않는다.
+    }
+  }
   const res = await handleRpc(msg, { store: deps.store, today });
   if (res === null) return plain(202);
   if (res.error?.code === -32600) return json(400, res);

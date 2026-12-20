@@ -3,7 +3,7 @@ import { REGIONS } from '../src/lib/constants';
 import { sortGrants } from '../src/lib/filter';
 import { isListed, toIndexItem } from '../src/lib/grant-index';
 import { getStatus } from '../src/lib/status';
-import { BUCKET_SIZE, buildMcpIndex, fnv1a } from '../src/lib/mcp/build-index';
+import { BUCKET_SIZE, buildMcpIndex, fnv1a, idIndexPath } from '../src/lib/mcp/build-index';
 import { REGION_CODES } from '../src/lib/mcp/regions';
 import { parseLine } from '../src/lib/mcp/search';
 import type { Detail, Meta, RefundDoc } from '../src/lib/mcp/types';
@@ -12,6 +12,7 @@ import { buildFixture, makeGrant, syntheticGrants, TODAY } from './mcp-helpers';
 const ALLOWED_KEYS = [
   'id', 'title', 'agency', 'regions', 'regionDetail', 'audiences', 'benefitTypes', 'amountText', 'headline',
   'period', 'officialUrl', 'sourceUrl', 'source', 'summarized', 'verifiedAt',
+  'summary3', 'eligibility', 'exclusions', 'documents', 'howToApply', 'faq',
 ].sort();
 
 const grants = syntheticGrants(150);
@@ -119,5 +120,39 @@ describe('buildMcpIndex', () => {
     expect(line.split('\t')).toHaveLength(2);
     expect(line.includes('\n')).toBe(false);
     expect(parseLine(line).hay.length).toBeLessThanOrEqual(200);
+  });
+
+  it('상세 필드(요약·자격·제외·서류·신청 방법·FAQ)를 그대로 담는다', () => {
+    const g = makeGrant({
+      id: 'detail-1',
+      summary3: ['요약 하나', '요약 둘', '요약 셋'],
+      eligibility: ['만 19~34세 청년'],
+      exclusions: ['중위소득 150% 초과'],
+      documents: ['주민등록등본', '신청서'],
+      howToApply: ['온라인 신청', '방문 접수'],
+      faq: [{ q: '질문', a: '답변' }],
+    });
+    const f = buildMcpIndex({ grants: [g], refunds: [], today: TODAY, isSample: false, siteUrl: 'https://x.test' });
+    const [d] = JSON.parse(f.get('d/0.json')!) as Detail[];
+    expect(d.summary3).toEqual(['요약 하나', '요약 둘', '요약 셋']);
+    expect(d.eligibility).toEqual(['만 19~34세 청년']);
+    expect(d.exclusions).toEqual(['중위소득 150% 초과']);
+    expect(d.documents).toEqual(['주민등록등본', '신청서']);
+    expect(d.howToApply).toEqual(['온라인 신청', '방문 접수']);
+    expect(d.faq).toEqual([{ q: '질문', a: '답변' }]);
+  });
+
+  it('ID 색인 16개 파일이 모든 공고의 id→rank 를 담는다', () => {
+    const details = allDetails();
+    const idFiles = [...fx.files.keys()].filter((k) => k.startsWith('idx/id/')).sort();
+    expect(idFiles).toEqual('0123456789abcdef'.split('').map((h) => `idx/id/${h}.txt`));
+    details.forEach((d, rank) => {
+      const text = fx.files.get(idIndexPath(d.id))!;
+      const line = text.split('\n').find((l) => l.startsWith(`${d.id}\t`));
+      expect(line, d.id).toBe(`${d.id}\t${rank.toString(36)}`);
+    });
+    const lines = idFiles.flatMap((p) => fx.files.get(p)!.split('\n').filter(Boolean));
+    expect(lines).toHaveLength(details.length);
+    expect(new Set(lines.map((l) => l.split('\t')[0])).size).toBe(details.length);
   });
 });

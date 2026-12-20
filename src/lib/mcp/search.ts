@@ -4,6 +4,7 @@ import type { Audience, BenefitType, PeriodKind, Region } from '../constants';
 import { addDays } from '../date';
 import { normalizeText } from '../filter';
 import { getStatus } from '../status';
+import { idIndexPath } from './build-index';
 import { REGION_CODES } from './regions';
 import type { Store } from './store';
 import type { Detail } from './types';
@@ -223,4 +224,53 @@ export async function listUrgentDeadlines(store: Store, days: number, today: str
     ranks.push(rec.rank);
   }
   return hydrate(store, ranks);
+}
+
+/** 공고 ID 로 상세를 찾는다 (idx/id/{shard}.txt → rank → d 버킷). 마감·미등록 공고는 null. */
+export async function findGrantById(store: Store, id: string): Promise<RankedDetail | null> {
+  let text: string;
+  try {
+    text = await store.text(idIndexPath(id));
+  } catch {
+    return null;
+  }
+  let rank: number | null = null;
+  for (const line of text.split('\n')) {
+    const tab = line.indexOf('\t');
+    if (tab < 0 || line.slice(0, tab) !== id) continue;
+    const parsed = parseInt(line.slice(tab + 1), 36);
+    if (Number.isInteger(parsed) && parsed >= 0) rank = parsed;
+    break;
+  }
+  if (rank === null) return null;
+  const [detail] = await hydrate(store, [rank]);
+  return detail && detail.id === id ? detail : null;
+}
+
+/**
+ * 공고 제목으로 상세를 찾는다. 검색 인덱스(hay)에서 먼저 후보를 좁힌 뒤, 실제 title 에
+ * 모든 검색어(정규화)가 들어 있는 첫 공고를 반환한다 (hay 의 기관·요약에만 걸린 후보는 버림).
+ */
+export async function findGrantByTitle(
+  store: Store,
+  title: string,
+  today: string,
+  maxCandidates = 20,
+): Promise<RankedDetail | null> {
+  const tokens = title.split(/\s+/).map(normalizeText).filter(Boolean);
+  if (!tokens.length) return null;
+  const m = buildMatcher({ keyword: title, limit: 1 }, today);
+  const all = await store.text('idx/all.txt');
+  const ranks: number[] = [];
+  for (const rec of scan(all, m)) {
+    ranks.push(rec.rank);
+    if (ranks.length >= maxCandidates) break;
+  }
+  if (!ranks.length) return null;
+  const items = await hydrate(store, ranks);
+  for (const d of items) {
+    const hay = normalizeText(d.title);
+    if (tokens.every((t) => hay.includes(t))) return d;
+  }
+  return null;
 }

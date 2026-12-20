@@ -2,11 +2,13 @@
 // 인증: `Authorization: Bearer <STATS_TOKEN>`. 시크릿이 없으면 엔드포인트를 끈다(503).
 //
 // 반환(dailyStatsResponse):
-//   { date, cumulative: { subscribers, activeSubscribers }, daily: { newSubscribers } }
+//   { date, cumulative: { subscribers, activeSubscribers }, daily: { newSubscribers }, mcp: { ... } }
 //   - subscribers       : subscribers 행 전체(미인증 포함)
 //   - activeSubscribers : verified = 1 (Double Opt-in 완료)
 //   - newSubscribers    : 해당 날짜(KST) 에 created_at 이 들어온 수
+//   - mcp               : 그 날짜(KST) 의 /mcp 호출 횟수 (메서드·도구명별, 인자·IP 없음)
 // 날짜는 모두 KST 기준이며, date 를 생략하면 "어제"(KST) 를 쓴다.
+import { emptyMcpDailyStats, loadMcpDailyStats, type McpDailyStats } from '../mcp/metrics';
 import type { SubDb } from '../subscribe/types';
 import { sha256Hex } from '../subscribe/validate';
 
@@ -31,6 +33,8 @@ export interface DailyStats {
   date: string;
   cumulative: { subscribers: number; activeSubscribers: number };
   daily: { newSubscribers: number };
+  /** 같은 날짜(KST) 의 /mcp 호출 집계 (메서드·도구명별 횟수만) */
+  mcp: McpDailyStats;
 }
 
 function json(status: number, body: unknown, extra: Record<string, string> = {}): Response {
@@ -100,6 +104,12 @@ export async function handleStatsApi(request: Request, deps: StatsDeps): Promise
     date,
     cumulative: { subscribers: count(row?.total), activeSubscribers: count(row?.active) },
     daily: { newSubscribers: count(row?.fresh) },
+    mcp: emptyMcpDailyStats(),
   };
+  try {
+    stats.mcp = await loadMcpDailyStats(deps.db, date);
+  } catch {
+    // 계측 테이블 조회 실패는 구독 통계를 막지 않는다.
+  }
   return json(200, stats);
 }

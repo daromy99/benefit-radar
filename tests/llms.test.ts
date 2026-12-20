@@ -68,12 +68,12 @@ function input(over: Partial<LlmsInput> = {}): LlmsInput {
 }
 
 describe('llms.txt', () => {
-  it('MCP 엔드포인트와 3개 도구, verified 환급금 slug 를 안내한다', () => {
+  it('MCP 엔드포인트와 4개 도구, verified 환급금 slug 를 안내한다', () => {
     const inp = input({ refunds: [refund('a'), refund('d', { reviewStatus: 'draft' })] });
     for (const out of [buildLlmsTxt(inp), buildLlmsFullTxt(inp)]) {
       expect(out).toContain('## AI 에이전트용 API (MCP)');
       expect(out).toContain(`${SITE}/mcp`);
-      for (const tool of ['search_benefits', 'get_refund_detail', 'list_urgent_deadlines']) expect(out).toContain(tool);
+      for (const tool of ['search_benefits', 'get_grant_detail', 'get_refund_detail', 'list_urgent_deadlines']) expect(out).toContain(tool);
       expect(out).toContain('(slug: a)');
     }
     expect(buildLlmsTxt({ ...inp, preview: true })).not.toContain('/mcp');

@@ -6,6 +6,7 @@
 import { AUDIENCES, BENEFIT_TYPES } from '../constants';
 import { isSameOriginRequest } from '../http/origin';
 import { AUDIENCE_LABELS, BENEFIT_LABELS } from '../labels';
+import { loadMcpDailyStats, type McpDailyStats } from '../mcp/metrics';
 import { kstDate } from '../stats/http';
 import { selectionValues } from '../subscribe/selection';
 import type { SubDb } from '../subscribe/types';
@@ -228,11 +229,18 @@ function kstDateTime(iso: string): string {
   return Number.isNaN(ms) ? iso : new Date(ms + 9 * 3600_000).toISOString().slice(0, 16).replace('T', ' ');
 }
 
-export function renderDashboard(s: AdminSummary, rows: SubscriberRow[], f: ListFilter, full: boolean): string {
+export function renderDashboard(s: AdminSummary, rows: SubscriberRow[], f: ListFilter, full: boolean, mcp: McpDailyStats | null = null): string {
   const shown = filterRows(rows, f);
   const aud = distribution(rows.map((r) => r.target_group), AUDIENCES);
   const typ = distribution(rows.map((r) => r.benefit_types), BENEFIT_TYPES);
   const card = (label: string, n: number) => `<div class="card"><b>${n}</b><span>${esc(label)}</span></div>`;
+  const mcpCards = mcp ? Object.entries(mcp.byTool).map(([name, n]) => `${esc(name)} ${n}`).join(' · ') : '';
+  const mcpSection = mcp
+    ? `<h2>MCP 호출 (오늘 · KST)</h2>
+<div class="cards">${card('MCP 요청', mcp.total)}${card('initialize', mcp.initialize)}${card('tools/list', mcp.toolsList)}${card('tools/call', mcp.toolsCall)}</div>
+<p class="muted">도구별 tools/call: ${mcpCards || '아직 없음'}</p>
+<p class="muted">메서드·도구명 횟수만 D1 카운터에 일별로 기록합니다. 검색어·공고 ID 같은 요청 인자와 IP 는 저장하지 않습니다.</p>`
+    : '';
   const body = shown
     .slice(0, LIST_LIMIT)
     .map(
@@ -247,6 +255,7 @@ export function renderDashboard(s: AdminSummary, rows: SubscriberRow[], f: ListF
 ${card('최근 7일 알림 수신자', s.notified7d)}${card('오늘 알림 수신자', s.notifiedToday)}</div>
 <p class="muted">발송 이력 테이블은 없어 구독자별 마지막 발송일(last_notified_on) 기준으로 집계합니다. 한 구독자가 여러 항목을 고르면 각 항목에 한 번씩 집계됩니다.</p>
 <h2>선택 분포</h2><div class="row">${distTable('대상', aud, AUDIENCES, AUDIENCE_LABELS)}${distTable('혜택 유형', typ, BENEFIT_TYPES, BENEFIT_LABELS)}</div>
+${mcpSection}
 <h2>구독자 목록 (${shown.length}명${shown.length > LIST_LIMIT ? `, 상위 ${LIST_LIMIT}명 표시` : ''})</h2>
 <form method="get" action="${ADMIN_PATH}" class="f"><input name="q" value="${esc(f.q)}" placeholder="이메일 검색">
 <select name="status">${sel('all', '전체 상태')}${sel('verified', '인증 완료')}${sel('unverified', '미인증')}</select>
@@ -303,9 +312,13 @@ export async function handleAdmin(request: Request, deps: AdminDeps): Promise<Re
   }
 
   try {
-    const [summary, rows] = await Promise.all([loadSummary(deps.db, now), loadRows(deps.db)]);
+    const [summary, rows, mcp] = await Promise.all([
+      loadSummary(deps.db, now),
+      loadRows(deps.db),
+      loadMcpDailyStats(deps.db, kstDate(now)).catch(() => null),
+    ]);
     const full = url.searchParams.get('full') === '1';
-    return page('구독자 관리', renderDashboard(summary, rows, parseFilter(url.searchParams), full));
+    return page('구독자 관리', renderDashboard(summary, rows, parseFilter(url.searchParams), full, mcp));
   } catch {
     return page('오류', '<p class="err">집계를 불러오지 못했습니다.</p>', 500);
   }

@@ -87,10 +87,12 @@ curl -s https://mybenefitradar.com/robots.txt | tail -2        # Sitemap: .../si
 ## AI 에이전트 대응 (GEO · MCP)
 
 - `/robots.txt`: 주요 AI 크롤러(GPTBot·ClaudeBot·PerplexityBot·Google-Extended·Yeti 등) 명시 허용. `/llms.txt`, `/llms-full.txt`: verified 환급금 + AI 요약 완료 공고만 담은 마크다운 요약.
-- **원격 MCP 서버 `POST /mcp`** (인증 없음·읽기 전용, Streamable HTTP·무상태 JSON 응답). 도구: `search_benefits`, `get_refund_detail`, `list_urgent_deadlines`.
+- **원격 MCP 서버 `POST /mcp`** (인증 없음·읽기 전용, Streamable HTTP·무상태 JSON 응답). 도구: `search_benefits`, `get_grant_detail`, `get_refund_detail`, `list_urgent_deadlines`.
+  - `get_grant_detail(id | title)`: 공고의 핵심 요약(`summary3`)·신청 자격(`eligibility`)·제외 대상(`exclusions`)·준비 서류(`documents`)·신청 방법(`howToApply`)·FAQ 를 반환한다. 검색용 `d/{n}.json` 버킷(8건 단위)에 상세 필드를 포함하고, ID 조회는 `idx/id/{shard}.txt`(16색인) → rank → 버킷 순으로 찾는다.
+  - 호출 계측: `/mcp` 요청의 메서드(`initialize`·`tools/list`·`tools/call`)와 도구명별 횟수만 D1 `rate_limits` 카운터에 날짜(KST)별로 기록한다(인자·IP 미저장, 마이그레이션 없음). `/admin` 화면의 "MCP 호출" 카드와 `GET /api/stats/daily` 의 `mcp` 필드에서 본다.
   - 구조: `worker/index.ts`(얇은 엔트리) → `src/lib/mcp/`(프로토콜·도구·검색, 의존성 없음). `wrangler.jsonc` 의 `run_worker_first: ["/mcp"]` 로 **/mcp 만 Worker 를 거치고** 정적 페이지는 기존처럼 Worker 없이 서빙(무료 티어 요청 한도 미소모).
-  - 데이터: 빌드 때 `src/pages/mcp-data/[...file].ts` 가 `dist/mcp-data/`(미리 정렬한 텍스트 줄 인덱스 + 지역별 분할 + 16건 단위 상세 버킷)를 만든다. Worker 는 요청마다 전체 JSON 을 파싱하지 않고 줄 스캔 후 결과가 속한 작은 버킷만 읽는다(무료 티어 CPU 10ms 대응). `npm run bench:mcp` 로 로컬 측정.
-  - 개인정보: 인덱스는 허용 필드만 담고, 검색어가 주민등록번호·전화번호·이메일 형태면 거부, 요청 내용은 기록하지 않음(`observability` 꺼짐).
+  - 데이터: 빌드 때 `src/pages/mcp-data/[...file].ts` 가 `dist/mcp-data/`(미리 정렬한 텍스트 줄 인덱스 + 지역별 분할 + 8건 단위 상세 버킷 + ID 샤드 색인 16개)를 만든다. Worker 는 요청마다 전체 JSON 을 파싱하지 않고 줄 스캔 후 결과가 속한 작은 버킷만 읽는다(무료 티어 CPU 10ms 대응). `npm run bench:mcp` 로 로컬 측정.
+  - 개인정보: 인덱스는 허용 필드만 담고, 검색어가 주민등록번호·전화번호·이메일 형태면 거부, 요청 내용은 기록하지 않음(`observability` 꺼짐). 호출 카운터에는 인자 없이 메서드·도구명 횟수만 쌓인다.
 - 로컬 확인: `npm run build` 후 `npx wrangler dev` → `npx @modelcontextprotocol/inspector` 에서 `http://localhost:8787/mcp` (Transport: Streamable HTTP).
 - Claude 연결: 사용자 정의 → 커넥터 → + 추가 → '사용자 정의 커넥터 추가' → URL `https://<도메인>/mcp` (무료 플랜은 1개까지).
 - ChatGPT 연결: 웹에서 플러그인 → + → '맞춤형 MCP 서버 추가' → URL `https://<도메인>/mcp` (Business·Enterprise·Edu 워크스페이스에서 사용 가능, 개인 Pro는 읽기 전용).
