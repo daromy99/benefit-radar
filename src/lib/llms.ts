@@ -112,10 +112,11 @@ function mcpSection(input: LlmsInput): string[] {
     `- 엔드포인트: ${site}/mcp — Model Context Protocol, Streamable HTTP(무상태·JSON 응답), 인증 없음, 읽기 전용`,
     '- 도구:',
     '  - `search_benefits(keyword?, category?, region?, deadline_before?, limit?)`: 마감되지 않은 지원사업 검색. category 는 worker·business·founder·parent·youth·senior·cash·voucher·loan·housing·startup 또는 한글 라벨(청년·소상공인·주거 등), region 은 17개 시·도 또는 전국(지역 지정 시 전국 공고 포함), deadline_before 는 YYYY-MM-DD, limit 최대 20',
+    `  - \`get_grant_detail(id | title)\`: 공고 상세 — 핵심 요약·신청 자격·제외 대상·준비 서류·신청 방법·FAQ (search_benefits 결과의 id 권장)`,
     `  - \`get_refund_detail(slug)\`: 숨은 환급금 상세 (slug: ${slugs})`,
     '  - `list_urgent_deadlines(days?)`: N일(1–30, 기본 7) 이내 마감되는 접수 중 공고',
     '- 금액·기간·신청 URL은 원문 데이터 그대로이며, 결과마다 공식 링크(officialUrl)와 AI 요약 완료 여부(summarized)가 포함됩니다.',
-    '- 주민등록번호·전화번호·이메일 등 개인정보는 입력하지 마세요. 요청 내용(검색어 등)은 저장·기록하지 않습니다.',
+    '- 주민등록번호·전화번호·이메일 등 개인정보는 입력하지 마세요. 요청 내용(검색어 등)은 저장·기록하지 않으며, 호출 횟수(메서드·도구명)만 통계로 셉니다.',
     '',
   ];
 }

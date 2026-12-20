@@ -37,16 +37,19 @@ describe('protocol', () => {
     expect(res.instructions).toContain('개인정보');
   });
 
-  it('tools/list: 도구 3개, 모두 readOnly', async () => {
+  it('tools/list: 도구 4개, 모두 readOnly', async () => {
     const r = await handleRpc(rpc('tools/list'), ctx);
     const tools = (r!.result as { tools: Array<{ name: string; annotations: { readOnlyHint: boolean }; inputSchema: { additionalProperties: boolean }; outputSchema: object }> }).tools;
-    expect(tools.map((t) => t.name)).toEqual(['search_benefits', 'get_refund_detail', 'list_urgent_deadlines']);
+    expect(tools.map((t) => t.name)).toEqual(['search_benefits', 'get_grant_detail', 'get_refund_detail', 'list_urgent_deadlines']);
     for (const t of tools) {
       expect(t.annotations.readOnlyHint).toBe(true);
       expect(t.inputSchema.additionalProperties).toBe(false);
       expect(t.outputSchema).toBeTruthy();
     }
-    const refund = tools[1] as unknown as { inputSchema: { properties: { slug: { enum: string[] } } } };
+    const detail = tools[1] as unknown as { inputSchema: { properties: Record<string, unknown>; anyOf: unknown[] } };
+    expect(Object.keys(detail.inputSchema.properties).sort()).toEqual(['id', 'title']);
+    expect(detail.inputSchema.anyOf).toEqual([{ required: ['id'] }, { required: ['title'] }]);
+    const refund = tools[2] as unknown as { inputSchema: { properties: { slug: { enum: string[] } } } };
     expect(refund.inputSchema.properties.slug.enum).toEqual(['a-refund', 'b-refund']);
   });
 

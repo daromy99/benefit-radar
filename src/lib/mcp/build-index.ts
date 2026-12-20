@@ -8,10 +8,11 @@ import { officialSourceUrl } from '../source-link';
 import { REGION_CODES } from './regions';
 import type { Detail, Meta, RefundDoc } from './types';
 
-// 상세 버킷 크기: 검색 결과(≤20건)가 흩어져 있어도 요청당 파싱량이 작도록 16건(~15KB)씩 나눈다.
-// (64건이면 버킷당 ~58KB → 결과 10건이 서로 다른 버킷이면 ~580KB 파싱, 무료 티어 CPU 10ms 에 근접)
-// 파일 수: 공고 1.1만 건 기준 ~700개 → 정적 페이지 포함 총 ~1.2만 개 (Workers 버전당 2만 개 한도 이내).
-export const BUCKET_SIZE = 16;
+// 상세 버킷 크기: 검색 결과(≤20건)가 흩어져 있어도 요청당 파싱량이 작도록 나눈다.
+// 8건(~14KB): get_grant_detail 용 상세 필드(자격·서류·신청 방법·FAQ)를 함께 담아 건당 ~1.7KB 가 되어도
+// 16건(~27KB)으로 불어나지 않게 했다 (64건이면 버킷당 ~108KB → 무료 티어 CPU 10ms 에 근접).
+// 파일 수: 공고 1.1만 건 기준 ~1,370개 → 정적 페이지 포함 총 ~1.3만 개 (Workers 버전당 2만 개 한도 이내).
+export const BUCKET_SIZE = 8;
 const HAY_MAX = 200;
 // all.txt 는 디코드 1회(로컬 ~1.2ms/1.85MB) 후 isolate 단위로 재사용된다. 2.5MB 를 넘으면 경고.
 const FILE_WARN_BYTES = 2.5 * 1024 * 1024;
@@ -57,6 +58,15 @@ interface Row {
   fixedEnd: boolean;
 }
 
+/** 공고 ID → rank(36진수) 색인 파일의 16진 1글자 샤드 (idx/id/{shard}.txt, 16개). */
+export function idShard(id: string): string {
+  return fnv1a(id).slice(0, 1);
+}
+
+export function idIndexPath(id: string): string {
+  return `idx/id/${idShard(id)}.txt`;
+}
+
 export function buildMcpIndex(input: McpIndexInput): Map<string, string> {
   const { grants, refunds, today, isSample } = input;
   const siteUrl = input.siteUrl.replace(/\/+$/, '');
@@ -68,6 +78,8 @@ export function buildMcpIndex(input: McpIndexInput): Map<string, string> {
 
   const rows: Row[] = [];
   const details: Detail[] = [];
+  // get_grant_detail 의 ID 조회용: ID 의 FNV 해시 첫 글자(16색인)로 나눠 id\trank36 줄을 담는다.
+  const idShards = new Map<string, string[]>();
   sorted.forEach((it, rank) => {
     const g = byId.get(it.id)!;
     const hay = normalizeText(`${g.title} ${g.agency} ${g.benefit.headline}`).slice(0, HAY_MAX);
@@ -112,7 +124,18 @@ export function buildMcpIndex(input: McpIndexInput): Map<string, string> {
       source: g.source,
       summarized: g.indexable,
       verifiedAt: g.verifiedAt,
+      summary3: g.summary3,
+      eligibility: g.eligibility,
+      exclusions: g.exclusions,
+      documents: g.documents,
+      howToApply: g.howToApply,
+      faq: g.faq,
     });
+    const shard = idShard(g.id);
+    const lines = idShards.get(shard);
+    const idLine = `${g.id}\t${rank.toString(36)}`;
+    if (lines) lines.push(idLine);
+    else idShards.set(shard, [idLine]);
   });
 
   const join = (rs: Row[]) => rs.map((r) => r.line).join('\n');
@@ -129,6 +152,11 @@ export function buildMcpIndex(input: McpIndexInput): Map<string, string> {
   const buckets = Math.ceil(details.length / BUCKET_SIZE);
   for (let n = 0; n < buckets; n++) {
     out.set(`d/${n}.json`, JSON.stringify(details.slice(n * BUCKET_SIZE, (n + 1) * BUCKET_SIZE)));
+  }
+
+  // ID 색인 16개 파일은 빈 샤드도 만들어 둔다 (조회 시 404 예외 처리 없이 "없음"으로 판정).
+  for (const h of '0123456789abcdef') {
+    out.set(`idx/id/${h}.txt`, (idShards.get(h) ?? []).join('\n'));
   }
 
   const refundDocs: RefundDoc[] = refunds

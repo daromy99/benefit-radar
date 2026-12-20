@@ -3,6 +3,7 @@
 // (정적 요청은 Worker 를 호출하지 않으므로 무료 티어 요청 한도를 쓰지 않는다)
 import { ADMIN_PATH, handleAdmin } from '../src/lib/admin/http';
 import { handleMcp } from '../src/lib/mcp/http';
+import { recordMcpMetrics } from '../src/lib/mcp/metrics';
 import { createStore } from '../src/lib/mcp/store';
 import { withHostNoindex } from '../src/lib/seo/host';
 import { STATS_PATH, handleStatsApi } from '../src/lib/stats/http';
@@ -27,12 +28,29 @@ interface Env {
   ADMIN_TOKEN?: string;
 }
 
+/** Worker 실행 컨텍스트 중 여기서 쓰는 부분만 (테스트에서 생략 가능). */
+interface ExecutionContext {
+  waitUntil?(promise: Promise<unknown>): void;
+}
+
 /** run_worker_first 로 들어온 요청을 담당 핸들러로 넘긴다. */
-async function route(request: Request, env: Env, url: URL): Promise<Response> {
+async function route(request: Request, env: Env, url: URL, ctx?: ExecutionContext): Promise<Response> {
   if (url.pathname === '/mcp') {
     // 인덱스는 같은 배포의 정적 에셋(/mcp-data/*)에서 읽는다. 서브리퀘스트 없이 에셋 바인딩으로 조회.
     const store = createStore((path) => env.ASSETS.fetch(new Request(new URL(path, url))));
-    return handleMcp(request, { store });
+    const db = env.DB ? d1Db(env.DB) : null;
+    return handleMcp(request, {
+      store,
+      // 호출 계측: 메서드·도구명 횟수만 D1 rate_limits 에 일별로 올린다 (인자·IP 미저장).
+      // 기록 실패는 응답에 영향을 주지 않는다. 응답을 기다리게 하지 않도록 waitUntil 로 넘긴다.
+      onEvents:
+        db === null
+          ? undefined
+          : (events, date, nowMs) => {
+              const p = recordMcpMetrics(db, date, events, nowMs).catch(() => {});
+              if (ctx?.waitUntil) ctx.waitUntil(p);
+            },
+    });
   }
   if (url.pathname === STATS_PATH) {
     // 읽기 전용 통계. STATS_TOKEN 이 없으면 핸들러가 503 으로 끈다.
@@ -62,9 +80,9 @@ async function route(request: Request, env: Env, url: URL): Promise<Response> {
 }
 
 export default {
-  async fetch(request: Request, env: Env): Promise<Response> {
+  async fetch(request: Request, env: Env, ctx?: ExecutionContext): Promise<Response> {
     const url = new URL(request.url);
-    const response = await route(request, env, url);
+    const response = await route(request, env, url, ctx);
     // 본도메인(mybenefitradar.com)이 아닌 호스트 — workers.dev·프리뷰 — 는 색인 금지.
     // 정적 페이지는 public/_headers 의 호스트 규칙이 담당하고, 여기서는 Worker 가 만든 응답을 덮는다.
     return withHostNoindex(response, url.hostname, env.SITE_URL);
