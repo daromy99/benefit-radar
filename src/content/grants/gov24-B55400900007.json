@@ -1,10 +1,10 @@
 {
   "agency": "중소벤처기업진흥공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-22",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,38 @@
     "headline": "○ 온라인수출 인프라 구축, 해외마케팅, 해외바이어 구매오퍼 사후관리 등을 통한 글로벌 전자상거래 시장 진출 및 수출활성화 지원"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신청서 및 참여계획서",
+    "사업자등록증",
+    "국세 및 지방세 납세증명서",
+    "수출실적증명원",
+    "고용보험 가입증서",
+    "기타 가점서류 등"
+  ],
   "eligibility": [
     "지원제외 요건에 해당되지 않는 「중소기업기본법」상 중소기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7958db21aef142e8",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "고비즈코리아 홈페이지(kr.gobizkorea.com)에서 온라인으로 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "온라인수출지원",
   "howToApply": [
-    "기타 온라인신청"
+    "고비즈코리아 홈페이지(kr.gobizkorea.com) 가입 후 온라인 신청"
   ],
   "id": "gov24-B55400900007",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-21",
+  "lastSeenAt": "2026-12-22",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +66,10 @@
   "sourceId": "B55400900007",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "중소벤처기업진흥공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 온라인수출 인프라 구축, 해외마케팅, 해외바이어 구매오퍼 사후관리 등을 통한 글로벌 전자상거래 시장 진출 및 수출활성화 지원",
-    "신청 기간: 상시신청"
+    "중소벤처기업진흥공단에서 중소기업의 글로벌 전자상거래 시장 진출과 수출 활성화를 지원합니다.",
+    "고비즈코리아 입점, 온라인마케팅, 사후관리 등을 상시로 신청할 수 있습니다.",
+    "신청 자격과 제외 대상을 공식 공고에서 최종 확인하시기 바랍니다."
   ],
   "title": "온라인 수출지원",
-  "verifiedAt": "2026-12-21"
+  "verifiedAt": "2026-12-22"
 }

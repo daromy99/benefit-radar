@@ -1,10 +1,10 @@
 {
   "agency": "한국산림복지진흥원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-22",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,7 +16,9 @@
     "headline": "○ 객실 이용요금 감면"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "감면 대상임을 증빙할 수 있는 서류"
+  ],
   "eligibility": [
     "장애인(중증, 경증)",
     "지역주민",
@@ -24,18 +26,20 @@
     "국가보훈대상자",
     "임산부"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7c112478d64e19b2",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국유산림복지시설이용료감면",
   "howToApply": [
-    "방문신청"
+    "온라인 예계약사이트 가입",
+    "예약 및 결제",
+    "시설이용 시 현장에서 증빙자료 제출 및 감면요청(후할인)"
   ],
   "id": "gov24-B55371400001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-21",
+  "lastSeenAt": "2026-12-22",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +58,10 @@
   "sourceId": "B55371400001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국산림복지진흥원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 객실 이용요금 감면",
-    "신청 기간: 상시신청"
+    "국유 산림복지시설의 객실 이용요금을 감면받을 수 있습니다.",
+    "장애인, 지역주민, 다자녀 가정, 국가보훈대상자, 임산부 등이 대상입니다.",
+    "신청은 상시로 가능하며 온라인 예약 후 현장에서 증빙자료를 제출합니다."
   ],
   "title": "국유 산림복지시설 이용료 감면",
-  "verifiedAt": "2026-12-21"
+  "verifiedAt": "2026-12-22"
 }

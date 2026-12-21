@@ -1,10 +1,10 @@
 {
   "agency": "한국도로공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-22",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,18 +18,28 @@
   "eligibility": [
     "국내외 교통유관기관"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "da2070a2321b7d0f",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "견학 신청 기간은 언제인가요?"
+    },
+    {
+      "a": "공사 홈페이지(고속도로>교통안전>교통관제센터)에서 참고할 수 있습니다.",
+      "q": "견학 상세 내용을 어디서 확인할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "한국도로공사교통관제센터견학",
   "howToApply": [
-    "방문신청||직접입력"
+    "유선 협의",
+    "공문 접수"
   ],
   "id": "gov24-B50000400016",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-21",
+  "lastSeenAt": "2026-12-22",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +58,10 @@
   "sourceId": "B50000400016",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국도로공사에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 첨단 고속도로 교통관제 및 교통정보 제공 현장 견학",
-    "신청 기간: 상시신청"
+    "한국도로공사 교통관제센터 견학 프로그램이 상시 신청으로 운영됩니다.",
+    "첨단 고속도로 교통관제 및 교통정보 제공 현장을 견학할 수 있습니다.",
+    "유선 협의 후 공문을 접수하는 방식으로 신청할 수 있습니다."
   ],
   "title": "한국도로공사 교통관제센터 견학",
-  "verifiedAt": "2026-12-21"
+  "verifiedAt": "2026-12-22"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "제주특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-22",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,36 @@
     "headline": "○ 제공물품 : 아토피 보습제(로션, 크림 등)"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "대상: 관한 지역내 거주자 중 알레르기질환(아토피피부염, 비염, 천식)을 가진 소아·청소년(2005.1.1. 이후 출생자)"
+  "documents": [
+    "진단서 및 상병코드가 기재된 진료확인서",
+    "처방전",
+    "주민등록등본(주소 확인용)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "관할 지역 내 거주자",
+    "알레르기질환(아토피피부염, 비염, 천식)을 가진 소아·청소년 (2005.1.1. 이후 출생자)"
+  ],
+  "enrichedHash": "bf63b73266e684f8",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청(연중) 가능합니다.",
+      "q": "신청 기한은 언제인가요?"
+    },
+    {
+      "a": "1회/2개월 기준으로 제공됩니다.",
+      "q": "보습제는 얼마나 자주 제공되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "아토피환아보습제제공",
   "howToApply": [
-    "방문신청"
+    "보건소 방문 신청"
   ],
   "id": "gov24-650000000325",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-21",
+  "lastSeenAt": "2026-12-22",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +62,10 @@
   "sourceId": "650000000325",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "제주특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 제공물품 : 아토피 보습제(로션, 크림 등)",
-    "신청 기간: 상시신청"
+    "제주특별자치도에서 아토피 환아를 대상으로 보습제를 제공합니다.",
+    "관할 지역 내 거주하는 2005년 1월 1일 이후 출생자 중 알레르기질환을 가진 소아·청소년이 대상입니다.",
+    "보건소 방문을 통해 연중 상시 신청할 수 있습니다."
   ],
   "title": "아토피 환아 보습제 제공",
-  "verifiedAt": "2026-12-21"
+  "verifiedAt": "2026-12-22"
 }

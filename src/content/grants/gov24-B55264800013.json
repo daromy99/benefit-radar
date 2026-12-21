@@ -1,10 +1,10 @@
 {
   "agency": "한국언론진흥재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-22",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -19,18 +19,27 @@
     "시·도지사 또는 주무관청에 등록 또는 설립허가를 받은 비영리민간단체·비영리법인으로서 언론 발전 활동을 수행할 역량 있는 단체 또는 법인",
     "언론관련 직능단체 및 협회 (공고일 기준, 설립일로부터 1년 이상 경과한 단체)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "200ed5c559abc42f",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "언론의 사회적 책임 구현과 언론 산업 활성화, 읽기문화 진흥을 위한 세미나, 출판, 행사 등 공익적 목적의 사업을 지원합니다.",
+      "q": "어떤 사업을 지원하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "언론단체지원",
   "howToApply": [
-    "직접입력"
+    "온라인 신청 - https://service.kpf.or.kr/ 통한 접수"
   ],
   "id": "gov24-B55264800013",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-21",
+  "lastSeenAt": "2026-12-22",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -49,10 +58,10 @@
   "sourceId": "B55264800013",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국언론진흥재단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 언론의 사회적 책임 구현과 언론 산업 활성화, 읽기문화 진흥을 위해 언론 관련 단체에서 추진하는 공익적 목적의 사업 지원 ",
-    "신청 기간: 상시신청"
+    "한국언론진흥재단에서 언론단체 지원 사업을 상시 신청 받고 있습니다.",
+    "시·도지사 또는 주무관청에 등록·설립된 비영리 단체·법인 및 언론관련 직능단체와 협회가 대상입니다.",
+    "세미나, 출판, 행사 등 공익적 목적의 사업을 지원합니다."
   ],
   "title": "언론단체 지원",
-  "verifiedAt": "2026-12-21"
+  "verifiedAt": "2026-12-22"
 }

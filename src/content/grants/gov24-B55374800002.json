@@ -1,10 +1,10 @@
 {
   "agency": "한국식품안전관리인증원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-22",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,23 +14,27 @@
     "headline": "○ 조사평가 부적합 가공유통업체 등 HACCP 운영에 어려움을 겪는 인증업체 현장지원(인증원 직원 직접 현장 방문)"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "기술지원 참여 신청서 1부"
+  ],
   "eligibility": [
     "조사평가 부적합 가공유통업체 등 HACCP 인증업체",
     "HACCP 인증업체 중 법위반 업체"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "6a860670c835dba8",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "haccp운영미흡업체기술지원",
   "howToApply": [
-    "방문신청||직접입력"
+    "기술지원 참여 신청서를 작성합니다.",
+    "한국식품안전관리인증원의 각 지원에 신청서를 송부합니다(메일, 우편, 방문, FAX 중 선택).",
+    "각 지원의 기술지원 담당자와 일정 및 기술지원 분야 등을 협의한 후 실시합니다."
   ],
   "id": "gov24-B55374800002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-21",
+  "lastSeenAt": "2026-12-22",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -49,10 +53,10 @@
   "sourceId": "B55374800002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국식품안전관리인증원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 조사평가 부적합 가공유통업체 등 HACCP 운영에 어려움을 겪는 인증업체 현장지원(인증원 직원 직접 현장 방문)",
-    "신청 기간: 상시신청"
+    "HACCP 운영에 어려움을 겪는 인증업체를 대상으로 현장 기술지원을 제공합니다.",
+    "인증원 직원이 직접 현장을 방문하여 선행요건 및 HACCP 관리 기준을 검토합니다.",
+    "상시 신청이 가능하며 기술지원 참여 신청서를 제출하여 접수할 수 있습니다."
   ],
   "title": "HACCP 운영미흡 업체 기술지원",
-  "verifiedAt": "2026-12-21"
+  "verifiedAt": "2026-12-22"
 }

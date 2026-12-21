@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-22",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,24 @@
     "headline": "초등학생 1인당 50000원의 학습준비물 구입비로 학교에서 구입하여 학습 지원"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "강원도교육청 소속 공립 초등학교 학생"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "2b0a5f7f2bcf573d",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "초등학생학습준비물지원",
   "howToApply": [
-    "신청불필요"
+    "별도의 신청행위를 하지 않으며, 개인 신청이 불필요합니다."
   ],
   "id": "gov24-780000000009",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-21",
+  "lastSeenAt": "2026-12-22",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -49,10 +51,10 @@
   "sourceId": "780000000009",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: 초등학생 1인당 50000원의 학습준비물 구입비로 학교에서 구입하여 학습 지원",
-    "신청 기간: 별도의 신청절차가 없음"
+    "강원도교육청 소속 공립 초등학교 학생을 대상으로 초등학생 1인당 50000원의 학습준비물 구입비를 지원합니다.",
+    "학교에서 직접 구입하여 학습을 지원하는 방식으로 운영됩니다.",
+    "개인 신청 절차가 별도로 존재하지 않습니다."
   ],
   "title": "초등학생 학습준비물 지원",
-  "verifiedAt": "2026-12-21"
+  "verifiedAt": "2026-12-22"
 }

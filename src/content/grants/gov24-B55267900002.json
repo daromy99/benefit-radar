@@ -1,10 +1,10 @@
 {
   "agency": "축산물품질평가원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-22",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,18 +18,19 @@
   "eligibility": [
     "공공급식 관계자(공공급식센터 관계자, 영양사 등)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7a00a5113c1dd37c",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "급식축산물바른가격제공서비스",
   "howToApply": [
-    "직접입력"
+    "급식관계자 이용사 시스템에 로그인하여 이용",
+    "공공급식검수시스템(급식관련 이용자 시스템, 축평원 운영) 및 학교급식 식재료 가격정보 시스템(영양교사 이용자시스템, 한국교육환경보호원 운영)에 업로드"
   ],
   "id": "gov24-B55267900002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-21",
+  "lastSeenAt": "2026-12-22",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +49,10 @@
   "sourceId": "B55267900002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "축산물품질평가원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 공공급식 축산물의 합리적인 납품가격 산정으로 급식 체계 개선 및 투명성 향상 ",
-    "신청 기간: 상시신청"
+    "공공급식 축산물의 합리적인 납품가격 산정을 지원하는 서비스입니다.",
+    "도매시장 경락가격을 이용한 급식 축산물 납품원가 산정 표준모델을 제공합니다.",
+    "상시 신청이 가능하며 공공급식 관계자가 이용할 수 있습니다."
   ],
   "title": "급식 축산물 바른가격 제공 서비스",
-  "verifiedAt": "2026-12-21"
+  "verifiedAt": "2026-12-22"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "한국식품안전관리인증원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-22",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,23 +14,30 @@
     "headline": "○ 대국민 HACCP업체 정보를 맞춤형 서비스 제공, HACCP 인증서 발급 서비스 제공"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
-    "HACCP인증 및 희망업체",
+    "HACCP 인증 및 희망업체",
     "HACCP에 관심이 있는 일반 국민들"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "cc0c2fc7c5662657",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "haccp관련정보제공및인증서발급발급안내",
   "howToApply": [
-    "기타 온라인신청"
+    "한국식품안전관리인증원 민원홈페이지(http://fresh.haccp.or.kr) 접속",
+    "HACCP 메뉴 선택",
+    "HACCP 인증 전자민원 신청 클릭",
+    "접수증/인증서발급 클릭",
+    "인증서 발급 클릭",
+    "접수번호 입력 후 다운로드"
   ],
   "id": "gov24-B55374800011",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-21",
+  "lastSeenAt": "2026-12-22",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -49,10 +56,10 @@
   "sourceId": "B55374800011",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국식품안전관리인증원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 대국민 HACCP업체 정보를 맞춤형 서비스 제공, HACCP 인증서 발급 서비스 제공",
-    "신청 기간: 상시신청"
+    "한국식품안전관리인증원에서 HACCP 관련 정보 제공 및 인증서 발급 서비스를 안내합니다.",
+    "대국민 HACCP 업체 정보를 맞춤형 서비스로 제공하고 HACCP 인증서를 발급합니다.",
+    "신청 기간은 상시신청입니다."
   ],
   "title": "HACCP관련 정보 제공 및 인증서 발급 발급 안내",
-  "verifiedAt": "2026-12-21"
+  "verifiedAt": "2026-12-22"
 }

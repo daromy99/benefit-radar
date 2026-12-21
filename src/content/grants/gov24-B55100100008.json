@@ -1,10 +1,10 @@
 {
   "agency": "독립기념관",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-22",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,33 @@
     "headline": "○ 국민의 일상에서 문화향유 기회 확대를 위한 전시 서비스 제공"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "공공기관 및 단체"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "3b5e472fb7739d1f",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "독립운동사 및 독도, 태극기 관련 주제 전시패널을 대여합니다.",
+      "q": "어떤 전시물을 대여할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "독립기념관순회전시물대여서비스",
   "howToApply": [
-    "방문신청||직접입력"
+    "유선 협의 후 공문 신청 (방문 신청)"
   ],
   "id": "gov24-B55100100008",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-21",
+  "lastSeenAt": "2026-12-22",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +59,10 @@
   "sourceId": "B55100100008",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "독립기념관에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 국민의 일상에서 문화향유 기회 확대를 위한 전시 서비스 제공",
-    "신청 기간: 상시신청"
+    "국민의 일상에서 문화향유 기회 확대를 위한 독립기념관 순회전시물 대여서비스가 상시신청으로 운영됩니다.",
+    "공공기관 및 단체를 대상으로 독립운동사, 독도, 태극기 관련 주제의 전시패널을 대여합니다.",
+    "신청방법은 유선 협의 후 공문 신청의 방문 신청 방식으로 진행됩니다."
   ],
   "title": "독립기념관 순회전시물 대여서비스",
-  "verifiedAt": "2026-12-21"
+  "verifiedAt": "2026-12-22"
 }

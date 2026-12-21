@@ -1,10 +1,10 @@
 {
   "agency": "대한법률구조공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-22",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -19,18 +19,20 @@
     "장애인(장애의 정도가 심하지 않은, 종전 4~6급)",
     "건강보험료 본인부담금 합산액이 기준중위소득 125% 이하인 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "02958e53fbbc34df",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "무료소송대리서비스장애인46급",
   "howToApply": [
-    "기타 온라인신청||방문신청||직접입력"
+    "온라인 신청: 대한법률구조공단 홈페이지(www.klac.or.kr)",
+    "방문 신청: 예약 후 방문하여 상담, 신청(지부, 출장소, 지소)",
+    "기타 문의: 전화(국번없이 132) 또는 카카오톡에서 검색"
   ],
   "id": "gov24-B27000100020",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-21",
+  "lastSeenAt": "2026-12-22",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -49,10 +51,10 @@
   "sourceId": "B27000100020",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대한법률구조공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 장애인의 기본적 인권을 옹호하고 법률복지의 증진에 이바지함",
-    "신청 기간: 상시신청"
+    "장애의 정도가 심하지 않은(종전 4~6급) 장애인을 위한 무료 소송대리 서비스입니다.",
+    "건강보험료 본인부담금 합산액이 기준중위소득 125% 이하인 자가 대상입니다.",
+    "대한법률구조공단 홈페이지, 방문, 전화(132) 및 카카오톡을 통해 상시 신청할 수 있습니다."
   ],
   "title": "무료 소송대리 서비스(장애인4~6급)",
-  "verifiedAt": "2026-12-21"
+  "verifiedAt": "2026-12-22"
 }

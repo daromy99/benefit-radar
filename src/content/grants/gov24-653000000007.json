@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-22",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,25 +17,37 @@
   "documents": [],
   "eligibility": [
     "도내 축산업 허가‧등록자",
-    "우선 지원 대상",
     "중·소규모 농가 우선 지원",
     "최근 1년간 방역규정 위반사항이 없는 농가",
     "과거 질병발생 농가",
     "동물복지 인증농가 또는 신청농가",
     "농장 자율방역 등 차단방역에 의지가 있는 농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "ac3e88bcfd5599b8",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "돼지호흡기질병 예방백신, 돼지생식기호흡기증후군 예방백신, 돼지유행설설사백신이 지원됩니다.",
+      "q": "어떤 백신이 지원되나요?"
+    },
+    {
+      "a": "해당 시군 동물방역부서로 문의 및 방문하여 신청할 수 있습니다.",
+      "q": "어디로 신청해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "중가축예방약지원",
   "howToApply": [
-    "방문신청"
+    "해당 시군 동물방역부서 문의 및 방문 신청"
   ],
   "id": "gov24-653000000007",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-21",
+  "lastSeenAt": "2026-12-22",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +66,10 @@
   "sourceId": "653000000007",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 돼지호흡기질병 예방백신 및 돼지생식기호흡기증후군 예방백신 지원",
-    "신청 기간: 상시신청"
+    "강원특별자치도에서 중가축 예방약 지원 사업을 상시신청으로 진행합니다.",
+    "도내 축산업 허가‧등록자를 대상으로 돼지호흡기질병, 돼지생식기호흡기증후군, 돼지유행설설사 예방백신을 지원합니다.",
+    "해당 시군 동물방역부서로 문의 및 방문하여 신청할 수 있습니다."
   ],
   "title": "중가축 예방약 지원",
-  "verifiedAt": "2026-12-21"
+  "verifiedAt": "2026-12-22"
 }

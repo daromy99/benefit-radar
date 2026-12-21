@@ -1,10 +1,10 @@
 {
   "agency": "한국산업안전보건공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-22",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,18 +18,20 @@
   "eligibility": [
     "산재보험 가입 사업장"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7063f5b9921c9d6b",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "안전보건미디어현장배송서비스",
   "howToApply": [
-    "기타 온라인신청"
+    "미디어 현장배송 서비스 홈페이지(https://media.kosha.or.kr/main)에 접속합니다.",
+    "산재보험이 가입된 사업자등록번호, 산재관리번호, 사업개시번호로 로그인합니다.",
+    "필요한 안전보건 콘텐츠(책자, 포스터, 스티커 등)를 신청합니다."
   ],
   "id": "gov24-B55246800001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-21",
+  "lastSeenAt": "2026-12-22",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +50,10 @@
   "sourceId": "B55246800001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국산업안전보건공단에서 안내하는 지원사업입니다.",
-    "지원 내용: 산재보험 가입 사업장 관계자가 홈페이지를 통해 안전보건자료(포스터, 표지, 책자 등)를 신청하면 해당 자료를 택배로 배송하는 서비스(자료비 무료, 택배비 신청자 부담)",
-    "신청 기간: 상시신청"
+    "산재보험 가입 사업장 관계자가 안전보건자료를 신청할 수 있는 서비스입니다.",
+    "홈페이지를 통해 신청하면 포스터, 표지, 책자 등의 자료를 택배로 배송받습니다.",
+    "자료비는 무료이나 택배비는 신청자가 부담해야 합니다."
   ],
   "title": "안전보건 미디어 현장 배송 서비스",
-  "verifiedAt": "2026-12-21"
+  "verifiedAt": "2026-12-22"
 }

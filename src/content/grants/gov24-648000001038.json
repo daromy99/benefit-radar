@@ -1,10 +1,10 @@
 {
   "agency": "경상남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-22",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,21 +16,32 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "축산농가(중규모농가 우선지원)",
-    "중규모농가 기준 : (소·염소·사슴) 10 ~ 49두, (돼지) 500 ~ 999두, (닭) 3,000 ~ 10,000수"
+    "축산농가 (중규모농가 우선지원)",
+    "중규모농가 기준: (소·염소·사슴) 10 ~ 49두",
+    "중규모농가 기준: (돼지) 500 ~ 999두",
+    "중규모농가 기준: (닭) 3,000 ~ 10,000수"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "28031cb2fa09ddb7",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "관할 시군 동물방역부서에 방문하여 신청할 수 있습니다.",
+      "q": "어디로 신청해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "축산농가소독약품구입비지원",
   "howToApply": [
-    "방문신청"
+    "관할 시군 동물방역부서 방문 신청"
   ],
   "id": "gov24-648000001038",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-21",
+  "lastSeenAt": "2026-12-22",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -49,10 +60,10 @@
   "sourceId": "648000001038",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 서비스내용",
-    "신청 기간: 상시신청"
+    "경상남도에서 축산농가를 대상으로 소독약품 구입비를 지원합니다.",
+    "중규모농가를 우선 지원하며, 소·염소·사슴, 돼지, 닭 등 축종별 기준이 있습니다.",
+    "관할 시군 동물방역부서에 방문하여 상시 신청할 수 있습니다."
   ],
   "title": "축산농가 소독약품 구입비 지원",
-  "verifiedAt": "2026-12-21"
+  "verifiedAt": "2026-12-22"
 }

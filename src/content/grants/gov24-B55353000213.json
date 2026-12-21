@@ -1,10 +1,10 @@
 {
   "agency": "한국에너지공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-22",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,38 @@
     "headline": "○ 각 종 에너지원에 대한 체험 프로그램, 3D 입체영상관을 통한 영상시청 프로그램 제공"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "누구나(단, 5세 이하는 제한)"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "누구나 (단, 5세 이하는 제한)"
+  ],
+  "enrichedHash": "ae1137736b0bb5f0",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "(없음)",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "한국에너지공단 홈페이지(www.energy.or.kr)에서 사전예약해야 합니다.",
+      "q": "단체관람 신청은 어떻게 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "녹색에너지체험관제공",
   "howToApply": [
-    "기타 온라인신청"
+    "단체관람: 홈페이지 사전예약 (한국에너지공단 : www.energy.or.kr)",
+    "개별관람: 사전예약 불필요"
   ],
   "id": "gov24-B55353000213",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-21",
+  "lastSeenAt": "2026-12-22",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +64,10 @@
   "sourceId": "B55353000213",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국에너지공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 각 종 에너지원에 대한 체험 프로그램, 3D 입체영상관을 통한 영상시청 프로그램 제공",
-    "신청 기간: 상시신청"
+    "한국에너지공단에서 광주 녹색에너지 체험관 프로그램을 제공합니다.",
+    "각종 에너지원 체험과 3D 입체영상관 영상시청 프로그램을 이용할 수 있습니다.",
+    "상시 신청이 가능하며 누구나 참여할 수 있습니다."
   ],
   "title": "녹색에너지 체험관 제공(광주)",
-  "verifiedAt": "2026-12-21"
+  "verifiedAt": "2026-12-22"
 }

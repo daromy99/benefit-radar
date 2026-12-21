@@ -1,10 +1,10 @@
 {
   "agency": "한전원자력연료(주)",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-22",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,27 @@
     "headline": "원자력연료 제조공정 견학을 통한 안정성 체험 및 에너지 이해 증진"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "보안서약서",
+    "개인정보활용동의서",
+    "신분증",
+    "출입자정보 사전 제출(생년월일, 성명)"
+  ],
   "eligibility": [
     "중·고등학생"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "730688ea19482781",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "안전에너지원자력연료체험",
   "howToApply": [
-    "기타 온라인신청"
+    "교육부 꿈길사이트(www.ggoomgil.go.kr) 접속 후 온라인 신청"
   ],
   "id": "gov24-B55209300002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-21",
+  "lastSeenAt": "2026-12-22",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +53,10 @@
   "sourceId": "B55209300002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한전원자력연료(주)에서 안내하는 지원사업입니다.",
-    "지원 내용: 원자력연료 제조공정 견학을 통한 안정성 체험 및 에너지 이해 증진",
-    "신청 기간: 상시신청"
+    "한전원자력연료(주)에서 중·고등학생을 대상으로 안전에너지 원자력연료 체험을 상시 신청받습니다.",
+    "원자력연료 제조공정 견학을 통해 안전성을 체험하고 에너지에 대한 이해를 높이는 프로그램입니다.",
+    "교육부 꿈길사이트(www.ggoomgil.go.kr)를 통해 온라인으로 신청할 수 있습니다."
   ],
   "title": "안전에너지 원자력연료 체험",
-  "verifiedAt": "2026-12-21"
+  "verifiedAt": "2026-12-22"
 }

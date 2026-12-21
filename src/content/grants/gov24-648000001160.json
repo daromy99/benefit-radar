@@ -1,10 +1,10 @@
 {
   "agency": "경상남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-22",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,34 @@
     "headline": "○ 대기오염경보 발령 및 해제 정보를 카카오 알림톡(또는 문자메시지)으로 안내하는 서비스"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "경상남도 대기오염경보 알림서비스 신청자 누구나"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "ba1b866568cfbef3",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청이 가능합니다.",
+      "q": "언제 신청할 수 있나요?"
+    },
+    {
+      "a": "365일 연중, 하루 중 8시부터 21시까지 서비스가 제공되며 수면권 보호를 위해 수면시간대(22시~7시)에는 알림이 전송되지 않습니다.",
+      "q": "알림은 언제 전송되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "대기오염경보알림서비스신청",
   "howToApply": [
-    "직접입력"
+    "정부24 또는 보건환경연구원 누리집을 통한 온라인 신청",
+    "유선 신청 (055-254-2362~2367)"
   ],
   "id": "gov24-648000001160",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-21",
+  "lastSeenAt": "2026-12-22",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +60,10 @@
   "sourceId": "648000001160",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 대기오염경보 발령 및 해제 정보를 카카오 알림톡(또는 문자메시지)으로 안내하는 서비스",
-    "신청 기간: 상시신청"
+    "경상남도 대기오염경보 알림서비스는 대기오염경보 발령 및 해제 정보를 안내합니다.",
+    "상시 신청이 가능하며 경상남도 대기오염경보 알림서비스 신청자 누구나 이용할 수 있습니다.",
+    "서비스 운영 시간은 365일 연중 8시부터 21시까지이며 수면시간대에는 알림이 전송되지 않습니다."
   ],
   "title": "대기오염경보 알림서비스 신청",
-  "verifiedAt": "2026-12-21"
+  "verifiedAt": "2026-12-22"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "성남도시개발공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-22",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,20 +19,25 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "기초생활수급자, 국가유공자, 장애인, 다자녀가정, 만65세 이상 노인"
+    "국민기초생활보장 수급자",
+    "국가유공자",
+    "장애인",
+    "만65세 이상 노인",
+    "2자녀 이상의 다자녀 가정"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "db7b0d39cf1ef170",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "체육시설이용요금감면",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인 신청 (성남도시개발공사 체육시설 홈페이지: www.spo.isdc.co.kr)",
+    "방문 신청 (황새울국민체육센터 직접 방문)"
   ],
   "id": "gov24-O00006400005",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-21",
+  "lastSeenAt": "2026-12-22",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +56,10 @@
   "sourceId": "O00006400005",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "성남도시개발공사에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 체육시설 이용료 감면(50%)",
-    "신청 기간: 상시신청"
+    "성남도시개발공사에서 체육시설 이용요금을 50% 감면해주는 사업입니다.",
+    "기초생활수급자, 국가유공자, 장애인, 만65세 이상 노인, 2자녀 이상 다자녀 가정이 대상입니다.",
+    "상시신청이 가능하며 온라인 또는 방문을 통해 신청할 수 있습니다."
   ],
   "title": "체육시설 이용요금 감면",
-  "verifiedAt": "2026-12-21"
+  "verifiedAt": "2026-12-22"
 }

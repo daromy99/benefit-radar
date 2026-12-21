@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-22",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,36 @@
     "headline": "○ 학생정서행동특성검사 2차 검사 결과 병원연계군 학생 또는 위기학생 병원치료비 지원"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "학생정서행동특성검사 2차 검사 결과 병원연계군 학생 또는 위기학생"
+  "documents": [
+    "치료비관련 신청서",
+    "개인정보 수집이용동의서 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "학생정서행동특성검사 2차 검사 결과 병원연계군 학생",
+    "위기학생"
+  ],
+  "enrichedHash": "d48272e1a04ecb0e",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "정신건강의학과 진료비 및 약제비 연간 420,000원 지원",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "상시신청",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "학생정서행동검사학생치료비지원",
   "howToApply": [
-    "방문신청"
+    "학교에서 학부모에게 안내 후 병원으로 의뢰서 제출",
+    "학부모 병원 방문"
   ],
   "id": "gov24-724000000016",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-21",
+  "lastSeenAt": "2026-12-22",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +62,10 @@
   "sourceId": "724000000016",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 학생정서행동특성검사 2차 검사 결과 병원연계군 학생 또는 위기학생 병원치료비 지원",
-    "신청 기간: 상시신청"
+    "학생정서행동특성검사 결과에 따른 병원연계군 학생과 위기학생의 병원치료비를 지원합니다.",
+    "정신건강의학과 진료비 및 약제비 연간 420,000원을 지원합니다.",
+    "상시 신청이 가능하며 방문 신청으로 진행됩니다."
   ],
   "title": "학생정서행동검사 학생 치료비 지원",
-  "verifiedAt": "2026-12-21"
+  "verifiedAt": "2026-12-22"
 }

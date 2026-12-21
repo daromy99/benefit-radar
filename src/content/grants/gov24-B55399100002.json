@@ -1,10 +1,10 @@
 {
   "agency": "국립공원공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-22",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,21 +16,31 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "국가보훈대상자(국가유공자, 독립유공자, 참전유공자, 5·18 민주유공자 등 국가보훈처에서 발급한 신분증을 보유한 자)",
+    "국가보훈대상자 (국가유공자, 독립유공자, 참전유공자, 5·18 민주유공자 등 국가보훈처에서 발급한 신분증을 보유한 자)",
     "장애인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "239c7c0287646c01",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "국가보훈대상자 중 상이등급 1~3급은 100% 감면, 그 외 국가보훈대상자는 50% 감면됩니다. 장애인 중 장애의 정도가 심한 장애인은 100% 감면(보호자 1명 포함), 장애의 정도가 심하지 않은 장애인은 50% 감면됩니다.",
+      "q": "어떤 감면율이 적용되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국립공원이용요금감면야영장",
   "howToApply": [
-    "방문신청"
+    "온라인 신청: 국립공원예약통합시스템(www.reservation.knps.or.kr)에서 해당 시설 예약 후 결제 화면에서 감면 대상유형 선택",
+    "방문 신청: 현장에 증빙서류(국가보훈처에서 발급한 유공자증 등 신분증, 장애인등록증) 제시 후 사용료 감면"
   ],
   "id": "gov24-B55399100002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-21",
+  "lastSeenAt": "2026-12-22",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -49,10 +59,10 @@
   "sourceId": "B55399100002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "국립공원공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 사회적 취약계충의 경제 부담 감소 및 여가생활에 기여",
-    "신청 기간: 상시신청"
+    "사회적 취약계층의 경제 부담 감소 및 여가생활 기여를 위한 국립공원 야영장 이용요금 감면 사업입니다.",
+    "국가보훈대상자와 장애인을 대상으로 시설사용료를 감면해 드립니다.",
+    "상시 신청이 가능하며 온라인 또는 방문을 통해 신청할 수 있습니다."
   ],
   "title": "국립공원 이용요금 감면(야영장)",
-  "verifiedAt": "2026-12-21"
+  "verifiedAt": "2026-12-22"
 }

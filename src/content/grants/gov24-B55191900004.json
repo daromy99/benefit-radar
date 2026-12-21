@@ -1,10 +1,10 @@
 {
   "agency": "한국소비자원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-22",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,34 @@
     "headline": "○ 신고내용의 처리, 자동차의 품질 개선 등 사업자 시정, 리콜권고 및 건의, 관계 기관 통보, 법·규정 정비 및 정책 건의"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "자동차등록증(선택)"
+  ],
   "eligibility": [
     "제한 없음(일반 국민, 외국인 등)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "001f4d8c2f59ca36",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "안전사고 신고건에 대해서는 개별 피해 보상 상담을 하지 않습니다. 피해 보상 관련 문의 및 상담은 (국번 없이) 1372 소비자 상담 센터를 이용해 주시기 바랍니다.",
+      "q": "안전사고 신고건도 개별 피해 보상 상담을 받을 수 있나요?"
+    },
+    {
+      "a": "제보, 신고하신 자동차 결함과 관련하여 추가조사 혹은 정보의 재확인을 요청할 수 있으니 정확한 소비자 인적 사항(성명, 주소, 전화번호)을 기록하여 주시기 바랍니다.",
+      "q": "신청 시 주의할 점이 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "한국소비자원자동차결함신고",
   "howToApply": [
-    "기타 온라인신청"
+    "소비자위해감시시스템(CISS) 홈페이지(www.ciss.go.kr)에 접속합니다.",
+    "온라인 신고 메뉴를 클릭하여 위해정보통합포털로 이동한 후 신청합니다."
   ],
   "id": "gov24-B55191900004",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-21",
+  "lastSeenAt": "2026-12-22",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +60,10 @@
   "sourceId": "B55191900004",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국소비자원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 신고내용의 처리, 자동차의 품질 개선 등 사업자 시정, 리콜권고 및 건의, 관계 기관 통보, 법·규정 정비 및 정책 건의",
-    "신청 기간: 상시신청"
+    "한국소비자원에서 자동차 결함 신고를 상시 접수합니다.",
+    "신고된 내용은 처리, 품질 개선, 리콜권고 및 건의 등에 활용됩니다.",
+    "소비자위해감시시스템(CISS) 홈페이지를 통해 온라인으로 신청할 수 있습니다."
   ],
   "title": "한국소비자원 자동차 결함신고",
-  "verifiedAt": "2026-12-21"
+  "verifiedAt": "2026-12-22"
 }

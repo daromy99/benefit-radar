@@ -1,10 +1,10 @@
 {
   "agency": "한국고전번역원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-22",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,37 @@
     "headline": "원문 번역, 원문 탈초, 이체자 판독, 한자 어휘 등 한문·한자와 관련된 다양한 궁금증에 대한 자문 진행"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "고서화 : 그림 전체, 화제, 인장 3가지를 찍은 사진자료 (필수)",
+    "고문서 : 원문 사진 (필수)",
+    "기타 : 사용처, 자문 대상의 이해에 도움이 될 사전정보(내용, 사연 등)"
+  ],
   "eligibility": [
     "원문 번역, 원문 탈초, 이체자 판독, 한자 어휘 등 한문·한자와 관련된 다양한 궁금증에 대해 자문을 필요로 하는 국민 누구나 가능."
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a97328a392af632b",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "전화, 홈페이지의 온라인 등록, 대면 상담 3가지입니다.",
+      "q": "자문 방법에는 어떤 것이 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "한문고전자문서비스",
   "howToApply": [
-    "기타 온라인신청||방문신청||직접입력"
+    "한국고전번역원 홈페이지(www.itkc.or.kr)의 한문고전자문서비스 페이지에서 온라인 신청",
+    "한국고전번역원 대외협력처(유선으로 사전 예약 후 방문)를 통한 방문 신청",
+    "전화 상담"
   ],
   "id": "gov24-B55214300001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-21",
+  "lastSeenAt": "2026-12-22",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +63,10 @@
   "sourceId": "B55214300001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국고전번역원에서 안내하는 지원사업입니다.",
-    "지원 내용: 원문 번역, 원문 탈초, 이체자 판독, 한자 어휘 등 한문·한자와 관련된 다양한 궁금증에 대한 자문 진행",
-    "신청 기간: 상시신청"
+    "한문과 한자 관련 궁금증을 해결하는 자문 서비스를 상시 제공합니다.",
+    "원문 번역, 탈초, 이체자 판독, 고문헌 정보 안내 등을 지원합니다.",
+    "전화, 온라인, 대면 상담의 세 가지 방법으로 신청할 수 있습니다."
   ],
   "title": "한문 고전 자문 서비스",
-  "verifiedAt": "2026-12-21"
+  "verifiedAt": "2026-12-22"
 }

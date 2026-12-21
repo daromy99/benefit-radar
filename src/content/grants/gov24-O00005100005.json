@@ -1,10 +1,10 @@
 {
   "agency": "구리도시공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-22",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -17,23 +17,36 @@
     "headline": "○ 휠체어를 탑승할 수 있는 리프트를 장착한 특별교통수단(차량)을 제공하여 보행상 장애가 있는 국민의 이동을 지원"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "개인정보 수집이용제공활용 동의서",
+    "대상자 확인서류(구리도시공사 홈페이지 - 교통약자이동지원센터 확인, 전화문의 : 1577-3659)"
+  ],
   "eligibility": [
     "보건복지부장관이 고시한 에 따른 보행상 장애가 심한 사람(장애정도 결정서 제출)",
     "보행상 장애가 심하지 않은 사람, 65세이상 노인, 임산부 등(보행이 어려워 특별교통수단(차량)이 필요하다는 소견이 포함된 의사진단서 등을 제출한 사람)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "680f8c07627a0996",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "1577-3659입니다.",
+      "q": "문의 전화번호는 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "교통약자이동지원",
   "howToApply": [
-    "직접입력"
+    "구리도시공사 홈페이지(https://www.guriuc.or.kr/cmsManage/contents.do?cmsSeq=146) 시설안내의 교통약자이동지원센터 안내를 통해 신청합니다.",
+    "전화문의(1577-3659)를 통해 확인할 수 있습니다."
   ],
   "id": "gov24-O00005100005",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-21",
+  "lastSeenAt": "2026-12-22",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +65,10 @@
   "sourceId": "O00005100005",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "구리도시공사에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 휠체어를 탑승할 수 있는 리프트를 장착한 특별교통수단(차량)을 제공하여 보행상 장애가 있는 국민의 이동을 지원",
-    "신청 기간: 상시신청"
+    "구리도시공사에서 보행상 장애가 있는 국민의 이동을 지원하기 위해 교통약자 이동지원 사업을 운영합니다.",
+    "휠체어 탑승 리프트가 장착된 특별교통수단 차량을 제공합니다.",
+    "신청기간은 상시신청으로 진행됩니다."
   ],
   "title": "교통약자 이동지원",
-  "verifiedAt": "2026-12-21"
+  "verifiedAt": "2026-12-22"
 }

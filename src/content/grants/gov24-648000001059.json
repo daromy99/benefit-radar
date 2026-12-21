@@ -1,10 +1,10 @@
 {
   "agency": "경상남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-22",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,20 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중규모 소 사육농가(50두 이상 100두 미만)"
+    "중규모 소 사육농가 (50두 이상 100두 미만)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "24ab30590ff42773",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "구제역예방접종지원",
   "howToApply": [
-    "방문신청"
+    "관할 시군에서 중규모 소농가 파악 후 농가 지원"
   ],
   "id": "gov24-648000001059",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-21",
+  "lastSeenAt": "2026-12-22",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +48,10 @@
   "sourceId": "648000001059",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 중규모 소 사육농가(50두 이상 100두 미만) 구제역 백신 접종 지원",
-    "신청 기간: 상시신청"
+    "경상남도에서 중규모 소 사육농가를 대상으로 구제역 백신 접종 및 시술비를 지원합니다.",
+    "지원 대상은 50두 이상 100두 미만의 소를 사육하는 중규모 농가입니다.",
+    "신청 기간은 상시 신청이며, 관할 시군에서 농가를 파악하여 지원합니다."
   ],
   "title": "구제역 예방접종 지원",
-  "verifiedAt": "2026-12-21"
+  "verifiedAt": "2026-12-22"
 }

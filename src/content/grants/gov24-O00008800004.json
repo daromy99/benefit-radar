@@ -1,10 +1,10 @@
 {
   "agency": "여주도시공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-22",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,22 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "사망 당시 관내 6개월 이상 계속하여 주민등록을 둔 국가유공자 본인 및 배우자(국가유공자의 배우자는 국가유공자와 합장 또는 부부담, 부부장 하는경우에 한정)"
+    "사망 당시 관내 6개월 이상 계속하여 주민등록을 둔 국가유공자 본인 및 배우자",
+    "국가유공자의 배우자는 국가유공자와 합장 또는 부부담, 부부장 하는 경우에 한정"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d549cbd3d29408c1",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "여주추모공원국가유공자묘역지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "관련 서류 작성 및 증빙제출 필요"
   ],
   "id": "gov24-O00008800004",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-21",
+  "lastSeenAt": "2026-12-22",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +50,10 @@
   "sourceId": "O00008800004",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "여주도시공사에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 전액감면",
-    "신청 기간: 상시신청"
+    "여주도시공사에서 여주 추모공원 국가유공자 묘역 지원사업의 신청을 상시 받고 있습니다.",
+    "사망 당시 여주시에 6개월 이상 주민등록을 둔 국가유공자 본인 및 배우자가 지원 대상입니다.",
+    "지원 내용으로 비용이 전액 감면됩니다."
   ],
   "title": "여주 추모공원 국가유공자 묘역 지원",
-  "verifiedAt": "2026-12-21"
+  "verifiedAt": "2026-12-22"
 }

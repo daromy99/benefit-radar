@@ -1,10 +1,10 @@
 {
   "agency": "한국마사회",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-22",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,18 +18,29 @@
   "eligibility": [
     "도박 중독예방 상담을 희망하는 국민"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "bad88fb12d54fbb9",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "원문에 금액은 (없음)으로 기재되어 있습니다.",
+      "q": "지원 비용이 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "경마도박중독예방치료서비스",
   "howToApply": [
-    "기타 온라인신청||방문신청||직접입력"
+    "온라인 예약 (https://www.kra.co.kr/ucan/ucanMain.do)",
+    "전화 예약 (080-815-1190)",
+    "사전 예약 후 한국마사회 29개 유캔센터 방문 상담"
   ],
   "id": "gov24-B55101500002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-21",
+  "lastSeenAt": "2026-12-22",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +59,10 @@
   "sourceId": "B55101500002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국마사회에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 경마 과몰입 예방홍보 자료 제공",
-    "신청 기간: 상시신청"
+    "한국마사회에서 경마 도박 중독 예방 및 치료 서비스를 상시 신청받고 있습니다.",
+    "도박 중독예방 상담을 희망하는 국민은 누구나 신청할 수 있습니다.",
+    "경마 과몰입 예방홍보 자료 제공 및 위험군 대상 무료 치유상담 서비스를 지원합니다."
   ],
   "title": "경마 도박 중독 예방·치료 서비스",
-  "verifiedAt": "2026-12-21"
+  "verifiedAt": "2026-12-22"
 }

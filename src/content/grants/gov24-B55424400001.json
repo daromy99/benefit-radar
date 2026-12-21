@@ -1,10 +1,10 @@
 {
   "agency": "한국장애인개발원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-22",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,27 @@
     "headline": "○ 장애인들의 적극적인 사회, 문화 교류 활성화를 위해 안전하고 편리한 공간 제공 "
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "장애인단체 및 장애인복지카드 소지자 등"
+  "documents": [
+    "장애인(단체) : 사업자등록증(고유번호증) 등",
+    "장애인(개인) : 장애인증명서 또는 복지카드"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "장애인단체",
+    "장애인복지카드 소지자 등"
+  ],
+  "enrichedHash": "a889314e511e68c9",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "이룸센터강의실대관및주차요금감면",
   "howToApply": [
-    "기타 온라인신청"
+    "이룸센터 대관 홈페이지(https://eroom.koddi.or.kr) 접속",
+    "온라인 신청"
   ],
   "id": "gov24-B55424400001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-21",
+  "lastSeenAt": "2026-12-22",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +53,10 @@
   "sourceId": "B55424400001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국장애인개발원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 장애인들의 적극적인 사회, 문화 교류 활성화를 위해 안전하고 편리한 공간 제공 ",
-    "신청 기간: 상시신청"
+    "한국장애인개발원에서 장애인들의 사회 및 문화 교류 활성화를 위해 이룸센터 강의실 대관 및 주차 요금을 감면합니다.",
+    "이룸센터 대관실 이용요금과 주차요금을 최대 80% 감면받을 수 있습니다.",
+    "상시로 신청이 가능하며 온라인으로 접수할 수 있습니다."
   ],
   "title": "이룸센터 강의실 대관 및 주차 요금 감면",
-  "verifiedAt": "2026-12-21"
+  "verifiedAt": "2026-12-22"
 }

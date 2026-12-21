@@ -1,10 +1,10 @@
 {
   "agency": "한국고용정보원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-22",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,21 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "청소년, 대학생, 성인 구직자 등 검사별 대상 상이"
+    "청소년, 대학생, 성인 구직자 등 (검사별 대상 상이)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "fbcc3e3a8b85db06",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "직업심리검사서비스",
   "howToApply": [
-    "기타 온라인신청"
+    "고용24 홈페이지(www.work24.go.kr)에 접속합니다.",
+    "로그인 후 검사를 실시합니다."
   ],
   "id": "gov24-B55190400003",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-21",
+  "lastSeenAt": "2026-12-22",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +49,10 @@
   "sourceId": "B55190400003",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국고용정보원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 자신에 대한 이해를 돕고 개인의 특성에 보다 적합한 진로분야를 선택할 수 있도록 지원 ",
-    "신청 기간: 상시신청"
+    "자신에 대한 이해를 돕고 개인의 특성에 적합한 진로 분야를 선택할 수 있도록 지원합니다.",
+    "청소년, 대학생, 성인 구직자 등을 대상으로 직업심리검사 서비스를 제공합니다.",
+    "고용24 홈페이지를 통해 상시로 신청할 수 있습니다."
   ],
   "title": "직업심리검사 서비스",
-  "verifiedAt": "2026-12-21"
+  "verifiedAt": "2026-12-22"
 }

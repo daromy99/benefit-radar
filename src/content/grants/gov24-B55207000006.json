@@ -1,10 +1,10 @@
 {
   "agency": "한국동서발전(주)",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-22",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,30 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "발전산업에 관심이 있는 취업준비생 등 일반인"
+    "발전산업에 관심이 있는 취업준비생 등 일반인",
+    "열병합 발전방식에 관심이 있는 학생 등 일반인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7c4f2ea4de77766b",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "발전소 정비일정 등에 따라 견학이 제한될 수 있으며, 견학 신청 및 출입 시 보안 관련 절차를 준수하여야 합니다.",
+      "q": "견학 시 유의사항이 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "발전소시설견학일산",
   "howToApply": [
-    "기타 온라인신청"
+    "온라인 신청 (한국동서발전 홈페이지 : https://ewp.co.kr > 국민소통센터 > 발전소 견학 및 출입신청 > 일산발전본부 견학 신청)"
   ],
   "id": "gov24-B55207000006",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-21",
+  "lastSeenAt": "2026-12-22",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +58,10 @@
   "sourceId": "B55207000006",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국동서발전(주)에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 열병합 발전방식에 관심이 있는 학생 등 일반인을 대상으로 발전설비 소개 및 안내",
-    "신청 기간: 상시신청"
+    "한국동서발전(주)에서 발전소 시설 견학(일산) 참가자를 모집합니다.",
+    "발전산업에 관심이 있는 취업준비생 등 일반인을 대상으로 합니다.",
+    "상시신청으로 진행되며 발전설비 소개 및 안내를 지원합니다."
   ],
   "title": "발전소 시설 견학(일산)",
-  "verifiedAt": "2026-12-21"
+  "verifiedAt": "2026-12-22"
 }

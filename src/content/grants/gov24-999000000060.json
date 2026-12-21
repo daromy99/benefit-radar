@@ -1,10 +1,10 @@
 {
   "agency": "산림청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-22",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,37 @@
     "headline": "o 산림기술자 자격증 발급신청을 산림기술정보체계로 실시간 신청 가능"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "산림기술자"
+  "documents": [
+    "산림기술경력증명서",
+    "산림기술자 교육훈련 이수증",
+    "증명사진(최근 6개월 이내 촬영)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "산림기술자",
+    "산림기술자격 갱신에 따른 신청 관련 대상자"
+  ],
+  "enrichedHash": "fc29ceac8897cb33",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "산림기술정보체계 인터넷 접수 또는 한국산림기술인회 우편·방문 접수가 가능합니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "산림기술자격증온라인발급신청",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "인터넷 접수: 산림기술정보체계(https://ftims.forest.go.kr)",
+    "우편 및 방문 접수: 한국산림기술인회(대전광역시 서구 한밭대로 809, 6층)"
   ],
   "id": "gov24-999000000060",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-21",
+  "lastSeenAt": "2026-12-22",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +63,10 @@
   "sourceId": "999000000060",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "산림청에서 안내하는 지원사업입니다.",
-    "지원 내용: o 산림기술자 자격증 발급신청을 산림기술정보체계로 실시간 신청 가능",
-    "신청 기간: 상시신청"
+    "산림기술자 자격증 발급 신청을 산림기술정보체계로 실시간 신청할 수 있습니다.",
+    "한국산림기술인회를 통해 우편 및 방문 접수도 가능합니다.",
+    "산림기술자격 갱신에 따른 신청 관련 업무도 처리할 수 있습니다."
   ],
   "title": "산림기술자격증 온라인발급 신청",
-  "verifiedAt": "2026-12-21"
+  "verifiedAt": "2026-12-22"
 }

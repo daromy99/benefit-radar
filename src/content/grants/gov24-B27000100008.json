@@ -1,10 +1,10 @@
 {
   "agency": "대한법률구조공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-22",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,20 +17,33 @@
   "documents": [],
   "eligibility": [
     "법원소송구조사건 피구조자",
-    "법원으로부터 소송구조 또는 절차구조 결정을 받은 사건의 피구조자(단, 인지대 등 소송비용에 관한 소송구조결정만을 받은 피구조자 제외)"
+    "법원으로부터 소송구조 또는 절차구조 결정을 받은 사건의 피구조자"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "enrichedHash": "7fcf78eea52bb251",
+  "exclusions": [
+    "인지대 등 소송비용에 관한 소송구조결정만을 받은 피구조자"
+  ],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "무료 법률상담 및 무료 소송대리를 지원합니다.",
+      "q": "지원받을 수 있는 내용에는 무엇이 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "무료소송대리서비스법원소송구조사건피구조자",
   "howToApply": [
-    "기타 온라인신청||방문신청||직접입력"
+    "온라인 신청: 대한법률구조공단 홈페이지(www.klac.or.kr)",
+    "방문 신청: 예약 후 지부, 출장소, 지소 방문하여 상담 및 신청",
+    "기타 문의 및 신청: 전화(국번없이 132) 또는 카카오톡에서 검색"
   ],
   "id": "gov24-B27000100008",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-21",
+  "lastSeenAt": "2026-12-22",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -49,10 +62,10 @@
   "sourceId": "B27000100008",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대한법률구조공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 사회·경제적 약자에 대한 법률구조서비스 제공으로 법률복지증진",
-    "신청 기간: 상시신청"
+    "대한법률구조공단에서 법원소송구조사건 피구조자를 대상으로 무료 소송대리 서비스를 상시 지원합니다.",
+    "법원으로부터 소송구조 또는 절차구조 결정을 받은 사건의 피구조자가 신청할 수 있습니다.",
+    "온라인, 방문, 전화(132), 카카오톡을 통해 신청이 가능합니다."
   ],
   "title": "무료 소송대리 서비스(법원소송구조사건 피구조자)",
-  "verifiedAt": "2026-12-21"
+  "verifiedAt": "2026-12-22"
 }

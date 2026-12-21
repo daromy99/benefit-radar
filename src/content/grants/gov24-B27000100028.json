@@ -1,10 +1,10 @@
 {
   "agency": "대한법률구조공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-22",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,23 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "체불임금피해근로자(국내거주외국인 포함)- 임금 및 퇴직금이 체불 당시 최종 3월분 월 평균 임금이 400원 미만인 자"
+    "체불임금피해근로자 (국내거주외국인 포함)",
+    "임금 및 퇴직금이 체불 당시 최종 3월분 월 평균 임금이 400원 미만인 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "032328870c5c21cf",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "무료소송대리서비스체불임금피해근로자",
   "howToApply": [
-    "기타 온라인신청||방문신청||직접입력"
+    "온라인 신청: 대한법률구조공단 홈페이지(www.klac.or.kr)",
+    "방문 신청: 예약 후 지부, 출장소, 지소에 방문하여 상담 및 신청",
+    "기타 문의: 전화(국번없이 132) 또는 카카오톡 검색"
   ],
   "id": "gov24-B27000100028",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-21",
+  "lastSeenAt": "2026-12-22",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "B27000100028",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대한법률구조공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 임금 등 체불 피해 근로자 에 대한 법률구조서비스 제공으로 법률복지증진",
-    "신청 기간: 상시신청"
+    "대한법률구조공단에서 체불임금피해근로자를 대상으로 무료 소송대리 서비스를 상시 지원합니다.",
+    "임금 및 퇴직금이 체불 당시 최종 3월분 월 평균 임금이 400원 미만인 자가 대상입니다.",
+    "온라인, 방문, 전화(132), 카카오톡을 통해 신청할 수 있습니다."
   ],
   "title": "무료 소송대리 서비스(체불임금피해근로자)",
-  "verifiedAt": "2026-12-21"
+  "verifiedAt": "2026-12-22"
 }

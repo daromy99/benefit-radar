@@ -1,10 +1,10 @@
 {
   "agency": "국가보훈부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-22",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,38 @@
     "headline": "○ 10년 이상 장기복무 제대군인 : 보훈병원 진료 시 본인 부담 진료비의 50% 감면(위탁병원 미지원)"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "장기복무제대군인, 군 복무중 발병자, 상이등급 기준미달 판정을 받은 전ㆍ공상 제대군인"
+  "documents": [
+    "본인 신분증",
+    "건강보험증(의료급여증)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "장기복무제대군인",
+    "군 복무중 발병자",
+    "상이등급 기준미달 판정을 받은 전ㆍ공상 제대군인"
+  ],
+  "enrichedHash": "3c4a299331d0a3f8",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "별도 신청기한 없이 수시이용 가능하며, 별도의 신청 절차는 없습니다.",
+      "q": "신청 기한이 따로 있나요?"
+    },
+    {
+      "a": "전국 6개 보훈병원(서울, 부산, 대전, 대구, 광주, 인천) 및 전국 위탁병원(국가보훈부 누리집 게시)에서 이용할 수 있습니다.",
+      "q": "어디서 진료를 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "제대군인의료지원",
   "howToApply": [
-    "방문신청"
+    "별도 신청 없음",
+    "전국 6개 보훈병원 또는 전국 위탁병원 방문",
+    "신분증 또는 건강보험증 제시 후 진료"
   ],
   "id": "gov24-999000000018",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-21",
+  "lastSeenAt": "2026-12-22",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +64,10 @@
   "sourceId": "999000000018",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "국가보훈부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 10년 이상 장기복무 제대군인 : 보훈병원 진료 시 본인 부담 진료비의 50% 감면(위탁병원 미지원)",
-    "신청 기간: 별도 신청기한 없음(수시이용)"
+    "장기복무 제대군인과 군 복무 중 발병자, 상이등급 기준미달 판정을 받은 전·공상 제대군인 등을 대상으로 의료지원이 이루어집니다.",
+    "대상에 따라 보훈병원 및 위탁병원 진료 시 본인부담 진료비의 50% 감면 또는 전액 지원 혜택을 제공합니다.",
+    "별도의 사전 신청 기한이나 절차 없이 병원 방문 시 신분증 등을 제시하여 이용할 수 있습니다."
   ],
   "title": "제대군인 의료지원",
-  "verifiedAt": "2026-12-21"
+  "verifiedAt": "2026-12-22"
 }

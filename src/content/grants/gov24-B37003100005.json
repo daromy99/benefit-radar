@@ -1,10 +1,10 @@
 {
   "agency": "서울올림픽기념국민체육진흥공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-22",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,34 @@
     "headline": "스포츠과학(운동역학, 운동생리학) 분야 소개 및 진로탐색 지원"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "공문"
+  ],
   "eligibility": [
     "자유학기제 및 체육분야 진로 탐색 학생(중,고,대학생)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "92b5ecf2833064d5",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "개인은 불가하며 5명 이상 신청 가능합니다.",
+      "q": "개인으로도 신청할 수 있나요?"
+    },
+    {
+      "a": "견학은 매주 수요일만(오전 또는 오후) 진행됩니다.",
+      "q": "견학은 언제 진행되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "스포츠과학분야견학프로그램",
   "howToApply": [
-    "직접입력"
+    "5명 이상 인원 구성",
+    "한국스포츠과학원 유선 전화(02-970-9528) 신청 및 공문 제출"
   ],
   "id": "gov24-B37003100005",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-21",
+  "lastSeenAt": "2026-12-22",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +60,10 @@
   "sourceId": "B37003100005",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울올림픽기념국민체육진흥공단에서 안내하는 지원사업입니다.",
-    "지원 내용: 스포츠과학(운동역학, 운동생리학) 분야 소개 및 진로탐색 지원",
-    "신청 기간: 상시신청"
+    "스포츠과학분야 견학 프로그램은 운동역학 및 운동생리학 분야 소개와 진로탐색을 지원합니다.",
+    "자유학기제 및 체육분야 진로 탐색을 원하는 중·고·대학생이 신청할 수 있습니다.",
+    "상시신청이 가능하며 5명 이상일 때 공문과 유선 전화로 신청할 수 있습니다."
   ],
   "title": "스포츠과학분야 견학 프로그램",
-  "verifiedAt": "2026-12-21"
+  "verifiedAt": "2026-12-22"
 }

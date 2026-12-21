@@ -1,10 +1,10 @@
 {
   "agency": "한국식품안전관리인증원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-22",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,26 @@
     "headline": "○ HACCP 의무적용 업체(식육가공업, 식육포장처리업 등) 및 HACCP 적용 희망업체 기술지원"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "기술지원 참여 신청서"
+  ],
   "eligibility": [
     "HACCP 의무적용(희망업체) 및 HACCP 인증 업체"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "6e47bdb7dbb47ce4",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "haccp인증준비업체기술지원",
   "howToApply": [
-    "방문신청||직접입력"
+    "기술지원 참여 신청서 작성",
+    "한국식품안전관리인증원의 각 지원에 신청서 송부 (메일, 우편, 방문, FAX)",
+    "각 지원의 기술지원 담당자와 일정, 기술지원을 원하는 분야 등 협의 후 실시"
   ],
   "id": "gov24-B55374800003",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-21",
+  "lastSeenAt": "2026-12-22",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +52,10 @@
   "sourceId": "B55374800003",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국식품안전관리인증원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ HACCP 의무적용 업체(식육가공업, 식육포장처리업 등) 및 HACCP 적용 희망업체 기술지원",
-    "신청 기간: 상시신청"
+    "한국식품안전관리인증원에서 HACCP 인증 준비 업체를 위한 기술지원을 상시 신청받습니다.",
+    "지원 대상은 HACCP 의무적용 업체와 희망 업체 및 인증 업체입니다.",
+    "신청서는 기술지원 참여 신청서를 작성하여 한국식품안전관리인증원 각 지원에 메일, 우편, 방문, FAX로 송부하면 됩니다."
   ],
   "title": "HACCP 인증 준비업체 기술지원",
-  "verifiedAt": "2026-12-21"
+  "verifiedAt": "2026-12-22"
 }

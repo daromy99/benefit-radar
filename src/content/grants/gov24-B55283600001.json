@@ -1,10 +1,10 @@
 {
   "agency": "한국잡월드",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-22",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,25 +16,31 @@
     "headline": "한국잡월드 체험료 징수규정 시행규칙에 따른 입장료 면제 및 할인"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "「국민기초생활보장법」상의 수급자 및 그 자녀에 해당하는 자",
-    "단체이용객 인솔자(이용객 15명당 인솔자 1인)",
-    "장애인활동보조인 1인 면제",
-    "국가유공자 및 장애인, 만 65세 이상자 50% 할인"
+  "documents": [
+    "국민기초생활수급자 증명서",
+    "장애인등록증 (장애인복지법 제32조의 규정에 의한 장애인등록증 소지자)",
+    "국가유공자증 또는 국가유공자유족증 및 그 자녀 증빙 서류",
+    "만 65세 이상자 신분증 (주민등록증 등 생년월일을 알 수 있는 신분증 소지자)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "국민기초생활보장법상의 수급자 및 그 자녀에 해당하는 자",
+    "단체이용객 인솔자(이용객 15명당 인솔자 1인)",
+    "장애인활동보조인 1인",
+    "국가유공자 및 장애인, 만 65세 이상자"
+  ],
+  "enrichedHash": "d04c45be65dbf563",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "한국잡월드입장료면제및할인",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "입장 시 증명서류 제출"
   ],
   "id": "gov24-B55283600001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-21",
+  "lastSeenAt": "2026-12-22",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +59,10 @@
   "sourceId": "B55283600001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국잡월드에서 안내하는 지원사업입니다.",
-    "지원 내용: 한국잡월드 체험료 징수규정 시행규칙에 따른 입장료 면제 및 할인",
-    "신청 기간: 상시신청"
+    "한국잡월드 입장료 면제 및 할인 혜택을 제공합니다.",
+    "상시 신청할 수 있습니다.",
+    "방문 시 증명서류를 제출하여 신청합니다."
   ],
   "title": "한국잡월드 입장료 면제 및 할인",
-  "verifiedAt": "2026-12-21"
+  "verifiedAt": "2026-12-22"
 }

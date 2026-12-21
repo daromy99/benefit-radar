@@ -1,10 +1,10 @@
 {
   "agency": "동해시시설관리공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-22",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,32 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "주민등록상 동해시 거주자(시민), 동해시 교류도시((서울) 강남구, (경기) 과천시, 광주시, (충북) 음성군, 제천시, (충남) 제천시, (전북)김제시, (경북) 울릉군) 시민, F.I.C.C 회원(세계캠핑 연합)"
+    "주민등록상 동해시 거주자(시민)",
+    "동해시 교류도시((서울) 강남구, (경기) 과천시, 광주시, (충북) 음성군, 제천시, (충남) 제천시, (전북)김제시, (경북) 울릉군) 시민",
+    "F.I.C.C 회원(세계캠핑 연합)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "499037e363911379",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "망상오토캠핑리조트(www.campingkorea.or.kr) 회원가입 후 예약진행을 통해 온라인으로 신청할 수 있습니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "문화시설이용요금감면망상오토캠핑리조트",
   "howToApply": [
-    "기타 온라인신청"
+    "망상오토캠핑리조트 홈페이지(www.campingkorea.or.kr) 회원가입",
+    "온라인 예약진행"
   ],
   "id": "gov24-O00000700003",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-21",
+  "lastSeenAt": "2026-12-22",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +60,10 @@
   "sourceId": "O00000700003",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "동해시시설관리공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 주민등록상 동해시 거주자(시민), 동해시 교류도시((서울) 강남구, (경기) 과천시, 광주시, (충북) 음성군, 제천시, (충남) 제천시, (전북)김제시, (경북) 울릉군) 시민, F.I.C.C 회원(세계캠핑 연합) 대상 망상오토캠핑리조트 비수기…",
-    "신청 기간: 상시신청"
+    "동해시민과 교류도시 시민, F.I.C.C 회원을 대상으로 망상오토캠핑리조트 이용요금을 감면합니다.",
+    "망상오토캠핑리조트 비수기 30% 할인을 지원합니다.",
+    "상시로 신청할 수 있습니다."
   ],
   "title": "문화시설 이용요금 감면(망상오토캠핑리조트)",
-  "verifiedAt": "2026-12-21"
+  "verifiedAt": "2026-12-22"
 }

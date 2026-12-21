@@ -1,10 +1,10 @@
 {
   "agency": "국립호남권생물자원관",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-22",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,27 +18,33 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "만65세 이상, 장애인(1~3급 장애인 보호자 1인 포함)",
+    "만65세 이상",
+    "장애인(1~3급 장애인 보호자 1인 포함)",
     "국가·독립유공자, 5·18민주유공자 및 자녀",
     "기초수급자, 소년·소녀가장, 차상위계층",
     "국립호남권생물자원관이 소재하는 목포시 고하도 주민(주민등록증)",
     "국립호남권생물자원관 회원(회원증)",
     "만4세 이하 10명당 인솔자 1명",
-    "어린이 및 청소년 20명당 인솔자 1명",
-    "무료입장 및 할인을 받고자 하는 관람객은 증명서류를 제시해주세요."
+    "어린이 및 청소년 20명당 인솔자 1명"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7cd5d545330e09c0",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "무료입장 및 할인을 받고자 하는 관람객은 증명서류를 제시해 주어야 합니다.",
+      "q": "무료입장을 받으려면 무엇을 준비해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국립호남권생물자원관전시관입장료무료",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "국립호남권생물자원관 홈페이지(www.hnibr.re.kr)를 통한 온라인 신청",
+    "국립호남권생물자원관 전시관 방문 신청"
   ],
   "id": "gov24-B55435200002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-21",
+  "lastSeenAt": "2026-12-22",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -57,10 +63,10 @@
   "sourceId": "B55435200002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "국립호남권생물자원관에서 안내하는 지원사업입니다.",
-    "지원 내용: 전시관 입장료 무료",
-    "신청 기간: 상시신청"
+    "국립호남권생물자원관 전시관 입장료 무료 지원사업입니다.",
+    "만 65세 이상, 장애인, 국가유공자, 기초수급자, 목포시 고하도 주민 등이 대상입니다.",
+    "온라인 홈페이지 또는 현장 방문을 통해 신청할 수 있습니다."
   ],
   "title": "국립호남권생물자원관 전시관 입장료 무료",
-  "verifiedAt": "2026-12-21"
+  "verifiedAt": "2026-12-22"
 }

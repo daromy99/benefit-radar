@@ -1,10 +1,10 @@
 {
   "agency": "시흥도시공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-22",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -17,25 +17,28 @@
     "headline": "* 65세 이상의 노인/국가유공자/장애인 : 100% 할인"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "65세 이상의 노인/국가유공자/장애인 : 100% 할인",
-    "시흥 관내 거주자 : 50% 할인",
-    "국민기초수급자/한부모가정/다자녀(2명이상) 및 다문화 가정 : 50% 할인",
-    "경기서부(김포, 평택, 광명, 안산, 화성, 부천) 거주자 : 30% 할인"
+  "documents": [
+    "지원 대상자임을 확인할 수 있는 관련 서류 (주민등록등본, 주민등록증 등)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "65세 이상의 노인, 국가유공자, 장애인 (100% 할인)",
+    "시흥 관내 거주자 (50% 할인)",
+    "국민기초수급자, 한부모가정, 다자녀(2명이상) 및 다문화 가정 (50% 할인)",
+    "경기서부(김포, 평택, 광명, 안산, 화성, 부천) 거주자 (30% 할인)"
+  ],
+  "enrichedHash": "a5c164d9cf5b5da6",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "문화시설이용요금감면갯골캠핑장",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인 신청: https://tickets.interpark.com/",
+    "방문 신청: 갯골캠핑장 당일 예약 후 관련서류 또는 증명서를 지참하여 제시"
   ],
   "id": "gov24-O00007100011",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-21",
+  "lastSeenAt": "2026-12-22",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +57,10 @@
   "sourceId": "O00007100011",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "시흥도시공사에서 안내하는 지원사업입니다.",
-    "지원 내용: * 65세 이상의 노인/국가유공자/장애인 : 100% 할인",
-    "신청 기간: 상시신청"
+    "시흥도시공사에서 갯골캠핑장 문화시설 이용요금 감면 사업을 상시신청으로 운영합니다.",
+    "대상에 따라 30%에서 100까지 이용요금 할인 혜택을 제공합니다.",
+    "온라인 예매 후 방문 시 관련 서류나 증명서를 제시하여 이용할 수 있습니다."
   ],
   "title": "문화시설 이용요금 감면(갯골캠핑장)",
-  "verifiedAt": "2026-12-21"
+  "verifiedAt": "2026-12-22"
 }

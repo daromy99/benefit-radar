@@ -1,10 +1,10 @@
 {
   "agency": "경상남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-22",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,41 @@
     "headline": "○ 취업면접을 앞둔 도내 구직 청년(18~39세, 고교졸업예정자 포함)에게 면접용 정장 무료 대여(셔츠, 블라우스, 넥타이 포함)"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "경상남도에 주소를 둔 18~39세 청년(고교졸업예정자 포함)"
+  "documents": [
+    "면접증빙자료 (1개월 이내 발급)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "경상남도에 주소를 둔 18~39세 청년 (고교졸업예정자 포함)"
+  ],
+  "enrichedHash": "437fc0f06e36d558",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "대여기간은 4일입니다.",
+      "q": "대여 기간은 며칠인가요?"
+    },
+    {
+      "a": "택배 이용 시 택배비는 신청자 부담입니다.",
+      "q": "택배를 이용할 때 비용이 발생하나요?"
+    },
+    {
+      "a": "인당 최대 5회까지 대여할 수 있습니다.",
+      "q": "몇 번까지 대여할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청년면접정장무료대여",
   "howToApply": [
-    "기타 온라인신청"
+    "경남바로서비스 홈페이지 접속 및 가입",
+    "서비스신청에서 청년 면접정장 무료대여 사업 검색 후 신청",
+    "희망대여업체, 대여기간 등 입력",
+    "운영업체 대여승인 확인",
+    "전화로 업체와 연락 후 정장 수령 (방문 또는 택배)"
   ],
   "id": "gov24-648000001110",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-21",
+  "lastSeenAt": "2026-12-22",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +69,10 @@
   "sourceId": "648000001110",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 취업면접을 앞둔 도내 구직 청년(18~39세, 고교졸업예정자 포함)에게 면접용 정장 무료 대여(셔츠, 블라우스, 넥타이 포함)",
-    "신청 기간: 상시신청"
+    "경상남도가 취업면접을 앞둔 도내 구직 청년에게 면접용 정장을 무료로 대여합니다.",
+    "대여 기간은 4일이며, 1인당 최대 5회까지 이용할 수 있습니다.",
+    "상시로 신청할 수 있으며 경남바로서비스 홈페이지를 통해 온라인으로 접수합니다."
   ],
   "title": "경남 청년 면접정장 무료대여",
-  "verifiedAt": "2026-12-21"
+  "verifiedAt": "2026-12-22"
 }

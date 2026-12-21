@@ -1,10 +1,10 @@
 {
   "agency": "남양주도시공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-22",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -22,18 +22,19 @@
     "경로우대, 국민기초생활보장수급자, 한부모가정(30%)",
     "가족할인, 가임여성, 우수자원봉사자(10%)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d958759e1f2c04d1",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "체육시설이용요금감면",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인 신청 : www.ncuc.or.kr (온라인 결제시 비대면자격확인서비스를 통한 자동감면 적용)",
+    "방문 신청 (방문 비대면자격확인서비스를 통한 자동감면 적용)"
   ],
   "id": "gov24-O00005800003",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-21",
+  "lastSeenAt": "2026-12-22",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +53,10 @@
   "sourceId": "O00005800003",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "남양주도시공사에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 체육시설 이용료 감면(감면비율은 대상별 상이)",
-    "신청 기간: 상시신청"
+    "남양주도시공사에서 체육시설 이용요금 감면 사업을 상시신청으로 진행합니다.",
+    "감면 비율은 대상별로 10%, 30%, 50%로 상이하게 적용됩니다.",
+    "온라인 또는 방문을 통해 신청할 수 있습니다."
   ],
   "title": "체육시설 이용요금 감면",
-  "verifiedAt": "2026-12-21"
+  "verifiedAt": "2026-12-22"
 }

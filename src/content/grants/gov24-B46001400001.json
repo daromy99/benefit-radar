@@ -1,10 +1,10 @@
 {
   "agency": "한국사회복지협의회",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-22",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,26 @@
     "headline": "○ 전국의 사회복지 자원봉사 운영관리"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "사회복지 자원봉사관리센터 : 지정신청공문, 지정신청서, 사회복지시설신고필증, 고유번호증 등",
+    "자원봉사자 : VMS에 회원가입 후, 수요처 방문 후 자원봉사활동 수행"
+  ],
   "eligibility": [
     "자원봉사를 원하는 개인 자원봉사자 및 봉사단체"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "ae3c32056623ea5e",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "사회복지자원봉사",
   "howToApply": [
-    "기타 온라인신청||직접입력"
+    "온라인 신청 : 사회복지 자원봉사 인증관리 홈페이지(www.vms.or.kr)에 자원봉사자로 등록 후 [봉사신청-봉사자모집 및 신청] 메뉴에서 봉사 참여하기",
+    "전화 신청 : 자원봉사 안내전화(1688-1090)로 연락하여 가까운 지역 관리 본부와 상담 후 참여"
   ],
   "id": "gov24-B46001400001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-21",
+  "lastSeenAt": "2026-12-22",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +52,10 @@
   "sourceId": "B46001400001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국사회복지협의회에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 전국의 사회복지 자원봉사 운영관리",
-    "신청 기간: 상시신청"
+    "한국사회복지협의회에서 사회복지 자원봉사를 상시 신청받고 있습니다.",
+    "자원봉사를 원하는 개인 자원봉사자 및 봉사단체가 참여할 수 있습니다.",
+    "사회복지 자원봉사 인증관리시스템(VMS) 및 전화로 신청할 수 있습니다."
   ],
   "title": "사회복지 자원봉사",
-  "verifiedAt": "2026-12-21"
+  "verifiedAt": "2026-12-22"
 }

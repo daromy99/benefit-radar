@@ -1,10 +1,10 @@
 {
   "agency": "창업진흥원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-22",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,18 +18,34 @@
   "eligibility": [
     "영리목적의 주식회사, 유한책임회사, 유한회사, 합명회사, 합자회사 법인설립"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f6a10ca7eccd4f52",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "온라인 법인설립 시스템(www.startbiz.go.kr)에 접속하여 직접 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "온라인법인설립지원",
   "howToApply": [
-    "기타 온라인신청"
+    "온라인 법인설립 시스템(www.startbiz.go.kr) 접속하여 직접 신청",
+    "법인유형선택",
+    "기본정보 및 서식작성",
+    "잔액증명신청",
+    "법인등록면허세 신고/납부",
+    "법인설립 등기신청",
+    "사업자등록신청",
+    "4대보험신고"
   ],
   "id": "gov24-B55273500006",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-21",
+  "lastSeenAt": "2026-12-22",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +64,10 @@
   "sourceId": "B55273500006",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "창업진흥원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 법인설립에 필요한 기관을 직접 방문하지 않고 집에서 온라인으로 법인설립을 할 수 있도록 지원",
-    "신청 기간: 상시신청"
+    "집에서 온라인으로 편리하게 법인설립을 할 수 있도록 지원하는 사업입니다.",
+    "신청기간은 상시신청으로 운영됩니다.",
+    "온라인 법인설립 시스템을 통해 신청서 작성부터 등기, 사업자등록, 4대보험 신고까지 한 번에 처리할 수 있습니다."
   ],
   "title": "온라인 법인설립 지원",
-  "verifiedAt": "2026-12-21"
+  "verifiedAt": "2026-12-22"
 }

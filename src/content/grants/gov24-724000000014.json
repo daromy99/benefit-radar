@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-22",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,29 @@
     "headline": "○ 문신제거 의료비 지원(대상자 선정 시 1인 연간 500만원 이내, 최대 10명 지원)"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "저소득층 가정(국민기초생활보장 수급자, 한부모가정, 차상위계층,)의 자녀로 본인과 보호자가 함께 동의한 학생"
+  "documents": [
+    "신청서",
+    "저소득층 증빙자료",
+    "문신관련 사진 등"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "eligibility": [
+    "저소득층 가정(국민기초생활보장 수급자, 한부모가정, 차상위계층)의 자녀",
+    "본인과 보호자가 함께 동의한 학생"
+  ],
+  "enrichedHash": "d3267b2679dc7b79",
+  "exclusions": [
+    "타인의 강요에 의해 시술 등으로 피해보고 있는 학생 등 엄격 제한"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "문신제거의료비지원",
   "howToApply": [
-    "직접입력"
+    "재학생의 학교를 통해 신청"
   ],
   "id": "gov24-724000000014",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-21",
+  "lastSeenAt": "2026-12-22",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +57,10 @@
   "sourceId": "724000000014",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 문신제거 의료비 지원(대상자 선정 시 1인 연간 500만원 이내, 최대 10명 지원)",
-    "신청 기간: 상시신청"
+    "대구광역시교육청에서 문신제거 의료비 지원 사업을 상시 신청받습니다.",
+    "대상자 선정 시 1인 연간 500만원 이내로 최대 10명을 지원합니다.",
+    "재학생의 학교를 통해 신청할 수 있습니다."
   ],
   "title": "문신제거 의료비 지원",
-  "verifiedAt": "2026-12-21"
+  "verifiedAt": "2026-12-22"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경상북도교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-22",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,20 +17,22 @@
   "documents": [],
   "eligibility": [
     "보건복지부에서 고시하는 당해 연도 의료급여 선정기준 400% 미만 가정의 학생 또는 원아",
-    "(단, 혈우병, 소아암은 500%미만, 고셔병 파브리병 뮤코다당증은 1,100% 미만기준 적용, 재1형 당뇨병은 300% 미만에 한함)"
+    "혈우병, 소아암은 500% 미만 기준 적용",
+    "고셔병, 파브리병, 뮤코다당증은 1,100% 미만 기준 적용",
+    "제1형 당뇨병은 300% 미만에 한함"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "89b4a4932cd830ba",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "난치병학생의료비지원",
   "howToApply": [
-    "직접입력"
+    "학교를 통해 공문접수"
   ],
   "id": "gov24-875000000006",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-21",
+  "lastSeenAt": "2026-12-22",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -49,10 +51,10 @@
   "sourceId": "875000000006",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: 저소득층 가정 학생의 난치병 의료비 중 본인 부담금 지원",
-    "신청 기간: 상시신청"
+    "경상북도교육청에서 저소득층 가정 학생의 난치병 의료비 중 본인 부담금을 지원합니다.",
+    "상시 신청이 가능하며, 보건복지부 고시 당해 연도 의료급여 선정기준에 따른 소득 기준을 충족해야 합니다.",
+    "학교를 통해 공문으로 접수하여 신청할 수 있습니다."
   ],
   "title": "난치병 학생 의료비 지원",
-  "verifiedAt": "2026-12-21"
+  "verifiedAt": "2026-12-22"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "대한법률구조공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-22",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,28 @@
     "headline": "○ 사회·경제적 약자에 대한 법률구조서비스제공으로 법률복지증진"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "기준 중위소득기준 125%이하의 화물운송 종사자격을 취득하고 유가보조금 내역이 있는 사업용 화물차 운전자(화물복지재단 확인 필요)"
+  "documents": [
+    "화물복지재단 발급 접수번호가 기재된 접수확인 문자"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "기준 중위소득기준 125% 이하",
+    "화물운송 종사자격을 취득한 자",
+    "유가보조금 내역이 있는 사업용 화물차 운전자 (화물복지재단 확인 필요)"
+  ],
+  "enrichedHash": "c6a22f818f868d4c",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "무료소송대리서비스사업용화물차운전자",
   "howToApply": [
-    "기타 온라인신청||방문신청||직접입력"
+    "온라인 신청: 대한법률구조공단 홈페이지(www.klac.or.kr)",
+    "방문 신청: 예약 후 방문하여 상담 및 신청",
+    "기타 문의: 전화(국번없이 132)"
   ],
   "id": "gov24-B27000100050",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-21",
+  "lastSeenAt": "2026-12-22",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +54,10 @@
   "sourceId": "B27000100050",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대한법률구조공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 사회·경제적 약자에 대한 법률구조서비스제공으로 법률복지증진",
-    "신청 기간: 상시신청"
+    "기준 중위소득 125% 이하의 사업용 화물차 운전자를 대상으로 무료 법률상담 및 무료 소송대리를 지원합니다.",
+    "화물운송 종사자격을 취득하고 유가보조금 내역이 있는 운전자가 신청할 수 있습니다.",
+    "대한법률구조공단 홈페이지를 통한 온라인 신청 또는 예약 후 방문 신청이 가능합니다."
   ],
   "title": "무료소송대리서비스(사업용 화물차 운전자)",
-  "verifiedAt": "2026-12-21"
+  "verifiedAt": "2026-12-22"
 }

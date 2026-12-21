@@ -1,10 +1,10 @@
 {
   "agency": "여주도시공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-22",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,23 @@
   "eligibility": [
     "장애인",
     "경형자동차 소지자",
-    "국가유공자"
+    "국가유공자",
+    "국민 및 외국사절단과 그 수행원",
+    "공무수행을 위하여 출입하는 사람",
+    "관광지 내 거주자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "bdfb2402a9768bae",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "금은모래지구주차장요금감면",
   "howToApply": [
-    "방문신청"
+    "금은모래캠핑장 관리사무실 방문"
   ],
   "id": "gov24-O00008800002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-21",
+  "lastSeenAt": "2026-12-22",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "O00008800002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "여주도시공사에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 전액면제",
-    "신청 기간: 상시신청"
+    "여주도시공사에서 금은모래지구 주차장 요금 감면 사업을 상시 신청받고 있습니다.",
+    "지원 대상에 따라 주차장 요금이 전액 면제되거나 50% 감면됩니다.",
+    "신청 방법은 금은모래캠핑장 관리사무실로 방문하여 신청하면 됩니다."
   ],
   "title": "금은모래지구 주차장 요금 감면",
-  "verifiedAt": "2026-12-21"
+  "verifiedAt": "2026-12-22"
 }

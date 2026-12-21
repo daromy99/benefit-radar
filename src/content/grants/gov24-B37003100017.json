@@ -1,10 +1,10 @@
 {
   "agency": "서울올림픽기념국민체육진흥공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-22",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,23 +16,28 @@
     "headline": "○ 국민의 과학적 체력관리 지원과 생활체육참여율 증진"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "만4~6세, 11세이상 전국민",
-    "유소년, 청소년, 성인, 노인(단, 측정종목 모두 측정이 가능하여야 함)"
+  "documents": [
+    "본인확인용 신분증 (주민등록증, 운전면허증, 여권, 청소년증, 국가공무원증, 군무원증, 학생증 등 얼굴과 이름, 생년월일을 확인 할 수 있는 신분증)",
+    "초등학생 이하의 경우 주민등록 등본이나 의료보험증, 학교장이 발행한 학생증"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "만 4~6세, 11세 이상 전국민",
+    "측정종목 모두 측정이 가능한 유소년, 청소년, 성인, 노인"
+  ],
+  "enrichedHash": "85f2a369d616f49a",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국민체력100",
   "howToApply": [
-    "기타 온라인신청||방문신청||직접입력"
+    "온라인 신청 (국민체력100 : nfa.kspo.or.kr)",
+    "방문 신청 (전국 체력인증센터)",
+    "전화 신청"
   ],
   "id": "gov24-B37003100017",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-21",
+  "lastSeenAt": "2026-12-22",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +56,10 @@
   "sourceId": "B37003100017",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울올림픽기념국민체육진흥공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 국민의 과학적 체력관리 지원과 생활체육참여율 증진",
-    "신청 기간: 상시신청"
+    "국민의 과학적 체력관리 지원과 생활체육참여율 증진을 위한 사업입니다.",
+    "만 4~6세 및 11세 이상의 전 국민을 대상으로 합니다.",
+    "전국 체력인증센터를 통해 체력측정 및 운동처방 등을 제공합니다."
   ],
   "title": "국민체력100",
-  "verifiedAt": "2026-12-21"
+  "verifiedAt": "2026-12-22"
 }

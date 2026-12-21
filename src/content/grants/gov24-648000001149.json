@@ -1,10 +1,10 @@
 {
   "agency": "경상남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-22",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,34 @@
     "headline": "경상남도 아이다누리카드 발급한 도내 거주 막내 19세 미만 2자녀 이상 가정에 협력가맹점의 할인혜택 제공"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "도내 막내나이 19세 미만인 2자녀 이상 가정"
+  "documents": [
+    "2자녀임을 증명할 수 있는 등본 또는 가족관계증명서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "도내 거주자",
+    "막내 나이 19세 미만인 2자녀 이상 가정"
+  ],
+  "enrichedHash": "4f11a95cbe0a54e5",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "농협은행 방문하여 카드 발급을 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "아이다누리카드발급",
   "howToApply": [
-    "방문신청"
+    "농협은행 방문하여 카드 발급 신청"
   ],
   "id": "gov24-648000001149",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-21",
+  "lastSeenAt": "2026-12-22",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +62,10 @@
   "sourceId": "648000001149",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도에서 안내하는 지원사업입니다.",
-    "지원 내용: 경상남도 아이다누리카드 발급한 도내 거주 막내 19세 미만 2자녀 이상 가정에 협력가맹점의 할인혜택 제공",
-    "신청 기간: 상시신청"
+    "경상남도에서 막내 19세 미만 2자녀 이상 가정을 대상으로 아이다누리카드를 발급합니다.",
+    "카드를 발급받은 도내 거주 가정은 협력가맹점에서 할인 혜택을 받을 수 있습니다.",
+    "신청 기간은 상시신청이며, 농협은행을 방문하여 카드 발급을 신청할 수 있습니다."
   ],
   "title": "경상남도 아이다누리카드 발급",
-  "verifiedAt": "2026-12-21"
+  "verifiedAt": "2026-12-22"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "안성시시설관리공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-22",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,31 +16,36 @@
     "headline": "○ 100분의 50 감면"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "이용료 할인 받고자 하는 관련 증빙자료 제출"
+  ],
   "eligibility": [
-    "100분의 50감면",
     "국가유공자, 독립유공자, 참전유공자, 고엽제후유의증 환자",
     "5.18민주유공자, 특수임무유공자, 의사상자 등 예우 및 지원자, 국군포로의 송환 및 대우 대상자",
     "장애인복지카드소지자, 국민기초생활수급자, 3자녀 이상 가족 중 부모, 청소년 및 어린이",
     "임산부",
     "예우대상자와 예우대상자가족",
-    "100분의 30감면",
-    "지역주민(안성)",
-    "100분의 20감면",
-    "만 10세이상부터 만55세 이하의 여성"
+    "지역주민(안성) 및 안성온시민",
+    "만 10세이상부터 만55세 이하의 여성 (수영의 월 이용사용료에 한정)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a659bbddfa6146a0",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "감면사유가 중복되는 경우 감면율이 가장 큰 사유 하나만 적용합니다. 단, 제3호는 중복감면 가능합니다.",
+      "q": "감면사유가 중복되는 경우 어떻게 적용되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "체육시설이용요금감면안성수영국민체육센터",
   "howToApply": [
-    "기타 온라인신청"
+    "안성수영국민체육센터 홈페이지(https://anseongswim.or.kr/) 가입 후 온라인 신청 진행",
+    "안성수영국민체육센터(경기도 안성시 학자로17) 방문 신청"
   ],
   "id": "gov24-O00007600008",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-21",
+  "lastSeenAt": "2026-12-22",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -59,10 +64,10 @@
   "sourceId": "O00007600008",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "안성시시설관리공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 100분의 50 감면",
-    "신청 기간: 상시신청"
+    "안성수영국민체육센터 체육시설 이용요금 감면 사업입니다.",
+    "대상자에 따라 100분의 50, 100분의 30, 100분의 20의 요금 감면을 지원합니다.",
+    "상시 신청이 가능하며 온라인 또는 방문을 통해 신청할 수 있습니다."
   ],
   "title": "체육시설 이용요금 감면(안성수영국민체육센터)",
-  "verifiedAt": "2026-12-21"
+  "verifiedAt": "2026-12-22"
 }

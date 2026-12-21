@@ -1,10 +1,10 @@
 {
   "agency": "대전광역시교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-22",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,18 +18,27 @@
   "eligibility": [
     "대전광역시 관내 유·초·중·고·학력인정 대안학교·방송통신중고 재학생 전체"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "fbeb9b41641a51a0",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "별도의 신청 절차가 없으며, 학교에서 신청하므로 개인이 신청하지 않아도 됩니다.",
+      "q": "개인이 직접 신청해야 하나요?"
+    },
+    {
+      "a": "1인 1식 중식(식품비 및 운영비)이 지원됩니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "유초중고학생무상급식비지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청은 불필요하며, 학교에서 신청을 진행합니다."
   ],
   "id": "gov24-743000000011",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-21",
+  "lastSeenAt": "2026-12-22",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -49,10 +58,10 @@
   "sourceId": "743000000011",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대전광역시교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 1인 1식 중식(식품비 및 운영비) 지원",
-    "신청 기간: 별도의 신청절차가 없음"
+    "대전광역시교육청에서 관내 유·초·중·고·학력인정 대안학교·방송통신중고 재학생 전체를 대상으로 무상급식비를 지원합니다.",
+    "1인 1식 중식으로 식품비 및 운영비가 지원되며, 학교에서 신청하므로 개인이 별도로 신청할 필요가 없습니다.",
+    "학교급별 및 설립 유형에 따라 3,030원부터 9,000원까지 차등 단가로 지원됩니다."
   ],
   "title": "유·초·중·고 학생 무상급식비 지원",
-  "verifiedAt": "2026-12-21"
+  "verifiedAt": "2026-12-22"
 }

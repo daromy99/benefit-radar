@@ -1,10 +1,10 @@
 {
   "agency": "한국동서발전(주)",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-22",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,35 @@
     "headline": "○ 발전소 현황 설명 및 현장 견학을 통한 전력사업 이해"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "방문을 원하는 모든 국민"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5acc57674da433fa",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "(없음)",
+      "q": "지원 금액이 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "발전소시설견학",
   "howToApply": [
-    "기타 온라인신청"
+    "한국동서발전 홈페이지(ewp.co.kr) 접속",
+    "고객센터 > 발전소 견학 및 출입 > 울산발전본부 견학신청 메뉴 선택",
+    "원하는 달력(날짜) 선택 후 예약신청(개인정보 수집)"
   ],
   "id": "gov24-B55207000005",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-21",
+  "lastSeenAt": "2026-12-22",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +61,10 @@
   "sourceId": "B55207000005",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국동서발전(주)에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 발전소 현황 설명 및 현장 견학을 통한 전력사업 이해",
-    "신청 기간: 상시신청"
+    "한국동서발전(주)에서 울산 발전소 시설 견학을 상시 신청받고 있습니다.",
+    "방문을 원하는 모든 국민이 신청할 수 있습니다.",
+    "발전소 현황 설명 및 현장 견학을 통해 전력사업을 이해할 수 있습니다."
   ],
   "title": "발전소 시설 견학(울산)",
-  "verifiedAt": "2026-12-21"
+  "verifiedAt": "2026-12-22"
 }

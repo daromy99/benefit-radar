@@ -1,10 +1,10 @@
 {
   "agency": "독립기념관",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-22",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,26 +16,25 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "주차요금 감면대상",
-    "국가유공자(면제)",
-    "의사상자(면제)",
-    "장애인(50% 할인)",
-    "병역이행명문가(50% 할인)",
-    "경차 및 하이브리드차(50% 할인)",
-    "저공해자동차(50% 할인)"
+    "국가유공자",
+    "의사상자",
+    "장애인",
+    "병역이행명문가",
+    "경차 및 하이브리드차",
+    "저공해자동차"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f44b1fb6603ae66e",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "독립기념관주차요금감면",
   "howToApply": [
-    "방문신청"
+    "방문 시 감면신청"
   ],
   "id": "gov24-B55100100012",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-21",
+  "lastSeenAt": "2026-12-22",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +53,10 @@
   "sourceId": "B55100100012",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "독립기념관에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 주차요금 ",
-    "신청 기간: 상시신청"
+    "독립기념관 주차요금 감면 사업입니다.",
+    "대상자에 따라 주차요금이 면제되거나 할인됩니다.",
+    "방문 시 감면신청을 할 수 있습니다."
   ],
   "title": "독립기념관 주차요금 감면",
-  "verifiedAt": "2026-12-21"
+  "verifiedAt": "2026-12-22"
 }

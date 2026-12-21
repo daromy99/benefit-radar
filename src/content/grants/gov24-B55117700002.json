@@ -1,10 +1,10 @@
 {
   "agency": "인천국제공항공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-22",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,34 @@
     "headline": "○ 안내데스크 및 유모차 자율대여소에서 유모차 대여"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "유아 동반 여객"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "13211046a8871c11",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "안내데스크 및 유모차 자율대여소에서 희망자가 자율 대여합니다.",
+      "q": "유모차를 어떻게 대여하나요?"
+    },
+    {
+      "a": "사용 후 탑승게이트에서 반납합니다.",
+      "q": "사용 후 유모차는 어디에 반납하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "인천공항내유모차대여서비스제공",
   "howToApply": [
-    "신청불필요"
+    "별도의 신청절차 없음",
+    "희망자 자율대여"
   ],
   "id": "gov24-B55117700002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-21",
+  "lastSeenAt": "2026-12-22",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -49,10 +61,10 @@
   "sourceId": "B55117700002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천국제공항공사에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 안내데스크 및 유모차 자율대여소에서 유모차 대여",
-    "신청 기간: 별도의 신청절차가 없음"
+    "인천공항 내에서 유아 동반 여객을 위한 유모차 대여 서비스를 제공합니다.",
+    "안내데스크 및 유모차 자율대여소에서 유모차를 자유롭게 대여할 수 있습니다.",
+    "사용 후에는 탑승게이트에서 반납하면 됩니다."
   ],
   "title": "인천공항 내 유모차 대여 서비스 제공",
-  "verifiedAt": "2026-12-21"
+  "verifiedAt": "2026-12-22"
 }

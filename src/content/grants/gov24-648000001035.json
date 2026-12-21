@@ -1,10 +1,10 @@
 {
   "agency": "경상남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-22",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,30 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "가임여성(결혼이민자 포함) 및 3개월 미만 임산부"
+    "가임여성(결혼이민자 포함)",
+    "3개월 미만 임산부"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a42d7002d35cbf39",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "풍진 항원 항체검사를 지원합니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "가임기여성및임신부풍진검진",
   "howToApply": [
-    "방문신청"
+    "관할 보건소 방문"
   ],
   "id": "gov24-648000001035",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-21",
+  "lastSeenAt": "2026-12-22",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +60,10 @@
   "sourceId": "648000001035",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 가임기 여성 및 임신부 풍진검진사업",
-    "신청 기간: 상시신청"
+    "경상남도에서 가임기 여성 및 임신부를 대상으로 풍진 검진 사업을 상시 신청받습니다.",
+    "풍진 항원 항체검사를 지원하며 14개 시군은 보건소 방문을 통해 신청할 수 있습니다.",
+    "그 외 4개 군은 찾아가는 산부인과 또는 자체사업으로 지원하므로 해당 보건소에 문의해야 합니다."
   ],
   "title": "가임기 여성 및 임신부 풍진 검진",
-  "verifiedAt": "2026-12-21"
+  "verifiedAt": "2026-12-22"
 }

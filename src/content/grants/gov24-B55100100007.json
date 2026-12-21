@@ -1,10 +1,10 @@
 {
   "agency": "독립기념관",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-22",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,10 +14,11 @@
     "headline": "○ 야영장 편의, 체육시설 등 국민 여가 증진의 장을 제공하기 위하여 독립기념관 캠핑장 이용 제공 "
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "이용료 감면대상자 본인은 감면 증명서(장애인증명서, 수급자 증명서, 국가보훈처발급증명서)를 입실시 제시"
+  ],
   "eligibility": [
     "이용자 : 예약자",
-    "감면대상",
     "국가보훈대상자(1~7급) : 100% 감면",
     "국가보훈대상자(독립유공자) : 100% 감면",
     "등급외(무궁, 보국 수훈자, 배우자, 유족 등) : 50% 감면",
@@ -26,18 +27,27 @@
     "장애인(전 등급) 50% 감면",
     "캠핑장 이용 시 감면대상자 외 추가 인원이 있을 경우, 감면율 50% 적용"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "9f5f11b7fdf13c65",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "장애인증명서, 수급자 증명서, 국가보훈처발급증명서 중 입실시 제시해야 합니다.",
+      "q": "이용료 감면을 받으려면 어떤 증명서가 필요한가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "독립기념관캠핑장제공",
   "howToApply": [
-    "신청불필요"
+    "독립기념관(캠핑장) 홈페이지(www.i815.or.kr/campsite/main.do)를 통한 온라인 신청"
   ],
   "id": "gov24-B55100100007",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-21",
+  "lastSeenAt": "2026-12-22",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -56,10 +66,10 @@
   "sourceId": "B55100100007",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "독립기념관에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 야영장 편의, 체육시설 등 국민 여가 증진의 장을 제공하기 위하여 독립기념관 캠핑장 이용 제공 ",
-    "신청 기간: 상시신청"
+    "국민 여가 증진을 위해 독립기념관 캠핑장 이용을 제공합니다.",
+    "신청기간은 상시신청입니다.",
+    "국가보훈대상자, 기초생활보장 수급자, 장애인 등을 대상으로 이용료 감면을 지원합니다."
   ],
   "title": "독립기념관 캠핑장 제공",
-  "verifiedAt": "2026-12-21"
+  "verifiedAt": "2026-12-22"
 }

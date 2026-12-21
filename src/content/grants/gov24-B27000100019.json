@@ -1,10 +1,10 @@
 {
   "agency": "대한법률구조공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-22",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,23 +14,37 @@
     "headline": "○ 예술인의 법률복지 증진"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "한국예술인복지재단이 발행한「예술인 무료법률구조대상자 확인서」",
+    "기타 소송 입증자료"
+  ],
   "eligibility": [
     "「예술인 복지법」제2조에 따른 예술인",
     "건강보험료 본인부담금 합산액이 기준중위소득 125% 이하인 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b78bbc6fd4b1031d",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "무료 법률상담 및 예술인권리보장법 상 권리침해행위로 인한 피해사건에 대한 무료 소송대리를 지원합니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "무료소송대리서비스예술인",
   "howToApply": [
-    "기타 온라인신청||방문신청||직접입력"
+    "온라인 신청: 대한법률구조공단 홈페이지(www.klac.or.kr)",
+    "방문 신청: 예약 후 지부, 출장소, 지소에 방문하여 상담 및 신청",
+    "기타 문의: 전화(국번없이 132) 또는 카카오톡 검색"
   ],
   "id": "gov24-B27000100019",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-21",
+  "lastSeenAt": "2026-12-22",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -49,10 +63,10 @@
   "sourceId": "B27000100019",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대한법률구조공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 예술인의 법률복지 증진",
-    "신청 기간: 상시신청"
+    "대한법률구조공단에서 예술인을 위한 무료 소송대리 서비스를 상시 신청받고 있습니다.",
+    "예술인 복지법에 따른 예술인이면서 건강보험료 본인부담금 합산액이 기준중위소득 125% 이하인 자가 지원대상입니다.",
+    "한국예술인복지재단이 발행한 예술인 무료법률구조대상자 확인서 등을 지참하여 온라인 또는 방문으로 신청할 수 있습니다."
   ],
   "title": "무료 소송대리 서비스(예술인)",
-  "verifiedAt": "2026-12-21"
+  "verifiedAt": "2026-12-22"
 }

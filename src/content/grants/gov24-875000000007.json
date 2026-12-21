@@ -1,10 +1,10 @@
 {
   "agency": "경상북도교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-22",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,23 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "유치원(병설유 포함), 초, 중학생"
+    "유치원(병설유 포함)생",
+    "초등학생",
+    "중학생"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "1166b0febeb48a9e",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "무상급식지원",
   "howToApply": [
-    "신청불필요"
+    "별도의 신청 절차가 없으므로 개인 신청이 불필요합니다.",
+    "별도의 신청 행위를 하지 않습니다."
   ],
   "id": "gov24-875000000007",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-21",
+  "lastSeenAt": "2026-12-22",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -49,10 +52,10 @@
   "sourceId": "875000000007",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: 학기중 중식 지원",
-    "신청 기간: 별도의 신청절차가 없음"
+    "경상북도교육청에서 무상급식 지원 사업을 시행합니다.",
+    "유치원(병설유 포함), 초, 중학생을 대상으로 학기 중 중식을 지원합니다.",
+    "별도의 개인 신청 절차가 없습니다."
   ],
   "title": "무상급식 지원",
-  "verifiedAt": "2026-12-21"
+  "verifiedAt": "2026-12-22"
 }

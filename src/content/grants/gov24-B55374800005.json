@@ -1,10 +1,10 @@
 {
   "agency": "한국식품안전관리인증원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-22",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,35 @@
     "headline": "○ HACCP 중요관리점(CCP)의 자동화, 전산화를 위한 필요 정보(평가 기준, 구축 방향 등)를 제공함으로써 스마트 HACCP 준비에 도움"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "스마트 HACCP 기술지원 참여 신청서"
+  ],
   "eligibility": [
     "스마트 HACCP을 도입하고자 하는 모든 식품 및 축산물 작업장"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "035ad5b37ffb65ca",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "HACCP 중요관리점(CCP)의 자동화, 전산화를 위한 평가 기준, 구축 방향 등 필요 정보 제공 및 스마트 HACCP 도입 관련 상담을 지원합니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "스마트haccp구축준비업체기술지원",
   "howToApply": [
-    "직접입력"
+    "스마트 HACCP 지원포털 자료실에서 참여신청서 다운로드",
+    "스마트 HACCP 기술지원 참여 신청서 및 개인정보동의서(필수), 사진촬영동의서(선택) 작성",
+    "우편, 메일, 팩스를 통해 각 지역별 접수처로 제출"
   ],
   "id": "gov24-B55374800005",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-21",
+  "lastSeenAt": "2026-12-22",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +61,10 @@
   "sourceId": "B55374800005",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국식품안전관리인증원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ HACCP 중요관리점(CCP)의 자동화, 전산화를 위한 필요 정보(평가 기준, 구축 방향 등)를 제공함으로써 스마트 HACCP 준비에 도움",
-    "신청 기간: 상시신청"
+    "한국식품안전관리인증원에서 스마트 HACCP 구축 준비업체를 대상으로 기술지원을 상시 실시합니다.",
+    "HACCP 중요관리점의 자동화와 전산화를 위한 평가 기준 및 구축 방향 등의 필요 정보를 제공합니다.",
+    "참여를 원하는 작업장은 신청서를 작성하여 우편, 메일, 팩스로 접수할 수 있습니다."
   ],
   "title": "스마트 HACCP 구축 준비업체 기술지원",
-  "verifiedAt": "2026-12-21"
+  "verifiedAt": "2026-12-22"
 }

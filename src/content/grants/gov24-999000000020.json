@@ -1,10 +1,10 @@
 {
   "agency": "국가보훈부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-22",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,24 @@
     "headline": "○ 20인 이상(제조업체 200인 이상)을 고용하는 기업체 등에 보훈특별고용"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "취업지원신청서"
+  ],
   "eligibility": [
     "10년 이상 장기복무 제대군인 본인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "1b55e8426e91c49f",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "제대군인취업지원",
   "howToApply": [
-    "방문신청"
+    "지방보훈청 또는 보훈지청에 방문하거나 우편으로 신청 (수시신청)"
   ],
   "id": "gov24-999000000020",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-21",
+  "lastSeenAt": "2026-12-22",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +50,10 @@
   "sourceId": "999000000020",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "국가보훈부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 20인 이상(제조업체 200인 이상)을 고용하는 기업체 등에 보훈특별고용",
-    "신청 기간: 수시신청"
+    "국가보훈부에서 10년 이상 장기복무 제대군인을 위한 취업지원을 제공합니다.",
+    "20인 이상 기업체 보훈특별고용 및 국가·지자체·군부대·국·공립학교 특별채용을 지원합니다.",
+    "취업지원신청서를 작성하여 지방보훈청 또는 보훈지청에 방문하거나 우편으로 수시 신청할 수 있습니다."
   ],
   "title": "제대군인 취업지원",
-  "verifiedAt": "2026-12-21"
+  "verifiedAt": "2026-12-22"
 }

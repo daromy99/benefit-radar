@@ -1,10 +1,10 @@
 {
   "agency": "제주특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-22",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,20 +19,32 @@
   "documents": [],
   "eligibility": [
     "일반이용자(대여료지불)",
-    "바우처대상자(출산 및 영유아 용품 렌탈 서비스)"
+    "바우처대상자(출산 및 영유아 용품 렌탈 서비스)",
+    "도내 거주 임산부(안전벨트 무상대여 대상)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "600321e0de1bd27d",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "인구보건복지협회 제주지회(064-742-0456)로 문의할 수 있습니다.",
+      "q": "문의처는 어디인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출산육아용품대여사업",
   "howToApply": [
-    "방문신청"
+    "인구보건복지협회 제주지회(064-742-0456) 방문 또는 유선 확인 필요",
+    "제주점 (064-742-0450) 제주시 신대로 13길 21(3층)",
+    "서귀포점(064-762-0458) 서귀포시 중산간동로 8050"
   ],
   "id": "gov24-650000001130",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-21",
+  "lastSeenAt": "2026-12-22",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +63,10 @@
   "sourceId": "650000001130",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "제주특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: - 출산, 육아용품 대여 ",
-    "신청 기간: 상시신청"
+    "제주특별자치도에서 출산·육아용품 대여사업을 상시신청으로 운영합니다.",
+    "일반이용자와 바우처대상자를 대상으로 출산 및 육아용품 대여 서비스를 제공합니다.",
+    "도내 거주 임산부를 대상으로 안전벨트 무상대여도 함께 지원합니다."
   ],
   "title": "출산·육아용품 대여사업",
-  "verifiedAt": "2026-12-21"
+  "verifiedAt": "2026-12-22"
 }

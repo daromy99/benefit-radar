@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-22",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,8 +18,7 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "「초·중등교육법」제2조에 따른 학교에 재학중인 학생 중 다음에 해당하는 자",
-    "「국민기초생활보장법」에 따른 국민기초생활수급자 가구의 학생",
+    "「초·중등교육법」 제2조에 따른 학교에 재학중인 학생 중「국민기초생활보장법」에 따른 국민기초생활수급자 가구의 학생",
     "「국민기초생활 보장법」에 따른 차상위계층 가구의 학생",
     "「한부모가족지원법」에 따른 한부모가족 지원대상자 및 자녀",
     "「장애인 등에 대한 특수교육법」에 따른 특수교육대상자",
@@ -28,18 +27,19 @@
     "3자녀 이상 가정의 자녀",
     "소규모학교(학생수 100명 이하) 학생"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "faafecb9fb2cf65b",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "무상우유급식지원",
   "howToApply": [
-    "직접입력"
+    "교육비 신청(주민센터 등)",
+    "지원대상자 선정 시, 학교 가정통신문(지원대상자 희망조사) 등을 통해 희망여부 회신"
   ],
   "id": "gov24-715000000215",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-21",
+  "lastSeenAt": "2026-12-22",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -58,10 +58,10 @@
   "sourceId": "715000000215",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 국민기초생활수급자, 차상위계층 등 가구의 초·중·고 학생들에 대한 무상우유 지원",
-    "신청 기간: 상시신청"
+    "부산광역시교육청에서 초·중·고 학생들을 대상으로 무상우유급식을 지원합니다.",
+    "국민기초생활수급자, 차상위계층, 한부모가족, 3자녀 이상 가정 등의 학생이 대상입니다.",
+    "상시신청이 가능하며 교육비 신청 및 학교 가정통신문을 통해 희망 여부를 회신하여 진행됩니다."
   ],
   "title": "무상우유급식 지원",
-  "verifiedAt": "2026-12-21"
+  "verifiedAt": "2026-12-22"
 }

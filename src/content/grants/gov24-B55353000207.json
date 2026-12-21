@@ -1,10 +1,10 @@
 {
   "agency": "한국에너지공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-22",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,30 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "누구나(단, 5세 이하는 제한)"
+    "누구나 (단, 5세 이하는 제한)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "6b116e075781dba4",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "단체는 한국에너지공단 홈페이지(www.energy.or.kr)에서 온라인 신청하며, 개인은 전화로 신청합니다.",
+      "q": "어떻게 신청하나요?"
+    },
+    {
+      "a": "누구나 신청할 수 있으나 5세 이하는 제한됩니다.",
+      "q": "신청 자격에 제한이 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "녹색에너지체험관견학",
   "howToApply": [
-    "기타 온라인신청||직접입력"
+    "단체: 한국에너지공단 홈페이지(www.energy.or.kr) 온라인 신청",
+    "개인: 전화 신청"
   ],
   "id": "gov24-B55353000207",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-21",
+  "lastSeenAt": "2026-12-22",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +58,10 @@
   "sourceId": "B55353000207",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국에너지공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 각종 에너지원에 대한 체험 프로그램 제공",
-    "신청 기간: 상시신청"
+    "한국에너지공단에서 대구 녹색에너지 체험관 견학 프로그램을 제공합니다.",
+    "누구나 신청할 수 있으며 5세 이하는 제한됩니다.",
+    "단체는 한국에너지공단 홈페이지를 통해 온라인으로 신청하고, 개인은 전화로 신청합니다."
   ],
   "title": "녹색에너지 체험관 견학(대구)",
-  "verifiedAt": "2026-12-21"
+  "verifiedAt": "2026-12-22"
 }
