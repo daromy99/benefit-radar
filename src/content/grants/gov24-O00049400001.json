@@ -1,10 +1,10 @@
 {
   "agency": "(재)부천시여성청소년재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,36 @@
     "headline": "○ 심리지원 내용"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "9~24세 청소년"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "777346e1109b50f7",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "청소년 심리상담, 찾아가는 청소년상담, 청소년 심리검사, 지역 자원 연계 등의 심리지원을 받을 수 있습니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청소년전문상담서비스",
   "howToApply": [
-    "기타 온라인신청||방문신청||직접입력"
+    "온라인 신청: 홈페이지 신청(www.bwyf.or.kr/mindclick/index.do)",
+    "방문 신청: 원미센터(부천시 원미구 장말로 107 복사골문화센터 3층), 소사센터(부천시 소사구 경인로 92번길 33 송내어울마당 5층), 오정센터(부천시 오정구 소사로 780 원종어울마당 2층)",
+    "전화 신청: 032-325-3002",
+    "청소년전화: 일반전화 1388, 휴대전화 032+1388"
   ],
   "id": "gov24-O00049400001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +62,10 @@
   "sourceId": "O00049400001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "(재)부천시여성청소년재단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 심리지원 내용",
-    "신청 기간: 상시신청"
+    "(재)부천시여성청소년재단에서 청소년 전문상담 서비스를 상시 신청받습니다.",
+    "9~24세 청소년을 대상으로 심리상담, 찾아가는 청소년상담, 심리검사, 지역 자원 연계를 지원합니다.",
+    "온라인, 방문, 전화 등 다양한 방법으로 신청할 수 있습니다."
   ],
   "title": "청소년 전문상담 서비스",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

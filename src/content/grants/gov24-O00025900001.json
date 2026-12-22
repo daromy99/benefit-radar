@@ -1,10 +1,10 @@
 {
   "agency": "인천환경공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,21 +16,39 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "청소년(만4~18세) 학생증을 소지한 중고등학생",
-    "경로(만65세 이상) 국가유공자증, 장애인등록증, 의사상자증을 소지한자"
+    "청소년(만4~18세)",
+    "학생증을 소지한 중고등학생",
+    "경로(만65세 이상)",
+    "국가유공자증, 장애인등록증, 의사상자증을 소지한자"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "enrichedHash": "53b970890295feee",
+  "exclusions": [
+    "감면 혜택은 중복 적용하지 않는다"
+  ],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "청소년(만4~18세) 및 경로는 이용료 30%(규정상 30%이지만 백원단위 절사하여 33%할인적용), 국가유공자, 장애인, 의사상자(본인만)는 이용료 50% 할인됩니다.",
+      "q": "할인율은 어떻게 되나요?"
+    },
+    {
+      "a": "감면 혜택은 중복 적용하지 않습니다.",
+      "q": "감면 혜택을 중복으로 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "송도스포츠파크실내체육시설이용요금감면",
   "howToApply": [
-    "기타 온라인신청"
+    "인천환경공단 홈페이지(www.eco-i.or.kr) 회원가입",
+    "송도 스포츠파크 예약에서 시설예약 신청"
   ],
   "id": "gov24-O00025900001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -49,10 +67,10 @@
   "sourceId": "O00025900001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천환경공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 실내체육시설 이용료 할인",
-    "신청 기간: 상시신청"
+    "인천환경공단은 송도스포츠파크 실내체육시설 이용요금 감면 사업을 상시 신청받습니다.",
+    "청소년, 경로 대상자는 이용료 30%를 할인받으며, 국가유공자, 장애인, 의사상자 본인은 50% 할인받을 수 있습니다.",
+    "인천환경공단 홈페이지에서 회원가입 후 송도 스포츠파크 예약 메뉴에서 시설예약 신청을 통해 이용할 수 있습니다."
   ],
   "title": "송도스포츠파크 실내체육시설 이용요금 감면",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

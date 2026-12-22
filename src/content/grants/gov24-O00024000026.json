@@ -1,10 +1,10 @@
 {
   "agency": "용산구시설관리공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,18 +18,28 @@
   "eligibility": [
     "국가유공자등 예우 및 지원에 관한 법률에 의하여 등록된 국가유공자 또는 그 가족"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "eef3e8986191a7e5",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "국가유공자 이용료 50% 감면 등의 문화체육 프로그램 감면이 있습니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "꿈나무종합타운프로그램할인국가유공자",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "꿈나무종합타운 프로그램 등록 시 해당 서류(신분) 확인"
   ],
   "id": "gov24-O00024000026",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +58,10 @@
   "sourceId": "O00024000026",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "용산구시설관리공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 문화체육 프로그램 감면",
-    "신청 기간: 상시신청"
+    "용산구시설관리공단에서 국가유공자를 대상으로 문화체육 프로그램 이용료를 감면합니다.",
+    "국가유공자 본인 및 배우자, 애국지사 및 상이등급 1급 해당자의 활동 보조자가 감면 대상입니다.",
+    "상시로 방문 신청이 가능하며 프로그램 등록 시 신분 등 해당 서류를 확인합니다."
   ],
   "title": "꿈나무종합타운 프로그램 할인(국가유공자)",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

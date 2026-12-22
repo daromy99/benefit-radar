@@ -1,10 +1,10 @@
 {
   "agency": "경상북도문화관광공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,25 @@
     "headline": "만 65세 이상, 기초생활수급자 대상 우대요금 적용"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "만 65세 이상, 기초생활수급자"
+  "documents": [
+    "우대사항을 증명할 수 있는 신분증 또는 증명서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "만 65세 이상",
+    "기초생활수급자"
+  ],
+  "enrichedHash": "6dca40d399c2b27c",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "유교랜드이용요금감면우대요금",
   "howToApply": [
-    "방문신청"
+    "방문 신청"
   ],
   "id": "gov24-O00015000011",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +51,10 @@
   "sourceId": "O00015000011",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도문화관광공사에서 안내하는 지원사업입니다.",
-    "지원 내용: 만 65세 이상, 기초생활수급자 대상 우대요금 적용",
-    "신청 기간: 상시신청"
+    "유교랜드 이용요금 감면(우대요금) 지원사업입니다.",
+    "만 65세 이상 및 기초생활수급자를 대상으로 우대요금이 적용됩니다.",
+    "상시로 방문 신청할 수 있습니다."
   ],
   "title": "유교랜드 이용요금 감면(우대요금)",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

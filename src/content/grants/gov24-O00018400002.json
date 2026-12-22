@@ -1,10 +1,10 @@
 {
   "agency": "광주환경공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,28 @@
     "headline": "○ 이용료 감면(30%)"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "신분증 등 (구)광주광역시 거주를 증명할 수 있는 서류를 제출한 자"
+  "documents": [
+    "(구)광주광역시 거주를 증명할 수 있는 서류",
+    "신분증 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "신분증 등 (구)광주광역시 거주를 증명할 수 있는 서류를 제출한 자",
+    "「주민등록법」에 따라 (구)광주광역시에 주소를 둔 사람",
+    "조례 개정 완료 시 전남광주통합특별시에 주소를 둔 사람으로 변경 예정"
+  ],
+  "enrichedHash": "517a129bb984e437",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "승촌보축구장이용요금감면",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인 신청: 승촌보캠핑장 예약사이트 예약(https://camp.xticket.kr/web/main?shopEncode=a1535c44b7b5b3ab38fd902f0c58f8600f1a57e45999ac4b1a7b8c321f1d2df5)",
+    "방문 신청: 승촌보캠핑장 안내사무소(061-333-9638)"
   ],
   "id": "gov24-O00018400002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +54,10 @@
   "sourceId": "O00018400002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "광주환경공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 이용료 감면(30%)",
-    "신청 기간: 상시신청"
+    "광주환경공단은 승촌보 축구장 이용요금 30% 감면 혜택을 제공합니다.",
+    "신청 기간은 상시신청이며, 온라인 및 방문을 통해 신청할 수 있습니다.",
+    "자세한 사항은 공식 공고에서 최종 확인하시기 바랍니다."
   ],
   "title": "승촌보 축구장 이용요금 감면",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

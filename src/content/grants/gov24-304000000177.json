@@ -1,9 +1,9 @@
 {
   "agency": "서울특별시 광진구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
     "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
@@ -14,22 +14,26 @@
     "headline": "충치치료, 잇몸치료, 발치 등 일반 구강진료(예약제)"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "장애인 복지카드"
+  ],
   "eligibility": [
     "광진구 구민으로서 장애인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "894979f882acd8db",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인치과진료",
   "howToApply": [
-    "방문신청||직접입력"
+    "방문 또는 전화예약",
+    "방문: 광진구보건소 2층 구강보건실 내원",
+    "전화예약: 광진구보건소 구강보건실 전화예약"
   ],
   "id": "gov24-304000000177",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +52,10 @@
   "sourceId": "304000000177",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 광진구에서 안내하는 지원사업입니다.",
-    "지원 내용: 충치치료, 잇몸치료, 발치 등 일반 구강진료(예약제)",
-    "신청 기간: 상시신청"
+    "광진구 구민인 장애인을 대상으로 일반 구강진료를 지원합니다.",
+    "충치치료, 잇몸치료, 발치 등의 진료가 예약제로 진행됩니다.",
+    "상시신청이 가능하며 방문 또는 전화로 예약할 수 있습니다."
   ],
   "title": "장애인 치과진료",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

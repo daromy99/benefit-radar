@@ -1,10 +1,10 @@
 {
   "agency": "용산구시설관리공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,35 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "신분증에 적힌 생년월일이 만 13세 이상 만 55세 이하인 여성"
+    "신분증에 적힌 생년월일이 만 13세 이상 만 55세 이하인 여성",
+    "수영 프로그램 이용자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "95c9897ce4e4f633",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "수영 프로그램에 한하여 적용됩니다.",
+      "q": "어떤 프로그램에 할인이 적용되나요?"
+    },
+    {
+      "a": "용산청소년센터에 직접 방문하여 해당 서류를 제출하면 됩니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "용산청소년센터프로그램할인가임여성",
   "howToApply": [
-    "방문신청"
+    "용산청소년센터 직접 방문",
+    "해당 서류 제출"
   ],
   "id": "gov24-O00024000007",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +63,10 @@
   "sourceId": "O00024000007",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "용산구시설관리공단에서 안내하는 지원사업입니다.",
-    "지원 내용: 수영 프로그램에 한하여 만 13세 이상 만 55세 이하 여성 10% 할인",
-    "신청 기간: 상시신청"
+    "용산청소년센터에서 가임여성을 위한 프로그램 할인을 지원합니다.",
+    "수영 프로그램에 한하여 만 13세 이상 만 55세 이하 여성에게 10% 할인이 적용됩니다.",
+    "상시신청으로 용산청소년센터에 직접 방문하여 신청할 수 있습니다."
   ],
   "title": "용산청소년센터 프로그램 할인(가임여성)",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

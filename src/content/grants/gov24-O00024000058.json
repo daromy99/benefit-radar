@@ -1,10 +1,10 @@
 {
   "agency": "용산구시설관리공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,22 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "용산구 거주하는 다둥이 행복카드 소지자(2자녀 이상)"
+    "용산구 거주하는 다둥이 행복카드 소지자(2자녀 이상)",
+    "자녀 2명 이상을 둔 부모 및 그 자녀 (막내가 만 18세까지)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c7829849bf646357",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "이태원초등학교수영장프로그램할인다자녀가족",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "이태원초등학교수영장 직접 방문",
+    "해당 서류 제출하여 방문 신청"
   ],
   "id": "gov24-O00024000058",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +52,10 @@
   "sourceId": "O00024000058",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "용산구시설관리공단에서 안내하는 지원사업입니다.",
-    "지원 내용: 용산구에 거주하는 다둥이 행복카드 소지자 중 자녀 2명 이상을 둔 부모 및 그 자녀로 막내가 만 18세까지 50% 할인",
-    "신청 기간: 상시신청"
+    "용산구시설관리공단에서 이태원초등학교수영장 프로그램 할인을 지원합니다.",
+    "용산구 거주 다둥이 행복카드 소지자 중 자녀 2명 이상을 둔 부모 및 자녀가 대상입니다.",
+    "막내가 만 18세까지 50% 할인을 받을 수 있으며 상시 신청 가능합니다."
   ],
   "title": "이태원초등학교수영장 프로그램 할인(다자녀 가족)",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

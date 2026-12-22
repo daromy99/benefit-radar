@@ -1,10 +1,10 @@
 {
   "agency": "재단법인구리시청소년재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,21 +18,23 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "구리 관내에 거주하거나 구리 관내 학교에 재학 중인 만 9세 이상 24세 이하 청소년 및 학부모(상담 및 심리검사, 해석상담)",
-    "청소년안전망 위기스크리닝 설문(전국 청소년상담복지센터 동일) 결과 위험군, 고위험군에 해당하는 청소년(의료 및 생필품 지원)"
+    "구리 관내에 거주하거나 구리 관내 학교에 재학 중인 만 9세 이상 24세 이하 청소년 및 학부모",
+    "청소년안전망 위기스크리닝 설문 결과 위험군, 고위험군에 해당하는 청소년"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "30fe5179a147b361",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청소년상담복지센터심리상담지원",
   "howToApply": [
-    "방문신청||직접입력"
+    "방문 신청: 청소년상담복지센터에서 상담신청서 작성 및 접수",
+    "유선 신청: 전화로 상담 및 심리검사 신청",
+    "학교 및 기관 의뢰: 공문 접수"
   ],
   "id": "gov24-O00047900006",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +53,10 @@
   "sourceId": "O00047900006",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "재단법인구리시청소년재단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 만 9세 이상 24세 이하 청소년 및 학부모 대상 심리상담 지원(기본 12회기)",
-    "신청 기간: 상시신청"
+    "구리 관내 거주 또는 재학 중인 만 9세 이상 24세 이하 청소년과 학부모에게 심리상담을 지원합니다.",
+    "청소년안전망 위기스크리닝 결과 위험군 및 고위험군 청소년에게 의료 및 생필품을 지원합니다.",
+    "상시 신청이 가능하며 방문, 유선, 학교 및 기관 의뢰를 통해 접수할 수 있습니다."
   ],
   "title": "청소년상담복지센터 심리상담 지원",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

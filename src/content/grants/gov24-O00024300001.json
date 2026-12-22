@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시중구시설관리공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,25 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "「국가유공자등 예우 및 지원에 관한 법률」에 의한 국가유공자 : 80%",
-    "「장애인복지법」에 의한 장애인으로 장애인자동차 표지를 부착하고 탑승",
-    "5.18 민주유공자 : 50%",
-    "다둥이 가족"
+    "「국가유공자등 예우 및 지원에 관한 법률」에 의한 국가유공자 (80%)",
+    "「장애인복지법」에 의한 장애인으로 장애인자동차 표지를 부착하고 탑승 (80%)",
+    "5.18 민주유공자 (50%)",
+    "다둥이 가족 (50%, 공영주차장 요금감면 / 거주자 가산점 부여)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "970910582ae87ea5",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "주차장이용요금감면",
   "howToApply": [
-    "기타 온라인신청||방문신청||직접입력"
+    "온라인 신청(거주차우선주차): 서울특별시 중구시설관리공단 홈페이지(www.e-junggu.or.kr) 내 거주자우선추차서비스 신청",
+    "방문 신청(공영주차장): 주차시설 방문 신청 및 현장접수 증빙자료 제출",
+    "기타: 전화 신청 및 우편·팩스로 증빙자료 제출"
   ],
   "id": "gov24-O00024300001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +53,10 @@
   "sourceId": "O00024300001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시중구시설관리공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 주차시설 이용료 감면",
-    "신청 기간: 상시신청"
+    "서울특별시중구시설관리공단에서 주차장 이용요금 감면 사업을 상시신청으로 진행합니다.",
+    "국가유공자, 장애인, 5.18 민주유공자, 다둥이 가족 등을 대상으로 주차시설 이용료를 감면합니다.",
+    "온라인, 방문, 전화, 우편 및 팩스를 통해 신청할 수 있습니다."
   ],
   "title": "주차장 이용요금 감면",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

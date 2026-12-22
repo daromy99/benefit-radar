@@ -1,10 +1,10 @@
 {
   "agency": "제주관광공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,35 @@
     "headline": "○ 휠체어 무료 대여"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "제주를 방문하는 내외국인 관광객"
+  "documents": [
+    "방문자 신분증"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "제주를 방문하는 내외국인 관광객",
+    "휠체어가 필요한 고령자, 장애인, 어린이 등 이동 약자"
+  ],
+  "enrichedHash": "5234273cdedbefa3",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "제주웰컴센터 1층 제주종합관광안내센터에 방문하여 신청하며 선착순(30대)으로 이용할 수 있습니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "관광휠체어지원",
   "howToApply": [
-    "방문신청"
+    "제주웰컴센터 1층 제주종합관광안내센터 방문",
+    "선착순 이용(30대)"
   ],
   "id": "gov24-O00030400003",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +61,10 @@
   "sourceId": "O00030400003",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "제주관광공사에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 휠체어 무료 대여",
-    "신청 기간: 상시신청"
+    "제주를 방문하는 이동 약자 관광객을 대상으로 휠체어를 무료로 대여합니다.",
+    "방문자 신분증을 지참하여 제주웰컴센터 1층 제주종합관광안내센터로 방문하여 신청할 수 있습니다.",
+    "상시 신청이 가능하며 30대를 선착순으로 이용할 수 있습니다."
   ],
   "title": "제주 관광 휠체어 지원",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

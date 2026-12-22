@@ -1,10 +1,10 @@
 {
   "agency": "재단법인경기도사회서비스원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,30 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "경기도민 40~65세미만 중장년 및 중장년 가족"
+    "경기도민 40~65세미만 중장년",
+    "중장년 가족"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5fa6cea65e960cbe",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 어떻게 되나요?"
+    },
+    {
+      "a": "031-269-5064로 전화 신청하시면 됩니다.",
+      "q": "어디로 연락해서 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "중장년마음돌봄전화상담",
   "howToApply": [
-    "직접입력"
+    "전화 신청(031-269-5064)"
   ],
   "id": "gov24-O00045800003",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +58,10 @@
   "sourceId": "O00045800003",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "재단법인경기도사회서비스원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 경기도 거주 중장년 대상 심리∙정서지원 전화심리상담, 온라인 심리검사, 찾아가는 집단상담, 사례관리 등 종합적인 마음돌봄 프로그램 진행",
-    "신청 기간: 상시신청"
+    "경기도 거주 중장년과 가족을 위한 마음돌봄 프로그램입니다.",
+    "전화심리상담, 온라인 심리검사, 찾아가는 집단상담 및 사례관리를 지원합니다.",
+    "상시로 전화(031-269-5064)를 통해 신청할 수 있습니다."
   ],
   "title": "중장년 마음돌봄 전화상담",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

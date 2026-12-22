@@ -1,10 +1,10 @@
 {
   "agency": "서울시설공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,34 @@
     "headline": "- 코스개요 :"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "장애인콜택시 등록 이용고객"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c1091e8dd3194257",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "서울역사박물관~경희궁, 한강뚝섬~서울숲, 국립중앙어린이박물관~용산어린이정원, 야경(무정차):광화문~남대문~남산, 서울식물원~국립항공박물관 코스가 있습니다.",
+      "q": "어떤 코스가 운영되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "서울장애인콜택시시티투어프로그램운영",
   "howToApply": [
-    "기타 온라인신청"
+    "서울시 공공서비스 예약 포털(https://yeyak.seoul.go.kr/web/main.do)을 통한 예약",
+    "서울시티투어 운영 안내(https://www.sisul.or.kr/open_content/calltaxi/bbs/bbsMsgDetail.do?bcd=notice&msg_seq=8701) 참고"
   ],
   "id": "gov24-O00021400002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +60,10 @@
   "sourceId": "O00021400002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울시설공단에서 안내하는 지원사업입니다.",
-    "지원 내용: - 코스개요 :",
-    "신청 기간: 상시신청"
+    "서울시설공단에서 장애인콜택시 등록 이용고객을 대상으로 시티투어 프로그램을 운영합니다.",
+    "서울역사박물관, 한강뚝섬, 서울식물원 등 다양한 코스의 시티투어 프로그램을 이용할 수 있습니다.",
+    "신청은 상시 가능하며 서울시 공공서비스 예약 포털 등을 통해 진행할 수 있습니다."
   ],
   "title": "서울장애인콜택시 시티투어 프로그램 운영",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "용산구시설관리공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,25 @@
     "headline": "만65세 이상 회원 꿈나무종합타운(문화, 체육 ) 프로그램 이용시 20%할인"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "주민등록증 및 경로우대증"
+  ],
   "eligibility": [
     "신분증 및 경로우대증에 생년월일이 만65세 이상인 회원"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4483e4717a266193",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "용산꿈나무종합타운프로그램할인경로",
   "howToApply": [
-    "신청불필요"
+    "신청불필요",
+    "용산청소년통합플랫폼 회원(본인인증) 가입시 자동으로 나이를 계산하여 할인 적용함"
   ],
   "id": "gov24-O00024000047",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +51,10 @@
   "sourceId": "O00024000047",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "용산구시설관리공단에서 안내하는 지원사업입니다.",
-    "지원 내용: 만65세 이상 회원 꿈나무종합타운(문화, 체육 ) 프로그램 이용시 20%할인",
-    "신청 기간: 상시신청"
+    "용산꿈나무종합타운의 문화 및 체육 프로그램을 이용하는 만 65세 이상 회원에게 20% 할인을 제공합니다.",
+    "상시 신청이 가능하며 별도의 신청 절차 없이 자동 적용됩니다.",
+    "용산청소년통합플랫폼 회원 가입 시 본인인증을 통해 나이가 계산되어 할인됩니다."
   ],
   "title": "용산꿈나무종합타운 프로그램 할인(경로)",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

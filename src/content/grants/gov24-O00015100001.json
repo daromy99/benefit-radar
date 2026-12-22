@@ -1,10 +1,10 @@
 {
   "agency": "경상북도개발공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,18 +18,28 @@
   "eligibility": [
     "분양계약자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "02630f9da2b4ce57",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "없음",
+      "q": "지원 금액이 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "안심부동산거래원스톱서비스",
   "howToApply": [
-    "직접입력"
+    "분양계약 체결 시 실거래신고서 작성",
+    "신고필증 발부 시 계약자에게 우편 발송"
   ],
   "id": "gov24-O00015100001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +58,10 @@
   "sourceId": "O00015100001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도개발공사에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 분양계약자에게 계약체결에서부터 부동산실거래신고까지 원스톱으로 일괄처리하는 서비스",
-    "신청 기간: 상시신청"
+    "경상북도개발공사에서 안심부동산거래 원스톱서비스를 제공합니다.",
+    "분양계약자에게 계약 체결부터 부동산실거래신고까지 일괄처리하는 서비스입니다.",
+    "상시신청이 가능하며 신고필증은 계약자에게 우편으로 발송됩니다."
   ],
   "title": "안심부동산거래 원스톱서비스",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

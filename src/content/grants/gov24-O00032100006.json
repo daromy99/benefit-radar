@@ -1,10 +1,10 @@
 {
   "agency": "보령시시설관리공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,24 +16,38 @@
     "headline": "○ 스카이바이크 시설 사용료 감면"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "보령시 다자녀 카드",
+    "증명서류"
+  ],
   "eligibility": [
     "보령시민 및 폐광지역 시·군 주민",
     "보령시 다자녀 가정",
     "영유아 및 어린이"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "bc5e482a6f41c8f0",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "별도의 신청 절차가 없으며 수혜 대상이 별도의 신청 행위를 하지 않습니다.",
+      "q": "사전에 별도로 신청해야 하나요?"
+    },
+    {
+      "a": "감면 사유를 증명할 수 있는 신분증, 보령시 다자녀 카드, 증명서류 등을 제시해야 합니다.",
+      "q": "요금을 감면받으려면 무엇을 준비해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "문화시설이용요금감면대천해수욕장스카이바이크",
   "howToApply": [
-    "신청불필요"
+    "별도의 신청 절차가 없음",
+    "시설 이용 시 감면 사유를 증명할 수 있는 신분증 또는 증명 서류 등을 제시"
   ],
   "id": "gov24-O00032100006",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +67,10 @@
   "sourceId": "O00032100006",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "보령시시설관리공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 스카이바이크 시설 사용료 감면",
-    "신청 기간: 별도의 신청절차가 없음"
+    "보령시민 및 폐광지역 주민 등을 대상으로 대천해수욕장 스카이바이크 이용요금이 감면됩니다.",
+    "별도의 사전 신청 절차가 없으며 수혜 대상이 별도의 신청 행위를 하지 않습니다.",
+    "이용요금 감면을 받으려면 감면 사유를 증명할 수 있는 신분증이나 증명 서류를 제시해야 합니다."
   ],
   "title": "문화시설 이용요금 감면(대천해수욕장 스카이바이크)",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

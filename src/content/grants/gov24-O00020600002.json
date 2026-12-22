@@ -1,10 +1,10 @@
 {
   "agency": "부산시설공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,18 +18,28 @@
   "eligibility": [
     "대한민국 국민 누구나"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d4a24b4382171d65",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "평일은 10~15시(단체반)에 운영되며, 주말 및 공휴일은 11시, 13시, 14시, 15시(개인 및 단체)에 운영됩니다. 1월~2월은 휴관일로 미운영됩니다.",
+      "q": "운영 일시가 어떻게 되나요?"
+    },
+    {
+      "a": "재난에 관한 기본적 정보 및 내용, 체험에 의한 실질적 응급처치 및 대응방법, 생활에서 일어날 수 있는 안전사고 대처방법을 체험할 수 있습니다.",
+      "q": "체험 내용에는 무엇이 포함되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "부산시설공단스포원재난안전체험관무료이용",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "평일: 부산시설공단 스포원홈페이지(www.spo1.or.kr)를 통한 온라인 신청",
+    "주말: 방문 신청 (체험이용 11:00, 13:00, 14:00, 15:00)"
   ],
   "id": "gov24-O00020600002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +58,10 @@
   "sourceId": "O00020600002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산시설공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 운영일시: 평일 10~15시(단체반), 주말 및 공휴일(개인 및 단체) 11시, 13시, 14시, 15시",
-    "신청 기간: 상시신청"
+    "부산시설공단 스포원 재난안전체험관을 무료로 이용할 수 있습니다.",
+    "대한민국 국민 누구나 신청 가능합니다.",
+    "평일은 온라인, 주말은 방문을 통해 신청할 수 있습니다."
   ],
   "title": "부산시설공단 스포원 재난안전체험관 무료 이용",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

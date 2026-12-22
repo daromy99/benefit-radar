@@ -1,10 +1,10 @@
 {
   "agency": "단양관광공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,33 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "캠핑장 이용고객",
     "단양군에 주소를 둔 자",
     "국가유공자",
     "장애인(장애의 정도가 심한 장애인만)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "197edee8477db38d",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "천동관광지, 다리안관광지, 소선암오토캠핑장, 대강오토캠핑장 4개소입니다.",
+      "q": "어떤 캠핑장이 대상인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "문화시설이용요금감면캠핑장",
   "howToApply": [
-    "방문신청"
+    "단양힐링캠핑장 온라인 예약사이트(www.camp.dytc.or.kr)에서 온라인 예약 시 할인 체크박스 선택",
+    "현장 관리사무소 방문 시 군민 증빙자료 제시",
+    "자매결연도시의 경우 입영 체크인 시 지역확인 증명"
   ],
   "id": "gov24-O00034000005",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +61,10 @@
   "sourceId": "O00034000005",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "단양관광공사에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 우리 공사 캠핑장 4개소 (천동관광지, 다리안관광지, 소선암오토캠핑장, 대강오토캠핑장) 단양군민, 국가유공자, 자매 결연도시주민 대상 캠핑장 이용요금 50% 감면",
-    "신청 기간: 상시신청"
+    "단양관광공사 캠핑장 4개소(천동, 다리안, 소선암오토, 대강오토)의 이용요금 감면 사업입니다.",
+    "단양군민, 국가유공자, 장애인(심한 장애인), 자매결연도시 주민 등을 대상으로 요금을 감면합니다.",
+    "상시 신청이 가능하며, 공식 공고에서 최종 확인이 필요합니다."
   ],
   "title": "문화시설 이용요금 감면(캠핑장)",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

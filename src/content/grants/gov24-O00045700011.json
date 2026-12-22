@@ -1,10 +1,10 @@
 {
   "agency": "재단법인경기도시장상권진흥원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,20 +19,23 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "경기도 내 예비창업자 및 소상공인, 폐업자, 재창업자 등"
+    "경기도 내 예비창업자",
+    "경기도 내 소상공인",
+    "폐업자",
+    "재창업자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "3e31b9f99bc75a19",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "종합콜센터운영",
   "howToApply": [
-    "신청불필요"
+    "해당 서비스는 신청 없이 자격 대상자에게 자동적으로 제공됩니다."
   ],
   "id": "gov24-O00045700011",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +55,10 @@
   "sourceId": "O00045700011",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "재단법인경기도시장상권진흥원에서 안내하는 지원사업입니다.",
-    "지원 내용: 종합상담 콜센터 구축 및 운영으로 모든 지원사업에 대한 분야별·단계별 맞춤형 상담서비스 지원",
-    "신청 기간: 신청불필요"
+    "경기도 내 예비창업자, 소상공인, 폐업자, 재창업자를 위한 종합콜센터를 운영합니다.",
+    "모든 지원사업에 대한 분야별·단계별 맞춤형 상담서비스를 지원합니다.",
+    "별도의 신청 절차 없이 자격 대상자에게 자동적으로 제공됩니다."
   ],
   "title": "종합콜센터 운영",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

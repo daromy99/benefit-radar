@@ -1,10 +1,10 @@
 {
   "agency": "동작구시설관리공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,30 +14,40 @@
     "headline": "○ 체육시설 이용료 감면(50%)"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "행정감면정보서비스 이용 및 각종 서류제출"
+  ],
   "eligibility": [
     "장애인(1~6급, 1~3급의 동반보호자 1명)",
     "동작구에 거주하는 국민기초생활보장 수급자",
     "독립유공자, 국가유공자, 참전유공자, 5·18민주유공자, 고엽제후유의증 환자, 특수임무유공자, 의사상자, 국군포로 억류지출신 포로가족",
     "경로자(만71세 이상)",
     "동작구에 거주하는 다둥이 행복카드 소지자 및 「한부모가족지원법」에 따른 한부모가정",
-    "동작구에 거주하는 한부모가정",
     "동작구에 거주하는 병역명문가",
     "경로자(만65세 이상)",
-    "수영장이용자 중 12세 이상 55세 이하 여성"
+    "수영장이용자 중 12세 이상 55세 이하 여성",
+    "동작구에 거주하는 다자녀가정(만18세 이하의 자녀 3인 이상)"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "enrichedHash": "1b4420a876c37011",
+  "exclusions": [
+    "소수정예, 개인레슨 등 특화프로그램에 대해서는 감면을 적용하지 않는다."
+  ],
+  "faq": [
+    {
+      "a": "감액사유가 중복될 경우에는 감액율이 가장 큰 하나만을 적용합니다.",
+      "q": "감액사유가 중복될 경우 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "체육시설이용요금감면",
   "howToApply": [
-    "기타 온라인신청"
+    "동작구시설관리공단 체육시설(https://sports.idongjak.or.kr) 가입 후 진행",
+    "행정정보감면서비스를 통하여 이용료 감면 자동 반영"
   ],
   "id": "gov24-O00023200003",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -56,10 +66,10 @@
   "sourceId": "O00023200003",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "동작구시설관리공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 체육시설 이용료 감면(50%)",
-    "신청 기간: 상시신청"
+    "동작구시설관리공단 체육시설 이용요금을 감면받을 수 있습니다.",
+    "대상에 따라 이용료의 50%, 30%, 10%가 감면됩니다.",
+    "신청기간은 상시신청입니다."
   ],
   "title": "체육시설 이용요금 감면",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

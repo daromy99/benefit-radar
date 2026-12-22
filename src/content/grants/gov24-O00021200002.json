@@ -1,10 +1,10 @@
 {
   "agency": "기장군도시관리공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,26 @@
     "headline": "○ 월 2회 이상 상담 및 정서지원 활동 제공"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "저소득, 복지사각지대 등 생계자립이 어려운 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "ddc5aae2dca113ea",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "취약계층사례관리서비스",
   "howToApply": [
-    "신청불필요"
+    "개인 신청불필요",
+    "관내 유관기관 추천자 또는 내부 사례관리 대상자",
+    "전화 문의"
   ],
   "id": "gov24-O00021200002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -49,10 +53,10 @@
   "sourceId": "O00021200002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "기장군도시관리공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 월 2회 이상 상담 및 정서지원 활동 제공",
-    "신청 기간: 별도의 신청절차가 없음"
+    "기장군도시관리공단에서 취약계층 사례관리 서비스를 제공합니다.",
+    "월 2회 이상 상담 및 정서지원 활동과 지역자원 연계를 지원합니다.",
+    "별도의 개인 신청 절차가 없으며 관내 유관기관 추천자나 내부 사례관리 대상자를 대상으로 합니다."
   ],
   "title": "취약계층 사례관리 서비스",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "인천환경공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,31 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "모든 국민 대상으로 학교 및 단체 견학 신청자(사업소 현장 상황에 따라 안전사고 방지를 위해 연령제한 있음)"
+    "모든 국민 대상",
+    "학교 및 단체 견학 신청자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "9999cb4e109ad48d",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "가좌, 승기, 남항, 공촌, 운북, 강화 사업소에서 진행합니다.",
+      "q": "어떤 사업소에서 견학을 진행하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "하수처리시설견학",
   "howToApply": [
-    "기타 온라인신청"
+    "인천환경공단 홈페이지(www.eco-i.or.kr) 회원가입",
+    "체육시설/시설견학 예약시스템에서 시설견학 신청"
   ],
   "id": "gov24-O00025900002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +59,10 @@
   "sourceId": "O00025900002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천환경공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 하수처리 처리과정 안내(사업소: 가좌, 승기, 남항, 공촌, 운북, 강화)",
-    "신청 기간: 상시신청"
+    "인천환경공단은 하수처리시설 견학 프로그램을 상시 신청받고 있습니다.",
+    "모든 국민을 대상으로 학교 및 단체 견학 신청자를 지원합니다.",
+    "인천환경공단 홈페이지에서 회원가입 후 온라인으로 예약할 수 있습니다."
   ],
   "title": "하수처리시설 견학",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

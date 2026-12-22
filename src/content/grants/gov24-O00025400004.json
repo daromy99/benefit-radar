@@ -1,10 +1,10 @@
 {
   "agency": "울산광역시남구도시관리공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,42 @@
     "headline": "○ 경차: 60%"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "장애인, 국가유공자, 고엽제후유증환자, 독립유공자, 경차, 저공해자동차, 5.18주유공 부상자"
+  "documents": [
+    "자동차 등록증",
+    "장애인증명서",
+    "유공자증 등의 증명서류"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "장애인",
+    "국가유공자",
+    "고엽제후유증환자",
+    "독립유공자",
+    "경차",
+    "저공해자동차",
+    "5.18주유공 부상자"
+  ],
+  "enrichedHash": "34774f4e8d87b976",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "경차는 60%, 장애인 및 환경친화자동차는 50% 감면됩니다.",
+      "q": "어떤 항목들이 요금 감면을 받나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "거주자우선주차요금감면",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "방문 신청: 울산광역시남구도시관리공단 거주자우선주차 사무실(울산 남구 삼산로 352번길 9, 삼산동) 신청시 증빙자료 제출",
+    "온라인 신청: 울산남구거주자우선주차 홈페이지 신청시 증빙자료 제출(온라인 붙임 파일형태로 업로드)"
   ],
   "id": "gov24-O00025400004",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +68,10 @@
   "sourceId": "O00025400004",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "울산광역시남구도시관리공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 경차: 60%",
-    "신청 기간: 상시신청"
+    "울산광역시남구도시관리공단에서 거주자우선주차 요금감면 사업을 상시 신청받습니다.",
+    "지원 대상은 장애인, 국가유공자, 경차, 저공해자동차 등입니다.",
+    "경차는 60%, 장애인과 환경친화자동차는 50%의 요금 감면을 지원합니다."
   ],
   "title": "거주자우선주차 요금감면",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

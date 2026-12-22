@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시도시공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,25 @@
     "headline": "국가유공자,기초생활수급자 화장비용 감면"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "국가유공자, 기초생활수급자"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "국가유공자",
+    "기초생활수급자"
+  ],
+  "enrichedHash": "39c7fd59cadac6b1",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장사시설이용요금감면",
   "howToApply": [
-    "방문신청"
+    "방문 신청"
   ],
   "id": "gov24-O00018500002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -49,10 +52,10 @@
   "sourceId": "O00018500002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시도시공사에서 안내하는 지원사업입니다.",
-    "지원 내용: 국가유공자,기초생활수급자 화장비용 감면",
-    "신청 기간: 상시신청"
+    "국가유공자와 기초생활수급자를 대상으로 장사시설 화장비용을 감면해 주는 사업입니다.",
+    "상시로 신청할 수 있습니다.",
+    "방문하여 신청할 수 있습니다."
   ],
   "title": "장사시설 이용요금 감면",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

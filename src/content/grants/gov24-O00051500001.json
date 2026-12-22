@@ -1,10 +1,10 @@
 {
   "agency": "재단법인시흥시청소년청년재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,36 @@
     "headline": "- 만9세~만24세 청소년, 개인상담 및 심리검사 무료 진행(1회/주, 총12회)"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "구비서류 별도 없음",
+    "단, 필요시 이전 기관 심리검사 결과보고서(최근 1년~6개월 이내) 공유요청할 수 있음"
+  ],
   "eligibility": [
     "만9세~만24세 대한민국에 거주하는 청소년 모두 해당"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "ea269e12d0d18763",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "청소년전문상담사와 1:1로 만나 1시간 내외로 상담서비스 및 복지지원서비스를 연계하며, 1회/주, 총12회 진행됩니다.",
+      "q": "상담은 어떻게 진행되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청소년무료개인상담및심리검사",
   "howToApply": [
-    "기타 온라인신청||방문신청||직접입력"
+    "온라인 신청: 시흥시청소년상담복지센터 홈페이지(https://www.shyouth.or.kr/schs/main/view) 사이버상담 신청",
+    "방문 신청: 본소(시흥시 은행로 179 시흥시청소년수련관 별관 1층) 또는 분소(시흥시 오동마을로 33 금광빌딩 3층) 시흥시청소년상담복지센터 방문",
+    "전화 신청: 031-318-7100 또는 031-1388 전화 신청"
   ],
   "id": "gov24-O00051500001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +62,10 @@
   "sourceId": "O00051500001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "재단법인시흥시청소년청년재단에서 안내하는 지원사업입니다.",
-    "지원 내용: - 만9세~만24세 청소년, 개인상담 및 심리검사 무료 진행(1회/주, 총12회)",
-    "신청 기간: 상시신청"
+    "만 9세부터 만 24세까지의 청소년을 대상으로 개인상담 및 심리검사를 무료로 진행합니다.",
+    "상시 신청이 가능하며 1주에 1회, 총 12회 동안 청소년전문상담사와 1대1로 진행됩니다.",
+    "온라인, 방문, 전화 등을 통해 신청하실 수 있습니다."
   ],
   "title": "청소년 무료 개인상담 및 심리검사",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

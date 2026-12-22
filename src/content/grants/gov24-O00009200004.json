@@ -1,10 +1,10 @@
 {
   "agency": "오산시시설관리공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,27 +14,32 @@
     "headline": "○ 쉼터공원 이용료 및 관리비 감면"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "쉼터공원 이용료 및 관리비 감면",
-    "「국민기초생활 보장법」에 의한 국민기초생활보장 수급자",
-    "「국가유공자 등 예우 및 지원에 관한 법률」 제4조(적용대상 국가유공자)",
-    "무연고 행려사망자",
-    "그 밖에 시장이 인정하는 사람",
-    "※ 사용료 등을 면제 받고자 하는 자가 사용허가를 신청하는 경우에는 사용료 등의 면제 사유를 증명할 수 있는 서류를 제시하여야 한다."
+  "documents": [
+    "화장증명서",
+    "고인 초본",
+    "가족관계 증명서",
+    "신분증",
+    "해당자에 한함: 수급자증명서, 국가유공자확인원, 개장증명서, 반환증명서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "국민기초생활 보장법에 의한 국민기초생활보장 수급자",
+    "국가유공자 등 예우 및 지원에 관한 법률 제4조(적용대상 국가유공자)",
+    "무연고 행려사망자",
+    "그 밖에 시장이 인정하는 사람"
+  ],
+  "enrichedHash": "87a6589d99e22ea9",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장사시설이용요금면제",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "오산시립쉼터공원 관리사무실 직접 방문"
   ],
   "id": "gov24-O00009200004",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +58,10 @@
   "sourceId": "O00009200004",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "오산시시설관리공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 쉼터공원 이용료 및 관리비 감면",
-    "신청 기간: 상시신청"
+    "오산시시설관리공단에서 장사시설 이용요금 면제 사업을 상시 신청받습니다.",
+    "쉼터공원 이용료 및 관리비 감면을 지원합니다.",
+    "방문 신청을 통해 접수할 수 있습니다."
   ],
   "title": "장사시설 이용요금 면제",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

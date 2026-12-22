@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시광산구시설관리공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -26,18 +26,28 @@
     "무형문화재 보유자",
     "저공해자동차 및 환경친화적자동차"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f7305400fcd3aefe",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "별도의 신청절차가 없습니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "광산구공영주차장이용요금감면",
   "howToApply": [
-    "신청불필요"
+    "장애인 소유의 자동차: 외부에 식별 가능한 장애인 표지 부착",
+    "모범납세자: 시장 또는 국세청장이 발급한 성실납세증(스티커) 부착",
+    "5·18 민주유공자: 5·18 민주유공자증서 제시(본인 소유의 비사업용 자동차에 한함)",
+    "전통시장 및 시장활성화 구역 상인·고객: 사업자등록증 또는 시장허가등록증과 같은 증명자료 제시(관련 시장 인근 주차장에 한함)",
+    "저공해 자동차: 외부에서 식별 가능한 저공해 자동차 표시 부착",
+    "무형문화재 보유자: 외부에 무형문화재 보유자가 사용하는 자동차임을 알아볼 수 있는 표지 부착"
   ],
   "id": "gov24-O00019000002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -57,10 +67,10 @@
   "sourceId": "O00019000002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시광산구시설관리공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 주차요금 감면",
-    "신청 기간: 별도의 신청절차가 없음"
+    "광산구 공영주차장 이용요금 감면 사업입니다.",
+    "별도의 신청 절차가 없으며 조건에 따라 주차요금이 할인됩니다.",
+    "감면 대상에 따라 표지 부착이나 증명자료 제시 등이 필요합니다."
   ],
   "title": "광산구 공영주차장 이용요금 감면",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경상북도문화관광공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,25 @@
     "headline": "65세 이상 대상 공원 입장요금 할인(4,000원)"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "65세 이상 대상 공원 입장요금 할인(4,000원)"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "65세 이상"
+  ],
+  "enrichedHash": "f7286090559fc34d",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "경주엑스포대공원입장요금할인경로",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "현장에서 즉시 할인"
   ],
   "id": "gov24-O00015000018",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +51,10 @@
   "sourceId": "O00015000018",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도문화관광공사에서 안내하는 지원사업입니다.",
-    "지원 내용: 65세 이상 대상 공원 입장요금 할인(4,000원)",
-    "신청 기간: 상시신청"
+    "경주엑스포대공원 입장요금 할인(경로) 지원사업입니다.",
+    "65세 이상을 대상으로 공원 입장요금 4,000원 할인을 지원합니다.",
+    "상시신청으로 현장 방문을 통해 즉시 할인받을 수 있습니다."
   ],
   "title": "경주엑스포대공원 입장요금 할인(경로)",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

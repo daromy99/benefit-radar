@@ -1,10 +1,10 @@
 {
   "agency": "부여군시설관리공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,27 @@
     "headline": "○ 읍면에서 지원대상에 해당하는 사람이 종량제봉투 수수료 감면을 신청하는 경우 무상공급"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "국민기초생활보장법 제7조 1항에 따른 생계급여 및 의료급여 수급자, 부여군 국가보훈대상자 예우 및 지원조례 제2조의 국가보훈대상자, 재해구호법 제2조 제1호에 따른 이재민, 군 전입자"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "국민기초생활보장법 제7조 1항에 따른 생계급여 및 의료급여 수급자",
+    "부여군 국가보훈대상자 예우 및 지원조례 제2조의 국가보훈대상자",
+    "재해구호법 제2조 제1호에 따른 이재민",
+    "군 전입자"
+  ],
+  "enrichedHash": "5139247eeadeb941",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "종량제봉투무료지원",
   "howToApply": [
-    "방문신청"
+    "읍면 행정복지센터 방문 신청"
   ],
   "id": "gov24-O00032500001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +53,10 @@
   "sourceId": "O00032500001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부여군시설관리공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 읍면에서 지원대상에 해당하는 사람이 종량제봉투 수수료 감면을 신청하는 경우 무상공급",
-    "신청 기간: 상시신청"
+    "부여군에서 종량제 봉투 수수료 감면 대상자에게 종량제 봉투를 무료로 지원합니다.",
+    "상시 신청이 가능하며 읍면 행정복지센터에 방문하여 신청할 수 있습니다.",
+    "생계·의료급여 수급자, 국가보훈대상자, 이재민, 군 전입자 등이 지원을 받을 수 있습니다."
   ],
   "title": "종량제 봉투 무료 지원",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

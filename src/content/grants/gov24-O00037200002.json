@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도원주의료원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,23 +14,28 @@
     "headline": "○ 경제적 지원"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "서비스 의뢰서",
+    "개인정보 수집 및 활용 동의서",
+    "소득을 확인할 수 있는 서류 (수급자 및 차상위의 경우 수급자 증명서 또는 차상위 증명서, 직장 및 지역가입자의 경우 최근 6개월 간 건강보험 납부확인서)"
+  ],
   "eligibility": [
     "기초생활수급권자, 차상위 등 취약계층",
     "기준 중위소득 80% 이내의 건강보험 대상자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5589779c258c9e9f",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "보건의료복지통합지원",
   "howToApply": [
-    "방문신청"
+    "환자 또는 보호자 면담 진행",
+    "관할 시군구 및 행정복지센터, 보건소, 지역 내 복지관, 원주의료원 보건의료복지지원팀에 방문하여 신청"
   ],
   "id": "gov24-O00037200002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -49,10 +54,10 @@
   "sourceId": "O00037200002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도원주의료원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 경제적 지원",
-    "신청 기간: 상시신청"
+    "강원특별자치도원주의료원에서 보건의료복지 통합지원을 상시신청으로 받고 있습니다.",
+    "취약계층 및 기준 중위소득 80% 이내 건강보험 대상자를 대상으로 입원 및 외래 진료비와 보조기 등을 지원합니다.",
+    "관할 시군구, 행정복지센터, 보건소, 지역 내 복지관, 원주의료원 보건의료복지지원팀을 통해 방문 신청할 수 있습니다."
   ],
   "title": "보건의료복지 통합지원",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

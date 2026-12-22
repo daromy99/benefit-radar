@@ -1,10 +1,10 @@
 {
   "agency": "서울시설공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,22 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "서울시 내 일원에서 발견된 무연고 행려사망자 및 유연고 행려 사망자 중 연고자가 사체 인수를 거부한 경우"
+    "서울시 내 일원에서 발견된 무연고 행려사망자",
+    "유연고 행려 사망자 중 연고자가 사체 인수를 거부한 경우"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e14fc9652c3e8b18",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장사시설이용요금면제",
   "howToApply": [
-    "방문신청"
+    "주민센터 방문 접수",
+    "구청 방문 접수"
   ],
   "id": "gov24-O00021400004",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +50,10 @@
   "sourceId": "O00021400004",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울시설공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 장례 서비스 지원 ",
-    "신청 기간: 상시신청"
+    "서울시설공단에서 장사시설 이용요금 면제 지원사업을 상시 신청받습니다.",
+    "서울시 내 일원에서 발견된 무연고 행려사망자 및 유연고 행려 사망자 중 연고자가 사체 인수를 거부한 경우가 지원대상입니다.",
+    "주민센터 또는 구청을 방문하여 신청할 수 있습니다."
   ],
   "title": "장사시설 이용요금 면제",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

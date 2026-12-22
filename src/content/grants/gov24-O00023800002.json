@@ -1,10 +1,10 @@
 {
   "agency": "양천구시설관리공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,30 @@
     "headline": "○ 100% 감면(모범납세자, 민방위·예비군 참석자)"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "장애인, 국가유공상이자, 경차, 친환경차, 다둥이행복카드소자자, 모범납세자 등"
+  "documents": [
+    "감면유형별 확인증",
+    "성실납세증 표지(공영주차장 이용시 부착)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "장애인",
+    "국가유공상이자",
+    "경차",
+    "친환경차",
+    "다둥이행복카드소자자",
+    "모범납세자 등"
+  ],
+  "enrichedHash": "cb765d648e0eb3a2",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "부설주차장이용요금감면해누리타운",
   "howToApply": [
-    "방문신청"
+    "방문 신청"
   ],
   "id": "gov24-O00023800002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +56,10 @@
   "sourceId": "O00023800002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "양천구시설관리공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 100% 감면(모범납세자, 민방위·예비군 참석자)",
-    "신청 기간: 상시신청"
+    "양천구시설관리공단에서 해누리타운 부설주차장 이용요금 감면 사업을 상시 신청받습니다.",
+    "감면율은 대상과 조건에 따라 100%, 80%, 50%, 30%, 20% 등으로 다르게 적용됩니다.",
+    "신청 방법은 방문 신청이며, 감면유형별 확인증 등의 구비서류가 필요합니다."
   ],
   "title": "부설주차장 이용요금 감면(해누리타운)",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

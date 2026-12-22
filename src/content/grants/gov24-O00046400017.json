@@ -1,10 +1,10 @@
 {
   "agency": "고양문화재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,31 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "고양시민"
+    "고양시민 (고양시 거주자)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f9261403aedaf62d",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "고양시민 입장료 30% 할인입니다.",
+      "q": "할인율은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "고양시민어린이박물관입장료감면",
   "howToApply": [
-    "기타 온라인신청||방문신청||직접입력"
+    "온라인 신청: goyangcm.or.kr",
+    "방문 신청",
+    "전화 예매: 031-839-0300"
   ],
   "id": "gov24-O00046400017",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +59,10 @@
   "sourceId": "O00046400017",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "고양문화재단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 고양시민 입장료 30%할인",
-    "신청 기간: 상시신청"
+    "고양시민을 대상으로 어린이박물관 입장료 30% 할인을 상시 지원합니다.",
+    "지원 대상은 고양시 거주자이며 구비서류는 해당 없습니다.",
+    "온라인 신청, 방문 신청, 전화 예매를 통해 신청할 수 있습니다."
   ],
   "title": "고양시민 어린이박물관 입장료 감면",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

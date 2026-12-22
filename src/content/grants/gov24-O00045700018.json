@@ -1,10 +1,10 @@
 {
   "agency": "재단법인경기도시장상권진흥원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -17,24 +17,40 @@
     "headline": "[임대지원] 푸드트레일러 계약 등 임대지원 및 영업 현장관리"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "경기도 푸드트레일러 임대지원신청서 1부",
+    "개인신용정보 등 수집⋅이용에 관한 동의서 1부",
+    "영업장소 허가서 및 계약서 사본 각 1부",
+    "주민등록등본 및 신분증 사본 각 1부",
+    "영업신고증 및 사업자등록증 사본(해당자)",
+    "가산점 부여대상에 해당하는 경우 관련 증명서류 각 1부"
+  ],
   "eligibility": [
     "경기도 내 푸드트럭 영업장소 확보 창업자 및 예비창업자",
     "경기도 내 시·군, 대학, 전통시장 등으로부터 영업장소 사용허가 또는 계약을 완료하고 해당기관으로부터 푸드트레일러 임대지원 추천을 받은 자",
     "경기도 내 시·군, 대학, 전통시장 등으로부터 영업장소 사용허가 또는 계약을 완료하였거나, 장소사용 허가 또는 계약이 가능한 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e46011df0bbfd328",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청으로 진행됩니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "경기바로(www.ggbaro.kr)를 통해 온라인으로 접수할 수 있습니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "푸드트레일러유지관리운영",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인 접수: 경기바로(www.ggbaro.kr) 접속 후 신청"
   ],
   "id": "gov24-O00045700018",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +69,10 @@
   "sourceId": "O00045700018",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "재단법인경기도시장상권진흥원에서 안내하는 지원사업입니다.",
-    "지원 내용: [임대지원] 푸드트레일러 계약 등 임대지원 및 영업 현장관리",
-    "신청 기간: 상시신청"
+    "경기도 내 푸드트럭 영업장소를 확보한 창업자와 예비창업자를 대상으로 푸드트레일러 임대와 영업 현장관리를 지원합니다.",
+    "상권 연계를 통한 음식판매 자동차 영업장소 확대와 임대 푸드트레일러 보험 가입 및 유지보수 관리를 제공합니다.",
+    "상시신청으로 진행되며, 경기바로(www.ggbaro.kr)를 통해 온라인으로 접수할 수 있습니다."
   ],
   "title": "푸드트레일러 유지관리 운영",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

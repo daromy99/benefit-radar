@@ -1,10 +1,10 @@
 {
   "agency": "울산시설공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,23 +16,35 @@
     "headline": "○ 이용료·관람료 감면(50%)"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "국민기초생활수급자, 학생(학생증을 소지한 중·고등학생 또는 13세 이상 18세 이하), 노인(65세 이상)",
-    "장애인, 국가유공자 등, 독립유공자 등, 민주유공자 등, 어린이(초등학생과 7세 이상 12세 이하), 다문화가족, 북한이탈주민"
+  "documents": [
+    "등록증",
+    "증명서",
+    "학생증 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "국민기초생활수급자",
+    "학생 (학생증을 소지한 중·고등학생 또는 13세 이상 18세 이하)",
+    "노인 (65세 이상)",
+    "장애인",
+    "국가유공자 등",
+    "독립유공자 등",
+    "민주유공자 등",
+    "어린이 (초등학생과 7세 이상 12세 이하)",
+    "다문화가족",
+    "북한이탈주민"
+  ],
+  "enrichedHash": "c36a4612ac980cce",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "체육시설이용요금감면",
   "howToApply": [
-    "방문신청"
+    "방문 신청 (울산시설공단 체육시설)"
   ],
   "id": "gov24-O00025000005",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +63,10 @@
   "sourceId": "O00025000005",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "울산시설공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 이용료·관람료 감면(50%)",
-    "신청 기간: 상시신청"
+    "울산시설공단에서 체육시설 이용요금 감면 사업을 상시 신청받고 있습니다.",
+    "자격에 따라 이용료 및 관람료, 체육시설 사용료가 10%에서 50%까지 감면됩니다.",
+    "방문을 통해 신청할 수 있습니다."
   ],
   "title": "체육시설 이용요금 감면",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

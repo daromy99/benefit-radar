@@ -1,10 +1,10 @@
 {
   "agency": "용산구시설관리공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,24 @@
     "headline": "체육시설 이용료 감면(50%)"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "서울특별시 용산구체육시설 설치 및 운영에 관한 조례"
+  "documents": [
+    "기초생활수급자 증명서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "기초생활수급자"
+  ],
+  "enrichedHash": "afc290b1ce8228e6",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "체육시설이용요금감면기초생활수급자",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "방문 신청"
   ],
   "id": "gov24-O00024000019",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +50,10 @@
   "sourceId": "O00024000019",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "용산구시설관리공단에서 안내하는 지원사업입니다.",
-    "지원 내용: 체육시설 이용료 감면(50%)",
-    "신청 기간: 상시신청"
+    "용산구시설관리공단에서 기초생활수급자를 대상으로 체육시설 이용요금을 감면합니다.",
+    "체육시설 이용료의 50%를 감면받을 수 있습니다.",
+    "상시로 방문 신청이 가능합니다."
   ],
   "title": "체육시설 이용요금 감면(기초생활수급자)",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

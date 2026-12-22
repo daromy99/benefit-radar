@@ -1,10 +1,10 @@
 {
   "agency": "고양문화재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,20 +19,36 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "국가보훈대상자, 의상자, 장애인, 북한이탈주민, 청년미취업자, 다문화가족, 한부모가족 자녀"
+    "국가보훈대상자 (취업지원대상자 증명서 소지자)",
+    "의상자 (의사상자 증명서 소지자)",
+    "장애인 (장애인 증명서 소지자)",
+    "북한이탈주민 (북한이탈주민 등록확인서 소지자)",
+    "청년미취업자 (미취업자 증빙서류 보유자)",
+    "다문화가족 (관련 증명서류 소지자)",
+    "한부모가족 자녀 (한부모가족 증명서 소지자)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b99369d8b6e351fa",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "전화예매(1577-7766)로 문의할 수 있습니다.",
+      "q": "문의는 어디로 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "사회적약자등채용우대",
   "howToApply": [
-    "기타 온라인신청||방문신청||직접입력"
+    "온라인 신청 (www.artgy.or.kr)",
+    "방문 신청"
   ],
   "id": "gov24-O00046400016",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +67,10 @@
   "sourceId": "O00046400016",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "고양문화재단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 채용시 사회적 약자 우대",
-    "신청 기간: 상시신청"
+    "고양문화재단에서 사회적약자 등을 채용 시 우대하는 사업을 상시 신청으로 진행합니다.",
+    "국가보훈대상자, 의상자, 장애인, 북한이탈주민, 청년미취업자, 다문화가족, 한부모가족 자녀가 지원대상입니다.",
+    "온라인 및 방문을 통해 신청할 수 있습니다."
   ],
   "title": "사회적약자 등 채용 우대",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

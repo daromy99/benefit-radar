@@ -1,10 +1,10 @@
 {
   "agency": "용산구시설관리공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,18 +18,27 @@
   "eligibility": [
     "국민기초생활 보장법에 의한 수급자 또는 그 가족"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "45cec580ae16f234",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "기초생활 수급자로 등록된 강좌 등록시 50% 할인됩니다.",
+      "q": "할인율은 얼마나 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "이태원초등학교수영장프로그램할인기초생활수급자",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "이태원초등학교수영장 직접 방문 후 해당 서류 제출"
   ],
   "id": "gov24-O00024000056",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +57,10 @@
   "sourceId": "O00024000056",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "용산구시설관리공단에서 안내하는 지원사업입니다.",
-    "지원 내용: 기초생활 수급자로 등록된 강좌 등록시 50% 할인",
-    "신청 기간: 상시신청"
+    "용산구시설관리공단에서 이태원초등학교수영장 프로그램 할인을 지원합니다.",
+    "국민기초생활 보장법에 의한 수급자 또는 그 가족이 대상입니다.",
+    "강좌 등록 시 50% 할인을 받을 수 있으며 상시 신청이 가능합니다."
   ],
   "title": "이태원초등학교수영장 프로그램 할인(기초생활수급자)",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

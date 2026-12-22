@@ -1,10 +1,10 @@
 {
   "agency": "고양산업진흥원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,30 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "고양시 본사 소재 중소기업(중소기업 확인서 필수 제출)"
+    "고양시 본사 소재 중소기업",
+    "중소기업 확인서 필수 제출"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "bf51f15f9dd62e3d",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "마케팅 전략 수립, 제품 개선 등 기업이 희망하는 분야 관련 데이터 분석을 진행하고 결과를 컨설팅 형태로 제공합니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "중소기업데이터컨설팅지원",
   "howToApply": [
-    "직접입력"
+    "이메일 접수"
   ],
   "id": "gov24-O00046700016",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +60,10 @@
   "sourceId": "O00046700016",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "고양산업진흥원에서 안내하는 지원사업입니다.",
-    "지원 내용: 대상 중소기업을 선정하여 마케팅 전략 수립, 제품 개선 등 기업이 희망하는 분야 관련 데이터 분석을 진행하고 결과를 컨설팅 형태로 제공",
-    "신청 기간: 상시신청"
+    "고양산업진흥원에서 고양시 본사 소재 중소기업을 대상으로 데이터 컨설팅 지원사업을 진행합니다.",
+    "선정된 기업은 마케팅 전략 수립 및 제품 개선 등 희망 분야의 데이터 분석과 컨설팅을 제공받습니다.",
+    "신청은 상시 이메일 접수로 가능하며 중소기업 확인서 제출이 필수입니다."
   ],
   "title": "중소기업 데이터 컨설팅 지원",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

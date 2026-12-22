@@ -1,10 +1,10 @@
 {
   "agency": "용산구시설관리공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,32 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "용산구 거주하는 다둥이 행복카드 소지자(2자녀 이상)"
+    "용산구 거주자",
+    "다둥이 행복카드 소지자",
+    "자녀 2명 이상을 둔 부모 및 그 자녀 (막내가 만 18세까지)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "12d0d3e49818e432",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "50% 할인됩니다.",
+      "q": "할인율은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "용산문화체육센터프로그램할인다자녀가족",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "용산문화체육센터에 직접 방문합니다.",
+    "해당 서류를 제출하여 방문 신청합니다."
   ],
   "id": "gov24-O00024000044",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +62,10 @@
   "sourceId": "O00024000044",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "용산구시설관리공단에서 안내하는 지원사업입니다.",
-    "지원 내용: 용산구에 거주하는 다둥이 행복카드 소지자 중 자녀 2명 이상을 둔 부모 및 그 자녀로 막내가 만 18세까지 50% 할인",
-    "신청 기간: 상시신청"
+    "용산문화체육센터는 용산구 거주 다자녀 가족을 대상으로 프로그램을 할인합니다.",
+    "용산구에 거주하는 다둥이 행복카드 소지자 중 2자녀 이상을 둔 부모와 자녀가 대상입니다.",
+    "막내가 만 18세까지 50% 할인을 받을 수 있습니다."
   ],
   "title": "용산문화체육센터 프로그램 할인(다자녀 가족)",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

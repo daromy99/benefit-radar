@@ -1,10 +1,10 @@
 {
   "agency": "울주군시설관리공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,24 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "장애인, 국가유공자증 소지자, 고엽제 휴유증 지원 대상자, 5.18민주유공자"
+    "장애인",
+    "국가유공자증 소지자",
+    "고엽제 휴유증 지원 대상자",
+    "5.18민주유공자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e38484364ac2a562",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "공영주차장이용요금감면",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "행정안전부 즉시감면 및 신청서류 제출"
   ],
   "id": "gov24-O00025600001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +52,10 @@
   "sourceId": "O00025600001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "울주군시설관리공단에서 안내하는 지원사업입니다.",
-    "지원 내용: 구영공원공영주차장 주차요금 감면(면제 1시간),50% 할인(1시간 초과, 일일주차, 월주차)",
-    "신청 기간: 상시신청"
+    "울주군시설관리공단에서 구영공원공영주차장 이용요금 감면 사업을 상시 신청받습니다.",
+    "장애인, 국가유공자증 소지자, 고엽제 후유증 지원 대상자, 5.18민주유공자를 대상으로 합니다.",
+    "주차요금은 1시간 면제 및 1시간 초과·일일주차·월주차의 경우 50% 할인됩니다."
   ],
   "title": "공영주차장 이용요금 감면",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

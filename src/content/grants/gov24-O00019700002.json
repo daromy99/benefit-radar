@@ -1,10 +1,10 @@
 {
   "agency": "달성군시설관리공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,7 +16,12 @@
     "headline": "○ 체육시설 이용료 감면(50%)"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "국가유공자, 독립유공자, 참전유공자, 5.18유공자, 특수임무유공자, 의사상자, 국군포로 : 유공자증 및 가족증명서(신분증)",
+    "고엽제휴유의증환자 : 유공자증",
+    "기초생활수급자, 장애인 : 장애인복지카드 또는 해당기관 발행증명서(발행일로부터 1개월 이내)",
+    "사용료의 면제나 감면사유를 증명할 수 있는 서류 등"
+  ],
   "eligibility": [
     "국가유공자 : 유공자본인, 배우자, 유족 중 선순위자, 활동보조인(유공자가 상이등급 1~3급인 경우)",
     "독립유공자 : 유공자본인, 배우자, 유족 중 선순위자, 활동보조인(유공자가 애국지사인 경우)",
@@ -30,18 +35,19 @@
     "장애인 : 본인, 장애의 정도가 심한(중증) 경우 보호자 1명 (보호자의 경우 장애인 본인과 동일 강좌의 경우 적용)",
     "70세 이상의 사람"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b2db78aa9d93ebb5",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "체육시설이용요금감면달성군민체육관",
   "howToApply": [
-    "방문신청"
+    "달성군민체육관 직접 방문",
+    "방문시 서류 지참"
   ],
   "id": "gov24-O00019700002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -60,10 +66,10 @@
   "sourceId": "O00019700002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "달성군시설관리공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 체육시설 이용료 감면(50%)",
-    "신청 기간: 상시신청"
+    "달성군민체육관 체육시설 이용요금을 감면받을 수 있습니다.",
+    "신청기간은 상시신청입니다.",
+    "자격에 따라 이용료의 50% 또는 30%가 감면됩니다."
   ],
   "title": "체육시설 이용요금 감면(달성군민체육관)",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

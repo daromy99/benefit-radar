@@ -1,10 +1,10 @@
 {
   "agency": "용산구시설관리공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,22 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "주민등록 등본 상 만 65세 이상 어르신"
+    "주민등록 등본 상 만 65세 이상 어르신",
+    "「노인복지법」에 따른 만 65세 이상의 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5abf12dff30401c1",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "용산제주유스호스텔할인경로",
   "howToApply": [
-    "방문신청"
+    "직접 방문",
+    "용산 제주유스호스텔 입실 시 증빙자료 확인"
   ],
   "id": "gov24-O00024000025",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +52,10 @@
   "sourceId": "O00024000025",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "용산구시설관리공단에서 안내하는 지원사업입니다.",
-    "지원 내용: 「노인복지법」에 따른 만 65세 이상의 자 20% 할인",
-    "신청 기간: 상시신청"
+    "용산제주유스호스텔에서 만 65세 이상 어르신을 대상으로 할인 혜택을 제공합니다.",
+    "주민등록등본상 만 65세 이상인 경우 20% 할인을 받을 수 있습니다.",
+    "상시 신청이 가능하며, 입실 시 증빙자료를 확인합니다."
   ],
   "title": "용산제주유스호스텔 할인(경로)",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

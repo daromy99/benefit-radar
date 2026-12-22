@@ -1,10 +1,10 @@
 {
   "agency": "기장군도시관리공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,8 +18,8 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "국가유공자 본인, 국가유공자 가족",
-    "등록장애인, 장애인동반자",
+    "국가유공자 본인 및 가족",
+    "등록장애인 및 장애인 동반자",
     "국민기초생활수급자",
     "부산광역시 다자녀 가족",
     "우수봉사자",
@@ -28,18 +28,19 @@
     "그린카드 사용자",
     "가임기여성"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "1d3025193f353d65",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "체육시설이용요금감면체육센터",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인 신청: 기장군도시관리공단 통합예약시스템(www.gijangcmc.or.kr) 행정정보연동을 통한 감면",
+    "방문 신청: 기장생활체육센터, 기장군국민체육센터, 정관아쿠아드림파크 방문"
   ],
   "id": "gov24-O00021200008",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -58,10 +59,10 @@
   "sourceId": "O00021200008",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "기장군도시관리공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 체육시설 이용료 감면(50%) ",
-    "신청 기간: 상시신청"
+    "체육시설 이용요금을 감면(50%, 30%, 10%)해주는 사업입니다.",
+    "국가유공자, 장애인, 기초생활수급자, 다자녀 가족, 기장군민 등이 대상에 포함됩니다.",
+    "상시 신청이 가능하며 온라인 또는 방문을 통해 접수할 수 있습니다."
   ],
   "title": "체육시설 이용요금 감면(체육센터)",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

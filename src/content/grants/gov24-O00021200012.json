@@ -1,10 +1,10 @@
 {
   "agency": "기장군도시관리공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,27 @@
     "headline": "○ 전통놀이 체험 및 한옥동 자율관람 서비스 제공"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "한옥동 견학관람 신청서 (기장문화예절학교 홈페이지 안내자료 또는 기장문화예절학교 유선 연락)",
+    "사업자등록증 또는 고유번호증"
+  ],
   "eligibility": [
     "기장군 내 공익 유관단체 및 유치원 및 어린이집 단체"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7fc30b22274a0315",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "기장문화예절학교한옥동관람료감면",
   "howToApply": [
-    "방문신청||직접입력"
+    "전화 예약 후 사용 예정 2주 전까지 신청서를 제출합니다.",
+    "사용문의는 방문 또는 전화로 가능합니다.",
+    "사용신청서 제출은 방문, 팩스, 이메일로 신청합니다."
   ],
   "id": "gov24-O00021200012",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +53,10 @@
   "sourceId": "O00021200012",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "기장군도시관리공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 전통놀이 체험 및 한옥동 자율관람 서비스 제공",
-    "신청 기간: 상시신청"
+    "기장문화예절학교 한옥동 관람료 감면 사업은 전통놀이 체험 및 한옥동 자율관람 서비스를 제공합니다.",
+    "신청 자격은 기장군 내 공익 유관단체 및 유치원 및 어린이집 단체입니다.",
+    "신청 기간은 상시신청입니다."
   ],
   "title": "기장문화예절학교 한옥동 관람료 감면",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

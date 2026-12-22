@@ -1,10 +1,10 @@
 {
   "agency": "강북구도시관리공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,29 @@
     "headline": "독서장애인을 위한 컴퓨터 보조 기기 제공(강북문화정보도서관)"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "독서장애인을 위한 컴퓨터 보조 기기 제공(강북문화정보도서관)"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "독서장애인"
+  ],
+  "enrichedHash": "8463c9a08a75c36c",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "해당 서비스는 신청없이 자격대상자에게 자동적으로 제공됩니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "독서장애인을위한컴퓨터보조기기제공강북문화정보도서관",
   "howToApply": [
-    "신청불필요"
+    "해당 서비스는 신청없이 자격대상자에게 자동적으로 제공됩니다."
   ],
   "id": "gov24-O00022300004",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +55,10 @@
   "sourceId": "O00022300004",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강북구도시관리공단에서 안내하는 지원사업입니다.",
-    "지원 내용: 독서장애인을 위한 컴퓨터 보조 기기 제공(강북문화정보도서관)",
-    "신청 기간: 상시신청"
+    "독서장애인을 위한 컴퓨터 보조 기기가 제공됩니다.",
+    "소관기관은 강북구도시관리공단 강북문화정보도서관입니다.",
+    "상시로 신청할 수 있습니다."
   ],
   "title": "독서장애인을 위한 컴퓨터 보조 기기 제공(강북문화정보도서관)",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

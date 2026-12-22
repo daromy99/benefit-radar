@@ -1,10 +1,10 @@
 {
   "agency": "울산시설공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,21 +16,27 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "장애인, 국가유공자 등, 고엽제후유의증 등, 5.18민주유공자 등",
-    "경차운전자, 승용차 요일제 참여자"
+    "장애인복지법에 따른 장애인등록증을 소지한 자",
+    "국가유공자 등 예우 및 지원에 관한 법률에 따른 상이자로서 국가유공자증서를 소지한 자",
+    "고엽제후유의증 등 환자지원 및 단체설립에 관한 법률에 따른 국가보훈처장이 발행한 차량표지를 부착한 자",
+    "518 민주유공자 예우에 관한 법률에 따른 민주화운동부상자로서 5·18 민주 유공자증을 소지한 자",
+    "승용차 요일제에 참여하는 차량",
+    "환경친화적 자동차(저공해차량: 하이브리드, 수소차, 전기차)",
+    "배기량 1,000CC 이하의 경승용차",
+    "경남은행다자녀사랑카드 등재 비사업용 자동차"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a3840188558d3b60",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "주차장이용요금감면농수산물도매시장",
   "howToApply": [
-    "방문신청"
+    "농수산물 도매시장 주차장에 방문 신청"
   ],
   "id": "gov24-O00025000004",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -49,10 +55,10 @@
   "sourceId": "O00025000004",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "울산시설공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 사용료·이용료·관람료 감면(50%)",
-    "신청 기간: 상시신청"
+    "울산시설공단에서 농수산물 도매시장 주차장 이용요금 감면 사업을 상시 신청받습니다.",
+    "장애인, 국가유공자, 경차, 승용차 요일제 참여자 등은 사용료와 이용료를 감면받을 수 있습니다.",
+    "신청은 농수산물 도매시장 주차장에 방문하여 할 수 있습니다."
   ],
   "title": "주차장 이용요금 감면(농수산물 도매시장)",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

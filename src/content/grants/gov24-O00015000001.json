@@ -1,10 +1,10 @@
 {
   "agency": "경상북도문화관광공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,18 +18,27 @@
   "eligibility": [
     "20인 이상 단체관람"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "59dd550c31dddcc9",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "단체관람객(20인이상) 방문시 입장요금 할인입니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "유교랜드이용요금감면단체관람",
   "howToApply": [
-    "방문신청"
+    "방문 신청"
   ],
   "id": "gov24-O00015000001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +57,10 @@
   "sourceId": "O00015000001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도문화관광공사에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 단체관람객(20인이상) 방문시 입장요금 할인",
-    "신청 기간: 상시신청"
+    "경상북도문화관광공사에서 유교랜드 이용요금 단체관람 감면을 지원합니다.",
+    "20인 이상 단체관람객이 방문 시 입장요금을 할인받을 수 있습니다.",
+    "신청은 상시 가능하며 방문 신청으로 진행됩니다."
   ],
   "title": "유교랜드 이용요금 감면(단체관람)",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

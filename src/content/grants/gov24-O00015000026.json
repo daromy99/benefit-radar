@@ -1,10 +1,10 @@
 {
   "agency": "경상북도문화관광공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,18 +18,27 @@
   "eligibility": [
     "경북도 주민등록 고객"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "ab41d768aaf30b16",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "매월 두 번째, 마지막 월요일 경북도민 대상 해당일 그린피에서 2만 원이 감면됩니다.",
+      "q": "어떤 혜택을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "보문골프장입장요금할인경북도민",
   "howToApply": [
-    "방문신청"
+    "보문골프클럽 이용 당일 프론트에서 신분증 확인 후 감면"
   ],
   "id": "gov24-O00015000026",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +57,10 @@
   "sourceId": "O00015000026",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도문화관광공사에서 안내하는 지원사업입니다.",
-    "지원 내용: 매월 두번째, 마지막 월요일 경북도민 대상 해당일 그린피에서 2만원 감면",
-    "신청 기간: 상시신청"
+    "경북도민을 대상으로 보문골프장 입장요금 할인을 지원합니다.",
+    "매월 두 번째와 마지막 월요일에 해당일 그린피에서 2만 원이 감면됩니다.",
+    "경북도 주민등록 고객이라면 상시 신청이 가능합니다."
   ],
   "title": "보문골프장 입장요금 할인(경북도민)",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

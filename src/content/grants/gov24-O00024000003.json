@@ -1,10 +1,10 @@
 {
   "agency": "용산구시설관리공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,23 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "용산구에 주소를 두고 다둥이 행복카드를 소지한 자 및 카드에 등재된 가족"
+    "용산구에 주소를 둔 자",
+    "다둥이 행복카드를 소지한 자 및 카드에 등재된 가족",
+    "다둥이행복카드 소지자 중 2자녀 이상(막내가 18세 이하)이며 주소지가 용산구 거주자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "555977344f55526e",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "꿈나무종합타운프로그램할인다둥이",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "꿈나무종합타운 프로그램 등록 시 해당 서류(신분) 확인"
   ],
   "id": "gov24-O00024000003",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +51,10 @@
   "sourceId": "O00024000003",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "용산구시설관리공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 문화체육 프로그램 감면",
-    "신청 기간: 상시신청"
+    "용산구시설관리공단에서 꿈나무종합타운 프로그램 할인(다둥이) 사업을 상시신청 받고 있습니다.",
+    "용산구에 주소를 두고 다둥이 행복카드를 소지한 자 및 가족을 대상으로 문화체육 프로그램 이용료 50%를 감면합니다.",
+    "꿈나무종합타운 프로그램 등록 시 방문하여 해당 서류와 신분을 확인하여 신청합니다."
   ],
   "title": "꿈나무종합타운 프로그램 할인(다둥이)",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

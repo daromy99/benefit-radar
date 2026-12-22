@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시서해구시설관리공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,27 @@
     "headline": "이용하고자 하는 도서관에 원하는 도서가 없을 경우 다른 도서관에 신청하여 원하는 도서관에서 빌려볼 수 있도록 차량으로 배달"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "서해구구립도서관 통합회원"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "1e4613863df48d96",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "상호대차지원",
   "howToApply": [
-    "기타 온라인신청"
+    "서해구구립도서관 홈페이지 및 리브로피아 앱 로그인 (http://www.issl.go.kr)",
+    "자료검색-통합검색을 선택 후 자료 검색",
+    "자료상태가 ‘비치자료(대출가능)’인 경우 상호대차 신청버튼 활성화",
+    "상호대차 신청버튼 클릭하여 ‘수령도서관’ 선택"
   ],
   "id": "gov24-O00027100006",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +53,10 @@
   "sourceId": "O00027100006",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시서해구시설관리공단에서 안내하는 지원사업입니다.",
-    "지원 내용: 이용하고자 하는 도서관에 원하는 도서가 없을 경우 다른 도서관에 신청하여 원하는 도서관에서 빌려볼 수 있도록 차량으로 배달",
-    "신청 기간: 상시신청"
+    "인천광역시서해구시설관리공단에서 상호대차 지원 사업을 상시신청으로 운영하고 있습니다.",
+    "이용하려는 도서관에 책이 없을 때 다른 도서관의 도서를 신청하여 원하는 곳에서 빌려볼 수 있도록 차량으로 배달해 줍니다.",
+    "서해구구립도서관 통합회원을 대상으로 제공되는 서비스입니다."
   ],
   "title": "상호대차 지원",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

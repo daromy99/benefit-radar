@@ -1,10 +1,10 @@
 {
   "agency": "아산시시설관리공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,25 +14,27 @@
     "headline": "○ 무료권"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "지원대상임을 증빙할 수 있는 서류(신분증, 장애인복지카드, 국가유공자증 등)"
+  ],
   "eligibility": [
     "만 4세 미만 유아",
     "장애 정도가 심한 장애인 및 동반 1인",
     "국가유공자",
     "그 밖에 위 각 호에 준하는 사유가 있는 자로서 시장이 필요하다고 인정하는 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a41cee257c84ae62",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "아산시생태곤충원입장료면제",
   "howToApply": [
-    "방문신청"
+    "생태곤충원 매표소 직접 방문"
   ],
   "id": "gov24-O00032900001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +53,10 @@
   "sourceId": "O00032900001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "아산시시설관리공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 무료권",
-    "신청 기간: 상시신청(휴관일 및 영업외시간 제외)"
+    "아산시 생태곤충원 입장료 면제 사업입니다.",
+    "만 4세 미만 유아, 심한 장애인과 동반 1인, 국가유공자 등을 대상으로 합니다.",
+    "생태곤충원 매표소에 직접 방문하여 상시 신청할 수 있습니다."
   ],
   "title": "아산시 생태곤충원 입장료 면제",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

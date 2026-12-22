@@ -1,10 +1,10 @@
 {
   "agency": "경상북도문화관광공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,26 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "사회적 취약계층"
+    "사회적 취약계층",
+    "36개월 미만",
+    "심한장애(중증) 본인 및 보호자 1인",
+    "국가보훈등록증 본인 및 보호자 1인",
+    "기초생활수급자",
+    "단체인솔자(10명 당 1명)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "6c0891b79d585c8b",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "경주엑스포대공원입장요금감면입장무료",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "현장에서 즉시 할인"
   ],
   "id": "gov24-O00015000021",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +54,10 @@
   "sourceId": "O00015000021",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도문화관광공사에서 안내하는 지원사업입니다.",
-    "지원 내용: 36개월 미만, 심한장애(중증) 본인 및 보호자 1인, 국가보훈등록증 본인 및 보호자 1인, 기초생활수급자, 단체인솔자(10명 당 1명)",
-    "신청 기간: 상시신청"
+    "경주엑스포대공원 입장요금 감면(입장무료) 사업입니다.",
+    "상시신청으로 진행됩니다.",
+    "현장에서 즉시 할인받는 방식으로 방문 신청합니다."
   ],
   "title": "경주엑스포대공원 입장요금 감면(입장무료)",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

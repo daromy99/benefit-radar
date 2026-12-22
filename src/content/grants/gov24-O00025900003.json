@@ -1,10 +1,10 @@
 {
   "agency": "인천환경공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,35 @@
     "headline": "○ 생활폐기물 처리과정 안내(사업소: 송도, 청라)"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "모든 국민 대상으로 학교 및 단체 견학 신청자(사업소 현장 상황에 따라 안전사고 방지를 위해 연령제한 있음)"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "모든 국민 대상으로 학교 및 단체 견학 신청자"
+  ],
+  "enrichedHash": "b8fb560082656d0b",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "견학 신청은 언제 할 수 있나요?"
+    },
+    {
+      "a": "인천환경공단 홈페이지(www.eco-i.or.kr)에서 신청할 수 있습니다.",
+      "q": "어디서 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "생활폐기물소각시설견학",
   "howToApply": [
-    "기타 온라인신청"
+    "인천환경공단 홈페이지(www.eco-i.or.kr) 회원가입",
+    "체육시설/시설견학 예약시스템 접속",
+    "시설견학 신청"
   ],
   "id": "gov24-O00025900003",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +61,10 @@
   "sourceId": "O00025900003",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천환경공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 생활폐기물 처리과정 안내(사업소: 송도, 청라)",
-    "신청 기간: 상시신청"
+    "인천환경공단에서 생활폐기물 소각시설 견학 신청을 상시 받고 있습니다.",
+    "송도와 청라 사업소에서 생활폐기물 처리과정 안내를 지원합니다.",
+    "인천환경공단 홈페이지에서 온라인으로 신청할 수 있습니다."
   ],
   "title": "생활폐기물 소각시설 견학",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

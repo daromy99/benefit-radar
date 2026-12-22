@@ -1,10 +1,10 @@
 {
   "agency": "이천시시설관리공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -17,7 +17,18 @@
     "headline": "○ 이동지원 서비스 제공"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "이용대상자 심사신청서",
+    "개인정보 동의서",
+    "장애인증명서 사본",
+    "복지카드 사본",
+    "진단서(종합병원이상)",
+    "장기요양인정서 사본",
+    "신분증 사본",
+    "수급증빙자료",
+    "국가유공자증(상이군경증 등) 사본",
+    "진단서"
+  ],
   "eligibility": [
     "「장애인복지법 시행규칙」제2조 제1항에 따른 장애의 정도가 심한 장애인으로서 대중교통 이용이 어려운 사람",
     "장애인으로서 대중교통 이용이 어려운 사람",
@@ -26,18 +37,31 @@
     "국가유공자 중 의료기관에서 대중교통의 이용이 어렵다는 진단서를 발급받아 제출한 사람",
     "임산부로서 대중교통 이용이 어려운 사람"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "47c9c6faa0def8a3",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "유선전화(1899-0017)로 문의할 수 있습니다.",
+      "q": "문의는 어디로 해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "교통약자이동지원",
   "howToApply": [
-    "기타 온라인신청||방문신청||직접입력"
+    "이동지원센터 사무실 방문 후 신청서 작성",
+    "팩스(031-631-0461) 등을 통한 등록",
+    "홈페이지(https://www.2000happydream.or.kr/) 온라인 신청",
+    "신청서 접수일로부터 7일 이내에 심사결과 통보",
+    "심사 후 이용대상자 등록 후 이용가능"
   ],
   "id": "gov24-O00010400001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -56,10 +80,10 @@
   "sourceId": "O00010400001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "이천시시설관리공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 이동지원 서비스 제공",
-    "신청 기간: 상시신청"
+    "이천시시설관리공단에서 대중교통 이용이 어려운 교통약자를 위해 이동지원 서비스를 제공합니다.",
+    "장애인, 65세 이상 고령자, 국가유공자, 임산부 등이 신청할 수 있습니다.",
+    "상시로 방문, 팩스, 홈페이지를 통해 신청할 수 있습니다."
   ],
   "title": "교통약자 이동지원",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

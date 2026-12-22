@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도삼척의료원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,24 +16,31 @@
     "headline": "○ 의료취약계층 대상자 발굴"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "수급자증명서",
+    "차상위계층증명서",
+    "건강보헙납부확인서",
+    "건강보험자격확인서"
+  ],
   "eligibility": [
     "수급자, 의료급여 1, 2종, 차상위 계층",
     "기준중위소득 80% 이하인 저소득층(독거노인, 한부모, 장애인, 다문화, 북한이탈주민 등 사회적 취약계층)",
     "기타 지역사회에서 도움을 요청한 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "58ba92553a3ffa13",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "취약계층보건의료복지연계서비스",
   "howToApply": [
-    "방문신청"
+    "방문 신청 (병원내 사회사업의뢰를 통한 접수)",
+    "개인신청 불필요",
+    "지역사회의뢰접수 (지역사회유관기관(읍면동,복지기관등)의 의뢰접수)"
   ],
   "id": "gov24-O00037500002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +59,10 @@
   "sourceId": "O00037500002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도삼척의료원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 의료취약계층 대상자 발굴",
-    "신청 기간: 상시신청"
+    "강원특별자치도삼척의료원에서 의료취약계층을 대상으로 보건의료복지연계 서비스를 상시 제공합니다.",
+    "수급자, 차상위계층, 기준중위소득 80% 이하 저소득층 및 지역사회 도움 요청자가 대상입니다.",
+    "맞춤형 보건의료복지자원 연계와 퇴원환자 사후관리 자원 연계를 지원합니다."
   ],
   "title": "취약계층 보건의료복지연계 서비스",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

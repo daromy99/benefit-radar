@@ -1,10 +1,10 @@
 {
   "agency": "인천시설공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -30,18 +30,19 @@
     "모범납세자 표창을 받은 자로서 시장 또는 국세청장이 교부한 성실 납세증 표시(스티커)를 부착한 차량",
     "시장이 발행한 자원봉사증을 소지한 자로 자원봉사활동을 위하여 주차한 사실이 확인된 경우"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5c1fe8809326f7cb",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "인천대공원주차장이용요금감면",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "결제 시 감면사유를 증빙할 수 있는 서류 혹은 카드 제출"
   ],
   "id": "gov24-O00025800006",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -60,10 +61,10 @@
   "sourceId": "O00025800006",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천시설공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 주차장 요금 50% 감면",
-    "신청 기간: 상시신청"
+    "인천대공원 주차장 이용요금 감면 사업입니다.",
+    "요건에 따라 주차장 요금이 감면되거나 무료로 제공됩니다.",
+    "방문하여 요금 결제 시 감면사유를 증빙할 수 있는 서류나 카드를 제출하면 됩니다."
   ],
   "title": "인천대공원 주차장 이용요금 감면",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

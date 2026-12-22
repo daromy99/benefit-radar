@@ -1,10 +1,10 @@
 {
   "agency": "고양산업진흥원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,30 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "본사 소재지가 고양시인 ICT기업 (사업자등록증 업태/종목이 '과학기술정보통신부의 정보통신기술산업(ICT) 통계 내 하위분류'에 해당하는 기업)"
+    "본사 소재지가 고양시인 ICT기업",
+    "사업자등록증 업태/종목이 '과학기술정보통신부의 정보통신기술산업(ICT) 통계 내 하위분류'에 해당하는 기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b21d5f64a97504eb",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "상용화 이전 단계에 필요한 제품 및 SW개발 지원과 국내외 특허 및 인증 획득지원이 있습니다.",
+      "q": "지원받을 수 있는 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "ict기업기술개발지원",
   "howToApply": [
-    "기타 온라인신청"
+    "고양산업진흥원 홈페이지(www.gipa.or.kr) 가입 후 온라인 신청"
   ],
   "id": "gov24-O00046700004",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +60,10 @@
   "sourceId": "O00046700004",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "고양산업진흥원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 상용화 이전 단계에 필요한 제품 및 SW개발 지원",
-    "신청 기간: 상시신청"
+    "고양산업진흥원에서 ICT기업 기술개발 지원 사업을 상시 신청받습니다.",
+    "본사 소재지가 고양시인 ICT기업을 대상으로 상용화 이전 단계 제품 및 SW개발 등을 지원합니다.",
+    "고양산업진흥원 홈페이지에서 온라인으로 신청할 수 있습니다."
   ],
   "title": "ICT기업 기술개발 지원",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

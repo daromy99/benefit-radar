@@ -1,10 +1,10 @@
 {
   "agency": "울산광역시중구도시관리공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,28 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "국가유공자, 장애인, 고엽제후유의증 환자, 5·18 민주유공자, 독립유공자, 참전유공자, 특수임무유공자"
+    "국가유공자",
+    "장애인",
+    "고엽제후유의증 환자",
+    "5·18 민주유공자",
+    "독립유공자",
+    "참전유공자",
+    "특수임무유공자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "639adfb64d281155",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "거주자우선주차요금감면",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "주차구획 정기신청 또는 수시배정 시 감면증빙 자료 제시",
+    "수시배정 비대면 즉시감면 서비스 이용"
   ],
   "id": "gov24-O00025700004",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +56,10 @@
   "sourceId": "O00025700004",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "울산광역시중구도시관리공단에서 안내하는 지원사업입니다.",
-    "지원 내용: 거주자우선주차제 주차요금 감면",
-    "신청 기간: 상시신청"
+    "울산광역시중구도시관리공단에서 거주자우선주차 요금감면 사업을 상시 신청받습니다.",
+    "국가유공자, 장애인, 고엽제후유의증 환자, 유공자 등을 대상으로 주차요금을 감면합니다.",
+    "주차구획 정기신청이나 수시배정 시 감면증빙 자료를 제시하거나 비대면 서비스를 이용해 신청할 수 있습니다."
   ],
   "title": "거주자우선주차 요금감면",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도영월의료원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,33 @@
     "headline": "응급이송서식지를 활용하여 영월의료원으로 이송되는 영월권 요양시설 응급환자의 핵심적인 환자정보를 파악하고 신속한 진료 및 처치 지원"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "영월, 정선, 평창군 관내 요양시설에서 본원으로 이송되는 응급환자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b579fe5e04d95a89",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "전화신청(033-370-9248)을 통해 신청할 수 있습니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "요양시설중증응급환자이송전원및진료협력사업",
   "howToApply": [
-    "직접입력"
+    "전화신청 : 033-370-9248"
   ],
   "id": "gov24-O00037600001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +59,10 @@
   "sourceId": "O00037600001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도영월의료원에서 안내하는 지원사업입니다.",
-    "지원 내용: 응급이송서식지를 활용하여 영월의료원으로 이송되는 영월권 요양시설 응급환자의 핵심적인 환자정보를 파악하고 신속한 진료 및 처치 지원",
-    "신청 기간: 상시신청"
+    "영월, 정선, 평창군 관내 요양시설에서 강원특별자치도영월의료원으로 이송되는 응급환자를 지원합니다.",
+    "응급이송서식지를 활용하여 핵심 환자정보를 파악하고 신속한 진료 및 처치를 지원합니다.",
+    "신청 기간은 상시신청이며, 전화로 신청할 수 있습니다."
   ],
   "title": "요양시설 중증응급환자 이송·전원 및 진료협력사업",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

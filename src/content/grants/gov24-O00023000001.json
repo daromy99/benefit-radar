@@ -1,10 +1,10 @@
 {
   "agency": "도봉구시설관리공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -24,18 +24,28 @@
     "병역명문가증과 주소 기입 된 신분증",
     "장기등기증자 표시 된 증서 또는 운전면허증"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e009a7a0232ac093",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "국가유공자(80%), 장애인(80%), 다둥이 세자녀(50%), 두자녀(50%), 경차 및 저공해차량(50%), 병역명문가(50%), 장기기증증서(50%), 5.18민주화운동부상자(50%), 모범납세자(면제)입니다.",
+      "q": "이용료 감면율은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "거주자우선주차요금감면",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인 신청: 도봉구거주차우선주차(dobong.park119.com) 가입 후 진행",
+    "방문 신청: 주차사업팀에서 회원가입서류 작성 후 진행"
   ],
   "id": "gov24-O00023000001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +64,10 @@
   "sourceId": "O00023000001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "도봉구시설관리공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 도봉구 주차장설치 및 관리 조례에 따른 대상자 이용료 감면",
-    "신청 기간: 상시신청"
+    "도봉구 주차장설치 및 관리 조례에 따른 거주자우선주차 요금 감면 사업입니다.",
+    "국가유공자, 장애인, 다둥이행복카드 소지자 등이 감면 대상에 해당합니다.",
+    "온라인 또는 방문을 통해 상시 신청할 수 있습니다."
   ],
   "title": "거주자우선주차 요금감면",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

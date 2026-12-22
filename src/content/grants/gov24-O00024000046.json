@@ -1,10 +1,10 @@
 {
   "agency": "용산구시설관리공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,24 @@
     "headline": "중증 경증 장애인 50% 할인 (중증장애인 보호자 1인포함)"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "장애우 복지카드"
+  ],
   "eligibility": [
     "장애인 복지카드 소지자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "105578ce1a2a0488",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "꿈나무종합타운프로그램할인장애인",
   "howToApply": [
-    "방문신청"
+    "용산꿈나무종합타운 센터 직접 방문 후 해당 서류 제출"
   ],
   "id": "gov24-O00024000046",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +50,10 @@
   "sourceId": "O00024000046",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "용산구시설관리공단에서 안내하는 지원사업입니다.",
-    "지원 내용: 중증 경증 장애인 50% 할인 (중증장애인 보호자 1인포함)",
-    "신청 기간: 상시신청"
+    "용산구시설관리공단에서 꿈나무종합타운 프로그램 장애인 할인을 상시 접수합니다.",
+    "중증 및 경증 장애인 본인과 중증장애인 보호자 1인은 50% 할인을 받을 수 있습니다.",
+    "장애우 복지카드를 지참하여 용산꿈나무종합타운 센터에 방문해 신청하면 됩니다."
   ],
   "title": "꿈나무종합타운 프로그램 할인(장애인)",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

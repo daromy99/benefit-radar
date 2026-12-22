@@ -1,10 +1,10 @@
 {
   "agency": "용산구시설관리공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,24 @@
     "headline": "만 65세 이상 회원 헬스장 이용시 50% 할인, 그 외의 시설 이용시 20% 할인"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "신분증 및 경로우대증에 생년월일이 만 65세 이상인 회원"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "45a3921d63230f7d",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "용산문화체육센터프로그램할인경로",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "용산문화체육센터 직접 방문 후 해당 서류 제출"
   ],
   "id": "gov24-O00024000041",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +50,10 @@
   "sourceId": "O00024000041",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "용산구시설관리공단에서 안내하는 지원사업입니다.",
-    "지원 내용: 만 65세 이상 회원 헬스장 이용시 50% 할인, 그 외의 시설 이용시 20% 할인",
-    "신청 기간: 상시신청"
+    "용산문화체육센터에서 만 65세 이상 회원을 대상으로 프로그램 할인 혜택을 제공합니다.",
+    "헬스장 이용 시 50%, 그 외의 시설 이용 시 20%를 할인받을 수 있습니다.",
+    "신청기간은 상시신청이며, 용산문화체육센터에 직접 방문하여 신청할 수 있습니다."
   ],
   "title": "용산문화체육센터 프로그램 할인(경로)",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "재단법인경기도사회서비스원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,31 @@
     "headline": "○ 경기도 거주 노인 및 노인가족 대상 심리/위기/복지정보제공 상담 "
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "경기도 내 노인(60세 이상) 및 노인가족, 노인복지 종사자"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "경기도 내 노인(60세 이상)",
+    "노인가족",
+    "노인복지 종사자"
+  ],
+  "enrichedHash": "a7b12b22ea4ab25c",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "평일 08시~22시 사이에 상담번호 1833-2255로 이용할 수 있습니다.",
+      "q": "언제 전화상담을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "노인및노인가족대상전화상담",
   "howToApply": [
-    "직접입력"
+    "전화(1833-2255)를 통해 상시 신청"
   ],
   "id": "gov24-O00045800002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +59,10 @@
   "sourceId": "O00045800002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "재단법인경기도사회서비스원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 경기도 거주 노인 및 노인가족 대상 심리/위기/복지정보제공 상담 ",
-    "신청 기간: 상시신청"
+    "경기도 거주 노인 및 노인가족, 노인복지 종사자를 위한 전화상담 사업입니다.",
+    "심리, 위기, 복지정보제공 상담을 평일 08시부터 22시까지 제공합니다.",
+    "상시로 신청 가능하며 전화(1833-2255)를 통해 이용할 수 있습니다."
   ],
   "title": "노인 및 노인가족 대상 전화상담",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

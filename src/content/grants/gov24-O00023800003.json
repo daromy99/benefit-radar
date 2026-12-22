@@ -1,10 +1,10 @@
 {
   "agency": "양천구시설관리공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,33 @@
     "headline": "○ 관내 복지협의체와의 연계를 통한 자원봉사활동"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "관내 어르신, 장애인, 외국인, 아동 등 취약계층"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f470960da276e736",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "취약계층 밑반찬 전달, 복지센터 시설물 점검, 복지협의체 행사 운영지원 등이 있습니다.",
+      "q": "지원 내용에는 어떤 것들이 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전직원자원봉사단제공",
   "howToApply": [
-    "직접입력"
+    "복지협의체와의 협의를 통한 자체 진행"
   ],
   "id": "gov24-O00023800003",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +61,10 @@
   "sourceId": "O00023800003",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "양천구시설관리공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 관내 복지협의체와의 연계를 통한 자원봉사활동",
-    "신청 기간: 상시신청"
+    "양천구시설관리공단에서 전 직원 자원봉사단을 제공합니다.",
+    "관내 복지협의체와 연계하여 자원봉사활동을 지원합니다.",
+    "상시신청으로 진행됩니다."
   ],
   "title": "전 직원 자원봉사단 제공",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

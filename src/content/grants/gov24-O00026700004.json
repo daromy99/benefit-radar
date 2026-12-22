@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시부평구시설관리공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,21 +16,22 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "경차 : 60%감면",
-    "장애인, 국가유공자 : 감면혜택 없이 신청 시 가점 적용"
+    "경차",
+    "장애인",
+    "국가유공자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "8610de802e6f0049",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "거주자우선주차요금감면",
   "howToApply": [
-    "방문신청"
+    "부평구 견인보관소 직접방문(서류 지참)을 통해 방문 신청합니다."
   ],
   "id": "gov24-O00026700004",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -49,10 +50,10 @@
   "sourceId": "O00026700004",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시부평구시설관리공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 주차요금 60% 감면 : 경차",
-    "신청 기간: 상시신청"
+    "인천광역시부평구시설관리공단에서 거주자우선주차 요금감면 사업을 상시신청으로 진행합니다.",
+    "경차는 주차요금 60% 감면 혜택을 받을 수 있습니다.",
+    "장애인과 국가유공자는 감면혜택 없이 신청 시 가점이 적용됩니다."
   ],
   "title": "거주자우선주차 요금감면",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

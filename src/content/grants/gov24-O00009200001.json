@@ -1,10 +1,10 @@
 {
   "agency": "오산시시설관리공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -17,22 +17,30 @@
     "headline": "○ 체육시설 이용료 감면(50%)"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "국가보훈등록증",
+    "장애인등록증 또는 증명서",
+    "한부모가족증명서",
+    "국민기초생활수급자 증명서",
+    "주민등록등본 등",
+    "오산스포츠센터 요금 감면확인에 필요한 증빙서류"
+  ],
   "eligibility": [
     "국가유공자, 독립유공자 참전유공자, 518민주유공자, 특스임무유공자, 의사상자, 국민기초생활수급권자, 장애인, 한부모가족, 수영체험교실 재능기부자, 65세 이상의 노인, 다자녀가족, 10세 이상 55세 이하의 여성, 그린카드 사용자, 우수자원봉사자, 장기 및 인체조직 기증자 또는 기증 희망자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7879633d6b6fd49b",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "체육시설이용요금감면오산스포츠센터",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "오산스포츠센터 통합 홈페이지(www.osansports.or.kr) 가입 후 온라인 신청",
+    "방문 신청 (증빙서류 제출)"
   ],
   "id": "gov24-O00009200001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +59,10 @@
   "sourceId": "O00009200001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "오산시시설관리공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 체육시설 이용료 감면(50%)",
-    "신청 기간: 상시신청"
+    "오산스포츠센터 체육시설 이용요금을 감면받을 수 있습니다.",
+    "신청 기간은 상시 신청입니다.",
+    "공식 공고에서 최종 확인이 필요합니다."
   ],
   "title": "체육시설 이용요금 감면(오산스포츠센터)",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

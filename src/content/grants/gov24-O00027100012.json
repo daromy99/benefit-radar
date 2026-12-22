@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시서해구시설관리공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,34 @@
     "headline": "영유아 추천도서 2권 및 북 스타트 가이드북 1권이 담긴 책 꾸러미 배부"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "꾸러미 배부일 기준 생후 0개월~초등2학년(주민등록상 인천 거주 확인 필요)"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "꾸러미 배부일 기준 생후 0개월~초등2학년",
+    "주민등록상 인천 거주 확인 필요"
+  ],
+  "enrichedHash": "fa7b9b2edffa4f96",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "영유아 추천도서 2권 및 북 스타트 가이드북 1권이 담긴 책 꾸러미를 배부합니다.",
+      "q": "지원받는 내용이 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "북스타트책꾸러미배부",
   "howToApply": [
-    "방문신청"
+    "검암도서관 직접 방문하여 방문 신청"
   ],
   "id": "gov24-O00027100012",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +60,10 @@
   "sourceId": "O00027100012",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시서해구시설관리공단에서 안내하는 지원사업입니다.",
-    "지원 내용: 영유아 추천도서 2권 및 북 스타트 가이드북 1권이 담긴 책 꾸러미 배부",
-    "신청 기간: 상시신청"
+    "인천광역시서해구시설관리공단에서 북 스타트 책 꾸러미 배부 사업을 상시신청으로 진행합니다.",
+    "주민등록상 인천 거주 확인이 가능한 생후 0개월부터 초등 2학년을 대상으로 합니다.",
+    "영유아 추천도서 2권과 북 스타트 가이드북 1권이 담긴 책 꾸러미를 지원합니다."
   ],
   "title": "북 스타트 책 꾸러미 배부",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

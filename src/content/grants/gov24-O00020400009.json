@@ -1,10 +1,10 @@
 {
   "agency": "부산시설공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,23 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "국민기초생활수급자",
-    "장애인복지카드 소지자",
-    "국가유공자증 소지자",
+    "국민기초생활보장 수급자",
+    "장애인복지카드를 소지한 사람",
+    "국가유공자 등 예우 및 지원에 관한 법률 시행령에 의한 유공자카드를 소지한 사람",
     "다자녀카드 소지자(부산시 거주)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4ba8ca7e09142486",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "부산시설공단한마음스포츠센터이용요금감면",
   "howToApply": [
-    "방문신청"
+    "부산 한마음스포츠센터 직접 방문"
   ],
   "id": "gov24-O00020400009",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +53,10 @@
   "sourceId": "O00020400009",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산시설공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 체육시설 이용료 감면(50%)",
-    "신청 기간: 상시신청"
+    "부산시설공단 한마음스포츠센터 이용요금 50% 감면 혜택을 상시 신청할 수 있습니다.",
+    "국민기초생활수급자, 장애인, 국가유공자, 부산 거주 다자녀카드 소지자가 지원대상입니다.",
+    "부산 한마음스포츠센터에 직접 방문하여 신청할 수 있습니다."
   ],
   "title": "부산시설공단 한마음스포츠센터 이용요금 감면",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

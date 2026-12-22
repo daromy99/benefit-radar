@@ -1,10 +1,10 @@
 {
   "agency": "경상북도문화관광공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,24 @@
     "headline": "매월 2번째, 마지막 월요일 경북민 대상 해당일 그린피에서 2만원 감면"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "경북도 주민등록 고객"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "03aa70d8ebfbbfa1",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "안동레이크골프장입장요금할인경북도민",
   "howToApply": [
-    "방문신청"
+    "방문 신청 (안동레이크골프클럽 이용 당일 프론트에서 신분증 확인 후 감면)"
   ],
   "id": "gov24-O00015000003",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +50,10 @@
   "sourceId": "O00015000003",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도문화관광공사에서 안내하는 지원사업입니다.",
-    "지원 내용: 매월 2번째, 마지막 월요일 경북민 대상 해당일 그린피에서 2만원 감면",
-    "신청 기간: 상시신청"
+    "경상북도문화관광공사에서 안동레이크골프장 입장요금 할인을 지원합니다.",
+    "경북도 주민등록 고객을 대상으로 매월 2번째, 마지막 월요일 해당일 그린피에서 2만원을 감면합니다.",
+    "신청기간은 상시신청이며, 방문 신청으로 진행됩니다."
   ],
   "title": "안동레이크골프장 입장요금 할인(경북도민)",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

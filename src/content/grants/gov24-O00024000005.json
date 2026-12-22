@@ -1,10 +1,10 @@
 {
   "agency": "용산구시설관리공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,18 +18,32 @@
   "eligibility": [
     "장애인 복지카드 소지자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "3d55e93eddc12a99",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "중증, 경증 장애인 50% 할인(중증장애인 보호자 1인 포함)됩니다.",
+      "q": "할인율은 어떻게 되나요?"
+    },
+    {
+      "a": "용산청소년센터에 직접 방문 후 해당 서류를 제출하여 방문 신청할 수 있습니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "용산청소년센터프로그램할인장애인",
   "howToApply": [
-    "방문신청"
+    "용산청소년센터 직접 방문",
+    "해당 서류 제출"
   ],
   "id": "gov24-O00024000005",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +62,10 @@
   "sourceId": "O00024000005",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "용산구시설관리공단에서 안내하는 지원사업입니다.",
-    "지원 내용: 중증,경증 장애인 50% 할인 (중증장애인 보호자 1인 포함)",
-    "신청 기간: 상시신청"
+    "용산청소년센터에서 장애인을 대상으로 프로그램 할인 지원을 상시 신청받습니다.",
+    "장애인 복지카드 소지자인 중증 및 경증 장애인은 50% 할인을 받을 수 있으며, 중증장애인은 보호자 1인도 포함됩니다.",
+    "신청은 용산청소년센터에 직접 방문하여 진행할 수 있습니다."
   ],
   "title": "용산청소년센터 프로그램 할인(장애인)",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

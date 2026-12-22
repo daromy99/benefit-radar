@@ -1,10 +1,10 @@
 {
   "agency": "영등포구시설관리공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,25 +19,26 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "장애인 : 장애인(장애정도가 심한 장애인과 동반하는 보호자 1인 포함)",
-    "국가유공자 : 국가보훈처장이 발행한 국가유공자증서를 소지한자",
-    "5.18민주유공자 : 5.18민주유공자로서 5.18민주유공자증을 제시한 자",
-    "경로우대자 : 경로우대를 받는 65세 이상 노인",
-    "수급자 : 기초생활수급자",
-    "다둥이 : 다둥이행복카드 소지자(세자녀)"
+    "장애인(장애정도가 심한 장애인과 동반하는 보호자 1인 포함) (50% 감면)",
+    "국가보훈처장이 발행한 국가유공자증서를 소지한 자 (50% 감면)",
+    "5.18민주유공자증을 제시한 자 (50% 감면)",
+    "경로우대를 받는 65세 이상 노인 (30% 감면)",
+    "기초생활수급자 (30% 감면)",
+    "다둥이행복카드 소지자(세자녀) (30% 감면)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a5c47ed0b23e2b40",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "체육시설이용요금감면영등포구스포츠센터",
   "howToApply": [
-    "기타 온라인신청"
+    "영등포구시설관리공단 홈페이지(www.y-sisul.or.kr) 가입 후 온라인 신청",
+    "영등포구시설관리공단 홈페이지(www.y-sisul.or.kr) 접수,예약시스템과 행정정보공유시스템 연계를 통한 자동 요금 감면처리"
   ],
   "id": "gov24-O00023900001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -56,10 +57,10 @@
   "sourceId": "O00023900001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "영등포구시설관리공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 영등포구스포츠센터 이용료 감면(50%)",
-    "신청 기간: 상시신청"
+    "영등포구스포츠센터 이용요금 감면 혜택을 제공합니다.",
+    "장애인, 국가유공자 등은 이용료 50% 감면을 받을 수 있습니다.",
+    "65세 이상 노인, 수급자, 다둥이행복카드 소지자 등은 이용료 30% 감면을 받을 수 있습니다."
   ],
   "title": "체육시설 이용요금 감면(영등포구스포츠센터)",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

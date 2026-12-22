@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도영월의료원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,26 +14,40 @@
     "headline": "○ 의료취약계층 간병지원 서비스 병실지원 "
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "수급자 증명서",
+    "차상위본인부담 경감대상 증명서",
+    "건강보험자격확인서",
+    "건강보험료 납부확인서"
+  ],
   "eligibility": [
-    "지원조건",
     "1순위 : 의료급여 수급권자 1,2종",
     "2순위 : 차상위계층(기준 중위소득 50%이하인자)",
     "3순위 : 기타 보건소 및 읍․면장 등 지역기관에서 도움을 요청한 자",
     "4순위 : 의료원 자체 검토 후 무료간병이 필요하다고 인정된 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "088b8141a2ea8e7e",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "1인 1회 15일 기준이며, 연장 필요시 담당의사 소견서 첨부하여 1회 15일 연장하여 최대 30일 이용 가능합니다.",
+      "q": "간병 지원 기간은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "의료취약계층보호자없는병실지원",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 읍·면사무소 복지팀 방문 신청",
+    "본원 외래 및 입원 시 의료진에게 요청"
   ],
   "id": "gov24-O00037600011",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +66,10 @@
   "sourceId": "O00037600011",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도영월의료원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 의료취약계층 간병지원 서비스 병실지원 ",
-    "신청 기간: 상시신청"
+    "강원특별자치도영월의료원에서 의료취약계층을 위한 보호자 없는 병실 간병지원 서비스를 제공합니다.",
+    "의료급여 수급권자, 차상위계층, 지역기관 요청자, 의료원 자체 검토 인정자 등이 지원 대상에 해당합니다.",
+    "신청은 상시로 가능하며 주소지 관할 읍·면사무소 복지팀에 방문하거나 병원 의료진에게 요청하면 됩니다."
   ],
   "title": "의료취약계층 보호자없는 병실 지원",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "고양시청소년재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,35 @@
     "headline": "○ 대상 : 고양시학교밖청소년지원센터에 방문하여 등록한 후 프로그램에 참여하거나 센터에 방문하는 학교 밖 청소년 "
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "고양시학교밖청소년지원센터 등록 만9~24세 학교 밖 청소년"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "고양시학교밖청소년지원센터 등록 만9~24세 학교 밖 청소년",
+    "고양시학교밖청소년지원센터에 방문하여 등록한 후 프로그램에 참여하거나 센터에 방문하는 학교 밖 청소년"
+  ],
+  "enrichedHash": "5c1179f42adb7bd1",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "1인 1식 12,000원 이내로 제공됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "학교밖청소년급식비지원",
   "howToApply": [
-    "방문신청||직접입력"
+    "방문 전 전화로 면담일정 논의",
+    "센터 방문 신청"
   ],
   "id": "gov24-O00046500015",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +61,10 @@
   "sourceId": "O00046500015",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "고양시청소년재단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 대상 : 고양시학교밖청소년지원센터에 방문하여 등록한 후 프로그램에 참여하거나 센터에 방문하는 학교 밖 청소년 ",
-    "신청 기간: 상시신청"
+    "고양시학교밖청소년지원센터에 등록한 학교 밖 청소년을 대상으로 급식비를 지원합니다.",
+    "1인 1식 12,000원 이내로 배달음식 지원 또는 인근 식당 이용이 가능합니다.",
+    "상시 신청이 가능하며 방문 전 전화로 면담일정을 논의한 후 방문해야 합니다."
   ],
   "title": "학교 밖 청소년 급식비 지원",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

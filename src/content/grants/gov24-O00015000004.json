@@ -1,10 +1,10 @@
 {
   "agency": "경상북도문화관광공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,25 @@
     "headline": "○ 할매할배의날 보문골프장 입장요금 할인"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신분증 (이용 당일 프론트에서 확인)"
+  ],
   "eligibility": [
     "만 65세 이상 고객"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "2b35d42bbb8d9a6d",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "보문골프장입장요금할인노인",
   "howToApply": [
-    "방문신청"
+    "보문골프클럽 이용 당일 프론트 방문",
+    "신분증 확인 후 감면 적용"
   ],
   "id": "gov24-O00015000004",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "O00015000004",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도문화관광공사에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 할매할배의날 보문골프장 입장요금 할인",
-    "신청 기간: 상시신청"
+    "경상북도문화관광공사에서 만 65세 이상 고객을 대상으로 보문골프장 입장요금 할인을 상시 접수합니다.",
+    "매월 마지막 수요일에 보문골프클럽을 이용하는 만 65세 이상 고객은 해당일 그린피에서 1만 원을 감면받을 수 있습니다.",
+    "이용 당일 프론트에서 신분증을 확인하여 방문 신청할 수 있습니다."
   ],
   "title": "보문골프장 입장요금 할인(노인)",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

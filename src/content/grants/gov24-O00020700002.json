@@ -1,10 +1,10 @@
 {
   "agency": "부산관광공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,18 +18,28 @@
   "eligibility": [
     "부산 방문 관광객"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "6b966dc7e7257342",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "해설 서비스는 무료로 제공됩니다.",
+      "q": "해설 서비스 이용 비용은 얼마인가요?"
+    },
+    {
+      "a": "일 2회(10:30 / 14:00) 현장 해설이 진행됩니다.",
+      "q": "현장 해설은 하루에 몇 번 진행되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "문화관광해설사서비스",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인 신청: 비짓부산 홈페이지 접속(www.visitbusan.net) - 여행준비 - 문화관광해설사 - 해설지 선택 - 예약신청",
+    "현장 방문: 일 2회(10:30 / 14:00) 현장 해설 진행 (대상장소: 40계단문화관, 감천문화마을, 부산광복기념관, 민주항쟁기념관, 누리마루APEC하우스, 동삼동패총전시관, 태종대, 몰운대, 백산기념관, 범어사, 복천박물관, 부산박물관 문화체험관, 부산어촌민속관, 수영사적공원, 용두산공원, 유엔기념공원, 유엔평화기념관, 충렬사, 시민공원역사관, 조선통신사역사관, 청사포항, 임시수도기념관)"
   ],
   "id": "gov24-O00020700002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +58,10 @@
   "sourceId": "O00020700002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산관광공사에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 해설 서비스 무료 제공",
-    "신청 기간: 상시신청"
+    "부산을 방문하는 관광객을 대상으로 문화 관광해설사 서비스를 무료로 제공합니다.",
+    "신청 기간은 상시 신청 가능합니다.",
+    "온라인 신청 또는 현장 방문을 통해 이용할 수 있습니다."
   ],
   "title": "부산 문화 관광해설사 서비스",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }

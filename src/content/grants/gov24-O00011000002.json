@@ -1,10 +1,10 @@
 {
   "agency": "포천도시공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-23",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,28 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "국민기초생활 보장법」에 따른 수급자 및 저소득 사회취약계층(한부모가정, 차상위계층 가정, 조손가정)의 가족, 국가보훈대상자, 65세이상, 의사상자의 유족 또는 가족, 장애인, 유공자 및 가족, 특수임무수행자 및 가족, 고엽제후유증환자 및 가족"
+    "국민기초생활 보장법에 따른 수급자 및 저소득 사회취약계층(한부모가정, 차상위계층 가정, 조손가정)의 가족",
+    "국가보훈대상자",
+    "65세 이상",
+    "의사상자의 유족 또는 가족",
+    "장애인",
+    "유공자 및 가족",
+    "특수임무수행자 및 가족",
+    "고엽제후유증환자 및 가족"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "35caa1b37b005990",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "체육시설이용요금감면",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인 신청 : www.pcuc.kr (예약시스템)",
+    "방문 신청"
   ],
   "id": "gov24-O00011000002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-22",
+  "lastSeenAt": "2026-12-23",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +56,10 @@
   "sourceId": "O00011000002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "포천도시공사에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 취약계층 대상으로 체육시설 이용료 감면 (시설별 상이)",
-    "신청 기간: 상시신청"
+    "포천도시공사에서 취약계층을 대상으로 체육시설 이용요금을 감면합니다.",
+    "기초수급자, 차상위계층, 장애인, 국가보훈대상자, 65세 이상 등이 지원대상에 해당합니다.",
+    "상시신청이 가능하며 온라인 또는 방문을 통해 신청할 수 있습니다."
   ],
   "title": "체육시설 이용요금 감면",
-  "verifiedAt": "2026-12-22"
+  "verifiedAt": "2026-12-23"
 }
