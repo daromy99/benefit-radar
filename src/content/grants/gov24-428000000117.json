@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 평창군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,40 @@
     "headline": "○ 군수 품질인증 농가에게 농산물 포장재 제작지원"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "업체 사업자 등록증 각 1부",
+    "견적서 각 1부",
+    "계약서 각 1부",
+    "납품서 각 1부",
+    "사진대장 각 1부",
+    "전자세금계산서 각 1부",
+    "완료보고서 각 1부",
+    "청구서 각 1부"
+  ],
   "eligibility": [
     "관내 군수 품질인증 사용 승인 농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7ffcf19ede9c187d",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "2027.01.04~2027.01.31입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "거주지 관할 읍면동 주민센터에 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "군수품질인증농가포장재지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터 방문 신청"
   ],
   "id": "gov24-428000000117",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +66,10 @@
   "sourceId": "428000000117",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 평창군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 군수 품질인증 농가에게 농산물 포장재 제작지원",
-    "신청 기간: 2027.01.04~2027.01.31"
+    "강원특별자치도 평창군에서 군수 품질인증 농가를 대상으로 농산물 포장재 제작을 지원합니다.",
+    "신청 기간은 2027.01.04부터 2027.01.31까지입니다.",
+    "거주지 관할 읍면동 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "군수 품질인증 농가 포장재 지원",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

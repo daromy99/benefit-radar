@@ -1,10 +1,10 @@
 {
   "agency": "충청남도천안의료원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,22 +16,36 @@
     "headline": "○ 취약계층 외국인 환자 대상 의료비 및 외래진료 지원을 통한 의료사각지대 해소 및 건강증진 기여"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "협약기관에서 의뢰된 의료취약계층 환자(외국인근로자, 여성 결혼이민자, 유학생 등)"
+  "documents": [
+    "다누리사업 진료 의뢰 공문",
+    "다누리사업 의뢰서",
+    "대상 환자 여권 사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "협약기관에서 의뢰된 의료취약계층 환자 (외국인근로자, 여성 결혼이민자, 유학생 등)"
+  ],
+  "enrichedHash": "dc9833d4295459ca",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "개인 신청은 불필요하며, 본원 협약기관 상담을 통한 의뢰로 진행됩니다.",
+      "q": "개인이 직접 신청할 수 있나요?"
+    },
+    {
+      "a": "의료비 및 외래진료 지원은 50% 지원되며, 50%는 본인부담입니다.",
+      "q": "의료비 지원 비율은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "다누리사업",
   "howToApply": [
-    "신청불필요"
+    "별도의 개인 신청 절차가 없음",
+    "본원 협약기관 상담을 통한 의뢰"
   ],
   "id": "gov24-O00107400001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +65,10 @@
   "sourceId": "O00107400001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도천안의료원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 취약계층 외국인 환자 대상 의료비 및 외래진료 지원을 통한 의료사각지대 해소 및 건강증진 기여",
-    "신청 기간: 별도의 신청절차가 없음"
+    "충청남도천안의료원의 다누리사업은 취약계층 외국인 환자를 대상으로 의료비 및 외래진료를 지원합니다.",
+    "의료비 및 외래진료의 50%가 지원되며, 나머지 50%는 본인이 부담합니다.",
+    "개인이 직접 신청할 수 없으며, 협약기관 상담을 통해 의뢰됩니다."
   ],
   "title": "다누리사업",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

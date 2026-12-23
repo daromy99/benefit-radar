@@ -1,10 +1,10 @@
 {
   "agency": "해양수산부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,29 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "지원신청서 및 증빙서류 등"
+  ],
   "eligibility": [
     "수산물 수출 관련 개인 또는 단체"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "0ca0aad7f5aa09bb",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "별도 공고기한내에 신청해야 합니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "수산식품유망상품화",
   "howToApply": [
-    "기타 온라인신청"
+    "온라인 서류제출"
   ],
   "id": "gov24-119200000135",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +57,10 @@
   "sourceId": "119200000135",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "해양수산부에서 안내하는 지원사업입니다.",
-    "지원 내용: 수산물의 고부가가치화를 위한 유망상품 개발 및 마케팅 등에 필요한 비용 지원",
-    "신청 기간: 별도 공고기한내"
+    "해양수산부에서 주관하는 수산식품 유망상품화 지원사업입니다.",
+    "수산물의 고부가가치화를 위한 유망상품 개발 및 마케팅 등에 필요한 비용을 지원합니다.",
+    "수산물 수출 관련 개인 또는 단체를 대상으로 합니다."
   ],
   "title": "수산식품 유망상품화",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

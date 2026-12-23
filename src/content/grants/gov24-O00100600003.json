@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도남원의료원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,30 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "협약이 체결된 장애인 기관 장애인 중 추천을 받은 자"
+    "협약이 체결된 장애인 기관 장애인 중 추천을 받은 자",
+    "남원시보건소 장애인 자조모임 대상자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "3581c0631b741992",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "사업 연계 기관 접수로 해당 기관에 문의해야 합니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인무료건강검진및나들이지원",
   "howToApply": [
-    "직접입력"
+    "사업 연계 기관 접수 (해당 기관에 문의)"
   ],
   "id": "gov24-O00100600003",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +58,10 @@
   "sourceId": "O00100600003",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도남원의료원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 협약이 체결된 장애인기관 장애인 중 추천받은 자를 대상으로, 일정 협의 후 건강검진센터를 방문하여 건강검진 실시",
-    "신청 기간: 상시신청"
+    "협약 체결된 장애인 기관의 추천을 받은 장애인을 대상으로 무료 건강검진을 지원합니다.",
+    "남원시보건소 장애인 자조모임 대상자에게는 연 1회 나들이를 지원하여 사회적응력을 높입니다.",
+    "상시 신청이 가능하며 사업 연계 기관을 통해 접수할 수 있습니다."
   ],
   "title": "장애인 무료 건강검진 및 나들이 지원",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

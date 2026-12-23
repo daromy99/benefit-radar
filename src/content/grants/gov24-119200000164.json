@@ -1,10 +1,10 @@
 {
   "agency": "해양수산부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,24 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "지원신청서 및 증빙서류 등"
+  ],
   "eligibility": [
     "수산물 수출 관련 개인 또는 단체"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e5652817310355c8",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "수산식품무역상담회",
   "howToApply": [
-    "기타 온라인신청"
+    "온라인 서류제출"
   ],
   "id": "gov24-119200000164",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +52,10 @@
   "sourceId": "119200000164",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "해양수산부에서 안내하는 지원사업입니다.",
-    "지원 내용: 수산식품 수출을 위한 현지 바이어 발굴 및 매칭, 무역상담 참가 비용 등 지원",
-    "신청 기간: 별도 공고기한내"
+    "해양수산부에서 주관하는 수산식품 무역상담회 지원사업입니다.",
+    "수산식품 수출을 위한 현지 바이어 발굴 및 매칭, 무역상담 참가 비용 등을 지원합니다.",
+    "수산물 수출 관련 개인 또는 단체를 대상으로 합니다."
   ],
   "title": "수산식품 무역상담회",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

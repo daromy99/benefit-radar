@@ -1,10 +1,10 @@
 {
   "agency": "산림청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,34 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "단기소득임산물 관련 산림청 등록 단체"
+  "documents": [
+    "공모사업 신청서 1부"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "단기소득임산물 관련 산림청 등록 단체"
+  ],
+  "enrichedHash": "907cbcc6e47b65ef",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "접수기관 별로 상이합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "소비촉진 직거래장터 운영, 우수임산물 전시회 지원, 소비촉진 교육지원 등을 지원합니다.",
+      "q": "어떤 내용을 지원하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임산물소비촉진사업지원",
   "howToApply": [
-    "방문신청"
+    "접수기관 별 상이한 신청기간 확인",
+    "산림청 사유림경영소득과에 직접 또는 우편 제출"
   ],
   "id": "gov24-140000000205",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +62,10 @@
   "sourceId": "140000000205",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "산림청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 소비촉진 직거래장터 운영",
-    "신청 기간: 접수기관 별 상이"
+    "임산물 소비촉진을 위한 지원사업입니다.",
+    "산림청 등록 단기소득임산물 관련 단체를 대상으로 합니다.",
+    "소비촉진 직거래장터 운영, 전시회, 교육 등을 지원합니다."
   ],
   "title": "임산물 소비촉진 사업 지원",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

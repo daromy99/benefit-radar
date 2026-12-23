@@ -1,10 +1,10 @@
 {
   "agency": "해양수산부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "패류 양식과정 중 발생하는 패각을 대상으로 하며, 패각발생이 있는자"
+  "documents": [
+    "사업대상자 선정신청서 1부",
+    "사업자등록증 1부"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "패류 양식과정 중 발생하는 패각이 있고 패각발생이 있는 자",
+    "양식 패류 박신 또는 가공하는 사업장을 운영하는 자",
+    "연안지역에서 방치되고 있는 패각을 자원화하기 위해 사업비 중 자담을 부담하여 처리하고자 하는 자"
+  ],
+  "enrichedHash": "b2b528b1859d0441",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "자세한 날짜는 시군구청에 따라 다를 수 있습니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "국비 20%, 지방비 60%, 자부담 20%이며, 폐패각을 친환경 처리하고자 하는 자에 대하여 운반비의 일부를 지원합니다.",
+      "q": "지원 비율과 내용은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "패각친환경처리지원",
   "howToApply": [
-    "방문신청"
+    "시군구청에 방문하거나 팩스로 신청"
   ],
   "id": "gov24-119200000110",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "119200000110",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "해양수산부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 국비20%, 지방비60%, 자부담 20%",
-    "신청 기간: 자세한 날짜는 시군구청에 따라 다를 수 있음"
+    "패류 양식, 박신, 가공 또는 방치된 패각을 친환경 처리하는 사업을 지원합니다.",
+    "지원 비율은 국비 20%, 지방비 60%, 자부담 20%로 구성되며 운반비 일부를 지원합니다.",
+    "신청 기간은 시군구청에 따라 다를 수 있으며, 방문 또는 팩스로 신청할 수 있습니다."
   ],
   "title": "패각 친환경 처리 지원",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

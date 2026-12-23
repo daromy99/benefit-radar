@@ -1,10 +1,10 @@
 {
   "agency": "해양수산부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,25 +18,33 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "연령 : 사업 시행연도 기준 18세 이상 ~ 40세 미만",
-    "거주지 : 어업경영기반 해당 시군구에 실제 거주(주민등록 포함)",
-    "어업경영 경력 : 40세 미만 수산업 경영 3년 이하의 수산업 경영인(예정자 포함)",
-    "병역 : 병역필 또는 병역면제자"
+  "documents": [
+    "청년어촌정착지원 사업신청서",
+    "사업계획서",
+    "개인정보 동의서",
+    "수산업 관련 서류",
+    "가족관계증명서",
+    "수산업 관련 교육 이수증 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "연령: 사업 시행연도 기준 18세 이상 ~ 40세 미만",
+    "거주지: 어업경영기반 해당 시군구에 실제 거주(주민등록 포함)",
+    "어업경영 경력: 40세 미만 수산업 경영 3년 이하의 수산업 경영인(예정자 포함)",
+    "병역: 병역필 또는 병역면제자",
+    "시·도지사(시장·군수·구청장)가 자격·요건 및 사업계획서 등을 평가하여 대상자로 선정한 자"
+  ],
+  "enrichedHash": "e2e7224b0facffb3",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청년어촌정착지원",
   "howToApply": [
-    "방문신청"
+    "시군구청에 방문하여 신청"
   ],
   "id": "gov24-119200000174",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -55,10 +63,10 @@
   "sourceId": "119200000174",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "해양수산부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 만 40세 미만 어업경영 3년 이하의 수산업 경영인(예정자 포함)에게 월 최대 110만원 지원 ",
-    "신청 기간: 40세 미만 어업경영 3년 이하까지 신청"
+    "만 40세 미만이고 어업경영 경력이 3년 이하인 수산업 경영인과 예정자를 지원합니다.",
+    "1년차 월 최대 110만원, 2년차 100만원, 3년차 90만원을 지원합니다.",
+    "시군구청에 방문하여 신청할 수 있습니다."
   ],
   "title": "청년어촌정착지원",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

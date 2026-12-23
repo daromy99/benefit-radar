@@ -1,10 +1,10 @@
 {
   "agency": "중소벤처기업부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,22 +17,24 @@
     "cash",
     "startup"
   ],
-  "documents": [],
-  "eligibility": [
-    "(예비)재창업자"
+  "documents": [
+    "공고 참고"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "폐업을 완료한 예비 재창업자 또는 재창업 7년 이내 재창업자"
+  ],
+  "enrichedHash": "2e19f5884288fe4c",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "재창업기업사업화지원",
   "howToApply": [
-    "기타 온라인신청"
+    "www.k-startup.go.kr 회원가입 후 신청"
   ],
   "id": "gov24-142000000073",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +53,10 @@
   "sourceId": "142000000073",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "중소벤처기업부에서 안내하는 지원사업입니다.",
-    "지원 내용: 재창업자금, 멘토링, 사업화자금(최대 1억원)",
-    "신청 기간: 공고 확인"
+    "중소벤처기업부에서 재창업기업 사업화 지원 사업을 진행합니다.",
+    "재창업자금, 멘토링, 사업화자금(최대 1억원) 등을 지원합니다.",
+    "공고 확인 후 www.k-startup.go.kr을 통해 신청할 수 있습니다."
   ],
   "title": "재창업기업 사업화 지원",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

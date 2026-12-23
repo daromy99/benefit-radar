@@ -1,10 +1,10 @@
 {
   "agency": "충청북도충주의료원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,18 +18,27 @@
   "eligibility": [
     "단양군에 거주하는 산모 및 부인과 대상자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "8ee99e3fb6566346",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "단양군보건의료원에서 매주 화, 목요일 이동진료를 실시합니다.",
+      "q": "언제 진료를 받을 수 있나요?"
+    },
+    {
+      "a": "산과, 부인과진료 및 초음파 검사 등을 받을 수 있습니다.",
+      "q": "어떤 진료를 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "분만취약지역지원사업찾아가는산부인과",
   "howToApply": [
-    "직접입력"
+    "내원 또는 전화로 상시신청"
   ],
   "id": "gov24-O00114400007",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +57,10 @@
   "sourceId": "O00114400007",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도충주의료원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 단양군보건의료원에서 매주 화, 목요일 이동진료 실시",
-    "신청 기간: 상시신청"
+    "단양군에 거주하는 산모 및 부인과 대상자를 위한 지원사업입니다.",
+    "단양군보건의료원에서 매주 화요일과 목요일에 이동진료를 실시합니다.",
+    "상시로 신청할 수 있으며 내원 또는 전화로 신청 가능합니다."
   ],
   "title": "분만취약지역 지원사업(찾아가는 산부인과)",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

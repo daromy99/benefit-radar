@@ -1,10 +1,10 @@
 {
   "agency": "경상북도문화관광공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,18 +18,28 @@
   "eligibility": [
     "10인 이상(내국인, 외국인) 단체 관람"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d1de870caafb4e50",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "대인 10,000원, 소인 8,000원입니다.",
+      "q": "할인 금액은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "경주엑스포대공원입장요금할인단체",
   "howToApply": [
-    "방문신청"
+    "현장 방문 신청",
+    "현장에서 즉시 할인"
   ],
   "id": "gov24-O00065800001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +58,10 @@
   "sourceId": "O00065800001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도문화관광공사에서 안내하는 지원사업입니다.",
-    "지원 내용: 단체관람객(내국인 10명, 외국인 10명 이상) 입장시 입장요금 할인",
-    "신청 기간: 상시신청"
+    "경주엑스포대공원 단체 입장요금 할인 사업입니다.",
+    "내국인 또는 외국인 10명 이상 단체 관람객을 대상으로 합니다.",
+    "현장 방문 신청을 통해 즉시 할인을 받을 수 있습니다."
   ],
   "title": "경주엑스포대공원 입장요금 할인(단체)",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

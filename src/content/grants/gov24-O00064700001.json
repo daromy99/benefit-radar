@@ -1,10 +1,10 @@
 {
   "agency": "(재)통영문화재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,30 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "장애인, 국가유공자 및 유족이나 가족, 5.18민주유공자, 병역명문가 예우 대상자 본인과 해당가족, 의사자 유족 및 의상자, 기초생활수급자"
+    "장애인복지법에 따라 등록된 장애인 (심한 장애인은 동반자 1명 추가)",
+    "국가유공자 등 예우 및 지원에 관한 법률에 따른 국가유공자 및 유족이나 가족 (상이등급 1급은 동반자 1명 추가)",
+    "5.18민주유공자예우에 관한 법률에 따른 5.18민주유공자",
+    "통영시 병역명문가 예우에 관한 조례 제5조에 따른 병역명문가 예우 대상자 본인과 해당가족",
+    "의사상자등 예우 및 지원에 관한 법률에 따른 의사자 유족 및 의상자 (의상자 1급 및 2급은 동반자 1명 추가)",
+    "국민기초생활보장법에 따른 수급자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f0def80a14be5ae2",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "관리자에게 확인 가능한 신분증 등 증빙서류를 제시하여야 합니다.",
+      "q": "관람료를 면제받으려면 어떻게 해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "삼도수군통제영및조선군선관람료감면",
   "howToApply": [
-    "방문신청"
+    "방문 신청"
   ],
   "id": "gov24-O00064700001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +58,10 @@
   "sourceId": "O00064700001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "(재)통영문화재단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 관람료의 면제",
-    "신청 기간: 상시신청"
+    "삼도수군통제영 및 조선군선 관람료 감면 사업입니다.",
+    "장애인, 국가유공자, 기초생활수급자 등이 대상입니다.",
+    "상시 방문 신청으로 진행됩니다."
   ],
   "title": "삼도수군통제영 및 조선군선 관람료 감면",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

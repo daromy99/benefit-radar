@@ -1,10 +1,10 @@
 {
   "agency": "해양수산부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,22 +17,38 @@
     "cash",
     "loan"
   ],
-  "documents": [],
-  "eligibility": [
-    "산지위판장, 도매시장 법인, 중도매인 등"
+  "documents": [
+    "신청서",
+    "사업자등록증 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "산지위판장, 도매시장 법인, 중도매인 등",
+    "전년도수매실적, 중도매업 종사경력, 신규사업자, 소액신청자 등을 검토하여 사업자 선정심의회를 거쳐 사업자 선정"
+  ],
+  "enrichedHash": "79a3cf4057a28bc6",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "금리 1.5~3%로 융자 지원합니다.",
+      "q": "지원금리는 어떻게 되나요?"
+    },
+    {
+      "a": "수협중앙회, 수협은행 지점(전국), 한국농수산식품유통공사 aT지역본부로 우편 또는 방문신청하시면 됩니다.",
+      "q": "어디로 신청해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "산지및소비지유통자금융자지원",
   "howToApply": [
-    "방문신청"
+    "우편 또는 방문신청",
+    "수협중앙회 (서울시 송파구 오금로 62 수협중앙회 경제기획부)",
+    "수협은행 지점 (전국)",
+    "한국농수산식품유통공사 aT지역본부"
   ],
   "id": "gov24-119200000027",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +67,10 @@
   "sourceId": "119200000027",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "해양수산부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 산지위판장 및 수산물 도매시장 어대금 결제자금, 직거래 자금 등 융자지원(금리 1.5~3%)",
-    "신청 기간: 공고일로부터 2주"
+    "해양수산부에서 산지 및 소비지 유통자금 융자 지원 사업을 진행합니다.",
+    "산지위판장 및 수산물 도매시장 어대금 결제자금, 직거래 자금 등을 금리 1.5~3%로 융자 지원합니다.",
+    "신청 기간은 공고일로부터 2주입니다."
   ],
   "title": "산지 및 소비지 유통자금 융자 지원",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

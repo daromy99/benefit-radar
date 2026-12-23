@@ -1,10 +1,10 @@
 {
   "agency": "중소벤처기업부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,22 +19,45 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "장애인 예비창업자, 장애인기업"
+  "documents": [
+    "지원신청서",
+    "장애인증명서",
+    "사업자등록증",
+    "직전년도 재무제표",
+    "국세 지방세 완납 증명서",
+    "제품개발 견적서",
+    "개인정보 수집 및 이용 동의서",
+    "제작기업 참여확인서",
+    "제작기업 사업자등록증",
+    "참여인력 경력확인서",
+    "제작기업 인력증빙서류"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "장애인 예비창업자",
+    "장애인기업",
+    "평가우수자 선정"
+  ],
+  "enrichedHash": "55b8c14684580980",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "3월~4월입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "제품디자인 및 시제품모형제작(기업규모에 따라 70%~90% 이내, 최대 1,500만원)과 시제품금형제작(기업규모에 따라 70%~90% 이내, 최대 2,500만원)을 지원합니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인기업시제품제작지원",
   "howToApply": [
-    "방문신청"
+    "서울특별시 영등포구 버드나루로 14길 25, 6층으로 방문 또는 우편 신청"
   ],
   "id": "gov24-142000000090",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +76,10 @@
   "sourceId": "142000000090",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "중소벤처기업부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ (제품디자인 및 시제품모형제작) 기업규모에 따라 70%~90% 이내, 최대 1,500만원",
-    "신청 기간: 3월~4월"
+    "장애인 예비창업자와 장애인기업을 대상으로 시제품제작 등을 지원합니다.",
+    "제품디자인 및 시제품모형제작은 기업규모에 따라 70%~90% 이내, 최대 1,500만원까지 지원합니다.",
+    "시제품금형제작은 기업규모에 따라 70%~90% 이내, 최대 2,500만원까지 지원합니다."
   ],
   "title": "장애인 기업 시제품제작 지원",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

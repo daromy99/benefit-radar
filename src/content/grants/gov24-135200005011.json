@@ -1,10 +1,10 @@
 {
   "agency": "보건복지부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "국내입양에 관한 특별법에 따라 보호대상아동을 국내입양한 가정 중에서 가정법원 입양확정일이 2022.1.1. 이후인 가정"
+  "documents": [
+    "입양아동 양육보조금 등 신청서 1부",
+    "입양확정증명원 사본 1부",
+    "통장사본 1부"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "국내입양에 관한 특별법에 따라 보호대상아동을 국내입양한 가정",
+    "가정법원 입양확정일이 2022.1.1. 이후인 가정"
+  ],
+  "enrichedHash": "d6d2af47d4c0865b",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "1회에 한하여 200만 원을 지급합니다.",
+      "q": "입양축하금은 얼마를 지원받나요?"
+    },
+    {
+      "a": "지급신청분에 대해 매월 20일에 1회 지급됩니다.",
+      "q": "지원금은 언제 지급되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "입양축하금",
   "howToApply": [
-    "방문신청"
+    "시군구청에 신청"
   ],
   "id": "gov24-135200005011",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "135200005011",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "보건복지부에서 안내하는 지원사업입니다.",
-    "지원 내용: 1회에 한하여 200만원 입양축하금 지급",
-    "신청 기간: 지급신청분에 대해 매월 20일에 1회 지급"
+    "보건복지부에서 국내입양 가정을 대상으로 입양축하금을 지원합니다.",
+    "가정법원 입양확정일이 2022.1.1. 이후인 국내입양 가정이 대상입니다.",
+    "1회에 한하여 200만 원의 입양축하금을 지급합니다."
   ],
   "title": "입양축하금",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

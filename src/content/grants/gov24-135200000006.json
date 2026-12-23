@@ -1,10 +1,10 @@
 {
   "agency": "보건복지부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,21 +18,21 @@
   ],
   "documents": [],
   "eligibility": [
-    "국민기초생활보장법에 의한 수급자(가주) 중 만 18세 미만(출생일 기준)의 아동이 실질적으로 가정을 이끌어 가고 있는 세대",
-    "소년소녀가정은 가정위탁이나 시설보호에 비해 외부 위험에 노출되어 있는 보호 형태이므로, 추가 지정은 원칙적으로 금지하며, 만 15세 이상으로 아동복지법 제19조에 의해 후견인을 선임하는 경우에 한해 추가 지정 가능"
+    "국민기초생활보장법에 의한 수급자 중 만 18세 미만의 아동이 실질적으로 가정을 이끌어 가고 있는 세대",
+    "아동이 만 15세 이상으로 아동복지법 제19조에 의해 후견인을 선임하는 경우에 한해 추가 지정 가능"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "8e934dfb7cae2ef3",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "소년소녀가정지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "읍면동 주민센터에 방문하여 신청"
   ],
   "id": "gov24-135200000006",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +51,10 @@
   "sourceId": "135200000006",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "보건복지부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 생계급여, 교육급여, 의료급여",
-    "신청 기간: 자세한 날짜는 주민센터에 따라 다를 수 있음"
+    "보건복지부에서 소년소녀가정을 지원합니다.",
+    "생계급여, 교육급여, 의료급여 등이 지원됩니다.",
+    "자세한 신청 기간은 주민센터에 따라 다를 수 있습니다."
   ],
   "title": "소년소녀가정 지원",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

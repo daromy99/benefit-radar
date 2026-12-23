@@ -1,10 +1,10 @@
 {
   "agency": "재단법인목포국제축구센터",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,23 +16,26 @@
     "headline": "목포국제축구센터 경기장 및 다목적체육관 사용료 감면(50%)"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신청서",
+    "장애인 및 취약계층 확인 할 수 있는 서류 (사업자등록증 등)"
+  ],
   "eligibility": [
     "장애인 대상 경기 및 행사",
-    "어린이, 초중고등학생, 노인대상 경기 또는 행사"
+    "어린이, 초중고등학생, 노인 대상 경기 또는 행사"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "83228a9323f754c4",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "취약계층및행사이용요금감면",
   "howToApply": [
-    "방문신청||직접입력"
+    "방문 및 전화 신청"
   ],
   "id": "gov24-O00096400001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +54,10 @@
   "sourceId": "O00096400001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "재단법인목포국제축구센터에서 안내하는 지원사업입니다.",
-    "지원 내용: 목포국제축구센터 경기장 및 다목적체육관 사용료 감면(50%)",
-    "신청 기간: 상시신청"
+    "목포국제축구센터의 경기장 및 다목적체육관 사용료를 50% 감면합니다.",
+    "장애인, 어린이, 초중고등학생, 노인 대상의 경기 및 행사가 지원 대상입니다.",
+    "상시로 방문 및 전화 신청이 가능합니다."
   ],
   "title": "취약계층 경기 및 행사 이용요금 감면",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

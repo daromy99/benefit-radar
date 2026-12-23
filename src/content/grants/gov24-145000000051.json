@@ -1,10 +1,10 @@
 {
   "agency": "산업통상부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,30 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "광업법 제3조에 따른 법정 광물이 등록된 광구의 광업권자 또는 조광권자"
+  "documents": [
+    "탐광시추 신청서(한국광물자원공사 소정 양식)",
+    "시추계획도(평면도, 단면도 포함)",
+    "광업원부 등본(최근 3개월 이내, 조광권자의 경우 조광원부등본 포함)",
+    "전문기관 조사보고서 사본",
+    "시추 부대공사비 예상산출 세부내역"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "광업법 제3조에 따른 법정 광물이 등록된 광구의 광업권자 또는 조광권자",
+    "국고보조사업(광량확보) 선정위원회를 통해 선정된 자"
+  ],
+  "enrichedHash": "23a44e3e2a144bd5",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "탐광시추공사비지원일반광업육성지원",
   "howToApply": [
-    "방문신청"
+    "지원안내 공고문 내 명시된 기한 내 신청",
+    "한국광해광업공단에 신청서 제출(방문, 우편, FAX, 이메일)"
   ],
   "id": "gov24-145000000051",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +58,10 @@
   "sourceId": "145000000051",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "산업통상부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 정확한 광체규모 및 매장량 확보를 위해 탐광시추 공사비 지원(사업비의 70%이내)",
-    "신청 기간: 지원안내 공고문 내 명시된 기한내 신청"
+    "산업통상부에서 탐광시추 공사비 지원 사업을 안내합니다.",
+    "정확한 광체 규모 및 매장량 확보를 위해 사업비의 70% 이내를 지원합니다.",
+    "한국광해광업공단에 신청서를 제출하여 접수할 수 있습니다."
   ],
   "title": "탐광시추 공사비 지원(일반광업육성지원)",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

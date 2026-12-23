@@ -1,10 +1,10 @@
 {
   "agency": "(재)노원문화재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,7 +14,13 @@
     "headline": "○ 노원문화예술회관 이용자 주차료 할인 및 감면"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "장애인 : 장애인자동차표지 부착 및 장애인등록증(장애인이 탑승한 경우) 제시",
+    "국가유공자 : 국가유공자 증서 제시",
+    "다둥이 (2인, 3인) : 다둥이 행복카드 제시",
+    "친환경(저공해) 차량 : 저공해자동차 스티커 제시",
+    "공연신청 방문자 : 공연 티켓 구매내역 제시 및 티켓 제시"
+  ],
   "eligibility": [
     "노원문화예술회관 이용자 주차료 할인 및 감면",
     "대·소공연장 관람자",
@@ -27,18 +33,19 @@
     "경차, 친환경, 다둥이 (2인,3인)",
     "법령에 의한 할인대상 차량"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "866c125d066e3a96",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "주차장이용요금감면",
   "howToApply": [
-    "방문신청"
+    "구비서류 지참 후 노원문화예술회관 직접 방문",
+    "담당자 확인 후 처리"
   ],
   "id": "gov24-O00085100001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -57,10 +64,10 @@
   "sourceId": "O00085100001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "(재)노원문화재단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 노원문화예술회관 이용자 주차료 할인 및 감면",
-    "신청 기간: 상시신청"
+    "노원문화예술회관 이용자를 대상으로 주차료 할인 및 감면을 상시 지원합니다.",
+    "대·소공연장 관람자, 문화강좌 수강생, 장애인, 국가유공자, 경차, 친환경, 다자녀 등이 대상에 해당합니다.",
+    "구비서류를 지참하여 노원문화예술회관을 직접 방문하여 신청할 수 있습니다."
   ],
   "title": "주차장 이용요금 감면",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

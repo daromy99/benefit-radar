@@ -1,10 +1,10 @@
 {
   "agency": "충청남도서산의료원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,7 +14,13 @@
     "headline": "○ 의료사회사업 : 상담 및 지원연계 등"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "대상자별 상이",
+    "의뢰서 및 신청서 : 별도서식",
+    "주민등록등본, 가족관계증명서",
+    "수급자증명서, 차상위 본인부담 경감대상자 증명서",
+    "건강보험 자격확인서, 건강보험료 납부확인서 등"
+  ],
   "eligibility": [
     "세부사업별 상이",
     "의료급여 수급자",
@@ -23,18 +29,19 @@
     "기준중위소득 80% 이하인 자 등",
     "기타 각 사업 대상자로 적합한 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "26ca1fcf1441d14d",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "건강안전망",
   "howToApply": [
-    "방문신청||직접입력"
+    "방문신청 : 충청남도서산의료원 공공의료팀",
+    "전화신청 : 041-689-7432"
   ],
   "id": "gov24-O00109200004",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +60,10 @@
   "sourceId": "O00109200004",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도서산의료원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 의료사회사업 : 상담 및 지원연계 등",
-    "신청 기간: 상시신청"
+    "충청남도서산의료원에서 취약계층 등을 위한 건강안전망 사업을 상시신청으로 지원합니다.",
+    "의료사회사업, 의료비 지원, 간병 지원, 건강검진, 소외계층 지원 등이 포함됩니다.",
+    "세부사업별 지원 대상과 구비 서류가 다르므로 공식 공고에서 최종 확인이 필요합니다."
   ],
   "title": "건강안전망",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

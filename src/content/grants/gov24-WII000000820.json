@@ -1,10 +1,10 @@
 {
   "agency": "성평등가족부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,36 @@
     "headline": "○ 시설 기능보강 지원, 시설 아이돌봄서비스 지원, 입소자 상담 의료치료 지원, 사회복무요원 인력경비 지원"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "저소득 무주택 한부모가족(부자.모자.미혼모자.조손 가족. 미혼모)"
+  "documents": [
+    "입소 신청서",
+    "한부모가족 증명서",
+    "가족관계증명서",
+    "혼인관계증명서 등 한부모가족임을 입증할 수 있는 공정력 있는 증명서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "저소득 무주택 한부모가족(부자·모자·미혼모자·조손 가족·미혼모)",
+    "소득 인정액이 기준 중위소득의 100% 이하인 가구",
+    "24세 이하의 청소년한부모는 소득 수준 관계없이 출산지원시설에 입소 가능",
+    "「위기임신보호출산법」상의 위기임산부는 소득 수준에 관계없이 한부모가족복지시설 입소 가능"
+  ],
+  "enrichedHash": "bdefb24577a43cd5",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청이며, 자세한 날짜는 시군구청에 따라 다를 수 있습니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "한부모가족복지시설지원",
   "howToApply": [
-    "방문신청||직접입력"
+    "시군구청에 방문하여 신청",
+    "위기임산부는 「위기임신보호출산법」 제6조 지역상담기관을 통해 입소 신청"
   ],
   "id": "gov24-WII000000820",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +62,10 @@
   "sourceId": "WII000000820",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "성평등가족부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 시설 기능보강 지원, 시설 아이돌봄서비스 지원, 입소자 상담 의료치료 지원, 사회복무요원 인력경비 지원",
-    "신청 기간: 상시신청(자세한 날짜는 시군구청에 따라 다를 수 있음)"
+    "저소득 무주택 한부모가족 등을 위한 한부모가족복지시설 지원 사업입니다.",
+    "시설 기능보강, 아이돌봄서비스, 상담 의료치료, 사회복무요원 인력경비를 지원합니다.",
+    "상시신청 가능하며 시군구청에 방문하여 신청할 수 있습니다."
   ],
   "title": "한부모가족복지시설 지원",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

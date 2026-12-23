@@ -1,10 +1,10 @@
 {
   "agency": "산림청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,34 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "임산물 수출업체 및 생산자"
+  "documents": [
+    "지원사업별 공모기준에 따름"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "임산물 수출업체 및 생산자",
+    "수출실적 등"
+  ],
+  "enrichedHash": "fb4ddaef4cabcab3",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "지원사업별 공모기간에 따릅니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "사업시행기관인 산림조합중앙회, 한국농수산식품유통공사, 한국임업진흥원에 우편접수합니다.",
+      "q": "어디로 신청해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임산물수출지원",
   "howToApply": [
-    "방문신청"
+    "지원사업별 공모기간에 맞춰 사업시행기관(산림조합중앙회, 한국농수산식품유통공사, 한국임업진흥원)에 우편접수"
   ],
   "id": "gov24-140000000202",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +62,10 @@
   "sourceId": "140000000202",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "산림청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 박람회, 해외판촉, 바이어 초청, 수출패키지 지원, 해외인증, 수출검역, 이력관리, 수출협의회 및 통합조직 육성, 수출선도조직, 수출특화시설 지원 등",
-    "신청 기간: 지원사업별 공모기간에 따름"
+    "산림청에서 임산물 수출업체 및 생산자를 대상으로 수출 지원사업을 실시합니다.",
+    "박람회, 해외판촉, 바이어 초청, 수출패키지, 해외인증, 수출검역 등을 지원합니다.",
+    "지원사업별 공모기간과 기준에 따라 사업시행기관으로 우편접수하면 됩니다."
   ],
   "title": "임산물 수출 지원",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

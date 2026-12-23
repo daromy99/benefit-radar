@@ -1,10 +1,10 @@
 {
   "agency": "지식재산처",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,22 +19,33 @@
     "cash",
     "startup"
   ],
-  "documents": [],
+  "documents": [
+    "사업화 활용계획서",
+    "등록원부 원본",
+    "공개특허공보(출원특허의 경우)",
+    "발명 등의 평가비용 견적서",
+    "사업자등록증",
+    "사업신청 위임장(필요시)",
+    "개인정보 제공 및 활용 동의서",
+    "가점항목별 증빙서류(필요시)",
+    "우대지원 사유별 증빙서류(필요시)",
+    "발표자료(발표심사 시)"
+  ],
   "eligibility": [
     "개인 및 중소기업으로서 공개된 출원 특허 또는 등록된 특허·실용신안의 권리자(전용실시권자 포함)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "9d4a715be2b065ff",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "사업화연계지식재산평가지원",
   "howToApply": [
-    "기타 온라인신청"
+    "의뢰를 받은 발명 등의 평가기관이 수임하여 온라인(iphub.or.kr) 신청"
   ],
   "id": "gov24-143000000019",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +64,10 @@
   "sourceId": "143000000019",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "지식재산처에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 발명 등의 평가기관이 수행하는 지식재산평가 보고서 작성지원",
-    "신청 기간: ○ 공고 후 접수기한내"
+    "발명 등의 평가기관이 수행하는 지식재산평가 보고서 작성을 지원합니다.",
+    "개인 및 중소기업으로서 공개된 출원 특허 또는 등록된 특허·실용신안의 권리자(전용실시권자 포함)가 신청할 수 있습니다.",
+    "의뢰를 받은 발명 등의 평가기관이 수임하여 온라인(iphub.or.kr)으로 신청합니다."
   ],
   "title": "사업화 연계 지식재산평가 지원",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

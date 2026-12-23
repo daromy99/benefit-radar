@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 거창군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "농업경영체등록확인서",
+    "개인정보활용동의서",
+    "견적서"
+  ],
   "eligibility": [
     "관내 과수 재배단체 및 농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "0df9b65398b2de07",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "과수자연재해경감지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "주민센터 : 읍,면사무소 경제산업담당 문의 및 방문 신청"
   ],
   "id": "gov24-547000000107",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +55,10 @@
   "sourceId": "547000000107",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 거창군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 자연재해 경감제 비용 50% 지원(30만원/ha)",
-    "신청 기간: 2026. 12. 31. ~ 2027. 1. 21."
+    "경상남도 거창군에서 과수 자연재해 경감 지원사업을 진행합니다.",
+    "자연재해 경감제, 복숭아 결실 봉지, 녹색필름, 고체연료 구입비 등을 50% 지원합니다.",
+    "신청 기간은 2026년 12월 31일부터 2027년 1월 21일까지입니다."
   ],
   "title": "과수 자연재해 경감 지원",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

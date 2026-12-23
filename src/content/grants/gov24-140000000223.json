@@ -1,10 +1,10 @@
 {
   "agency": "산림청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,31 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "공공건축물 중 준공 후 10년 이상 경과한 다중이용시설"
+  "documents": [
+    "'다중이용시설 실내목질화사업 공모계획'에 명시된 사업신청서",
+    "건축물 증빙자료",
+    "이용객 운영현황 등 첨부자료"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "eligibility": [
+    "공공건축물 중 준공 후 10년 이상 경과한 다중이용시설",
+    "지방자치단체의 장이 소유 또는 관리하는 건축물 (연면적 1천㎡ 이상)로서 최초 사용승인을 받은 후 10년 이상 경과",
+    "시설유형: 보건소, 의료기관, 도서관, 박물관, 미술관, 주민편의시설 등"
+  ],
+  "enrichedHash": "b272f895279518ef",
+  "exclusions": [
+    "국가 또는 지방자치단체에서 운영비를 일부 지원하고 있는 비영리법인 또는 이와 유사한 단체(기관)에서 소유하고 있는 건축물"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "다중이용시설실내환경개선국산목재",
   "howToApply": [
-    "방문신청"
+    "지자체(시·도)는 '다중이용시설 실내목질화사업 공모계획'에 따른 사업신청서 및 첨부서류를 작성합니다.",
+    "작성된 서류를 산림청에 제출합니다."
   ],
   "id": "gov24-140000000223",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +59,10 @@
   "sourceId": "140000000223",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "산림청에서 안내하는 지원사업입니다.",
-    "지원 내용: 지역 다중이용시설의 노후 실내환경을 국산목재로 개선",
-    "신청 기간: 사업연도 2월"
+    "지역 다중이용시설의 노후 실내환경을 국산목재로 개선하는 지원사업입니다.",
+    "소관기관은 산림청이며, 신청기간은 사업연도 2월입니다.",
+    "공공건축물 중 준공 후 10년 이상 경과한 다중이용시설을 대상으로 합니다."
   ],
   "title": "다중이용시설 실내환경 개선(국산목재)",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

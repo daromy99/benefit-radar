@@ -1,10 +1,10 @@
 {
   "agency": "행정안전부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,20 +20,31 @@
   ],
   "documents": [],
   "eligibility": [
-    "지방공무원 신규임용시험에 응시하는 저소득층, 장애인, 2명 이상의 미성년 자녀가 있는 사람 등"
+    "지방공무원 신규임용시험에 응시하는 저소득층, 장애인, 2명 이상의 미성년 자녀가 있는 사람 등",
+    "국민기초생활 보장법에 따른 수급자",
+    "차상위계층 대상자",
+    "한부모가족지원법에 따른 지원대상자",
+    "장애인연금법에 따른 수급자",
+    "민법 제4조에 따른 2명 이상의 미성년 자녀가 있는 사람"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "981feb13dd18358e",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "각 시험별 시험실시계획 공고문에 따른 원서접수 신청 기간 내 신청하시면 됩니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지방공무원신규임용시험응시수수료면제",
   "howToApply": [
-    "기타 온라인신청"
+    "인터넷을 통한 원서접수 시 응시수수료 면제 신청화면에서 해당하는 자격을 선택",
+    "개인정보제공 동의시 실시간 자격 확인을 통해 응시료 면제 여부 확인 가능"
   ],
   "id": "gov24-131200000002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +63,10 @@
   "sourceId": "131200000002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "행정안전부에서 안내하는 지원사업입니다.",
-    "지원 내용: 지방공무원 신규임용시험에 저소득층, 장애인, 2명 이상의 미성년 자녀가 있는 사람이 응시할 경우 응시수수료 면제",
-    "신청 기간: 각 시험별 시험실시계획 공고문에 따른 원서접수 신청 기간 내 신청"
+    "지방공무원 신규임용시험 응시 수수료를 면제해 드립니다.",
+    "저소득층, 장애인, 2명 이상의 미성년 자녀가 있는 사람이 대상입니다.",
+    "인터넷 원서접수 시 응시수수료 면제 신청화면에서 자격을 선택하여 신청합니다."
   ],
   "title": "지방공무원 신규 임용시험 응시 수수료 면제",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

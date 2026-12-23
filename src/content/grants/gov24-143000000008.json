@@ -1,10 +1,10 @@
 {
   "agency": "지식재산처",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,41 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "개인, 중소·중견기업, 공공기관 또는 비영리 법인·단체"
+  "documents": [
+    "사업자 등록증",
+    "중소기업확인서 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "개인",
+    "중소·중견기업",
+    "공공기관",
+    "비영리 법인·단체"
+  ],
+  "enrichedHash": "d1ebe0ac4b42fcc8",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "접수기관 별 상이합니다.",
+      "q": "신청기간은 언제인가요?"
+    },
+    {
+      "a": "과거 1~5년 30% 할인, 과거 6~10년 60% 할인, 과거 11년 이상 무료, 개인·중소·중견기업·공공기관 또는 비영리 법인·단체 50% 할인이 적용됩니다.",
+      "q": "벌크 데이터 제공 시 감면 혜택은 어떻게 되나요?"
+    },
+    {
+      "a": "개인, 중소·중견기업, 공공기관 또는 비영리 법인·단체 50% 할인 및 2개 이내 상품 신청 시 50% 할인이 적용됩니다.",
+      "q": "Open API 데이터 제공 시 감면 혜택은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "산업재산권정보제공수수료감면",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "정보제공 수수료 감면 요청 (전화문의)"
   ],
   "id": "gov24-143000000008",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +69,10 @@
   "sourceId": "143000000008",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "지식재산처에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 벌크 데이터 제공",
-    "신청 기간: 접수기관 별 상이"
+    "산업재산권 정보제공 수수료 감면 사업은 개인, 중소·중견기업, 공공기관 또는 비영리 법인·단체를 대상으로 합니다.",
+    "벌크 데이터 및 Open API 데이터 제공 시 이용 기간이나 상품 조건에 따라 수수료 할인 또는 무료 혜택을 지원합니다.",
+    "신청 기간은 접수기관 별로 상이하며, 정보제공 수수료 감면 요청을 전화로 문의하여 진행할 수 있습니다."
   ],
   "title": "산업재산권 정보제공 수수료 감면",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

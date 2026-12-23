@@ -1,10 +1,10 @@
 {
   "agency": "해양수산부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "조건불리지역(도서 및 접경지역)에 거주하는 어업인(어업경영체 등록)"
+  "documents": [
+    "조건불리지역 지급약정신청서",
+    "공익의무 관련 교육 수료증",
+    "지자체에서 수급자격요건을 증빙할 수 있는 서류"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "조건불리지역(도서 및 접경지역)에 거주하는 어업인(어업경영체 등록)",
+    "어업경영을 통한 수산물 연간 판매액 120만원 이상인 자",
+    "1년중 60일 이상 어업에 종사한 자"
+  ],
+  "enrichedHash": "11ec1c595983898e",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "시군구별로 신청기한은 변경될 수 있으므로 공고를 참조해야 합니다.",
+      "q": "신청기간은 언제인가요?"
+    },
+    {
+      "a": "연간 어가당 조건불리직불금 80만원이 지급되며, 80%는 어가에, 20%는 마을공동기금으로 적립됩니다.",
+      "q": "지원금은 어떻게 지급되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "조건불리지역직접지불제",
   "howToApply": [
-    "방문신청"
+    "지급약정신청서 및 증빙서류를 구비합니다.",
+    "마을공동운영위원회에 제출합니다."
   ],
   "id": "gov24-119200000191",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +66,10 @@
   "sourceId": "119200000191",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "해양수산부에서 안내하는 지원사업입니다.",
-    "지원 내용: 연간 어가당 조건불리직불금 80만원 지급",
-    "신청 기간: 시군구별로 신청기한은 변경될 수 있으므로 공고 참조"
+    "조건불리지역에 거주하며 어업경영체로 등록된 어업인을 지원합니다.",
+    "연간 어가당 조건불리직불금 80만원을 지급합니다.",
+    "신청서와 증빙서류를 갖추어 마을공동운영위원회에 제출해야 합니다."
   ],
   "title": "조건불리지역 직접지불제",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

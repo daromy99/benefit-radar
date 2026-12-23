@@ -1,10 +1,10 @@
 {
   "agency": "산업통상부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,32 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "광업법 제3조에 의한 법정광물 중 금속광종을 탐사ㆍ개발하고자 하는 광산"
+  "documents": [
+    "갱도현대화굴진 국고보조 지원신청서",
+    "갱도현대화굴진 해당 작업 계획서 (굴진 계획도면 첨부)",
+    "채굴계획인가서 증명원 1부",
+    "광업채굴원부 1부 (발행 2개월 이내)",
+    "지표 신설갱구설치 승인서 (신규 갱도 설치 광산에 한함)",
+    "수출실적 증빙서류",
+    "규격별 실제 굴진 단가 산출자료"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "광업법 제3조에 의한 법정광물 중 금속광종을 탐사ㆍ개발하고자 하는 광산",
+    "국고보조사업(광업선진화) 선정위원회를 통해 선정된 광산"
+  ],
+  "enrichedHash": "e92a430806795023",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "금속광산현대화굴진지원",
   "howToApply": [
-    "방문신청"
+    "지원안내 공고문 내 명시된 기한내 신청",
+    "구비서류를 준비하여 한국광해광업공단에 방문, 우편, FAX, 이메일 중 선택하여 신청서 제출"
   ],
   "id": "gov24-145000000053",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +60,10 @@
   "sourceId": "145000000053",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "산업통상부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 수입의존도가 높은 금속광의 자급률 향상을 위한 국내 금속광산 굴진비용 지원(사업비의 50% 이내 지원)",
-    "신청 기간: 지원안내 공고문 내 명시된 기한내 신청"
+    "수입의존도가 높은 금속광의 자급률 향상을 위해 국내 금속광산의 굴진비용을 지원합니다.",
+    "광업법에 따른 금속광종을 탐사 및 개발하고자 하는 광산이 지원 대상입니다.",
+    "신청은 한국광해광업공단에 방문, 우편, 팩스, 이메일로 서류를 제출하여 진행합니다."
   ],
   "title": "금속광산 현대화 굴진 지원",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

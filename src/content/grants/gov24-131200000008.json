@@ -1,10 +1,10 @@
 {
   "agency": "행정안전부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,33 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "만18세 미만의 자녀 2명 이상을 양육하는 자(가족관계등록부 기준, 양자 및 배우자 자녀 포함)"
+  "documents": [
+    "지방세 감면 신청서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "만18세 미만의 자녀 2명 이상을 양육하는 자 (가족관계등록부 기준, 양자 및 배우자 자녀 포함)"
+  ],
+  "enrichedHash": "1454af562f9d1710",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "자세한 날짜는 시군구청에 따라 다를 수 있으며, 2027년 12월 31일까지 취득세 감면이 적용됩니다.",
+      "q": "신청 기간은 언제까지인가요?"
+    },
+    {
+      "a": "3자녀는 취득세 100%(단, 6인 이하 승용자동차는 140만원 한도), 2자녀는 취득세 50%(단, 6인 이하 승용자동차는 70만원 한도)가 감면됩니다.",
+      "q": "감면 혜택은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "다자녀가구자동차취득세감면",
   "howToApply": [
-    "방문신청"
+    "시군구청에 방문하여 신청"
   ],
   "id": "gov24-131200000008",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +63,10 @@
   "sourceId": "131200000008",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "행정안전부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 2027년 12월 31일까지 취득세 감면",
-    "신청 기간: 자세한 날짜는 시군구청에 따라 다를 수 있음"
+    "2027년 12월 31일까지 다자녀가구 자동차취득세 감면이 지원됩니다.",
+    "만 18세 미만의 자녀 2명 이상을 양육하는 자가 대상입니다.",
+    "시군구청에 방문하여 지방세 감면 신청서를 제출하면 됩니다."
   ],
   "title": "다자녀가구 자동차취득세 감면",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

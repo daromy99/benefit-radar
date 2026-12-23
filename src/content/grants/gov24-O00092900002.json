@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시강진의료원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,24 +14,37 @@
     "headline": "○ 장례식장 이용시 시설사용료 감면 "
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "가족관계증명서",
+    "신분증",
+    "확인서 등"
+  ],
   "eligibility": [
     "국가유공자, 참전유공자, 5·18 민주유공자",
     "기초생활수급자",
-    "행려·무연고사망자등"
+    "행려·무연고사망자 등"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7e4904f919f427e8",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "장례식장 이용 시 시설사용료 감면이 제공되며, 대상에 따라 30% 또는 100% 감면됩니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장례식장이용요금감면",
   "howToApply": [
-    "방문신청"
+    "전라남도 강진의료원 장례식장 방문"
   ],
   "id": "gov24-O00092900002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +64,10 @@
   "sourceId": "O00092900002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시강진의료원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 장례식장 이용시 시설사용료 감면 ",
-    "신청 기간: 상시신청"
+    "장례식장 이용 시 시설사용료 감면 혜택을 제공합니다.",
+    "국가유공자, 기초생활수급자, 행려·무연고사망자 등이 대상입니다.",
+    "강진의료원 장례식장을 방문하여 상시 신청할 수 있습니다."
   ],
   "title": "장례식장 이용요금 감면",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

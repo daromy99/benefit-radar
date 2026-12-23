@@ -1,10 +1,10 @@
 {
   "agency": "기후에너지환경부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,33 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "주택, 건물 등에 신재생에너지 설비 설치시 지원(각 사업별 공고에 따름)"
+  "documents": [
+    "표준설치계약서 등(사업별 공고 참조)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "주택, 건물 등에 신재생에너지 설비 설치 시 지원(각 사업별 공고에 따름)",
+    "각 사업별 공고 및 고시에 따름"
+  ],
+  "enrichedHash": "82232e99352e4461",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매년 상반기입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "신재생에너지설비설치비용지원",
   "howToApply": [
-    "신청불필요"
+    "주택지원 : 주택지원사업 공고에 따라, 온라인 홈페이지에서 신청",
+    "건물지원 : 건물지원사업 공고에 따라 직접 서류제출 신청",
+    "융복합지원: 지자체 등 컨소시엄에서 한국에너지공단으로 사업계획서 제출",
+    "지역지원: 지자체에서 한국에너지공단으로 사업계획서 제출"
   ],
   "id": "gov24-145000000097",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +61,10 @@
   "sourceId": "145000000097",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "기후에너지환경부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 주택, 건물, 지역 등에 신재생에너지설비 설치시 설치비 지원",
-    "신청 기간: 매년 상반기"
+    "주택, 건물, 지역 등에 신재생에너지설비 설치 시 설치비를 지원합니다.",
+    "신청 기간은 매년 상반기입니다.",
+    "구체적인 자격과 지원 내용은 각 사업별 공고 및 고시에 따릅니다."
   ],
   "title": "신재생에너지 설비 설치 비용 지원",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

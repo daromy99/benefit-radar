@@ -1,10 +1,10 @@
 {
   "agency": "산업통상부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,34 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "중소형 플랜트 수주활동을 하는 EPC 사, 엔지니어링사, 설비 제조사 등"
+  "documents": [
+    "신청서",
+    "사업자등록증사본",
+    "회사소개서 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "중소형 플랜트 수주활동을 하는 EPC 사",
+    "엔지니어링사",
+    "설비 제조사 등",
+    "해외 진출 시장성 및 수주(수출) 가능성이 있는 기업"
+  ],
+  "enrichedHash": "c4ae7c6dbfce3035",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "브로슈어지원은 3월이며, 수출상담회는 상담회 개최 전 신청기간에 신청할 수 있습니다.",
+      "q": "신청기간은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "플랜트해외진출플랫폼운영",
   "howToApply": [
-    "기타 온라인신청"
+    "이메일 신청 접수"
   ],
   "id": "gov24-145000000099",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +62,10 @@
   "sourceId": "145000000099",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "산업통상부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 수출상담회 개최 및 외국어 브로슈어 제작 지원",
-    "신청 기간: -브로슈어지원: 3월-수출상담회: 상담회 개최전 신청기간"
+    "산업통상부에서 중소형 플랜트 해외진출 플랫폼 운영 사업을 지원합니다.",
+    "수출상담회 개최 및 외국어 브로슈어 제작을 지원합니다.",
+    "시장성평가와 수출화가능성 등으로 기업을 선별하여 지원합니다."
   ],
   "title": "플랜트 해외진출 플랫폼 운영",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "보건복지부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,30 @@
   ],
   "documents": [],
   "eligibility": [
-    "금연치료 지원사업 참여 병·의원(보건소, 보건지소 포함)의 금연치료 프로그램에 등록한 자"
+    "금연치료 지원사업 참여 병·의원(보건소, 보건지소 포함)의 금연치료 프로그램에 등록한 자",
+    "의료급여수급자, 저소득층(건강보험료 부과 하위 20%)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "1966513604dd646b",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "접수기관 별 상이합니다.",
+      "q": "신청기간은 언제인가요?"
+    },
+    {
+      "a": "해당없음입니다.",
+      "q": "구비서류가 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득층금연치료지원",
   "howToApply": [
-    "방문신청"
+    "금연치료 의료기관에 내원하여 금연치료 프로그램에 신청 등록"
   ],
   "id": "gov24-135200000101",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +60,10 @@
   "sourceId": "135200000101",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "보건복지부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 흡연자를 대상으로 금연성공률이 높은 의사의 진료상담과 금연치료의약품 및 금연보조제 구입비용 지원",
-    "신청 기간: 접수기관 별 상이"
+    "보건복지부에서 저소득층 등을 대상으로 금연치료 지원사업을 실시합니다.",
+    "흡연자를 대상으로 의사 진료상담과 금연치료의약품 및 금연보조제 구입비용을 지원합니다.",
+    "참여 병·의원 등에 내원하여 금연치료 프로그램에 신청 등록할 수 있습니다."
   ],
   "title": "저소득층 금연치료 지원",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

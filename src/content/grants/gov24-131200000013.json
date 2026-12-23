@@ -1,10 +1,10 @@
 {
   "agency": "행정안전부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,34 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "\"사회적기업육성법\" 제2조제1호에 따른 사회적기업(상법에 따른 회사인 경우에는 \"중소기업기본법\" 제2조제1항에 따른 중소기업으로 한정)"
+  "documents": [
+    "지방세감면신청서(취득세신고서 작성필요)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "사회적기업육성법 제2조제1호에 따른 사회적기업",
+    "상법에 따른 회사인 경우 중소기업기본법 제2조제1항에 따른 중소기업으로 한정"
+  ],
+  "enrichedHash": "c438d615644f9b6d",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "접수기관 별 상이합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "취득세 50%, 재산세 25% 감면(2024.12.31.한)을 받을 수 있습니다.",
+      "q": "어떤 혜택을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "사회적기업지방세감면",
   "howToApply": [
-    "방문신청"
+    "시군구청을 방문하여 신청"
   ],
   "id": "gov24-131200000013",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +64,10 @@
   "sourceId": "131200000013",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "행정안전부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 취득세50%, 재산세 25% 감면(2024.12.31.한)",
-    "신청 기간: 접수기관 별 상이"
+    "사회적기업을 대상으로 지방세를 감면해 주는 사업입니다.",
+    "취득세는 50%, 재산세는 25%가 감면되며 2024년 12월 31일까지 적용됩니다.",
+    "시군구청을 방문하여 지방세감면신청서를 제출해 신청할 수 있습니다."
   ],
   "title": "사회적기업 지방세 감면",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

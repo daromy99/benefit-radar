@@ -1,10 +1,10 @@
 {
   "agency": "중소벤처기업부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "장애인기업 중 1인 중증장애인 사업주"
+  "documents": [
+    "1인 장애인 사업주 보조공학기기 지원사업 지원금 지급 신청서",
+    "보조공학기기 납품 확인서",
+    "보조공학기기 이용 전․후 사진",
+    "보조공학기기 구매 관련 서류",
+    "지원금 지급 통장 사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "장애인기업 중 1인 중증장애인 사업주",
+    "평가우수자 선정"
+  ],
+  "enrichedHash": "e1dd9de6bc762af3",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "물품가액 5백만원 한도 내 지원하며, 자부담 10%가 있습니다.",
+      "q": "지원 금액과 본인 부담 비율은 어떻게 되나요?"
+    },
+    {
+      "a": "3~4월입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "1인사업자보조공학기기지원",
   "howToApply": [
-    "방문신청"
+    "서울특별시 영등포구 버드나루로 14길 25, 6층으로 방문 또는 우편 신청"
   ],
   "id": "gov24-142100000020",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +68,10 @@
   "sourceId": "142100000020",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "중소벤처기업부에서 안내하는 지원사업입니다.",
-    "지원 내용: 1인 장애인기업 사업주(대표자) 대상 보조공학기기",
-    "신청 기간: 3~4월"
+    "1인 장애인기업 사업주를 대상으로 보조공학기기를 지원합니다.",
+    "물품가액 5백만원 한도 내에서 지원하며 자부담 10%가 있습니다.",
+    "신청 기간은 3~4월이며 방문 또는 우편으로 접수할 수 있습니다."
   ],
   "title": "1인 사업자 보조공학기기 지원",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

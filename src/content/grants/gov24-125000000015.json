@@ -1,10 +1,10 @@
 {
   "agency": "통일부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,25 @@
   ],
   "documents": [],
   "eligibility": [
-    "북한이탈주민의 보호 및 정착 지원에 관한 법률 제8조 제1항에 따른 통일부 장관의 보호 결정을 받은 북한이탈주민"
+    "북한이탈주민의 보호 및 정착 지원에 관한 법률 제8조 제1항에 따른 통일부 장관의 보호 결정을 받은 북한이탈주민",
+    "보호결정 당시 만 60세 이상인 자",
+    "보호결정 당시 한부모가정으로서 북한이탈주민 자녀가 있는 북한이탈주민",
+    "제3국출생 아동 자녀가 있는 북한이탈주민",
+    "중증질환으로 장기치료를 받는 북한이탈주민",
+    "장애등급을 받은 북한이탈주민"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "51fdeccee840ee0d",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "북한이탈주민정착금지원가산금",
   "howToApply": [
-    "직접입력"
+    "남북하나재단에 신청"
   ],
   "id": "gov24-125000000015",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +55,10 @@
   "sourceId": "125000000015",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "통일부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 고령가산금 : 보호 결정 당시 만 60세 이상인 북한이탈주민에게 지원 ",
-    "신청 기간: 접수기관 별 상이"
+    "통일부에서 북한이탈주민을 대상으로 정착금 지원(가산금) 사업을 안내하고 있습니다.",
+    "지원 대상은 보호 결정 당시 만 60세 이상, 한부모가정, 제3국 출생 아동 자녀, 중증질환 장기치료, 장애등급 등을 충족하는 북한이탈주민입니다.",
+    "신청 기간은 접수기관 별로 상이하며, 남북하나재단에 신청할 수 있습니다."
   ],
   "title": "북한이탈주민 정착금 지원(가산금)",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

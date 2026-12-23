@@ -1,10 +1,10 @@
 {
   "agency": "문화체육관광부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,22 +17,36 @@
     "cash",
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "국내대학원: 추천서, 재학증명서, 등록금영수증, 학업계획서, 통장사본 등",
+    "국외유학: 추천서, 서약서, 재정보증서, 입학허가서, 해당 외국어 성적표, 국외수학계획서, 병적증명서 등"
+  ],
   "eligibility": [
     "전·현직 장애 국가대표 선수, 지도자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b048607712ec9690",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "국내대학원 진학을 희망하는 국가대표 선수/지도자 대상 학기당 450만원 범위 내의 입학금 및 등록금을 지원합니다.",
+      "q": "국내대학원 교육지원금은 얼마까지 지원되나요?"
+    },
+    {
+      "a": "모집공고 시 제공됩니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애체육인교육지원금",
   "howToApply": [
-    "방문신청"
+    "대상자가 해당 가맹 경기단체로 신청",
+    "가맹 경기단체에서 대상자를 대한체육회 또는 대한장애인체육회로 추천",
+    "대한체육회 또는 대한장애인체육회에서 대상자를 공단으로 추천"
   ],
   "id": "gov24-137100000235",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +65,10 @@
   "sourceId": "137100000235",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "문화체육관광부에서 안내하는 지원사업입니다.",
-    "지원 내용: ㅇ국내대학원 교육지원금 : 국내대학원 진학을 희망하는 국가대표 선수/지도자 대상 학기당 450만원 범위 내의 입학금 및 등록금 지원",
-    "신청 기간: 모집공고 시 제공"
+    "장애 체육인 교육지원금 사업은 문화체육관광부에서 지원합니다.",
+    "국내대학원 진학 및 체육분야 국외유학을 희망하는 국가대표 선수와 지도자를 대상으로 합니다.",
+    "선정위원회 평가 등 종합 평가점수 순위에 따라 대상자가 선정됩니다."
   ],
   "title": "장애 체육인 교육지원금",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "국방부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,20 +20,33 @@
   ],
   "documents": [],
   "eligibility": [
-    "「국민기초생활 보장법」에 따른 수급자 또는 차상위계층, 「한부모 가족지원법」에 따른 지원대상자, 「장애인연금법」에 따른 수급자, 2명 이상의 미성년 자녀가 있는 사람"
+    "국민기초생활 보장법에 따른 수급자 또는 차상위계층",
+    "한부모 가족지원법에 따른 지원대상자",
+    "장애인연금법에 따른 수급자",
+    "2명 이상의 미성년 자녀가 있는 사람"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "09844cc22969ff1a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "접수기관 별 상이합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "군무원 채용 시험에 응시할 경우 응시 수수료가 면제됩니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "군무원채용시험응시수수료면제",
   "howToApply": [
-    "직접입력"
+    "국방부 군무원 채용 홈페이지(https://recruit.mnd.go.kr:470/recruit.do) 접속",
+    "군무원 채용시험 원서 접수 시 응시수수료 면제 신청"
   ],
   "id": "gov24-129000000032",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +65,10 @@
   "sourceId": "129000000032",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "국방부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 군무원 채용 시험에 응시할 경우 응시 수수료 면제",
-    "신청 기간: 접수기관 별 상이"
+    "군무원 채용 시험에 응시할 경우 응시 수수료가 면제됩니다.",
+    "수급자, 차상위계층, 한부모가족, 장애인연금 수급자 및 미성년 자녀가 2명 이상인 사람이 대상입니다.",
+    "국방부 군무원 채용 홈페이지에서 원서 접수 시 신청할 수 있습니다."
   ],
   "title": "군무원 채용시험 응시수수료 면제",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "문화체육관광부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "전·현직 장애 국가대표 선수, 지도자 중 에 따른 수급자 등 경제적으로 어려운 자"
+  "documents": [
+    "체육인 복지 지원사업 시행지침 운영규정 별지 22호 서식 등 공고문 내 명시된 필요 서류"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "전·현직 장애 국가대표 선수, 지도자 중 국민기초생활법에 따른 수급자, 차상위계층 등 경제적으로 어려운 자",
+    "예산 범위 내에서 규정 요건에 적합한 사람 중 소득 수준이 낮은 순으로 선정"
+  ],
+  "enrichedHash": "0a9360da2ccbc4ec",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "월 50만원씩 12개월 지급합니다.",
+      "q": "지원 금액과 기간은 어떻게 되나요?"
+    },
+    {
+      "a": "모집공고 시 제공됩니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애체육인생활지원금지원",
   "howToApply": [
-    "방문신청"
+    "대상자가 해당 가맹 경기단체로 신청",
+    "가맹 경기단체에서 대상자를 대한체육회 또는 대한장애인체육회로 추천",
+    "대한체육회 또는 대한장애인체육회에서 대상자를 국민체육진흥공단으로 추천"
   ],
   "id": "gov24-137100000034",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "137100000034",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "문화체육관광부에서 안내하는 지원사업입니다.",
-    "지원 내용: 장애 국가대표 선수, 지도자 중 경제적으로 어려운 자(국민기초생활법에 따른 수급자, 차상위계층 등)에게 월 50만원씩 12개월 지급",
-    "신청 기간: 모집공고 시 제공"
+    "장애 국가대표 선수와 지도자 중 경제적으로 어려운 사람을 지원합니다.",
+    "국민기초생활보장법에 따른 수급자, 차상위계층 등이 대상입니다.",
+    "월 50만원씩 12개월 동안 지원금을 지급합니다."
   ],
   "title": "장애 체육인 생활지원금 지원",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

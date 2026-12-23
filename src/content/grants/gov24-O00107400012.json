@@ -1,10 +1,10 @@
 {
   "agency": "충청남도천안의료원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,26 +14,32 @@
     "headline": "○ 도내 저소득층 노인을 대상으로 노인성 질환에 대한 진료비 지출 부담을 해소하고 실질적인 의료 혜택을 제공하여 삶의 질을 향상시키고자 함"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "취약계층 의료지원사업 지원 의뢰서",
+    "개인정보 수집 및 이용 제공 동의서",
+    "주민 등록 등본, 차상위 경감 대상 확인서, 건강보험 납부 확인서 (해당 하는 사항 중 1개)",
+    "의료급여 수급권자의 경우 의료급여 의뢰서"
+  ],
   "eligibility": [
-    "(공통)충남도내 주소를 두고 있는 만 65세 이상 취약계층",
+    "충남도내 주소를 두고 있는 만 65세 이상 취약계층",
     "의료급여 1종 및 2종, 차상위본인부담경감대상자",
     "건강보험 납부 하위20%이하(20분위 중 4분위 이하)",
     "장애정도가 심한 장애인(나이 제한 없음)",
     "기준 중위소득 80% 이하를 충족하면서 관할 지역 보건소장이 지원이 필요하다고 인정하는 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "9b1a2b15c4c10f24",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "취약계층의료지원사업",
   "howToApply": [
-    "방문신청||직접입력"
+    "보건소 방문 신청",
+    "유선 전화"
   ],
   "id": "gov24-O00107400012",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +58,10 @@
   "sourceId": "O00107400012",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도천안의료원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 도내 저소득층 노인을 대상으로 노인성 질환에 대한 진료비 지출 부담을 해소하고 실질적인 의료 혜택을 제공하여 삶의 질을 향상시키고자 함",
-    "신청 기간: 상시신청"
+    "충청남도천안의료원에서 취약계층 의료지원사업을 상시신청으로 진행합니다.",
+    "도내 저소득층 노인 등을 대상으로 노인성 질환에 대한 검진 및 수술 본인 부담금을 전액 지원합니다.",
+    "보건소 방문 신청 또는 유선 전화를 통해 신청할 수 있습니다."
   ],
   "title": "취약계층 의료지원사업",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

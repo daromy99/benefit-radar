@@ -1,10 +1,10 @@
 {
   "agency": "(재)전북여성가족재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,38 @@
     "headline": "○ 다둥이카드 소지자, 국민기초생활수급자 1가구 1명, 장애인통합복지카드 소지자에게 연1회 1과목 무료 수강 혜택 제공"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "다둥이카드 소지자, 국민기초생활수급자 1가구 1명, 장애인복지카드 소지자"
+  "documents": [
+    "장애인복지카드",
+    "다둥이카드",
+    "기초생활스급자 증명서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "다둥이카드 소지자",
+    "국민기초생활수급자 1가구 1명",
+    "장애인복지카드 또는 장애인통합복지카드 소지자"
+  ],
+  "enrichedHash": "0bbd2324460a3f85",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "대상자별 연 1회 1과목에 한하며, 과목 정원의 10% 한정으로 무료수강 혜택이 제공됩니다.",
+      "q": "지원 횟수와 과목 제한이 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "문화센터무료수강혜택",
   "howToApply": [
-    "기타 온라인신청"
+    "전북여성교육문화센터 홈페이지(https://www.jbwc.re.kr) 접속",
+    "교육수강신청을 통한 온라인 신청"
   ],
   "id": "gov24-O00100800003",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +64,10 @@
   "sourceId": "O00100800003",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "(재)전북여성가족재단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 다둥이카드 소지자, 국민기초생활수급자 1가구 1명, 장애인통합복지카드 소지자에게 연1회 1과목 무료 수강 혜택 제공",
-    "신청 기간: 상시신청"
+    "(재)전북여성가족재단에서 문화센터 무료 수강 혜택을 제공합니다.",
+    "다둥이카드 소지자, 국민기초생활수급자, 장애인통합복지카드 소지자가 대상입니다.",
+    "상시신청으로 전북여성교육문화센터 홈페이지에서 온라인으로 신청할 수 있습니다."
   ],
   "title": "문화센터 무료 수강 혜택",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

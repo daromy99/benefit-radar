@@ -1,10 +1,10 @@
 {
   "agency": "과학기술정보통신부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,23 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "청각․언어장애인, 청각․언어장애인과 통화를 원하는 국민"
+    "청각․언어장애인",
+    "청각․언어장애인과 통화를 원하는 국민",
+    "장애 여부"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "fde15e89269b1ddb",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "통신중계서비스제공",
   "howToApply": [
-    "기타 온라인신청"
+    "손말이음센터 홈페이지 접속",
+    "손말이음센터 모바일앱(안드로이드 및 IOS) 이용"
   ],
   "id": "gov24-WII000001190",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +51,10 @@
   "sourceId": "WII000001190",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "과학기술정보통신부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원기간 : 연중 무휴(365일 24시간)",
-    "신청 기간: 연중"
+    "과학기술정보통신부에서 청각․언어장애인 및 통화 희망 국민을 위한 통신중계 서비스를 연중 365일 24시간 제공합니다.",
+    "수어(영상)중계서비스와 문자중계서비스를 지원합니다.",
+    "신청은 손말이음센터 홈페이지와 모바일앱을 통해 가능합니다."
   ],
   "title": "통신중계 서비스 제공",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "중소벤처기업부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,40 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "사업공고일 기준 업력 7년 이내 창업기업(신산업 분야는 업력 10년 이내)"
+  "documents": [
+    "사업신청서 (온라인 입력)",
+    "사업계획서",
+    "대표자 신분증 사본",
+    "사업자 증빙 (사업자등록증, 법인등기부등본)",
+    "창업사업화 지원사업 청렴실천 선언문",
+    "창업유지동의서",
+    "창업기업확인서 또는 창업기업 증빙서류"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "사업공고일 기준 업력 7년 이내 창업기업 (신산업 분야는 업력 10년 이내)"
+  ],
+  "enrichedHash": "8900291fd7c8c2e2",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "해외시장 진출자금은 평균 3천만원이 차등 지원되며, 총사업비는 정부지원사업비(70%이하) 및 창업기업 자기부담사업비(30%이상)로 구성됩니다.",
+      "q": "지원금 규모는 어떻게 되나요?"
+    },
+    {
+      "a": "요건검토(신청자격 등), 서류평가(사업적합성, 비즈니스모델, 글로벌 진출 역량 및 성장 가능성 등), 발표평가 등을 거쳐 선정됩니다.",
+      "q": "선정 절차는 어떻게 진행되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "글로벌액셀러레이팅지원",
   "howToApply": [
-    "기타 온라인신청"
+    "사업공고문에 명시된 신청기간에 한해 신청 가능",
+    "창업지원포털(https://www.k-startup.go.kr/)에서 온라인 신청"
   ],
   "id": "gov24-142100000056",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +68,10 @@
   "sourceId": "142100000056",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "중소벤처기업부에서 안내하는 지원사업입니다.",
-    "지원 내용: 해외진출을 희망하는 업력 7년 이내(신산업 분야는 10년 이내) 창업기업에 국내외 액셀러레이팅 프로그램 및 해외시장 진출자금 지원",
-    "신청 기간: 사업공고문에 명시된 신청기간에 한해 신청 가능"
+    "중소벤처기업부는 해외진출을 희망하는 업력 7년 이내(신산업 분야는 10년 이내) 창업기업을 지원합니다.",
+    "국내외 액셀러레이팅 프로그램과 함께 평균 3천만 원의 해외시장 진출자금이 차등 지원됩니다.",
+    "신청은 창업지원포털(https://www.k-startup.go.kr/)을 통해 온라인으로 할 수 있습니다."
   ],
   "title": "글로벌 액셀러레이팅 지원",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

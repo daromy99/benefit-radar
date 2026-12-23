@@ -1,10 +1,10 @@
 {
   "agency": "고용노동부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128496",
   "audiences": [
@@ -19,9 +19,10 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "중소기업",
+    "고용보험 피보험자 20인 이상 기업(전국 소재)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "56678e66f3fd4551",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-12-23",
@@ -30,9 +31,9 @@
     "온라인 접수 (한국경영혁신중소기업협회)"
   ],
   "id": "bizinfo-PBLN_000000000128496",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -47,14 +48,14 @@
   ],
   "seriesKey": "bizinfo:미래내일일경험인턴형참여기업모집공고",
   "source": "bizinfo",
-  "sourceHash": "cba7f86d0b50526c",
+  "sourceHash": "56678e66f3fd4551",
   "sourceId": "PBLN_000000000128496",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128496",
   "summary3": [
-    "고용노동부에서 안내하는 지원사업입니다.",
-    "지원 내용: 메인비즈협회(운영기관)는 고용노동부가 주관하고 대한상공회의소와 협력하여 추진하는「2027년 미래내일 일경험(인턴형)」사업을 운영하고 있습니다. 이에 참여기업을 다음과 같이 모집하오니 많은 신청 바랍니다.",
-    "신청 기간: 2027-01-04 ~ 2027-06-30"
+    "고용노동부 주관의 2027년 미래내일 일경험(인턴형) 사업 참여기업을 모집합니다.",
+    "고용보험 피보험자 20인 이상인 전국 소재 중소기업을 대상으로 합니다.",
+    "인턴형 프로그램 관련 기업 지원금, 멘토비, 청년 인건비 등이 전액 지원됩니다."
   ],
   "title": "2027년 미래내일 일경험(인턴형) 참여기업 모집 공고",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "중소벤처기업부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,22 +19,26 @@
     "cash",
     "loan"
   ],
-  "documents": [],
+  "documents": [
+    "기술사업계획서",
+    "IR자료 등"
+  ],
   "eligibility": [
     "기술보증관계가 성립한 창업·기술혁신 중소기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "ba008d4af7e6d856",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "보증연계투자지원",
   "howToApply": [
-    "방문신청"
+    "영업점 방문",
+    "전화 문의"
   ],
   "id": "gov24-142100000008",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +57,10 @@
   "sourceId": "142100000008",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "중소벤처기업부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 최고한도 30억원",
-    "신청 기간: 접수기관 별 상이"
+    "중소벤처기업부에서 보증연계투자 지원 사업을 안내합니다.",
+    "기술보증관계가 성립한 창업 및 기술혁신 중소기업을 대상으로 합니다.",
+    "최고한도 30억원까지 지원이 가능합니다."
   ],
   "title": "보증연계투자 지원",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

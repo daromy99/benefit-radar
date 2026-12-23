@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128488",
   "audiences": [
@@ -18,9 +18,10 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "마을기업"
+    "공고일 기준 지역 내 소재하고 있는 사업장을 기반으로 마을기업 지정(운영)요건을 모두 충족한 법인",
+    "신규(1회차), 재지정(2회차), 고도화(3회차) 마을기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "6bf2f82c9e033b7d",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-12-22",
@@ -30,9 +31,9 @@
     "접수처 : 사업장 소재지 관할 구ㆍ군(마을기업 담당부서)"
   ],
   "id": "bizinfo-PBLN_000000000128488",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +52,10 @@
   "sourceId": "PBLN_000000000128488",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128488",
   "summary3": [
-    "부산광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: 2027 마을기업 육성사업 시행지침(행정안전부)에 따라 부산광역시 마을기업(신규, 재지정, 고도화)을 다음과 같이 모집 공고 합니다.",
-    "신청 기간: 2027-01-04 ~ 2027-01-08"
+    "부산시가 2027년 마을기업(신규, 재지정, 고도화)을 모집합니다.",
+    "신청 기간은 2027-01-04부터 2027-01-08까지입니다.",
+    "사업장 소재지 관할 구·군 마을기업 담당부서에 방문하여 접수할 수 있습니다."
   ],
   "title": "[부산] 2027년 마을기업 모집 공고",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

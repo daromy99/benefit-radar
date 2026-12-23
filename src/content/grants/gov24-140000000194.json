@@ -1,10 +1,10 @@
 {
   "agency": "산림청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,24 +16,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "주민등록증 사본 1부.",
+    "유효기간이 만료되지 않은 목재 이용 명예 감시원증 원본(재위촉을 받으려는 경우만 해당함)"
+  ],
   "eligibility": [
     "소비자·생산자 단체 및 비영리법인의 회원·직원(장의 추천)",
     "자원봉사자(목재제품의 유통에 관심이 있는 자 등)",
-    "산림청의 설립허가를 받은 법인의 회원·직원(법인의 장 추천)"
+    "산림청의 설립허가를 받은 법인의 회원·직원(법인의 장 추천)",
+    "소비자 생산자 단체 및 비영리법인의 회원, 직원 중 해당 단체 및 법인 장의 추천을 받은자, 자원봉사자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "928ea635c024fabe",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "2024년부터 목재이용명예감시원은 미운영(관련 예산 없음)합니다.",
+      "q": "2024년에도 운영되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "목재이용명예감시원일자리제공",
   "howToApply": [
-    "방문신청"
+    "신청서 작성(신청인)",
+    "접수",
+    "검토확인(처리기관 : 시도, 시군구, 지방산림청)",
+    "결재",
+    "목재이용명예 감시원증 발급"
   ],
   "id": "gov24-140000000194",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +65,10 @@
   "sourceId": "140000000194",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "산림청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 활동수당(5만원/1일), 교육비, 여비, 감시 물품 등 지원",
-    "신청 기간: 지방산림청(국유림관리소)별로 모집(2~3월)(2024년 미운영)"
+    "목재이용명예 감시원 일자리 제공 사업입니다.",
+    "활동수당(5만원/1일), 교육비, 여비, 감시 물품 등을 지원합니다.",
+    "2024년부터 목재이용명예감시원은 미운영합니다."
   ],
   "title": "목재이용명예 감시원 일자리 제공",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

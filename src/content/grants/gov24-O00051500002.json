@@ -1,10 +1,10 @@
 {
   "agency": "재단법인시흥시청소년청년재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,7 +14,11 @@
     "headline": "○ 수강료 감면(50%)"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "증빙서류 지참(발급기준일 3개월 이내)",
+    "대상자 자격 확인 서류 및 등록증"
+  ],
   "eligibility": [
     "등록장애인",
     "국가유공자",
@@ -22,18 +26,18 @@
     "소년소녀가정, 한부모가족지원법에 의한 보호대상자",
     "그린카드 소지자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "fbe34316adf40606",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "사회적취약계층강좌수강료감면",
   "howToApply": [
-    "방문신청"
+    "시흥시청소년수련관 직접 방문"
   ],
   "id": "gov24-O00051500002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +56,10 @@
   "sourceId": "O00051500002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "재단법인시흥시청소년청년재단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 수강료 감면(50%)",
-    "신청 기간: 상시신청"
+    "사회적취약계층을 대상으로 강좌 수강료 감면 지원 사업이 진행됩니다.",
+    "자격에 따라 수강료의 5%, 10%, 50%가 감면됩니다.",
+    "상시로 신청할 수 있으며 시흥시청소년수련관에 방문하여 신청합니다."
   ],
   "title": "사회적취약계층 강좌 수강료 감면",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

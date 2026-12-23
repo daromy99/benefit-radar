@@ -1,10 +1,10 @@
 {
   "agency": "중소벤처기업부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128495",
   "audiences": [
@@ -20,20 +20,22 @@
   ],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "중소기업",
+    "제조 창업기업을 지원할 기관 (사업별 주관기관 모집 세부 계획에 따름)",
+    "컨소시엄의 경우 대표기관(대표 주관기관)이 지원사업 신청"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "6d25766ba9b5a3a7",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-12-23",
   "groupKey": "제조창업활성화지원사업주관기관모집공고",
   "howToApply": [
-    "온라인 접수(K-Startup)"
+    "K-Startup을 통한 온라인 접수"
   ],
   "id": "bizinfo-PBLN_000000000128495",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +54,10 @@
   "sourceId": "PBLN_000000000128495",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128495",
   "summary3": [
-    "중소벤처기업부에서 안내하는 지원사업입니다.",
-    "지원 내용: 제조 창업기업 발굴 및 육성을 위해 우수한 창업지원 역량을 갖춘 제조 창업 활성화 사업의 주관기관을 다음과 같이 모집 공고합니다.",
-    "신청 기간: 2026-12-29 ~ 2027-01-13"
+    "중소벤처기업부에서 2027년 제조 창업 활성화 지원사업을 수행할 주관기관을 모집합니다.",
+    "제조 창업기업 발굴 및 육성을 위한 우수 역량을 갖춘 기관이 지원할 수 있습니다.",
+    "신청 기간은 2026년 12월 29일부터 2027년 1월 13일까지입니다."
   ],
   "title": "2027년 제조 창업 활성화 지원사업 주관기관 모집 공고",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

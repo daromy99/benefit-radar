@@ -1,10 +1,10 @@
 {
   "agency": "통일부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -19,20 +19,25 @@
   "documents": [],
   "eligibility": [
     "통일부 장관의 보호결정을 받은 북한이탈주민",
-    "북한이탈주민의 보호 및 정착지원에 관한 법률 제8조제1항에 근거"
+    "북한이탈주민 보호대상자 중 정착지원법에 의거한 보호결정에 따른 세대주, 또는 2인 이상 추가 합류 세대원"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "6bd6a04b94bb37fa",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "1인 세대 기준 1,500만원, 2인 세대 2,400만원, 3인 세대 3,150만원, 4인 세대 3,900만원을 지원하며 세대 합가 시 차액을 지급합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "북한이탈주민정착금지원기본금",
   "howToApply": [
-    "신청불필요"
+    "통일부 보호결정시 지급 결정"
   ],
   "id": "gov24-125000000014",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +56,10 @@
   "sourceId": "125000000014",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "통일부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 북한이탈주민의 보호 및 정착지원에 관한 법률 시행령 제39조에 근거하여 세대 및 세대 구성원의 수에 따라 아래와 같이 지원",
-    "신청 기간: 통일부 보호결정시 지급 결정"
+    "통일부 장관의 보호결정을 받은 북한이탈주민을 대상으로 합니다.",
+    "세대 및 세대 구성원의 수에 따라 기본 정착금을 지원합니다.",
+    "통일부 보호결정 시 지급이 결정됩니다."
   ],
   "title": "북한이탈주민 정착금 지원(기본금)",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "산림청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,42 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "「영유아보육법」제10조의 어린이집"
+  "documents": [
+    "사업신청서",
+    "사업계획서",
+    "건물 등기사항 증명서류",
+    "석면조사 결과보고서"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "eligibility": [
+    "「영유아보육법」제10조의 어린이집",
+    "법인·단체 등 어린이집, 직장어린이집, 가정어린이집, 협동어린이집, 민간어린이집 (국가 또는 지방자치단체의 장이 소속 공무원을 위하여 설치·운영하는 직장어린이집 제외)",
+    "연면적 300㎡ 이상 어린이집",
+    "신청일 기준 어린이집 석면조사 실시결과 미검출 어린이집"
+  ],
+  "enrichedHash": "7f3f94c8ccf5966b",
+  "exclusions": [
+    "국가 또는 지방자치단체의 장이 소속 공무원을 위하여 설치·운영하는 직장어린이집"
+  ],
+  "faq": [
+    {
+      "a": "접수기관 별로 상이합니다.",
+      "q": "신청기간은 언제인가요?"
+    },
+    {
+      "a": "우리나라에 심고 가꾸어 수확한 나무로 만든 국산목재 제품만 사용 가능합니다.",
+      "q": "어떤 자재를 사용하여 실내환경을 개선하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "민간어린이집실내환경개선지원국산목재",
   "howToApply": [
-    "방문신청"
+    "'어린이 이용시설 목조화사업 공모계획'에 명시된 사업신청서 및 첨부서류 작성",
+    "시·군·구청에 제출"
   ],
   "id": "gov24-140000000222",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +72,10 @@
   "sourceId": "140000000222",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "산림청에서 안내하는 지원사업입니다.",
-    "지원 내용: 어린이집 실내환경을 국산목재로 개선",
-    "신청 기간: 접수기관 별 상이"
+    "어린이집 실내환경을 국산목재로 개선하는 지원사업입니다.",
+    "신청기간은 접수기관 별로 다릅니다.",
+    "구체적인 신청 방법과 서류는 공모계획을 확인해야 합니다."
   ],
   "title": "민간어린이집 실내환경 개선 지원(국산목재)",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

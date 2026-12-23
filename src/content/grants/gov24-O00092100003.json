@@ -1,10 +1,10 @@
 {
   "agency": "재단법인연수문화재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,37 @@
     "headline": "○ 아트플러그 연수 공간 지원"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "연수구 관내 거주 예술인 및 소재 예술단체"
+  "documents": [
+    "[개인] 공고일 이후, 연수구 거주를 확인할 수 있는 주민등록등(초)본",
+    "[개인] 예술인활동증명 혹은 포트폴리오",
+    "[단체] 공고일 이후, 연수구 소재를 확인할 수 있는 사업자등록증 혹은 고유번호증",
+    "[단체] 단체의 포트폴리오"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "연수구 관내 거주 예술인",
+    "연수구 소재 예술단체"
+  ],
+  "enrichedHash": "363deb4d5c5216cc",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "스튜디오 제공, 공용 시설 제공(공용 주방, 샤워실, 세탁실, 커뮤니티 라운지 등), 오픈스튜디오(결과발표) 지원, 스튜디오 임대료 및 관리비(전기, 수도, 통신 등) 무상 지원이 제공됩니다.",
+      "q": "지원되는 내용에는 어떤 것이 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "아트플러그연수공간지원사업연수체크인",
   "howToApply": [
-    "직접입력"
+    "사업 담당자 이메일(yge0331@ysfac.or.kr)로 접수"
   ],
   "id": "gov24-O00092100003",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +63,10 @@
   "sourceId": "O00092100003",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "재단법인연수문화재단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 아트플러그 연수 공간 지원",
-    "신청 기간: 상시신청"
+    "연수구 내 거주하는 예술인과 소재 예술단체를 대상으로 아트플러그 연수 공간을 지원합니다.",
+    "창작 스튜디오와 공용 시설을 제공하며 임대료와 관리비가 무상 지원됩니다.",
+    "신청은 상시 가능하며 사업 담당자 이메일로 접수할 수 있습니다."
   ],
   "title": "아트플러그 연수 공간 지원 사업 : 연수 체크인",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

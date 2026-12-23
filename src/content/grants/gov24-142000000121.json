@@ -1,10 +1,10 @@
 {
   "agency": "중소벤처기업부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "업종별 중소기업 단체(조합, 협회 등) 및 중소기업 지원 유관기관이 주관하여 참여"
+  "documents": [
+    "사업 신청서",
+    "사업 계획서 및 첨부 서류 등 일체"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "업종별 중소기업 단체(조합, 협회 등) 및 중소기업 지원 유관기관이 주관하여 참여",
+    "서류평가 및 심의조정위원회를 통해 최종 선정"
+  ],
+  "enrichedHash": "489f367e882dfa79",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "사업 공고문 참고",
+      "q": "신청기간은 언제인가요?"
+    },
+    {
+      "a": "원문에 금액 정보가 없습니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "수출컨소시엄업종별중소기업해외전시회참여지원",
   "howToApply": [
-    "기타 온라인신청"
+    "중소기업해외전시포털(https://www.smes.go.kr/sme-expo/site/main/home.do) 온라인 접수",
+    "신청서식 및 관련 첨부서류 오프라인 제출"
   ],
   "id": "gov24-142000000121",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +66,10 @@
   "sourceId": "142000000121",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "중소벤처기업부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 중소기업으로 구성된 수출컨소시엄별 현지 시장조사 및 홍보, 바이어 사전 발굴, 전시회 참가, 사후관리 등에 드는 공통비용 지원",
-    "신청 기간: 사업 공고문 참고"
+    "중소벤처기업부에서 주관하는 수출컨소시엄(업종별 중소기업 해외전시회 참여 지원) 사업입니다.",
+    "중소기업으로 구성된 수출컨소시엄의 해외전시회 참가 및 관련 공통비용을 지원합니다.",
+    "중소기업해외전시포털을 통한 온라인 접수 및 오프라인 서류 제출로 신청할 수 있습니다."
   ],
   "title": "수출컨소시엄(업종별 중소기업 해외전시회 참여 지원)",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

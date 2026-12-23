@@ -1,10 +1,10 @@
 {
   "agency": "해양수산부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,24 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "지원신청서 및 증빙서류 등"
+  ],
   "eligibility": [
     "수산식품을 가공생산하는 개인 또는 단체"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "79598943a1bf570e",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "수산식품가공설비지원",
   "howToApply": [
-    "방문신청"
+    "해당 지자체 서류제출"
   ],
   "id": "gov24-119200000143",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +52,10 @@
   "sourceId": "119200000143",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "해양수산부에서 안내하는 지원사업입니다.",
-    "지원 내용: 수산식품 안전에 필요한 품질관리 및 생산성 제고를 위해 필요한 기기 개선비용 지원",
-    "신청 기간: 별도 공고기한내"
+    "수산식품 가공생산 개인 또는 단체에게 기기 개선비용을 지원합니다.",
+    "수산식품 안전에 필요한 품질관리 및 생산성 제고를 목표로 합니다.",
+    "신청방법은 해당 지자체에 서류제출로 진행됩니다."
   ],
   "title": "수산식품 가공설비 지원",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

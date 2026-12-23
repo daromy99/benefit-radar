@@ -1,10 +1,10 @@
 {
   "agency": "재단법인울주문화재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,23 +14,35 @@
     "headline": "문화 활동 참여에 어려움을 겪고 있는 사회적 약자, 소외 이웃들의 문화 향유를 위해 주민들의 일상생활 공간(아파트, 마을회관, 복지시설, 학교, 직장 등)으로 찾아가는 공연·문화체험 활동"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "울주문화재단 홈페이지에서 다운로드한 신청 서식"
+  ],
   "eligibility": [
     "주민생활(문화·교육·복지·경제 등 일상 전반)과 관련된 공공유관기관 및 시설",
     "울주군 생활공동체(민간시설·주민공동체)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c3755d74be970422",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "아파트, 마을회관, 복지시설, 학교, 직장 등 주민들의 일상생활 공간으로 찾아갑니다.",
+      "q": "어떤 장소로 찾아가나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "찾아가는문화예술공연및체험프로그램울주공연배달문화놀이배달",
   "howToApply": [
-    "방문신청||직접입력"
+    "울주문화재단 홈페이지에서 신청 서식 다운로드 및 작성",
+    "공문, 이메일, 또는 팩스로 신청"
   ],
   "id": "gov24-O00090200002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -49,10 +61,10 @@
   "sourceId": "O00090200002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "재단법인울주문화재단에서 안내하는 지원사업입니다.",
-    "지원 내용: 문화 활동 참여에 어려움을 겪고 있는 사회적 약자, 소외 이웃들의 문화 향유를 위해 주민들의 일상생활 공간(아파트, 마을회관, 복지시설, 학교, 직장 등)으로 찾아가는 공연·문화체험 활동",
-    "신청 기간: 상시신청"
+    "울주문화재단에서 일상공간으로 찾아가는 문화예술 공연 및 체험 프로그램을 운영합니다.",
+    "문화 활동에 어려움을 겪는 소외 이웃과 사회적 약자의 문화 향유를 지원합니다.",
+    "주민생활 관련 공공유관기관, 시설 및 울주군 생활공동체가 신청할 수 있습니다."
   ],
   "title": "찾아가는 문화예술 공연 및 체험 프로그램 울주공연배달·문화놀이배달",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

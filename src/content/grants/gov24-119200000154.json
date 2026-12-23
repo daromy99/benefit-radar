@@ -1,10 +1,10 @@
 {
   "agency": "해양수산부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,30 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "한·러 어업협상시 양국 우호협력 관계를 고려하여, 러시아 수역에 입어하는 오징어채낚기 어선 조업감시를 위해 감독관 승선 선박운항 경비 일부를 지원, 어선의 안정적 조업 도모"
+  "documents": [
+    "사업계획서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "한·러 어업협상시 양국 우호협력 관계를 고려하여, 러시아 수역에 입어하는 오징어채낚기 어선",
+    "러시아 수역 입어선"
+  ],
+  "enrichedHash": "c6fe1acf3e079732",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "모집기간 별도공고입니다.",
+      "q": "신청기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "러시아감독관승선선박경비지원",
   "howToApply": [
-    "방문신청"
+    "우편 접수(서울특별시 송파구 오금로 62 수협중앙회 수산경제연구원)"
   ],
   "id": "gov24-119200000154",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +58,10 @@
   "sourceId": "119200000154",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "해양수산부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 한러 어업위원회 합의사항에 따른 러시아 수역 입어 조업선의 안전조업 및 준법조업 등 지원",
-    "신청 기간: 모집기간 별도공고"
+    "러시아 수역 입어 조업선의 안전 및 준법조업을 지원합니다.",
+    "러시아 수역에 입어하는 오징어채낚기 어선 등의 조업감시를 위한 감독관 승선 선박운항 경비 일부를 지원합니다.",
+    "모집기간은 별도 공고로 진행됩니다."
   ],
   "title": "러시아감독관 승선선박 경비 지원",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

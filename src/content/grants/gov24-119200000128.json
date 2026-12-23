@@ -1,10 +1,10 @@
 {
   "agency": "해양수산부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,24 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "지원신청서 및 증빙서류 등"
+  ],
   "eligibility": [
     "수산물 수출 관련 개인 또는 단체"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "8a5f5137b9e8aac3",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국내물류센터이용지원",
   "howToApply": [
-    "기타 온라인신청"
+    "온라인 서류제출"
   ],
   "id": "gov24-119200000128",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +52,10 @@
   "sourceId": "119200000128",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "해양수산부에서 안내하는 지원사업입니다.",
-    "지원 내용: 국내 물류센터 활수조 이용에 소요되는 경비 지원",
-    "신청 기간: 별도 공고기한내"
+    "해양수산부에서 수산물 수출 관련 개인 또는 단체를 대상으로 국내 물류센터 이용을 지원합니다.",
+    "국내 물류센터 활수조 이용에 소요되는 경비를 지원합니다.",
+    "신청은 별도 공고기한 내에 온라인으로 서류를 제출하여 진행할 수 있습니다."
   ],
   "title": "국내 물류센터 이용 지원",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

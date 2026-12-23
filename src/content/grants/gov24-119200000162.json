@@ -1,10 +1,10 @@
 {
   "agency": "해양수산부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,24 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "아래 복지사업별 지원기준을 충족하는 선원과 그 직계가족",
-    "선원 휴양콘도 운영, 선원가족 장학사업, 선원 무료법률구조사업, 장해 선원 재활 지원사업, 원양어선원가족 현지방문사업, 선원 교통편의시설운영사업, 선원회관운영사업"
+  "documents": [
+    "지원대상에 포함되는 복지사업별 수혜 신청 구비서류는 한국 선원복지 고용센터 홈페이지에서 안내"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "아래 복지사업별 지원기준을 충족하는 선원과 그 직계가족 (선원 휴양콘도 운영, 선원가족 장학사업, 선원 무료법률구조사업, 장해 선원 재활 지원사업, 원양어선원가족 현지방문사업, 선원 교통편의시설운영사업, 선원회관운영사업)"
+  ],
+  "enrichedHash": "a76b88b0dc69e124",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "선원복지고용센터운영",
   "howToApply": [
-    "기타 온라인신청"
+    "지원대상에 포함되는 복지사업별 수혜 신청절차 및 방법은 한국 선원복지 고용센터 홈페이지에서 안내"
   ],
   "id": "gov24-119200000162",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +52,10 @@
   "sourceId": "119200000162",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "해양수산부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상에 포함되는 복지사업별 수혜자 지원내용",
-    "신청 기간: 사업공고에 따름"
+    "해양수산부에서 선원복지고용센터를 운영하며 다양한 복지사업을 지원합니다.",
+    "지원대상은 선원 휴양콘도, 장학, 무료법률구조 등 복지사업별 지원기준을 충족하는 선원과 직계가족입니다.",
+    "구체적인 수혜자 선정기준, 지원내용, 구비서류, 신청방법은 한국 선원복지 고용센터 홈페이지에서 안내합니다."
   ],
   "title": "선원복지고용센터 운영",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

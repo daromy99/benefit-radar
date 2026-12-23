@@ -1,10 +1,10 @@
 {
   "agency": "경기도 동두천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "행정복지센터 방문신청 시 신청자(부모 또는 보호자) 신분증"
+  ],
   "eligibility": [
     "입학일을 기준으로 동두천시에 주소를 두고 있는 초등학교 신입생"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "9eaa031d4c1db0a5",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "지역화폐 10만원이 지급됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "2027. 3. 2.(화) ~ 2027. 9. 1.(수) / 6개월간입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-12-18",
   "groupKey": "초등학생입학축하금지원",
   "howToApply": [
-    "방문신청||직접입력"
+    "온라인 신청: 정부24 사이트를 통한 신청",
+    "방문 신청: 주소지 관할 행정복지센터 방문(신분증 지참)",
+    "반드시 신청자 본인 명의의 핸드폰번호로 신청"
   ],
   "id": "gov24-392000000111",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "392000000111",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 동두천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 입학일 기준으로 동두천시에 주소를 둔 초등학교 신입생에게 지역화폐 10만원 지급",
-    "신청 기간: 2027. 3. 2.(화) ~ 2027. 9. 1.(수) / 6개월간"
+    "동두천시는 초등학교 신입생에게 지역화폐 10만원을 지급합니다.",
+    "신청 기간은 2027년 3월 2일부터 2027년 9월 1일까지입니다.",
+    "정부24 사이트 또는 주소지 관할 행정복지센터에서 신청할 수 있습니다."
   ],
   "title": "동두천시 초등학생 입학축하금 지원",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

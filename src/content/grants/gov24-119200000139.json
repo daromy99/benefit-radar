@@ -1,10 +1,10 @@
 {
   "agency": "해양수산부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,33 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "지원신청서 및 증빙서류 등"
+  ],
   "eligibility": [
     "수산물 수출 관련 개인 또는 단체"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c192b5225ac28c32",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "별도 공고기한내에 신청할 수 있습니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "부스임차료, 기본비품(진열대, 상담테이블 등), 전시품 운송·통관비, 통역비 등 박람회 참가 및 한국관 운영에 필요한 소요경비를 지원받을 수 있습니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국제수산식품박람회",
   "howToApply": [
-    "기타 온라인신청"
+    "온라인 서류제출"
   ],
   "id": "gov24-119200000139",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +61,10 @@
   "sourceId": "119200000139",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "해양수산부에서 안내하는 지원사업입니다.",
-    "지원 내용: 부스임차료, 기본비품(진열대, 상담테이블 등), 전시품 운송·통관비, 통역비 등 박람회 참가 및 한국관 운영에 필요한 소요경비 지원",
-    "신청 기간: 별도 공고기한내"
+    "해양수산부에서 주관하는 국제수산식품박람회 참가 지원사업입니다.",
+    "부스임차료와 전시품 운송·통관비, 통역비 등 박람회 참가 소요경비를 지원합니다.",
+    "수산물 수출 관련 개인 또는 단체를 대상으로 온라인 서류제출을 통해 신청을 받습니다."
   ],
   "title": "국제수산식품박람회",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

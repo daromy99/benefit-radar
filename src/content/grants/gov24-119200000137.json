@@ -1,10 +1,10 @@
 {
   "agency": "해양수산부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,33 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "지원신청서 및 증빙서류 등"
+  ],
   "eligibility": [
     "수산물 수출 관련 개인 또는 단체"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b5ebd05808a7977d",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "할랄, 코셔, MSC, ASC, Global GAP 등 수산식품의 경쟁력 강화에 도움이 되는 국제인증 취득 소요경비가 지원됩니다.",
+      "q": "어떤 국제인증 취득 비용이 지원되나요?"
+    },
+    {
+      "a": "별도 공고기한내에 신청할 수 있습니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "수산식품국제인증지원",
   "howToApply": [
-    "기타 온라인신청"
+    "온라인 서류제출"
   ],
   "id": "gov24-119200000137",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +61,10 @@
   "sourceId": "119200000137",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "해양수산부에서 안내하는 지원사업입니다.",
-    "지원 내용: 할랄, 코셔, MSC, ASC, Global GAP 등 수산식품의 경쟁력 강화에 도움이 되는 국제인증 취득 소요경비 지원",
-    "신청 기간: 별도 공고기한내"
+    "수산물 수출 관련 개인 또는 단체를 대상으로 수산식품 국제인증 취득 소요경비를 지원합니다.",
+    "할랄, 코셔, MSC, ASC, Global GAP 등 국제인증 취득을 지원하여 수산식품의 경쟁력을 강화합니다.",
+    "신청은 온라인 서류 제출 방식으로 진행되며, 자세한 기한은 별도 공고기한내에 확인해야 합니다."
   ],
   "title": "수산식품 국제인증 지원",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "중소벤처기업부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,40 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "1. 희망리턴패키지 : 경영위기 또는 폐업(예정) 소상공인",
-    "2. 자영업자 고용보험료 지원 : 자영업자 고용보험에 가입한 소상공인"
+  "documents": [
+    "희망리턴패키지: 신청서, 동의서, 사업자등록증(폐업사실증명원) 등 사업별 공고 참고",
+    "자영업자 고용보험료 지원: 자영업자 고용보험 가입신청서 등 사업 공고 참고"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "경영위기 또는 폐업(예정) 소상공인",
+    "자영업자 고용보험에 가입한 소상공인",
+    "재취업·재창업 의사가 있는 폐업 또는 폐업 예정 소상공인"
+  ],
+  "enrichedHash": "347020859ad37c0f",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "사업공고에 따릅니다.",
+      "q": "신청기간이 어떻게 되나요?"
+    },
+    {
+      "a": "취업활동 시 40만원, 취업성공 시 60만원이 지급됩니다.",
+      "q": "재취업 장려수당은 어떻게 지급되나요?"
+    },
+    {
+      "a": "최대2천만원이며 지원금만큼 자부담이 있습니다.",
+      "q": "재창업 사업화 지원금은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "소상공인재기지원",
   "howToApply": [
-    "기타 온라인신청"
+    "온라인 신청"
   ],
   "id": "gov24-142000000088",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +70,10 @@
   "sourceId": "142000000088",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "중소벤처기업부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ (경영개선지원)경영위기 소상공인을 대상으로 경영진단 결과에 따라 후속사업(교육, 사업화, 폐업) 지원",
-    "신청 기간: 사업공고에 따름"
+    "경영위기 및 폐업(예정) 소상공인의 재기를 지원하는 사업입니다.",
+    "경영개선, 원스톱폐업, 재취업, 재창업 등을 맞춤형으로 지원합니다.",
+    "자영업자 고용보험료 지원 사업도 함께 안내됩니다."
   ],
   "title": "소상공인 재기지원",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

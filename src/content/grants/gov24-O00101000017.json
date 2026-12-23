@@ -1,10 +1,10 @@
 {
   "agency": "재단법인전북특별자치도평생교육장학진흥원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,26 +14,36 @@
     "headline": "○ 전북특별자치도전주장학숙 입사생 수시 모집 "
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "전북특별자치도에 소재한 대학, 산업대학, 교육대학, 전문대학 재학생으로",
-    "선발공고일 기준 다음 각호의 어느 하나에 해당되는 자",
-    "1. 입사 신청 마감일까지 본인과 보호자의 주민등록이 전북특별자치도에 되어있는 자",
-    "2. 보호자의 등록기준지가 전북특별자치도이면서 학생이 도내 고등학교를 졸업한 자",
-    "※ 세부내용은 공고문 참고"
+  "documents": [
+    "홈페이지 공고 고시 참조 (https://jeonju.jbiles.or.kr/index.php)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "전북특별자치도에 소재한 대학, 산업대학, 교육대학, 전문대학 재학생",
+    "선발공고일 기준 입사 신청 마감일까지 본인과 보호자의 주민등록이 전북특별자치도에 되어있는 자",
+    "보호자의 등록기준지가 전북특별자치도이면서 학생이 도내 고등학교를 졸업한 자"
+  ],
+  "enrichedHash": "49659b69cf1ad925",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "결원 발생 시 수시 모집합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "구비서류는 정확한 자료를 반드시 스캐너로 스캔하여 첨부파일로 올려야 하며, 스마트폰이나 디지털 카메라로 찍은 사진파일은 불가합니다.",
+      "q": "인터넷 접수 시 구비서류 제출 주의사항이 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전주장학숙입사생수시모집",
   "howToApply": [
-    "기타 온라인신청"
+    "전주장학숙 홈페이지(https://jeonju.jbiles.or.kr)를 통한 인터넷 접수",
+    "전북특별자치도전주장학숙으로 방문 접수"
   ],
   "id": "gov24-O00101000017",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +62,10 @@
   "sourceId": "O00101000017",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "재단법인전북특별자치도평생교육장학진흥원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 전북특별자치도전주장학숙 입사생 수시 모집 ",
-    "신청 기간: 결원 발생 시 수시 모집"
+    "전북특별자치도 전주장학숙에서 입사생을 수시로 모집합니다.",
+    "전북특별자치도에 소재한 대학 등의 재학생을 대상으로 합니다.",
+    "결원 발생 시 수시로 신청할 수 있습니다."
   ],
   "title": "전북특별자치도 전주장학숙 입사생 수시 모집",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

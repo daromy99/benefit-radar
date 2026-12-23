@@ -1,10 +1,10 @@
 {
   "agency": "충청북도충주의료원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,33 @@
     "headline": "○ 의료관련 홍보관 운영 및 의료상담 실시"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "축제 또는 행사 참여자 전체"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "1d45d213f4f83c73",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "의료관련 홍보관 운영 및 의료상담 실시, 지역행사 및 축제행사 전문 의료진 파견 및 구급차 지원이 제공됩니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역사회의료지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청"
   ],
   "id": "gov24-O00114400006",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +59,10 @@
   "sourceId": "O00114400006",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도충주의료원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 의료관련 홍보관 운영 및 의료상담 실시",
-    "신청 기간: 상시신청"
+    "충청북도충주의료원에서 지역사회 의료지원 사업을 상시 신청받습니다.",
+    "축제 또는 행사 참여자 전체를 대상으로 의료관련 홍보관 운영 및 의료상담을 실시합니다.",
+    "지역행사 및 축제행사에 전문 의료진 파견 및 구급차를 지원합니다."
   ],
   "title": "지역사회 의료지원",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "보건복지부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "아동복지시설 설치 신고서",
+    "정관",
+    "재산 목록",
+    "사업계획서 및 예산서 등"
+  ],
   "eligibility": [
     "기준 : 3인 이상 전액, 1~2인 전액(발생일로부터 3개월까지) 1/2(4개월째부터)",
     "대상 : 공동생활가정(그룹홈) 시설장 및 종사자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "477709268fee38bf",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "접수기관 별 상이합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "인건비(32,125천원/인, 연), 운영비(470천원/개소, 월), 연장근로수당(사회복지생활시설 종사자 지원 기준 따름)을 지원합니다.",
+      "q": "지원 내용에는 어떤 것이 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "아동공동생활가정운영지원",
   "howToApply": [
-    "방문신청"
+    "설치 신고서 등 구비서류를 시군구의 장에게 제출"
   ],
   "id": "gov24-135200000010",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +65,10 @@
   "sourceId": "135200000010",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "보건복지부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 인건비: 32,125천원/인, 연(年)",
-    "신청 기간: 접수기관 별 상이"
+    "보건복지부에서 아동 공동생활 가정 운영을 지원합니다.",
+    "공동생활가정(그룹홈) 시설장 및 종사자를 대상으로 인건비, 운영비, 연장근로수당 등을 지원합니다.",
+    "신청 기간은 접수기관 별로 상이하며, 설치 신고서 등 구비서류를 시군구의 장에게 제출해야 합니다."
   ],
   "title": "아동 공동생활 가정 운영 지원",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

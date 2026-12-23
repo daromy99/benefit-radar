@@ -1,10 +1,10 @@
 {
   "agency": "재단법인대구문화예술진흥원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,18 +18,31 @@
   "eligibility": [
     "대구지역 내 예술인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7baaea5eab3cec60",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "2026년 1월 ~ 12월입니다.",
+      "q": "지원 기간은 어떻게 되나요?"
+    },
+    {
+      "a": "유선상담을 통한 사전예약을 통해 신청할 수 있습니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "예술인복지지원상담및지원사업신청대행서비스",
   "howToApply": [
-    "직접입력"
+    "전화(유선상담을 통한 사전예약)"
   ],
   "id": "gov24-O00074500001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +61,10 @@
   "sourceId": "O00074500001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "재단법인대구문화예술진흥원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 예술인 복지·지원사업 상담 및 지원사업 신청대행 서비스",
-    "신청 기간: 상시신청"
+    "대구지역 내 예술인을 위한 복지 및 지원사업 상담과 신청대행 서비스를 제공합니다.",
+    "지원 기간은 2026년 1월부터 12월까지이며 상시 신청이 가능합니다.",
+    "유선상담을 통한 사전예약 방식으로 신청할 수 있습니다."
   ],
   "title": "예술인 복지·지원 상담 및 지원사업 신청대행 서비스",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

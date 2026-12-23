@@ -1,10 +1,10 @@
 {
   "agency": "해양수산부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,22 +17,38 @@
     "cash",
     "loan"
   ],
-  "documents": [],
-  "eligibility": [
-    "ㅇ시도에서 수산업경영인으로 선정한 사람"
+  "documents": [
+    "수산업경영인 신청서 및 사업계획서",
+    "건강보험 자격득실확인서",
+    "신용조사서",
+    "어업경영체등록증",
+    "어업허가증 등",
+    "그 외 시도에서 요청한 증빙 서류"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "시도에서 수산업경영인으로 선정한 사람"
+  ],
+  "enrichedHash": "3e20b7c54d19c960",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "시도별 신청기한은 변동될 수 있으므로 공고를 참고해야 합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "수산업경영인으로 선정된 사람에게 최대 5억원 융자지원 및 이자 일부를 정부에서 지원합니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "수산업경영인육성사업",
   "howToApply": [
-    "방문신청"
+    "시도 수산사무소로 신청"
   ],
   "id": "gov24-119200000192",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +67,10 @@
   "sourceId": "119200000192",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "해양수산부에서 안내하는 지원사업입니다.",
-    "지원 내용: ㅇ 수산업경영인으로 선정된 사람에게 최대 5억원 융자지원해주고 이자의 일부를 정부에서 지원",
-    "신청 기간: 시도별 신청기한은 변동될 수 있으므로 공고 참고"
+    "수산업경영인으로 선정된 사람에게 최대 5억원 융자 및 이자 일부를 정부에서 지원합니다.",
+    "어업인후계자와 우수경영인에 따라 융자 한도, 이자율, 상환 기간이 다릅니다.",
+    "시도 수산사무소로 신청하며, 신청 기한은 시도별로 다를 수 있으므로 공고를 확인해야 합니다."
   ],
   "title": "수산업경영인육성사업",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

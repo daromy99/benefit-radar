@@ -1,10 +1,10 @@
 {
   "agency": "농림축산식품부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,21 +16,31 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "농업인(개인)과 작목반, 영농조합법인 등 농기계 공동 이용 조직(단체) 및 지역농협 등",
-    "관내 농업인뿐만 아니라 해당 시·군의 농경지를 타 지역에서 출입 경작하는 농업인"
+    "농업인(개인), 작목반, 영농조합법인 등 농기계 공동 이용 조직(단체) 및 지역농협 등",
+    "관내 농업인 및 해당 시·군의 농경지를 타 지역에서 출입 경작하는 농업인",
+    "농업기술센터를 설치, 운용하고 있는 광역시에서 농기계 임대 사업소를 설치하고 농기계를 신청하는 지역 농업인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e0208e4618584c0c",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "단기간(1~3일) 임대합니다.",
+      "q": "임대 기간은 얼마나 되나요?"
+    },
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "농기계임대서비스",
   "howToApply": [
-    "방문신청"
+    "각 지자체 농기계임대사업소 방문 또는 지자체 임대사업소 사이트 이용"
   ],
   "id": "gov24-SD0000012329",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -49,10 +59,10 @@
   "sourceId": "SD0000012329",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "농림축산식품부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 시장, 군수, 구청장이 확보한 임대 농기계를 농업인, 작목반, 영농조합법인 등 농기계 공동 이용 조직과 농협 농기계 은행사업 참여 지역농협 등에 임대",
-    "신청 기간: 상시신청"
+    "농림축산식품부에서 농기계 임대 서비스를 상시 운영합니다.",
+    "시장, 군수, 구청장이 확보한 임대 농기계를 농업인 및 관련 단체에 대여합니다.",
+    "각 지자체 농기계임대사업소 방문 또는 지자체 임대사업소 사이트를 통해 신청할 수 있습니다."
   ],
   "title": "농기계 임대 서비스",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

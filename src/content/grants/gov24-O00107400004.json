@@ -1,10 +1,10 @@
 {
   "agency": "충청남도천안의료원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,24 +16,32 @@
     "headline": "○ 사회적 소외계층(가정폭력 피해자, 위기청소년, 새터민 등) 대상 의료비 및 의료서비스 지원을 통한 삶의 질 향상과 건강증진 기여"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "관련 기관 협조를 통한 대상자 의뢰서"
+  ],
   "eligibility": [
     "가정폭력 피해여성 및 동반 자녀",
     "위기청소년(청소년 쉼터 및 일시보호시설 입소자)",
     "충남 거주 새터민"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c96ef0bc8f755e1d",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "개인 신청은 불필요하며 관련 기관 상담을 통한 의뢰로 진행됩니다.",
+      "q": "개인이 직접 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "긴급상황진료지원사업",
   "howToApply": [
-    "신청불필요"
+    "별도의 신청절차가 없으며 개인 신청은 불필요합니다.",
+    "관련 기관 상담을 통한 의뢰로 진행됩니다."
   ],
   "id": "gov24-O00107400004",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +61,10 @@
   "sourceId": "O00107400004",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도천안의료원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 사회적 소외계층(가정폭력 피해자, 위기청소년, 새터민 등) 대상 의료비 및 의료서비스 지원을 통한 삶의 질 향상과 건강증진 기여",
-    "신청 기간: 별도의 신청절차가 없음"
+    "사회적 소외계층을 대상으로 의료비 및 의료서비스를 지원합니다.",
+    "가정폭력 피해자, 위기청소년, 새터민 등을 지원합니다.",
+    "개인 신청은 불필요하며 관련 기관의 상담을 통해 의뢰됩니다."
   ],
   "title": "긴급상황 진료지원사업",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

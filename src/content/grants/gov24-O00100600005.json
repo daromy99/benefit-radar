@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도남원의료원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,18 +18,27 @@
   "eligibility": [
     "본원을 이용하는 지역주민"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b4aa31fd3fdc9cc1",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "남원의료원 보건의료복지통합지원실에 문의하면 됩니다.",
+      "q": "지원받으려면 어디로 문의해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "만성질환관리서비스",
   "howToApply": [
-    "직접입력"
+    "남원의료원 보건의료복지통합지원실에 문의"
   ],
   "id": "gov24-O00100600005",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +57,10 @@
   "sourceId": "O00100600005",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도남원의료원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 만성질환 등록",
-    "신청 기간: 상시신청"
+    "전북특별자치도남원의료원에서 만성질환관리 서비스를 상시 신청받습니다.",
+    "본원을 이용하는 지역주민을 대상으로 만성질환 등록 및 합병증검사, 정기적인 관리를 지원합니다.",
+    "고혈압 및 당뇨교실 운영, 만성질환 알기 캠페인, 이동금연클리닉이 운영됩니다."
   ],
   "title": "만성질환관리 서비스",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

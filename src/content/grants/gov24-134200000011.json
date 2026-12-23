@@ -1,10 +1,10 @@
 {
   "agency": "교육부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "ㅇ 대한민국 국적 소지자로서 사업 참여대학의 인문사회계열 학과(부) 재학생 중 선발기준을 충족한 우수학생"
+  "documents": [
+    "학업계획서(신규장학생)",
+    "기타서류(필수서류 외 대학별 자체선발 심사기준에 따라 요청하는 서류가 있는 경우 대학으로 개별 제출, 기초생활수급자증명서 등)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "대한민국 국적 소지자",
+    "사업 참여대학의 인문사회계열 학과(부) 재학생",
+    "선발기준을 충족한 우수학생"
+  ],
+  "enrichedHash": "adff7e8dd22377c8",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "인문100년장학금",
   "howToApply": [
-    "기타 온라인신청"
+    "한국장학재단 홈페이지(www.kosaf.go.kr) 접속",
+    "온라인으로 신청"
   ],
   "id": "gov24-134200000011",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +56,10 @@
   "sourceId": "134200000011",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "교육부에서 안내하는 지원사업입니다.",
-    "지원 내용: □ 전공탐색유형",
-    "신청 기간: 사업별 공고 확인"
+    "대한민국 국적 소지자로서 사업 참여대학의 인문사회계열 학과(부) 재학생 중 선발기준을 충족한 우수학생을 지원합니다.",
+    "전공탐색유형은 1학년 신입생을 대상으로 최대 4년, 전공확립유형은 3학년 재학생을 대상으로 최대 2년 동안 장학금을 지원합니다.",
+    "한국장학재단 홈페이지에서 온라인으로 신청할 수 있으며, 정확한 신청기간은 사업별 공고를 확인해야 합니다."
   ],
   "title": "인문100년장학금",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

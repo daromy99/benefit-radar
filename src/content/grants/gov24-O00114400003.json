@@ -1,10 +1,10 @@
 {
   "agency": "충청북도충주의료원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,29 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "의료취약층(노숙자, 장애인 등)"
+    "의료취약층 (노숙자, 장애인 등)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "22a80e5a4ce1dfb9",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "일반진료 및 치과진료, 필요한 대상자에 한하여 스케일링을 실시합니다.",
+      "q": "어떤 진료를 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "무료진료서비스",
   "howToApply": [
-    "직접입력"
+    "전화를 통한 상시신청"
   ],
   "id": "gov24-O00114400003",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +57,10 @@
   "sourceId": "O00114400003",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도충주의료원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 의료취약층을 대상으로 노숙자 무료급식소, 복지시설 대상 무료진료 및 치과진료 실시",
-    "신청 기간: 상시신청"
+    "충청북도충주의료원에서 의료취약층을 대상으로 무료진료 서비스를 제공합니다.",
+    "노숙자 무료급식소 및 복지시설을 대상으로 일반진료와 치과진료, 스케일링을 실시합니다.",
+    "상시로 신청할 수 있으며 전화로 접수합니다."
   ],
   "title": "무료진료 서비스",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

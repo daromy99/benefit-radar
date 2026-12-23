@@ -1,10 +1,10 @@
 {
   "agency": "충청북도충주의료원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,25 +14,36 @@
     "headline": "○ 긴급지원, 자체지원"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "의료급여수급자 1종, 2종, 차상위계층(보험,장애,만성)",
-    "산업재해보상보험환자, 자동차보험환자 제외",
-    "기준중위소득 75%이하의 자",
-    "의료비지원 신청 시 해당 질병에 대한 보험(사보험) 가입이 확인 될 경우 지원 불가"
+  "documents": [
+    "주민등록상 주소지해당 시·군의 긴급지원 신청서 양식",
+    "진단서",
+    "입퇴원확인서",
+    "중간의료비계산서",
+    "기준중위소득 75% 이하임을 증빙할 수 있는 자료(건강보험납부확인증, 차상위계층등록증 등, 필요시)"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "eligibility": [
+    "의료급여수급자 1종, 2종",
+    "차상위계층(보험, 장애, 만성)",
+    "기준중위소득 75% 이하의 자"
+  ],
+  "enrichedHash": "8845efb4f90e8a0f",
+  "exclusions": [
+    "산업재해보상보험환자",
+    "자동차보험환자",
+    "의료비지원 신청 시 해당 질병에 대한 보험(사보험) 가입이 확인 될 경우"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "의료비지원서비스",
   "howToApply": [
-    "방문신청||직접입력"
+    "사회복지사를 통해 상담 후 필요서류 구비 및 신청서 작성",
+    "주민등록상 주소지의 해당 시, 군으로 신청 또는 의료원으로 신청",
+    "방문 신청 또는 팩스신청"
   ],
   "id": "gov24-O00114400010",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +62,10 @@
   "sourceId": "O00114400010",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도충주의료원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 긴급지원, 자체지원",
-    "신청 기간: 상시신청"
+    "충청북도충주의료원에서 입원 중인 저소득층 환자를 대상으로 의료비를 지원합니다.",
+    "의료급여수급자, 차상위계층, 기준중위소득 75% 이하인 자가 신청할 수 있습니다.",
+    "연 1회 긴급지원 최대 300만 원 또는 자체의료비 최대 200만 원 한도 내에서 지원합니다."
   ],
   "title": "의료비지원 서비스",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

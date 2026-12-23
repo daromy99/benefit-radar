@@ -1,10 +1,10 @@
 {
   "agency": "(재)인천문화재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,31 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "불공정행위 및 법률상담",
     "창작활동과정에서 발생하는 불공정행위로 피해가 발생한 예술인 및 단체",
     "문화예술 분야의 법률, 계약, 저작권, 노무 등의 상담·컨설팅을 필요로 하는 예술인 및 단체"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "6a32d3ea50fb2c69",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "임금체불, 부당계약 등 불공정행위 피해 및 계약, 저작권, 법률, 회계, 노무, 행정사건에 관한 전문가 상담을 지원받을 수 있습니다.",
+      "q": "어떤 내용을 상담받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "인천예술인상담창구",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인 신청: 인천문화재단 홈페이지 로그인 후 신청서 작성 및 제출",
+    "방문 신청: 방문 일정 사전 예약 필수 (전화: 032-760-1094, 방문 주소: 인천 중구 제물량로218번길 3 인천아트플랫폼 H동 2층)"
   ],
   "id": "gov24-O00091100002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +59,10 @@
   "sourceId": "O00091100002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "(재)인천문화재단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 불공정행위 및 법률상담",
-    "신청 기간: 상시신청"
+    "창작활동 중 발생한 불공정행위 및 법률상담을 지원하는 인천예술인 상담창구가 운영됩니다.",
+    "(재)인천문화재단이 주관하며 예술인 및 단체를 대상으로 상시신청을 받습니다.",
+    "온라인 신청 또는 사전 예약 후 방문을 통해 신청할 수 있습니다."
   ],
   "title": "인천예술인 상담창구",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

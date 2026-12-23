@@ -1,10 +1,10 @@
 {
   "agency": "산림청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "「목재의 지속가능한 이용에 관한 법률」 제31조에 따라 지정된 목재산업 전문인력 양성기관"
+  "documents": [
+    "국고보조금 교부 신청서",
+    "교육훈련 계획서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "「목재의 지속가능한 이용에 관한 법률」 제31조에 따라 지정된 목재산업 전문인력 양성기관",
+    "목재생산업 제재업(제1종~제4종), 목재등급평가사 분야의 교육훈련을 운영하는 목재사업 전문인력 양성기관"
+  ],
+  "enrichedHash": "d6517385a0946722",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "목재전문인력양성기관비용지원",
   "howToApply": [
-    "방문신청"
+    "교육훈련 계획서 및 국고보조금 신청서 등을 작성하여 산림청에 제출",
+    "산림청 검토",
+    "사업대상 확정 및 국고보조금 교부"
   ],
   "id": "gov24-140000000167",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +56,10 @@
   "sourceId": "140000000167",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "산림청에서 안내하는 지원사업입니다.",
-    "지원 내용: 교육훈련에 필요한 비용 일부 지원",
-    "신청 기간: 사업연도 2월말까지"
+    "목재 전문인력 양성기관의 교육훈련 비용 일부를 지원합니다.",
+    "신청 기간은 사업연도 2월말까지입니다.",
+    "교육훈련 계획서 및 국고보조금 교부 신청서 등을 산림청에 제출하여 신청합니다."
   ],
   "title": "목재 전문인력 양성기관 비용 지원",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "산업통상부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,30 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "현대화개발 국고보조사업 지원 신청서",
+    "광업원부",
+    "사업자등록증 사본"
+  ],
   "eligibility": [
     "신청 직전년도 갱내 생산실적이 있는 가행광산 및 신규광산",
-    "갱외 파분쇄 설비 등을 갱내로 전환하는 광산과 부가가치 향상을 위한 신규 설비 설치계획, 기존 보유시설 교체 광산의 광업권자(채굴권자) 또는 조광권자"
+    "갱외 파분쇄 설비 등을 갱내로 전환하는 광산",
+    "부가가치 향상을 위한 신규 설비 설치계획 또는 기존 보유시설 교체 광산의 광업권자(채굴권자) 또는 조광권자",
+    "국고보조사업(광업선진화) 선정위원회를 통해 선정된 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c10128dcf4e66bea",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "광산현대화장비및시설지원",
   "howToApply": [
-    "방문신청"
+    "지원안내 공고문 내 명시된 기한내 신청",
+    "한국광해광업공단에 신청서 제출 (방문, 우편, FAX, 이메일)"
   ],
   "id": "gov24-145000000057",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +58,10 @@
   "sourceId": "145000000057",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "산업통상부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 친환경적인 광산개발과 부가가치향상을 위한 장비 및 설비지원(사업비의 40~60%)",
-    "신청 기간: 지원안내 공고문 내 명시된 기한내 신청"
+    "친환경적인 광산개발과 부가가치 향상을 위한 장비 및 설비 구축을 지원합니다.",
+    "지원 비율은 사업비의 40~60%이며 국고보조사업 선정위원회를 통해 선정됩니다.",
+    "지원안내 공고문 내 명시된 기한 내에 한국광해광업공단으로 신청할 수 있습니다."
   ],
   "title": "광산 현대화 장비 및 시설 지원",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

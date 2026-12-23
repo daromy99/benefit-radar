@@ -1,10 +1,10 @@
 {
   "agency": "해양수산부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -19,22 +19,35 @@
     "housing",
     "startup"
   ],
-  "documents": [],
-  "eligibility": [
-    "귀어업인(희망자 포함) 및 재촌비어업인으로서, 사업신청 연도기준 만 65세 이하인 자"
+  "documents": [
+    "귀어업인·재촌비어업인 창업자금 및 주택마련지원 신청서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "귀어업인(희망자 포함) 및 재촌비어업인",
+    "사업신청 연도 기준 만 65세 이하인 자",
+    "시·도지사(시장·군수·구청장)의 심사를 거쳐 지원대상자로 선발된 자"
+  ],
+  "enrichedHash": "5523945ac0d135b2",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "농어촌지역 전입일로부터 만 5년 이내에 신청할 수 있습니다.",
+      "q": "신청 기한은 언제까지인가요?"
+    },
+    {
+      "a": "지원대상자로 선정된 자가 사업 후 담보를 제공하고 수협은행에서 융자를 받으면, 해양수산부에서 기준금리와 대출금리(1.5%)의 차이를 지원합니다.",
+      "q": "지원 방식이 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "귀어창업및주택구입지원융자",
   "howToApply": [
-    "방문신청"
+    "시군구청에 방문하여 신청"
   ],
   "id": "gov24-119200000012",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +66,10 @@
   "sourceId": "119200000012",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "해양수산부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상자로 선정된 자가 사업(일부완료 또는 완료) 후 담보(신용, 물건)를 제공하고, 금융기관(수협은행)에서 융자를 받으면, 해양수산부에서 이자 차이(기준금리-대출금리 1.5%)를 지원",
-    "신청 기간: 농어촌지역 전입일로부터 만 5년이내 신청 가능"
+    "귀어업인 및 재촌비어업인을 대상으로 창업 및 주택구입 융자 이자를 지원합니다.",
+    "선정된 자가 금융기관에서 대출을 받으면 기준금리와 대출금리의 차이를 해양수산부가 지원합니다.",
+    "농어촌지역 전입일로부터 만 5년 이내에 신청할 수 있습니다."
   ],
   "title": "귀어 창업 및 주택구입 지원(융자)",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

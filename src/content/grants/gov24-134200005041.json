@@ -1,10 +1,10 @@
 {
   "agency": "교육부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,27 @@
   "eligibility": [
     "법학전문대학원 취약계층 학생"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a5764b572cb69a5d",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "한국장학재단 홈페이지를 통해 신청합니다.",
+      "q": "신청은 어디서 하나요?"
+    },
+    {
+      "a": "1학기는 전년도 12월 중, 2학기는 5·6월 중입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "법학전문대학원취약계층장학금",
   "howToApply": [
-    "직접입력"
+    "한국장학재단 홈페이지를 통해 신청"
   ],
   "id": "gov24-134200005041",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +59,10 @@
   "sourceId": "134200005041",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "교육부에서 안내하는 지원사업입니다.",
-    "지원 내용: 경제적 취약계층 장학금(등록금) 지원",
-    "신청 기간: 1학기: 전년도 12월 중 , 2학기: 5·6월 중"
+    "법학전문대학원 취약계층 학생을 대상으로 등록금을 지원하는 사업입니다.",
+    "신청 기간은 1학기는 전년도 12월 중, 2학기는 5·6월 중에 진행됩니다.",
+    "한국장학재단 홈페이지를 통해 신청할 수 있습니다."
   ],
   "title": "법학전문대학원 취약계층 장학금",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

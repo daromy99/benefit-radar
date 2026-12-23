@@ -1,10 +1,10 @@
 {
   "agency": "산림청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "자연재난 피해신고서 (자연재난 구호 및 복구 비용 부담기준 등에 관한 규정 [별지 제1호 서식])",
+    "행정정보 공동이용 동의서",
+    "개인정보 수집 이용 동의",
+    "개인정보 제3자 제공 활용동의",
+    "신분증(신청자 본인)"
+  ],
   "eligibility": [
     "자연재해로 인한 피해를 입은 임가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4e8998682b9338a3",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "재해종료 10일 이내 신청 가능합니다.",
+      "q": "신청은 언제까지 할 수 있나요?"
+    },
+    {
+      "a": "대파대, 농약대, 생계비, 학자금 등을 지원합니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임업인자연재해피해복구지원",
   "howToApply": [
-    "방문신청"
+    "자연재해로 인한 피해 발생 사실을 자연재난 피해신고서에 작성합니다.",
+    "읍면동장에게 방문하여 접수합니다."
   ],
   "id": "gov24-140000000180",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +66,10 @@
   "sourceId": "140000000180",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "산림청에서 안내하는 지원사업입니다.",
-    "지원 내용: 자연재해로 임산물 피해가 발생한 임가에 대파대, 농약대, 생계비, 학자금 등을 지원",
-    "신청 기간: 재해종료 10일 이내 신청 가능"
+    "자연재해로 임산물 피해를 입은 임가를 지원합니다.",
+    "대파대, 농약대, 생계비, 학자금 등을 지원합니다.",
+    "재해 종료 10일 이내에 신청할 수 있습니다."
   ],
   "title": "임업인 자연재해 피해 복구 지원",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

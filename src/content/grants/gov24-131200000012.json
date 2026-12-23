@@ -1,10 +1,10 @@
 {
   "agency": "행정안전부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "사회복지사업법에 따라 설립된 사회복지법인과 사회복지사업을 목적으로 하는 단체 및 한국한센복지협회"
+  "documents": [
+    "지방세 감면 신청서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "사회복지사업법에 따라 설립된 사회복지법인",
+    "사회복지사업을 목적으로 하는 단체",
+    "한국한센복지협회"
+  ],
+  "enrichedHash": "0c4510f13e0e98a1",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "접수기관 별 상이합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "시군구청 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "사회복지법인지방세감면",
   "howToApply": [
-    "방문신청"
+    "시군구청 방문하여 신청"
   ],
   "id": "gov24-131200000012",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "131200000012",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "행정안전부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 「사회복지사업법」에 따른 사회복지법인 등이 사회복지사업에 직접사용하기 위해 취득하는 부동산에 대해 취득세 , 재산세 면제 및 「사회복지시설」을 설치 운영하는 법인 등에 대해 무료, 유료 여부에 따라 취득세 및 재산세 25%~100%를 2025년 …",
-    "신청 기간: 접수기관 별 상이"
+    "사회복지법인 등이 사회복지사업에 직접 사용하는 부동산에 대해 취득세와 재산세를 면제하거나 감면합니다.",
+    "사회복지시설을 설치 운영하는 법인 등에 대해 무료와 유료 여부에 따라 취득세 및 재산세를 2025년 12월 31일까지 감면합니다.",
+    "등록면허세와 주민세 사업소분 및 주민세 종업원분도 2025년 12월 31일까지 면제됩니다."
   ],
   "title": "사회복지법인 지방세 감면",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

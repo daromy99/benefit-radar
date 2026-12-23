@@ -1,10 +1,10 @@
 {
   "agency": "경찰청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,30 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "경찰공무원으로부터 범죄수사를 위하여 일정한 장소에 출석을 요구 받고 지정된 장소에 출석한 자 중 피의자, 고소인, 법령상 신고의무자를 제외한 제3자"
+  "documents": [
+    "신분증",
+    "청구서"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "eligibility": [
+    "경찰공무원으로부터 범죄수사를 위하여 일정한 장소에 출석을 요구 받고 지정된 장소에 출석한 자"
+  ],
+  "enrichedHash": "6d2806da66e0ddf5",
+  "exclusions": [
+    "피의자",
+    "고소인",
+    "법령상 신고의무자"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "참고인여비지급",
   "howToApply": [
-    "방문신청"
+    "참고인 진술을 종료한 때 청구서 작성",
+    "사법경찰관에게 제출"
   ],
   "id": "gov24-132000000009",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +58,10 @@
   "sourceId": "132000000009",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경찰청에서 안내하는 지원사업입니다.",
-    "지원 내용: 경찰공무원으로부터 범죄수사를 위하여 일정한 장소에 출석을 요구 받고 지정된 장소에 출석한 자 중 피의자, 고소인, 법령상 신고의무자를 제외한 제3자에게 여비, 숙박료, 식비 지급",
-    "신청 기간: 국가재정법 제96조 국가에대한 일반적 채권시효 5년 준용"
+    "경찰공무원의 요구로 범죄수사 장소에 출석한 참고인에게 여비, 숙박료, 식비를 지급합니다.",
+    "국가에 대한 일반적 채권시효 5년을 준용합니다.",
+    "참고인 진술 종료 후 청구서를 작성하여 제출합니다."
   ],
   "title": "참고인 여비 지급",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "재단법인관악문화재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,23 +14,36 @@
     "headline": "○ 문화시설 사용료 감면(50%)"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "문화시설 사용 신청서 등"
+  ],
   "eligibility": [
     "지원대상 제한없음",
     "구청장이 공익상 필요하다고 인정하는 행사"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5b4c4f7096f0aaf9",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청은 언제 할 수 있나요?"
+    },
+    {
+      "a": "문화시설 사용료 감면(50%)을 지원합니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "대관시설사용료감면",
   "howToApply": [
-    "기타 온라인신청||직접입력"
+    "관악문화재단 홈페이지(www.gfac.or.kr) 접속",
+    "관악아트홀 → 대관서비스 → (관악아트홀·전시실)에서 대관가능일 확인 및 신청",
+    "완비된 대관신청서류를 관악문화재단에 접수"
   ],
   "id": "gov24-O00084100001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -49,10 +62,10 @@
   "sourceId": "O00084100001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "재단법인관악문화재단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 문화시설 사용료 감면(50%)",
-    "신청 기간: 상시신청"
+    "구청장이 공익상 필요하다고 인정하는 행사를 대상으로 문화시설 사용료 50%를 감면합니다.",
+    "신청 기간은 상시 신청입니다.",
+    "관악문화재단 홈페이지를 통해 온라인으로 신청할 수 있습니다."
   ],
   "title": "대관시설 사용료 감면",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

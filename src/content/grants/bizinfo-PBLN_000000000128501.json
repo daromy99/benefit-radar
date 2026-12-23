@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128501",
   "audiences": [
@@ -18,9 +18,13 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "농업인 단체 및 개별 농업인(달성군, 군위군 제외)",
+    "단체가 내실있게 운영되고 시범사업 성과 도출을 위한 사업 이해도 및 수행능력이 높은 단체",
+    "주소지와 경작지가 모두 대구광역시농업기술센터 관할 지역이며 사업규모 이상의 부지확보가 가능한 농가",
+    "시범사업 성과 도출을 위한 사업 이해도 및 수행능력이 높은 농가",
+    "국비사업은 e나라도움 시스템 사용, 시비사업은 보탬e 시스템 사용 필수"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "70a5bdafe7b2c9c9",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-12-23",
@@ -30,9 +34,9 @@
     "접수처 : 대구광역시농업기술센터 환경농업팀"
   ],
   "id": "bizinfo-PBLN_000000000128501",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +55,10 @@
   "sourceId": "PBLN_000000000128501",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128501",
   "summary3": [
-    "대구광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: 축산분야의 경쟁력 강화 및 고품질의 친환경 농산물 생산 지원을 위한「2027년 환경농업분야 시범사업」사업자 선정을 위해 다음과 같이 공고합니다.",
-    "신청 기간: 2027-01-25 ~ 2027-02-12"
+    "대구광역시가 축산분야 경쟁력 강화 및 친환경 농산물 생산을 위한 '2027년 환경농업분야 시범사업' 사업자를 모집합니다.",
+    "신청 기간은 2027년 1월 25일부터 2027년 2월 12일까지입니다.",
+    "방문 접수로 신청할 수 있으며, 최종 선정 여부는 공식 공고를 통해 확인하시기 바랍니다."
   ],
   "title": "[대구] 2027년 농업기술센터 환경농업분야 시범사업 모집 공고",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

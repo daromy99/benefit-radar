@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128499",
   "audiences": [
@@ -18,22 +18,24 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중소기업"
+    "중소기업",
+    "주소지와 경작지가 모두 대구 관내인 단체(달성군, 군위군 제외)",
+    "온열질환 위험요소가 많아 개선이 필요한 작목이나 가축을 재배ㆍ사육하는 단체(작목반, 품목별농업인연구회, 영농조합법인, 농업인 단체, 마을 등)",
+    "본 사업에 대한 관심도가 높고 사업 수행능력이 높은 단체"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7fad54b760905ecf",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-12-23",
   "groupKey": "농업인온열질환예방쿨링키트시범사업공고농업기술센터농촌자원분야시범사업",
   "howToApply": [
-    "방문 또는 온라인 접수",
-    "접수처 : 대구광역시 동구 동촌로42길 69 대구광역시농업기술센터 농촌자원팀",
-    "온라인 : 대구광역시 공모ㆍ모집 신청 게시판 ‘2027년 농업기술센터 농촌자원분야 시범사업 공고’ 클릭 후 공모 신청"
+    "방문 접수: 대구광역시 동구 동촌로42길 69 대구광역시농업기술센터 농촌자원팀",
+    "온라인 접수: 대구광역시 공모ㆍ모집 신청 게시판 ‘2027년 농업기술센터 농촌자원분야 시범사업 공고’ 클릭 후 공모 신청"
   ],
   "id": "bizinfo-PBLN_000000000128499",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +54,10 @@
   "sourceId": "PBLN_000000000128499",
   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128499",
   "summary3": [
-    "대구광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: 폭염대비 농업인 온열질환 예방 및 현장 응급조치 지원 기술 확산을 위한「2027년 농업인 온열질환 예방 쿨링키트 시범사업」의 사업자 선정을 위해 다음과 같이 공모합니다.",
-    "신청 기간: 2027-01-25 ~ 2027-02-12"
+    "대구광역시는 폭염 대비 농업인 온열질환 예방을 위한 쿨링키트 시범사업 공고를 진행합니다.",
+    "신청 기간은 2027년 01월 25일부터 2027년 02월 12일까지입니다.",
+    "방문 또는 온라인을 통해 신청할 수 있으며, 최종 선정 여부는 공식 공고에서 확인해야 합니다."
   ],
   "title": "[대구] 2027년 농업인 온열질환 예방 쿨링키트 시범사업 공고(농업기술센터 농촌자원분야 시범사업)",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

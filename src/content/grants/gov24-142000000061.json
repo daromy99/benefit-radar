@@ -1,10 +1,10 @@
 {
   "agency": "중소벤처기업부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "중소기업 기본법 제2조 제1항에 따른 중소기업"
+  "documents": [
+    "사업 신청서",
+    "사업 계획서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "중소기업 기본법 제2조 제1항에 따른 중소기업",
+    "중소기업 기술보호 역량 및 수준 등을 평가"
+  ],
+  "enrichedHash": "1c893370b1da9eaf",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "총사업비의 50% 이내, 최대 4천만원까지 지원됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "온라인(ultari.go.kr)을 통해 신청할 수 있습니다.",
+      "q": "신청은 어떻게 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "중소기업기술유출방지시스템구축지원",
   "howToApply": [
-    "기타 온라인신청"
+    "온라인(ultari.go.kr)을 통해 신청"
   ],
   "id": "gov24-142000000061",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +65,10 @@
   "sourceId": "142000000061",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "중소벤처기업부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 중소기업에 기술유출 방지 시스템 구축(보안 솔루션 도입 지원 등, 총사업비의 50% 이내 / 최대 4천만원)",
-    "신청 기간: 당해연도 공고문 참조"
+    "중소기업을 대상으로 기술유출 방지 시스템 구축을 지원합니다.",
+    "총사업비의 50% 이내에서 최대 4천만원까지 지원받을 수 있습니다.",
+    "신청은 온라인(ultari.go.kr)을 통해 가능합니다."
   ],
   "title": "중소기업 기술유출 방지 시스템 구축 지원",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

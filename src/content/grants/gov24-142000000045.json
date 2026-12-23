@@ -1,10 +1,10 @@
 {
   "agency": "중소벤처기업부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "주차환경개선 사업 신청서",
+    "부동산 매매 동의서",
+    "이해관계자 사전 동의서",
+    "시장 자문 또는 사전 컨설팅 결과 보고서(총사업비 1억 원 이상)",
+    "지방비 투융자심사 결과서 또는 당해 년도 심사계획서"
+  ],
   "eligibility": [
     "전통시장및상점가육성을위한특별법에 따른 전통시장, 상점가, 상권활성화구역"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "72b4ad305d896334",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전통시장주차환경개선지원",
   "howToApply": [
-    "직접입력"
+    "시군구는 전통시장 또는 상점가 상인회와 협의 후 관할 시도에 신청 접수"
   ],
   "id": "gov24-142000000045",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +58,10 @@
   "sourceId": "142000000045",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "중소벤처기업부에서 안내하는 지원사업입니다.",
-    "지원 내용: 전통시장 또는 상점가 고객전용 공영주차장 설치 지원",
-    "신청 기간: 1월~2월 초"
+    "중소벤처기업부에서 전통시장 주차환경개선 지원 사업을 진행합니다.",
+    "전통시장과 상점가 등의 고객전용 공영주차장 설치 및 이용보조를 지원합니다.",
+    "신청 기간은 1월부터 2월 초까지입니다."
   ],
   "title": "전통시장 주차환경개선 지원",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

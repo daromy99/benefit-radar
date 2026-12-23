@@ -1,10 +1,10 @@
 {
   "agency": "재단법인진주시복지재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,34 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "중증장애인가구, 독거노인 등 생활이 어렵고 빨래할 여건이 곤란한 세대"
+    "중증장애인가구, 독거노인 등 생활이 어렵고 빨래할 여건이 곤란한 세대",
+    "기초수급자 및 독거노인, 중증장애인 등 관내 저소득층"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c25986c2e085aa9e",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "이불만 가능합니다.",
+      "q": "어떤 세탁물을 맡길 수 있나요?"
+    },
+    {
+      "a": "월 2회 이용할 수 있습니다.",
+      "q": "서비스 이용 횟수에 제한이 있나요?"
+    },
+    {
+      "a": "진주시복지재단(756-7560) 또는 무료빨래방(055-741-2115)으로 문의할 수 있습니다.",
+      "q": "문의처는 어디인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득층무료빨래방지원",
   "howToApply": [
-    "방문신청"
+    "읍·면 사무소 및 동 행정복지센터 직접 방문"
   ],
   "id": "gov24-O00063100004",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "O00063100004",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "재단법인진주시복지재단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 생활이 어려운 기초수급자 및 독거노인. 중증장애인 등 관내 저소득층을 대상으로 빨래할 여건이 곤란한 주민에게 무료세탁 서비스를 제공하여 생활환경 개선 및 생활편의 증진을 도모하기 위해 서비스 지원 (단, 이불만 가능)",
-    "신청 기간: 상시신청"
+    "저소득층의 생활환경 개선과 편의 증진을 위해 무료세탁 서비스를 제공합니다.",
+    "기초수급자, 독거노인, 중증장애인 등 빨래 여건이 곤란한 관내 주민을 대상으로 합니다.",
+    "상시 신청이 가능하며, 읍·면 사무소 및 동 행정복지센터를 직접 방문하여 신청할 수 있습니다."
   ],
   "title": "저소득층 무료빨래방 지원",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "중소벤처기업부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "장애인기업"
+  "documents": [
+    "지원사업 신청서 및 계획서",
+    "개인정보 수집 이용제공 동의서",
+    "중소기업 지원사업 통합관리시스템 정보 활용을 위한 동의서",
+    "장애인기업 확인서",
+    "장애인 증명서 또는 국가유공자확인서",
+    "사업자등록증 또는 사업자등록증명원(1개월 이내 발급분)",
+    "매출액·업종 확인 서류(최근 3년간 표준재무제표증명, 최근 3년간 부가가치세 과세 표준증명+최근 1년간 부가가치세 신고서, 최근 3년간 면세사업자 수입금액증명+최근 1년간 사업장현황신고서 중 택 1)",
+    "중소기업(소상공인) 확인서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "장애인기업",
+    "평가우수자 선정"
+  ],
+  "enrichedHash": "4c62105fff0cdb67",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "인증 또는 마케팅 중 택 1하여 지원받을 수 있습니다.",
+      "q": "인증과 마케팅을 동시에 지원받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "기술인증및마케팅지원",
   "howToApply": [
-    "방문신청"
+    "서울특별시 영등포구 버드나루로 14길 25, 6층으로 방문 또는 우편 신청"
   ],
   "id": "gov24-142100000019",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +65,10 @@
   "sourceId": "142100000019",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "중소벤처기업부에서 안내하는 지원사업입니다.",
-    "지원 내용: 장애인기업이 국내외 인증획득과 마케팅지원에 직접적으로 소요되는 비용의 80%한도로 지원(인증 또는 마케팅 中 택 1)",
-    "신청 기간: 3월"
+    "장애인기업을 대상으로 국내외 인증 획득과 마케팅 지원 비용의 80% 한도를 지원합니다.",
+    "인증 또는 마케팅 중 하나를 선택하여 신청할 수 있습니다.",
+    "신청 기간은 3월이며 방문 또는 우편으로 접수합니다."
   ],
   "title": "기술인증 및 마케팅 지원",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

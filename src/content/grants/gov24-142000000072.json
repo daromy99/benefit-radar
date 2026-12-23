@@ -1,10 +1,10 @@
 {
   "agency": "중소벤처기업부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,22 +19,42 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "상시근로자 수 10인 미만 제조 소상공인"
+  "documents": [
+    "사업 신청서 및 계획서",
+    "사업자등록증명원",
+    "중소기업확인서(소상공인확인서)",
+    "개인정보 수집·이용·제공 동의서 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "상시근로자 수 10인 미만 제조 소상공인",
+    "서류, 대면평가를 통해 고득점순으로 선정"
+  ],
+  "enrichedHash": "cc39e0ef7f16ae08",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "5~6월입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "상시근로자 수 10인 미만 제조 소상공인이며, 서류 및 대면평가를 통해 고득점순으로 선정됩니다.",
+      "q": "지원 대상 자격은 어떻게 되나요?"
+    },
+    {
+      "a": "공고내용을 참고하여 온라인 판판대로(www.fanfandaero.krr)를 통해 신청 및 접수할 수 있습니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "소공인판로개척지원",
   "howToApply": [
-    "기타 온라인신청"
+    "연 1회 공고를 통한 신청‧접수",
+    "공고내용을 참고하여 온라인(판판대로)을 통해 신청ㆍ접수(www.fanfandaero.krr)"
   ],
   "id": "gov24-142000000072",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +73,10 @@
   "sourceId": "142000000072",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "중소벤처기업부에서 안내하는 지원사업입니다.",
-    "지원 내용: ('26년 공고 기준)",
-    "신청 기간: 5~6월"
+    "중소벤처기업부에서 상시근로자 수 10인 미만 제조 소상공인을 대상으로 소공인 판로개척 지원 사업을 진행합니다.",
+    "신청 기간은 5~6월이며, Track Ⅰ(민간협업형)과 Track Ⅱ(개별형)로 나누어 지원합니다.",
+    "자세한 내용은 판판대로(www.fanfandaero.krr) 사이트의 공식 공고에서 최종 확인하시기 바랍니다."
   ],
   "title": "소공인 판로개척 지원",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "해양수산부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,33 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "지원신청서 및 증빙서류 등"
+  ],
   "eligibility": [
     "수산물 수출 관련 개인 또는 단체"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "8addbc8ce1d4c2ae",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "별도 공고기한내에 신청할 수 있습니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "온오프라인 B2B·B2C 홍보 판촉 행사, 해외 온라인 K씨푸드관 입점 판매, 홍보 콘텐츠 제작 등을 지원합니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "수산물통합마케팅",
   "howToApply": [
-    "기타 온라인신청"
+    "별도 공고기한내 온라인 서류제출"
   ],
   "id": "gov24-119200000165",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +61,10 @@
   "sourceId": "119200000165",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "해양수산부에서 안내하는 지원사업입니다.",
-    "지원 내용: 온오프라인 B2B·B2C 홍보 판촉 행사, 해외 온라인 K씨푸드관 입점 판매, 홍보 콘텐츠 제작 등 한국 수산식품 해외 마케팅 지원",
-    "신청 기간: 별도 공고기한내"
+    "해양수산부가 주관하는 수산물통합마케팅 지원사업입니다.",
+    "온오프라인 판촉, 해외 온라인 K씨푸드관 입점, 홍보 콘텐츠 제작 등을 지원합니다.",
+    "수산물 수출 관련 개인 또는 단체가 신청할 수 있습니다."
   ],
   "title": "수산물통합마케팅",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

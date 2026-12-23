@@ -1,10 +1,10 @@
 {
   "agency": "보건복지부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,30 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "소명자료 및 입증자료",
+    "공단 소정 양식의 법률구조계약서 및 소송 위임장"
+  ],
   "eligibility": [
     "기준중위소득 125% 이하인 등록장애인(외국인 포함)",
     "자동차사고로 인하여 중증후유장애를 입은 사람(수급자, 차상위계층)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7670ea12be5604e1",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인법률구조지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "무료법률상담 (방문상담 예약: 대한법률구조공단 홈페이지(www.klac.or.kr), 132콜 센터 또는 공단 내방, 전화 상담: 국번없이 132, 인터넷 상담: 공단 홈페이지 사이버 상담실)",
+    "공단사무실 직접 방문",
+    "상담을 통해 승소 가능성, 구조의 타당성 등 구조 요건 심사",
+    "공단 소정 양식의 법률구조계약서 및 소송 위임장 작성"
   ],
   "id": "gov24-135200000103",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +58,10 @@
   "sourceId": "135200000103",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "보건복지부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상",
-    "신청 기간: 접수기관 별 상이"
+    "기준중위소득 125% 이하인 등록장애인 등을 대상으로 법률구조를 지원합니다.",
+    "무료법률상담, 소송대리, 형사변호, 소송서류 무료작성 등을 지원합니다.",
+    "접수기관별로 신청 기간이 상이하므로 공식 공고를 확인해야 합니다."
   ],
   "title": "장애인법률구조지원",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

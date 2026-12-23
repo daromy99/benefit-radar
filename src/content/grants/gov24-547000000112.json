@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 거창군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "농업경영체등록확인서",
+    "개인정보활용동의서",
+    "견적서"
+  ],
   "eligibility": [
     "블루베리 재배 농가 또는 재배 희망 농업인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "77bb43b3aca5c2d0",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "기후변화대응블루베리생산환경개선사업",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "읍,면사무소 경제산업담당 문의 및 방문 신청"
   ],
   "id": "gov24-547000000112",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +55,10 @@
   "sourceId": "547000000112",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 거창군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 블루베리 묘목식재, 관수시설 비가림시설, 재해예방 시설 지원 등",
-    "신청 기간: 2026. 12. 31. ~ 2027. 1. 21."
+    "경상남도 거창군에서 기후변화 대응 블루베리 생산 환경개선 사업을 진행합니다.",
+    "블루베리 묘목식재, 관수시설 비가림시설, 재해예방 시설 등을 지원합니다.",
+    "신청 기간은 2026. 12. 31.부터 2027. 1. 21.까지입니다."
   ],
   "title": "기후변화 대응 블루베리 생산 환경개선 사업",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

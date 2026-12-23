@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 밀양시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "예방접종 예진표"
+  ],
   "eligibility": [
     "밀양시에 주소를 둔 55세 이상 기초생활수급자 또는 차상위계층"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "58670abe7262d819",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "1회 당 5만 원, 총 10만 원을 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "밀양시보건소에서 접종기관을 운영합니다.",
+      "q": "어디서 접종을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-12-02",
   "groupKey": "55세이상저소득층대상포진예방접종비용일부지원",
   "howToApply": [
-    "방문신청"
+    "보건소 방문",
+    "예진표 작성 및 접종"
   ],
   "id": "gov24-536000000618",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "536000000618",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 밀양시에서 안내하는 지원사업입니다.",
-    "지원 내용: 지원대상: 밀양시 55세 이상 기초생활수급자 또는 차상위계층",
-    "신청 기간: 2027.02.01~2027.12.31"
+    "밀양시에 주소를 둔 55세 이상 기초생활수급자 또는 차상위계층을 대상으로 합니다.",
+    "대상포진 사백신 접종비용 일부를 지원합니다.",
+    "신청 기간은 2027.02.01부터 2027.12.31까지입니다."
   ],
   "title": "밀양시 55세 이상 저소득층 대상포진 예방접종비용 일부 지원",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

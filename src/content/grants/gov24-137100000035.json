@@ -1,10 +1,10 @@
 {
   "agency": "문화체육관광부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "경기실적증명서 등 공고문에 명시된 서류"
+  ],
   "eligibility": [
     "체육회 또는 경기단체가 주관하는 전국규모대회에서 입상한 장애 학생 선수"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5e847199d82173b0",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "모집공고 시 제공됩니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "1인당 최대 200만원 범위 내에서 1회 지원하며, 재학 중인 교육기관별로 차등 지급됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애체육인장학금지원",
   "howToApply": [
-    "방문신청"
+    "대상자가 가맹 경기단체 또는 시도체육회로 신청",
+    "가맹 경기단체 또는 시도체육회에서 대한체육회 또는 대한장애인체육회로 대상자 추천",
+    "대한체육회 또는 대한장애인체육회에서 대상자를 공단으로 추천"
   ],
   "id": "gov24-137100000035",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "137100000035",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "문화체육관광부에서 안내하는 지원사업입니다.",
-    "지원 내용: 우수한 장애 학생 선수 대상 1인당 최대 200만원 범위 내 장학금 1회 지원(재학 중인 교육기관별 차등 지급)",
-    "신청 기간: 모집공고 시 제공"
+    "우수한 장애 학생 선수를 대상으로 장학금을 지원하는 사업입니다.",
+    "1인당 최대 200만 원 범위 내에서 장학금을 1회 지원합니다.",
+    "대상자는 가맹 경기단체 또는 시도체육회를 통해 신청할 수 있습니다."
   ],
   "title": "장애 체육인 장학금 지원",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

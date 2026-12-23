@@ -1,10 +1,10 @@
 {
   "agency": "산림청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,29 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "ㅇ (사업계획서) 사회공헌형 산림탄소상쇄사업 참여 희망자",
-    "ㅇ (모니터링, 검증) 공고일 기준 산림탄소상쇄사업에 등록된 사업자"
+  "documents": [
+    "개별공고에 따름"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "사업계획서: 사회공헌형 산림탄소상쇄사업 참여 희망자",
+    "모니터링, 검증: 공고일 기준 산림탄소상쇄사업에 등록된 사업자",
+    "개별공고에 따름"
+  ],
+  "enrichedHash": "d19384f56bcc71e0",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "산림탄소상쇄사업지원",
   "howToApply": [
-    "방문신청||직접입력"
+    "이메일, 우편(등기), 공문으로 신청 가능하며 자세한 사항은 개별공고에 따름",
+    "이메일: carboncenter@kofpi.or.kr",
+    "우편(등기): (07570) 서울특별시 강서구 공항대로 475 한국임업진흥원 7층 산림기후산업실",
+    "공문: (온나라) 한국임업진흥원"
   ],
   "id": "gov24-140000000174",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +59,10 @@
   "sourceId": "140000000174",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "산림청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 사회공헌형 산림탄소상쇄 공모사업의 사업계획서, 모니터링보고서 및 검증보고서 컨설팅 비용 지원",
-    "신청 기간: 개별공고에 따름"
+    "사회공헌형 산림탄소상쇄 공모사업의 사업계획서, 모니터링보고서 및 검증보고서 컨설팅 비용을 지원합니다.",
+    "지원대상은 사업계획서의 경우 참여 희망자이며, 모니터링 및 검증의 경우 공고일 기준 등록된 사업자입니다.",
+    "신청방법은 이메일, 우편(등기), 공문으로 가능하며 자세한 사항은 개별공고에 따릅니다."
   ],
   "title": "산림탄소상쇄사업 지원",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "중소벤처기업부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "사업 신청서",
+    "사업 계획서 및 첨부 서류 등 일체"
+  ],
   "eligibility": [
     "생산 기반기술, 지식 기반 서비스 분야 등 특성화고-전문대 연계 교육과정 운영이 가능한 사업단(직업계고+전문대)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4bed6efa1b7e330d",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "접수기관 별로 상이합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "학생 연수비, 실습재료비, 훈련지원금, 운영비 등을 지원합니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "직업계고전문대학연계기술사관육성",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "우편, 방문 또는 온라인으로 신청합니다.",
+    "우편 또는 방문 신청의 경우, 신청 서류를 작성하여 경상남도 진주시 충무공동 16-4 중소기업진흥공단 5층 기업인력지원처로 제출합니다.",
+    "온라인 신청의 경우, 중소기업인력지원 종합관리시스템(www.smes.go.kr/sanhakin)을 통해 제출합니다."
   ],
   "id": "gov24-142000000032",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "142000000032",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "중소벤처기업부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 학생 연수비, 실습재료비, 훈련지원금, 운영비 등 지원",
-    "신청 기간: 접수기관 별 상이"
+    "직업계고와 전문대학이 연계하여 생산 기반기술 및 지식 기반 서비스 분야 등의 교육과정을 운영하는 사업입니다.",
+    "학생 연수비, 실습재료비, 훈련지원금, 운영비 등을 지원합니다.",
+    "신청 기간은 접수기관 별로 상이하며, 공식 공고에서 최종 확인이 필요합니다."
   ],
   "title": "직업계고-전문대학 연계 기술사관 육성",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

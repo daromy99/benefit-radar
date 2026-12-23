@@ -1,10 +1,10 @@
 {
   "agency": "재단법인강동문화재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,24 +18,28 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "주차요금 감면",
-    "면제 : 긴급자동차, 성실납세자(스티커 부착차량)",
-    "80% 할인 : 장애인, 국가유공자, 고엽제후유증 환자",
-    "50% 할인 : 경형자동차(1,000cc미만,), 저공해차량, 서울시 다둥이 행복카드 소지차량 중 2자녀이상(막내 만 18세 이하), 5.18 민주유공자증서 소지자, 장기기증자, 임산부 탑승 자동차",
-    "20% 할인 : 병역명문가 예우대상자"
+    "면제: 긴급자동차, 성실납세자(스티커 부착차량)",
+    "80% 할인: 장애인, 국가유공자, 고엽제후유증 환자",
+    "50% 할인: 경형자동차(1,000cc미만,), 저공해차량, 서울시 다둥이 행복카드 소지차량 중 2자녀이상(막내 만 18세 이하), 5.18 민주유공자증서 소지자, 장기기증자, 임산부 탑승 자동차",
+    "20% 할인: 병역명문가 예우대상자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "fa70388eb5be6b85",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "그 중 감면비율 높은 하나만을 적용합니다.",
+      "q": "2건 이상의 주차요금 감면대상에 해당되면 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "주차장요금감면및편의시설무료이용",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "방문 주차 후 자격 서류 제출"
   ],
   "id": "gov24-O00083700001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +58,10 @@
   "sourceId": "O00083700001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "재단법인강동문화재단에서 안내하는 지원사업입니다.",
-    "지원 내용: 주차요금 감면",
-    "신청 기간: 상시신청"
+    "재단법인강동문화재단에서 주차장 요금감면 및 편의시설 무료이용 지원을 상시 신청받습니다.",
+    "조건에 따라 주차요금이 면제되거나 80%, 50%, 20% 할인됩니다.",
+    "방문 주차 후 자격 서류를 제출하여 신청할 수 있습니다."
   ],
   "title": "주차장 요금감면 및 편의시설 무료이용",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

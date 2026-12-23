@@ -1,10 +1,10 @@
 {
   "agency": "산업통상부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "광산안전시설 보조사업 결정 신청서",
+    "인감증명서",
+    "보조사업 계획서 등"
+  ],
   "eligibility": [
     "전년도 6개월 이상 갱내생산 실적 보유 광산",
-    "생산실적은 없으나 전년도 갱도굴진 실적이 100m 이상의 금속광산"
+    "생산실적은 없으나 전년도 갱도굴진 실적이 100m 이상의 금속광산",
+    "국고보조사업(광업선진화) 선정위원회를 통해 선정된 광산"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b88fcefce41b3ef2",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "사업비의 70% 이내 구매비를 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "지원안내 공고문 내 명시된 기한 내에 신청해야 합니다.",
+      "q": "신청 기간은 언제까지인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "광산안전시설지원",
   "howToApply": [
-    "방문신청"
+    "한국광해광업공단에 방문, 우편, FAX, 이메일 중 선택하여 신청서 제출"
   ],
   "id": "gov24-145000000058",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +65,10 @@
   "sourceId": "145000000058",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "산업통상부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 작업환경개선시설, 중앙집중감시시설, 광산안전기본장비, 낙반방지시설, 출수방지 및 배수시설, 기타시설 등 구매비 지원(사업비의 70% 이내)",
-    "신청 기간: 지원안내 공고문 내 명시된 기한내 신청"
+    "산업통상부에서 광산 안전시설 구매비를 사업비의 70% 이내로 지원합니다.",
+    "전년도 갱내생산 실적이 6개월 이상 있거나 갱도굴진 실적이 100m 이상인 금속광산이 대상입니다.",
+    "한국광해광업공단에 방문, 우편, 팩스, 이메일로 신청서를 제출할 수 있습니다."
   ],
   "title": "광산 안전시설 지원",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

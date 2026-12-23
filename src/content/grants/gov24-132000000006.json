@@ -1,10 +1,10 @@
 {
   "agency": "경찰청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,31 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "적성검사(갱신) 신청서 동의란에 체크",
+    "정보제공동의서에 서명 (오프라인 방문 시)"
+  ],
   "eligibility": [
     "1종 보통 운전면허 적성검사 대상"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "6d8dcd96d36dd724",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "적성검사(갱신) 기간 내에 신청할 수 있습니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "운전면허적성검사간소화서비스제공",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인: 도로교통공단 홈페이지에 접속, 정보제공 여부에 동의 후 신체검사 정보 불러오기",
+    "오프라인: 경찰서 또는 운전면허시험장을 방문하여, 정보제공동의서에 서명 후 신체검사 정보 불러오기"
   ],
   "id": "gov24-132000000006",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +59,10 @@
   "sourceId": "132000000006",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경찰청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 1종 보통 면허 적성검사 갱신의 경우, 2년 이내 신체검사를 받은 검진기록이 있을 경우, 정보 제공에 동의하면 신체검사 수수료를 절감",
-    "신청 기간: 적성검사(갱신) 기간 내"
+    "경찰청에서 1종 보통 운전면허 적성검사 간소화 서비스를 제공합니다.",
+    "2년 이내 신체검사 기록이 있는 경우 정보 제공 동의를 통해 수수료를 절감할 수 있습니다.",
+    "신청은 도로교통공단 홈페이지 온라인 접수 또는 경찰서 및 운전면허시험장 방문을 통해 가능합니다."
   ],
   "title": "운전면허 적성검사 간소화 서비스 제공",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

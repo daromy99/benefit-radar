@@ -1,10 +1,10 @@
 {
   "agency": "교육부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,24 +18,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "지원 요건",
-    "(대상) 중소중견기업 취창업을 희망하는 일반대 3학년 이상, 전문대 2학년 이상",
-    "(성적) 직전 학기 성적이 100점 만점에 70점 이상일 경우"
+  "documents": [
+    "학업성적",
+    "취창업 준비계획서",
+    "대학별 자체기준에 따른 평가 서류",
+    "국가장학금 신청정보와 한국장학재단 확인 정보가 불일치할 경우 별도 제출 서류"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "중소중견기업 취창업을 희망하는 일반대 3학년 이상, 전문대 2학년 이상",
+    "직전 학기 성적이 100점 만점에 70점 이상인 학생"
+  ],
+  "enrichedHash": "454fb840e9ae3d4b",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매 학기 시작 전 신청할 수 있습니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "학기당 등록금 전액 및 취창업 장려금 200만원을 지원합니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "중소기업취업연계장학금희망사다리유형",
   "howToApply": [
-    "기타 온라인신청"
+    "한국장학재단 홈페이지(www.kosaf.go.kr)에서 온라인으로 신청"
   ],
   "id": "gov24-134200000046",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +67,10 @@
   "sourceId": "134200000046",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "교육부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 학기당 등록금 전액 및 취창업 장려금 200만원 지원",
-    "신청 기간: 매 학기 시작 전 신청"
+    "중소중견기업 취창업을 희망하는 대학생을 지원합니다.",
+    "학기당 등록금 전액과 취창업 장려금 200만원을 지원합니다.",
+    "한국장학재단 홈페이지에서 매 학기 시작 전 신청할 수 있습니다."
   ],
   "title": "중소기업 취업연계 장학금 (희망사다리Ⅰ유형)",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

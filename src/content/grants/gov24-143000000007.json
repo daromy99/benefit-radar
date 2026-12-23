@@ -1,10 +1,10 @@
 {
   "agency": "지식재산처",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,40 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "직무발명 보상규정을 보유하고, 최근 2년 이내에 보상 실적이 있는 중소·중견기업"
+  "documents": [
+    "중소·중견기업 입증 서류",
+    "직무발명규정 사본",
+    "직무발명보상 사실을 증명할 수 있는 서류(직무발명 권리화 및 보상현황표, 출원사실증명원 또는 특허증 사본, 보상금 지급 관련 품의서, 이체 확인증 등 지급증빙 가능서류)",
+    "직무발명 관련 현황에 대한 기업 담당자 설문조사표",
+    "직무발명규정에 따른 절차의 준수를 증명하는 서류",
+    "청렴서약서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "직무발명 보상규정을 보유한 중소·중견기업",
+    "최근 2년 이내에 보상 실적이 있는 중소·중견기업",
+    "인증심의위원회 심의 결과 70점 이상인 기업"
+  ],
+  "enrichedHash": "ed9188098dfb96a0",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "연 4회(분기별)로 진행됩니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "심의 결과 70점 이상인 경우 인증적합 의결 및 인증서가 부여됩니다.",
+      "q": "인증을 받기 위한 심의 기준 점수는 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "직무발명보상우수기업인증및지원",
   "howToApply": [
-    "기타 온라인신청"
+    "공식 신청 URL(https://www.kipo.go.kr/ko/kpoContentView.do?menuCd=SCD0200376)을 통해 신청"
   ],
   "id": "gov24-143000000007",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +68,10 @@
   "sourceId": "143000000007",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "지식재산처에서 안내하는 지원사업입니다.",
-    "지원 내용: ① 특허·실용신안·디자인 출원에 대한 우선심사 (우선심사 결정 후 약 2개월(+α) 이내에 심사결과 제공)",
-    "신청 기간: 연 4회(분기별)"
+    "직무발명보상 우수기업 인증 및 지원 사업은 직무발명 보상규정을 보유하고 최근 2년 이내 보상 실적이 있는 중소·중견기업을 대상으로 합니다.",
+    "신청 기간은 연 4회 분기별로 진행되며, 공식 누리집을 통해 신청할 수 있습니다.",
+    "선정된 기업에는 특허·실용신안·디자인 출원 우선심사, 등록료 추가 감면, 정부지원사업 가점 및 보증보험 우대 등 다양한 혜택이 제공됩니다."
   ],
   "title": "직무발명보상 우수기업 인증 및 지원",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

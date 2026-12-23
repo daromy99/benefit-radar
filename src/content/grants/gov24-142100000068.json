@@ -1,10 +1,10 @@
 {
   "agency": "중소벤처기업부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,23 +19,38 @@
     "cash",
     "loan"
   ],
-  "documents": [],
+  "documents": [
+    "신청서"
+  ],
   "eligibility": [
     "특화지원대상 소공인 ① 스마트공방 소공인, ② 판로개척 소공인, ➂ 백년소공인, ➃ 집적지구 소공인",
     "일반 소공인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "9f0bd6b22eb2ecc4",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "접수기관 별 상이합니다.",
+      "q": "신청기간은 언제인가요?"
+    },
+    {
+      "a": "운전자금 2억원 이내입니다.",
+      "q": "보증한도는 얼마인가요?"
+    },
+    {
+      "a": "사업장 소재지 지역신용보증재단에 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "스마트소공인육성협약보증",
   "howToApply": [
-    "방문신청"
+    "사업장 소재지 지역신용보증재단 방문 신청"
   ],
   "id": "gov24-142100000068",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +69,10 @@
   "sourceId": "142100000068",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "중소벤처기업부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 보증한도 : 운전자금 2억원 이내",
-    "신청 기간: 접수기관 별 상이"
+    "중소벤처기업부의 스마트소공인 육성 협약보증 사업입니다.",
+    "운전자금 2억원 이내의 보증한도를 지원합니다.",
+    "신청은 사업장 소재지 지역신용보증재단에서 방문 접수합니다."
   ],
   "title": "스마트소공인 육성 협약보증",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 밀양시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-24",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -14,22 +14,31 @@
     "headline": "지원대상: 밀양시에 주소를 둔 4~6세 아동(생후 48개월 이상~)"
   },
   "benefitTypes": [],
-  "documents": [],
-  "eligibility": [
-    "밀양시 4-6세 아동(생후 48개월 이상~)"
+  "documents": [
+    "예방접종 예진표"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "밀양시에 주소를 둔 4~6세 아동(생후 48개월 이상~)"
+  ],
+  "enrichedHash": "7ead387e744454c0",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "관내 위탁의료기관 2개소(미르아이병원, 이보형소아청소년과의원)에서 접종받을 수 있습니다.",
+      "q": "어디서 접종을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-12-02",
   "groupKey": "46세아동대상수두추가예방접종무료지원",
   "howToApply": [
-    "방문신청"
+    "관내 위탁의료기관 2개소(미르아이병원, 이보형소아청소년과의원) 방문",
+    "예진표 작성",
+    "수두 추가 접종 진행"
   ],
   "id": "gov24-536000000617",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-23",
+  "lastSeenAt": "2026-12-24",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,10 +57,10 @@
   "sourceId": "536000000617",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 밀양시에서 안내하는 지원사업입니다.",
-    "지원 내용: 지원대상: 밀양시에 주소를 둔 4~6세 아동(생후 48개월 이상~)",
-    "신청 기간: 2027.01.01~2027.12.31"
+    "밀양시는 4~6세 아동을 대상으로 수두 추가 예방접종을 무료로 지원합니다.",
+    "지원 대상은 밀양시에 주소를 둔 4~6세(생후 48개월 이상~) 아동입니다.",
+    "관내 위탁의료기관을 방문하여 예진표를 작성하고 접종을 진행합니다."
   ],
   "title": "4~6세 아동 대상 수두 추가 예방접종 무료 지원",
-  "verifiedAt": "2026-12-23"
+  "verifiedAt": "2026-12-24"
 }
