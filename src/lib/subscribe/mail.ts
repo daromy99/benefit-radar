@@ -24,9 +24,14 @@ export function unsubscribeUrl(siteUrl: string, token: string): string {
   return `${siteUrl}/api/unsubscribe?token=${token}`;
 }
 
-/** 알림 조건을 바꾸는 곳(홈의 신청 폼). 조건 변경은 수신거부 후 재신청이다. */
-export function conditionsUrl(siteUrl: string): string {
-  return `${siteUrl}/#subscribe`;
+/** 구독자 알림 조건 변경 페이지(로그인 없음, unsubscribe_token 재사용). */
+export function preferencesUrl(siteUrl: string, token: string): string {
+  return `${siteUrl}/preferences?token=${token}`;
+}
+
+/** 알림 조건을 바꾸는 곳 — 이제 메일의 토큰으로 바로 조건을 바꾼다. */
+export function conditionsUrl(siteUrl: string, token: string): string {
+  return preferencesUrl(siteUrl, token);
 }
 
 function unsubHeaders(siteUrl: string, token: string): Record<string, string> {
@@ -41,21 +46,21 @@ const NOT_OFFICIAL = '혜택레이더는 정부·공공기관의 공식 사이�
 function footerHtml(siteUrl: string, unsubToken: string, extra: string): string {
   return `<hr style="border:none;border-top:1px solid #e5e7eb;margin:24px 0">
 <p style="font-size:12px;color:#6b7280;line-height:1.6">${extra}${escapeHtml(NOT_OFFICIAL)}<br>
-더 이상 받고 싶지 않으시면 <a href="${unsubscribeUrl(siteUrl, unsubToken)}">여기를 눌러 즉시 수신거부</a>하세요. (로그인 불필요, 한 번 클릭하면 끝)</p>`;
+더 이상 받고 싶지 않으시면 <a href="${unsubscribeUrl(siteUrl, unsubToken)}">여기를 눌러 즉시 수신거부</a>하세요. (로그인 불필요, 한 번 클릭하면 끝) · <a href="${preferencesUrl(siteUrl, unsubToken)}">알림 조건 변경</a></p>`;
 }
 
 function footerText(siteUrl: string, unsubToken: string, extra: string): string {
-  return `\n---\n${extra}${NOT_OFFICIAL}\n수신거부(원클릭): ${unsubscribeUrl(siteUrl, unsubToken)}\n`;
+  return `\n---\n${extra}${NOT_OFFICIAL}\n수신거부(원클릭): ${unsubscribeUrl(siteUrl, unsubToken)}\n알림 조건 변경: ${preferencesUrl(siteUrl, unsubToken)}\n`;
 }
 
 /** 사이트 재유입용 CTA — 전체 공고 보기 + 알림 조건 바꾸기. */
-function siteCtaHtml(siteUrl: string): string {
+function siteCtaHtml(siteUrl: string, unsubToken: string): string {
   return `<p style="margin:22px 0 0"><a href="${siteUrl}/" style="display:inline-block;background:#1d4ed8;color:#fff;padding:11px 18px;border-radius:8px;text-decoration:none;font-weight:700">이번 주 전체 공고 보기</a></p>
-<p style="font-size:13px;color:#6b7280;margin:10px 0 0">조건이 맞지 않나요? <a href="${conditionsUrl(siteUrl)}" style="color:#1d4ed8;font-weight:700">알림 조건 바꾸기</a> — 지금 알림을 수신거부한 뒤 같은 화면에서 새 조건으로 다시 신청하면 됩니다.</p>`;
+<p style="font-size:13px;color:#6b7280;margin:10px 0 0">조건이 맞지 않나요? <a href="${conditionsUrl(siteUrl, unsubToken)}" style="color:#1d4ed8;font-weight:700">알림 조건 바꾸기</a> — 지역·대상·혜택 유형을 바로 바꿀 수 있습니다.</p>`;
 }
 
-function siteCtaText(siteUrl: string): string {
-  return `\n이번 주 전체 공고 보기: ${siteUrl}/\n알림 조건 바꾸기: ${conditionsUrl(siteUrl)} (기존 알림 수신거부 후 새 조건으로 다시 신청)\n`;
+function siteCtaText(siteUrl: string, unsubToken: string): string {
+  return `\n이번 주 전체 공고 보기: ${siteUrl}/\n알림 조건 바꾸기: ${conditionsUrl(siteUrl, unsubToken)} (지역·대상·혜택 유형을 바로 바꿀 수 있습니다)\n`;
 }
 
 export function verificationMail(p: {
@@ -152,9 +157,9 @@ export function digestMail(p: {
     subject: digestSubject(d, p.today),
     html: `<div style="font-family:system-ui,sans-serif;max-width:560px;margin:0 auto;color:#111827">
 <h1 style="font-size:20px">오늘의 혜택 알림</h1>${closing.html}${fresh.html}${guideHtml}
-${siteCtaHtml(p.siteUrl)}
+${siteCtaHtml(p.siteUrl, p.unsubToken)}
 ${footerHtml(p.siteUrl, p.unsubToken, extra)}</div>`,
-    text: `오늘의 혜택 알림\n${closing.text}${fresh.text}${guideText}${siteCtaText(p.siteUrl)}\n${footerText(p.siteUrl, p.unsubToken, extraText)}`,
+    text: `오늘의 혜택 알림\n${closing.text}${fresh.text}${guideText}${siteCtaText(p.siteUrl, p.unsubToken)}\n${footerText(p.siteUrl, p.unsubToken, extraText)}`,
     headers: unsubHeaders(p.siteUrl, p.unsubToken),
   };
 }

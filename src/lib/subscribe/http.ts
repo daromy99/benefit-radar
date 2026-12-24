@@ -1,13 +1,15 @@
-// /api/subscribe · /api/verify · /api/unsubscribe. 요청 본문·IP 원문은 저장하지 않는다.
+// /api/subscribe · /api/verify · /api/unsubscribe · /preferences. 요청 본문·IP 원문은 저장하지 않는다.
 import { isSameOriginRequest } from '../http/origin';
 import { digestMailFooterNote } from './notes';
 import { verificationMail } from './mail';
+import { PREFERENCES_PATH, handlePreferences } from './preferences';
 import { allow } from './ratelimit';
+import { hasBenefitTypesColumn } from './schema';
 import { ANY } from './selection';
 import type { MailSender, SubDb, Subscriber } from './types';
 import { escapeHtml, isToken, newToken, normalizeEmail, parseBenefits, parseRegion, parseTarget, sha256Hex } from './validate';
 
-export const SUBSCRIBE_PATHS = ['/api/subscribe', '/api/verify', '/api/unsubscribe'] as const;
+export const SUBSCRIBE_PATHS = ['/api/subscribe', '/api/verify', '/api/unsubscribe', PREFERENCES_PATH] as const;
 
 export interface SubscribeDeps {
   db: SubDb;
@@ -30,27 +32,6 @@ export const LIMITS = {
 
 const NO_STORE = { 'cache-control': 'no-store' };
 
-/**
- * 0002 마이그레이션(benefit_types)이 아직 적용되지 않은 DB 에서도 신청이 500 으로 깨지지 않게 방어한다.
- * 한 번 확인한 결과는 DB 객체별로 기억한다. (같은 DB 면 매 요청마다 조회하지 않는다)
- */
-const benefitColumnCache = new WeakMap<object, boolean>();
-
-async function hasBenefitTypesColumn(db: SubDb): Promise<boolean> {
-  const cached = benefitColumnCache.get(db);
-  if (cached !== undefined) return cached;
-  let ok = true;
-  try {
-    await db.all('SELECT benefit_types FROM subscribers LIMIT 1');
-  } catch {
-    ok = false;
-    // 배포 로그에 남겨 마이그레이션 누락을 알아채게 한다 (요청은 계속 처리).
-    console.warn('[subscribe] subscribers.benefit_types 컬럼이 없어 혜택 유형 조건을 저장하지 않습니다. migrations/0002_subscriber_benefit_types.sql 을 적용하세요.');
-  }
-  benefitColumnCache.set(db, ok);
-  return ok;
-}
-
 function json(status: number, body: Record<string, unknown>, extra: Record<string, string> = {}): Response {
   return new Response(JSON.stringify(body), {
     status,
@@ -69,7 +50,7 @@ function page(status: number, title: string, bodyHtml: string): Response {
 }
 
 export const GENERIC_OK =
-  '입력하신 주소로 인증 메일을 보냈습니다. 메일의 링크를 눌러야 신청이 완료됩니다. (이미 구독 중이면 메일이 오지 않을 수 있습니다. 조건을 바꾸려면 기존 알림 메일의 수신거부 후 다시 신청해 주세요.)';
+  '입력하신 주소로 인증 메일을 보냈습니다. 메일의 링크를 눌러야 신청이 완료됩니다. (이미 구독 중이면 메일이 오지 않을 수 있습니다. 이미 구독 중이라면 최근 알림 메일 하단의 알림 조건 변경 링크에서 조건을 바꿀 수 있습니다.)';
 
 async function clientKey(request: Request, salt: string): Promise<string> {
   const ip = request.headers.get('cf-connecting-ip') ?? 'unknown';
@@ -211,12 +192,15 @@ export async function handleVerify(request: Request, deps: SubscribeDeps): Promi
   const now = (deps.now ?? Date.now)();
   const sub = (await deps.db.all<Subscriber>('SELECT * FROM subscribers WHERE verify_token = ?', [token]))[0];
   if (!sub) return page(404, '만료되었거나 없는 링크', '<p>이미 처리되었거나 만료된 링크입니다. 홈에서 다시 신청해 주세요.</p>');
-  if (sub.verified) return page(200, '이미 신청이 완료되었습니다', '<p>마감 임박·새 공고가 있는 날에 알림을 보내 드립니다.</p>');
+  const prefsButton = isToken(sub.unsubscribe_token)
+    ? `<p><a class="b" href="${PREFERENCES_PATH}?token=${sub.unsubscribe_token}">알림 조건 변경</a></p>`
+    : '';
+  if (sub.verified) return page(200, '이미 신청이 완료되었습니다', `<p>마감 임박·새 공고가 있는 날에 알림을 보내 드립니다.</p>${prefsButton}`);
   if (!sub.last_sent_at || now - sub.last_sent_at > LIMITS.verifyTtlMs) {
     return page(410, '링크가 만료되었습니다', '<p>인증 링크는 3일간 유효합니다. 홈에서 다시 신청해 주세요.</p>');
   }
   await deps.db.run('UPDATE subscribers SET verified = 1, verified_at = ? WHERE id = ?', [new Date(now).toISOString(), sub.id]);
-  return page(200, '신청이 완료되었습니다 🎉', `<p>${escapeHtml(digestMailFooterNote)}</p>`);
+  return page(200, '신청이 완료되었습니다 🎉', `<p>${escapeHtml(digestMailFooterNote)}</p>${prefsButton}`);
 }
 
 /** GET/POST 모두 한 번에 수신거부(원클릭). 행을 삭제해 이메일을 남기지 않는다. */
@@ -234,5 +218,6 @@ export async function handleSubscribeApi(request: Request, deps: SubscribeDeps):
   const path = new URL(request.url).pathname;
   if (path === '/api/subscribe') return handleSubscribe(request, deps);
   if (path === '/api/verify') return handleVerify(request, deps);
+  if (path === PREFERENCES_PATH) return handlePreferences(request, deps);
   return handleUnsubscribe(request, deps);
 }

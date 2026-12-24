@@ -70,15 +70,17 @@ describe('digestMail (사이트 재유입)', () => {
     }
   });
 
-  it('하단에 전체 공고 보기·알림 조건 바꾸기·수신거부 링크를 넣는다', () => {
+  it('하단에 전체 공고 보기·알림 조건 바꾸기·수신거부·알림 조건 변경 링크를 넣는다', () => {
     const m = mail();
     expect(m.html).toContain('이번 주 전체 공고 보기');
     expect(m.html).toContain(`href="${SITE}/"`);
     expect(m.html).toContain('알림 조건 바꾸기');
-    expect(m.html).toContain(`href="${SITE}/#subscribe"`);
+    expect(m.html).toContain(`href="${SITE}/preferences?token=${'u'.repeat(64)}"`);
     expect(m.text).toContain(`이번 주 전체 공고 보기: ${SITE}/`);
-    expect(m.text).toContain(`알림 조건 바꾸기: ${SITE}/#subscribe`);
+    expect(m.text).toContain(`알림 조건 바꾸기: ${SITE}/preferences?token=${'u'.repeat(64)}`);
     expect(m.html).toContain(`/api/unsubscribe?token=${'u'.repeat(64)}`);
+    expect(m.html).toContain('알림 조건 변경');
+    expect(m.text).toContain(`알림 조건 변경: ${SITE}/preferences?token=${'u'.repeat(64)}`);
     expect(m.headers?.['List-Unsubscribe-Post']).toBe('List-Unsubscribe=One-Click');
   });
 
