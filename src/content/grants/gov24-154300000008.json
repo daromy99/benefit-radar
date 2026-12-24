@@ -1,10 +1,10 @@
 {
   "agency": "농림축산식품부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,30 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "쌀 가공업체, 정부 관리 양곡 도정 및 보관업체"
+  "documents": [
+    "신청서",
+    "사업계획서",
+    "견적서",
+    "신용조사서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "쌀 가공업체",
+    "정부 관리 양곡 도정 및 보관업체"
+  ],
+  "enrichedHash": "66ecf0185adcde41",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "쌀가공산업육성지원사업",
   "howToApply": [
-    "방문신청"
+    "사업자 관할 시·군에 신청 및 시·도에 제출합니다.",
+    "관할 시·도에서 신청서류 검토 및 현지실사 등을 통해 추천합니다.",
+    "농림축산식품부에서 지원대상자 최종 선정 및 사업을 추진합니다."
   ],
   "id": "gov24-154300000008",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +58,10 @@
   "sourceId": "154300000008",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "농림축산식품부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 대출 금리지원 : 시설, 개보수 자금 연 2.0% 고정 또는 변동금리/ 운영, 수매자금 연 2.5% 고정 또는 변동금리",
-    "신청 기간: 접수기관 별 상이"
+    "농림축산식품부에서 쌀 가공산업 육성 지원 사업을 통해 대출 금리를 지원합니다.",
+    "지원대상은 쌀 가공업체 및 정부 관리 양곡 도정 및 보관업체입니다.",
+    "신청기간은 접수기관 별로 상이합니다."
   ],
   "title": "쌀 가공산업 육성 지원 사업",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "농림축산식품부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "사업 신청서 및 추가 근거자료"
+  ],
   "eligibility": [
     "식품사업자, 농업인, 농업법인 등",
-    "국내 농산물 유래 기능성식품 소재로 사업목적에 부합하는 근거자료(관련 기능성, 안전성 등)가 구비되어 있는 식품사업자, 농업법인 등"
+    "국내 농산물 유래 기능성식품 소재로 사업목적에 부합하는 근거자료(관련 기능성, 안전성 등)가 구비되어 있는 식품사업자, 농업법인 등",
+    "국내 농산물 유래 기능성 식품 소재로 지원받아 연구하고자 하는 품목의 유형, 해당기능, 제품형태 등 동 사업목적에 부합하는 근거자료(관련 기능성, 안전성 및 표준화자료 등)가 구비되어 있는 사업자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "950eb79cd2a87fab",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매년 1~2월에 사업공고 후 선정합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "한국식품연구원 헬스케어연구단(Tel. 063-219-9245, 9123, 9416 / E-mail. well@kfri.re.kr)으로 문의할 수 있습니다.",
+      "q": "문의처는 어디인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "식품기능성평가지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "방문, 우편, 온라인제출 중 선택하여 신청"
   ],
   "id": "gov24-154300000002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +65,10 @@
   "sourceId": "154300000002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "농림축산식품부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 준비단계지원 : 86백만 원 = 4개 내외 품목 × 40~60백만원 × 50~60% / 자부담 40~50%",
-    "신청 기간: 매년 1~2월에 사업공고 후 선정"
+    "농림축산식품부에서 주관하는 식품 기능성 평가지원 사업입니다.",
+    "매년 1~2월에 사업공고 후 선정이 진행됩니다.",
+    "국내 농산물 유래 기능성식품 소재를 보유한 사업자 등을 대상으로 지원합니다."
   ],
   "title": "식품 기능성 평가지원",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

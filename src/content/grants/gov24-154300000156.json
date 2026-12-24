@@ -1,10 +1,10 @@
 {
   "agency": "농림축산식품부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "(생계안정자금) 가축전염병 발생으로 가축을 살처분함에 따라 생계유지를 위한 경영기반을 일시적으로 상실한 농가(위탁 사육 시 위탁 사육농가)",
-    "(소득안정자금) 보호지역 및 역학 관련 농가의 이동제한에 따른 출하지연, 정상 입식 지연 및 조기 출하에 따라 소득을 손실한 농가"
+  "documents": [
+    "생계안정자금: 생계안정비용 지원 신청서",
+    "소득안정자금: 사업장 대표자 발행 공식 거래영수증 및 내역서 등 객관적 자료"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "생계안정자금: 가축전염병 발생으로 가축을 살처분함에 따라 생계유지를 위한 경영기반을 일시적으로 상실한 농가(위탁 사육 시 위탁 사육농가)",
+    "소득안정자금: 보호지역 및 역학 관련 농가의 이동제한에 따른 출하지연, 정상 입식 지연 및 조기 출하에 따라 소득을 손실한 농가"
+  ],
+  "enrichedHash": "4339f47408e8d48a",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "가축전염병발생농가생계및소득안정지원",
   "howToApply": [
-    "방문신청"
+    "생계안정자금: 시장·군수로부터 지원 대상 통보를 받은 후 별지 5호 서식[생계안정비용 지원신청서]을 시장·군수에게 제출",
+    "소득안정자금: 시·군에 지원 신청 현황을 제출"
   ],
   "id": "gov24-154300000156",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +55,10 @@
   "sourceId": "154300000156",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "농림축산식품부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 생계안정비용 : 「살처분 가축 등의 보상금 등 지급요령」에 따라 가축을 살처분한 농가에 생계비를 일부 지원",
-    "신청 기간: 접수기관 별 상이"
+    "가축전염병으로 살처분된 농가에 생계안정비용을 일부 지원합니다.",
+    "이동제한 등으로 피해를 입은 농가에 소득안정비용을 일부 지원합니다.",
+    "신청기간과 접수는 접수기관 별로 상이하므로 공식 공고에서 최종 확인이 필요합니다."
   ],
   "title": "가축전염병 발생농가 생계 및 소득안정 지원",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

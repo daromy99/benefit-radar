@@ -1,10 +1,10 @@
 {
   "agency": "농림축산식품부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,22 +17,31 @@
     "cash",
     "loan"
   ],
-  "documents": [],
+  "documents": [
+    "우수후계농업경영인 추가지원사업 신청서 및 사업계획서",
+    "대출신청자료",
+    "사전신용조사서 등"
+  ],
   "eligibility": [
     "후계농으로 선정 후 5년 이상 영농에 종사중인 사람"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b3864fb578e59f11",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "자세한 날짜는 시군구청에 따라 다를 수 있습니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "우수후계농업경영인추가지원",
   "howToApply": [
-    "방문신청"
+    "시군구청에 방문하여 신청"
   ],
   "id": "gov24-154300000059",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +60,10 @@
   "sourceId": "154300000059",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "농림축산식품부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 경종 및 축산 분야에서 농지 구입, 시설 설치 등 영농규모 확대 등을 위한 자금 융자지원",
-    "신청 기간: 자세한 날짜는 시군구청에 따라 다를 수 있음"
+    "농림축산식품부에서 우수 후계농업경영인을 위한 추가 지원 사업을 진행합니다.",
+    "경종 및 축산 분야의 농지 구입과 시설 설치 등 영농규모 확대를 위한 자금을 융자 지원합니다.",
+    "시군구청을 방문하여 신청할 수 있으며, 정확한 신청 날짜는 시군구청에 따라 다를 수 있습니다."
   ],
   "title": "우수 후계농업경영인 추가 지원",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

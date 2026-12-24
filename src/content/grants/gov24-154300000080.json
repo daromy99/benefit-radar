@@ -1,10 +1,10 @@
 {
   "agency": "농림축산식품부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "생산유통 통합조직(승인형)"
+  "documents": [
+    "사업 신청서",
+    "사업계획서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "생산유통 통합조직(승인형)",
+    "농림축산식품부에서 매년 9월, 별도의 공고 등을 통해 생산유통 통합조직으로 선정된 자"
+  ],
+  "enrichedHash": "900d44cbd1cbf164",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "농산물산지유통활성화지원산지조직지원",
   "howToApply": [
-    "기타 온라인신청"
+    "APC 지원시스템을 통해 사업계획 및 실적을 입력 및 신청 (세부일정 등은 별도 공지)"
   ],
   "id": "gov24-154300000080",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +54,10 @@
   "sourceId": "154300000080",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "농림축산식품부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 농산물 마케팅, 홍보 및 농가조직화 비용 지원",
-    "신청 기간: 사업계획 및 실적을 APC 지원시스템에 입력(세부일정 등은 별도 공지)"
+    "농림축산식품부에서 농산물산지유통활성화지원(산지조직지원) 사업을 안내합니다.",
+    "농산물 마케팅, 홍보 및 농가조직화 비용을 지원합니다.",
+    "신청은 APC 지원시스템을 통해 사업계획 및 실적을 입력하여 진행합니다."
   ],
   "title": "농산물산지유통활성화지원(산지조직지원)",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

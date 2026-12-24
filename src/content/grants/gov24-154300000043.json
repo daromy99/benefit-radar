@@ -1,10 +1,10 @@
 {
   "agency": "농림축산식품부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,30 @@
   ],
   "documents": [],
   "eligibility": [
-    "축산농가 등 가축 질병 검사 대상 가축에 대하여 지자체에서 검사명령을 내리고 이에 대하여 수의사를 통한 검진 및 채혈 실시(별도의 농가 신청 등 선정 기준은 없음)"
+    "축산농가 등 가축 질병 검사 대상 가축에 대하여 지자체에서 검사명령을 내리고 이에 대하여 수의사를 통한 검진 및 채혈 실시",
+    "수의사법 제21조의 규정에 의한 공수의"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d838fc4333ccb4dd",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "접수기관 별 상이합니다.",
+      "q": "신청기간이 어떻게 되나요?"
+    },
+    {
+      "a": "별도의 농가 부담분은 없습니다.",
+      "q": "농가에서 부담해야 하는 금액이 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "소브루셀라병검진채혈비지원",
   "howToApply": [
-    "방문신청"
+    "해당 시군구에 문의"
   ],
   "id": "gov24-154300000043",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +60,10 @@
   "sourceId": "154300000043",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "농림축산식품부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 가축거래 및 도축 출하 시 필요한 소 브루셀라병 검진 채혈비(15,000원/두, 국비 30%, 지방비 70%) 지원",
-    "신청 기간: 접수기관 별 상이"
+    "소 브루셀라병 검진 채혈비를 지원하는 사업입니다.",
+    "가축거래 및 도축 출하 시 필요한 채혈비가 지원됩니다.",
+    "채혈비 예산은 업무를 담당한 수의사에게 지급되며 농가 부담분은 없습니다."
   ],
   "title": "소 브루셀라병 검진 채혈비 지원",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

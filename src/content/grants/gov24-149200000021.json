@@ -1,10 +1,10 @@
 {
   "agency": "고용노동부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,30 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "직장복귀지원금청구서",
+    "산재근로자의 월별 임금지급서류 (필요시)",
+    "직장적응훈련비청구서",
+    "직장적응 훈련실시 확인서",
+    "비용 관련 영수증",
+    "재활운동비청구서",
+    "재활운동을 위해 사업주가 지급한 관련 비용 서류"
+  ],
   "eligibility": [
     "산재장해등급 제1급~제12급에 해당하는 산재장해인을 복귀시켜 고용을 유지한 사업주"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "9f91173263267d60",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "산재근로자직장복귀지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인 신청, 방문신청, fax, 우편 중 선택하여 접수"
   ],
   "id": "gov24-149200000021",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +60,10 @@
   "sourceId": "149200000021",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "고용노동부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 직장 복귀 지원금: 산재장해인*을 원직장에 복귀시켜 고용을 유지한 사업주",
-    "신청 기간: (직장복귀지원금) 산재장해인이 기존 직장에 복귀한 날부터 3년 (직장적응훈련비, 재활운동비) 산재장해인이 직장적응 또는 재활운동을 시작한 날부터 3년"
+    "고용노동부에서 산재근로자의 직장 복귀를 지원합니다.",
+    "산재장해인을 원직장에 복귀시켜 고용을 유지한 사업주에게 지원금을 지급합니다.",
+    "신청방법은 온라인, 방문, 팩스, 우편으로 가능합니다."
   ],
   "title": "산재근로자 직장 복귀 지원",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

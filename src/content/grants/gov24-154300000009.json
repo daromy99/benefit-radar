@@ -1,10 +1,10 @@
 {
   "agency": "농림축산식품부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "스마트축산단지를 조성하고자 하는 지자체(시도 및 시군구)"
+  "documents": [
+    "공모신청서 및 사업계획서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "스마트축산단지를 조성하고자 하는 지자체(시도 및 시군구)",
+    "평가위원회 평가결과 80점 이상을 득점한 시군구 중 고득점 순"
+  ],
+  "enrichedHash": "0a7b8a39f791b4dc",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "별도로 공지하는 공모기간에 따라 응모 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "사업대상 지역의 여건 등에 따라 예산액 내에서 처리가 불가능한 추가 공사 및 사업비 발생 시 자부담(지방비) 집행 원칙입니다.",
+      "q": "추가 공사나 사업비가 발생하면 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "스마트축산단지조성사업참여안내",
   "howToApply": [
-    "방문신청"
+    "지자체와 참여 농가가 사업단 구성",
+    "신청하는 지자체가 농식품부로 직접 공모 신청서 제출",
+    "외부 전문가로 구성된 평가위원회의 평가를 거쳐 선정"
   ],
   "id": "gov24-154300000009",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "154300000009",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "농림축산식품부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원내용",
-    "신청 기간: 별도로 공지하는 공모기간에 따라 응모 가능"
+    "농림축산식품부에서 스마트축산단지 조성 사업 참여를 안내합니다.",
+    "스마트축산단지를 조성하고자 하는 지자체를 대상으로 합니다.",
+    "부지 정지 및 기반 조성, 관제 교육센터 등을 지원합니다."
   ],
   "title": "스마트축산단지 조성 사업 참여 안내",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

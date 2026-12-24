@@ -1,10 +1,10 @@
 {
   "agency": "고용노동부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,21 +18,26 @@
   ],
   "documents": [],
   "eligibility": [
-    "대한민국명장, 우수 숙련기술자, 숙련기술전수자 등 선정자",
-    "기능경기대회 출전자 및 수상자"
+    "대한민국명장: 대통령령으로 정하는 직종에 15년 이상 종사하고 최고 수준의 숙련기술을 보유한 사람으로서 숙련기술 발전 등에 기여한 사람",
+    "우수 숙련기술자: 고용노동부장관이 정하는 생산업무에 7년 이상 종사하고 숙련기술을 보유한 사람",
+    "숙련기술전수자: 대통령령으로 정하는 분야에서 15년 이상 종사한 숙련기술자로서 숙련기술을 전수하려는 사람",
+    "숙련기술장려모범사업체: 숙련기술 장려를 위해 임금체계 개편․직무재설계, 인사제도 개선, 학습조직 구축 등의 사업을 하는 사업체",
+    "이달의 기능한국인: 숙련기술 관련 직종에서 10년 이상 종사한 사회적으로 성공한 우수기능인",
+    "지방기능경기대회 및 전국기능경기대회, 국제기능 올림픽대회 입상자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "cbc4f1f2203af91d",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "우수숙련기술인우대지원",
   "howToApply": [
-    "기타 온라인신청"
+    "명장 등 우수숙련기술인 선정: 한국산업인력공단 공고에 따라 공단지부지사에 방문 또는 우편접수",
+    "지방기능경기대회: 한국산업인력공단 공고에 따라 온라인(http://meister.hrdkorea.or.kr)으로만 신청접수"
   ],
   "id": "gov24-149200000125",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +56,10 @@
   "sourceId": "149200000125",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "고용노동부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 대한민국명장",
-    "신청 기간: 접수기관 별 상이"
+    "고용노동부에서 우수숙련 기술인을 위한 우대지원 사업을 안내합니다.",
+    "대한민국명장, 우수 숙련기술자, 기능경기대회 입상자 등을 대상으로 지원합니다.",
+    "신청기간은 접수기관 별로 상이하며 공식 공고에서 최종 확인이 필요합니다."
   ],
   "title": "우수숙련 기술인 우대지원",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

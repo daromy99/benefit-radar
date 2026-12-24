@@ -1,10 +1,10 @@
 {
   "agency": "농림축산식품부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,30 @@
   ],
   "documents": [],
   "eligibility": [
-    "국내 식물기반 단백질의약품 개발 중소벤처기업 및 동물용첨단의약품 개발 중소벤처기업"
+    "국내 식물기반 단백질의약품 개발 중소벤처기업",
+    "동물용첨단의약품 개발 중소벤처기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "6d5ce2b8ccec915a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "접수기관 별 상이합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "해당없음",
+      "q": "구비 서류는 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "식물백신품질고도화지원",
   "howToApply": [
-    "방문신청||직접입력"
+    "우편 및 방문접수"
   ],
   "id": "gov24-154300005033",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +60,10 @@
   "sourceId": "154300005033",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "농림축산식품부에서 안내하는 지원사업입니다.",
-    "지원 내용: 식물기반 동물용의약품 및 기능성 제품 품질고도화 지원을 통한 식물백신(그린백신) 및 수출 유망제품 개발을 위한 효능·안전성 평가 및 상용화(인허가 취득 등)지원",
-    "신청 기간: 접수기관 별 상이"
+    "농림축산식품부에서 식물백신(그린백신) 및 수출 유망제품 개발을 지원합니다.",
+    "국내 식물기반 단백질의약품 및 동물용첨단의약품 개발 중소벤처기업이 대상입니다.",
+    "효능·안전성 평가 및 상용화(인허가 취득 등)를 위한 품질고도화를 지원합니다."
   ],
   "title": "식물백신품질고도화지원",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

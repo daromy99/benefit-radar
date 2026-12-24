@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 영등포구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,25 +19,33 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신청서",
+    "개인정보제공동의서 및 행정정보공동이용 사전동의서",
+    "응시확인서 또는 성적표",
+    "응시료 결제영수증 또는 이체확인서",
+    "사업자등록여부 사실증명"
+  ],
   "eligibility": [
     "연령: 40세 이상",
     "거주기간: 신청일 기준 영등포구에 1개월 이상 주민등록을 하고 있는 자",
     "근로이력: 신청일 현재 미취업자 및 사업자등록 사실이 없는 자",
     "응시기준: 당해연도 실시한 시험에 응시한 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4b796f367c809de3",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "중장년어르신국가자격시험응시료지원",
   "howToApply": [
-    "기타 온라인신청||방문신청||직접입력"
+    "온라인 신청 (영등포구청 홈페이지 - 분야별정보 - 복지 - 국가자격응시료지원 - 중장년,어르신)",
+    "이메일 신청 (ydpjob@ydp.go.kr)",
+    "방문 신청 (영등포구청 별관 1층 일자리경제과)"
   ],
   "id": "gov24-318000000420",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -56,10 +64,10 @@
   "sourceId": "318000000420",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 영등포구에서 안내하는 지원사업입니다.",
-    "지원 내용: 당해연도 응시한 국가기술, 국가전문, 국가공인민간자격 등 900여종 응시료 지원",
-    "신청 기간: 매년 1월 1일 ~ 12월 10일"
+    "서울특별시 영등포구는 중장년 어르신을 대상으로 국가자격시험 응시료를 지원합니다.",
+    "신청 기간은 매년 1월 1일부터 12월 10일까지입니다.",
+    "응시료의 90%를 1인당 연간 최대 10만원까지 지원합니다."
   ],
   "title": "중장년 어르신 국가자격시험 응시료 지원",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

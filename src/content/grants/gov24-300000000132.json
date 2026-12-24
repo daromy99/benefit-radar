@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 종로구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,33 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "아동복지시설 생활아동"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "dd8b15a8b6deaf41",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "명절, 어린이날에 신청할 수 있습니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "1명당 10천원의 위문비가 지급됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "아동양육시설위문",
   "howToApply": [
-    "직접입력"
+    "공문 및 신청서 제출"
   ],
   "id": "gov24-300000000132",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +63,10 @@
   "sourceId": "300000000132",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 종로구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 명절(설, 추석) 및 어린이날 위문비 지급 (1명당 10천원)",
-    "신청 기간: 명절, 어린이날"
+    "서울특별시 종로구에서 아동양육시설 위문 사업을 진행합니다.",
+    "명절(설, 추석) 및 어린이날에 1명당 10천원의 위문비를 지급합니다.",
+    "아동복지시설 생활아동을 대상으로 합니다."
   ],
   "title": "아동양육시설 위문",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

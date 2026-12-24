@@ -1,10 +1,10 @@
 {
   "agency": "농림축산식품부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,29 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "조사료생산기반확충사업 공통요건에 부합하는 자로서 국내산 조사료를 생산·이용하려는 자"
+  "documents": [
+    "조사료 재배면적을 증빙할 수 있는 서류"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "eligibility": [
+    "조사료생산기반확충사업 공통요건에 부합하는 자로서 국내산 조사료를 생산·이용하려는 자",
+    "농업인, 경영체, 생산자단체",
+    "지방자치단체 또는 지방자치단체에 소속된 사업단"
+  ],
+  "enrichedHash": "a514356bc6678f4c",
+  "exclusions": [
+    "법인이 아닌 한우회, 낙우회 등",
+    "운영실적이 1년 미만의 법인 중 기존의 조사료 재배지 이외의 신규 재배지를 확보하지 않은 경우"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "조사료생산기계장비구입지원",
   "howToApply": [
-    "방문신청"
+    "시군구청(축산과)에 방문하여 신청"
   ],
   "id": "gov24-154300000383",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +57,10 @@
   "sourceId": "154300000383",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "농림축산식품부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 조사료 생산·이용에 필요한 트랙터, 운반·예취·집초기, 곤포장비(결속기, 랩피복기, 적재기), 진압기, 반전기, 채종기(종자단지에 한함), 이동식계근장비 등",
-    "신청 기간: 기간내 신청가능"
+    "농림축산식품부에서 조사료 생산·이용에 필요한 기계장비 구입을 지원합니다.",
+    "조사료생산기반확충사업 공통요건에 부합하고 국내산 조사료를 생산·이용하려는 자가 대상입니다.",
+    "시군구청(축산과)에 방문하여 기간내 신청할 수 있습니다."
   ],
   "title": "조사료생산 기계장비 구입 지원",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

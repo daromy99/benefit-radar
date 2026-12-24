@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 광진구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "광진구 관내에 계속하여 1년 이상 주민등록상 주소지를 두고 있는 학생",
-    "(이 중에서 성적, 가구 재산, 가구 소득, 광진구 거주기간 등을 확인하여 심의 선발함)"
+  "documents": [
+    "장학생 신청서",
+    "재학증명서",
+    "직전학기 성적증명서",
+    "재산 및 소득 관련 증빙서류 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "광진구 관내에 계속하여 1년 이상 주민등록상 주소지를 두고 있는 학생"
+  ],
+  "enrichedHash": "17925372be9d217e",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "공고 시(2027년 중)입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "초·중·고등학생 및 대학생 1인당 연 1,000~5,000천원 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장학금지원",
   "howToApply": [
-    "방문신청"
+    "신청인 주소지 동주민센터 방문 신청"
   ],
   "id": "gov24-304000000232",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +64,10 @@
   "sourceId": "304000000232",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 광진구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 초·중·고등학생 및 대학생 1인당 장학금 연 1,000~5,000천원 지원",
-    "신청 기간: 공고 시(2027년 중)"
+    "광진구는 초·중·고등학생 및 대학생에게 1인당 연 1,000~5,000천원의 장학금을 지원합니다.",
+    "광진구 관내에 계속하여 1년 이상 주민등록상 주소지를 두고 있는 학생이 신청 대상입니다.",
+    "신청은 주소지 동주민센터를 방문하여 진행할 수 있습니다."
   ],
   "title": "광진구 장학금 지원",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "농림축산식품부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "양곡관리법 시행령 제21조제1항제3호에 따라 양곡가공업(도정업)을 신고한 자 및 농협조직(농협, 조합공동사업법인 및 농협양곡)"
+  "documents": [
+    "사업계획서 등 신청시 구비서류",
+    "농식품사업 시행지침(고품질쌀유통활성화) 사업신청 안내 내용의 구비서류"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "양곡관리법 시행령 제21조제1항제3호에 따라 양곡가공업(도정업)을 신고한 자",
+    "농협조직(농협, 조합공동사업법인 및 농협양곡)",
+    "농식품사업 시행지침서(고품질쌀유통활성화사업)의 세부 선정기준에 따르는 자"
+  ],
+  "enrichedHash": "0254799b8722e509",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매년 2월말까지입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "벼 가공시설 현대화사업(감리, 기계장비, 건축토목, 성능시험 등)과 벼 건조저장시설 지원(사일로, 원료투입구, 건조기, 냉각장치, 건축토목, 설계 및 감리 등)을 지원합니다.",
+      "q": "어떤 내용을 지원하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "고품질쌀유통활성화사업",
   "howToApply": [
-    "방문신청"
+    "지원자격과 요건을 갖추고 신청 제한기준에 해당되지 않는지 확인합니다.",
+    "사업계획서 등 구비서류를 갖춥니다.",
+    "매년 2월말까지 해당 시군에 신청합니다."
   ],
   "id": "gov24-154300000072",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +66,10 @@
   "sourceId": "154300000072",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "농림축산식품부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 벼 가공시설 현대화사업",
-    "신청 기간: 매년 2월말까지"
+    "농림축산식품부에서 주관하는 고품질쌀유통활성화사업입니다.",
+    "벼 가공시설 현대화와 벼 건조저장시설 설치에 필요한 사업비를 지원합니다.",
+    "매년 2월말까지 해당 시군에 신청해야 합니다."
   ],
   "title": "고품질쌀유통활성화사업",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

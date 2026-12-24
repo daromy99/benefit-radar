@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 중구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "생계, 의료급여수급가구"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "생계급여수급가구",
+    "의료급여수급가구"
+  ],
+  "enrichedHash": "f65b8a293ac532b9",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득구민격려",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "동주민센터 대상자 선정",
+    "구청 지급"
   ],
   "id": "gov24-301000000105",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +55,10 @@
   "sourceId": "301000000105",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 중구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 생계, 의료급여수급가구에 설, 추석 명절위문금 지급(가구당 3만원)",
-    "신청 기간: 설, 추석 명절"
+    "서울특별시 중구에서 저소득 구민을 격려하기 위한 사업을 안내합니다.",
+    "생계 및 의료급여수급가구에 설과 추석 명절위문금을 가구당 3만원씩 지급합니다.",
+    "개인 신청 절차는 없으며 동주민센터에서 대상자를 선정하여 구청에서 지급합니다."
   ],
   "title": "저소득 구민 격려",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

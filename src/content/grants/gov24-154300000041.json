@@ -1,10 +1,10 @@
 {
   "agency": "농림축산식품부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,20 +20,31 @@
   "eligibility": [
     "축산농가 등",
     "소 번식농가 및 영세농가",
-    "브루셀라병 발생농가, 설사병 신고 농가 우선 공급"
+    "브루셀라병 발생농가, 설사병 신고 농가 우선 공급",
+    "소 번식우 농가(경구용)",
+    "소 번식우 농가 및 영세농가(주사제)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "6250829b551cac97",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "접수기관 별로 상이합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "별도의 농가 부담 비용은 없습니다.",
+      "q": "농가에서 부담해야 하는 비용이 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "송아지설사병예방약품지원",
   "howToApply": [
-    "방문신청"
+    "시군구청에 방문하여 신청"
   ],
   "id": "gov24-154300000041",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +63,10 @@
   "sourceId": "154300000041",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "농림축산식품부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 소규모 소 사육농가 등을 대상으로 주사용 및 경구용 송아지 설사병 예방약품 지원",
-    "신청 기간: 접수기관 별 상이"
+    "농림축산식품부에서 소규모 소 사육농가 등을 대상으로 송아지 설사병 예방약품을 지원합니다.",
+    "주사용 및 경구용 예방약품을 지원하며 농가 부담 비용은 없습니다.",
+    "신청은 시군구청에 방문하여 할 수 있으며 접수 기간은 접수기관 별로 다릅니다."
   ],
   "title": "송아지 설사병 예방약품 지원",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

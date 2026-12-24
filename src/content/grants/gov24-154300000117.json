@@ -1,10 +1,10 @@
 {
   "agency": "농림축산식품부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "친환경 또는 GAP 인증을 받은 안심농산물을 대상으로 저탄소 농업기술을 적용하여 생산하는자"
+  "documents": [
+    "지원사업신청서 1부",
+    "생산현황보고서 1부",
+    "농식품 국가인증서 사본 1부",
+    "저탄소 농업기술 증빙자료 1부",
+    "(갱신)재배현황 변경사항 체크리스트 1부"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "친환경 또는 GAP 인증을 받은 안심농산물을 대상으로 저탄소 농업기술을 적용하여 생산하는 자"
+  ],
+  "enrichedHash": "8cb3c73ec73f17f3",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "국고보조 100%로 지원됩니다.",
+      "q": "지원형태와 금액은 어떻게 되나요?"
+    },
+    {
+      "a": "상반기 및 하반기 공고기간에 신청할 수 있습니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저탄소농축산물인증제",
   "howToApply": [
-    "기타 온라인신청"
+    "우편, FAX 등을 통해 신청합니다."
   ],
   "id": "gov24-154300000117",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +65,10 @@
   "sourceId": "154300000117",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "농림축산식품부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원형태 : 국고보조 100%",
-    "신청 기간: 상반기/ 하반기 공고기간"
+    "농림축산식품부에서 주관하는 저탄소 농축산물 인증제 지원사업입니다.",
+    "친환경 또는 GAP 인증을 받고 저탄소 농업기술을 적용하는 생산자를 대상으로 합니다.",
+    "저탄소 인증 신청 농가를 대상으로 산정보고서 작성 등의 컨설팅을 국고보조 100%로 지원합니다."
   ],
   "title": "저탄소 농축산물 인증제",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

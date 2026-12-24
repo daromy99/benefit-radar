@@ -1,10 +1,10 @@
 {
   "agency": "농림축산식품부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,22 +17,30 @@
     "cash",
     "loan"
   ],
-  "documents": [],
-  "eligibility": [
-    "정부지원 RPC(통합RPC 포함)"
+  "documents": [
+    "농림사업시행지침(농업자금이차보전사업)에 명시된 구비서류 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "정부지원 RPC(통합RPC 포함)",
+    "농식품사업 시행지침서의 정부지원RPC 진입기준과 RPC 쌀산업기여도 평가 결과에 따르는 대상"
+  ],
+  "enrichedHash": "da4aaf102fbd12ff",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매년 RPC쌀산업기여도평가 개시 전까지입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "미곡종합처리장벼매입자금지원",
   "howToApply": [
-    "직접입력"
+    "정부지원RPC를 대상으로 별도 지원기준 등에 따라 농협경제지주(양곡부), 한국RPC협회, 전국RPC연합회, 대한곡물협회 등을 통하거나, Agrix 시스템을 통해 일괄 신청"
   ],
   "id": "gov24-154300000073",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +59,10 @@
   "sourceId": "154300000073",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "농림축산식품부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 농가벼 확보에 필요한 벼 매입자금",
-    "신청 기간: 매년 RPC쌀산업기여도평가 개시 전까지"
+    "농림축산식품부에서 미곡종합처리장 벼 매입자금을 지원합니다.",
+    "정부지원 RPC 및 통합 RPC를 대상으로 합니다.",
+    "농협경제지주, 한국RPC협회, 전국RPC연합회, 대한곡물협회 등을 통하거나 Agrix 시스템을 통해 신청합니다."
   ],
   "title": "미곡종합처리장 벼 매입자금 지원",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

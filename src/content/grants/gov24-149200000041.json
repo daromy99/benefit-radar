@@ -1,10 +1,10 @@
 {
   "agency": "고용노동부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,22 +19,35 @@
     "cash",
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "40대 이상 중장년 구직자, 재직자(퇴직예정자) 및 중장년 고용예정 사업주"
+  "documents": [
+    "본인 신분증"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "40대 이상 중장년 구직자, 재직자(퇴직예정자) 및 중장년 고용예정 사업주",
+    "40세 이상 재직자 및 구직자"
+  ],
+  "enrichedHash": "26dfaa057de30533",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "중장년내일센터 서비스담당자 확인이 필요합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "본인 신분증이 필요합니다.",
+      "q": "어떤 서류가 필요한가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "중장년내일센터",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "중장년내일센터 서비스담당자에게 신청 기간 확인",
+    "중장년내일센터에 방문, 온라인, 우편, 전화 중 선택하여 신청"
   ],
   "id": "gov24-149200000041",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +66,10 @@
   "sourceId": "149200000041",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "고용노동부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 생애경력설계 서비스 제공",
-    "신청 기간: 중장년내일센터 서비스담당자 확인필요"
+    "고용노동부에서 40대 이상 중장년과 사업주를 대상으로 중장년내일센터 서비스를 제공합니다.",
+    "생애경력설계 및 전직·재취업 지원, 내일이음패키지 등의 맞춤형 고용지원서비스를 이용할 수 있습니다.",
+    "신청 기간은 중장년내일센터 서비스담당자의 확인이 필요하며 방문, 온라인, 우편, 전화로 신청 가능합니다."
   ],
   "title": "중장년내일센터",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

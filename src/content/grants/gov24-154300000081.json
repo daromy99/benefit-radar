@@ -1,10 +1,10 @@
 {
   "agency": "농림축산식품부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,22 +17,31 @@
     "cash",
     "loan"
   ],
-  "documents": [],
-  "eligibility": [
-    "생산유통통합조직으로 승인(또는 등록) 요건을 갖춘 조직"
+  "documents": [
+    "신청서",
+    "자금 신청현황",
+    "출자현황 및 조합원 현황",
+    "사업실적 및 계획서",
+    "자금신청 용도 및 활용계획서",
+    "담보제공 예정물건 목록"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "생산유통통합조직으로 승인(또는 등록) 요건을 갖춘 조직",
+    "세부사항은 사업시행지침 참조"
+  ],
+  "enrichedHash": "5c4991333d7ed4a6",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "산지유통활성화지원",
   "howToApply": [
-    "기타 온라인신청"
+    "사업계획 및 실적을 APC 지원시스템에 입력",
+    "APC 지원시스템을 통해 신청 (세부일정 등은 별도 공지)"
   ],
   "id": "gov24-154300000081",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +60,10 @@
   "sourceId": "154300000081",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "농림축산식품부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 산지유통조직의 원물확보자금 등 융자 지원",
-    "신청 기간: 사업계획 및 실적을 APC 지원시스템에 입력(세부일정 등은 별도 공지)"
+    "농림축산식품부에서 산지유통조직의 원물확보자금 등 융자 지원 사업을 진행합니다.",
+    "생산유통통합조직으로 승인 또는 등록 요건을 갖춘 조직이 지원 대상입니다.",
+    "APC 지원시스템을 통해 신청서 및 관련 서류를 제출하고 사업계획과 실적을 입력하면 됩니다."
   ],
   "title": "산지유통활성화지원",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

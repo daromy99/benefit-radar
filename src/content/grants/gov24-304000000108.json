@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 광진구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,22 +19,35 @@
     "cash",
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "2025. 1. 1.이후 출생아로 출생일 포함하여 지원일까지 계속하여 동일세대로 광진구 거주하고 있는 부모 또는 보호자"
+  "documents": [
+    "신청서",
+    "신분증"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "2025. 1. 1. 이후 출생아의 부모 또는 보호자",
+    "출생일 포함하여 지원일까지 계속하여 동일세대로 광진구 거주"
+  ],
+  "enrichedHash": "ddb915eb92cacc56",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "광진사랑상품권으로 지급되며, 신청한 달의 다음 달 15일에 지급됩니다.",
+      "q": "지원금은 어떻게 지급되나요?"
+    },
+    {
+      "a": "첫째, 둘째, 셋째는 100만원, 넷째는 200만원, 다섯째 이상은 300만원입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-12-04",
   "groupKey": "첫돌출산축하금지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "출생일 기준 1년 경과 후 6개월 이내 동주민센터 방문 접수"
   ],
   "id": "gov24-304000000108",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +66,10 @@
   "sourceId": "304000000108",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 광진구에서 안내하는 지원사업입니다.",
-    "지원 내용: 첫돌축하금 지원",
-    "신청 기간: 출생일 기준 1년 경과 후 6개월 이내"
+    "서울특별시 광진구에서 2025년 1월 1일 이후 출생아의 부모 또는 보호자에게 첫돌축하금을 지원합니다.",
+    "출생아와 부모 또는 보호자가 출생일부터 지원일까지 계속하여 동일세대로 광진구에 거주해야 합니다.",
+    "출생일 기준 1년 경과 후 6개월 이내에 동주민센터를 방문하여 신청할 수 있습니다."
   ],
   "title": "첫돌(출산)축하금 지원",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

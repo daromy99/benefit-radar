@@ -1,10 +1,10 @@
 {
   "agency": "과학기술정보통신부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,24 +17,26 @@
     "cash",
     "loan"
   ],
-  "documents": [],
-  "eligibility": [
-    "지원대상 : 특별재난 선포지역에 거주하는 우체국금융고객",
-    "연령기준 : 제한 없음",
-    "소득인정기준 : 제한 없음"
+  "documents": [
+    "재해증명서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "특별재난 선포지역에 거주하는 우체국금융고객",
+    "우체국금융 고객정보에 등록된 주소정보 보유",
+    "재해증명서 제출 가능자"
+  ],
+  "enrichedHash": "86869ff05ad13697",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "재난지역주민에대한우체국금융수수료면제",
   "howToApply": [
-    "방문신청"
+    "전국 우체국 창구 방문"
   ],
   "id": "gov24-171000000002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +55,10 @@
   "sourceId": "171000000002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "과학기술정보통신부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 예금취급수수료 면제, 보험료 납입 유예",
-    "신청 기간: 공고시 정한 기간"
+    "과학기술정보통신부는 재난지역 주민을 위한 우체국금융 수수료 면제 사업을 안내합니다.",
+    "특별재난 선포지역에 거주하는 우체국금융고객을 대상으로 예금취급수수료 면제 및 보험료 납입 유예를 지원합니다.",
+    "전국 우체국 창구를 방문하여 신청할 수 있습니다."
   ],
   "title": "재난지역 주민에 대한 우체국금융 수수료 면제",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

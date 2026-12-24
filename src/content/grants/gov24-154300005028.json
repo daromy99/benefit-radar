@@ -1,10 +1,10 @@
 {
   "agency": "농림축산식품부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,29 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "(신청 시) 사업계획서, 기타 증빙서류",
+    "(선정 시) 정부지원금분에 대한 이행(지급)보증보험증권",
+    "(종료 시) 사업 결과보고서"
+  ],
   "eligibility": [
     "｢그린바이오산업 육성에 관한 법률｣ 제7조에 따른 신고를 완료한 기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "83ab27e226ad4a81",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "그린바이오제품상용화지원",
   "howToApply": [
-    "기타 온라인신청"
+    "창업정보망 회원가입",
+    "공고 게시물 하단 ‘접수하기’ 클릭",
+    "신청서 작성(제출서류 업로드 포함)",
+    "페이지 하단 ‘제출’ 버튼 클릭"
   ],
   "id": "gov24-154300005028",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +57,10 @@
   "sourceId": "154300005028",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "농림축산식품부에서 안내하는 지원사업입니다.",
-    "지원 내용: - (제품개발) 그린바이오 분야 혁신기술을 활용하여 신제품 개발을 추진하는 기업",
-    "신청 기간: 2~3월"
+    "농림축산식품부에서 그린바이오 제품 상용화 지원 사업을 2~3월 동안 접수합니다.",
+    "그린바이오 분야 혁신기술을 활용한 신제품 개발 및 수출을 희망하는 기업을 지원합니다.",
+    "자격검토, 서류평가, 발표평가, 심의조정위원회를 거쳐 4월에 사업자가 최종 선정됩니다."
   ],
   "title": "그린바이오 제품 상용화 지원",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

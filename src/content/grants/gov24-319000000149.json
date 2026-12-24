@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 동작구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,22 +19,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신청서",
+    "행정정보공동이용조회 동의서",
+    "위임장(대리 신청의 경우)",
+    "사업자등록증"
+  ],
   "eligibility": [
     "동작구 소재지의 상시근로자 5인 미만의 소상공인 개인서비스업 자영업자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e6eefa8b91f48d26",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "착한가격업소지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "신규신청 공고 기간 중 방문, 메일, 팩스 신청"
   ],
   "id": "gov24-319000000149",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +58,10 @@
   "sourceId": "319000000149",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 동작구에서 안내하는 지원사업입니다.",
-    "지원 내용: -착한가격업소 지원 및 관리",
-    "신청 기간: 매년 상반기(3~4월) 하반기(8~9월)"
+    "서울특별시 동작구에서 착한가격업소 지원 및 관리 사업을 시행합니다.",
+    "신청 기간은 매년 상반기(3~4월)와 하반기(8~9월)입니다.",
+    "자세한 사항은 공식 공고에서 최종 확인하시기 바랍니다."
   ],
   "title": "착한가격업소 지원",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

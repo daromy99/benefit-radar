@@ -1,10 +1,10 @@
 {
   "agency": "농림축산식품부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,22 +17,37 @@
     "cash",
     "loan"
   ],
-  "documents": [],
-  "eligibility": [
-    "퇴비를 생산하는 생산자단체, 농업법인, 민간(개인)업체 등"
+  "documents": [
+    "사업신청서",
+    "사업계획서",
+    "대출신청자료",
+    "사업자 경영실태 확인서",
+    "법인등기부등본",
+    "표준재무제표"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "퇴비를 생산하는 생산자단체, 농업법인, 민간(개인)업체 등",
+    "유기질비료 지원사업을 통해 가축분퇴비 및 퇴비를 3년 이상 공급한 업체",
+    "최근 3년 동안 비료관리법 위반으로 과징금 또는 영업정지의 행정처분을 받지 않은 업체",
+    "유기질비료 지원 미참여 업체는 당해 예산범위 내에서 지원이 가능할 경우 지원한도 이내 지원 가능"
+  ],
+  "enrichedHash": "1c374e35d6b7ace0",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "원문에 미정으로 기재되어 있습니다. 공식 공고에서 최종 확인이 필요합니다.",
+      "q": "신청기간이 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "친환경퇴비생산시설현대화지원",
   "howToApply": [
-    "방문신청"
+    "방문, 우편, FAX, 이메일 중 선택하여 신청"
   ],
   "id": "gov24-154300000304",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +66,10 @@
   "sourceId": "154300000304",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "농림축산식품부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 노후화된 퇴비 생산시설 개·보수 지원",
-    "신청 기간: 미정"
+    "농림축산식품부에서 노후화된 퇴비 생산시설의 개·보수를 지원합니다.",
+    "퇴비를 생산하는 생산자단체, 농업법인, 민간(개인)업체 등이 지원 대상입니다.",
+    "신청 방법은 방문, 우편, FAX, 이메일 중 선택할 수 있습니다."
   ],
   "title": "친환경퇴비생산시설 현대화지원",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

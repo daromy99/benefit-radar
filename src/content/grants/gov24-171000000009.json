@@ -1,10 +1,10 @@
 {
   "agency": "과학기술정보통신부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,34 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신규신청 시: 피보험자가 의료급여증 또는 의료급여증명서 제출(의료 수급권자 확인 서류)",
+    "갱신신청 시: 피보험자 의료급여 증명서 또는 의료급여 자격득실 확인서 제출"
+  ],
   "eligibility": [
     "보험계약의 피보험자가 의료급여 수급권자인 경우"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "ccfa95331517e540",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "보험계약기간 중이며, 신청일 이전 소급 적용이 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "우체국 실손의료보험 납입보험료의 5% 할인입니다.",
+      "q": "지원 내용이 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "의료급여수급권자우체국실손의료보험료할인",
   "howToApply": [
-    "방문신청"
+    "전국우체국에 방문"
   ],
   "id": "gov24-171000000009",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +62,10 @@
   "sourceId": "171000000009",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "과학기술정보통신부에서 안내하는 지원사업입니다.",
-    "지원 내용: 우체국 실손의료보험 납입보험료의 5% 할인",
-    "신청 기간: 보험계약기간 중(신청일 이전소급적용가능)"
+    "의료급여 수급권자 우체국 실손 의료보험료 할인 사업입니다.",
+    "우체국 실손의료보험 납입보험료의 5%를 할인받을 수 있습니다.",
+    "전국우체국에 방문하여 신청할 수 있습니다."
   ],
   "title": "의료급여 수급권자 우체국 실손 의료보험료 할인",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

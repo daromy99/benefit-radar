@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 동대문구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,26 +20,50 @@
     "loan",
     "housing"
   ],
-  "documents": [],
-  "eligibility": [
-    "◎ 지원대상 : 동대문구에 거주하는 1인가구(1인단독 세대주)",
-    "※ 청년·중장년 여성 1인가구, 범죄피해를 경험한 남성 1인가구(증빙자료 필수) 우선지원",
-    "◎ 필수조건 : 전·월세 보증금(전세환산가액) 2억 5천만원 이하",
-    "※ 아파트 거주자, 자가 소유자 제외",
-    "※ 전세환산가액 계산법 : 보증금 +(월세×12/5.5%)"
+  "documents": [
+    "신청서(QR코드 또는 링크 제출)",
+    "전·월세계약서(이메일 ddmfc@daum.net 제출)",
+    "범죄피해 경험 남성 1인가구의 경우 증빙자료",
+    "임대인 및 건물주 설치동의서(선정 후 제출)"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "eligibility": [
+    "동대문구에 거주하는 1인가구(1인단독 세대주)",
+    "전·월세 보증금(전세환산가액) 1억 5천만원 이하 또는 2억 5천만원 이하(원문 표기 병기)",
+    "청년·중장년 여성 1인가구, 범죄피해를 경험한 남성 1인가구(증빙자료 필수) 우선지원"
+  ],
+  "enrichedHash": "1f5c67ad25ff90cc",
+  "exclusions": [
+    "아파트 거주자",
+    "자가 소유자"
+  ],
+  "faq": [
+    {
+      "a": "별도공지 또는 별도문의입니다.",
+      "q": "신청 기간이 언제인가요?"
+    },
+    {
+      "a": "현관문안전고리, 창문잠금장치, 스마트 초인종, 가정용CCTV 총 4종세트입니다.",
+      "q": "지원받는 물품은 무엇인가요?"
+    },
+    {
+      "a": "동대문구1인가구지원센터 ☎ 070-7459-3301~3으로 문의하실 수 있습니다.",
+      "q": "문의할 곳은 어디인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "1인가구안심장비지원사업",
   "howToApply": [
-    "정부24온라인신청||방문신청||직접입력"
+    "QR코드로 신청서 제출 또는 https://docs.google.com/forms/d/19orxfvtlP5vwhSjnGyUjN1K1ZKtCVSbl4I0mQVW6oqk/edit 접속",
+    "전·월세계약서를 이메일(ddmfc@daum.net)로 제출",
+    "서류제출 완료자 대상 선정심의회 진행",
+    "선정결과 발표",
+    "임대인 및 건물주 설치동의서 제출",
+    "선정된 가구 대상 설치 지원"
   ],
   "id": "gov24-305000000147",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -58,10 +82,10 @@
   "sourceId": "305000000147",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 동대문구에서 안내하는 지원사업입니다.",
-    "지원 내용: ◎ 신청기간 : 별도공지",
-    "신청 기간: 별도문의"
+    "동대문구에 거주하는 1인가구를 대상으로 안심장비 지원사업을 실시합니다.",
+    "지원 물품은 현관문안전고리, 창문잠금장치, 스마트 초인종, 가정용CCTV 총 4종 세트입니다.",
+    "신청은 QR코드 또는 링크를 통한 신청서 제출과 전·월세계약서 이메일 제출로 진행됩니다."
   ],
   "title": "1인가구 안심장비 지원사업",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

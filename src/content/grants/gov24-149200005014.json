@@ -1,10 +1,10 @@
 {
   "agency": "고용노동부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "사업계획서"
+  ],
   "eligibility": [
     "저탄소 디지털 전환 사업주",
-    "최근 3년 이내 사업재편, 사업전환 승인기업, 노동전환 고용안정 컨설팅 참여기업, 산업전환 공동훈련센터 협약기업 등"
+    "최근 3년 이내 사업재편, 사업전환 승인기업",
+    "노동전환 고용안정 컨설팅 참여기업",
+    "산업전환 공동훈련센터 협약기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "1b1a2bf87dc4b454",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "산업일자리전환고용환경개선지원금",
   "howToApply": [
-    "방문신청"
+    "사업장 관할 고용센터 기업지원(팀)과에 방문신청"
   ],
   "id": "gov24-149200005014",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +55,10 @@
   "sourceId": "149200005014",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "고용노동부에서 안내하는 지원사업입니다.",
-    "지원 내용: 탄소중립‧디지털 전환 관련 기업이 고용을 유지할 경우 고용환경 개선 등 지원",
-    "신청 기간: 신규 사업참여 신청 종료"
+    "탄소중립 및 디지털 전환 관련 기업이 고용을 유지할 경우 고용환경 개선 등을 지원합니다.",
+    "지원대상은 저탄소 디지털 전환 사업주이며, 신청기간은 신규 사업참여 신청이 종료되었습니다.",
+    "신청방법은 사업장 관할 고용센터 기업지원(팀)과에 방문하여 신청할 수 있습니다."
   ],
   "title": "산업‧일자리전환 고용환경개선지원금",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

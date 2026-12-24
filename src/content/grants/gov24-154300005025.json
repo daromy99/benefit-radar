@@ -1,10 +1,10 @@
 {
   "agency": "농림축산식품부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "가축업 허가 오리 사육농가, 오리 초생추 공급자(축산계열화사업자, 종란공급 농가 또는 업체)"
+  "documents": [
+    "사업계획서",
+    "축산업허가증 또는 계열화사업자 등록증",
+    "신용조사서 (농림축산식품재정사업관리 기본규정 서식 준용)",
+    "법인등기부등본(법인인 경우)",
+    "건축물관리대장(사업대상 건물)",
+    "개인정보 수집 및 활용동의서",
+    "가축 사육제한 보상사업 사업대상자 관련 규정 및 준수사항 확인 안내서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "가축업 허가 오리 사육농가, 오리 초생추 공급자(축산계열화사업자, 종란공급 농가 또는 업체)",
+    "농식품부에서 정하는 중점방역관리지구에 해당하는 지역 중 고병원성 조류인플루엔자 발생 위험도가 높은 지역 내 농가"
+  ],
+  "enrichedHash": "e9306a88fc71f42b",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "접수기관 별로 상이합니다.",
+      "q": "신청기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "가축오리사육제한보상금지급",
   "howToApply": [
-    "방문신청"
+    "방문 또는 온라인(이메일 등)으로 신청합니다."
   ],
   "id": "gov24-154300005025",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +66,10 @@
   "sourceId": "154300005025",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "농림축산식품부에서 안내하는 지원사업입니다.",
-    "지원 내용: 동절기 특별방역기간 중 조류인플루엔자 고위험지역 내 오리농가 사육제한 및 종란폐기를 실시(11.1.~2.28.)하고 이에 대한 보상 실시",
-    "신청 기간: 접수기관 별 상이"
+    "농림축산식품부에서 동절기 특별방역기간 중 조류인플루엔자 고위험지역 내 오리농가 사육제한 및 종란폐기에 대한 보상금을 지급합니다.",
+    "신청 기간은 접수기관 별로 다릅니다.",
+    "가축업 허가 오리 사육농가 및 오리 초생추 공급자 등이 지원 대상에 해당합니다."
   ],
   "title": "가축(오리) 사육제한 보상금 지급",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

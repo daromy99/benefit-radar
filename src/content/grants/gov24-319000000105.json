@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 동작구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,26 +16,32 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "의사 소견서",
+    "세부내역 영수증"
+  ],
   "eligibility": [
     "아동학대 신고·조사 및 피해아동 보호 과정에서 의료지원이 필요한 아동",
     "아동학대 피해로 인하여 진료·검사·치료 등 의료조치가 필요한 아동",
     "아동학대 현장조사 및 보호조치 과정에서 건강상태 확인 또는 응급의료조치가 필요한 아동",
-    "아동학대 신고·조사 중인 아동",
-    "제외대상: 아동학대 피해와 관련이 없는 진료비 또는 다른 사업 등을 통해 동일한 의료비를 지원받은 경우"
+    "아동학대 신고·조사 중인 아동"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "enrichedHash": "def6432fdbcfdf3b",
+  "exclusions": [
+    "아동학대 피해와 관련이 없는 진료비",
+    "다른 사업 등을 통해 동일한 의료비를 지원받은 경우"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "아동학대피해아동응급의료비지원",
   "howToApply": [
-    "정부24온라인신청||직접입력"
+    "아동학대전담공무원에게 유선 상담",
+    "아동학대 신고·조사 및 피해아동 보호 과정에서 의료지원 필요성을 확인하여 지원"
   ],
   "id": "gov24-319000000105",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +60,10 @@
   "sourceId": "319000000105",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 동작구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 아동학대 피해(의심)아동 중 응급한 의료조치가 필요한 아동에게 진료비 등 의료비를 지원하는 서비스",
-    "신청 기간: 아동학대전담공무원에게 유선 상담"
+    "아동학대 피해 및 의심 아동 중 응급한 의료조치가 필요한 아동에게 진료비 등 의료비를 지원합니다.",
+    "아동학대 피해로 인한 진료, 검사, 치료 및 응급의료조치에 소요되는 비용을 지원합니다.",
+    "아동학대전담공무원에게 유선으로 상담하여 신청할 수 있습니다."
   ],
   "title": "아동학대 피해아동 응급의료비 지원",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 영등포구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,24 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "지역 주민 모두",
-    "(개인실손보험 가입 여부에 따라 보장내용 상이)"
+  "documents": [
+    "보험사별 상의"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "지역 주민 모두"
+  ],
+  "enrichedHash": "fd1a0807a84d3844",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "구민생활안전보험",
   "howToApply": [
-    "직접입력"
+    "연도별 지정된 보험사에 직접 청구"
   ],
   "id": "gov24-318000000400",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +52,10 @@
   "sourceId": "318000000400",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 영등포구에서 안내하는 지원사업입니다.",
-    "지원 내용: 상해사고로 치료를 받은 경우 발생한 본인부담의료비(매 청구건 당 3만원 공제)",
-    "신청 기간: 사고일로부터 3년 이내"
+    "영등포구 주민 모두를 대상으로 하는 구민생활안전보험 안내입니다.",
+    "상해사고로 치료를 받은 경우 본인부담의료비를 지원합니다.",
+    "신청 기간은 사고일로부터 3년 이내입니다."
   ],
   "title": "영등포구 구민생활안전보험",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

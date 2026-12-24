@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 은평구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "장애인등록증 혹은 장애인증명서",
+    "장애인친화미용실 이용대장(미용실 내 비치)"
+  ],
   "eligibility": [
     "은평구 거주 중증장애인(심한 장애인)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "76d96f86deae39d0",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "월 1회 최대 1만 5천원 지원(차액 본인 부담)합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "장애인등록증 혹은 장애인증명서를 지참해야 합니다.",
+      "q": "어떤 서류를 지참해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인친화미용실서비스",
   "howToApply": [
-    "정부24온라인신청||직접입력"
+    "은평구 장애인친화미용실 목록 대상 전화예약",
+    "장애인등록증 혹은 장애인증명서 지참하여 방문",
+    "장애인친화미용실 이용완료 후 장애인친화미용실 이용대장 및 설문지 작성"
   ],
   "id": "gov24-311000000230",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "311000000230",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 은평구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 장애인 편의시설 설치 지원 ",
-    "신청 기간: 2025.5.~12.(2025년 기준)"
+    "은평구 거주 중증장애인을 대상으로 장애인친화미용실 서비스를 지원합니다.",
+    "은평구 관내 지정된 장애인친화미용실에서 월 1회 최대 1만 5천원을 지원받을 수 있습니다.",
+    "신청기간은 2025.5.~12.입니다."
   ],
   "title": "은평구 장애인친화미용실 서비스",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "방위사업청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "부품국산화개발 과제수행계획서",
+    "협약서 등 관련 서류 (선정결과 통보 후 15일 이내 제출)"
+  ],
   "eligibility": [
     "중소기업 원칙",
-    "과제 난이도, 요구시설 등에 따라 대/중견기업 참여 가능 (사업 공고 시 과제별 수행기관 조건 명시)"
+    "과제 난이도, 요구시설 등에 따라 대/중견기업 참여 가능 (사업 공고 시 과제별 수행기관 조건 명시)",
+    "유관기관으로부터 지원타당성이 확인된 업체 중 평가위원회를 통해 선정된 업체"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "6f42f9b09bdeadcc",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "무기체계부품국산화개발지원사업핵심부품국산화수출연계부품국산화전략부품국산화",
   "howToApply": [
-    "기타 온라인신청"
+    "지원사업 과제수행계획서를 국방기술진흥연구소에 제출",
+    "선정결과 통보 후 15일 이내에 국방기술진흥연구소장이 정한 협약서 등 관련 서류를 작성하여 국방기술진흥연구소장에게 제출"
   ],
   "id": "gov24-169000000009",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +58,10 @@
   "sourceId": "169000000009",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "방위사업청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 다음 각호의 부품 개발에 대해 국산화 지원",
-    "신청 기간: 공고일로부터 1개월"
+    "방위사업청의 무기체계 부품국산화개발 지원사업 공고가 진행 중입니다.",
+    "중소기업을 원칙으로 하며 과제 난이도에 따라 대기업과 중견기업도 참여할 수 있습니다.",
+    "신청 기간은 공고일로부터 1개월입니다."
   ],
   "title": "무기체계 부품국산화개발 지원사업(핵심부품국산화, 수출연계부품국산화, 전략부품국산화)",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

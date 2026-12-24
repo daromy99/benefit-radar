@@ -1,10 +1,10 @@
 {
   "agency": "농림축산식품부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,32 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "농림축산식품부 고시(농식품부장관이 정하는 요건을 갖춘 생산자단체의 범위)에 따른 생산자단체(영농조합법인, 농업회사법인 등), 식품기업(대기업, 대기업이 실질적으로 소유운영하고 있는 법인은 제외)"
+  "documents": [
+    "사업신청서",
+    "사업계획서",
+    "보조사업 이력",
+    "사업 지원자격 및 요건확인서"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "eligibility": [
+    "농림축산식품부 고시에 따른 생산자단체(영농조합법인, 농업회사법인 등) 및 식품기업",
+    "농식품부 재정사업관리 기본규정에 따른 농업법인 지원요건 등 준수(농업경영체 DB 등록, 총출자금 1억원 이상, 자부담금 확보, 설립 후 운영실적 1년 이상 등)"
+  ],
+  "enrichedHash": "6aef3544b75415a0",
+  "exclusions": [
+    "대기업 및 대기업이 실질적으로 소유운영하고 있는 법인"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "식품소재및반가공산업육성",
   "howToApply": [
-    "방문신청"
+    "사업시행지침 시달 및 신규사업 신청공고 단계 (농식품부 → 시․도 → 시․군 → 사업대상자)",
+    "사업신청서 제출 단계 (생산자단체·식품기업 → 시․군 → 시․도 → 농식품부)",
+    "기본요건 검토 단계 (사업 신청자의 지원자격 및 요건 적합여부 등 점검)"
   ],
   "id": "gov24-154300000113",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +60,10 @@
   "sourceId": "154300000113",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "농림축산식품부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 식품소재·반가공품 생산·유통·상품화연구 등을 위한 시설 및 장비",
-    "신청 기간: 신청기한 별도 공지(매년 6월 이후)"
+    "농림축산식품부에서 식품소재 및 반가공산업 육성 지원사업을 진행합니다.",
+    "식품소재·반가공품 생산·유통·상품화연구 등을 위한 시설 및 장비를 지원합니다.",
+    "신청기간은 매년 6월 이후 별도로 공지됩니다."
   ],
   "title": "식품소재 및 반가공산업 육성",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

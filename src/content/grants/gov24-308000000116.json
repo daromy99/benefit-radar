@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 강북구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,24 +16,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "효도지원금 지원 신청서",
+    "통장사본"
+  ],
   "eligibility": [
     "매년 1월 1일 현재 서울특별시 강북구에 1년 이상 주민등록을 두고 거주하는 효행가정",
-    "효행가정 : 효행대상자와 그 직계비속이 서울특별시 강북구에서 동일한 세대를 이루고 생계를 같이하는 가정",
-    "효행대상자 : 효도지원금을 지급하는 날이 속하는 해 12월 31일 기준으로 만 100세가 되는 사람"
+    "효행대상자와 그 직계비속이 서울특별시 강북구에서 동일한 세대를 이루고 생계를 같이하는 가정",
+    "효도지원금을 지급하는 날이 속하는 해 12월 31일 기준으로 만 100세가 되는 사람을 효행대상자로 둔 가정"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b46a32f018eea3d5",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "효도지원금지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 동 주민센터에 방문 신청"
   ],
   "id": "gov24-308000000116",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +55,10 @@
   "sourceId": "308000000116",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 강북구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 효행가정에 예산의 범위 내에서 매년 20만 원 지급",
-    "신청 기간: 26.9.1.~26.9.18."
+    "서울특별시 강북구에서 효행가정을 대상으로 예산 범위 내에서 매년 효도지원금을 지급합니다.",
+    "신청 기간은 26.9.1.부터 26.9.18.까지입니다.",
+    "거주지 관할 동 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "효도지원금 지원",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

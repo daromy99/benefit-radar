@@ -1,10 +1,10 @@
 {
   "agency": "농림축산식품부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,22 +17,37 @@
     "cash",
     "loan"
   ],
-  "documents": [],
-  "eligibility": [
-    "농촌지역에서 농촌융복합산업을 운영 또는 운영예정인 농업인, 농업법인, 농업관련 생산자단체, 협동조합 등"
+  "documents": [
+    "농촌융복합산업 자금(융자) 신청서",
+    "농촌융복합산업 사업계획서",
+    "농업경영체 증명서 등 기타 구비서류"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "농촌지역에서 농촌융복합산업을 운영 또는 운영예정인 농업인, 농업법인, 농업관련 생산자단체, 협동조합 등",
+    "사업장의 농촌지역 소재, 농촌융복합산업 추진(계획) 여부, 농업인 여부 등",
+    "가공품에 사용되는 주원료 100% 국내산, 사업장 소재지 및 연접한 광역자치단체, 시군구에서 생산되는 농산물이 50% 이상이어야 함"
+  ],
+  "enrichedHash": "e45caf99e1fcbb75",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "접수기관 별로 상이합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "시설자금융자는 연리 2.0% 또는 변동금리, 5년 거치 5년 균분상환이며, 운영자금융자는 변동금리, 2년 거치 3년 상환입니다.",
+      "q": "지원 내용은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "농촌융복합산업자금융자지원",
   "howToApply": [
-    "직접입력"
+    "서면신청"
   ],
   "id": "gov24-154300000129",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +66,10 @@
   "sourceId": "154300000129",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "농림축산식품부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 시설자금융자 : 연리 2.0% 또는 변동금리, 5년 거치 5년 균분상환 ",
-    "신청 기간: 접수기관 별 상이"
+    "농림축산식품부에서 농촌융복합산업 자금융자를 지원합니다.",
+    "시설자금은 연리 2.0% 또는 변동금리이며 5년 거치 5년 균분상환이고, 운영자금은 변동금리이며 2년 거치 3년 상환입니다.",
+    "신청기간은 접수기관 별로 상이하며 서면으로 신청할 수 있습니다."
   ],
   "title": "농촌융복합산업 자금융자지원",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "농림축산식품부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,22 +17,35 @@
     "cash",
     "loan"
   ],
-  "documents": [],
-  "eligibility": [
-    "청과부류 공판장"
+  "documents": [
+    "신청서",
+    "전년도 실적증빙서류"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "청과부류 공판장",
+    "전년도 실적을 기준으로 신청자별 자금배정"
+  ],
+  "enrichedHash": "0206d5bb6dcbd6b6",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매년 3월입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "결제자금, 출하선도금 지원 및 국내산 정가·수의매매 결제자금 지원 등이 있습니다.",
+      "q": "지원 내용에는 어떤 것이 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "도매유통활성화지원사업공판장청과출하촉진",
   "howToApply": [
-    "방문신청"
+    "농협경제지주 농산물판매부 공판마케팅팀으로 출하촉진 자금 신청"
   ],
   "id": "gov24-154300000082",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +64,10 @@
   "sourceId": "154300000082",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "농림축산식품부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 공판장(청과) 출하촉진",
-    "신청 기간: 매년 3월"
+    "농림축산식품부의 도매유통활성화지원사업은 매년 3월에 신청을 받습니다.",
+    "청과부류 공판장을 대상으로 결제자금과 출하선도금 등을 지원합니다.",
+    "농협경제지주 농산물판매부 공판마케팅팀으로 자금을 신청할 수 있습니다."
   ],
   "title": "도매유통활성화지원사업(공판장(청과)출하촉진)",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "고용노동부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,41 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "고용보험가입 사업주"
+  "documents": [
+    "훈련실시계획서",
+    "훈련실시신고서",
+    "훈련수료자보고서",
+    "훈련비용 지원신청서 등 전산 입력 및 첨부"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "고용보험가입 사업주",
+    "사업주가 비용을 전적으로 부담하여 소속 근로자, 채용예정자, 구직자 등을 대상으로 직업능력개발훈련을 실시하고 수료기준을 충족한 경우"
+  ],
+  "enrichedHash": "2995d87eedf388b4",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "접수기관 별 상이합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "훈련비, 유급휴가 훈련 인건비, 훈련수당, 숙식비를 정해진 한도 내에서 지원합니다.",
+      "q": "어떤 비용이 지원되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "사업주직업능력개발지원",
   "howToApply": [
-    "기타 온라인신청"
+    "과정인정신청: 사업주훈련으로 진행할 과정에 대하여 훈련과정 인정요청",
+    "실시신고: 인정받은 과정의 훈련생 등록, 훈련비용 등에 대한 신고",
+    "확정자변경신고: 실시신고 이후 변경된 훈련생에 대한 확정 신고",
+    "수료보고: 훈련종료 후 수료여부(출석사항 등)를 보고",
+    "비용신청: 훈련과정 종료 후 과정에 대하여 훈련비를 신청"
   ],
   "id": "gov24-149200000066",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +69,10 @@
   "sourceId": "149200000066",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "고용노동부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 훈련비, 유급휴가 훈련 인건비, 훈련수당, 숙식비를 정해진 한도 내에서 지원",
-    "신청 기간: 접수기관 별 상이"
+    "고용노동부에서 주관하는 사업주 직업능력개발 지원 사업입니다.",
+    "소속 근로자 등을 대상으로 직업능력개발훈련을 실시한 사업주에게 비용을 지원합니다.",
+    "훈련비, 유급휴가 훈련 인건비, 훈련수당, 숙식비 등을 정해진 한도 내에서 지원합니다."
   ],
   "title": "사업주 직업능력개발 지원",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

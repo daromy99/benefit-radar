@@ -1,10 +1,10 @@
 {
   "agency": "농림축산식품부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,22 +17,24 @@
     "cash",
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "FTA분야 교육홍보사업 사업계획서 및 신청서"
+  ],
   "eligibility": [
     "FTA분야 교육·홍보사업 지원 대상으로 공모 등을 통해 선정되어 사업을 추진하는 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "0102e69e44625155",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "fta분야교육홍보사업",
   "howToApply": [
-    "기타 온라인신청"
+    "FTA이행지원센터 홈페이지에 사업신청서 등록"
   ],
   "id": "gov24-154300005005",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +53,10 @@
   "sourceId": "154300005005",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "농림축산식품부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ FTA 이행에 따른 국내대책 추진 관련 농업인 등 교육·홍보사업",
-    "신청 기간: 분기별 공모로 신청기간은 FTA이행지원센터 홈페이지에 공개"
+    "농림축산식품부에서 주관하는 FTA분야 교육홍보사업입니다.",
+    "분기별 공모로 진행되며 FTA이행지원센터 홈페이지를 통해 신청할 수 있습니다.",
+    "농업인 대상 교육홍보, 우수사례 발굴, 수출 확대 컨설팅 등을 지원합니다."
   ],
   "title": "FTA분야 교육홍보사업",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

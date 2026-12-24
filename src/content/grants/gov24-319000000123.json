@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 동작구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,21 +18,34 @@
   ],
   "documents": [],
   "eligibility": [
-    "기초 생계, 의료급여 수급자 가구",
-    "※ 입양대상아동, 시설수급자 제외"
+    "기초 생계 수급자 가구",
+    "의료급여 수급자 가구"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "enrichedHash": "5da779f6ad137f2f",
+  "exclusions": [
+    "입양대상아동",
+    "시설수급자"
+  ],
+  "faq": [
+    {
+      "a": "개인 신청절차가 없으며 대상 가구로 직권 선정됩니다.",
+      "q": "어떻게 신청하나요?"
+    },
+    {
+      "a": "가구당 연 10만원이 계좌이체로 지급되며, 설과 추석에 각 5만원씩 연 2회 지급됩니다.",
+      "q": "얼마나 지원되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득층명절위문품비지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "대상 가구 직권 선정"
   ],
   "id": "gov24-319000000123",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +64,10 @@
   "sourceId": "319000000123",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 동작구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 기초 생계, 의료급여 수급자 가구당 연 10만원 계좌이체로 명절 위문금 지급",
-    "신청 기간: 명절(설, 추석)"
+    "기초 생계 및 의료급여 수급자 가구를 대상으로 합니다.",
+    "설과 추석 명절에 가구당 연 10만원(각 5만원)을 계좌이체로 지급합니다.",
+    "개인 신청 절차 없이 대상 가구를 직권으로 선정합니다."
   ],
   "title": "저소득층 명절 위문품비 지원",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "농림축산식품부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,22 +17,35 @@
     "cash",
     "loan"
   ],
-  "documents": [],
-  "eligibility": [
-    "생산자단체(농협 등), 농업법인 및 가공업체(일반업체 포함)"
+  "documents": [
+    "사업계획서 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "생산자단체(농협 등), 농업법인 및 가공업체(일반업체 포함)",
+    "전년도 의무자조금 완납 여부, 수출실적, 판매 실적 등을 고려하여 계약재배 면적, 수매물량 등 우선권 부여",
+    "인삼 원료삼 지원 시범사업 대상자는 인삼류 제품을 직접 생산하는 농업회사법인, 영농조합법인 및 가공업체 중 신규 참여대상자에 우선권 부여"
+  ],
+  "enrichedHash": "30fff7de4b67d26e",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "인삼 계약재배 및 수매자금 융자지원이 제공되며, 계약재배 자금은 무이자, 수매자금은 1.5~3%로 지원됩니다.",
+      "q": "지원 내용은 무엇인가요?"
+    },
+    {
+      "a": "매년 3월까지입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "인삼계열화지원",
   "howToApply": [
-    "방문신청"
+    "농협경제지주 공고 확인 후 신청"
   ],
   "id": "gov24-154300000076",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +64,10 @@
   "sourceId": "154300000076",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "농림축산식품부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 인삼 계약재배 및 수매자금 융자지원",
-    "신청 기간: 매년 3월까지"
+    "농림축산식품부에서 인삼 계약재배 및 수매자금을 융자 지원합니다.",
+    "생산자단체, 농업법인 및 가공업체가 신청할 수 있습니다.",
+    "신청 기간은 매년 3월까지이며, 농협경제지주 공고를 통해 신청합니다."
   ],
   "title": "인삼계열화지원",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

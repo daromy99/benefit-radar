@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 용산구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,24 +18,33 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "지원신청서 (개인정보제공동의서 포함)",
+    "서비스제공기관에서 발급한 이용계약서 사본",
+    "서비스제공기관에서 발급한 본인부담금 결제 영수증",
+    "서비스제공기관에서 발급한 서비스 이용 기록지",
+    "산모 명의 통장사본",
+    "주민등록등(초)본 (신청일 기준 발급, 주소 변동이력 포함)"
+  ],
   "eligibility": [
+    "기준중위소득 100% 이하 출산가정",
     "신생아의 출생일 기준 12개월 전부터 주민등록상 용산구에 신청일까지 계속 거주하는 출산가정",
     "신생아의 출생신고가 용산구에 되어 있는 출산가정",
-    "기준중위소득 100% 이하 출산가정"
+    "출산일로부터 6개월 이내 신청"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4ec84af03c3721a2",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "산모신생아건강관리본인부담금지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "방문신청 : 용산구보건소 1층 모자보건실",
+    "온라인신청 : 정부24"
   ],
   "id": "gov24-302000000125",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +63,10 @@
   "sourceId": "302000000125",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 용산구에서 안내하는 지원사업입니다.",
-    "지원 내용: 1. 지원대상",
-    "신청 기간: 출산일로부터 6개월 이내 신청 (대상: 3가지 조건 모두 충족 필요 - 등급판정일 기준, ①기준중위소득 100% 이하, ②용산구 거주 1년 이상, ③신생아 용산구 출생신고)"
+    "용산구는 기준중위소득 100% 이하 및 1년 이상 거주 등의 조건을 충족한 출산가정을 대상으로 산모신생아 건강관리 본인부담금을 지원합니다.",
+    "신청 기간은 출산일로부터 6개월 이내입니다.",
+    "방문 신청은 용산구보건소 1층 모자보건실에서, 온라인 신청은 정부24를 통해 할 수 있습니다."
   ],
   "title": "용산구 산모신생아 건강관리 본인부담금 지원",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

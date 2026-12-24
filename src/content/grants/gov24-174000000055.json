@@ -1,10 +1,10 @@
 {
   "agency": "행정안전부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "지역주민 5인 이상 출자하는 법인"
+  "documents": [
+    "사업계획서",
+    "법인등록증 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "지역주민 5인 이상 출자하는 법인",
+    "공동체성, 공공성, 지역성, 기업성 등을 평가하여 선정"
+  ],
+  "enrichedHash": "c847ad5661f32312",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역주민출자법인지원마을기업육성",
   "howToApply": [
-    "방문신청"
+    "시, 군, 구에 직접신청(온라인 신청 안 됨)"
   ],
   "id": "gov24-174000000055",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +54,10 @@
   "sourceId": "174000000055",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "행정안전부에서 안내하는 지원사업입니다.",
-    "지원 내용: 마을기업 1차연도 신규 5,000만원, 2차연도 재지정 3,000만원, 3차년도 고도화 2,000만원 지원",
-    "신청 기간: 접수기관 별 상이"
+    "행정안전부에서 지역주민 출자법인을 대상으로 마을기업 육성 사업을 지원합니다.",
+    "지원 내용은 1차연도 신규 5,000만 원, 2차연도 재지정 3,000만 원, 3차년도 고도화 2,000만 원 지원입니다.",
+    "신청 기간은 접수기관 별로 상이하며, 시·군·구에 직접 신청해야 합니다."
   ],
   "title": "지역주민 출자법인 지원(마을기업 육성)",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 종로구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,20 +20,33 @@
   ],
   "documents": [],
   "eligibility": [
-    "한부모, 기초주거. 교육급여 수급자 및 차상위계층"
+    "한부모가정",
+    "기초주거급여 수급자",
+    "기초교육급여 수급자",
+    "차상위계층"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "1ed07916f10df426",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "개인 신청 절차는 없으며, 지급기준일에 대상자 명단을 추출하여 진행됩니다.",
+      "q": "신청 방법이 어떻게 되나요?"
+    },
+    {
+      "a": "가구당 3만원입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득가구명절위문금지원기초주거급여기초교육급여차상위및법정한부모가정",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "지급기준일에 대상자명단 추출"
   ],
   "id": "gov24-300000000123",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +65,10 @@
   "sourceId": "300000000123",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 종로구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 한부모, 기초주거, 교육급여 수급자 및 차상위계층가구에 명절 위문금 지급 가구당 3만원",
-    "신청 기간: 설, 추석"
+    "서울특별시 종로구에서 저소득가구를 대상으로 명절 위문금을 지원합니다.",
+    "한부모, 기초주거 및 교육급여 수급자, 차상위계층가구를 대상으로 합니다.",
+    "가구당 3만원의 위문금을 지급하며, 개인 신청 절차는 없습니다."
   ],
   "title": "저소득가구 명절 위문금 지원(기초주거급여,기초교육급여, 차상위 및 법정 한부모가정)",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

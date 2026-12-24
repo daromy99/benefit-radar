@@ -1,10 +1,10 @@
 {
   "agency": "고용노동부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,34 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "광역구직활동비 청구서",
+    "운임 및 숙박료 증빙자료"
+  ],
   "eligibility": [
     "직업안정기관의 소개에 따라 거주지에서 25km 떨어진 곳에서 구직활동을 한 사람"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5b930a384be65923",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "광역구직활동을 종료한 날부터 14일 이내 가능합니다.",
+      "q": "신청은 언제까지 할 수 있나요?"
+    },
+    {
+      "a": "구직활동을 한 날에 소요된 교통비와 숙박료를 지급합니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "광역구직활동비",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "관할 고용센터를 방문하여 신청"
   ],
   "id": "gov24-149200005002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +62,10 @@
   "sourceId": "149200005002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "고용노동부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 구직활동을 한 날에 소요된 교통비와 숙박료 지급",
-    "신청 기간: 광역구직활동을 종료한 날부터 14일 이내 가능"
+    "고용노동부에서 거주지에서 25km 떨어진 곳에서 구직활동을 한 사람을 대상으로 교통비와 숙박료를 지급합니다.",
+    "광역구직활동을 종료한 날부터 14일 이내에 관할 고용센터를 방문하여 신청할 수 있습니다.",
+    "청구서와 운임 및 숙박료 증빙자료를 제출해야 합니다."
   ],
   "title": "광역구직활동비",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

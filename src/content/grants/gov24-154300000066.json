@@ -1,10 +1,10 @@
 {
   "agency": "농림축산식품부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,39 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "원예산업발전계획에 참여하는 지방자치단체 및 생산자 단체"
+  "documents": [
+    "사업 계획서",
+    "사업비 산출 근거",
+    "설계 개요",
+    "기계 배치도",
+    "배치도",
+    "평면도",
+    "정면도",
+    "측면도",
+    "단면도",
+    "투시도(조감도)",
+    "부지 전경사진",
+    "유통사업 입증서류",
+    "농가 조직화 입증서류"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "원예산업발전계획에 참여하는 지방자치단체 및 생산자 단체",
+    "연간 과일 선별물량을 5천톤～2만톤 내외로 조달 가능하고, 원료조달 물량의 2배 이상(1～4만톤 내외)을 생산하는 지역에서 수 개의 시․군 또는 군 단위의 규모화된 마케팅사업 운영이 가능한 운영주체를 확보한 경우",
+    "추가·보완사업은 사업대상 부지를 확보한 경우",
+    "원예산업발전계획을 수립한 시‧도 및 시‧군"
+  ],
+  "enrichedHash": "28d12341209827af",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "과수거점산지유통센터건립",
   "howToApply": [
-    "방문신청"
+    "홈페이지 사업설명 및 개별 공고문 참고"
   ],
   "id": "gov24-154300000066",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +67,10 @@
   "sourceId": "154300000066",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "농림축산식품부에서 안내하는 지원사업입니다.",
-    "지원 내용: 연간 과일 선별 물량이 5천 톤~2만 톤 내외 조달 가능 지역에 과수 거점 APC 건설 지원",
-    "신청 기간: 접수기관 별 상이"
+    "농림축산식품부에서 과수거점산지유통센터건립 지원사업을 시행합니다.",
+    "연간 과일 선별 물량이 5천 톤~2만 톤 내외 조달 가능한 지역에 과수 거점 APC 건설을 지원합니다.",
+    "신청 기간은 접수기관 별로 상이합니다."
   ],
   "title": "과수거점산지유통센터건립",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

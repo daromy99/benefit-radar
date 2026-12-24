@@ -1,10 +1,10 @@
 {
   "agency": "농림축산식품부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,34 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "GAP관리시설 및 GAP관리시설로 지정 받으려는 자 또는 이미 농산물우수관리시설로 지정받았으나 시설보완이 필요하여 지원을 받으려는 자"
+  "documents": [
+    "사업신청서 및 사업계획서",
+    "사업자 등록증",
+    "법인등기부등본",
+    "간이설계도",
+    "세부사업비 산출내역서(견적서)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "GAP관리시설 및 GAP관리시설로 지정 받으려는 자",
+    "이미 농산물우수관리시설로 지정받았으나 시설보완이 필요하여 지원을 받으려는 자",
+    "「농어업경영체 육성 및 지원에 관한 법률」제4조에 따라 농업경영정보를 등록한 농업인‧농업법인 등",
+    "농업인(「농어업·농어촌 및 식품산업 기본법」제3조제2호)",
+    "농업법인(「농어업경영체 육성 및 지원에 관한 법률」제2조제2호)",
+    "생산자단체(「농어업·농어촌 및 식품산업 기본법」제3조제4호)"
+  ],
+  "enrichedHash": "053d30618c97142e",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "농산물우수관리gap시설보완지원",
   "howToApply": [
-    "방문신청"
+    "지자체 공고 기간내에 신청합니다.",
+    "이메일, FAX, 방문 중 편한 방법으로 신청할 수 있습니다."
   ],
   "id": "gov24-154300000028",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +62,10 @@
   "sourceId": "154300000028",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "농림축산식품부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 농산물의 수확 후 위생·안전 관리를 위한 농산물우수관리시설 보완 지원",
-    "신청 기간: 지자체 공고 기간내"
+    "농산물의 수확 후 위생과 안전 관리를 위한 농산물우수관리시설(GAP) 보완을 지원합니다.",
+    "GAP관리시설 지정 대상자, 지정받으려는 자, 또는 시설 보완이 필요한 자가 신청할 수 있습니다.",
+    "농업경영정보를 등록한 농업인, 농업법인, 생산자단체 등이 지원 대상에 해당합니다."
   ],
   "title": "농산물 우수관리(GAP) 시설 보완 지원",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "농림축산식품부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "최소 30가구 이상이며, 30년 이상 노후주택비율이 40% 이상이거나 슬레이트지붕 주택 비율이 40% 이상인 마을"
+  "documents": [
+    "사업신청서",
+    "사업계획서",
+    "증빙자료"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "최소 30가구 이상인 마을",
+    "30년 이상 노후주택비율이 40% 이상이거나 슬레이트지붕 주택 비율이 40% 이상인 마을",
+    "국고보조금 예산 범위 이내에 해당하는 마을"
+  ],
+  "enrichedHash": "1aa7ed1d739ea855",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "전년도 10월말에서 12월 말까지 신청하며, 구체적 일정은 향후 수립되는 취약지역개조사업 가이드라인에 따릅니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "지구별 국고보조금 15억원 내외를 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "농어촌취약지역생활여건개조지원",
   "howToApply": [
-    "방문신청"
+    "취약지역개조사업 가이드라인의 신청서식 등을 확인합니다.",
+    "시장, 군수가 시도를 통해 지방시대위원회(국가균형발전위원회)에 사업을 신청합니다."
   ],
   "id": "gov24-154300000318",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +66,10 @@
   "sourceId": "154300000318",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "농림축산식품부에서 안내하는 지원사업입니다.",
-    "지원 내용: 안전, 위생 등 생활인프라 정비, 노후 주택정비, 주민역량강화 등을 위해 지구별 국고보조금 15억원 내외 지원",
-    "신청 기간: 전년도 10월말에서 12월 말까지 신청(구체적 일정은 향후 수립되는 취약지역개조사업 가이드라인에 따름)"
+    "농림축산식품부에서 농어촌 취약지역 생활여건 개조 지원사업을 시행합니다.",
+    "지구별로 국고보조금 15억원 내외를 지원하여 생활인프라 정비, 노후 주택정비, 주민역량강화 등을 돕습니다.",
+    "전년도 10월말에서 12월 말까지 신청하며 구체적 일정은 가이드라인에 따릅니다."
   ],
   "title": "농어촌 취약지역 생활여건 개조 지원",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

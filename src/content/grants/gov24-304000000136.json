@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 광진구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,34 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "사진 1매"
+  ],
   "eligibility": [
     "광진구에 거주하는 만 65세 이상 어르신"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7a93b08c10e85676",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "생일도래 1개월 전부터 신청 가능합니다.",
+      "q": "언제부터 신청할 수 있나요?"
+    },
+    {
+      "a": "광진구 내 사용지정 경로우대 업소별 이용요금 할인 등의 혜택이 있습니다.",
+      "q": "어떤 혜택이 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "어르신복지카드발급",
   "howToApply": [
-    "방문신청"
+    "생일도래 1개월 전부터 주소지 관할 동주민센터에 방문 신청"
   ],
   "id": "gov24-304000000136",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +64,10 @@
   "sourceId": "304000000136",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 광진구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 만 65세 이상의 어르신에게 복지카드 발급 개인정보(성명, 주소, 사진)이 포함",
-    "신청 기간: 생일도래 1개월 전부터"
+    "광진구에 거주하는 만 65세 이상 어르신을 대상으로 어르신복지카드를 발급합니다.",
+    "응급시 필요한 연락처와 건강정보가 포함되며 광진구 내 지정 경로우대 업소에서 이용요금 할인 혜택을 받을 수 있습니다.",
+    "생일도래 1개월 전부터 주소지 관할 동주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "어르신복지카드 발급",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

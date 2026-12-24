@@ -1,10 +1,10 @@
 {
   "agency": "농림축산식품부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "농기자재 수출업체 등 농기자재 수출을 위하여 현지 인허가를 취득하거나, 소비 시장 검증이 필요한 업체",
-    "(제외대상) 동일 건에 대해 중기부, 지자체 등 유관기관으로부터 지원받을 경우는 지원 불가"
+  "documents": [
+    "공고된 신청양식"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "eligibility": [
+    "농기자재 수출업체 등 농기자재 수출을 위하여 현지 인허가를 취득하거나, 소비 시장 검증이 필요한 업체"
+  ],
+  "enrichedHash": "d304860bc8a31dcb",
+  "exclusions": [
+    "동일 건에 대해 중기부, 지자체 등 유관기관으로부터 지원받을 경우는 지원 불가"
+  ],
+  "faq": [
+    {
+      "a": "농기자재 업체 1개소당 30백만원(국비 70%, 자부담 30%) 지원합니다. 단, 독점규제 및 공정거래에 관한 법률 제 14조에 따른 상호출자제한 기업집단에 속한 기업의 경우 국비 50%, 자부담 50%입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "한국농어촌공사 홈페이지(www.ekr.or.kr) 모집 공고를 통해 신청양식을 작성한 후 담당자 이메일로 제출합니다.",
+      "q": "신청은 어떻게 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "농기자재수출기업육성지원",
   "howToApply": [
-    "기타 온라인신청"
+    "한국농어촌공사 홈페이지(www.ekr.or.kr) 모집 공고 확인",
+    "공고된 신청양식 작성 후 담당자 이메일 제출"
   ],
   "id": "gov24-154300000394",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +64,10 @@
   "sourceId": "154300000394",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "농림축산식품부에서 안내하는 지원사업입니다.",
-    "지원 내용: 농기자재 업체 1개소당 30백만원(국비 70%, 자부담 30%) 지원",
-    "신청 기간: 당해 연도 1월경"
+    "농림축산식품부에서 농기자재 수출기업 육성지원을 시행합니다.",
+    "농기자재 업체 1개소당 30백만원(국비 70%, 자부담 30%)을 지원합니다.",
+    "신청기간은 당해 연도 1월경입니다."
   ],
   "title": "농기자재 수출기업 육성지원",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

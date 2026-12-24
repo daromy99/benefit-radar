@@ -1,10 +1,10 @@
 {
   "agency": "기후에너지환경부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,33 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "국고보조금 예산 신청서"
+  ],
   "eligibility": [
     "손쉽게 영농폐기물을 수거·보관할 수 있도록 마을 단위의 1차적 수거거점인 공동집하장을 확충하고자 하는 광역지방자치단체"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a11da8b883d3b039",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "해당연도 사업은 전년도 3월까지 신청합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "공동집하장 설치비의 30% 국고보조를 지원합니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "공동집하장확충지원",
   "howToApply": [
-    "직접입력"
+    "광역지방자치단체에서 기후에너지환경부에 공문으로 예산 신청"
   ],
   "id": "gov24-148000000045",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +61,10 @@
   "sourceId": "148000000045",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "기후에너지환경부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 공동집하장 확충 지원",
-    "신청 기간: 해당연도 사업은 전년도 3월까지 신청"
+    "마을 단위의 1차적 수거거점인 공동집하장을 확충하고자 하는 광역지방자치단체를 지원합니다.",
+    "공동집하장 설치비의 30%를 국고보조로 지원합니다.",
+    "해당연도 사업은 전년도 3월까지 신청해야 합니다."
   ],
   "title": "공동집하장 확충 지원",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

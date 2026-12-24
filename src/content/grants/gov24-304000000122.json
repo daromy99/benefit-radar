@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 광진구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "사망위로금 신청서",
+    "사망진단서",
+    "가족관계증명서",
+    "통장사본"
+  ],
   "eligibility": [
     "사망일 기준 광진구에 주민등록을 두고 거주한 국가보훈대상자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "bb606da591ba738f",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "사망일로부터 1년 이내에 신청해야 합니다.",
+      "q": "신청 기한은 언제까지인가요?"
+    },
+    {
+      "a": "선순위 유족 1인이 신청할 수 있습니다.",
+      "q": "누가 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국가보훈대상자사망위로금지급",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "관할 동주민센터 신청"
   ],
   "id": "gov24-304000000122",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "304000000122",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 광진구에서 안내하는 지원사업입니다.",
-    "지원 내용: 국가보훈대상자 사망 시 선순위 유족 1인에게 1회 20만원 지급 ※ 사망일로부터 1년 이내 신청 필수",
-    "신청 기간: 사망일로부터 1년 이내 신청"
+    "광진구에 주민등록을 두고 거주한 국가보훈대상자 사망 시 선순위 유족 1인에게 20만 원의 위로금을 1회 지급합니다.",
+    "신청 기간은 사망일로부터 1년 이내입니다.",
+    "관할 동주민센터에서 신청할 수 있습니다."
   ],
   "title": "광진구 국가보훈대상자 사망위로금 지급",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

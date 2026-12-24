@@ -1,10 +1,10 @@
 {
   "agency": "농림축산식품부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,30 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "1차, 2차, 3차 산업 관계자"
+  "documents": [
+    "해당시군 농촌융복합산업지구 발전계획서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "1차, 2차, 3차 산업 관계자",
+    "시군 신청에 따른 외부전문가평가를 통해 선정"
+  ],
+  "enrichedHash": "8785d25e38346554",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "시도 사업공고에 따릅니다.",
+      "q": "신청기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "농촌융복합산업지구조성",
   "howToApply": [
-    "방문신청"
+    "시군에서 시도에 공문으로 신청"
   ],
   "id": "gov24-154300000160",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +58,10 @@
   "sourceId": "154300000160",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "농림축산식품부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 제조, 판매, 체험 등 공동인프라조성, 기술경영컨설팅, 신상품개발, 공동홍보마케팅, 산업주체간 연계,협력",
-    "신청 기간: 시도 사업공고에 따름"
+    "농림축산식품부의 농촌융복합산업지구 조성 사업입니다.",
+    "1차, 2차, 3차 산업 관계자를 지원 대상으로 합니다.",
+    "제조, 판매, 체험 등 공동인프라 조성과 컨설팅 등을 지원합니다."
   ],
   "title": "농촌융복합산업지구 조성",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

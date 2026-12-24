@@ -1,10 +1,10 @@
 {
   "agency": "농림축산식품부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,30 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "화훼농가 및 화훼생산자단체"
+  "documents": [
+    "신청서",
+    "사업자등록증",
+    "법인등기부등본",
+    "정관",
+    "통장사본 각 1부",
+    "소속농가 목록 및 출하실적증명서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "화훼농가 및 화훼생산자단체",
+    "화훼류 습식유통 실적이 있거나 새롭게 참여하고자 하는 화훼생산자단체 및 화훼농가"
+  ],
+  "enrichedHash": "dc96f63334580567",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "화훼류습식유통필요기자재구입및임차비용지원",
   "howToApply": [
-    "방문신청"
+    "우편 또는 방문접수(aT 화훼센터 절화부)"
   ],
   "id": "gov24-154300000311",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +58,10 @@
   "sourceId": "154300000311",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "농림축산식품부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 습식대차, 습식물통, 화훼포장망, 수명연장제등 습식유통 기자재 지원",
-    "신청 기간: 연초 선정공고기간내"
+    "농림축산식품부에서 화훼류 습식유통 필요 기자재 구입 및 임차 비용을 지원합니다.",
+    "지원 대상은 화훼농가 및 화훼생산자단체입니다.",
+    "신청은 aT 화훼센터 절화부로 우편 또는 방문접수하면 됩니다."
   ],
   "title": "화훼류 습식유통 필요 기자재 구입 및 임차 비용 지원",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

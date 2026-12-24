@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 도봉구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,39 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "도봉구 모든 출산 가정(신청일 기준 도봉구에 6개월 이상 주민등록된 산모)"
+  "documents": [
+    "신청서 (도봉구 보건소 홈페이지 서식)",
+    "서비스 제공기관에서 발급한 본인부담금 영수증",
+    "산모명의 통장사본",
+    "가족관계증명서(산모의 친족이나 법정대리인이 신청하는 경우)",
+    "군복무확인서 등 직장 확인 가능한 증빙서류(군인가족 해당시)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "도봉구 모든 출산 가정",
+    "신청일 기준 도봉구에 6개월 이상 주민등록된 산모"
+  ],
+  "enrichedHash": "8a76e1bd9ddf3af0",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "서비스 종료 후 3개월(90일) 이내에 신청해야 합니다.",
+      "q": "신청 기간은 언제까지인가요?"
+    },
+    {
+      "a": "산모신생아 건강관리 서비스 제공기관 이용 본인부담금의 90%를 최대 35만원까지 지원합니다.",
+      "q": "얼마나 지원받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "산모신생아건강관리본인부담금지원",
   "howToApply": [
-    "방문신청"
+    "보건소 방문신청",
+    "e-mail 신청"
   ],
   "id": "gov24-309000000138",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +69,10 @@
   "sourceId": "309000000138",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 도봉구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 산모신생아 건강관리 서비스 제공기관 이용 본인부담금의 90% 지원(최대 35만원)",
-    "신청 기간: 서비스 종료 후 3개월(90일) 이내"
+    "도봉구 모든 출산 가정을 대상으로 산모·신생아 건강관리 본인부담금을 지원합니다.",
+    "서비스 제공기관 이용 본인부담금의 90%를 최대 35만원까지 지원합니다.",
+    "신청은 서비스 종료 후 3개월(90일) 이내에 보건소 방문 또는 e-mail로 할 수 있습니다."
   ],
   "title": "산모·신생아 건강관리 본인부담금 지원",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

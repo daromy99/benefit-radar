@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 종로구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,34 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "보조금 신청서",
+    "이용아동 및 종사자 명단"
+  ],
   "eligibility": [
     "종로구 소재 지역아동센터"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "55257ef62a88e51f",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "분기별로 신청할 수 있습니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "사회복지시설정보시스템에서 보조금을 신청합니다.",
+      "q": "어디서 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역아동센터운영지원",
   "howToApply": [
-    "기타 온라인신청"
+    "사회복지시설정보시스템 접속 후 보조금 신청"
   ],
   "id": "gov24-300000000117",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +62,10 @@
   "sourceId": "300000000117",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 종로구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지역아동센터 운영 지원",
-    "신청 기간: 분기별"
+    "서울특별시 종로구에서 지역아동센터 운영을 지원합니다.",
+    "분기별로 신청을 받습니다.",
+    "사회복지시설정보시스템을 통해 보조금을 신청할 수 있습니다."
   ],
   "title": "지역아동센터 운영 지원",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

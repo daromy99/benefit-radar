@@ -1,10 +1,10 @@
 {
   "agency": "농림축산식품부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,25 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "법인증명서류",
+    "사업계획서 등 공고에 따른 서류 일체"
+  ],
   "eligibility": [
     "대한민국 봉사 단체"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7f995a8bf3d15c70",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "농촌맞춤형봉사활동지원농촌재능나눔공모사업",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "매년 2~3월경 www.smilebank.kr을 통해 봉사활동 지원자 및 수혜자 지원 가능"
   ],
   "id": "gov24-154300000052",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "154300000052",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "농림축산식품부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 농촌지역 맞춤형봉사활동(농촌재능나눔)을 지원하기 위해 인건비를 제외한 재료비등 부대 경비를 지원하는 사업",
-    "신청 기간: 매년 2~3월경"
+    "농림축산식품부에서 농촌지역 맞춤형봉사활동을 지원하는 농촌재능나눔 공모사업을 진행합니다.",
+    "인건비를 제외한 재료비 등 부대 경비를 지원합니다.",
+    "신청은 매년 2~3월경 www.smilebank.kr을 통해 가능합니다."
   ],
   "title": "농촌맞춤형봉사활동지원(농촌 재능나눔) 공모사업",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

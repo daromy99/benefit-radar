@@ -1,10 +1,10 @@
 {
   "agency": "농림축산식품부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,22 +20,31 @@
     "cash",
     "startup"
   ],
-  "documents": [],
-  "eligibility": [
-    "농식품 분야 예비창업자 및 창업자"
+  "documents": [
+    "홈페이지(농식품 창업정보망, www.a-startups.or.kr) 사업설명 및 개별 공고문 참고"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "농식품 분야 예비창업자 및 창업자",
+    "사업별 선정기준 충족자 (공고를 통해 지원대상자 선정)"
+  ],
+  "enrichedHash": "2f85971c4d4ee016",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "농식품 창업정보망(www.a-startups.or.kr) 홈페이지의 사업설명 및 개별 공고문을 참고하시면 됩니다.",
+      "q": "어디서 신청하고 상세 내용을 확인할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "농식품벤처창업활성화지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "농식품 창업정보망(www.a-startups.or.kr) 홈페이지 방문",
+    "사업설명 및 개별 공고문 참고하여 신청"
   ],
   "id": "gov24-154300000127",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +63,10 @@
   "sourceId": "154300000127",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "농림축산식품부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 농식품 분야 예비창업자 및 창업자 대상 사업화자금, 판로, 기술, 상담 등 지원",
-    "신청 기간: 홈페이지(농식품 창업정보망, www.a-startups.or.kr) 사업설명 및 개별 공고문 참고"
+    "농림축산식품부에서 농식품 분야 예비창업자 및 창업자를 지원합니다.",
+    "사업화자금, 판로, 기술, 상담 등을 지원하며 사업별 선정기준은 상이합니다.",
+    "자세한 신청기간, 구비서류, 신청방법 등은 농식품 창업정보망 홈페이지 공고문을 참고해야 합니다."
   ],
   "title": "농식품 벤처 창업 활성화 지원",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "기후에너지환경부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "대기관리권역에 등록된 특정경유자동차의 소유자 중 자동차 정밀검사(매연) 초과 차량 또는 지자체 조례에 의한 저공해조치(매연저감장치 부착 등) 의무화 차량"
+  "documents": [
+    "각 지자체 공고 참조"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "대기관리권역에 등록된 특정경유자동차의 소유자",
+    "자동차 정밀검사(매연) 초과 차량",
+    "지자체 조례에 의한 저공해조치(매연저감장치 부착 등) 의무화 차량"
+  ],
+  "enrichedHash": "7659e857d7ca5143",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "각 지자체 공고를 참조해야 합니다.",
+      "q": "신청기간은 언제인가요?"
+    },
+    {
+      "a": "매연저감장치(DPF) 및 PM-NOx 동시저감장치 부착 비용(90% 지원)과 조기폐차 보조금(연식에 따른 차등 지원) 등을 지원받을 수 있습니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "운행자동차저공해조치지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "조기폐차 등: 지자체 공고에 따른 이메일 또는 방문접수",
+    "DPF: 지자체 공고에 따른 장치제작사 문의"
   ],
   "id": "gov24-148000000007",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "148000000007",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "기후에너지환경부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 노후 경유 자동차 저공해조치 지원",
-    "신청 기간: 각 지자체 공고 참조"
+    "노후 경유 자동차 저공해조치를 지원하는 사업입니다.",
+    "매연저감장치 부착 비용과 조기폐차 보조금 등을 지원합니다.",
+    "신청 기간, 구비 서류 및 방법은 각 지자체 공고를 참조해야 합니다."
   ],
   "title": "운행 자동차 저공해 조치 지원",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

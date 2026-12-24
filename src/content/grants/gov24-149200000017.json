@@ -1,10 +1,10 @@
 {
   "agency": "고용노동부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,30 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "광업의 분진작업에 종사하여 진폐 판정에 따른 진폐장해등급이 결정된 근로자와 그 유족"
+  "documents": [
+    "진폐재해위로금 지급 신청서",
+    "가족관계증명서 1부",
+    "사실혼 관계에 있는 경우 그 사실을 증명할 수 있는 자료 1부"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "eligibility": [
+    "광업의 분진작업에 종사하여 진폐 판정에 따른 진폐장해등급이 결정된 근로자와 그 유족",
+    "진폐 장해판정을 받거나 진폐 장해등급이 상향된 경우와 진폐근로자 사망 시 그 유족"
+  ],
+  "enrichedHash": "d3c8d28f73211a75",
+  "exclusions": [
+    "산업재해보상보험법 제78조에 따른 장해특별급여 또는 제79조에 따른 유족특별급여를 받은 경우",
+    "사업주와의 합의에 따라 진폐에 따른 장해, 퇴직 또는 사망에 대한 보상금을 받은 경우(단, 가중 장해가 발생한 경우는 제외)"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "진폐위로금지급",
   "howToApply": [
-    "방문신청"
+    "근로복지공단 해당 지사에 방문, 우편, fax 신청"
   ],
   "id": "gov24-149200000017",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +60,10 @@
   "sourceId": "149200000017",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "고용노동부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 「산업재해보상보험법」상 진폐 판정에 따른 진폐 장해등급이 결정된 근로자에게 장해등급별로 평균임금의 215일~1,040일분의 진폐재해위로금 지급",
-    "신청 기간: 진폐심사회의 심의 결과 진폐장해등급 판정이 된 것을 안날부터 3년 이내"
+    "고용노동부에서 진폐 장해등급이 결정된 근로자에게 진폐재해위로금을 지급합니다.",
+    "장해등급별로 평균임금의 215일~1,040일분이 지급됩니다.",
+    "신청기간은 진폐심사회의 심의 결과 진폐장해등급 판정이 된 것을 안 날부터 3년 이내입니다."
   ],
   "title": "진폐위로금지급",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

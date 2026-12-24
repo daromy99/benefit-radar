@@ -1,10 +1,10 @@
 {
   "agency": "산업통상부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "개도국과의 협력 네트워크 확보 및 관련 프로젝트 수행역량, 경험 등 전문성 보유 기관"
+  "documents": [
+    "사업계획서",
+    "기타 부속서류"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "개도국과의 협력 네트워크 확보 및 관련 프로젝트 수행역량, 경험 등 전문성 보유 기관",
+    "개도국에 대한 이해도, 사업 수행역량, 사업목표의 명확성 및 실행가능성 등을 포함하여 종합적으로 평가"
+  ],
+  "enrichedHash": "80bb3371355dbfc8",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매년 초 사업 공고에 따른 신청기한 내에 신청할 수 있습니다.",
+      "q": "신청은 언제 할 수 있나요?"
+    },
+    {
+      "a": "온라인 신청, 방문 또는 우편을 통해 신청서 및 부속서류를 제출하면 됩니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "산업통상협력개발지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "매년 초 사업 공고에 따른 신청기한 내에 신청",
+    "온라인 신청, 방문 또는 우편을 통한 신청서 및 부속서류 제출"
   ],
   "id": "gov24-145000000103",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "145000000103",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "산업통상부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 개도국 개발협력 프로젝트 지원",
-    "신청 기간: 매년 초 사업 공고에 따른 신청기한 내"
+    "산업통상부에서 주관하는 산업통상협력개발 지원 사업입니다.",
+    "개도국과의 협력 네트워크 및 전문성을 갖춘 기관을 대상으로 개발협력 프로젝트를 지원합니다.",
+    "신청은 매년 초 사업 공고에 따른 신청기한 내에 온라인, 방문 또는 우편으로 가능합니다."
   ],
   "title": "산업통상협력개발 지원",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

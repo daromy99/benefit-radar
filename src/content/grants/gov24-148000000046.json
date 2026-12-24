@@ -1,10 +1,10 @@
 {
   "agency": "기후에너지환경부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,24 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "국고보조금 예산 신청서"
+  ],
   "eligibility": [
     "영농활동에서 발생한 폐비닐을 수거한 농민에게 수거보상금을 지급하고자 하는 지방자치단체"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "37960e7a2c38c343",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "농촌폐비닐수거보상금지급",
   "howToApply": [
-    "직접입력"
+    "지방자치단체에서 기후에너지환경부에 공문으로 예산 신청"
   ],
   "id": "gov24-148000000046",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +52,10 @@
   "sourceId": "148000000046",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "기후에너지환경부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 농촌 폐비닐 수거보상금 지원",
-    "신청 기간: 해당연도 사업은 전년도 3월까지 신청"
+    "농촌 폐비닐 수거보상금 지급을 위한 지원사업입니다.",
+    "수거된 폐비닐 ㎏당 20원의 국고보조를 지원합니다.",
+    "해당연도 사업은 전년도 3월까지 신청해야 합니다."
   ],
   "title": "농촌 폐비닐 수거보상금 지급",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "고용노동부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "ㅇ 우선지원대상기업, 중견기업 및 사회적기업"
+  "documents": [
+    "신청분기에 대한 만 60세이상 근로자명부 및 월별 임금대장",
+    "신청 분기 중 신규채용한 만 60세이상 근로자의 근로계약서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "우선지원대상기업, 중견기업 및 사회적기업",
+    "고용보험성립일로부터 최초로 지원금을 신청한 분기의 직전 분기까지의 기간이 1년 이상일 것",
+    "지원금 신청 분기의 월평균 고령자 수가 지원금 최초 신청 직전분기 이전 3년간 월평균보다 증가할 것"
+  ],
+  "enrichedHash": "d6bb23f4fdf64863",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "분기별 신청( 매분기말 다음달)입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "증가 1인당 분기 30만원을 2년간 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "고령자고용지원금",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "방문(관할 고용센터) 접수",
+    "온라인 접수"
   ],
   "id": "gov24-149200005012",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +67,10 @@
   "sourceId": "149200005012",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "고용노동부에서 안내하는 지원사업입니다.",
-    "지원 내용: 1년이상 근로한 60세이상 근로3년평균 대비하여 증가한 경우",
-    "신청 기간: 분기별 신청( 매분기말 다음달)"
+    "고용노동부에서 고령자고용지원금 사업을 분기별로 신청받습니다.",
+    "지원금 신청 분기의 월평균 고령자 수가 이전 3년간 월평균보다 증가한 기업을 대상으로 합니다.",
+    "증가 1인당 분기 30만원을 2년간 지원합니다."
   ],
   "title": "고령자고용지원금",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

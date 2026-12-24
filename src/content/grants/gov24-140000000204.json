@@ -1,9 +1,9 @@
 {
   "agency": "산림청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
     "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
@@ -16,23 +16,30 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "만20세 이상인 자로서 정기소득이 없는자",
-    "(우선순위) 취업취약계층, 관할 지역주민으로 해당 지역 지리를 잘 아는자 등"
+  "documents": [
+    "사업 신청서 (접수처별로 비치)",
+    "주민등록등본 (세대주 또는 부양가족 확인용)",
+    "구직등록증 (해당 사업 대상자에 한함)",
+    "자격증 사본 등 (해당 사업 대상자에 한함)",
+    "기타 구비서류는 공고에 따라 제출"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "만 20세 이상인 자로서 정기소득이 없는 자",
+    "취업취약계층 및 관할 지역주민으로 해당 지역 지리를 잘 아는 자 우선순위 고려"
+  ],
+  "enrichedHash": "56f8feb2e0585a75",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "산사태현장예방단일자리제공",
   "howToApply": [
-    "방문신청"
+    "수행 기관 공고에 따름",
+    "국가(국유림관리소 등) 또는 지자체(시군 산림부서 등)에 방문, 우편, 전화, fax, 이메일 등 공고내용에 따라 신청"
   ],
   "id": "gov24-140000000204",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +58,10 @@
   "sourceId": "140000000204",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "산림청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 임금 : 80,240원/일",
-    "신청 기간: 수행 기관 공고에 따름"
+    "산림청에서 산사태현장예방단 일자리를 제공합니다.",
+    "만 20세 이상 정기소득이 없는 자를 대상으로 합니다.",
+    "신청은 수행 기관 공고에 따릅니다."
   ],
   "title": "산사태현장예방단 일자리 제공",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 노원구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,27 @@
   "eligibility": [
     "노원구 거주 미니태양광 설치 신청자(예산범위 내)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5827f936eb72f831",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "2026. 4. ~ 2026. 11. 입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "태양광 보급업체를 통해 전화로 신청할 수 있습니다.",
+      "q": "신청 방법은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "베란다태양광보급사업",
   "howToApply": [
-    "직접입력"
+    "태양광 보급업체를 통한 전화 신청"
   ],
   "id": "gov24-310000000105",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +59,10 @@
   "sourceId": "310000000105",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 노원구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 베란다형 태양광 설치 시 설치비 지원",
-    "신청 기간: 2026. 4.  ~ 2026.  11."
+    "2026년 베란다 태양광 보급사업의 신청 기간은 2026. 4. 부터 2026. 11. 까지입니다.",
+    "소관기관은 서울특별시 노원구이며, 베란다형 태양광 설치 시 설치비를 지원합니다.",
+    "신청방법은 태양광 보급업체를 통한 전화 신청입니다."
   ],
   "title": "2026년 베란다 태양광 보급사업",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

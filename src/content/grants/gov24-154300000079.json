@@ -1,10 +1,10 @@
 {
   "agency": "농림축산식품부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "사업 계획서"
+  ],
   "eligibility": [
     "생산유통 통합조직에 선정된 조직(농협조직, 농업법인, 협동조합)",
-    "대상품목 : 과실류, 서류, 채소류, 버섯류, 화훼류"
+    "대상품목은 과실류, 서류, 채소류, 버섯류, 화훼류임"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "069c5a7e7e2b959f",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "농산물공동출하확대지원공동선별비지원",
   "howToApply": [
-    "직접입력"
+    "사업계획 및 공동선별 물량 실적을 제출함",
+    "지자체(시도, 시군)를 통해서 별도 신청"
   ],
   "id": "gov24-154300000079",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +54,10 @@
   "sourceId": "154300000079",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "농림축산식품부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 산지 유통조직(생산유통 통합조직, 지역조직 등)의 농산물 공동선별에 소요되는 비용 지원",
-    "신청 기간: 사업계획 및 공동선별 물량 실적을 제출"
+    "농산물 공동선별에 소요되는 비용을 지원하는 사업입니다.",
+    "산지 유통조직의 농산물공동출하확대를 돕습니다.",
+    "지자체를 통해 신청할 수 있습니다."
   ],
   "title": "농산물공동출하확대지원(공동선별비지원)",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

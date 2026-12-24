@@ -1,10 +1,10 @@
 {
   "agency": "재단법인영등포구미래교육재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,31 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음",
+    "학교장 추천서"
+  ],
   "eligibility": [
     "지정자의사에 따른 수혜자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "9d1d1e0d802ec36c",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "장학금 지정기탁자가 있을 때 신청할 수 있습니다.",
+      "q": "신청기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지정장학금지원",
   "howToApply": [
-    "방문신청"
+    "전자문서 발송",
+    "학교장 추천서를 영등포구미래교육재단으로 제출"
   ],
   "id": "gov24-318000000104",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +59,10 @@
   "sourceId": "318000000104",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "재단법인영등포구미래교육재단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 기탁자의 의사에 따라 수혜자를 정해 장학금 지원",
-    "신청 기간: 장학금 지정기탁자가 있을 때"
+    "재단법인영등포구미래교육재단에서 지정 장학금 지원 사업을 안내합니다.",
+    "기탁자의 의사에 따라 수혜자를 정해 장학금을 지원합니다.",
+    "학교장 추천서를 전자문서로 발송하여 신청할 수 있습니다."
   ],
   "title": "지정 장학금 지원",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

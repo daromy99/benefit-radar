@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 성동구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,40 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "보험금 청구서",
+    "사고 경위서",
+    "개인정보처리동의서",
+    "주민등록등본(초본) / 외국인등록증 / 외국인등록 사실증명서 / 국내거소신고사실증명서 중 1부(상세, 최근 3개월 이내)",
+    "통장사본(미성년자의 경우 보호자의 통장사본)",
+    "초진의무기록지",
+    "진료비 영수증",
+    "미성년자의 경우 가족관계 증명서"
+  ],
   "eligibility": [
     "지역 주민 모두"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "eb2c76cc1282093a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "사고 발생일로부터 3년 이내에 신청할 수 있습니다.",
+      "q": "신청 기간은 언제까지인가요?"
+    },
+    {
+      "a": "실손보험 미가입자는 1인당 100만원 한도(임산부, 싱크홀 상해사고의 경우 150만원 한도), 실손보험 가입자는 진단 기간에 따라 1인당 최대 25만원 한도로 지원됩니다.",
+      "q": "상해사고 의료비는 어떻게 지원되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "구민생활안전보험",
   "howToApply": [
-    "기타 온라인신청||직접입력"
+    "보험사로 팩스 및 이메일 신청 또는 온라인신청"
   ],
   "id": "gov24-303000000315",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +68,10 @@
   "sourceId": "303000000315",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 성동구에서 안내하는 지원사업입니다.",
-    "지원 내용: 2026년 성동구 구민생활안전보험",
-    "신청 기간: 사고 발생일로부터 3년 이내"
+    "성동구 주민을 대상으로 하는 2026년 성동구 구민생활안전보험 지원 사업입니다.",
+    "상해사고 의료비, 사망 장례비, 어린이 통학버스 사고 부상치료비 등을 보장합니다.",
+    "신청 기간은 사고 발생일로부터 3년 이내이며, 보험사로 팩스, 이메일, 온라인을 통해 신청할 수 있습니다."
   ],
   "title": "성동구 구민생활안전보험",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 은평구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,31 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "셋째아 이상 출산 가정중 출산일 기준 30일전부터 은평구에 주민등록된 산모·신생아 건강관리 서비스(바우처) 이용자"
+  "documents": [
+    "셋째아가정 산후 건강관리 지원 본인부담금 신청서 1부.",
+    "산모신생아건강관리지원서비스 이용확인서 1부.",
+    "서비스 제공기록지 1부.",
+    "출산일 기준 30일전부터 은평구 주민등록 등재 확인서류(등본) (행정정보공동이용 동의시 생략 가능)",
+    "통장사본(모)"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "eligibility": [
+    "셋째아 이상 출산 가정 중 출산일 기준 30일 전부터 은평구에 주민등록된 산모·신생아 건강관리 서비스(바우처) 이용자"
+  ],
+  "enrichedHash": "7430d03d55c1f4d8",
+  "exclusions": [
+    "타 서비스 중복지원 시 제외 후 지원"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "셋째아가정산후건강관리지원사업",
   "howToApply": [
-    "방문신청"
+    "바우처 이용 후 한달이내 신청",
+    "방문 신청"
   ],
   "id": "gov24-311000000139",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +61,10 @@
   "sourceId": "311000000139",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 은평구에서 안내하는 지원사업입니다.",
-    "지원 내용: 셋째아 이상 출산 가정 중 출산일 기준 30일전부터 은평구 주민등록된 산모신생아 건강관리 서비스 바우처 이용자에게 본인부담금 90% 지원",
-    "신청 기간: 바우처 이용 후 한달이내 신청"
+    "서울특별시 은평구는 셋째아가정 산후건강관리 지원사업을 시행합니다.",
+    "출산일 기준 30일 전부터 은평구에 주민등록이 된 산모·신생아 건강관리 서비스 바우처 이용자가 대상입니다.",
+    "바우처 이용 후 한 달 이내에 방문하여 신청할 수 있습니다."
   ],
   "title": "셋째아가정 산후건강관리 지원사업",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

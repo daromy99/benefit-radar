@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 은평구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "신생아의 출산일부터 신청일 현재까지 은평구에 거주하는 장애인가정 중 2025년 1월 1일 이후 출산한 등록 여성장애인 또는 남성장애인의 배우자"
+  "documents": [
+    "신청자 신분증(대리인 신청 시 대리인 본인 신분증 포함)",
+    "신청서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "신생아의 출산일부터 신청일 현재까지 은평구에 거주하는 장애인가정",
+    "2025년 1월 1일 이후 출산한 등록 여성장애인 또는 남성장애인의 배우자"
+  ],
+  "enrichedHash": "c67e8a75f88a5045",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "신생아 1명당 100만 원이 지급됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "신생아 출산일부터 1년 이내에 신청해야 합니다.",
+      "q": "신청 기한은 언제까지인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인가정출산지원금지원",
   "howToApply": [
-    "정부24온라인신청||기타 온라인신청||방문신청"
+    "신생아 출산일부터 1년 이내에 관할동 주민센터 방문 신청"
   ],
   "id": "gov24-311000000106",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +65,10 @@
   "sourceId": "311000000106",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 은평구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원내용 : 신생아의 출산일부터 신청일까지 은평구에 거주하는 장애인가정에 출산지원금 지원",
-    "신청 기간: 신생아 출산일부터 1년 이내"
+    "서울특별시 은평구는 장애인가정을 대상으로 출산지원금을 지원합니다.",
+    "신생아 1명당 100만 원이 지급되며 서울시 장애인 출산비용 지원사업과 별도로 지원됩니다.",
+    "신생아 출산일부터 1년 이내에 관할동 주민센터로 신청할 수 있습니다."
   ],
   "title": "장애인가정 출산지원금 지원",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

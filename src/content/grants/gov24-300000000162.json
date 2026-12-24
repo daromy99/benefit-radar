@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 종로구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,32 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "청소년 활동, 청소년 복지, 청소년 보호에 관한 사업을 수행하는 청소년단체"
+  "documents": [
+    "공고문 참조"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "eligibility": [
+    "청소년 활동, 청소년 복지, 청소년 보호에 관한 사업을 수행하는 청소년단체",
+    "공익활동을 주목적으로 하는 단체",
+    "공고일 기준 최근 1년 이상 청소년 활동 및 청소년 복지·보호에 관한 사업 수행 실적이 있는 단체"
+  ],
+  "enrichedHash": "9a8f2a5ed49bc623",
+  "exclusions": [
+    "특정 정당 또는 선출직 후보를 지지하는 단체",
+    "특정 종교의 교리전파를 목적으로 하는 단체",
+    "최근 3년 이내에 단체와 구성원이 소속 단체 명의로 불법시위에 참여 하여『집회 및 시위에 관한 법률』 위반 등으로 처벌 받은 단체",
+    "유사 사업으로 타 보조금을 지원 받는 단체"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청소년단체지원",
   "howToApply": [
-    "방문신청||직접입력"
+    "방문신청",
+    "이메일"
   ],
   "id": "gov24-300000000162",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +60,10 @@
   "sourceId": "300000000162",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 종로구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○서비스 목적: 청소년 활동 및 복지 지원과 보호",
-    "신청 기간: 별도 공고"
+    "서울특별시 종로구에서 청소년 활동 및 복지 지원과 보호를 위한 청소년단체 지원사업을 진행합니다.",
+    "청소년 활동, 복지, 보호에 관한 사업을 수행하는 단체를 대상으로 합니다.",
+    "신청 기간은 별도 공고 시이며, 방문 또는 이메일로 신청할 수 있습니다."
   ],
   "title": "청소년단체 지원",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

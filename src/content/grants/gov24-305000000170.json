@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 동대문구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,42 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "동대문구 관내 기초생활수급자, 소년·소녀가장, 홀몸어르신, 한부모가정 등"
+  "documents": [
+    "지원신청서",
+    "주택임대차 계약서",
+    "주민등록등본",
+    "통장사본",
+    "중개보수 영수증",
+    "대상자 증빙자료(기초생활수급자증명서, 한부모가정증명서, 기초연금수급자확인서 중 택1)"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "eligibility": [
+    "동대문구 관내 기초생활수급자, 홀몸어르신, 소년·소녀가장, 한부모가정 등 경제적으로 어려운 주민",
+    "전입 장소가 건축물대장 용도상 주거용에 한함",
+    "임차보증금 1억원 이하"
+  ],
+  "enrichedHash": "cb8ec72ca5016050",
+  "exclusions": [
+    "공공임대주택 및 고시원 등 제외"
+  ],
+  "faq": [
+    {
+      "a": "최대 30만원 (부가세 제외)입니다.",
+      "q": "지원금액은 얼마인가요?"
+    },
+    {
+      "a": "동대문구청 부동산정보과 문의로 확인하셔야 합니다.",
+      "q": "신청기간은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득층중개보수지원",
   "howToApply": [
-    "방문신청"
+    "동대문구청 부동산정보과 및 동주민센터 방문신청"
   ],
   "id": "gov24-305000000170",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +72,10 @@
   "sourceId": "305000000170",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 동대문구에서 안내하는 지원사업입니다.",
-    "지원 내용: 저소득층 중개보수 지원",
-    "신청 기간: 동대문구청 부동산정보과 문의"
+    "서울특별시 동대문구에서 저소득층의 주택임대차 중개보수를 지원합니다.",
+    "지원대상은 관내 기초생활수급자, 홀몸어르신, 소년·소녀가장, 한부모가정 등이며 임차보증금 1억원 이하 주택에 해당합니다.",
+    "최대 30만원(부가세 제외)까지 지원하며, 동대문구청 부동산정보과 및 동주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "저소득층 중개보수 지원",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

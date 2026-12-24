@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 광진구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "지급기준일 현재 광진구에 1년이상 주민등록을 두고 계속하여 거주하고있는 만90세이상 국민기초생활수급자(생계,의료)",
-    "신청자격 : 본인, 배우자, 부양의무자 또는 위임받은 자"
+  "documents": [
+    "장수축하금 신청서",
+    "통장사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "지급기준일 현재 광진구에 1년 이상 주민등록을 두고 계속하여 거주하고 있는 분",
+    "만 90세 이상 국민기초생활수급자 (생계, 의료)",
+    "신청자격: 본인, 배우자, 부양의무자 또는 위임받은 자"
+  ],
+  "enrichedHash": "d5116d09f98c6cbf",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "연 30만 원을 지급합니다.",
+      "q": "장수축하금은 얼마를 지원받나요?"
+    },
+    {
+      "a": "본인 생일달 15일까지 신청해야 합니다.",
+      "q": "언제까지 신청해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장수축하금지급",
   "howToApply": [
-    "방문신청"
+    "본인 생일달 15일까지 관할 동주민센터에 신청"
   ],
   "id": "gov24-304000000112",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +64,10 @@
   "sourceId": "304000000112",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 광진구에서 안내하는 지원사업입니다.",
-    "지원 내용: 연 30만원 지급",
-    "신청 기간: 본인 생일달 15일까지 신청"
+    "서울특별시 광진구에서 만 90세 이상 국민기초생활수급자에게 장수축하금을 지급합니다.",
+    "지원 금액은 연 30만 원이며 매년 생일이 속한 월말에 지급됩니다.",
+    "본인 생일달 15일까지 관할 동주민센터에 신청할 수 있습니다."
   ],
   "title": "장수축하금 지급",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

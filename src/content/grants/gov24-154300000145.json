@@ -1,10 +1,10 @@
 {
   "agency": "농림축산식품부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,31 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "토양용수 분석 : 농경지에 대한 토양·용수 안전성 검사를 시행하고자 하는 지자체",
-    "안전성 검사비 지원 : 신청일을 기준으로 GAP 인증을 유지하고 있는자 (GAP 인증을 받은 자 또는 받기 위해 안전성 검사를 실시하고 그 비용을 부담한 자에게 지원하되 다른 안전성 검사비용을 지원받거나 분석결과 인증기준에 부적합한 경우 지원 제외)"
+  "documents": [
+    "GAP 인증서(사본)",
+    "검사(분석) 증명서",
+    "검사(분석)비 영수증(사본)",
+    "입금통장 사본"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "eligibility": [
+    "토양용수 분석: 농경지에 대한 토양·용수 안전성 검사를 시행하고자 하는 지자체",
+    "안전성 검사비 지원: 신청일을 기준으로 GAP 인증을 유지하고 있는 자 (GAP 인증을 받은 자 또는 받기 위해 안전성 검사를 실시하고 그 비용을 부담한 자)"
+  ],
+  "enrichedHash": "432277e786d8af3e",
+  "exclusions": [
+    "다른 안전성 검사비용을 지원받은 경우",
+    "분석결과 인증기준에 부적합한 경우"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "gap안전성분석지원",
   "howToApply": [
-    "방문신청"
+    "이메일, FAX, 방문 중 선택하여 신청"
   ],
   "id": "gov24-154300000145",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +59,10 @@
   "sourceId": "154300000145",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "농림축산식품부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 농경지에 대한 토양‧용수 안전성 분석 및 GAP 인증농가 검사비 지원",
-    "신청 기간: GAP안전성 분석을 실시한 당해연도"
+    "농림축산식품부에서 농경지 토양·용수 안전성 분석 및 GAP 인증농가 검사비를 지원합니다.",
+    "신청일을 기준으로 GAP 인증을 유지하고 있는 자 등이 지원 대상에 해당합니다.",
+    "신청방법은 이메일, FAX, 방문을 통해 가능합니다."
   ],
   "title": "GAP 안전성 분석 지원",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

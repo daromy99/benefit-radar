@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 성동구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "대상: 관내 1년 이상 주민등록을 두고 거주하는 100세 어르신"
+  "documents": [
+    "신청서",
+    "대상자 신분증",
+    "통장사본",
+    "위임장 및 대리인 신분증 (대리신청 시)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "관내 1년 이상 주민등록을 두고 거주하는 100세 어르신"
+  ],
+  "enrichedHash": "2e187d14cb2b42a3",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "100세어르신장수축하금품지급",
   "howToApply": [
-    "방문신청"
+    "관할 주민센터 방문 신청"
   ],
   "id": "gov24-303000000105",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +57,10 @@
   "sourceId": "303000000105",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 성동구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 대상: 관내 1년 이상 주민등록을 두고 거주하는 100세 어르신",
-    "신청 기간: 만100세 생일 도래 달 1일 이후"
+    "서울특별시 성동구에서 관내 1년 이상 거주한 100세 어르신을 대상으로 장수축하금과 물품을 지원합니다.",
+    "장수축하금 30만 원과 함께 안마기, 발 마사지기, 실버카 등 다양한 축하물품 중 하나를 선택할 수 있습니다.",
+    "만 100세 생일 도래 달 1일 이후 관할 주민센터에 방문하여 신청하실 수 있습니다."
   ],
   "title": "100세 어르신 장수축하금(품) 지급",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 구로구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,27 @@
   "eligibility": [
     "구로구에서 보호중인 가정위탁아동"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "1d4367ffcb604c82",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "연 3회(설날, 추석, 연말) 1인당 30,000원입니다.",
+      "q": "지원금은 얼마나 지급되나요?"
+    },
+    {
+      "a": "구청에서 취합합니다.",
+      "q": "신청은 어떻게 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "가정위탁위문금명절연말",
   "howToApply": [
-    "직접입력"
+    "구청에서 취합"
   ],
   "id": "gov24-316000000143",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +59,10 @@
   "sourceId": "316000000143",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 구로구에서 안내하는 지원사업입니다.",
-    "지원 내용: 연 3회(설날,추석,연말) 1인당 30,000원",
-    "신청 기간: 구청에서 취합함"
+    "구로구에서 보호중인 가정위탁아동을 대상으로 지원합니다.",
+    "설날, 추석, 연말 연 3회 1인당 30,000원을 지원합니다.",
+    "구청에서 취합하여 신청이 진행됩니다."
   ],
   "title": "가정위탁 위문금(명절,연말)",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

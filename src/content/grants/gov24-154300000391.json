@@ -1,10 +1,10 @@
 {
   "agency": "농림축산식품부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,32 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "과제신청 대상: 한농대 졸업생 (단, 기수혜자 중복 수혜 불가)"
+  "documents": [
+    "사업신청서",
+    "사업계획서",
+    "개인정보수집이용동의서",
+    "가산점 증빙서류(가산점 해당자만)"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "eligibility": [
+    "한농대 졸업생"
+  ],
+  "enrichedHash": "128b97ec0cd32560",
+  "exclusions": [
+    "기수혜자 중복 수혜 불가"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "한국농수산대학교졸업생영농영어정착우수과제사업",
   "howToApply": [
-    "직접입력"
+    "e나라도움(www.gosims.go.kr) 접속",
+    "한국농수산대학교 검색",
+    "공모 카테고리에서 졸업생 영농영어 정착 우수과제 공모 선택",
+    "공모 신청서 및 사업계획서 등 서식 제출"
   ],
   "id": "gov24-154300000391",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +60,10 @@
   "sourceId": "154300000391",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "농림축산식품부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 사업비: 131,250천원(자부담 30% 제외)",
-    "신청 기간: 사업 공고기간에 따름"
+    "한국농수산대학교 졸업생을 대상으로 영농영어정착 우수과제 지원사업을 진행합니다.",
+    "과제당 총 37,500천원의 사업비 중 국고 70%가 지원되며 자부담 30%가 제외됩니다.",
+    "e나라도움을 통해 사업신청서와 사업계획서 등을 제출하여 신청할 수 있습니다."
   ],
   "title": "한국농수산대학교 졸업생 영농영어정착 우수과제사업",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

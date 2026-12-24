@@ -1,10 +1,10 @@
 {
   "agency": "국토교통부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,24 +16,30 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "사업계획서",
+    "입주승인서 사본(2016. 6. 30. 이전 분양받은 부지는 생략가능)",
+    "지자체 등과 MOU 사본(혁신도시 산학연클러스터 외의 신청기관)",
+    "부지(집단입지시설) 매입, 건축비 관련 대출관련 증명 자료",
+    "임차료 또는 이자지원 납부증빙서(통장사본 등)"
+  ],
   "eligibility": [
     "혁신도시 클러스터내 혁신도시 조성 및 발전에 관한 특별법 제5조의3의 규정에 따라 입주승인을 받고 입주한 기업·대학·연구소 및 클러스터외 입주기업 중 해당 지자체와 MOU 체결 기업 등",
-    "(지원기간) 입주 후 3+2년간",
-    "(지원금액/기준) 월 최대 200만원 / 금액별 차등지원(50~80%)"
+    "혁신도시별 산학연 클러스터 구축계획 상 유치업종에 적합하고 입주승인을 받은 기관"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "699e434ded1c1b35",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "혁신도시공공기관연관산업기업유치등지원",
   "howToApply": [
-    "방문신청"
+    "입주 혁신도시 소재 지자체 혁신도시 관련 업무 담당 부서에 신청",
+    "지자체의 지원 대상 심사 등을 거쳐 적격일 경우 지원"
   ],
   "id": "gov24-161300000091",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +58,10 @@
   "sourceId": "161300000091",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "국토교통부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 입주공간 임차료 또는 부지매입·건축비·분양비(대출금) 이자 지원",
-    "신청 기간: 접수기관 별 상이"
+    "혁신도시 공공기관 연관산업 기업유치 등 지원 사업의 신청 기간은 접수기관 별로 상이합니다.",
+    "입주공간 임차료 또는 부지매입·건축비·분양비(대출금) 이자를 금액별로 50~80% 차등 지원합니다.",
+    "혁신도시 소재 지자체 혁신도시 관련 업무 담당 부서에 신청합니다."
   ],
   "title": "혁신도시 공공기관 연관산업 기업유치 등 지원",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

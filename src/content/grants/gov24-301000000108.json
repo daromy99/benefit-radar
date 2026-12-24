@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 중구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,29 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "의료급여 수급권자, 건강보험가입자 하위 50% 대상자중 2차 정밀검진(유방초음파검진)을 요하는 자",
-    "(건강검진시 개인정보동의활용에 동의해준 자에 한함)"
+  "documents": [
+    "유방검진결과통보서(1차)",
+    "유방초음파 무료검진권",
+    "방사선 검진(1차) 영상(필름 또는 CD)",
+    "신분증"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "의료급여 수급권자, 건강보험가입자 하위 50% 대상자 중 2차 정밀검진(유방초음파검진)을 요하는 자",
+    "건강검진시 개인정보동의활용에 동의해준 자에 한함"
+  ],
+  "enrichedHash": "5244d09e40431e1c",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "취약계층여성암검진지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "1차 검진 수검자중 정밀검사 대상자 검진권 지급"
   ],
   "id": "gov24-301000000108",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +57,10 @@
   "sourceId": "301000000108",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 중구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 의료급여 수급권자, 건강보험가입자 하위 50% 대상자 중 2차 정밀검진(유방초음파검진)을 요하는 자를 대상으로 유방암 정밀 검진을 실시하여 암을 조기에 발견하여 암의 치료율을 높이고 암사망률 감소에 기여",
-    "신청 기간: - 1차 검진 수검자중 정밀검사 대상자 검진권 지급"
+    "서울특별시 중구에서 취약계층 여성암검진 지원 사업을 안내합니다.",
+    "의료급여 수급권자 및 건강보험가입자 하위 50% 중 2차 정밀검사 대상자를 지원합니다.",
+    "유방암 정밀 검진을 실시하여 암을 조기에 발견하고 치료율을 높이는 데 기여합니다."
   ],
   "title": "취약계층 여성암검진 지원",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

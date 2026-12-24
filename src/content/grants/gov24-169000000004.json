@@ -1,10 +1,10 @@
 {
   "agency": "방위사업청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,26 +19,29 @@
     "cash",
     "startup"
   ],
-  "documents": [],
-  "eligibility": [
-    "(지원기업)",
-    "중소기업 및 벤처기업",
-    "(지원과제)",
-    "국방벤처 과제 : 현재 운용 중이거나 개발 중인 군수품에 적용 가능한 제품이나 기술",
-    "국방벤처 혁신기술 과제 : 미래 무기체계에 대비한 고수준의 제품이나 기술"
+  "documents": [
+    "과제수행계획서 (사업공고에 따라 작성)",
+    "기타 구비서류는 사업공고 시 제공"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "중소기업 및 벤처기업",
+    "국방벤처 과제: 현재 운용 중이거나 개발 중인 군수품에 적용 가능한 제품이나 기술",
+    "국방벤처 혁신기술 과제: 미래 무기체계에 대비한 고수준의 제품이나 기술"
+  ],
+  "enrichedHash": "ca9f7d495ae62805",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국방벤처기업지원사업",
   "howToApply": [
-    "방문신청"
+    "사업공고에 따라 과제수행계획서 등 작성 및 제출",
+    "접수처: 사업공고 시 안내",
+    "협약 시기: 평가 후 선정결과를 통보받은 주관기업의 장이 15일 이내에 관련 서류를 작성하여 방위사업청장에게 제출"
   ],
   "id": "gov24-169000000004",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -57,10 +60,10 @@
   "sourceId": "169000000004",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "방위사업청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 사업비 지원",
-    "신청 기간: 사업공고 시 제공"
+    "방위사업청에서 국방벤처기업 지원 사업을 안내하고 있습니다.",
+    "중소기업 및 벤처기업을 대상으로 국방벤처 과제 및 국방벤처 혁신기술 과제의 사업비를 지원합니다.",
+    "신청기간, 금액, 구비서류 등 세부 내용은 사업공고 시 제공됩니다."
   ],
   "title": "국방벤처기업 지원 사업",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

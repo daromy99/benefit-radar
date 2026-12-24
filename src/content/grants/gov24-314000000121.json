@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 양천구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -19,20 +19,30 @@
   "documents": [],
   "eligibility": [
     "기초 생계·의료급여 수급자 가구",
-    "차상위계층(자활, 의료, 장애) 및 서울형기초생활 보장가구"
+    "차상위계층(자활, 의료, 장애) 및 서울형기초생활 보장가구",
+    "차상위(자활, 본인부담경감, 장애), 서울형기초 수급 가구"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "8f487ce87e5aaee9",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "현금 4만 원을 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "개인 신청 절차는 없습니다.",
+      "q": "신청은 어떻게 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득구민명절위문금품지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음"
   ],
   "id": "gov24-314000000121",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +61,10 @@
   "sourceId": "314000000121",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 양천구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 저소득구민에게 명절 위문금(현금 4만원) 지원",
-    "신청 기간: 설명절, 추석명절"
+    "서울특별시 양천구에서 저소득구민을 대상으로 명절 위문금품을 지원합니다.",
+    "기초 생계·의료급여 수급자 가구와 차상위계층 및 서울형기초생활 보장가구가 대상입니다.",
+    "현금 4만 원의 명절 위문금을 지원하며 개인 신청 절차는 없습니다."
   ],
   "title": "저소득구민 명절 위문금품 지원",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

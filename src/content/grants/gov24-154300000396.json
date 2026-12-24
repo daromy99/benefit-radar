@@ -1,10 +1,10 @@
 {
   "agency": "농림축산식품부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,24 +18,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "연령 : 사업 시행연도 기준 만 18세 이상 ~ 만 40세 미만",
-    "영농경력 : 영농 경력이 있을 경우 총 영농기간 3년이하",
-    "소득 : 건강보험료 소득판정기준 중위소득 140% 초과 등 일정소득이상자는 제외"
+  "documents": [
+    "신청서"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "eligibility": [
+    "사업 시행연도 기준 만 18세 이상 ~ 만 40세 미만",
+    "영농 경력이 있을 경우 총 영농기간 3년 이하"
+  ],
+  "enrichedHash": "575cf5db1ef79dc2",
+  "exclusions": [
+    "건강보험료 소득판정기준 중위소득 140% 초과 등 일정 소득 이상자"
+  ],
+  "faq": [
+    {
+      "a": "정착지원금(월 최대 110만원), 농신보 우대보증, 농지임대 우선지원 및 영농기술 교육 등이 패키지로 지원됩니다.",
+      "q": "지원 내용에는 어떤 것들이 있나요?"
+    },
+    {
+      "a": "지자체(시, 군, 구) 공고에 따릅니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청년농업인영농정착지원",
   "howToApply": [
-    "기타 온라인신청"
+    "농림사업정보시스템(Agrix)에 신청서 작성",
+    "농업e지(nongupez.go.kr)를 통해 온라인 신청"
   ],
   "id": "gov24-154300000396",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +67,10 @@
   "sourceId": "154300000396",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "농림축산식품부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 선발인원에 대해 정착지원금(월 최대 110만원), 농신보 우대보증, 농지임대 우선지원 및 영농기술 교육 등 패키지 지원",
-    "신청 기간: 지자체(시, 군, 구) 공고"
+    "농림축산식품부에서 청년농업인 영농정착지원을 진행합니다.",
+    "선발인원에게는 월 최대 110만 원의 정착지원금과 농지임대 우선지원 등이 패키지로 지원됩니다.",
+    "신청은 농업e지(nongupez.go.kr)를 통해 온라인으로 가능합니다."
   ],
   "title": "청년농업인 영농정착지원",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

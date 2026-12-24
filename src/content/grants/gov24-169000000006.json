@@ -1,10 +1,10 @@
 {
   "agency": "방위사업청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,24 +16,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "사업공고 시 제공"
+  ],
   "eligibility": [
     "국내조달 계약 체결 실적이 있는 무기체계 또는 부품",
     "연구개발 중이거나 연구개발이 완료된 무기체계 또는 부품",
-    "수출 계약 체결 실적이 있는 무기체계 또는 부품"
+    "수출 계약 체결 실적이 있는 무기체계 또는 부품",
+    "과제선정평가를 통해 지원타당성이 확인된 기업 중 관리위원회를 통해 선정된 기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "756a0661d011f4e5",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "무기체계개조개발지원사업",
   "howToApply": [
-    "기타 온라인신청"
+    "사업 공고에 포함된 신청서류 작성",
+    "국방기술진흥연구소의 과제관리시스템으로 인터넷 접수"
   ],
   "id": "gov24-169000000006",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +56,10 @@
   "sourceId": "169000000006",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "방위사업청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 개조개발 총 비용의 75% 이내, 5년간 최대 375억 지원",
-    "신청 기간: 공고문에 따름"
+    "방위사업청에서 무기체계 개조개발 지원 사업을 진행합니다.",
+    "개조개발 총 비용의 75% 이내에서 5년간 최대 375억 원을 지원합니다.",
+    "신청은 국방기술진흥연구소의 과제관리시스템을 통해 인터넷으로 접수합니다."
   ],
   "title": "무기체계 개조개발 지원 사업",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

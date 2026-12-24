@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 중랑구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,21 +20,23 @@
   ],
   "documents": [],
   "eligibility": [
-    "국민건강보험공단 중랑지사 지역가입자 중 국민건강보험료가 보건복지부장관이 고시한 월별 보험료액의 하한액 이하인 세대로 질병, 실직, 노령 등으로 생활에 어려움을 겪고 있는 다음 세대로 국민건강보험공단 중랑지사로부터 통보 받은 대상자에게 지원",
-    "(65세이상 노인세대, 한부모가족 및 소년소녀가정세대, 등록장애인이 있는 세대, 국가유공자 세대 등)"
+    "국민건강보험공단 중랑지사 지역가입자",
+    "국민건강보험료가 보건복지부장관이 고시한 월별 보험료액의 하한액 이하인 세대",
+    "질병, 실직, 노령 등으로 생활에 어려움을 겪고 있는 세대",
+    "국민건강보험공단 중랑지사로부터 통보 받은 대상자 (65세이상 노인세대, 한부모가족 및 소년소녀가정세대, 등록장애인이 있는 세대, 국가유공자 세대 등)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "9ff00b0e73bb45bb",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득국민건강보험료및장기요양보험료지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음"
   ],
   "id": "gov24-306000000106",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +55,10 @@
   "sourceId": "306000000106",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 중랑구에서 안내하는 지원사업입니다.",
-    "지원 내용: 저소득층에 국민건강보험료 및 노인장기요양보험료 지원",
-    "신청 기간: -"
+    "서울특별시 중랑구에서 저소득층을 대상으로 국민건강보험료 및 노인장기요양보험료를 지원합니다.",
+    "국민건강보험공단 중랑지사 지역가입자 중 보험료 하한액 이하인 세대가 대상입니다.",
+    "개인이 별도로 신청하는 절차는 없으며 국민건강보험공단 중랑지사로부터 통보받은 대상자에게 지원됩니다."
   ],
   "title": "저소득 국민건강보험료 및 장기요양보험료 지원",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

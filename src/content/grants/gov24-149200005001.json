@@ -1,10 +1,10 @@
 {
   "agency": "고용노동부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,34 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "수급자격자가 직업안정기관장이 지시한 훈련을 받는 경우 교통비와 식대 지원"
+  "documents": [
+    "직업능력개발수당 청구서",
+    "수강증명서 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "수급자격자가 직업안정기관장이 지시한 훈련을 받는 경우"
+  ],
+  "enrichedHash": "144d3237fc72f8a2",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "정확한 날짜는 개인별 수급기간 등에 따라 달라집니다.",
+      "q": "신청기간은 어떻게 되나요?"
+    },
+    {
+      "a": "훈련을 받은 날 1일 10,320원이 지급됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "직업능력개발수당",
   "howToApply": [
-    "방문신청"
+    "가까운 고용센터를 방문하여 신청"
   ],
   "id": "gov24-149200005001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +62,10 @@
   "sourceId": "149200005001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "고용노동부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 훈련을 받은 날 1일 10,320원 지급",
-    "신청 기간: 정확한 날짜는 개인별 수급기간 등에 따라 달라짐"
+    "고용노동부에서 직업능력개발수당 지원 사업을 안내하고 있습니다.",
+    "훈련을 받은 날에 한해 1일 10,320원의 교통비와 식대가 지급됩니다.",
+    "신청은 가까운 고용센터를 방문하여 진행할 수 있습니다."
   ],
   "title": "직업능력개발수당",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

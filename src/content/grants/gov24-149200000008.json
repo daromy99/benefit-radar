@@ -1,10 +1,10 @@
 {
   "agency": "고용노동부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,29 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "고용조정이 불가피한 상황임에도 무급 고용유지조치 계획을 승인받고 근로자를 계속고용하는 사업주 및 고용유지조치 대상 근로자"
+  "documents": [
+    "매출액 장부 등 고용조정이 불가피함을 확인할 수 있는 서류 1부",
+    "휴업수당 적용제외 노동위원회 승인서",
+    "노사협의회 회의록, 대상자명단, 노사협의서, 근로자대표 선임서, 근로자동의서 등 노사가 협의하였음을 확인할 수 있는 서류 1부",
+    "법인등기부등본 또는 사업자등록증 사본 1부"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "고용조정이 불가피한 상황임에도 무급 고용유지조치 계획을 승인받고 근로자를 계속고용하는 사업주 및 고용유지조치 대상 근로자",
+    "무급 고용유지조치 계획을 신고한 사업장을 대상으로 법령 요건에 적합한 경우 심사를 통해 지원 여부 등이 결정되는 사업장"
+  ],
+  "enrichedHash": "2fd6426144c0e469",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "무급고용유지조치근로자지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "고용유지조치 실시 30일 전까지 무급 고용유지조치 계획서 제출",
+    "사업장 소재지 관할 고용센터에 신청"
   ],
   "id": "gov24-149200000008",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +59,10 @@
   "sourceId": "149200000008",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "고용노동부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 무급 고용유지조치 대상 피보험자 지원",
-    "신청 기간: 고용유지조치 실시 30일 전까지 무급 고용유지조치 계획서 제출"
+    "고용노동부에서 무급 고용유지조치 근로자지원을 시행합니다.",
+    "평균임금의 50% 범위 내에서 1일 68,100원, 재직기간 중 180일 한도로 피보험자를 지원합니다.",
+    "사업주에게는 1인당 10만원 범위 내에서 직업 능력개발향상비용을 지원합니다."
   ],
   "title": "무급 고용유지조치 근로자지원",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

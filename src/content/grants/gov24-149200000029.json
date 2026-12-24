@@ -1,10 +1,10 @@
 {
   "agency": "고용노동부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,33 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "이송료 청구서",
+    "숙박비, 차비 등을 입증할 수 있는 자료(영수증 등)"
+  ],
   "eligibility": [
     "재직중인 광업 종사 근로자",
-    "1년 이상 광업 분진사업장에 종사하였던 퇴직근로자"
+    "1년 이상 광업 분진사업장에 종사하였던 퇴직근로자",
+    "건강진단비: 정기, 임시, 이직자 건강진단 대상자",
+    "진단수당 및 이송료: 제2차 건강진단을 받은 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "bbfc3a3aa7be823f",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "건강진단 종료일부터 3년 이내입니다.",
+      "q": "신청 기간은 언제까지인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "광업종사근로자건강진단지원",
   "howToApply": [
-    "방문신청"
+    "근로복지공단 해당 지사에 방문, 우편, fax 신청"
   ],
   "id": "gov24-149200000029",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +63,10 @@
   "sourceId": "149200000029",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "고용노동부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 재직자 정기건강진단",
-    "신청 기간: 건강진단 종료일부터 3년 이내"
+    "고용노동부에서 광업 종사 근로자의 건강진단을 지원합니다.",
+    "재직자 및 1년 이상 분진사업장에 종사한 퇴직근로자를 대상으로 합니다.",
+    "건강진단 종료일부터 3년 이내에 신청할 수 있습니다."
   ],
   "title": "광업 종사 근로자 건강진단 지원",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

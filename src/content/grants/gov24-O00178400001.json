@@ -1,10 +1,10 @@
 {
   "agency": "(재)남동문화재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -16,24 +16,30 @@
     "headline": "○ 지원내용 : 소래역사관 관람료 면제"
   },
   "benefitTypes": [],
-  "documents": [],
+  "documents": [
+    "관람료 면제 대상임을 증명할 수 있는 신분증 또는 관련 증빙자료"
+  ],
   "eligibility": [
     "국민기초생활수급자",
-    "소년소녀가정, 한부모가족지원법에의한 보호대상자, 장애인복지카드소지자",
-    "65세이상 어르신 및 미취학 아동, 국가유공자 등"
+    "소년소녀가정",
+    "한부모가족지원법에 의한 보호대상자 및 한부모가족의 아동",
+    "장애인복지카드소지자 및 장애의 정도가 심한 장애인과 동행 보호자 1명",
+    "65세 이상 어르신 및 미취학 아동",
+    "국가유공자, 독립유공자, 참전유공자, 고엽제후유의증 등 환자, 5·18민주유공자, 특수임무유공자, 의사상자 등 관련 법령에 따른 대상자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e945080dc83b7f2b",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "문화시설입장료면제소래역사관",
   "howToApply": [
-    "방문신청"
+    "소래역사관 방문",
+    "관람료 면제 대상임을 증명할 수 있는 신분증 또는 관련 증빙자료 제시"
   ],
   "id": "gov24-O00178400001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +58,10 @@
   "sourceId": "O00178400001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "(재)남동문화재단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원내용 : 소래역사관 관람료 면제",
-    "신청 기간: 상시신청"
+    "소래역사관 관람료 면제 혜택을 제공합니다.",
+    "상시로 신청 및 이용이 가능합니다.",
+    "방문 시 면제 대상 증명 서류나 신분증을 제시해야 합니다."
   ],
   "title": "문화시설 입장료 면제(소래역사관)",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

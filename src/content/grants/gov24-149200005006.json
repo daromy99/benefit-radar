@@ -1,10 +1,10 @@
 {
   "agency": "고용노동부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,34 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "청년 일경험 상담센터(1811-8447) 및 청년 일경험 운영기관을 통해 확인"
+  ],
   "eligibility": [
     "15세 이상 34세 이하 미취업 청년"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b367841bc73722a4",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "15세 이상 34세 이하 미취업 청년입니다.",
+      "q": "지원대상은 어떻게 되나요?"
+    },
+    {
+      "a": "인턴형 일경험, 프로젝트형 일경험, ESG지원형 일경험, 사회적가치형 일경험이 있습니다.",
+      "q": "지원내용에는 어떤 유형이 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청년일경험지원",
   "howToApply": [
-    "기타 온라인신청||직접입력"
+    "인턴형, 프로젝트형, ESG지원형: 청년일경험 포털(https://yw.work24.go.kr) 접속 후 온라인 신청",
+    "사회적가치형: 고용노동부 사회적기업과(044-202-7430)로 문의"
   ],
   "id": "gov24-149200005006",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +64,10 @@
   "sourceId": "149200005006",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "고용노동부에서 안내하는 지원사업입니다.",
-    "지원 내용: ㅇ 인턴형 일경험: 기업에서 과업을 수행하면서 직무역량 강화(1~5개월 내외)",
-    "신청 기간: 사업공고에 따름"
+    "고용노동부에서 청년을 위한 일경험 지원사업을 운영합니다.",
+    "인턴형, 프로젝트형, ESG지원형, 사회적가치형 등 다양한 프로그램이 제공됩니다.",
+    "공식 청년일경험 포털 또는 문의처를 통해 신청할 수 있습니다."
   ],
   "title": "청년 일경험 지원",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

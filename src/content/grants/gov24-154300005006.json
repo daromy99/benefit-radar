@@ -1,10 +1,10 @@
 {
   "agency": "농림축산식품부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,44 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "지자체 및 농축협, 곤충 생산자 단체, 곤충 농가 등"
+  "documents": [
+    "경영체 등록확인서 혹은 증명서(참여농가 모두)",
+    "곤충업 신고확인증(참여농가 모두, 누에농가 포함)",
+    "3개년 판매량을 확인할 수 있는 거래명세 등 증빙자료",
+    "사업신청서",
+    "사업계획서(30페이지 이내)",
+    "부지확보 증빙서류(비확보시 계획서)",
+    "사업참여 동의서(참여농가 모두)",
+    "지자체 협의 증빙자료",
+    "자부담 예산에 대해 확인 가능한 증빙자료 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "지자체",
+    "농축협",
+    "곤충 생산자 단체",
+    "곤충 농가 등"
+  ],
+  "enrichedHash": "e7881ff111688f1c",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "공고를 통해 안내됩니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "시군구 방문을 통해 사업계획서를 포함한 구비서류를 제출하여 신청합니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "곤충산업육성지원",
   "howToApply": [
-    "방문신청"
+    "시군구 방문을 통해 사업계획서를 포함한 구비서류 제출"
   ],
   "id": "gov24-154300005006",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +72,10 @@
   "sourceId": "154300005006",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "농림축산식품부에서 안내하는 지원사업입니다.",
-    "지원 내용: 곤충산업 육성 지원",
-    "신청 기간: 공고를 통해 안내"
+    "농림축산식품부에서 곤충산업 육성 지원 사업을 안내합니다.",
+    "신청 기간은 공고를 통해 안내됩니다.",
+    "시군구 방문을 통해 사업계획서와 구비서류를 제출하여 신청할 수 있습니다."
   ],
   "title": "곤충산업 육성 지원",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }

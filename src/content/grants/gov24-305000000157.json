@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 동대문구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-25",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "무인민원발급창구 이용 민원 ※ 동대문구 무인민원발급기 설치장소 : 동대문구청 홈페이지 확인",
-    "발급 민원증명 관련 법령·조례에 의한 수수료 면제 대상(예 : 주민등록법 시행규칙 제18조 제1항에 따른 수급자 면제)"
+  "documents": [
+    "별도 구비서류 없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "무인민원발급창구 이용 민원 (동대문구 무인민원발급기 설치장소는 동대문구청 홈페이지 확인)",
+    "발급 민원증명 관련 법령·조례에 의한 수수료 면제 대상 (예 : 주민등록법 시행규칙 제18조 제1항에 따른 수급자 면제)"
+  ],
+  "enrichedHash": "eabb386f095bac3e",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "무인민원발급기수수료면제",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "해당 서비스는 신청없이 자격대상자에게 자동적으로 제공됩니다."
   ],
   "id": "gov24-305000000157",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-24",
+  "lastSeenAt": "2026-12-25",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +54,10 @@
   "sourceId": "305000000157",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 동대문구에서 안내하는 지원사업입니다.",
-    "지원 내용: 무인민원발급창구 수수료 감면·면제 ",
-    "신청 기간: 무인민원발급기 운영시간"
+    "서울특별시 동대문구에서 무인민원발급창구 수수료 감면 및 면제 사업을 운영합니다.",
+    "발급 민원증명 관련 법령 및 조례에 의한 수수료 면제 대상에게 혜택이 제공됩니다.",
+    "별도의 신청 절차 없이 자격 대상자에게 자동으로 제공되는 서비스입니다."
   ],
   "title": "무인민원발급기 수수료 면제",
-  "verifiedAt": "2026-12-24"
+  "verifiedAt": "2026-12-25"
 }
