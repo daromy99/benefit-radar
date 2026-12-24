@@ -26,11 +26,21 @@
   {
     "date": "2026-12-09",
     "cumulative": { "subscribers": 42, "activeSubscribers": 30 },
-    "daily": { "newSubscribers": 3 }
+    "daily": { "newSubscribers": 3 },
+    "mcp": {
+      "total": 12,
+      "initialize": 3,
+      "toolsList": 2,
+      "toolsCall": 7,
+      "byTool": { "search_benefits": 4, "get_grant_detail": 3 },
+      "byClient": { "Claude": 2, "ChatGPT": 1 },
+      "topQueries": [{ "query": "월세", "hits": 2 }, { "query": "청년 창업", "hits": 1 }]
+    }
   }
   ```
 
   `subscribers` = `subscribers` 행 전체(미인증 포함), `activeSubscribers` = Double Opt-in 완료(`verified = 1`), `newSubscribers` = 그 날짜(KST) 에 `created_at` 이 들어온 수.
+  `mcp` = 그 날짜(KST) 의 `/mcp` 호출 집계. `byTool` 은 도구명별 `tools/call` 횟수, `byClient` 는 `initialize` 의 `clientInfo.name`(우선) 또는 `User-Agent` 를 고정 라벨(`ChatGPT`·`Claude`·`Perplexity`·`Gemini`·`Copilot`·`Cursor`·`MCP-Inspector`·`curl`·`python`·`node`·`postman`·`browser`·`unknown`)로 분류한 횟수, `topQueries` 는 `search_benefits` 검색어(`keyword`)를 정규화(앞뒤 공백·공백 축소·소문자·NFC·40자 제한)하고 이메일·전화번호·13자리 이상 숫자가 든 검색어는 버린 뒤 센 상위 20개다. 한 날짜에 새로 만드는 검색어 키는 200개까지다. IP·원문 User-Agent·공고 ID·제목은 저장하지 않는다. 구현: `src/lib/mcp/metrics.ts`(키는 `rate_limits` 의 `mcp:{날짜}:client:{라벨}`, `mcp:{날짜}:q:{검색어}`, 마이그레이션 없음).
 - 호출 예: `curl -H "Authorization: Bearer $STATS_TOKEN" https://mybenefitradar.com/api/stats/daily?date=2026-12-09`
 - 구현: `src/lib/stats/http.ts`, Worker 라우팅은 `worker/index.ts`, 테스트는 `tests/stats.test.ts`.
 

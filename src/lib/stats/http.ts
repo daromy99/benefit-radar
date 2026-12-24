@@ -6,7 +6,7 @@
 //   - subscribers       : subscribers 행 전체(미인증 포함)
 //   - activeSubscribers : verified = 1 (Double Opt-in 완료)
 //   - newSubscribers    : 해당 날짜(KST) 에 created_at 이 들어온 수
-//   - mcp               : 그 날짜(KST) 의 /mcp 호출 횟수 (메서드·도구명별, 인자·IP 없음)
+//   - mcp               : 그 날짜(KST) 의 /mcp 호출 횟수 (메서드·도구명·접속 AI 라벨·익명 검색어별, IP 없음)
 // 날짜는 모두 KST 기준이며, date 를 생략하면 "어제"(KST) 를 쓴다.
 import { emptyMcpDailyStats, loadMcpDailyStats, type McpDailyStats } from '../mcp/metrics';
 import type { SubDb } from '../subscribe/types';
@@ -33,7 +33,7 @@ export interface DailyStats {
   date: string;
   cumulative: { subscribers: number; activeSubscribers: number };
   daily: { newSubscribers: number };
-  /** 같은 날짜(KST) 의 /mcp 호출 집계 (메서드·도구명별 횟수만) */
+  /** 같은 날짜(KST) 의 /mcp 호출 집계 (메서드·도구명·접속 AI 라벨·익명 검색어별 횟수만) */
   mcp: McpDailyStats;
 }
 

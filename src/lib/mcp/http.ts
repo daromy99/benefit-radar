@@ -1,6 +1,7 @@
 // Streamable HTTP 전송 (stateless, JSON 응답만). 요청 본문·인자는 어디에도 기록하지 않는다.
+// (계측에는 익명 분류 라벨 client:<라벨> 과 정규화된 검색어 q:<검색어> 만 예외로 넘긴다.)
 import { todayKST } from '../date';
-import { metricEventsFor } from './metrics';
+import { metricEventsFor, metricExtraEventsFor } from './metrics';
 import { handleRpc, rpcError, SUPPORTED_PROTOCOL_VERSIONS } from './protocol';
 import type { Store } from './store';
 
@@ -10,7 +11,8 @@ export interface McpDeps {
   store: Store;
   now?: () => Date;
   /**
-   * 호출 계측 콜백(선택). 메서드·도구명 이벤트 이름만 넘긴다 — 요청 인자(검색어 등)는 넘기지 않는다.
+   * 호출 계측 콜백(선택). 메서드·도구명 이벤트와 익명 분류 이벤트(client:<라벨>, q:<정규화 검색어>)만 넘긴다.
+   * 원문 User-Agent·검색어 원문·공고 id·title 등 요청 인자는 넘기지 않는다.
    * 콜백에서 예외가 나도 응답에는 영향이 없다.
    */
   onEvents?: (events: string[], date: string, nowMs: number) => void;
@@ -73,8 +75,10 @@ export async function handleMcp(request: Request, deps: McpDeps): Promise<Respon
   const today = todayKST(now);
   const events = metricEventsFor(msg);
   if (events.length && deps.onEvents) {
+    // 익명 분류 이벤트: initialize → client:<라벨>, tools/call(search_benefits) → q:<정규화 검색어>
+    const extra = metricExtraEventsFor(msg, request.headers.get('user-agent'));
     try {
-      deps.onEvents(events, today, now.getTime());
+      deps.onEvents(extra.length ? [...events, ...extra] : events, today, now.getTime());
     } catch {
       // 계측 실패는 본 응답에 영향을 주지 않는다.
     }
