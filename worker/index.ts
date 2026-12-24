@@ -42,7 +42,7 @@ async function route(request: Request, env: Env, url: URL, ctx?: ExecutionContex
     const db = env.DB ? d1Db(env.DB) : null;
     return handleMcp(request, {
       store,
-      // 호출 계측: 메서드·도구명 횟수만 D1 rate_limits 에 일별로 올린다 (인자·IP 미저장).
+      // 호출 계측: 메서드·도구명 횟수와 접속 AI 라벨·익명 검색어 횟수만 D1 rate_limits 에 일별로 올린다 (IP·원문 UA·공고 ID 미저장).
       // 기록 실패는 응답에 영향을 주지 않는다. 응답을 기다리게 하지 않도록 waitUntil 로 넘긴다.
       onEvents:
         db === null

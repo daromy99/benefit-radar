@@ -229,17 +229,29 @@ function kstDateTime(iso: string): string {
   return Number.isNaN(ms) ? iso : new Date(ms + 9 * 3600_000).toISOString().slice(0, 16).replace('T', ' ');
 }
 
+/** 숫자 맵을 많은 순 → 이름 순으로 '이름 횟수 · …' 한 줄로 (관리자 화면용, 값은 esc). */
+function countList(counts: Record<string, number>): string {
+  return Object.entries(counts)
+    .sort((a, b) => b[1] - a[1] || (a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : 0))
+    .map(([name, n]) => `${esc(name)} ${n}`)
+    .join(' · ');
+}
+
 export function renderDashboard(s: AdminSummary, rows: SubscriberRow[], f: ListFilter, full: boolean, mcp: McpDailyStats | null = null): string {
   const shown = filterRows(rows, f);
   const aud = distribution(rows.map((r) => r.target_group), AUDIENCES);
   const typ = distribution(rows.map((r) => r.benefit_types), BENEFIT_TYPES);
   const card = (label: string, n: number) => `<div class="card"><b>${n}</b><span>${esc(label)}</span></div>`;
   const mcpCards = mcp ? Object.entries(mcp.byTool).map(([name, n]) => `${esc(name)} ${n}`).join(' · ') : '';
+  const mcpClients = mcp ? countList(mcp.byClient) : '';
+  const mcpQueries = mcp ? mcp.topQueries.map((q) => `${esc(q.query)} ${q.hits}`).join(' · ') : '';
   const mcpSection = mcp
     ? `<h2>MCP 호출 (오늘 · KST)</h2>
 <div class="cards">${card('MCP 요청', mcp.total)}${card('initialize', mcp.initialize)}${card('tools/list', mcp.toolsList)}${card('tools/call', mcp.toolsCall)}</div>
 <p class="muted">도구별 tools/call: ${mcpCards || '아직 없음'}</p>
-<p class="muted">메서드·도구명 횟수만 D1 카운터에 일별로 기록합니다. 검색어·공고 ID 같은 요청 인자와 IP 는 저장하지 않습니다.</p>`
+<p class="muted">접속 AI (initialize): ${mcpClients || '아직 없음'}</p>
+<p class="muted">인기 검색어 (search_benefits): ${mcpQueries || '아직 없음'}</p>
+<p class="muted">메서드·도구명·접속 AI 라벨 횟수와 검색어별 횟수만 D1 카운터에 일별로 기록합니다. 접속 AI 는 고정 라벨로만 남기고 IP·User-Agent 원문은 저장하지 않습니다. 검색어는 공백·대소문자 정리 후 40자로 줄이고 이메일·전화번호·13자리 숫자가 든 검색어는 버립니다.</p>`
     : '';
   const body = shown
     .slice(0, LIST_LIMIT)

@@ -96,7 +96,7 @@ describe('GET /api/stats/daily 카운트', () => {
       date: '2026-12-09',
       cumulative: { subscribers: 5, activeSubscribers: 4 },
       daily: { newSubscribers: 2 },
-      mcp: { total: 0, initialize: 0, toolsList: 0, toolsCall: 0, byTool: {} },
+      mcp: { total: 0, initialize: 0, toolsList: 0, toolsCall: 0, byTool: {}, byClient: {}, topQueries: [] },
     });
   });
 
@@ -152,7 +152,7 @@ describe('GET /api/stats/daily 카운트', () => {
       date: '2026-12-09',
       cumulative: { subscribers: 1, activeSubscribers: 1 },
       daily: { newSubscribers: 1 },
-      mcp: { total: 0, initialize: 0, toolsList: 0, toolsCall: 0, byTool: {} },
+      mcp: { total: 0, initialize: 0, toolsList: 0, toolsCall: 0, byTool: {}, byClient: {}, topQueries: [] },
     });
   });
 
@@ -162,7 +162,7 @@ describe('GET /api/stats/daily 카운트', () => {
       date: '2026-12-09',
       cumulative: { subscribers: 0, activeSubscribers: 0 },
       daily: { newSubscribers: 0 },
-      mcp: { total: 0, initialize: 0, toolsList: 0, toolsCall: 0, byTool: {} },
+      mcp: { total: 0, initialize: 0, toolsList: 0, toolsCall: 0, byTool: {}, byClient: {}, topQueries: [] },
     });
   });
 });
