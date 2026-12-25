@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시 서해구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,43 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "산모신생아 건강관리 지원사업을 신청하여 서비스를 완료한 산모"
+  "documents": [
+    "산모신생아 건강관리서비스 본인부담금 지원 신청서 1부",
+    "본인부담금 영수증 1부(카드영수증X, 서비스 제공기관 발급)",
+    "산모 명의 통장사본 1부"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "eligibility": [
+    "인천 서해구에 주민등록을 두고 산모신생아 건강관리 지원사업을 이용한 산모"
+  ],
+  "enrichedHash": "61c4ebc8c9f0447d",
+  "exclusions": [
+    "주소지 이전 시 지원불가",
+    "서비스 종료일 기준 60일 이내 기한 외 신청 시 지원 불가"
+  ],
+  "faq": [
+    {
+      "a": "서비스 종료일 기준 60일 이내에 신청해야 합니다.",
+      "q": "신청 기한은 언제까지인가요?"
+    },
+    {
+      "a": "바우처 제공기관이 발행한 본인부담금 영수증을 제출해야 하며 카드영수증은 인정되지 않습니다.",
+      "q": "영수증 제출 시 주의할 점이 있나요?"
+    },
+    {
+      "a": "신청일 기준 7일 이내 접수여부 안내문자가 발송됩니다.",
+      "q": "신청 후 접수 여부는 어떻게 알 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "a인천서해구산모신생아건강관리본인부담금지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "온라인: 정부24(https://www.gov.kr/) 접속 후 '인천 서해구 본인부담금' 검색하여 신청",
+    "방문: 서해구보건소 1층 모자보건실 내소하여 신청"
   ],
   "id": "gov24-356000000101",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +71,10 @@
   "sourceId": "356000000101",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시 서해구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 산모신생아 건강관리 지원사업 서비스를 받은 산모에게 본인부담금 일부 지원",
-    "신청 기간: 서비스 종료일 기준 60일 이내"
+    "인천광역시 서해구는 산모신생아 건강관리 지원사업 서비스를 완료한 산모에게 본인부담금 일부를 지원합니다.",
+    "신청 기한은 서비스 종료일 기준 60일 이내이며 기한 외 신청 시 지원이 불가합니다.",
+    "정부24 온라인 신청 또는 서해구보건소 1층 모자보건실 방문을 통해 신청할 수 있습니다."
   ],
   "title": "A인천서해구)산모신생아 건강관리 본인부담금 지원",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

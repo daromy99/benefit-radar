@@ -1,10 +1,10 @@
 {
   "agency": "경기도 의왕시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,31 @@
   ],
   "documents": [],
   "eligibility": [
-    "의왕시에 거주하면서 관내 농지에서 수도작 실경작하는 농가(농어업경영체 등록 필수)"
+    "의왕시에 거주하는 농가",
+    "관내 농지에서 수도작을 실경작하는 농가",
+    "농어업경영체 등록 필수"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "1a56722ec49f1719",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "2월 중입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "경기도 의왕시 백운로 23 의왕시 도시농업과에 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "벼못자리상토지원사업",
   "howToApply": [
-    "방문신청"
+    "방문신청: 의왕시 백운로 23 의왕시 도시농업과"
   ],
   "id": "gov24-403000000135",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +61,10 @@
   "sourceId": "403000000135",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 의왕시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 관내 벼 재배 농가에 못자리용 상토 지원",
-    "신청 기간: 2월중"
+    "경기도 의왕시에서 벼 재배 농가를 위한 못자리용 상토 지원사업을 진행합니다.",
+    "의왕시에 거주하며 관내 농지에서 수도작을 실경작하는 농가를 대상으로 합니다.",
+    "신청 기간은 2월 중이며, 의왕시 도시농업과에 방문하여 신청할 수 있습니다."
   ],
   "title": "벼 못자리 상토 지원사업",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

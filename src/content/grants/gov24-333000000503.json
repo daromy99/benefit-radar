@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시 해운대구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,32 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "검정고시 합격축하금 지원신청서",
+    "개인정보이용동의서",
+    "검정고시 합격증서",
+    "가족관계증명서(신청인과 학생의 주소가 다른 경우 및 보호자가 신청할 경우)"
+  ],
   "eligibility": [
     "해운대구에 주민등록이 되어있는 학교 밖 청소년",
-    "9~24세 당해 연도 고졸 검정고시 합격자"
+    "9~24세 당해 연도 고졸 검정고시 합격자",
+    "지원대상자의 부모, 보호자(부모가 아닌 청소년의 양육을 실제 담당하는 자) 또는 본인"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "enrichedHash": "2d53457a106ddb8d",
+  "exclusions": [
+    "당해연도 해운대구 입학지원금 지원대상자 중복수혜 불가"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "학교밖청소년검정고시합격축하금지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "방문접수: 구청(가족복지과 청소년팀), 해운대구학교밖청소년지원센터",
+    "인터넷접수: 해운대구청 홈페이지를 통한 신청"
   ],
   "id": "gov24-333000000503",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +60,10 @@
   "sourceId": "333000000503",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시 해운대구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 해운대구 학교 밖 청소년 검정고시 합격축하금 지원",
-    "신청 기간: 1,2차 검정고시 완료 후 하반기(10~12월)"
+    "해운대구에 주민등록이 되어 있는 9~24세의 당해 연도 고졸 검정고시 합격자를 지원합니다.",
+    "1인당 300천원의 축하금을 부산 지역화폐 '동백전' 카드에 정책지원금으로 지급합니다.",
+    "방문 접수 또는 해운대구청 홈페이지를 통한 인터넷 접수로 신청할 수 있습니다."
   ],
   "title": "해운대구 학교 밖 청소년 검정고시 합격축하금 지원",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

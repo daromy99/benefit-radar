@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시 서구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,20 +20,30 @@
   ],
   "documents": [],
   "eligibility": [
-    "요건 충족 서구 거주자 또는 그 자녀"
+    "요건을 충족하는 서구 거주자 또는 그 자녀",
+    "진학성적(수능/내신) 우수 대학생"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "429db358464fb7bc",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매년 8~9월에 신청할 수 있습니다.",
+      "q": "언제 신청할 수 있나요?"
+    },
+    {
+      "a": "거주지 관할 동 주민센터에 방문하여 신청할 수 있습니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "서구인재육성재단장학금진학",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 동 주민센터에 선발기간 중 방문하여 신청"
   ],
   "id": "gov24-343000000105",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +62,10 @@
   "sourceId": "343000000105",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시 서구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 진학성적(수능/내신) 우수 대학생에게 장학금(학비) 지원",
-    "신청 기간: 매년 8~9월"
+    "대구광역시 서구에서 진학성적 우수 대학생에게 장학금을 지원합니다.",
+    "신청 기간은 매년 8~9월입니다.",
+    "거주지 관할 동 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "서구인재육성재단 장학금(진학)",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

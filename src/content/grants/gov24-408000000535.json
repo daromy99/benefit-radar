@@ -1,10 +1,10 @@
 {
   "agency": "경기도 안성시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "농업경영체등록 농업인 또는 농업법인(경기도내 거주, 안성에서 경작)"
+  "documents": [
+    "환경친화형 농자재 지원 사업신청서",
+    "견적서",
+    "농업경영체등록확인서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "농업경영체등록 농업인 또는 농업법인",
+    "경기도내 거주",
+    "안성에서 경작"
+  ],
+  "enrichedHash": "e581e4c2ca58f92c",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "환경친화형농자재지원",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 읍·면·동 행정복지센터 방문"
   ],
   "id": "gov24-408000000535",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +56,10 @@
   "sourceId": "408000000535",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 안성시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 환경친화형 농자재지원(생분해성필름, 잡초매트 지원)",
-    "신청 기간: ’25.12.29.~ ’26.1.28."
+    "경기도 안성시에서 환경친화형 농자재 지원 사업을 진행합니다.",
+    "생분해성필름과 잡초매트 지원을 내용으로 합니다.",
+    "신청 기간은 '25.12.29.부터 '26.1.28.까지입니다."
   ],
   "title": "환경친화형 농자재 지원",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

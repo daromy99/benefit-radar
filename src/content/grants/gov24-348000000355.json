@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시 달성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,23 @@
   ],
   "documents": [],
   "eligibility": [
-    "농업인"
+    "농업인",
+    "달성군 관내에 주소지를 두고 실제 거주하는 자",
+    "사업대상 읍·면 농지에서 시설원예작물을 재배하는 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4a5f760be7fad1ea",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "시설원예친환경농자재지원",
   "howToApply": [
-    "방문신청"
+    "관내 읍면 주민센터에 방문",
+    "사업신청서 작성 제출"
   ],
   "id": "gov24-348000000355",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "348000000355",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시 달성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 달성군 관내에 주소지를 두고 실제 거주하면서 사업대상 읍·면 농지에서 시설원예작물을 재배하는 농업인에게 시설원예 친환경농자재 지원",
-    "신청 기간: 매년 공고기간(1~2월) 내 신청"
+    "대구광역시 달성군에서 시설원예작물을 재배하는 농업인을 대상으로 시설원예 친환경농자재를 지원합니다.",
+    "매년 1월에서 2월 사이의 공고 기간 내에 방문하여 신청할 수 있습니다.",
+    "군비 60%와 자부담 40%로 구성되며, 1동당 60천원으로 최대 30동까지 지원합니다."
   ],
   "title": "시설원예 친환경농자재 지원",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시 서해구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,22 +20,36 @@
     "cash",
     "startup"
   ],
-  "documents": [],
-  "eligibility": [
-    "인천 거주하는 청년 중 예비 창업가, 3년미만 초기창업가"
+  "documents": [
+    "입주신청서",
+    "사업계획서",
+    "서약서 및 신분증 사본 각1부",
+    "개인정보 수집이용제공 동의서",
+    "공고일 이후 국세 및 지방세 완납증명서",
+    "공고일 이후 주민등록초본",
+    "공고일 이후 발급 신용정보 조회서(신용불량 확인)",
+    "사업자등록증 또는 법인등기부등본 (대상자)",
+    "공고일 이후 발급 4대보험 가입자 명부 (대상자)",
+    "전년도 재무상태표 (대상자)",
+    "공고일 이후 발급한 폐업사실증명서(최근3년간, 재도약 가점 대상자) (대상자)",
+    "특허, 실용신안 등 각종 증빙서류 각 1부 (해당자)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "인천 거주하는 청년 중 예비 창업가",
+    "인천 거주하는 청년 중 3년미만 초기창업가"
+  ],
+  "enrichedHash": "57407108566a62bf",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청년e음청년스타트업지원사업",
   "howToApply": [
-    "방문신청||직접입력"
+    "담당자 메일 신청(공고문 기재)"
   ],
   "id": "gov24-356100000005",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +68,10 @@
   "sourceId": "356100000005",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시 서해구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 창업공간(인천광역시 서구 정서진 여객터미널) 1년 제공 ( 1년 연장 가능)",
-    "신청 기간: 접수기관 별 상이"
+    "인천광역시 서해구에서 청년스타트업 지원사업을 진행합니다.",
+    "인천에 거주하는 예비 및 3년 미만 초기 창업가에게 창업공간 등을 지원합니다.",
+    "신청 기간은 접수기관 별로 다릅니다."
   ],
   "title": "청년e음 청년스타트업 지원사업",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

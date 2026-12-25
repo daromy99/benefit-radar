@@ -1,10 +1,10 @@
 {
   "agency": "경기도 연천군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "저소득 국가유공자"
+  "documents": [
+    "별도의 구비서류 없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "저소득 국가유공자",
+    "저소득 보훈 단체 회원"
+  ],
+  "enrichedHash": "6c687a83d8575027",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "신청은 불필요하며, 각 보훈단체에서 추천을 받아 진행됩니다.",
+      "q": "직접 신청을 해야 하나요?"
+    },
+    {
+      "a": "설과 추석 명절 전 저소득 보훈 단체 회원에게 현금 5만원을 지원합니다.",
+      "q": "얼마를 지원받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득보훈회원위문설추석",
   "howToApply": [
-    "신청불필요"
+    "신청 불필요",
+    "각 보훈단체에서 추천",
+    "복지정책과에서 직접 중복여부 및 저소득 여부 확인 후 지급"
   ],
   "id": "gov24-414000000102",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "414000000102",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 연천군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ (설,추석) 저소득 보훈 단체 회원 현금 5만원 지원",
-    "신청 기간: 설, 추석 명절전"
+    "경기도 연천군에서 저소득 보훈회원을 대상으로 설과 추석 명절에 현금 5만 원을 지원합니다.",
+    "지원대상은 저소득 국가유공자이며 별도의 개별 신청은 불필요합니다.",
+    "각 보훈단체로부터 추천을 받은 후 복지정책과에서 중복 여부와 저소득 여부를 확인하여 지급합니다."
   ],
   "title": "저소득 보훈회원 위문(설, 추석)",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

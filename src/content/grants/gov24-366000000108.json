@@ -1,10 +1,10 @@
 {
   "agency": "대전광역시 서구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,27 @@
   "eligibility": [
     "공고일 기준 1년 이내 국제 및 전국대회 3위 이내 성적을 거둔 고등·대학생"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "314815801567f549",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "고등학생 100만원, 대학생 150만원입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "매년 10~11월 중에 신청할 수 있습니다.",
+      "q": "신청은 언제 할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "고등대학생장학금예체능특기생",
   "howToApply": [
-    "직접입력"
+    "학교별 취합신청을 통해 우편신청"
   ],
   "id": "gov24-366000000108",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +59,10 @@
   "sourceId": "366000000108",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대전광역시 서구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 예능, 체육, 과학, 문학 등의 분야 우수성적 장학금 지급",
-    "신청 기간: 매년 10~11월 중"
+    "대전 서구는 예체능 등 우수성적을 거둔 학생을 대상으로 장학금을 지급합니다.",
+    "신청 기간은 매년 10~11월 중이며, 우편으로 신청할 수 있습니다.",
+    "고등학생은 100만 원, 대학생은 150만 원이 지원됩니다."
   ],
   "title": "대전 서구 고등·대학생 장학금(예체능 특기생)",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

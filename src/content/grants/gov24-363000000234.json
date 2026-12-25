@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 광산구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,22 +18,31 @@
   ],
   "documents": [],
   "eligibility": [
-    "광산구에 주민등록을 둔 시민(등록 외국인 포함)",
-    "광산구 시민 자동 가입(전출 시 자동 탈퇴)",
+    "광산구에 주민등록을 둔 시민(등록 외국인 포함)"
+  ],
+  "enrichedHash": "c4bb68ee2284b62f",
+  "exclusions": [
     "15세 미만인 경우 사망담보 제외(상법 제732조)"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "광산구에 주민등록을 둔 시민(등록 외국인 포함)은 자동 가입되며 전출 시 자동 탈퇴됩니다.",
+      "q": "시민안전보험에 가입하려면 어떻게 해야 하나요?"
+    },
+    {
+      "a": "사고 발생 3년 이내에 보험사(1522-3556)로 직접 청구해야 합니다.",
+      "q": "보험 청구는 언제까지 해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "시민안전보험",
   "howToApply": [
-    "직접입력"
+    "사고 발생 3년 이내 보험사 직접 청구 (1522-3556)"
   ],
   "id": "gov24-363000000234",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +61,10 @@
   "sourceId": "363000000234",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 광산구에서 안내하는 지원사업입니다.",
-    "지원 내용: 8개 보장항목 / 보장금액",
-    "신청 기간: 사고 발생 3년 이내 보험사 직접 청구"
+    "광산구에 주민등록을 둔 시민과 등록 외국인은 별도의 절차 없이 시민안전보험에 자동 가입됩니다.",
+    "온열질환 진단비와 상해 사망, 후유장해 등 8개 보장항목에 대한 지원을 받을 수 있습니다.",
+    "사고 발생 3년 이내에 보험사에 직접 청구하여야 합니다."
   ],
   "title": "광산구 시민안전보험",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

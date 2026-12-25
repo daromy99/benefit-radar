@@ -1,10 +1,10 @@
 {
   "agency": "경기도 군포시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "보험금 청구서",
+    "개인(신용)정보처리동의서",
+    "주민등록등본(초본) 등",
+    "통장 사본",
+    "신분증 사본",
+    "보장항목별 기타필요서류"
+  ],
   "eligibility": [
     "군포시민(등록 외국인 포함)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "30396762ff18b024",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "사고 발생일로부터 3년간 신청 가능합니다.",
+      "q": "신청 기간은 언제까지인가요?"
+    },
+    {
+      "a": "보장항목별로 상이하여 콜센터(1522-3556)로 문의해야 합니다.",
+      "q": "기타 필요 서류는 어떻게 알 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "시민안전보험",
   "howToApply": [
-    "방문신청||직접입력"
+    "방문신청 및 보험사(콜센터: 1522-3556) 신청"
   ],
   "id": "gov24-402000000127",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +66,10 @@
   "sourceId": "402000000127",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 군포시에서 안내하는 지원사업입니다.",
-    "지원 내용: 군포시민이 자연재해(일사병,열사병 포함)로 인해 사망한 경우(만15세 미민자 제외) 1500",
-    "신청 기간: 사고 발생일로부터 3년간 신청 가능"
+    "군포시민과 등록 외국인을 대상으로 다양한 사고 및 재해 피해를 지원하는 시민안전보험입니다.",
+    "사고 발생일로부터 3년간 신청이 가능하며, 보장 항목에 따라 사망, 후유장애, 수술비 등을 지원합니다.",
+    "방문 신청 및 보험사 콜센터를 통해 신청할 수 있으며, 자세한 서류는 콜센터 문의가 필요합니다."
   ],
   "title": "군포시 시민안전보험",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

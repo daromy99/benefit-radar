@@ -1,10 +1,10 @@
 {
   "agency": "대전광역시 서구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,22 +20,34 @@
   ],
   "documents": [],
   "eligibility": [
-    "(고등학생) 공고일 기준 1년 성적이 상위 6등급 이상인 자",
-    "(대학생) 공고일 기준 1년 성적이 B학점 이상인 자",
-    "(가정형편) 수급자 단계별, 그 밖에 국민건강보험료 납부액 기준"
+    "중위소득 100% 이하의 소상공인 가정 자녀",
+    "고등학생: 공고일 기준 1년 성적이 상위 6등급 이상인 자",
+    "대학생: 공고일 기준 1년 성적이 B학점 이상인 자",
+    "가정형편: 수급자 단계별, 그 밖에 국민건강보험료 납부액 기준 충족 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "13ff7d20a31c3748",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "고등학생은 100만원, 대학생은 150만원을 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "매년 10~11월 중에 신청할 수 있습니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "고등대학생장학금소상공인",
   "howToApply": [
-    "직접입력"
+    "우편신청으로 진행합니다.",
+    "고등학생은 학교별 취합신청을 통해 진행합니다.",
+    "대학생은 학교별 취합신청을 통해 진행합니다."
   ],
   "id": "gov24-366000000127",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +66,10 @@
   "sourceId": "366000000127",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대전광역시 서구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 중위소득 100% 이하의 소상공인 가정 자녀로 가정형편, 학업성적 등을 종합적으로 고려하여 지급",
-    "신청 기간: 매년 10~11월 중"
+    "대전광역시 서구에서 소상공인 가정 자녀를 위한 고등·대학생 장학금을 지원합니다.",
+    "중위소득 100% 이하의 가정형편과 학업성적 등을 종합적으로 고려하여 지급합니다.",
+    "매년 10~11월 중에 신청을 받습니다."
   ],
   "title": "대전 서구 고등 ·대학생 장학금(소상공인)",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

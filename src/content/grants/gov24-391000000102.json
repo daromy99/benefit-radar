@@ -1,10 +1,10 @@
 {
   "agency": "경기도 평택시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,27 @@
   "eligibility": [
     "축산도우미(헬퍼)를 구성하여 운영중인 관내 축산단체"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "1d641aa5c2e7ca82",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매년 1월에 신청하실 수 있습니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "방문 신청을 통해 접수할 수 있습니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "축산도우미지원",
   "howToApply": [
-    "방문신청"
+    "관할 기관에 방문하여 신청"
   ],
   "id": "gov24-391000000102",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +59,10 @@
   "sourceId": "391000000102",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 평택시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 축산단체에 축산도우미 고용비용의 일부 지원",
-    "신청 기간: 매년 1월"
+    "경기도 평택시는 축산단체를 대상으로 축산도우미 고용 비용의 일부를 지원합니다.",
+    "신청 기간은 매년 1월이며, 방문 신청 방식으로 접수합니다.",
+    "정확한 지원 금액과 세부 조건은 공식 공고에서 최종 확인이 필요합니다."
   ],
   "title": "축산도우미 지원",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

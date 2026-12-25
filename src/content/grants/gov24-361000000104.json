@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 남구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "당해년도 기준중위소득 50%이하의 소득가구의 고등학교 재학 중인 자"
+  "documents": [
+    "통장사본",
+    "성적증명서",
+    "신분증"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "당해년도 기준중위소득 50% 이하의 소득가구의 고등학교 재학 중인 자",
+    "남구에 거주하는 저소득 주민 자녀 중 학업성적이 우수하고 품행 등이 다른 학생의 귀감이 되는 고등학생",
+    "동장이 추천한 사람"
+  ],
+  "enrichedHash": "0ceacf913358349b",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득주민자녀장학금",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터에 방문하여 신청"
   ],
   "id": "gov24-361000000104",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +58,10 @@
   "sourceId": "361000000104",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 남구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 남구에 거주하는 저소득(기준중위소득 50%이하 가구) 주민 자녀 중 학업성적이 우수하고 품행 등이 다른 학생의 귀감이 되는 고등학생으로 동장이 추천한 사람으로, 생활실태, 성적 등을 고려하여 지급",
-    "신청 기간: 하반기"
+    "전남광주통합특별시 남구에서 저소득주민 자녀 장학금 지원 사업의 하반기 신청을 받습니다.",
+    "당해년도 기준중위소득 50% 이하의 소득가구 중 고등학교에 재학 중인 자녀를 대상으로 합니다.",
+    "거주지 관할 읍면동 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "저소득주민 자녀 장학금",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

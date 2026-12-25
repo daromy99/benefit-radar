@@ -1,10 +1,10 @@
 {
   "agency": "재단법인안산인재육성재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,30 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "대부고에 재학중인 학생"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "ac997097b1b3a484",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "개별접수는 불가하며 추천권자인 학교장을 통한 접수만 가능합니다.",
+      "q": "개별 접수가 가능한가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "안산사랑장학금",
   "howToApply": [
-    "방문신청||직접입력"
+    "방문 신청 (안산인재육성재단)",
+    "개별접수 불가하며 추천권자인 학교장을 통한 접수"
   ],
   "id": "gov24-393000000131",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +58,10 @@
   "sourceId": "393000000131",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "재단법인안산인재육성재단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 대부고에 재학중인 학생에 대한 장학금 지원(50만원)",
-    "신청 기간: 접수기관 별 상이"
+    "안산사랑장학금은 대부고에 재학 중인 학생을 대상으로 장학금을 지원하는 사업입니다.",
+    "지원 금액은 50만원이며, 신청 기간은 접수기관 별로 다릅니다.",
+    "개별 접수는 불가하고 추천권자인 학교장을 통해 신청해야 합니다."
   ],
   "title": "안산사랑장학금",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경기도 의정부시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "100세 생신축하금 지급신청서",
+    "위임장(대리신청시)",
+    "신분증(대리인 포함)",
+    "급여통장",
+    "가족관계증명서, 등본 등"
+  ],
   "eligibility": [
     "1년 이상 시에 주민등록을 두고 실제 거주하는 만 100세의 노인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "06b65788bfbfbd3f",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "100세생신축하금지급",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 주민센터에 방문하여 신청"
   ],
   "id": "gov24-382000000141",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +58,10 @@
   "sourceId": "382000000141",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 의정부시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 만 100세 도래 어르신에게 생신축하금 지역화폐 및 현금 각 50만원씩 1회 총 100만원 지급",
-    "신청 기간: 만 100세에 이르는 날이 속한 달"
+    "경기도 의정부시에서 만 100세 도래 어르신에게 생신축하금을 지급합니다.",
+    "지원 금액은 지역화폐와 현금 각 50만 원씩 1회 총 100만 원입니다.",
+    "거주지 관할 주민센터를 방문하여 신청할 수 있습니다."
   ],
   "title": "100세 생신 축하금 지급",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

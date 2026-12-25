@@ -1,10 +1,10 @@
 {
   "agency": "경기도 광명시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,25 +16,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "O 지급대상 농업인",
-    "｢농업경영체육성법｣ 제4조제1항제1호에 따라 농업경영정보를 등록한 농업인 및 농업법인",
-    "지급대상 농업인은 지급대상 농지 1천㎡ 이상(폐경 및 휴경 제외)에서 농업에 종사하여야 함",
-    "｢농업농촌 및 식품산업 기본법｣ 제3조제5호의 농촌 외의 지역에서 주소 또는 주된 사무소를 둔 자는 ｢농업농촌공익직불법｣ 시행령 제5조에 따른 ’농업을 주업으로 하는 자‘의 요건에 충족하여야 함"
+  "documents": [
+    "신분증"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "｢농업경영체육성법｣ 제4조제1항제1호에 따라 농업경영정보를 등록한 농업인 및 농업법인",
+    "지급대상 농지 1천㎡ 이상(폐경 및 휴경 제외)에서 농업에 종사하는 자",
+    "｢농업농촌 및 식품산업 기본법｣ 제3조제5호의 농촌 외의 지역에서 주소 또는 주된 사무소를 둔 자는 ｢농업농촌공익직불법｣ 시행령 제5조에 따른 ’농업을 주업으로 하는 자‘의 요건 충족"
+  ],
+  "enrichedHash": "b67f6af7bde23bd8",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "공익직불금면적직불금지급",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "광명시청 도시농업과 방문신청",
+    "농업e지에서 온라인 신청"
   ],
   "id": "gov24-390000000123",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +55,10 @@
   "sourceId": "390000000123",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 광명시에서 안내하는 지원사업입니다.",
-    "지원 내용: O 지급농지",
-    "신청 기간: 3~4월 중"
+    "경기도 광명시에서 공익직불금(면적직불금 지급) 사업을 3~4월 중에 신청받습니다.",
+    "농업경영정보를 등록하고 일정 요건을 갖춘 농업인과 농업법인이 지원 대상입니다.",
+    "광명시청 도시농업과를 방문하거나 농업e지에서 온라인으로 신청할 수 있습니다."
   ],
   "title": "공익직불금(면적직불금 지급)",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

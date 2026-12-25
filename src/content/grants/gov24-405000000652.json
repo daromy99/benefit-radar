@@ -1,10 +1,10 @@
 {
   "agency": "경기도 용인시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -19,20 +19,31 @@
   ],
   "documents": [],
   "eligibility": [
-    "공고일 현재 용인시에 2년이상 계속해서 주민등록을 두고있는 시민, 그 직계비속 중 대학생 연합기숙사에 입사중인 한국장학재단 소득분위 8구간 이내 인 학생"
+    "공고일 현재 용인시에 2년 이상 계속해서 주민등록을 두고 있는 시민 또는 그 직계비속 중 대학생 연합기숙사에 입사 중인 학생",
+    "한국장학재단 소득분위 8구간 이내인 학생"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "8938308d93c94564",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "2월 말 공고(내용 및 신청기간) 확인 후 신청서를 작성하여 용인시 장학재단에 방문하여 제출합니다.",
+      "q": "신청은 어떻게 하나요?"
+    },
+    {
+      "a": "공고일 현재 용인시에 2년 이상 계속해서 주민등록을 두고 있는 시민 또는 그 직계비속 중 대학생 연합기숙사에 입사 중인 한국장학재단 소득분위 8구간 이내인 학생입니다.",
+      "q": "지원 대상 자격은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장학재단장학금주거",
   "howToApply": [
-    "방문신청"
+    "2월 말 공고 내용 및 신청기간 확인",
+    "신청서 작성 후 용인시 장학재단에 방문 제출"
   ],
   "id": "gov24-405000000652",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +62,10 @@
   "sourceId": "405000000652",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 용인시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 대학생연합기숙사 거주 학생 장학금 지원",
-    "신청 기간: 2월 말 공고(내용 및 신청기간) 확인 후 방문 신청"
+    "대학생연합기숙사에 거주하는 대학생을 대상으로 장학금을 지원합니다.",
+    "공고일 현재 용인시에 2년 이상 계속 거주 중인 시민 또는 그 직계비속이 대상입니다.",
+    "한국장학재단 소득분위 8구간 이내여야 하며 2월 말 공고 확인 후 방문 신청합니다."
   ],
   "title": "장학재단 장학금(주거)",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

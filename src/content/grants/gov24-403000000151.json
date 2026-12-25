@@ -1,10 +1,10 @@
 {
   "agency": "경기도 의왕시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "부 또는 모가 출산일 이전부터 6개월 이상 시에 주민등록이 되어 있고 출생신고를 한 출산가정"
+  "documents": [
+    "신분증",
+    "출생증명서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "부 또는 모가 출산일 이전부터 6개월 이상 의왕시에 주민등록이 되어 있는 경우",
+    "출생신고를 한 출산가정"
+  ],
+  "enrichedHash": "0ec1077f834abf7d",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "출산일로부터 1년 이내에 신청하셔야 합니다.",
+      "q": "신청 기간은 언제까지인가요?"
+    },
+    {
+      "a": "산모 1인당 현금 50만원을 지원합니다.",
+      "q": "얼마를 지원받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "산후조리비지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청: 주소지 관할 주민센터",
+    "온라인 신청: 정부24(www.gov.kr)"
   ],
   "id": "gov24-403000000151",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +66,10 @@
   "sourceId": "403000000151",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 의왕시에서 안내하는 지원사업입니다.",
-    "지원 내용: 산모 1인당 현금 50만원 지원",
-    "신청 기간: 출산일로부터 1년 이내"
+    "의왕시에서 산모 1인당 현금 50만원을 지원하는 산후조리비 지원 사업을 안내합니다.",
+    "출산일로부터 1년 이내에 신청할 수 있습니다.",
+    "방문 또는 온라인(정부24)을 통해 신청 가능합니다."
   ],
   "title": "의왕시 산후조리비 지원",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

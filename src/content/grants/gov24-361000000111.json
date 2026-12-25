@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 남구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,25 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "3세대 효도가정"
+  "documents": [
+    "신분증",
+    "통장"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "신청일 기준 5년 이상 계속하여 주민등록을 두고 실제 거주하는 만 80세 이상 3세대 효도가정"
+  ],
+  "enrichedHash": "70d5c4f2c7987c6f",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장수효도수당",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "관할 동 행정복지센터에 방문 신청"
   ],
   "id": "gov24-361000000111",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "361000000111",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 남구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 신청일 기준 5년 이상 계속하여 주민등록을 두고 실제 거주하는 만 80세 이상 3세대 효도가정에 지급",
-    "신청 기간: 상반기(6월 초), 하반기(12월 초)"
+    "전남광주통합특별시 남구에서 3세대 효도가정을 대상으로 장수효도수당을 지원합니다.",
+    "신청 기간은 상반기 6월 초와 하반기 12월 초입니다.",
+    "관할 동 행정복지센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "장수효도수당",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

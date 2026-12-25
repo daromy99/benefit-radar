@@ -1,10 +1,10 @@
 {
   "agency": "경기도 평택시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,34 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "국가보훈대상자 유가족"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "국가보훈대상자 유가족",
+    "2024년 1월 1일 이후 사망하여 사망위로금을 신청한 사람부터 적용"
+  ],
+  "enrichedHash": "c5115fbe2fc032e7",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "유가족에게 30만원을 1회 지원합니다.",
+      "q": "지원금액은 얼마인가요?"
+    },
+    {
+      "a": "사망일로부터 1년 이내에 신청해야 합니다.",
+      "q": "신청 기간은 언제까지인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국가보훈대상자사망위로금지원",
   "howToApply": [
-    "방문신청"
+    "관할 주민센터 방문 신청"
   ],
   "id": "gov24-391000000146",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +62,10 @@
   "sourceId": "391000000146",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 평택시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 국가보훈대상자 사망 시 유가족에게 30만원 지원(1회)",
-    "신청 기간: 사망일로부터 1년이내"
+    "경기도 평택시에서 국가보훈대상자 사망 시 유가족에게 30만원의 위로금을 1회 지원합니다.",
+    "신청 기간은 사망일로부터 1년 이내입니다.",
+    "관할 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "국가보훈대상자 사망위로금 지원",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

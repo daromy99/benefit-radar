@@ -1,10 +1,10 @@
 {
   "agency": "경기도 안성시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "APC 등 생산자단체와 계약재배하는 과수재배농가"
+  "documents": [
+    "과수 계약재배 출하비 지원신청서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "APC 등 생산자단체와 계약재배하는 과수재배농가",
+    "생산자단체와 계약을 통해 공동선별, 포장, 규격출하, 판매 등을 실시하는 도내 과수생산 농업인"
+  ],
+  "enrichedHash": "b1d205489a476c4d",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "도 확정내시 후 사업신청(평균 4~5월)으로 진행됩니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "시군구 관할 농업기술센터를 통해 방문 신청하거나 안성원예농협, 양성농협 등 공동출하, 주관 농협에 사업 신청할 수 있습니다.",
+      "q": "어디로 신청해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "과수계약재배출하비지원",
   "howToApply": [
-    "방문신청||직접입력"
+    "지원신청서를 작성하여 안성원예농협, 양성농협 등 공동출하, 주관 농협에 사업 신청",
+    "해당 농협에서 대상자를 취합하여 일괄신청",
+    "시군구 관할 농업기술센터 방문 신청"
   ],
   "id": "gov24-408000000542",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "408000000542",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 안성시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 생산자단체(APC 등)와 계약을 통해 공동선별, 포장, 규격출하, 판매 등을 실시하는 도내 과수생산 농업인에게 과수 계약재배 출하비 지원",
-    "신청 기간: 도 확정내시 후 사업신청 (평균4~5월)"
+    "안성시는 APC 등 생산자단체와 계약을 맺고 공동선별, 포장, 규격출하, 판매 등을 하는 도내 과수생산 농업인을 지원합니다.",
+    "신청 기간은 도 확정내시 후 사업신청으로 평균 4~5월에 진행됩니다.",
+    "방문 신청을 통해 관할 농업기술센터 또는 주관 농협에 접수할 수 있습니다."
   ],
   "title": "과수계약재배 출하비 지원",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

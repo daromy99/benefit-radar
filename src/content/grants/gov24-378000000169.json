@@ -1,10 +1,10 @@
 {
   "agency": "경기도 성남시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "참가신청서",
+    "사업자등록증",
+    "중소기업확인서",
+    "전년도수출실적증명서 등"
+  ],
   "eligibility": [
     "관내 본사 또는 공장 소재 중소기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "9eda032242384919",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상하반기(3월, 7월) 접수입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "부스임차료 및 기본장치비, 전시회 참가비 최대 5,000천원을 지원받을 수 있습니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "해외전시회개별참가지원",
   "howToApply": [
-    "방문신청"
+    "방문, 우편 또는 이메일 신청"
   ],
   "id": "gov24-378000000169",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +66,10 @@
   "sourceId": "378000000169",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 성남시에서 안내하는 지원사업입니다.",
-    "지원 내용: -지원기간: 연중",
-    "신청 기간: 상하반기(3월, 7월) 접수"
+    "성남시는 관내 중소기업을 대상으로 해외전시회 개별참가 지원사업을 진행합니다.",
+    "지원 내용으로 부스임차료, 기본장치비, 전시회 참가비 최대 5,000천원을 지원합니다.",
+    "신청 기간은 상하반기(3월, 7월)이며, 방문, 우편 또는 이메일로 접수할 수 있습니다."
   ],
   "title": "해외전시회 개별참가 지원",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

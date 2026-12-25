@@ -1,10 +1,10 @@
 {
   "agency": "경기도 과천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,24 +17,31 @@
     "cash",
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "입학일 현재 과천시에 주민등록이 되어있는 대안교육기관 및 타시도 소재 중·고등학교 신입생에게 단체복(교복)구입비 40만원 이내 현금 지원",
-    "단체복(교복) : 학교에서 교칙 등으로 규정한 동·하복, 생활복, 체육복 등",
-    "타 시도 교복지원(입학준비금 포함) 사업 및 다른 법령에 따라 지원받은 경우, 일부 지원 가능"
+  "documents": [
+    "주민등록초본(행정정보공동이용 미연계시)",
+    "재학증명서",
+    "교육과정 확인서류(대안교육기관만 해당)",
+    "교복(단체복) 착용규정",
+    "구매내역(품목·금액)이 적힌 영수증",
+    "통장사본",
+    "주민등록 등본(공무원 확인 가능서류, 행정정보 공동이용 연계시)",
+    "주민등록 초본(공무원 확인 가능서류, 행정정보 공동이용 연계시)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "입학일 현재 과천시에 주민등록이 되어있는 대안교육기관 및 타시도 소재 중·고등학교 신입생"
+  ],
+  "enrichedHash": "d169fd47adf52df9",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "대안교육기관및타시도중고등학교신입생교복지원",
   "howToApply": [
-    "기타 온라인신청"
+    "경기민원24 사이트를 통한 온라인신청"
   ],
   "id": "gov24-397000000101",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +60,10 @@
   "sourceId": "397000000101",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 과천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 입학일 현재 과천시에 주민등록이 되어있는 대안교육기관 및 타시도 소재 중·고등학교 신입생에게 교복구입비 40만원 이내 현금 지원",
-    "신청 기간: 2026.3. ~12.11."
+    "과천시는 대안교육기관 및 타시도 중·고등학교 신입생에게 교복구입비를 지원합니다.",
+    "입학일 현재 과천시에 주민등록이 되어 있는 학생이 지원 대상입니다.",
+    "교복구입비는 40만원 이내로 현금 지원됩니다."
   ],
   "title": "대안교육기관 및 타시도 중·고등학교 신입생 교복 지원",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시 기장군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,23 @@
   "eligibility": [
     "관내 미역, 다시마 양식 어업인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c335ad7c44303ff4",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "기장군 공고문에서 확인(보통 3~4월)",
+      "q": "신청기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "양식어장로프지원",
   "howToApply": [
-    "방문신청"
+    "시군구 담당부서 방문 신청"
   ],
   "id": "gov24-340000000109",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +55,10 @@
   "sourceId": "340000000109",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시 기장군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 사업목적 : 기장 미역·다시마 생산기반시설 지원",
-    "신청 기간: 기장군 공고문에서 확인(보통 3~4월)"
+    "기장 미역 및 다시마 생산기반시설을 지원하는 양식어장 로프 지원 사업입니다.",
+    "관내 미역과 다시마 양식 어업인을 대상으로 양식어장 로프 구입비 일부를 지원합니다.",
+    "신청은 담당부서를 직접 방문하여 진행할 수 있습니다."
   ],
   "title": "양식어장 로프 지원",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

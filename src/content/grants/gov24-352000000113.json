@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시 연수구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "장학금 지원 사업 : 초,중,고등학생 및 대학생(분야별 상이)"
+  "documents": [
+    "장학생 신청서 및 추천서 등(공고문 참고)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "초,중,고등학생 및 대학생(분야별 상이)"
+  ],
+  "enrichedHash": "61f680656916460c",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "재연수큰재장학재단장학생선발",
   "howToApply": [
-    "방문신청||직접입력"
+    "제출서류 접수",
+    "서류심사",
+    "최종 선발 (연수큰재(다년간)은 면접심사 별도 실시)"
   ],
   "id": "gov24-352000000113",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +54,10 @@
   "sourceId": "352000000113",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시 연수구에서 안내하는 지원사업입니다.",
-    "지원 내용: ❍ 장학금 지원 사업 , 장학사업 프로그램 운영",
-    "신청 기간: 공고문 일정에 따름"
+    "인천광역시 연수구에서 (재)연수큰재장학재단 장학생을 선발합니다.",
+    "초·중·고등학생 및 대학생을 대상으로 장학금 지원 사업 및 장학사업 프로그램을 운영합니다.",
+    "자세한 일정, 금액, 구비서류 등은 사업 공고 시 공고문을 참고해야 합니다."
   ],
   "title": "(재)연수큰재장학재단 장학생 선발",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

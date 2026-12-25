@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시 달성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "출생일 기준 부 또는 모가 달성군에 주민등록을 두고 거주하는 출산가정(출생아의 최초 주민등록지가 달성군)"
+  "documents": [
+    "출산서비스 통합처리신청서",
+    "신청인 신분증",
+    "통장사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "출생일 기준 부 또는 모가 달성군에 주민등록을 두고 거주하는 출산가정",
+    "출생아의 최초 주민등록지가 달성군인 경우"
+  ],
+  "enrichedHash": "c98982551b72cc4f",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출산축하금지원",
   "howToApply": [
-    "방문신청"
+    "출생신고 시 관할 읍면동 주민센터에 방문 신청",
+    "정부24(www.gov.kr)를 통한 온라인 신청"
   ],
   "id": "gov24-348000000341",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +58,10 @@
   "sourceId": "348000000341",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시 달성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 대상: 출생일 기준 부 또는 모가 달성군에 주민등록을 두고 거주하는 출산가정",
-    "신청 기간: 출생일로부터 1년 이내"
+    "대구광역시 달성군은 출산가정을 대상으로 출산축하금을 지원합니다.",
+    "출생일 기준 부 또는 모가 달성군에 주민등록을 두고 거주해야 하며, 출생아의 최초 주민등록지가 달성군이어야 합니다.",
+    "신청 기간은 출생일로부터 1년 이내입니다."
   ],
   "title": "출산축하금 지원",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

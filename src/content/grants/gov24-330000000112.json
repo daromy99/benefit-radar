@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시 동래구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,33 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "장학생 신청서",
+    "장학생 추천서(지도교수)",
+    "성적증명서(최근 2학기)",
+    "주민등록등본 1부(전입일 표시)",
+    "전(월)세 계약서(해당자만)"
+  ],
   "eligibility": [
     "신청일 기준으로 온천1동에 1년 이상 주민등록이 되어있으며 사실상 거주하고 있는 대학생"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "8fa75e168de406d0",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "2월 중 (변동가능)입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "온천1동새마을장학회장학금지원",
   "howToApply": [
-    "방문신청"
+    "온천1동 행정복지센터 방문 신청"
   ],
   "id": "gov24-330000000112",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +61,10 @@
   "sourceId": "330000000112",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시 동래구에서 안내하는 지원사업입니다.",
-    "지원 내용: 지역교육 발전과 우수인재 양성을 위한 밑거름으로 삼아 지역발전을 도모하고자, 장래가 촉망되는 관내 거주하는 장학생을 선발하여 장학금 지급",
-    "신청 기간: 2월 중 (변동가능)"
+    "부산광역시 동래구 온천1동새마을장학회에서 장학금 지원 사업을 진행합니다.",
+    "신청일 기준 온천1동에 1년 이상 주민등록을 두고 거주하는 대학생이 신청할 수 있습니다.",
+    "장학생 신청서, 추천서, 성적증명서 등을 구비하여 온천1동 행정복지센터에 방문하여 신청합니다."
   ],
   "title": "온천1동새마을장학회 장학금 지원",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

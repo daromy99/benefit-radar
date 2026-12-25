@@ -1,10 +1,10 @@
 {
   "agency": "경기도 안성시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "장학금 신청서(별지 1호 서식)[개인정보 수집·이용 동의서 포함] 1부",
+    "재학증명서 1부",
+    "보호자 주민등록 초본(주소이력 포함) 1부",
+    "보호자와 장학생 관계 증명 서류(가족관계증명서 등) 1부"
+  ],
   "eligibility": [
     "환경기초시설 착공일자 이전부터 해당마을에 거주하고 주민등록이 되어있는 자의 자녀 또는 가족"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "3cea40ed9140b249",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "환경기초시설설치주변마을주민자녀장학금",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 읍·면·동 주민센터 방문"
   ],
   "id": "gov24-408000000549",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +57,10 @@
   "sourceId": "408000000549",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 안성시에서 안내하는 지원사업입니다.",
-    "지원 내용: 장학금 300,000~1,000,000(위원회 의결)",
-    "신청 기간: 매년 3분기 중 신청"
+    "경기도 안성시에서 환경기초시설 설치 주변마을 주민자녀 장학금 지원사업을 안내합니다.",
+    "신청 기간은 매년 3분기 중 신청입니다.",
+    "장학금은 위원회 의결을 거쳐 300,000~1,000,000으로 지원됩니다."
   ],
   "title": "환경기초시설 설치 주변마을 주민자녀 장학금",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

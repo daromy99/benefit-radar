@@ -1,10 +1,10 @@
 {
   "agency": "대전광역시 서구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,21 +18,24 @@
   ],
   "documents": [],
   "eligibility": [
-    "(고등학생) 공고일 기준 1년 성적이 상위 5등급 이상인 자",
-    "(대학생) 공고일 기준 1년 성적이 B학점 이상인 자"
+    "우수자원봉사자증(연 150시간 이상)을 발급받은 봉사자 및 우수자원봉사자의 자녀",
+    "고등학생: 공고일 기준 1년 성적이 상위 5등급 이상인 자",
+    "대학생: 공고일 기준 1년 성적이 B학점 이상인 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4fd2064a88f2a3f3",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "고등대학생장학금우수자원봉사자",
   "howToApply": [
-    "직접입력"
+    "우편신청 진행",
+    "고등학생은 학교별 취합신청",
+    "대학생은 학교별 취합신청"
   ],
   "id": "gov24-366000000690",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +54,10 @@
   "sourceId": "366000000690",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대전광역시 서구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 우수자원봉사자증(연 150시간 이상)을 발급받은 봉사자 및 우수자원봉사자의 자녀로 학업 성적 등 사회의 모범이 되는 학생 ",
-    "신청 기간: 매년 10~11월 중"
+    "대전광역시 서구에서 우수자원봉사자와 그 자녀를 위한 장학금 지원 사업을 안내합니다.",
+    "매년 10월부터 11월 중에 신청을 받습니다.",
+    "고등학생은 100만 원, 대학생은 150만 원의 장학금을 지원합니다."
   ],
   "title": "대전 서구 고등 ·대학생 장학금(우수자원봉사자)",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시 옹진군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,21 +20,30 @@
   ],
   "documents": [],
   "eligibility": [
-    "2년 이상 농어촌민박을 운영중이며",
+    "2년 이상 농어촌민박을 운영중인 자",
     "자부담 능력을 갖춘 농어촌민박사업자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "9c3fbcdf0bb6bcd2",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "사업신청 공고 시에 진행됩니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "지원단가 24,000천원 이내에는 보조 60%(14,400천원), 자부담 40%(9,600천원)이며, 지원단가 초과 시 자부담입니다.",
+      "q": "지원금은 어떻게 구성되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "농어촌민박시설현대화지원",
   "howToApply": [
-    "방문신청"
+    "관할 면사무소 방문신청"
   ],
   "id": "gov24-358000000119",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +62,10 @@
   "sourceId": "358000000119",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시 옹진군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 노후 민박시설 소규모 개보수 지원",
-    "신청 기간: 사업신청 공고 시"
+    "인천광역시 옹진군에서 농어촌민박 시설 현대화 지원사업을 안내합니다.",
+    "노후 민박시설 소규모 개보수 및 서비스 안전기준 지원을 제공합니다.",
+    "지원단가는 24,000천원이며 보조금 60%, 자부담 40%로 구성됩니다."
   ],
   "title": "농어촌민박 시설 현대화 지원",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시 달성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,25 +18,34 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "영아의 부 또는 모가 장애인복지법에 따른 등록장애인인 경우",
-    "장애의 정도가 심한 장애인 : 30만원",
-    "장애의 정도가 심하지 않은 장애인 : 20만원",
-    "(영아의 부모가 모두 장애인인 경우에는 중복하여 지급하지 아니하며, 부모 중 지급받는 지원액이 많은 금액으로 지급)"
+  "documents": [
+    "장애인증명서 (공무원 확인 가능 서류)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "영아의 부 또는 모가 장애인복지법에 따른 등록장애인인 경우"
+  ],
+  "enrichedHash": "cc3482b3a859ce00",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "출생일로부터 1년 이내에 신청해야 합니다.",
+      "q": "신청 기간은 언제까지인가요?"
+    },
+    {
+      "a": "부모가 모두 장애인인 경우에는 중복하여 지급하지 아니하며, 부모 중 지급받는 지원액이 많은 금액으로 지급됩니다.",
+      "q": "부모가 모두 장애인인 경우 중복 지급이 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인가정출산축하금지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청: 읍,면 행정복지센터",
+    "온라인 신청: 정부24(www.gov.kr) 접속"
   ],
   "id": "gov24-348000000395",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -55,10 +64,10 @@
   "sourceId": "348000000395",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시 달성군에서 안내하는 지원사업입니다.",
-    "지원 내용: 영아의 부 또는 모가 장애인복지법에 따른 등록장애인인 경우 그 장애 정도에 따라 출산축하금 추가 지원",
-    "신청 기간: 출생일로부터 1년 이내"
+    "대구광역시 달성군에서 장애인가정 출산축하금을 지원합니다.",
+    "영아의 부 또는 모가 등록장애인인 경우 장애 정도에 따라 지원금을 다르게 지급합니다.",
+    "출생일로부터 1년 이내에 읍,면 행정복지센터 방문 또는 정부24를 통해 신청할 수 있습니다."
   ],
   "title": "장애인가정 출산축하금 지원",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

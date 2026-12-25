@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시 강서구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "팽연왕겨를 농산물 생산에 이용하면서 강서구 주소를 둔 농업인, 영농조합법인 등 농업경영체"
+  "documents": [
+    "보조금 신청서",
+    "카드영수증 또는 계좌이체내역서",
+    "거래명세표",
+    "검수증"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "팽연왕겨를 농산물 생산에 이용하는 농업인",
+    "팽연왕겨를 농산물 생산에 이용하는 영농조합법인 등 농업경영체",
+    "강서구 주소를 둔 대상"
+  ],
+  "enrichedHash": "f3100b90e9ec019e",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매년 1월 중 신청접수를 받으며, 접수기간은 별도 공고됩니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "거주지 관할 읍면동 주민센터에 방문하여 신청할 수 있습니다.",
+      "q": "어디에서 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "팽연왕겨구입비지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터에 방문하여 신청"
   ],
   "id": "gov24-336000000202",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +66,10 @@
   "sourceId": "336000000202",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시 강서구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 화학비료 과다사용으로 인한 연작장해 및 염류집적 피해예방과 고품질 농산물 생산기반 조성을 목적으로 팽연왕겨 구입비 지원",
-    "신청 기간: 매년 1월중 신청접수(접수기간 별도 공고)"
+    "화학비료 과다사용으로 인한 연작장해와 염류집적 피해를 예방합니다.",
+    "고품질 농산물 생산기반 조성을 위해 팽연왕겨 구입비를 지원합니다.",
+    "매년 1월 중 신청을 받으며 접수기간은 별도로 공고됩니다."
   ],
   "title": "팽연왕겨 구입비 지원",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경기도 동두천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,30 @@
   ],
   "documents": [],
   "eligibility": [
-    "3년 이상 동두천시 거주, 3년 이상 모국을 방문하지 못한 결혼이민자 가정"
+    "3년 이상 동두천시 거주",
+    "3년 이상 모국을 방문하지 못한 결혼이민자 가정"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "84f2c5d424df4dc9",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "각 가정당 왕복항공료 및 여행자 보험료 300만원 이내 지원(기타 경비는 개인부담)합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "2025. 상반기입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "다문화가족모국방문지원",
   "howToApply": [
-    "방문신청"
+    "동두천시가족센터 방문신청"
   ],
   "id": "gov24-392000000110",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +60,10 @@
   "sourceId": "392000000110",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 동두천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 다문화가족 모국방문 소요 경비 지원 ",
-    "신청 기간: 2025. 상반기"
+    "경기도 동두천시는 다문화가족의 모국방문 소요 경비를 지원합니다.",
+    "3가정을 선정하여 각 가정당 왕복항공료 및 여행자 보험료 300만원 이내를 지원합니다.",
+    "신청은 동두천시가족센터에 방문하여 접수할 수 있습니다."
   ],
   "title": "다문화가족 모국방문 지원",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

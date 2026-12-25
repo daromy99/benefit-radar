@@ -1,10 +1,10 @@
 {
   "agency": "경기도 연천군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,30 @@
   ],
   "documents": [],
   "eligibility": [
-    "관내 벼 재배농가"
+    "관내 벼 재배농가",
+    "관내 벼 보급종 신청농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "2483be990354830c",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "주소지 관할 읍·면·동 주민센터(산업팀)에 방문하여 신청할 수 있습니다.",
+      "q": "신청은 어디서 하나요?"
+    },
+    {
+      "a": "상반기 중 계획에 따라 변경됩니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "벼보급종차액지원",
   "howToApply": [
-    "방문신청"
+    "해당 주민등록 상 읍면 산업팀(또는 주소지 관할 읍·면·동 주민센터)에 방문하여 신청"
   ],
   "id": "gov24-414000000104",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +60,10 @@
   "sourceId": "414000000104",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 연천군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 관내 벼 보급종 신청농가에게 국고납입 종자 구입비 일부 지원",
-    "신청 기간: 상반기 중 계획에 따라 변경"
+    "경기도 연천군에서 관내 벼 보급종 신청농가를 대상으로 종자 구입비 일부를 지원합니다.",
+    "상반기 중 계획에 따라 신청기간이 운영될 예정입니다.",
+    "주소지 관할 읍·면·동 주민센터(산업팀)에 방문하여 신청할 수 있습니다."
   ],
   "title": "벼보급종차액지원",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

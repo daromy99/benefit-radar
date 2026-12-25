@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시 옹진군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,26 +18,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "옹진군에 주소를 두고 있는 *저소득주민 자녀",
-    "저소득주민 : 중위소득의 100분의 60이하인 자",
-    "입학 또는 재학 중 학업성적이 재적학년 정원의 100분의 50이내에 해당하는 중·고등학생",
-    "∙ 상 반 기 : 10명(중학생 5, 고등학생 5명)",
-    "∙ 하 반 기 : 10명(중학생 5, 고등학생 5명)"
+  "documents": [
+    "장학금 신청서 1부",
+    "학교장 추천서 1부",
+    "성적 증명서 1부"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "옹진군에 주소를 두고 있는 저소득주민 자녀",
+    "중위소득의 100분의 60이하인 자",
+    "입학 또는 재학 중 학업성적이 재적학년 정원의 100분의 50이내에 해당하는 중·고등학생"
+  ],
+  "enrichedHash": "b7580b5f184d3d07",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상반기 5월, 하반기 11월에 신청하실 수 있습니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "고등학생 100만원, 중학생 50만원을 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득주민자녀장학생선발",
   "howToApply": [
-    "방문신청"
+    "각 면 중고등학교 방문 신청"
   ],
   "id": "gov24-358000000114",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -56,10 +67,10 @@
   "sourceId": "358000000114",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시 옹진군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상 : 입학 또는 재학 중 학업성적이 재적학년 정원의 100분의 50이내에 해당하는 중·고등학생 저소득주민 자녀",
-    "신청 기간: 상반기 5월, 하반기 11월"
+    "인천광역시 옹진군에서 저소득주민 자녀 중·고등학생을 대상으로 장학생을 선발합니다.",
+    "상반기는 5월, 하반기는 11월에 신청할 수 있습니다.",
+    "고등학생은 100만원, 중학생은 50만원의 장학금을 지원합니다."
   ],
   "title": "저소득주민자녀 장학생 선발",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

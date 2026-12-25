@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시 부평구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신청서",
+    "본인부담금(지불) 영수증",
+    "통장사본"
+  ],
   "eligibility": [
     "인천시에 주민등록을 둔 산모신생아 건강관리서비스 이용자",
-    "(*2026. 1. 1일 이후 서비스를 받는 자)"
+    "2026. 1. 1일 이후 서비스를 받는 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d6a1d872a9b2e01d",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "서비스 종료 후 60일 이내에 신청해야 합니다.",
+      "q": "언제까지 신청해야 하나요?"
+    },
+    {
+      "a": "주소지 관할 보건소 또는 온라인(정부24)에서 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "산모신생아건강관리서비스본인부담금지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "신청기한: 서비스 종료 후 60일 이내",
+    "신청기관: 주소지 관할 보건소 또는 온라인(정부24)"
   ],
   "id": "gov24-354000000129",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +65,10 @@
   "sourceId": "354000000129",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시 부평구에서 안내하는 지원사업입니다.",
-    "지원 내용: 산모신생아 건강관리 서비스 이용자의 본인부담금 일부 지원",
-    "신청 기간: 서비스 종료 후 60일 이내"
+    "인천시 부평구는 산모신생아 건강관리 서비스 이용자의 본인부담금 일부를 지원합니다.",
+    "2026년 1월 1일 이후 서비스를 받는 인천시 주민등록 산모신생아 건강관리서비스 이용자가 대상입니다.",
+    "신청은 서비스 종료 후 60일 이내에 주소지 관할 보건소 또는 정부24를 통해 할 수 있습니다."
   ],
   "title": "산모신생아 건강관리 서비스 인천시 본인부담금 지원",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

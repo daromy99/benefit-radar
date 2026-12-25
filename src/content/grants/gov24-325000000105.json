@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시 중구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "2025.9.30. 이전 출생하여 출산일 및 출산장려금 신청일 현재 중구에 주민등록을 둔 영아의 부 또는 모"
+  "documents": [
+    "인구관리시책지원신청서(또는 출산서비스 통합처리 신청서)",
+    "신분증 사본",
+    "통장사본"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "eligibility": [
+    "2025.9.30. 이전 출생하여 출생일 및 출산장려금 신청일 현재 중구에 주민등록을 둔 영아의 부 또는 모"
+  ],
+  "enrichedHash": "1e9e19ed73eb64c8",
+  "exclusions": [
+    "지원기간 중 전출 및 재전입시 지원 불가"
+  ],
+  "faq": [
+    {
+      "a": "출생일로부터 6개월 이내입니다.",
+      "q": "신청 기한은 언제까지인가요?"
+    },
+    {
+      "a": "첫째아 30만원 일시금, 둘째아 60만원(매월 20만원×3회), 셋째아 이상 300만원(매월 30만원×10회)을 지급합니다.",
+      "q": "지원 금액은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출산장려금지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터에 방문 신청"
   ],
   "id": "gov24-325000000105",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +67,10 @@
   "sourceId": "325000000105",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시 중구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 2025.9.30. 이전 출생하여 출생일 및 출산장려금 신청일 현재 중구에 거주하고 있는 출생아의 부 또는 모에게 출산장려금 지급",
-    "신청 기간: 출생일로부터 6개월 이내"
+    "부산광역시 중구에서 출산장려금을 지원합니다.",
+    "2025.9.30. 이전 출생한 아동의 부 또는 모가 대상입니다.",
+    "출생일로부터 6개월 이내에 관할 읍면동 주민센터로 방문하여 신청할 수 있습니다."
   ],
   "title": "출산장려금 지원",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

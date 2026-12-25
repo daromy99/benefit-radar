@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시 영도구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,21 +18,31 @@
   ],
   "documents": [],
   "eligibility": [
-    "관내 어린이집 시설 현원 기준에 따른 차등 지원",
-    "(제외) 공공기관 및 고용보험기금 운영비 지원 시설"
+    "영도구 내 어린이집"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "enrichedHash": "ce45ab0d9ffddd31",
+  "exclusions": [
+    "공공기관 및 고용보험기금 운영비 지원 시설"
+  ],
+  "faq": [
+    {
+      "a": "냉방비는 6월, 난방비는 11월에 신청합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "냉방비는 40인 이상 350천원, 21~39인 300천원, 20인 이하 250천원이며, 난방비는 40인 이상 600천원, 21~39인 500천원, 20인 이하 400천원으로 시설 현원에 따라 차등 지원됩니다.",
+      "q": "지원 금액은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "어린이집냉난방비지원",
   "howToApply": [
-    "신청불필요"
+    "어린이집에서 보육정보시스템(gpms.childcare.go.kr)로 신청"
   ],
   "id": "gov24-328000000138",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +61,10 @@
   "sourceId": "328000000138",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시 영도구에서 안내하는 지원사업입니다.",
-    "지원 내용: 서비스 정의(개념) : 쾌적한 보육환경 조성 및 보육서비스의 질 향상 도모",
-    "신청 기간: 냉방비(연1회/6월),난방비(연1회/11월)"
+    "부산광역시 영도구에서 관내 어린이집을 대상으로 냉난방비를 지원합니다.",
+    "냉방비는 6월에, 난방비는 11월에 연 1회 지원합니다.",
+    "시설 현원에 따라 금액이 차등 지원됩니다."
   ],
   "title": "어린이집 냉난방비 지원",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

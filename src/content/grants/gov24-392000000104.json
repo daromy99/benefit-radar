@@ -1,10 +1,10 @@
 {
   "agency": "경기도 동두천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "최근 3개월 이내의 정신과 소견서",
+    "등본",
+    "기초생활수급자 증명서 또는 소득을 증명할 수 있는 건강보험 납입 증명서, 전월세 계약서 등",
+    "외래진료비영수증"
+  ],
   "eligibility": [
     "동두천시정신건강복지센터장이 추천한 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b01857f26c10c8d6",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매월 15일입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "가정병상지원비 및 자립촉진비는 월정액 1인당 10만원 지급되며, 응급후송비는 응급입원 시 후송차량 이용 금액 최대 10만원 범위 내에서 1회 지급됩니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "정신질환자가정병상및자립촉진지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "접수처: 동두천시 정신건강복지센터 (경기도 동두천시 거북마루로49 동두천시보건소 별관 2층)"
   ],
   "id": "gov24-392000000104",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +65,10 @@
   "sourceId": "392000000104",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 동두천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 가정병상지원비 및 자립촉진비 : 월정액 1인당 10만원 지급",
-    "신청 기간: 매월 15일"
+    "경기도 동두천시는 정신질환자 가정병상 및 자립촉진 지원사업을 매월 15일에 접수합니다.",
+    "지원 대상은 동두천시정신건강복지센터장이 추천한 자입니다.",
+    "가정병상지원비 및 자립촉진비는 월정액 1인당 10만원을 지급하며, 응급후송비는 최대 10만원 범위 내에서 1회 지급합니다."
   ],
   "title": "정신질환자 가정병상 및 자립촉진 지원",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

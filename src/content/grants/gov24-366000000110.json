@@ -1,10 +1,10 @@
 {
   "agency": "대전광역시 서구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,23 @@
   ],
   "documents": [],
   "eligibility": [
-    "공고일 기준 1년 성적이 상위 6등급 이상이고, 국민건강보험료 납부액 기준으로 선발"
+    "국민기초생활보장법상 수급자 중 생계, 의료, 주거, 교육급여대상자 및 차상위 계층의 자녀",
+    "공고일 기준 1년 성적이 상위 6등급 이상인 자",
+    "국민건강보험료 납부액 기준으로 선발되는 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4c15d17e86982efc",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "고등학생장학금저소득",
   "howToApply": [
-    "직접입력"
+    "우편신청",
+    "학교별 취합신청 (고등학생)"
   ],
   "id": "gov24-366000000110",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "366000000110",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대전광역시 서구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 국민기초생활보장법상 수급자 중 생계, 의료, 주거, 교육급여대상자 및 차상위 계층의 자녀 장학금 지급",
-    "신청 기간: 매년 10~11월 중"
+    "대전광역시 서구에서 저소득 가구 고등학생 자녀를 위한 장학금을 지원합니다.",
+    "신청 기간은 매년 10~11월 중입니다.",
+    "고등학생에게 100만 원의 장학금을 지급합니다."
   ],
   "title": "대전 서구 고등학생 장학금(저소득)",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

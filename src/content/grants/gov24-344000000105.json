@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시 남구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,27 @@
   "eligibility": [
     "대구에 거주중이며 반려견을 동물등록 한 견주"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d4d3d03779eb32fc",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "해마다 상이하며, 상반기(3~4월)와 하반기(9~10월) 매년 실시기간이 다릅니다.",
+      "q": "신청기간이 어떻게 되나요?"
+    },
+    {
+      "a": "본인부담금 5,000원/두 입니다.",
+      "q": "본인부담금이 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "광견병예방접종지원",
   "howToApply": [
-    "방문신청"
+    "관내 동물병원 방문하여 접종"
   ],
   "id": "gov24-344000000105",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +59,10 @@
   "sourceId": "344000000105",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시 남구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 동물등록을 한 개를 대상으로 광견병 예방접종비 일부를 지원",
-    "신청 기간: 해마다 상이"
+    "대구광역시 남구에서 동물등록을 한 개를 대상으로 광견병 예방접종비를 일부 지원합니다.",
+    "지원대상은 대구에 거주하며 반려견을 동물등록한 견주입니다.",
+    "신청방법은 관내 동물병원을 방문하여 접종하는 방문 신청입니다."
   ],
   "title": "광견병 예방접종 지원",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

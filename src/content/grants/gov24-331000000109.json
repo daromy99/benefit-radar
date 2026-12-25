@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시 남구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,33 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "남구 모든 출생아"
+  "documents": [
+    "출산서비스 통합처리 신청서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "출생신고일 현재 부 또는 모와 부산 남구에 거주하고 있는 모든 출생아"
+  ],
+  "enrichedHash": "cf571205d42ec5f5",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "출생신고 후 신청하실 수 있습니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "50만 원 오륙도페이가 지급됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출산장려금지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 주민센터 방문 신청"
   ],
   "id": "gov24-331000000109",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +63,10 @@
   "sourceId": "331000000109",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시 남구에서 안내하는 지원사업입니다.",
-    "지원 내용: 출생신고일 현재 부 또는 모와 부산 남구에 거주하고 있는 모든 출생아 50만원 오륙도페이 지급",
-    "신청 기간: 출생신고 후 신청"
+    "부산광역시 남구에서 출산장려금을 지원합니다.",
+    "출생신고일 현재 부 또는 모와 남구에 거주하는 모든 출생아에게 50만 원의 오륙도페이를 지급합니다.",
+    "거주지 관할 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "출산장려금 지원",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

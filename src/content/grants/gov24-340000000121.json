@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시 기장군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -21,18 +21,28 @@
     "기장군에 주민등록 된 나잠어업인",
     "10년간 등록 된 나잠어업인 이였던 자(관외 거주자 제외)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b641aa2db01f2ea2",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "1인당 200,000원이 지원됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "잠수병 진료비 및 종합건강검진비를 지원합니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "나잠어업인진료비지원",
   "howToApply": [
-    "방문신청||직접입력"
+    "나잠어업인 모집 공고기간 내 신청서 및 구비서류 제출",
+    "진료기관이 진료비 청구서 및 진료내역서를 매월 마지막 날 기준으로 익월 15일까지 기장군으로 청구"
   ],
   "id": "gov24-340000000121",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +61,10 @@
   "sourceId": "340000000121",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시 기장군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 사업목적 : 나잠어업인의 복지증진 및 어업환경 개선 도모",
-    "신청 기간: 모집 공고기간 내"
+    "부산광역시 기장군에서 나잠어업인의 복지증진 및 어업환경 개선을 위해 진료비를 지원합니다.",
+    "잠수병 진료비 및 종합건강검진비가 1인당 200,000원 지원됩니다.",
+    "모집 공고기간 내에 신청서 및 구비서류를 제출하여 신청할 수 있습니다."
   ],
   "title": "나잠어업인 진료비 지원",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

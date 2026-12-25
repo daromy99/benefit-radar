@@ -1,10 +1,10 @@
 {
   "agency": "경기도 안성시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "보조사업 신청서",
+    "보조금 교부신청서",
+    "보조사업 완료보고서 등"
+  ],
   "eligibility": [
     "관내 축산농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "3d05a0aaa33905bd",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "접수기관 별 상이합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "주소지 관할 읍·면·동 주민센터에 방문하여 신청할 수 있습니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "축산농가가축분뇨퇴비부숙제지원",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 읍·면·동 주민센터 방문"
   ],
   "id": "gov24-408000000530",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "408000000530",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 안성시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 퇴비부숙제도 본격 시행에 따라 퇴비부숙 관리가 어려운 농가에 퇴비부숙제 구매비용 일부 보조",
-    "신청 기간: 접수기관 별 상이"
+    "퇴비부숙 관리가 어려운 관내 축산농가에 퇴비부숙제 구매비용 일부를 보조합니다.",
+    "신청기간은 접수기관 별로 상이합니다.",
+    "주소지 관할 읍·면·동 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "축산농가 가축분뇨 퇴비부숙제 지원",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

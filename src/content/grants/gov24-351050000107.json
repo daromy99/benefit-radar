@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시 미추홀구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,33 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "미추홀구 관내 장애인 선수 참가비 지원 (50천원/1회)"
+  "documents": [
+    "구비서류없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "미추홀구에 거주하는 장애인 선수 52명"
+  ],
+  "enrichedHash": "25b31ac36c1491d4",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "참가비(50천원/1회)를 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "전국체육대회 참가 시입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인전국체전선수지원",
   "howToApply": [
-    "신청불필요"
+    "인천광역시장애인체육회에서 출전 명단 제출 시 지원"
   ],
   "id": "gov24-351050000107",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +61,10 @@
   "sourceId": "351050000107",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시 미추홀구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 미추홀구 내 장애인 선수 전국체전 참가비 지원",
-    "신청 기간: 전국체육대회 참가 시"
+    "인천광역시 미추홀구는 장애인 선수들의 전국체전 참가비를 지원합니다.",
+    "지원 대상은 미추홀구에 거주하는 장애인 선수 52명입니다.",
+    "신청은 인천광역시장애인체육회에서 출전 명단을 제출할 때 이루어집니다."
   ],
   "title": "장애인 전국체전 선수 지원",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

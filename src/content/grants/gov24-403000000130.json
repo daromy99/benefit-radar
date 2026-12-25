@@ -1,10 +1,10 @@
 {
   "agency": "경기도 의왕시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "임신확인서"
+  ],
   "eligibility": [
     "신청일 기준, 의왕시 주민등록 임신부"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7889240003a51822",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "지역화폐(의왕사랑상품권) 10만원 카드형 충전 지급",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "분만예정일이 확인된 때부터 출산전까지 신청 가능",
+      "q": "언제까지 신청해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임신축하금지원",
   "howToApply": [
-    "방문신청"
+    "관할 보건소 방문 신청",
+    "정부24 누리집의 원스톱서비스 맘편한 임신 메뉴를 통한 온라인 신청"
   ],
   "id": "gov24-403000000130",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "403000000130",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 의왕시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 임신을 축하하고 출산장려 분위기를 조성하고자 축하금 지급 ",
-    "신청 기간: 분만예정일이 확인된 때부터 출산전까지 신청"
+    "경기도 의왕시에서 임신부를 대상으로 임신축하금을 지원합니다.",
+    "지역화폐인 의왕사랑상품권 카드형 10만원이 충전 지급됩니다.",
+    "분만예정일이 확인된 때부터 출산 전까지 신청할 수 있습니다."
   ],
   "title": "임신축하금 지원",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

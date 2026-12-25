@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시 달성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,33 @@
   ],
   "documents": [],
   "eligibility": [
-    "농업인, 농업법인 등"
+    "농업인",
+    "농업법인 등",
+    "달성군 관내에 주민등록주소 및 농경지를 둔 자",
+    "친환경농업직접지불사업에 참여하는 친환경(유기·무농약) 농산물 인증 농업인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "01811180e801dbad",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매년 친환경직불 공고기간인 3~4월 내에 신청합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "구비서류는 없습니다.",
+      "q": "구비 서류는 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "친환경농업직접지불사업참여농가장려금지원",
   "howToApply": [
-    "방문신청"
+    "매년 친환경직불 공고기간(3~4월) 내 신청",
+    "개인 신청절차 없음"
   ],
   "id": "gov24-348000000357",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "348000000357",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시 달성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 달성군 관내에 주민등록주소 및 농경지를 두고 친환경농업직접지불사업에 참여하는 친환경(유기·무농약) 농산물 인증 농업인에게 친환경농업 장려금 지급",
-    "신청 기간: 매년 친환경직불 공고기간(3~4월) 내 신청"
+    "대구광역시 달성군에서 친환경 농업 직접지불사업 참여 농가 장려금을 지원합니다.",
+    "달성군 관내에 주민등록주소 및 농경지를 두고 친환경 농산물 인증을 받은 농업인과 농업법인이 대상입니다.",
+    "매년 친환경직불 공고기간인 3~4월 내에 신청할 수 있습니다."
   ],
   "title": "친환경 농업 직접지불사업 참여 농가 장려금 지원",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

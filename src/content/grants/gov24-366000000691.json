@@ -1,10 +1,10 @@
 {
   "agency": "대전광역시 서구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,21 +20,30 @@
   ],
   "documents": [],
   "eligibility": [
-    "(고등학생) 공고일 기준 1년 성적이 상위 6등급 이상인 자",
-    "(가정형편) 수급자 단계별, 그 밖에 국민건강보험료 납부액 기준"
+    "중위소득 100% 이하의 다문화가족 자녀",
+    "공고일 기준 1년 성적이 상위 6등급 이상인 고등학생"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "aeebcad2ce4a68c3",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매년 10~11월 중입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "고등학생 100만원입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "고등학생장학금다문화가족자녀",
   "howToApply": [
-    "직접입력"
+    "학교별로 취합하여 우편 신청"
   ],
   "id": "gov24-366000000691",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +62,10 @@
   "sourceId": "366000000691",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대전광역시 서구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 중위소득 100% 이하의 다문화가족 자녀로 가정형편, 학업성적 등을 종합적으로 고려하여 지급",
-    "신청 기간: 매년 10~11월 중"
+    "대전 서구에서 다문화가족 자녀 고등학생을 대상으로 장학금을 지원합니다.",
+    "중위소득 100% 이하이며 공고일 기준 1년 성적이 상위 6등급 이상인 고등학생이 대상입니다.",
+    "지원 금액은 100만원이며, 학교별 취합을 통해 우편으로 신청합니다."
   ],
   "title": "대전 서구 고등학생 장학금(다문화가족 자녀)",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

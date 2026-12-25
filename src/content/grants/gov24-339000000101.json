@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시 사상구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,20 +20,24 @@
   ],
   "documents": [],
   "eligibility": [
-    "만65세 이상의 노인 중 기초생활수급 혜택을 받지 못하는 저소득 세대"
+    "사상구에 주소를 둔 국민건강보험 지역가입자",
+    "국민건강보험법 제75조에 따라 보험료를 경감 받고 있는 자",
+    "만 65세 이상의 노인 중 기초생활수급 혜택을 받지 못하는 저소득 세대",
+    "매월 보험료 부과금액이 최저보험료 미만인 노인세대"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "3ab98842e0ea5433",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득노인세대국민건강보험료지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "국민건강보험공단에서 대상자 조회하여 명단 작성함"
   ],
   "id": "gov24-339000000101",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +56,10 @@
   "sourceId": "339000000101",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시 사상구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 사상구에 주소를 둔 국민건강보험 지역가입자로서「국민건강보험법」제75조에 따라 보험료를 경감 받고 있는 자 중 ",
-    "신청 기간: 없음"
+    "부산광역시 사상구에서 저소득 노인세대를 대상으로 국민건강보험료를 지원합니다.",
+    "만 65세 이상 노인 중 기초생활수급 혜택을 받지 못하는 저소득 세대가 대상입니다.",
+    "개인 신청 절차가 없으며 국민건강보험공단에서 대상자를 조회하여 명단을 작성합니다."
   ],
   "title": "저소득 노인세대 국민건강보험료 지원",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

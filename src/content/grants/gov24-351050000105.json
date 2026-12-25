@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시 미추홀구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,30 @@
   ],
   "documents": [],
   "eligibility": [
-    "미추홀구 거주 우수장애인 선수"
+    "미추홀구에 거주하는 장애인 우수선수 2명"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "1eb0497d9d9b125f",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "전국체전 참가지원비 300천원/1회입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "장애인전국체육대회 종료 후 연말 사이 예정입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인우수선수전국체전참가지원비지원",
   "howToApply": [
-    "신청불필요"
+    "인천광역시 장애인체육회에서 우수선수 추천",
+    "미추홀구에서 대상자 선정"
   ],
   "id": "gov24-351050000105",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +60,10 @@
   "sourceId": "351050000105",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시 미추홀구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 미추홀구 장애인 우수선수 전국체전 참가시 활동비 지원",
-    "신청 기간: 장애인전국체육대회 종료 후 연말 사이 예정"
+    "인천광역시 미추홀구는 장애인 우수선수의 전국체전 참가지원비를 지원합니다.",
+    "미추홀구에 거주하는 우수장애인 선수 2명을 대상으로 합니다.",
+    "인천광역시 장애인체육회에서 우수선수를 추천한 후 미추홀구에서 선정합니다."
   ],
   "title": "장애인 우수선수 전국체전 참가지원비 지원",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

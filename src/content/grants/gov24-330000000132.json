@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시 동래구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신청서 및 재학증명서(필요시)",
+    "가족관계증명서(신청인과 학생의 주소가 다른 경우만 해당)"
+  ],
   "eligibility": [
     "당해 3월 3일 기준 동래구에 주민등록이 되어 있는 초등학교 입학생",
-    "타 구군 소재 초등학교, 특수학교, 대안학교 입학생 포함"
+    "타 구군 소재 초등학교, 특수학교, 대안학교 입학생 포함",
+    "소득 수준 무관"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "314bf144999b68d8",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매년 3월~11월이며, 자세한 일정은 사전 확인이 요망됩니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "신청한 다음 달 말일에 동백전 카드에 정책지원금(포인트)으로 입금됩니다.",
+      "q": "지원금은 어떻게 지급되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "초등학교입학생입학축하금지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "방문 신청 : 동 행정복지센터, 동래구청 평생교육과",
+    "온라인 신청 : 동래희망교육지구 홈페이지"
   ],
   "id": "gov24-330000000132",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +65,10 @@
   "sourceId": "330000000132",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시 동래구에서 안내하는 지원사업입니다.",
-    "지원 내용: 동래구 주민등록자, 초등학교 입학생 1인당 20만원 지원[동백전 카드에 정책지원금(포인트)으로 지급]",
-    "신청 기간: 매년 3월~11월(자세한 일정은 사전 확인 요망)"
+    "부산광역시 동래구는 초등학교 입학생에게 1인당 20만원을 지원합니다.",
+    "지원금은 동백전 카드에 정책지원금(포인트)으로 지급됩니다.",
+    "매년 3월부터 11월까지 방문 또는 온라인으로 신청할 수 있습니다."
   ],
   "title": "초등학교 입학생 입학축하금 지원",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

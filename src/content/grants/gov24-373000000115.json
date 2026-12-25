@@ -1,10 +1,10 @@
 {
   "agency": "울산광역시 울주군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -21,20 +21,23 @@
   ],
   "documents": [],
   "eligibility": [
-    "기준중위소득 50%이하의 노인세대, 장애인세대,한부모가족, 다자녀가정 중 보건복지부장관이 정한 최저보험료 이하인 가구"
+    "관내 차상위계층인 노인세대, 장애인세대, 한부모가족, 다자녀가정",
+    "기준중위소득 50% 이하",
+    "보건복지부장관이 정한 최저보험료 이하인 가구"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e1e2eb9ba4080ca3",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "차상위계층국민건강보험료및노인장기요양보험료지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "건강보험공단에서 명단 추천 후, 군에서 심의 및 선별"
   ],
   "id": "gov24-373000000115",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +56,10 @@
   "sourceId": "373000000115",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "울산광역시 울주군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 관내 차상위계층인 노인세대, 장애인세대, 한부모가족, 다자녀가정 중 보건복지부장관이 정한 최저보험료인 세대의 건강보험료 및 장기요양보험료 지원",
-    "신청 기간: 해당사항없음"
+    "울산광역시 울주군에서 차상위계층을 대상으로 건강보험료 및 노인장기요양보험료를 지원합니다.",
+    "기준중위소득 50% 이하의 노인세대, 장애인세대, 한부모가족, 다자녀가정 중 보건복지부장관이 정한 최저보험료 이하인 가구가 대상입니다.",
+    "개인 신청 절차가 없으며 건강보험공단에서 명단 추천 후 군에서 심의 및 선별합니다."
   ],
   "title": "차상위계층 국민건강보험료 및 노인장기요양보험료 지원",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

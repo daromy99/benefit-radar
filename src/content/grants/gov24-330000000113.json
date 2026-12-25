@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시 동래구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "명장2동 관내 3년 이상 거주하고 있는 학생 중 타 장학금 수혜를 받지 않는 자"
+  "documents": [
+    "장학생 추천서 1부",
+    "성적증명서 1부",
+    "세목별 과세증명서 1부(부&모)",
+    "주민등록등본 1부(주소변동포함)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "명장2동 관내 3년 이상 거주하고 있는 학생",
+    "타 장학금 수혜를 받지 않는 자"
+  ],
+  "enrichedHash": "c61358edcfb777da",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매년 2월 예정입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "선발인원 6명(고등학생 5명, 대학생 1명)이며, 지원금액은 개인별 고등학생 각 600천원, 대학생 각 1,000천원입니다.",
+      "q": "2026년 기준 선발 인원과 지원 금액은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "명장2동장학회장학금지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청 : 명장제2동 행정복지센터"
   ],
   "id": "gov24-330000000113",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +65,10 @@
   "sourceId": "330000000113",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시 동래구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 명장2동 관내 3년 이상 거주하고 있는 학생에게 연1회 장학금 지원",
-    "신청 기간: 매년 2월 예정"
+    "명장2동 관내 3년 이상 거주 학생에게 연 1회 장학금을 지원합니다.",
+    "2026년 기준 고등학생 5명, 대학생 1명을 선발합니다.",
+    "방문 신청은 명장제2동 행정복지센터에서 접수합니다."
   ],
   "title": "명장2동 장학회 장학금 지원",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

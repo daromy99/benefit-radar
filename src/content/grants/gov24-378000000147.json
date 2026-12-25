@@ -1,10 +1,10 @@
 {
   "agency": "경기도 성남시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,20 +20,23 @@
   ],
   "documents": [],
   "eligibility": [
-    "주민등록상 65세 이상 개별가구로서 『국민건강보험법』 제6조제3항에 의한 지역가입자중 건강보험료가 월15,970원(부과보험료) 이하인 개별가구"
+    "주민등록상 65세 이상 개별가구",
+    "『국민건강보험법』 제6조제3항에 의한 지역가입자",
+    "건강보험료가 월 15,970원(부과보험료) 이하인 개별가구"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a39c5f2e0c7b3acc",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득노인가구국민건강보험료지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "국민건강보험공단에서 선정 후 시에서 가구원 정보 검토 후 확정"
   ],
   "id": "gov24-378000000147",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +55,10 @@
   "sourceId": "378000000147",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 성남시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 건강보험료(15,970원 이하)납부에 어려움을 겪는 저소득노인 가구에 건강보험료 및 장기요양보험료 지원",
-    "신청 기간: 국민건강보험공단에서 선정 후 시에서 가구원 정보 검토 후 확정"
+    "성남시에서 저소득 노인가구를 대상으로 국민건강보험료 및 장기요양보험료를 지원합니다.",
+    "주민등록상 65세 이상 개별가구 중 월 부과보험료가 15,970원 이하인 지역가입자가 대상입니다.",
+    "개인 신청 절차는 없으며, 국민건강보험공단에서 선정 후 시에서 가구원 정보를 검토하여 확정합니다."
   ],
   "title": "저소득 노인가구 국민건강보험료 지원",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경기도 의왕시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,44 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "의왕시 관내 소상공인 또는 20명 이상의 소상공인으로 구성된 단체"
+  "documents": [
+    "지원신청서",
+    "추진계획서",
+    "개인신용정보 등 수집이용에 관한 동의서",
+    "사업자등록증",
+    "지방세 납세증명서",
+    "매출액확인서류(부가가치세과세표준증명원 또는 면세사업자 수입금액증명 등)",
+    "제작견적서",
+    "제작(외주)업체 사업자등록증",
+    "옥외광고업등록증 (해당 시)",
+    "정보통신공사등록증 (해당 시)",
+    "우대조건 확인서류 (해당 시)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "의왕시 관내 소상공인",
+    "20명 이상의 소상공인으로 구성된 단체 (의왕시 관내 골목상권 기반)"
+  ],
+  "enrichedHash": "98318736c86da3e4",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "사업공고 시 안내됩니다.",
+      "q": "신청기간은 언제인가요?"
+    },
+    {
+      "a": "원문에 금액 정보가 없습니다.",
+      "q": "지원금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "골목상권및소상공인지원",
   "howToApply": [
-    "방문신청"
+    "방문신청 또는 우편신청"
   ],
   "id": "gov24-403000000153",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +74,10 @@
   "sourceId": "403000000153",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 의왕시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 소상공인 경영환경 개선사업",
-    "신청 기간: 사업공고 시 안내"
+    "경기도 의왕시에서 골목상권 및 소상공인 지원사업을 추진합니다.",
+    "소상공인 경영환경 개선사업과 골목상권 공동체 지원사업으로 나누어 지원합니다.",
+    "신청기간과 자세한 내용은 사업공고 시 안내됩니다."
   ],
   "title": "골목상권 및 소상공인 지원",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

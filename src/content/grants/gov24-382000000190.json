@@ -1,10 +1,10 @@
 {
   "agency": "경기도 의정부시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,41 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "견적서",
+    "거래명세서",
+    "납품확인서",
+    "전자세금계산서 등",
+    "신분증 지참(방문 시)"
+  ],
   "eligibility": [
-    "지원대상",
     "관내 「양봉산업법」에 따른 등록 농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "8ffafa02bb724c6c",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "접수기관 별로 상이합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "채밀기, 전동카, EPP벌통, 탈봉기 등 양봉장비 구입비가 지원되며, 지원품목이 변경될 수 있습니다.",
+      "q": "어떤 장비를 지원받을 수 있나요?"
+    },
+    {
+      "a": "도시농업과(☎ 031-828-4042)로 문의하실 수 있습니다.",
+      "q": "문의처는 어디인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "양봉산업현대화지원사업",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "도시농업과 방문"
   ],
   "id": "gov24-382000000190",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +69,10 @@
   "sourceId": "382000000190",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 의정부시에서 안내하는 지원사업입니다.",
-    "지원 내용: 지원대상",
-    "신청 기간: 접수기관 별 상이"
+    "의정부시 관내 「양봉산업법」에 따른 등록 농가를 대상으로 양봉장비 구입비를 지원합니다.",
+    "채밀기, 전동카, EPP벌통, 탈봉기 등의 양봉장비 구입비가 기준단가의 최대 50%까지 지원됩니다.",
+    "신청 기간은 접수기관 별로 상이하며, 도시농업과에 방문하여 신청할 수 있습니다."
   ],
   "title": "양봉산업 현대화지원사업",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

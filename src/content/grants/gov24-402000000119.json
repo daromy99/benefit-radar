@@ -1,10 +1,10 @@
 {
   "agency": "경기도 군포시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,26 +18,29 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "지원금액 : 출생순위별로 차등 지급",
-    "첫째 자녀 100만원",
-    "둘째 자녀 300만원",
-    "셋째 자녀 500만원",
-    "넷째 이상 자녀 700만원"
+  "documents": [
+    "신청자 신분증 (방문신청 시)",
+    "가족관계증명서, 여권 사본 (해외출생 아동 중 다문화가족인 경우 다문화가족 증빙 서류)",
+    "재직증명서, 재학증명서, 졸업증명서 등 증빙 가능한 서류 (해외출생 아동 중 직장, 학업 등의 불가피한 사유로 국외에서 자녀를 출산한 경우)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "출생신고일 기준 6개월 이상 시에 주민등록을 두고 계속 거주한 사람",
+    "출생아와 주민등록 상 동일세대에 있는 보호자",
+    "출생신고일 기준으로 거주기간이 6개월 미만인 경우 전입일로부터 계속하여 6개월 이상 거주했을 경우 신청 가능"
+  ],
+  "enrichedHash": "a16df9bf3452b404",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출생축하금지원",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 행정복지센터 방문신청 (출생신고시 동시 신청)",
+    "정부24(https://www.gov.kr/portal/onestopSvc/happyBirth) '행복출산' 원스톱 서비스 신청"
   ],
   "id": "gov24-402000000119",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -56,10 +59,10 @@
   "sourceId": "402000000119",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 군포시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 출생축하금 지원",
-    "신청 기간: 출생일부터 1년 이내"
+    "경기도 군포시에서 출생축하금을 지원합니다.",
+    "출생순위별로 첫째 100만 원부터 둘째 300만 원, 셋째 500만 원, 넷째 이상 700만 원이 차등 지급됩니다.",
+    "출생일부터 1년 이내에 신청할 수 있습니다."
   ],
   "title": "출생축하금 지원",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

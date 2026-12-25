@@ -1,10 +1,10 @@
 {
   "agency": "대전광역시 유성구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "기초생활보장수급자, 차상위계층의 성적우수 고등학생"
+  "documents": [
+    "장학금 신청서",
+    "개인정보동의서",
+    "성적통지서",
+    "학생기록부 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "기초생활보장수급자",
+    "차상위계층의 성적우수 고등학생"
+  ],
+  "enrichedHash": "3003ae45eda1255a",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득주민자녀장학금지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 주민센터에 방문 신청"
   ],
   "id": "gov24-367000000121",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +58,10 @@
   "sourceId": "367000000121",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대전광역시 유성구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 저소득주민자녀 장학금지원",
-    "신청 기간: 연 1회(11월 중 예정)"
+    "대전광역시 유성구에서 저소득주민자녀 장학금 지원 사업을 안내합니다.",
+    "기초생활보장수급자 및 차상위계층의 성적우수 고등학생을 대상으로 합니다.",
+    "신청은 연 1회 11월 중 예정이며 거주지 관할 주민센터에 방문하여 신청합니다."
   ],
   "title": "저소득주민자녀 장학금 지원",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

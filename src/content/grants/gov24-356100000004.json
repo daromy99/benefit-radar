@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시 서해구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -21,22 +21,26 @@
     "cash",
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "중소기업 확인서",
+    "4대보험 가입자 가입내역 확인서",
+    "주민등록 초본 및 외국인등록 사실증명서 등"
+  ],
   "eligibility": [
     "중소기업에 6개월 이상 재직 중인 인천광역시 서해구, 검단구 청년"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "bb2cde629446aff9",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "중소기업재직청년복지공유제지원",
   "howToApply": [
-    "직접입력"
+    "인천광역시 서해구 중소기업경영자협의회 홈페이지 접수"
   ],
   "id": "gov24-356100000004",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -55,10 +59,10 @@
   "sourceId": "356100000004",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시 서해구에서 안내하는 지원사업입니다.",
-    "지원 내용: 제4호 중소기업 재직청년 복지공유제",
-    "신청 기간: 사업별 상이"
+    "인천광역시 서해구에서 중소기업 재직청년을 위한 복지공유제 지원사업을 시행합니다.",
+    "중소기업에 6개월 이상 재직 중인 인천광역시 서해구, 검단구 청년이 지원대상입니다.",
+    "국내 숙박시설 숙박비를 지원하며, 인천광역시 서해구 중소기업경영자협의회 홈페이지에서 신청할 수 있습니다."
   ],
   "title": "중소기업 재직청년 복지공유제 지원",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

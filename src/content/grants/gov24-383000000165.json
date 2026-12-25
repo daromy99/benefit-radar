@@ -1,10 +1,10 @@
 {
   "agency": "경기도 안양시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -21,22 +21,33 @@
     "cash",
     "startup"
   ],
-  "documents": [],
-  "eligibility": [
-    "예비창업자, 창업초기기업, 청년 기업 등: 프로그램별로 상이"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "예비창업자, 창업초기기업, 청년 기업 등 (프로그램별로 상이)"
+  ],
+  "enrichedHash": "503b5f6c82ea6d7f",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "사업별로 상이합니다.",
+      "q": "신청기간은 언제인가요?"
+    },
+    {
+      "a": "(재) 안양산업진흥원 창업성장부로 직접 방문접수하시면 됩니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청년창업기업상시지원",
   "howToApply": [
-    "방문신청"
+    "(재) 안양산업진흥원 창업성장부 직접 방문접수 (위치: 안양창업지원센터 2층, 안양시 동안구 시민대로327번길 11-41)"
   ],
   "id": "gov24-383000000165",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -55,10 +66,10 @@
   "sourceId": "383000000165",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 안양시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ (청년창업 공간운영) 청년오피스, 1인창조기업지원센터",
-    "신청 기간: 사업별 상이"
+    "경기도 안양시에서 청년창업 (기업) 상시지원 사업을 공고합니다.",
+    "청년오피스, 1인창조기업지원센터 입주 및 사업화 컨설팅, 엑셀러레이팅 등을 지원합니다.",
+    "신청기간은 사업별로 상이합니다."
   ],
   "title": "청년창업 (기업) 상시지원",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

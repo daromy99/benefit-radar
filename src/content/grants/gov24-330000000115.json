@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시 동래구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,25 +18,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "지원대상 선발기준",
-    "최초 공고일 기준 명륜동에 1년 이상 주민등록이 되어 있으며, 사실상 거주하고 있는 대학생",
-    "※ 제외 : 휴학생 및 국외 학생, 대학원생, 대학원 입학 예정자",
-    "성적, 가구원수와 소득을 고려한 건강보험료 납부 금액(부, 모), 다자녀 여부 등을 고려하여 장학회 이사회 심의를 거침"
+  "documents": [
+    "장학생 선발 신청서 1부 (붙임1)",
+    "재학증명서 1부 (입학 예정 증명서)",
+    "주민등록등본 1부 (전입일 표시)",
+    "건강보험료 납부확인서(부, 모) (소득이 없을 경우 사실증명원)",
+    "성적증명서 1부",
+    "개인정보 수집·이용·제공 및 조회 동의서 1부",
+    "통장사본(학생명의)"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "eligibility": [
+    "최초 공고일 기준 명륜동에 1년 이상 주민등록이 되어 있으며, 사실상 거주하고 있는 대학생"
+  ],
+  "enrichedHash": "0de9a4b9094c8b50",
+  "exclusions": [
+    "휴학생",
+    "국외 학생",
+    "대학원생",
+    "대학원 입학 예정자"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "명륜동장학회장학금지원사업",
   "howToApply": [
-    "방문신청"
+    "방문신청(구비서류 포함)"
   ],
   "id": "gov24-330000000115",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -55,10 +65,10 @@
   "sourceId": "330000000115",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시 동래구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 장학생 선발기준(변경 가능)",
-    "신청 기간: 연초(변동가능)"
+    "부산광역시 동래구 명륜동 장학회에서 장학금 지원사업을 연초에 진행합니다.",
+    "최초 공고일 기준 명륜동에 1년 이상 주민등록이 되어 있고 거주하는 대학생을 대상으로 합니다.",
+    "방문신청을 통해 구비서류를 제출하여 신청할 수 있습니다."
   ],
   "title": "명륜동 장학회(장학금 지원사업)",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

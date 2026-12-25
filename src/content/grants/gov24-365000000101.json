@@ -1,10 +1,10 @@
 {
   "agency": "대전광역시 중구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,25 +16,31 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "신청일 기준 다음 요건을 모두 충족하는 농업인",
-    "농업경영체로 등록되어 있는 자",
-    "대전광역시 중구 관내에 농지를 보유하고 있는 자",
-    "제외대상: 별도 없음 (중복수혜 제한 없음)"
+  "documents": [
+    "청구서",
+    "사업실적보고서",
+    "견적서",
+    "송금내역통지서",
+    "전자세금계산서",
+    "증빙사진"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "농업경영체로 등록되어 있는 자",
+    "대전광역시 중구 관내에 농지를 보유하고 있는 자"
+  ],
+  "enrichedHash": "2f73d07049393cb7",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "농산물저온저장고농기계지원",
   "howToApply": [
-    "방문신청"
+    "신청기간: 매년 7월 중 (전년도 기준, 공고 시 확정)",
+    "신청방법: 대전광역시 중구청 문화경제국 일자리경제과 방문 신청 (☎ 042-606-7264)"
   ],
   "id": "gov24-365000000101",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +59,10 @@
   "sourceId": "365000000101",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대전광역시 중구에서 안내하는 지원사업입니다.",
-    "지원 내용: 농업경영체를 등록하고 대전광역시 중구 관내 농지를 보유한 농업인에게 농산물 저온저장고(농기계) 구입비의 일부를 지원하는 서비스",
-    "신청 기간: 사업연도 전년도 7월 중"
+    "대전광역시 중구에서 관내 농업인을 대상으로 농산물 저온저장고 구입비의 일부를 지원합니다.",
+    "구입비의 70%, 최대 434만 원(4,340천 원) 한도로 지원합니다.",
+    "매년 7월 중에 대전광역시 중구청 일자리경제과로 방문하여 신청할 수 있습니다."
   ],
   "title": "농산물 저온저장고(농기계) 지원",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시 검단구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "산모신생아 건강관리서비스 본인부담금 지원 신청서 1부",
+    "본인부담금 영수증 1부(카드영수증X, 서비스 제공기관 발급)",
+    "산모 명의 통장사본 1부"
+  ],
   "eligibility": [
     "산모신생아 건강관리 지원사업을 신청하여 서비스를 완료한 산모"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "64f3d533bab99d18",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "서비스 종료일 기준 60일 이내에 신청해야 합니다.",
+      "q": "신청은 언제까지 해야 하나요?"
+    },
+    {
+      "a": "산모신생아 건강관리서비스 본인부담금 지원 신청서 1부, 본인부담금 영수증 1부(카드영수증X, 서비스 제공기관 발급), 산모 명의 통장사본 1부를 제출해야 합니다.",
+      "q": "어떤 서류를 제출해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "인천검단구산모신생아건강관리본인부담금지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "방문: 검단구보건소 1층 모자보건실 내소",
+    "팩스: 032-718-2391",
+    "온라인: 정부24(혜택알리미)"
   ],
   "id": "gov24-356500000005",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +65,10 @@
   "sourceId": "356500000005",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시 검단구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 산모신생아 건강관리 지원사업 서비스를 받은 산모에게 본인부담금 일부 지원",
-    "신청 기간: 서비스 종료일 기준 60일 이내"
+    "인천시 검단구는 산모신생아 건강관리 지원사업 서비스를 완료한 산모를 대상으로 본인부담금 일부를 지원합니다.",
+    "신청 기간은 서비스 종료일 기준 60일 이내입니다.",
+    "방문, 팩스, 온라인(정부24)을 통해 신청할 수 있습니다."
   ],
   "title": "인천검단구)산모신생아 건강관리 본인부담금 지원",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시 영도구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,39 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "고등학교 1학년 입(전)학생"
+  "documents": [
+    "교복구입비 지원 신청서(필수)",
+    "통장사본(필수)",
+    "재학증명서(부산시 외 학교에 진학, 부산시 내 학교에 전학 등 재학확인이 필요한 경우)",
+    "학칙사본(학교 이외의 교육기관 입학생인 경우 교복착용 확인용)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "기준일 현재 영도구에 주민등록이 되어 있는 사람",
+    "교복을 입는 고등학교 및 이에 준하는 학교 이외의 교육기관의 1학년 입(전)학생",
+    "소득수준에 관계없음"
+  ],
+  "enrichedHash": "9fd3ef2e7fb3b79e",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "3월부터 8월까지 신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "교복구입비 300,000원을 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "교복구입비지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인 신청: 영도구 홈페이지(www.yeongdo.go.kr) 접속 후 희망교육지구 -> 교복구입비 지원 메뉴 이용",
+    "방문 신청: 영도구 관내 행정복지센터 방문 신청"
   ],
   "id": "gov24-328000000103",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +67,10 @@
   "sourceId": "328000000103",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시 영도구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 영도구에 사는 고등학교 1학년 학생들에게 교복비를 지원합니다.",
-    "신청 기간: 3월~8월 신청 가능"
+    "영도구에 거주하는 고등학교 1학년 학생들에게 교복비를 지원합니다.",
+    "소득 수준과 관계없이 신청할 수 있습니다.",
+    "온라인 또는 행정복지센터 방문을 통해 신청이 가능합니다."
   ],
   "title": "영도구 교복구입비 지원",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

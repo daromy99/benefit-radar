@@ -1,10 +1,10 @@
 {
   "agency": "경기도 부천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "출산서비스 통합처리 신청서"
+  ],
   "eligibility": [
     "부 또는 모가 출생일 또는 입양일 기준 1년 전부터 관내에 주민등록을 두고 실제로 거주한 경우",
-    "※ 거주 기간이 1년 미만인 경우 거주한 기간이 1년이 경과한 날로부터 1년 이내에 신청 가능"
+    "거주 기간이 1년 미만인 경우 거주한 기간이 1년이 경과한 날로부터 1년 이내에 신청 가능"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "8c6c1fd20bea6d1d",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "첫째아 100만원, 둘째아 100만원, 셋째아 200만원, 넷째아 이상 700만원의 출산지원금이 지급됩니다.",
+      "q": "출산지원금은 자녀 수에 따라 얼마를 받나요?"
+    },
+    {
+      "a": "2025년 12월 31일 이전 출생아는 넷째아 이상인 경우에만 출산지원금이 지급됩니다.",
+      "q": "2025년 12월 31일 이전 출생아도 모두 지원받을 수 있나요?"
+    },
+    {
+      "a": "출생일 또는 입양일 기준 1년 이내에 신청해야 합니다.",
+      "q": "신청 기간은 언제까지인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출산지원금지원",
   "howToApply": [
-    "방문신청"
+    "관할 행정복지센터 방문 신청"
   ],
   "id": "gov24-386000000131",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +68,10 @@
   "sourceId": "386000000131",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 부천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 첫째아 100만원, 둘째아 100만원, 셋째아 200만원, 넷째아 이상 700만원의 출산지원금 지급",
-    "신청 기간: 출생일 또는 입양일 기준 1년 이내"
+    "경기도 부천시에서 출산지원금을 지원합니다.",
+    "첫째아와 둘째아는 100만원, 셋째아는 200만원, 넷째아 이상은 700만원을 지급합니다.",
+    "출생일 또는 입양일 기준 1년 이내에 관할 행정복지센터를 방문하여 신청할 수 있습니다."
   ],
   "title": "출산지원금 지원",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

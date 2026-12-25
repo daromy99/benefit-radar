@@ -1,10 +1,10 @@
 {
   "agency": "경기도 의왕시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,25 +18,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "재직증명서, 급여명세서 등 양육공백 구분에 따라 구비서류 상이",
+    "아이돌봄서비스 홈페이지(https://www.idolbom.go.kr)에서 구비서류 확인"
+  ],
   "eligibility": [
     "아이돌봄서비스 신규가정 및 120시간 이상 이용자 확대지원",
     "맞벌이, 다자녀, 한부모가족, 장애인 등 양육공백 발생 가정의 만3개월 이상 ~ 만12세 이하 아동",
-    "소득에 따라 정부지원 유형 판정",
-    "서비스비용 이용자 선결제 후 이용자 계좌로 본인부담금 지급"
+    "소득에 따라 정부지원 유형 판정"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "29fce59e7fc0ed0a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매월 신청하실 수 있습니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "신규 아이돌봄서비스 이용자에게 첫 회 1일 2시간 자기부담금을 지원하며, 월 120시간 이상 아이돌봄서비스 이용 시 초과 이용한 시간만큼 자기부담금(최대 10시간)을 지원합니다.",
+      "q": "지원 내용에는 어떤 것이 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "아이돌봄신규및120시간이용자확대지원",
   "howToApply": [
-    "직접입력"
+    "서비스비용 이용자 선결제 후 이용자 계좌로 본인부담금 지급",
+    "의왕시가족센터 이메일 또는 SMS로 증빙자료 제출"
   ],
   "id": "gov24-403000000146",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -55,10 +67,10 @@
   "sourceId": "403000000146",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 의왕시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 아이돌봄 신규 및 120시간 이용자 확대지원",
-    "신청 기간: 매월"
+    "경기도 의왕시에서 아이돌봄 신규 및 120시간 이용자를 확대 지원합니다.",
+    "신규 이용자에게는 첫 회 1일 2시간 자기부담금을 지원하고, 월 120시간 이상 이용 시 초과 이용 시간만큼 자기부담금을 지원합니다.",
+    "매월 신청 가능하며 의왕시가족센터 이메일 또는 SMS로 증빙자료를 제출하여 신청합니다."
   ],
   "title": "아이돌봄 신규 및 120시간 이용자 확대지원",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

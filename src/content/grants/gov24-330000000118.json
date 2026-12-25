@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시 동래구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,41 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "복산동 거주 저소득 가정의 중학생,고등학생 또는 대학생"
+  "documents": [
+    "재학증명서 또는 합격증명서(입학통지서, 입학예정증명서)",
+    "전(월)세 계약서 또는 무료임대확인서",
+    "주민등록등본",
+    "보호자 소득확인 서류 (소득자: 건강보험료 납부확인서, 자격확인서 / 무소득자: 소득금액증명원)",
+    "통장사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "복산동 거주 저소득 가정의 중학생, 고등학생 또는 대학생"
+  ],
+  "enrichedHash": "4d104cc0b72dd4c1",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매년 1~2월경이며, 선발 시기는 매년 2월경입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "2025년 지급기준 1인 100만원이며 변동될 수 있습니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "2025년 기준 15명이며 변동될 수 있습니다.",
+      "q": "선발 인원은 몇 명인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "복산동장학회장학금지급",
   "howToApply": [
-    "방문신청"
+    "복산동 행정복지센터 방문 신청 (장학회 담당자 문의)"
   ],
   "id": "gov24-330000000118",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +69,10 @@
   "sourceId": "330000000118",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시 동래구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 복산동 장학회 장학금 지급",
-    "신청 기간: 매년 1~2월경"
+    "복산동 거주 저소득 가정의 중·고·대학생을 대상으로 장학금을 지급합니다.",
+    "선발 시기는 매년 2월경이며, 2025년 기준 15명을 선발하여 1인당 100만 원을 지급합니다.",
+    "신청은 복산동 행정복지센터 장학회 담당자에게 방문하여 접수할 수 있습니다."
   ],
   "title": "복산동 장학회 장학금 지급",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

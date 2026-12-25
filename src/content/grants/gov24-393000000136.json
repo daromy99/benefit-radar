@@ -1,10 +1,10 @@
 {
   "agency": "경기도 안산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,39 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "등록장애인 또는 국가유공자 중 상이등급 1급∼7급에 해당하는 경우"
+  "documents": [
+    "행복출산신청서",
+    "등본",
+    "초본",
+    "장애인증명서",
+    "통장사본",
+    "신분증"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "출생아의 부 또는 모가 등록장애인 또는 국가유공자 중 상이등급 1급∼7급에 해당하는 세대",
+    "관내에 주민등록을 두고 6개월 이상 거주한 가정"
+  ],
+  "enrichedHash": "18d5fa9b79f4b095",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "출생일로부터 1년 이내에 신청해야 합니다.",
+      "q": "신청 기간은 언제까지인가요?"
+    },
+    {
+      "a": "출생아 1인당 1,000천원을 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인가정출산지원",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 읍·면·동 주민센터 방문"
   ],
   "id": "gov24-393000000136",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +69,10 @@
   "sourceId": "393000000136",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 안산시에서 안내하는 지원사업입니다.",
-    "지원 내용: 출생아의 부 또는 모가 등록장애인 또는 국가유공자 중 상이등급 1~7급에 해당하는 세대로서 관내에 주민등록을 두고 6개월 이상 거주한 가정에 출생아 1인당 1,000천원 지원",
-    "신청 기간: 출생일로부터 1년 이내"
+    "경기도 안산시는 등록장애인 또는 국가유공자 상이등급 1~7급 가정을 대상으로 장애인가정 출산 지원을 제공합니다.",
+    "출생아의 부 또는 모가 관내에 주민등록을 두고 6개월 이상 거주한 경우 출생아 1인당 1,000천원을 지원합니다.",
+    "신청은 출생일로부터 1년 이내에 주소지 관할 읍·면·동 주민센터를 방문하여 진행할 수 있습니다."
   ],
   "title": "장애인가정 출산 지원",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

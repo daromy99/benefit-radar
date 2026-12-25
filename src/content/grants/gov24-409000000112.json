@@ -1,10 +1,10 @@
 {
   "agency": "경기도 김포시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,31 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "지방보조금 지원신청서",
+    "단체현황",
+    "사업계획서",
+    "지방보조금 교부신청서",
+    "최종사업계획서",
+    "지방보조금 전용통장 및 관리카드 사본",
+    "지방보조사업 청렴이행 서약서",
+    "지방보조사업 교부신청 체크리스트"
+  ],
   "eligibility": [
     "김포시에서 생산되는 농특산물에 대하여 농특산물 통합상표(금빛나루) 인증을 받은 경영체"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "ef28c12a27612c77",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "농특산물통합상표육성지원",
   "howToApply": [
-    "기타 온라인신청"
+    "보탬e 공모사업 신청 (보탬e-공모사업-공모사업 검색-신청서작성)"
   ],
   "id": "gov24-409000000112",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +59,10 @@
   "sourceId": "409000000112",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 김포시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 김포시 농특산물 통합상표(금빛나루) 인증경영체에 대하여 인증품목의 포장재 등 비용 일부지원",
-    "신청 기간: 보조사업 신청 시기 도래시 별도 안내"
+    "경기도 김포시의 농특산물 통합상표(금빛나루) 인증경영체를 지원합니다.",
+    "인증품목의 포장재 등 비용 일부를 지원합니다.",
+    "보조사업 신청 시기는 추후 별도 안내됩니다."
   ],
   "title": "농특산물 통합상표 육성지원",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

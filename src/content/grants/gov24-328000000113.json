@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시 영도구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,24 +16,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "3개월령 이상의 견 또는 접종 후 1년이 경과한 견",
-    "등록견 : 5,000원",
-    "미등록견 : 7,000원"
+  "documents": [
+    "동물등록증 또는 내장칩, 목걸이"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "동물등록된 3개월령 이상의 개 또는 광견병 예방접종 후 1년을 경과한 반려견의 견주",
+    "동물등록을 한 반려견의 견주 누구나"
+  ],
+  "enrichedHash": "9a1ba21121aaeb84",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "광견병예방접종시술비지원",
   "howToApply": [
-    "신청불필요"
+    "사전신청 불필요",
+    "지정된 일시에 지정 동 행정복지센터 및 동물병원 방문 접수"
   ],
   "id": "gov24-328000000113",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +54,10 @@
   "sourceId": "328000000113",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시 영도구에서 안내하는 지원사업입니다.",
-    "지원 내용: 서비스 정의(개념) :광견병 예방접종 시술비를 지원하여 인수공통감염병인 광견병의 발생을 예방하고 시민 공중보건 향상에 기여",
-    "신청 기간: 접수기관 별 상이"
+    "광견병 예방접종 시술비를 지원하여 인수공통감염병 발생을 예방합니다.",
+    "매년 2회(상·하반기) 실시하며, 사전 신청 없이 지정된 일시에 방문하여 접수합니다.",
+    "동물등록 여부에 따라 등록견과 미등록견으로 구분하여 지원합니다."
   ],
   "title": "광견병 예방접종 시술비 지원",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

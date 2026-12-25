@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시 수성구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,20 +20,21 @@
   ],
   "documents": [],
   "eligibility": [
-    "만18세 이상의 보호가 종료된 아동복지시설 퇴소 아동"
+    "만 18세 이상의 보호가 종료된 아동복지시설 퇴소 아동"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a861f6a12b428bc3",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "자립준비청년자립정착금",
   "howToApply": [
-    "직접입력"
+    "보호가 종료된 아동복지시설에서 자립정착금 사용계획서 작성",
+    "신청서 및 청구서를 시설정보 시스템으로 제출"
   ],
   "id": "gov24-346000000105",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +53,10 @@
   "sourceId": "346000000105",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시 수성구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 만 18세 이상의 아동이 아동복지시설 퇴소 후, 자립하는 데 필요한 주거마련 및 생활용품 구입비 지원",
-    "신청 기간: 보호종료가 이루어진 당해연도"
+    "대구광역시 수성구에서 자립준비청년 자립정착금을 지원합니다.",
+    "만 18세 이상 보호가 종료된 아동복지시설 퇴소 아동을 대상으로 합니다.",
+    "주거 마련 및 생활용품 구입비를 지원합니다."
   ],
   "title": "자립준비청년 자립정착금",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

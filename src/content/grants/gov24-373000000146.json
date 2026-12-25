@@ -1,10 +1,10 @@
 {
   "agency": "울산광역시 울주군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "신청일 현재 부 또는 모 중 1명 이상 주민등록상 울산광역시 거주 5자녀 이상(모두 18세 이하) 가정",
-    "※08. 1. 1. 이후 출생자"
+  "documents": [
+    "다자녀(대자녀) 가사지원서비스 신청서",
+    "주민등록등본(1개월 이내 발급분)",
+    "신분증",
+    "개인정보 수집 이용 동의서",
+    "가족관계증명서(가족 대리신청자 추가 제출)",
+    "청구서(이용료 청구시)",
+    "주민등록등본(청구시점)(이용료 청구시)",
+    "서비스 신청내역(이용내역 확인서, 계약서, 접수증 중 1개)(이용료 청구시)",
+    "서비스 이용 영수내역(계약이체, 카드결제영수증 등)(이용료 청구시)",
+    "신청인(세대주, 부 또는 모) 명의 통장 사본(이용료 청구시)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "신청일 현재 부 또는 모 중 1명 이상이 주민등록상 울산광역시 거주하는 가정",
+    "5자녀 이상(모두 18세 이하) 가정",
+    "08. 1. 1. 이후 출생자"
+  ],
+  "enrichedHash": "da7690f8d7d9fb3d",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "다자녀대자녀가사지원서비스지원",
   "howToApply": [
-    "방문신청"
+    "주소지 읍·면 행정복지센터 방문접수"
   ],
   "id": "gov24-373000000146",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +65,10 @@
   "sourceId": "373000000146",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "울산광역시 울주군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 사업기간 : 2026. 4. ∼ 12. *예산 소진 시 조기 종료될 수 있음",
-    "신청 기간: 2026. 4. ~ 12."
+    "울산광역시 울주군에서 5자녀 이상 가정을 대상으로 가사지원서비스를 지원합니다.",
+    "신청기간은 2026년 4월부터 12월까지이며 예산 소진 시 조기 종료될 수 있습니다.",
+    "가사서비스를 먼저 이용한 후 금액을 청구하여 후지원하는 방식으로 운영됩니다."
   ],
   "title": "다자녀(대자녀) 가사지원서비스 지원",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

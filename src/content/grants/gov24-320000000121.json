@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 관악구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,40 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "지급대상: 보훈대상자 유족",
-    "지급액: 20만원"
+  "documents": [
+    "사망진단서",
+    "사망자 유공자증 사본",
+    "신청인 신분증",
+    "통장사본 등"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "eligibility": [
+    "보훈대상자 유족",
+    "관악구에 1년 이상 거주한 국가보훈대상자 사망 시",
+    "서울시에 1개월 이상 거주한 국가유공자 사망 시"
+  ],
+  "enrichedHash": "b67df5af09b3c8da",
+  "exclusions": [
+    "'25년 이후 사망한 국가유공자에 대한 조의금 지급만 가능(소급 불가)"
+  ],
+  "faq": [
+    {
+      "a": "사망 후 1년 이내 신청 가능합니다.",
+      "q": "신청 기한은 언제까지인가요?"
+    },
+    {
+      "a": "관악구 사망위로금은 신청서 접수 후 2주 이내, 서울시 국가유공자 사망조의금은 신청서 접수 후 1개월 내에 지급됩니다.",
+      "q": "지급 시기는 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국가보훈대상자사망위로금",
   "howToApply": [
-    "방문신청"
+    "사망자의 거주지 동주민센터 방문신청 (신분증 지참)"
   ],
   "id": "gov24-320000000121",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +68,10 @@
   "sourceId": "320000000121",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 관악구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ (구)사망위로금 지급",
-    "신청 기간: 사망 후 1년 이내 신청가능"
+    "서울특별시 관악구는 국가보훈대상자와 국가유공자 유족에게 사망위로금 및 사망조의금을 지급합니다.",
+    "관악구에 1년 이상 거주한 국가보훈대상자 사망 시 20만 원의 위로금을 지원하며, 사망 후 1년 이내에 신청할 수 있습니다.",
+    "서울시에 1개월 이상 거주한 국가유공자 사망 시 20만 원의 조의금을 지원하며, '25년 이후 사망자부터 지급 가능합니다."
   ],
   "title": "국가보훈대상자 사망위로금",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

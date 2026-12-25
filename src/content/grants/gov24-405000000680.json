@@ -1,10 +1,10 @@
 {
   "agency": "경기도 용인시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,24 +16,29 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "지원대상 : 용인시에서 정부 또는 경기형 난임시술 지원결정을 받은 자",
-    "(신청일 기준 부부 모두 등본상 용인시 주소)",
-    "사업시행시기 : 2024년1월~"
+  "documents": [
+    "시술확인서(시술 종료 후 3개월 이내)",
+    "진료비 영수증",
+    "통장사본(본인'여성' 명의)",
+    "주민등록등본(행정정보공동이용 동의 시 제출생략 / 단, 부부 등본 상 주소지가 다른 경우 각각 제출)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "용인시에서 정부 또는 경기형 난임시술 지원결정을 받은 자",
+    "신청일 기준 부부 모두 등본상 용인시 주소인 자"
+  ],
+  "enrichedHash": "747878182f47dde1",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "난임부부시술비추가지원수지구",
   "howToApply": [
-    "정부24온라인신청"
+    "시술 종료 후 3개월 이내 정부24(혜택알리미) 온라인 신청",
+    "지원결정통지서 발급 보건소로 신청"
   ],
   "id": "gov24-405000000680",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +57,10 @@
   "sourceId": "405000000680",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 용인시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상 : 용인시에서 정부 또는 경기형 난임시술 지원결정을 받은 자(신청일 기준 부부 모두 등본상 용인시 주소)",
-    "신청 기간: 시술 종료 후 3개월 이내"
+    "용인시 난임부부 시술비 추가 지원사업은 용인시에서 정부 또는 경기형 난임시술 지원결정을 받은 자를 대상으로 합니다.",
+    "난임부부 시술비 지원 범위 외 본인부담금에 대해 추가 지원하며 비급여는 제외됩니다.",
+    "신청은 시술 종료 후 3개월 이내에 정부24(혜택알리미)를 통해 온라인으로 보건소에 청구 신청할 수 있습니다."
   ],
   "title": "용인시 난임부부 시술비 추가 지원(수지구)",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

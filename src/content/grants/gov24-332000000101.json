@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시 북구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "2026. 3. 3. 현재 북구 주민등록자로 교복을 입는 고등학교, 부산시 외 중학교, 학교외의 교육기관에 입학하는 신입생"
+  "documents": [
+    "교복구입비 지원 신청서",
+    "부모(보호자) 또는 본인 통장 사본",
+    "재학증명서(부산시 외 학교 또는 학교 외 교육기관 입학생일 경우)",
+    "가족관계증명서(학생과 주소지가 다를 경우)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "2026. 3. 3. 현재 북구 주민등록자",
+    "교복을 입는 고등학교, 부산시 외 중학교, 학교외의 교육기관에 입학하는 신입생"
+  ],
+  "enrichedHash": "cd5a8c67899ecc16",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "1인 1회 300,000원(동, 하복 포함 최초1회 지급)입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "'26. 3. 3. ~ 12. 13. 입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "고교입학생등교복구입비지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "주민등록 거주지 관할 동 행정복지센터 방문 신청",
+    "부산 북구청 홈페이지(https://www.bsbukgu.go.kr/index.bsbukgu?menuCd=DOM_000000103010006000)를 통한 온라인 신청"
   ],
   "id": "gov24-332000000101",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +66,10 @@
   "sourceId": "332000000101",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시 북구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 2026년 고교입학생 등 교복구입비 지원",
-    "신청 기간: '26. 3. 3. ~ 12. 13."
+    "부산광역시 북구에서 2026년 고교입학생 등 교복구입비 지원 사업을 시행합니다.",
+    "2026년 3월 3일 현재 북구에 주민등록이 되어 있는 교복을 입는 고등학교, 부산시 외 중학교, 학교 외의 교육기관 입학 신입생이 대상입니다.",
+    "신청 기간은 '26. 3. 3.부터 12. 13.까지이며, 방문 또는 온라인으로 신청할 수 있습니다."
   ],
   "title": "고교입학생 등 교복구입비 지원",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

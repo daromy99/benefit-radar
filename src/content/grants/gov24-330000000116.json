@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시 동래구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,26 +18,34 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "장학생 선발 신청서(장학회 소정약식) 1부",
+    "학교장 추천서(장학회 소정약식) 1부",
+    "개인정보 수집 및 이용에 관한 동의서 1부",
+    "성적증명서 1부",
+    "보호자 건강보험 납부확인서 및 자격득실확인서 각 1부",
+    "재산(부동산) 소유 확인 서류 (자가가 아닌 경우: 전월세 계약서, 무료임대확인서 등)",
+    "등본(과거주소 5년 포함) ※ 필요시 가족관계증명서 추가 제출 요청",
+    "수급자 증명서 또는 한부모 증명서 1부 (해당자에 한함)"
+  ],
   "eligibility": [
-    "안락1동 3년이상 거주 고등학생",
+    "안락1동 3년 이상 거주 고등학생",
     "학업 성적이 우수한 학생",
     "품행이 단정하고 효경사상이 투철한 자",
-    "기타 타의 모범이 되는 가정의 자녀로서",
-    "가정형편이 어려운 (고등)학생"
+    "기타 타의 모범이 되는 가정의 자녀로서 가정형편이 어려운 고등학생"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "91eb96afbaaa0119",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "안락1동장학회장학금",
   "howToApply": [
-    "방문신청"
+    "방문 신청"
   ],
   "id": "gov24-330000000116",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -56,10 +64,10 @@
   "sourceId": "330000000116",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시 동래구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 안락1동 3년이상 거주 고등학생",
-    "신청 기간: 매년 1회(상반기 중) 변동 가능"
+    "안락1동 3년 이상 거주 고등학생을 대상으로 장학금을 지원합니다.",
+    "신청 기간은 매년 1회 상반기 중으로 변동될 수 있습니다.",
+    "방문 신청을 통해 장학생 선발 신청을 진행할 수 있습니다."
   ],
   "title": "안락1동 장학회 장학금",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

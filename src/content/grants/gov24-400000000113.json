@@ -1,10 +1,10 @@
 {
   "agency": "경기도 오산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,24 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "저소득 만 25세~49세 성인여성, 오산거주 기준중위소득 52%이하 사회보장급여 대상자 중 신청자에게",
-    "6개월분 생리대(현물) 지원, 연 2회 택배 발송",
-    "신청인원이 지원가능인원을 초과할 경우 지원내용 변경가능(예산 내 지원)"
+  "documents": [
+    "저소득성인여성 위생용품 지원 신청서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "저소득 만 25세~49세 성인여성",
+    "오산 거주",
+    "기준중위소득 52% 이하 사회보장급여 대상자 중 신청자"
+  ],
+  "enrichedHash": "e4648ba4fec6e8c2",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "4월과 9월에 신청 접수 예정입니다(상/하반기).",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "6개월분 생리대(현물)를 지원하며, 연 2회 택배로 발송합니다. 상반기와 하반기 각각 신청이 필수입니다.",
+      "q": "지원 내용이 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득성인여성위생용품지원",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 읍·면·동 주민센터 방문"
   ],
   "id": "gov24-400000000113",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +63,10 @@
   "sourceId": "400000000113",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 오산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 저소득 만 25세~49세 성인여성, 오산거주 기준중위소득 52%이하 사회보장급여 대상자 중 신청자에게",
-    "신청 기간: 4월, 9월 신청 접수 예정(상/하반기)"
+    "경기도 오산시에서 저소득 성인여성을 대상으로 위생용품을 지원합니다.",
+    "만 25세에서 49세 사이의 오산 거주 기준중위소득 52% 이하 사회보장급여 대상자 중 신청자가 대상입니다.",
+    "6개월분의 생리대 현물을 연 2회 택배로 발송하며, 상하반기 각각 신청이 필수입니다."
   ],
   "title": "저소득 성인여성 위생용품 지원",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

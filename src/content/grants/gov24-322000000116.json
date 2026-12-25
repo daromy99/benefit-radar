@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 강남구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,25 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "아동양육시설 입소아동(0세 ~ 18세) 전체"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "1ec415395704b225",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "아동양육시설입소아동지원",
   "howToApply": [
-    "방문신청"
+    "아동양육시설에서 입소아동 명절 위문금 신청",
+    "방문 신청"
   ],
   "id": "gov24-322000000116",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +55,10 @@
   "sourceId": "322000000116",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 강남구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 아동양육시설 입소아동(50명)에 대한 설, 추석, 어린이날 위문금 지급",
-    "신청 기간: 설,추석,어린이날"
+    "서울특별시 강남구에서 아동양육시설 입소아동을 지원합니다.",
+    "설, 추석, 어린이날에 아동양육시설 입소아동에게 위문금을 지급합니다.",
+    "아동양육시설에서 명절 위문금을 방문 신청합니다."
   ],
   "title": "아동양육시설 입소아동 지원",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

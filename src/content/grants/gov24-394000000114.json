@@ -1,10 +1,10 @@
 {
   "agency": "경기도 고양시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,30 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "자립생활정착금 신청서 1부",
+    "자립 확인서 1부",
+    "자거주시설 퇴소증명서 1부",
+    "자립생활 정착금 반납각서 1부",
+    "각종 증빙서류 : 통장사본, 주택임대차계약서, 주민등록등본, 물품 구입 영수증 등"
+  ],
   "eligibility": [
-    "관내 장애인 거주시설 퇴소자 또는 자립생활 체험홈을 수료한 장애인중 지역사회로의 정착과 자립을 희망하는 자 (2026년 6명)",
+    "관내 장애인 거주시설 퇴소자 또는 자립생활 체험홈을 수료한 장애인 중 지역사회로의 정착과 자립을 희망하는 자",
     "퇴소일로부터 10개월 이내"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5e7e7b1a32054710",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인자립생활정착금지원",
   "howToApply": [
-    "방문신청"
+    "접수기관 별 상이 (연중 2회 별도 공고)",
+    "고양시청 장애인복지과 방문 또는 우편접수 (온라인신청 불가)"
   ],
   "id": "gov24-394000000114",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +58,10 @@
   "sourceId": "394000000114",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 고양시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 모집대상 : 3명(2026년)",
-    "신청 기간: 접수기관 별 상이"
+    "경기도 고양시에서 장애인 거주시설 퇴소자 등을 위한 장애인 자립생활 정착금 지원 사업을 진행합니다.",
+    "관내 장애인 거주시설 퇴소자 또는 자립생활 체험홈 수료자 중 지역사회 정착과 자립을 희망하는 자를 대상으로 합니다.",
+    "거주비용, 편의시설 설치, 생활용품 구입 등의 초기정착금을 지원합니다."
   ],
   "title": "장애인 자립생활 정착금 지원",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시 북구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,44 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "영업신고일 또는 영업자 지위승계일로부터 6개월이 경과하고, 식사류를 주로 취급하는 일반음식점 영업주"
+  "documents": [
+    "음식점환경개선사업 참여신청서",
+    "사업계획서",
+    "개인정보 등 수집·이용 동의서",
+    "청렴이행서약서",
+    "음식점 환경개선사업 참여서약서",
+    "시설개선 견적서(부가가치세 포함한 최종견적서)",
+    "사업자등록증 사본",
+    "건물주 시설개선동의서 및 임대차계약서(필요시)"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "eligibility": [
+    "영업신고일 또는 영업자 지위승계일로부터 6개월이 경과하고 식사류를 주로 취급하는 일반음식점 영업주",
+    "관내 일반음식점 영업주"
+  ],
+  "enrichedHash": "8659c67964cf5c0b",
+  "exclusions": [
+    "소주, 호프방 등 주점식 형태는 제외"
+  ],
+  "faq": [
+    {
+      "a": "구입비 및 공사비 소요금액의 50%(최대2백만원)를 지원합니다.",
+      "q": "지원 금액은 얼마나 되나요?"
+    },
+    {
+      "a": "접수기관 별 상이합니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "음식점환경개선지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "위생과 방문",
+    "보탬e 신청"
   ],
   "id": "gov24-345000000109",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +74,10 @@
   "sourceId": "345000000109",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시 북구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 관내 일반음식점 중 노후된 영업장 개·보수 및 입식테이블 교체 등 환경개선",
-    "신청 기간: 접수기관 별 상이"
+    "대구광역시 북구에서 관내 일반음식점을 대상으로 환경개선 지원사업을 진행합니다.",
+    "영업장 개·보수 및 입식테이블 교체 등을 지원합니다.",
+    "자세한 접수 기간은 접수기관 별로 다를 수 있습니다."
   ],
   "title": "음식점 환경개선 지원",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

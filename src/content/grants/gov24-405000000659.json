@@ -1,10 +1,10 @@
 {
   "agency": "경기도 용인시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,27 @@
   ],
   "documents": [],
   "eligibility": [
-    "공고일 현재 용인시에 2년이상 계속해서 주민등록을 두고있는 시민, 그 직계비속 중 당해년도 수능성적 최우수자로 선발되어 성적평점 A를 유지하고 있는 학생"
+    "공고일 현재 용인시에 2년 이상 계속해서 주민등록을 두고 있는 시민, 그 직계비속",
+    "당해년도 수능성적 최우수자로 선발되어 성적평점 A를 유지하고 있는 학생"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "43d6f5303fd59de3",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "2월 말 공고 확인 후 신청서를 작성하여 용인시 장학재단에 방문하여 제출하면 됩니다.",
+      "q": "신청은 어떻게 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장학재단장학금철쭉",
   "howToApply": [
-    "방문신청"
+    "2월 말 공고에서 내용 및 신청기간 확인",
+    "신청서 작성 후 용인시 장학재단 방문 제출"
   ],
   "id": "gov24-405000000659",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +57,10 @@
   "sourceId": "405000000659",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 용인시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 성적우수 4년 장학생 장학금 지원",
-    "신청 기간: 2월 말 공고(내용 및 신청기간) 확인 후 방문 신청"
+    "경기도 용인시에서 장학재단 장학금(철쭉) 지원사업을 진행합니다.",
+    "2월 말 공고를 통해 정확한 내용과 신청 기간을 확인한 후 방문 신청해야 합니다.",
+    "성적우수 4년 장학생을 대상으로 장학금을 지원합니다."
   ],
   "title": "장학재단 장학금(철쭉)",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경기도 용인시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,31 @@
   ],
   "documents": [],
   "eligibility": [
-    "공고일 현재 용인시에 2년이상 계속해서 주민등록을 두고있는 시민, 그 직계비속 중 효행 사유가 있는 학생"
+    "공고일 현재 용인시에 2년 이상 계속해서 주민등록을 두고 있는 시민 또는 그 직계비속",
+    "효행 사유가 있는 학생"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "51c6d75aab807d1e",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "신청서 작성 후 용인시 장학재단에 방문하여 제출합니다.",
+      "q": "신청은 어떻게 하나요?"
+    },
+    {
+      "a": "원문에 금액 정보는 기재되어 있지 않습니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장학재단장학금효행",
   "howToApply": [
-    "방문신청"
+    "2월 말 공고 내용 및 신청기간 확인",
+    "신청서 작성 후 용인시 장학재단에 방문 제출"
   ],
   "id": "gov24-405000000658",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +61,10 @@
   "sourceId": "405000000658",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 용인시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 효행 공적 학생 장학금 지원",
-    "신청 기간: 2월 말 공고(내용 및 신청기간) 확인 후 방문 신청"
+    "경기도 용인시에서 효행 공적 학생을 대상으로 장학금을 지원합니다.",
+    "신청 기간 및 상세 내용은 2월 말 공고를 통해 확인할 수 있습니다.",
+    "방문 신청을 통해 접수하며 용인시 장학재단으로 문의할 수 있습니다."
   ],
   "title": "장학재단 장학금(효행)",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

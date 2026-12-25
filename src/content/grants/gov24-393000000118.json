@@ -1,10 +1,10 @@
 {
   "agency": "재단법인안산인재육성재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,40 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "장학생 추천서",
+    "미래계획서",
+    "서약서",
+    "개인정보 및 영상정보 수집‧이용 동의서",
+    "본인 주민등록 초본 1부 (주소변동이력 전체 포함 → 거주기간 확인)",
+    "통장사본",
+    "학원비 납입 영수증 , 수강확인증, 사업자등록증 [교육기관(학원) 기 수강 중인 경우](해당자에 한함)",
+    "생활상황 증빙서류(해당자에 한함: 수급자증명서, 한부모가족증명서, 차상위증명서 중 1, 장애인증명서, 가족관계증명서 등)"
+  ],
   "eligibility": [
     "관내 학교밖 청소년 9세~24세"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5899d8e5c5ceeae4",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "본인 부담 학원비의 100만원 이내로 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "접수기관 별로 상이합니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "학교밖청소년장학금",
   "howToApply": [
-    "기타 온라인신청||방문신청||직접입력"
+    "방문 신청 (접수기관: 안산인재육성재단)"
   ],
   "id": "gov24-393000000118",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +68,10 @@
   "sourceId": "393000000118",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "재단법인안산인재육성재단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 검정고시, 자격증 취득 등에 대한 수강료 및 교재비 지원(본인 부담 학원비의 100만원 이내)",
-    "신청 기간: 접수기관 별 상이"
+    "학교밖청소년을 대상으로 검정고시 및 자격증 취득에 필요한 수강료와 교재비를 지원합니다.",
+    "지원 금액은 본인 부담 학원비의 100만원 이내입니다.",
+    "신청 기간은 접수기관 별로 상이하며, 방문 신청으로 진행됩니다."
   ],
   "title": "학교밖청소년 장학금",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

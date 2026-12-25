@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시 동래구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "수민동에 거주하고 있는 고1~고3, 대학생 1·2학년 학생",
-    "신청자 중 성적상위 30%, 수민동 거주기간, 가족상황(한부모, 다자녀 등)등의 선발기준에 따라 총점이 높은 학생에게 지급"
+  "documents": [
+    "장학생 신청서",
+    "학교장 장학생 신청서",
+    "성적증명서",
+    "초본 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "수민동에 거주하고 있는 고1~고3, 대학생 1·2학년 학생"
+  ],
+  "enrichedHash": "877dcb202a8fb512",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "중·고교 학생에게 장학금 연 100만원을 지급합니다.",
+      "q": "장학금 지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "방문신청을 통해 접수합니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "수민동장학회장학금",
   "howToApply": [
+    "학교장 추천을 받음",
     "방문신청"
   ],
   "id": "gov24-330000000110",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +67,10 @@
   "sourceId": "330000000110",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시 동래구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 중·고교 학생에게 장학금 연 100만원 지급",
-    "신청 기간: 접수기관 별 상이"
+    "수민동장학회에서 중·고교 학생에게 장학금을 연 100만원 지급합니다.",
+    "수민동에 거주하는 고1~고3 및 대학생 1·2학년 학생을 대상으로 합니다.",
+    "방문 신청으로 접수하며, 구체적인 신청 기간은 접수기관 별로 다릅니다."
   ],
   "title": "수민동장학회 장학금",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

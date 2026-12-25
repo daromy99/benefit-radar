@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시 동래구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,24 +16,33 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "사직1동에 1년 이상 거주하고 있는 중·고등학생",
-    "경제적 상황, 거주기간, 학교 성적을 반영",
-    "경제적 상황은 보호자의 재산과 소득상황 반영"
+  "documents": [
+    "장학생 선발 신청서",
+    "추천서 - 학교장(당해연도 기준)",
+    "성적 증명서(전년도 기준)",
+    "신청인 서약서",
+    "개인정보 수집‧이용‧제공 및 조회 동의서",
+    "주민등록등본(주소이력 포함)",
+    "건강보험료 납부확인서",
+    "자격득실확인서",
+    "사실증명원(소득 없을 시)",
+    "주택가격확인서, 전월세 계약서 또는 무료임대확인서 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "사직1동에 1년 이상 거주하고 있는 중·고등학생"
+  ],
+  "enrichedHash": "3f61451739dacaff",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "사직1동장학회장학금지원",
   "howToApply": [
-    "방문신청"
+    "사직1동 행정복지센터 방문 신청"
   ],
   "id": "gov24-330000000117",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +61,10 @@
   "sourceId": "330000000117",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시 동래구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 사직1동에 1년 이상 거주하고 있는 중·고등학생에게 연 1회 장학금 지원",
-    "신청 기간: 장학생 선발 모집 시"
+    "사직1동에 1년 이상 거주하는 중·고등학생에게 연 1회 장학금을 지원합니다.",
+    "경제적 상황, 거주기간, 학교 성적을 반영하여 장학생을 선발합니다.",
+    "사직1동 행정복지센터를 방문하여 신청할 수 있습니다."
   ],
   "title": "사직1동 장학회 장학금 지원",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

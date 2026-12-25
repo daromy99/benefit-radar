@@ -1,10 +1,10 @@
 {
   "agency": "경기도 수원시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,41 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "국민기초(생계,의료)수급 장애인이 관내 전입 등 이사로 인해 비용이 발생한 자"
+  "documents": [
+    "이사비 지원 신청서",
+    "임대차계약서",
+    "이사비용 증빙서류(운송계약서 또는 견적서/카드 영수증) ※ 간이영수증 가능",
+    "주민등록 초본",
+    "본인 통장 사본",
+    "수급자증명서",
+    "장애인증명서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "국민기초(생계,의료)수급 장애인",
+    "관내 전입 등 이사로 인해 비용이 발생한 자"
+  ],
+  "enrichedHash": "452593bd705b87aa",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "가구 내 장애인 1명 10만원, 장애인 2명 이상 20만원 지원(가구당 연1회)됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "전입일로부터 1개월 이내에 신청해야 합니다.",
+      "q": "신청 기간은 언제까지인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득장애인이사비지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "전입일로부터 1개월 이내에 신청",
+    "주소지 관할 읍·면·동 주민센터 방문 신청"
   ],
   "id": "gov24-374000000125",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +69,10 @@
   "sourceId": "374000000125",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 수원시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 수원시내 이사 및 타시군 전입자 이사비용 지원",
-    "신청 기간: 전입일로부터 1개월 이내"
+    "수원시는 저소득장애인의 이사비용을 지원합니다.",
+    "수원시내 이사 및 타시군 전입자 중 국민기초생계 및 의료수급 장애인이 대상입니다.",
+    "신청은 전입일로부터 1개월 이내에 주소지 관할 읍·면·동 주민센터에 방문하여 할 수 있습니다."
   ],
   "title": "저소득장애인 이사비 지원",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경기도 용인시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,31 @@
   ],
   "documents": [],
   "eligibility": [
-    "공고일 현재 용인시에 2년이상 계속해서 주민등록을 두고있는 다문화 가정의 학생"
+    "공고일 현재 용인시에 2년 이상 계속해서 주민등록을 두고 있는 다문화 가정의 학생"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c29e39b4b789a467",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "2월 말 공고에서 내용 및 신청기간을 확인한 후 방문 신청할 수 있습니다.",
+      "q": "언제 신청할 수 있나요?"
+    },
+    {
+      "a": "신청서 작성 후 용인시 장학재단(031-6193-4823)에 방문하여 제출합니다.",
+      "q": "어디로 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장학재단장학금무지개",
   "howToApply": [
-    "방문신청"
+    "2월 말 공고 내용 및 신청기간 확인",
+    "신청서 작성",
+    "용인시 장학재단 방문 제출"
   ],
   "id": "gov24-405000000632",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +61,10 @@
   "sourceId": "405000000632",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 용인시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 다문화 가정 학생 장학금 지원",
-    "신청 기간: 2월 말 공고(내용 및 신청기간) 확인 후 방문 신청"
+    "용인시 장학재단은 다문화 가정 학생을 위한 장학금을 지원합니다.",
+    "공고일 기준 용인시에 2년 이상 계속 거주한 다문화 가정 학생이 신청할 수 있습니다.",
+    "2월 말 공고를 확인한 후 방문하여 신청해야 합니다."
   ],
   "title": "장학재단 장학금(무지개)",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

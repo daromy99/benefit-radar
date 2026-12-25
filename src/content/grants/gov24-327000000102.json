@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시 동구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,20 +20,27 @@
   ],
   "documents": [],
   "eligibility": [
-    "부과된 보험료가 최저보험료이하인 저소득노인세대"
+    "주민등록상 65세 이상인 저소득노인세대",
+    "부과된 보험료가 최저보험료 이하인 세대"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7c2dcf09d11e9f8b",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "개인 신청절차는 없으며 건강보험공단에서 부과된 최저보험료인 저소득노인세대를 선정합니다.",
+      "q": "개인이 따로 신청해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득노인세대국민건강보험료지원",
   "howToApply": [
-    "직접입력"
+    "개인 신청절차 없음",
+    "건강보험공단에서 부과된 최저보험료인 저소득노인세대 선정"
   ],
   "id": "gov24-327000000102",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +59,10 @@
   "sourceId": "327000000102",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시 동구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 주민등록상 65세 이상인 저소득노인세대로서 보험료가 최저보험료이하인 세대 건강보험료(장기요양보험료 포함) 지원",
-    "신청 기간: 매월신청(자체산정)"
+    "부산광역시 동구에서 저소득 노인세대의 국민건강보험료를 지원합니다.",
+    "주민등록상 65세 이상이면서 부과된 보험료가 최저보험료 이하인 세대가 대상입니다.",
+    "개인 신청 절차는 없으며 건강보험공단에서 대상 세대를 선정합니다."
   ],
   "title": "저소득 노인세대 국민건강보험료 지원",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

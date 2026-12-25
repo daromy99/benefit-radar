@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시 중구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,25 +18,31 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "2025. 12. 1. 이후 중구 관내에 전입신고를 완료한 무주택 1인 청년 세대주(19세~ 39세)",
-    "소득 : 기준 중위소득 150% 이하,",
-    "주택 : 거래금액 1.5억 이하",
-    "※거래금액=임차보증금+(월세액*100)"
+  "documents": [
+    "청년부동산중개보수 및 이사비지원 사업 신청서",
+    "개인정보 수집 ․ 이용 및 제3자 제공․조회동의서",
+    "가족관계증명서",
+    "통장사본",
+    "임대차계약서 사본",
+    "이사비 및 중개수수료 증빙서류"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "2025. 12. 1. 이후 중구 관내에 전입신고를 완료한 무주택 1인 청년 세대주(19세~39세)",
+    "소득: 기준 중위소득 150% 이하",
+    "주택: 거래금액 1.5억 이하 (거래금액=임차보증금+(월세액*100))"
+  ],
+  "enrichedHash": "a56547e5ea1c4087",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청년부동산중개보수및이사비지원사업",
   "howToApply": [
-    "직접입력"
+    "담당자 이메일 접수를 통한 온라인 신청"
   ],
   "id": "gov24-341000000313",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -55,10 +61,10 @@
   "sourceId": "341000000313",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시 중구에서 안내하는 지원사업입니다.",
-    "지원 내용: - 2025. 12. 1. 이후 관내 전입신고를 완료한 무주택 1인 청년 세대주로 신청자격을 충족하는 자",
-    "신청 기간: 3월 중"
+    "대구광역시 중구에서 청년 부동산중개보수 및 이사비 지원사업을 3월 중에 신청받습니다.",
+    "2025년 12월 1일 이후 중구로 전입한 무주택 1인 청년 세대주를 대상으로 합니다.",
+    "1인당 최대 30만 원 한도 내에서 실비를 생애 1회 지원합니다."
   ],
   "title": "청년 부동산중개보수 및 이사비 지원사업",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

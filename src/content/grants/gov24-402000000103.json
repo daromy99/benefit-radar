@@ -1,10 +1,10 @@
 {
   "agency": "경기도 군포시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,25 +16,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "자립생활정착금 지급 신청서(정착금 사용계획 등) 1부",
+    "주택임대차계약서, 체험홈(주택) 퇴소 (예정)증명서 등 자립생활을 증명할 수 있는 필수서류",
+    "거주시설 퇴소증명서(해당하는 자에 한함)",
+    "자립생활정착금 반납각서(신청자) 1부"
+  ],
   "eligibility": [
-    "장애인거주시설 및 체험홈 주택에서 지역사회 자립을 위해 퇴소한자중 아래 기준을 충족한 자",
     "경기도 내 지역사회 자립을 희망하는 자",
     "신청일 기준 도내 장애인거주시설 및 자립생활체험홈·주택의 입소기간이 2년 이상인 자",
     "「국민기초생활 보장법」에 의한 수급권자 및 차상위계층에 해당하는 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "dedb774df9e1ef44",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "퇴소일로부터 10개월 이내에 신청할 수 있습니다.",
+      "q": "신청 기간은 언제까지인가요?"
+    },
+    {
+      "a": "1인당 2,000만원을 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인자립생활정착금지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "군포시청 및 군포시장애인자립생활센터 방문 및 우편접수"
   ],
   "id": "gov24-402000000103",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +66,10 @@
   "sourceId": "402000000103",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 군포시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 자립초기 거주비용, 편의시설 설치 등 초기정착금 지원",
-    "신청 기간: 퇴소일로부터 10개월 이내"
+    "장애인거주시설 및 체험홈에서 퇴소한 분들의 초기 정착을 돕기 위해 거주비용과 편의시설 설치 비용을 지원합니다.",
+    "신청 기간은 퇴소일로부터 10개월 이내이며, 1인당 2,000만 원이 지원됩니다.",
+    "군포시청 및 군포시장애인자립생활센터를 통해 방문 또는 우편으로 신청할 수 있습니다."
   ],
   "title": "장애인 자립생활 정착금 지원",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

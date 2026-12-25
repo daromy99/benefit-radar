@@ -1,10 +1,10 @@
 {
   "agency": "대전광역시 서구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,21 +18,22 @@
   ],
   "documents": [],
   "eligibility": [
-    "(고등학생) 공고일 기준 1년 성적이 상위 2등급 이상인 자",
-    "(대학생) 공고일 기준 1년 성적이 B+학점 이상인 자"
+    "고등학생: 공고일 기준 1년 성적이 상위 2등급 이상인 자",
+    "대학생: 공고일 기준 1년 성적이 B+학점 이상인 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "ef07b8e55fd4d291",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "고등대학생장학금성적우수",
   "howToApply": [
-    "직접입력"
+    "고등학생: 학교별 취합신청 (우편신청)",
+    "대학생: 학교별 취합신청 (우편신청)"
   ],
   "id": "gov24-366000000103",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +52,10 @@
   "sourceId": "366000000103",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대전광역시 서구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 학업성적 우수 등 사회의 모범이 되는 고등학생(100만원) 및 대학생(150만원)",
-    "신청 기간: 매년 10~11월 중"
+    "대전광역시 서구에서 성적우수 고등학생과 대학생을 대상으로 장학금을 지원합니다.",
+    "지원 금액은 고등학생 100만원, 대학생 150만원입니다.",
+    "신청 기간은 매년 10~11월 중이며, 학교별 취합을 통한 우편신청으로 진행됩니다."
   ],
   "title": "대전 서구 고등·대학생 장학금(성적우수)",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

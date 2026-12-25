@@ -1,10 +1,10 @@
 {
   "agency": "경기도 안산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,20 +20,24 @@
   ],
   "documents": [],
   "eligibility": [
-    "공고일 기준, 부부 모두 안산시에 주민등록을 두고 거주하고 있는 혼인기간 5년이내 무주택 신혼부부"
+    "공고일 기준 부부 모두 안산시에 주민등록을 두고 거주하는 자",
+    "혼인기간 5년 이내 무주택 신혼부부",
+    "기준중위소득 180% 이하 (24년 2인 기준 662만원)",
+    "전용면적 85㎡ 이하, 보증금(전세전환가액) 3억원 이하 주택",
+    "금융권에서 주택전세자금대출을 받았으며 대출용도에 「주택」, 「임차」, 「전세」 등으로 명기된 경우"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4d55eaed65b29530",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "신혼부부전세자금대출이자지원",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 읍·면·동 주민센터 방문"
   ],
   "id": "gov24-393000000111",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +56,10 @@
   "sourceId": "393000000111",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 안산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 신혼부부에게 전세자금 대출이자 일부 현금지원",
-    "신청 기간: 매년 2월경, 2024년 8월경 추가모집 예정"
+    "안산시 거주 무주택 신혼부부에게 전세자금 대출이자를 일부 현금 지원합니다.",
+    "매년 2월경에 모집하며, 2024년 8월경에 추가 모집이 예정되어 있습니다.",
+    "주소지 관할 읍·면·동 주민센터를 방문하여 신청할 수 있습니다."
   ],
   "title": "신혼부부 전세자금 대출이자 지원",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

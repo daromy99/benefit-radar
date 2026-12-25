@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시 강서구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "대상자 선정 전: 원예육묘용 상토 구입비 지원 신청서",
+    "대상자 선정 후: 입금내역서, 세금계산서, 공급내역서, 사업자 등록증, 개인정보 수집이용 동의서, 통장사본 등"
+  ],
   "eligibility": [
     "원예작물을 재배하는 농업인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "01a3fe8c73b1bc56",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매년 1월 중입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "1포/20L 당 7,000원 지원됩니다.",
+      "q": "얼마나 지원받을 수 있나요?"
+    },
+    {
+      "a": "거주지 관할 읍면동 주민센터에 방문하여 신청서를 제출하면 됩니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "원예육묘용상토구입비지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터에 사업신청기간 내 방문하여 신청서 제출"
   ],
   "id": "gov24-336000000197",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +66,10 @@
   "sourceId": "336000000197",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시 강서구에서 안내하는 지원사업입니다.",
-    "지원 내용: 경영에 어려움을 겪고 있는 원예작물 생산 농가의 영농자재 (원예육묘용 상토) 구입비 지원",
-    "신청 기간: 매년 1월 중"
+    "부산광역시 강서구에서 원예작물 생산 농가의 영농자재(원예육묘용 상토) 구입비를 지원합니다.",
+    "원예작물을 재배하는 농업인을 대상으로 하며 1포/20L 당 7,000원을 지원합니다.",
+    "신청은 매년 1월 중에 거주지 관할 읍면동 주민센터로 방문하여 접수합니다."
   ],
   "title": "원예육묘용 상토 구입비 지원",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

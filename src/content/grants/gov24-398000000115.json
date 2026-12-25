@@ -1,10 +1,10 @@
 {
   "agency": "경기도 구리시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,23 +17,31 @@
     "cash",
     "housing"
   ],
-  "documents": [],
+  "documents": [
+    "설치대상 주택이 기재된 건축물대장 또는 등기 등록된 등기부등본 1부",
+    "본인서명사실확인서 1부",
+    "표준 설치계약서 1부(3쪽 분량, 개인정보이용 동의서 포함)",
+    "주택지원사업 안내확인서 1부(2쪽 분량)",
+    "한전 전기사용량(신청 시점의 직전 월까지 1년) 증빙자료"
+  ],
   "eligibility": [
     "단독주택 소유자 또는 소유예정자(3KW)",
     "공동, 단독주택 소유자 또는 임차인(1000W 이하)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "755fbf443c30aab4",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "태양광주택3kw지붕태양광보급지원",
   "howToApply": [
-    "방문신청"
+    "신청 전 한국에너지공단 선정 태양광 시공업체와 사전 협의 진행",
+    "온라인 신청(3KW): 그린홈(greenhome.kemco.or.kr)을 통해 참여시공업체 선택 후 상담 및 계약 진행",
+    "구리시청 및 참여업체 접수(1000W 이하): 구리시청 환경과 및 참여업체로 참여신청서 접수"
   ],
   "id": "gov24-398000000115",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +60,10 @@
   "sourceId": "398000000115",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 구리시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 3KW 이하 태양광 설치비 지원(단독주택 소유자 또는 소유예정자)",
-    "신청 기간: 접수기관 별 상이"
+    "경기도 구리시에서 태양광 주택 보급 지원 사업을 진행합니다.",
+    "3kW 이하 또는 1000W 이하의 태양광 설치비를 지원합니다.",
+    "신청 자격과 절차는 공식 공고에서 최종 확인이 필요합니다."
   ],
   "title": "태양광 주택(3kW 지붕태양광) 보급 지원",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

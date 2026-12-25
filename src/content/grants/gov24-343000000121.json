@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시 서구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,30 @@
   ],
   "documents": [],
   "eligibility": [
-    "요건 충족 서구 거주 초·중·고등학생"
+    "요건을 충족하는 서구 거주 초·중·고등학생",
+    "예술, 체육, 문화, 기능 등 분야의 우수자(전국대회 입상자 등)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f3559238de2bebe1",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매년 8~9월입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "거주지 관할 동 주민센터에 방문하여 신청할 수 있습니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "서구인재육성재단장학금특기",
   "howToApply": [
-    "방문신청"
+    "선발기간 중 거주지 관할 동 주민센터 방문 신청"
   ],
   "id": "gov24-343000000121",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +60,10 @@
   "sourceId": "343000000121",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시 서구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 예술, 체육, 문화, 기능 등 분야의 우수자(전국대회 입상자 등)에게 장학금 지원",
-    "신청 기간: 매년 8~9월"
+    "대구광역시 서구에서 예술, 체육, 문화, 기능 등 분야의 우수자에게 장학금을 지원합니다.",
+    "신청 기간은 매년 8월에서 9월 사이입니다.",
+    "거주지 관할 동 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "서구인재육성재단 장학금(특기)",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

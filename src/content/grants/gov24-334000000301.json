@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시 사하구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "사하구에 주민등록이 되어 있는 모든 구민(등록외국인 포함)"
+  "documents": [
+    "보험금 청구서",
+    "주민등록등본(초본) 등",
+    "보장항목별 별도 서류 (☎1522-3556 문의)"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "eligibility": [
+    "사하구에 주민등록이 되어 있는 모든 구민 (등록외국인 포함)"
+  ],
+  "enrichedHash": "658109b653c0cdc3",
+  "exclusions": [
+    "상법 제732조에 의거 15세 미만자의 사망담보 제외"
+  ],
+  "faq": [
+    {
+      "a": "사고발생일로부터 3년간입니다.",
+      "q": "신청 기간은 언제까지인가요?"
+    },
+    {
+      "a": "1522-3556입니다.",
+      "q": "문의할 수 있는 전화번호는 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "구민안전보험",
   "howToApply": [
-    "직접입력"
+    "보험사 상담접수센터 전화문의 (1522-3556)",
+    "팩스 접수 (0507-774-0662)"
   ],
   "id": "gov24-334000000301",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +66,10 @@
   "sourceId": "334000000301",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시 사하구에서 안내하는 지원사업입니다.",
-    "지원 내용: 상해사망(교통상해 제외) 500만원",
-    "신청 기간: 사고발생일로부터 3년간"
+    "사하구에 주민등록이 되어 있는 모든 구민(등록외국인 포함)을 대상으로 하는 구민안전보험입니다.",
+    "상해사망, 65세 이상 상해진단 위로금, 익사사고 사망, 자전거 상해 사망 등 다양한 보장 내용이 포함되어 있습니다.",
+    "신청 기간은 사고 발생일로부터 3년간이며 보험사 상담접수센터를 통해 접수할 수 있습니다."
   ],
   "title": "사하구 구민안전보험",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "거제해양관광개발공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,32 @@
   "benefitTypes": [],
   "documents": [],
   "eligibility": [
-    "장애인, 독립유공자, 국가유공자, 5.18민주유공자, 참전유공자, 특수임무유공자, 고엽제후유의증 환자, 의사상자, 국민기초생활수급자, 다자녀가정, 다문화가족, 한부모가족"
+    "장애인",
+    "독립유공자",
+    "국가유공자",
+    "5.18민주유공자",
+    "참전유공자",
+    "특수임무유공자",
+    "고엽제후유의증 환자",
+    "의사상자",
+    "국민기초생활수급자",
+    "다자녀가정",
+    "다문화가족",
+    "한부모가족"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "75aae1910e368049",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "자연휴양림이용요금감면",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "숙박: 온라인 사전 예약신청 및 결제(선착순) (https://www.foresttrip.go.kr/indvz/main.do?hmpgId=ID02030059)",
+    "입장/주차: 현장 신청 (거제자연휴양림 방문 시 담당자 증빙자료 확인 후 감면처리)"
   ],
   "id": "gov24-O00011800002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +62,10 @@
   "sourceId": "O00011800002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "거제해양관광개발공사에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 주차료 면제",
-    "신청 기간: 상시신청"
+    "자연휴양림 이용요금 감면 사업은 거제해양관광개발공사에서 상시신청으로 진행합니다.",
+    "지원대상에게는 주차료 면제 및 비수기 주중 숙박 감면 혜택이 제공됩니다.",
+    "신청방법은 숙박의 경우 온라인 사전 예약신청 및 결제이며, 입장 및 주차는 현장 신청입니다."
   ],
   "title": "자연휴양림 이용요금 감면",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

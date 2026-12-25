@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시 강서구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,33 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "출산통합처리 신청서"
+  ],
   "eligibility": [
     "(2026.07.01. 개정) 부모 중 1인 이상과 둘째 이후 출생 자녀가 그 자녀의 출생신고일 현재 강서구 같은 주민등록지에 등재 및 거주"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "3439510dd2a5d124",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "출생일로부터 90일 이내에 신청해야 합니다.",
+      "q": "신청 기간은 언제까지인가요?"
+    },
+    {
+      "a": "둘째자녀 50만원(일시금), 셋째 이후 자녀 120만원(일시금)을 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출산지원금지원",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 읍면동 주민센터에 방문하여 신청"
   ],
   "id": "gov24-336000000200",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +63,10 @@
   "sourceId": "336000000200",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시 강서구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 둘째자녀 50만원(일시금)",
-    "신청 기간: 출생일로부터 90일 이내"
+    "부산광역시 강서구에서 둘째 이후 출생 자녀를 둔 가정을 대상으로 출산지원금을 지원합니다.",
+    "지원 금액은 둘째 자녀 50만 원, 셋째 이후 자녀 120만 원을 일시금으로 지급합니다.",
+    "출생일로부터 90일 이내에 주소지 관할 읍면동 주민센터를 방문하여 신청할 수 있습니다."
   ],
   "title": "출산지원금 지원",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

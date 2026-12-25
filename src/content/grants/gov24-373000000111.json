@@ -1,10 +1,10 @@
 {
   "agency": "울산광역시 울주군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,30 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "학교장 및 읍면장 추천서",
+    "성적증명서",
+    "통장사본",
+    "소득증명서류(중위소득 65%이하)"
+  ],
   "eligibility": [
     "생계급여, 의료급여, 주거급여, 교육급여, 차상위계층 및 기준중위소득 65% 이하의 자녀 중 성적우수자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "8b7b063cf3d90963",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득주민자녀장학금지원",
   "howToApply": [
-    "방문신청"
+    "학생 신청(학교)",
+    "신청자 중 추천대상 선별 제출(학교 → 읍·면)",
+    "읍·면장 추천 대상자 제출(읍·면 → 군)",
+    "학생이 등본상 거주지 읍·면 행정복지센터 직접 방문신청 가능"
   ],
   "id": "gov24-373000000111",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +60,10 @@
   "sourceId": "373000000111",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "울산광역시 울주군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 기초생활수급자 및 차상위계층, 중위소득 65%이하 중·고등학생 중 학업성적 우수자에게 장학금 지원",
-    "신청 기간: 매년 5월 경"
+    "울산광역시 울주군에서 저소득주민자녀 장학금을 지원합니다.",
+    "기초생활수급자, 차상위계층, 기준중위소득 65% 이하의 학업성적 우수 중·고등학생 자녀가 대상입니다.",
+    "매년 5월 경에 신청할 수 있습니다."
   ],
   "title": "저소득주민자녀 장학금 지원",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

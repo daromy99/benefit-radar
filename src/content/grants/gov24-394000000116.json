@@ -1,10 +1,10 @@
 {
   "agency": "경기도 고양시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "사업계획서",
+    "개인정보제공 동의서",
+    "청렴이행각서"
+  ],
   "eligibility": [
     "가금류 사육농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "55158ed2348a03e0",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매년 2월에 신청할 수 있습니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "환기시설, 에어쿨시설 등 가금류 사육환경 개선시설 설치비를 지원받을 수 있습니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "가금농가사육환경개선시설지원",
   "howToApply": [
-    "방문신청"
+    "농업기술센터 방문 신청",
+    "우편 신청"
   ],
   "id": "gov24-394000000116",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "394000000116",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 고양시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 가금류 사육농가 대상으로 환기시설, 에어쿨시설 등 사육환경 개선시설 설치비 지원",
-    "신청 기간: 매년 2월"
+    "경기도 고양시에서 가금류 사육농가를 대상으로 사육환경개선시설 설치비를 지원합니다.",
+    "환기시설과 에어쿨시설 등 사육환경 개선에 필요한 시설 설치를 돕습니다.",
+    "매년 2월에 농업기술센터를 방문하거나 우편을 통해 신청할 수 있습니다."
   ],
   "title": "가금농가 사육환경개선시설 지원",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

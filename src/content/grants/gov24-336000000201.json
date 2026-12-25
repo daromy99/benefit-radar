@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시 강서구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,25 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "사업 신청시 : 신청서, 견적서, (공동이용 신청시)공동이용 농업인 명단",
+    "보조금 신청시 : 보조금 신청서, 거래명세서, 공급확인서, 사진(전면, 제조번호), 농기계 구입비용 지급(입금) 확인서, 세금계산서 등"
+  ],
   "eligibility": [
     "관내 거주, 경작하는 농업경영체 등록 농업인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e4939f03da0e4ccc",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "맞춤형농기계구입비지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터에 방문 신청"
   ],
   "id": "gov24-336000000201",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "336000000201",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시 강서구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 관내 거주, 경작하는 농업경영체 등록 농업인에게 농기계 융자지원한도액의 70~90%(한도 300만원~1,000만원)이내로 농기계 구입비 지원",
-    "신청 기간: 연초"
+    "부산광역시 강서구에서 맞춤형 농기계 구입비 지원 사업을 연초에 신청 받습니다.",
+    "관내 거주 및 경작하는 농업경영체 등록 농업인을 대상으로 합니다.",
+    "농기계 융자지원한도액의 70~90% 이내로 구입비를 지원합니다."
   ],
   "title": "맞춤형 농기계 구입비 지원",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

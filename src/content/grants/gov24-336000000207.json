@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시 강서구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "거래명세서",
+    "사업자등록증",
+    "공급확인서",
+    "입금내역서",
+    "세금계산서 등"
+  ],
   "eligibility": [
     "관내 양액재배 농가 중 선정된 농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "3e1e61a36ffa8f41",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "양액재배농가배지지원",
   "howToApply": [
-    "방문신청"
+    "사업신청기간 내 거주지 관할 읍면동 주민센터에 방문하여 신청서 제출"
   ],
   "id": "gov24-336000000207",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +56,10 @@
   "sourceId": "336000000207",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시 강서구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 관내 양액재배 농가에 배지 구입비 일부 지원",
-    "신청 기간: 매년 1월 중"
+    "부산광역시 강서구에서 관내 양액재배 농가를 대상으로 배지 구입비 일부를 지원합니다.",
+    "신청 기간은 매년 1월 중입니다.",
+    "거주지 관할 읍면동 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "양액재배농가 배지 지원",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

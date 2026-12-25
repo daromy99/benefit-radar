@@ -1,10 +1,10 @@
 {
   "agency": "대전광역시 대덕구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "❍ 지원대상 : 신생아 또는 영아의 출생신고일 현재 대덕구에 주민등록이 되어 있는 신생아 또는 영아와 함께 거주하는 부 또는 모"
+  "documents": [
+    "출산서비스 통합처리 신청서(동 행정복지센터 구비)",
+    "신분증",
+    "통장사본(신청인)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "신생아 또는 영아의 출생신고일 현재 대덕구에 주민등록이 되어 있는 신생아 또는 영아와 함께 거주하는 부 또는 모"
+  ],
+  "enrichedHash": "7e1ae1bbd7519c94",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "출생신고 후 1년 이내 신청 가능합니다.",
+      "q": "언제까지 신청해야 하나요?"
+    },
+    {
+      "a": "출생아당 500,000원(일시금)입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "대덕구출생축하금",
   "howToApply": [
-    "방문신청"
+    "신분증 및 통장사본 지참 후 행정복지센터 방문 신청"
   ],
   "id": "gov24-368000000114",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "368000000114",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대전광역시 대덕구에서 안내하는 지원사업입니다.",
-    "지원 내용: ❍ 대덕구출생축하금 지급",
-    "신청 기간: 출생신고 후 1년 이내 신청 가능"
+    "대전광역시 대덕구에서 출생축하금을 지원합니다.",
+    "출생아당 500,000원을 일시금으로 지급합니다.",
+    "출생신고 후 1년 이내에 신청할 수 있습니다."
   ],
   "title": "대덕구출생축하금",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

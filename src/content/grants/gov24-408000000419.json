@@ -1,10 +1,10 @@
 {
   "agency": "보건복지부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "의료급여 수급권자 중 20~64세 세대주 및 세대원"
+  "documents": [
+    "국민건강보험공단 발송 건강검진표",
+    "신분증"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "의료급여 수급권자 중 20~64세 세대주 및 세대원",
+    "의료급여 수급권자"
+  ],
+  "enrichedHash": "93d40fcb496c7d2f",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "검진대상자로 통보받은 당해 연도 내에 신청 및 검진이 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "문진과 진찰, 신체계측, 혈압측정, 시력·청력 측정, 흉부방사선 촬영, 요검사, 혈액검사, 구강검진, 심뇌혈관질환 위험평가, 인지기능장애 검사, B형·C형 간염검사, 구강 치면세균막 검사, 골밀도 검사, 생활습관평가, 정신건강검사(우울증, 조기정신증), 폐기능검사가 포함됩니다.",
+      "q": "지원 내용에는 어떤 검사들이 포함되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "의료급여수급권자일반건강검진비지원",
   "howToApply": [
-    "신청불필요"
+    "국민건강보험공단에서 발송한 건강검진표 지참",
+    "검진기관 방문 및 검진 실시"
   ],
   "id": "gov24-408000000419",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "408000000419",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "보건복지부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 일반건강검진(20세~64세)",
-    "신청 기간: 검진대상자로 통보받은 당해 연도 내"
+    "보건복지부에서 의료급여수급권자 일반건강검진비 지원 사업을 진행합니다.",
+    "20세부터 64세까지의 의료급여 수급권자 세대주 및 세대원이 대상입니다.",
+    "국민건강보험공단에서 발송한 건강검진표와 신분증을 지참하여 검진기관을 방문하면 됩니다."
   ],
   "title": "의료급여수급권자 일반건강검진비 지원",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

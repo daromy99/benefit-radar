@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시 달성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,22 +18,33 @@
     "voucher",
     "startup"
   ],
-  "documents": [],
-  "eligibility": [
-    "◉ 달성군 거주 여성"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "달성군 거주 여성"
+  ],
+  "enrichedHash": "7730a5d539984fdf",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "교육비는 전액 무료(교재비, 실습비 포함)입니다.",
+      "q": "교육비는 얼마인가요?"
+    },
+    {
+      "a": "실업급여 수급자 구직활동 면제, 교육비 전액 무료, 중식 및 교통비 지급, 창업 및 수료 후 창업지원금 지급(최대 50만원까지) 혜택이 있습니다.",
+      "q": "어떤 혜택이 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "오픈마켓전문셀러양성사업",
   "howToApply": [
-    "방문신청"
+    "상시 공고에 따른 신청"
   ],
   "id": "gov24-348000000421",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +63,10 @@
   "sourceId": "348000000421",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시 달성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ◉ 창업 훈련내용",
-    "신청 기간: 2026년 상반기 예정"
+    "대구광역시 달성군에서 오픈마켓 전문셀러 양성사업의 상반기 예정을 안내합니다.",
+    "달성군 거주 여성을 대상으로 창업 훈련 및 교육생 혜택을 지원합니다.",
+    "상시 공고에 따라 신청하실 수 있습니다."
   ],
   "title": "오픈마켓 전문셀러 양성사업",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }

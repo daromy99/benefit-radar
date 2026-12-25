@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시 수영구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-26",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,34 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "저소득한부모 가족 50가구"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "058b7fc7cc230de1",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "개인 신청절차는 없으며 동 행정복지센터에서 추천하여 구에서 선별 확정합니다.",
+      "q": "개인이 직접 신청할 수 있나요?"
+    },
+    {
+      "a": "30만원씩 50가구 지원합니다.",
+      "q": "지원금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득한부모가족생활안정지원금지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "동 행정복지센터에서 추천하여 구에서 선별 확정"
   ],
   "id": "gov24-338000000102",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-25",
+  "lastSeenAt": "2026-12-26",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +62,10 @@
   "sourceId": "338000000102",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시 수영구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 9월 가정의달을 맞이하여 저소득 한부모가족에게 30만원씩 50가구 지원",
-    "신청 기간: 없음"
+    "부산광역시 수영구에서 저소득 한부모가족 생활안정지원금 지원 사업을 안내합니다.",
+    "9월 가정의달을 맞이하여 저소득 한부모가족에게 30만원씩 50가구를 지원합니다.",
+    "개인 신청절차는 없으며 동 행정복지센터에서 추천하여 구에서 선별 확정합니다."
   ],
   "title": "저소득 한부모가족 생활안정지원금 지원",
-  "verifiedAt": "2026-12-25"
+  "verifiedAt": "2026-12-26"
 }
