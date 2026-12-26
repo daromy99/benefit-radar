@@ -56,6 +56,7 @@ const ldItems = [websiteLd(), ...jsonLd].filter(Boolean);
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
+    <link rel="alternate" type="application/rss+xml" title={`${SITE_NAME} RSS`} href={absoluteUrl('/rss.xml')} />
     <meta name="robots" content={robotsContent} />
     <meta name="naver-site-verification" content="ffb86e3e892e9a8f62693fd7861ebe5be2115f99" />
     <link rel="icon" href="/favicon.ico" sizes="any" />
