@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 동해시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-27",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,25 +18,29 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
-    "국민기초생활보장법상 의료급여수급자가 아닌 세대로 국민건강보험료 및 노인장기요양보험료의 부과금액이 최저보험료 미만인 세대",
+    "국민기초생활보장법상 의료급여수급자가 아닌 세대",
+    "국민건강보험료 및 노인장기요양보험료의 부과금액이 최저보험료 미만인 세대",
     "주민등록상 65세 이상 노인으로 구성된 세대",
     "장애인복지법상 등록 장애인이 있는 세대",
     "한부모가족지원법상 한부모 또는 조손가족"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "102eab83bb475016",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득주민국민건강보험료지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "국민건강보험공단에서 통보한 자료를 토대로 시담당자가 대상자 최종 선정"
   ],
   "id": "gov24-421000000634",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-26",
+  "lastSeenAt": "2026-12-27",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -55,10 +59,10 @@
   "sourceId": "421000000634",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 동해시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 저소득주민 건강보험료 지원",
-    "신청 기간: 매월"
+    "동해시에서 저소득 주민을 대상으로 국민건강보험료를 지원합니다.",
+    "의료급여수급자가 아니며 보험료 부과금액이 최저보험료 미만인 65세 이상 노인, 장애인, 한부모 및 조손가족 세대 등이 대상입니다.",
+    "개인 신청 절차는 없으며 국민건강보험공단 자료를 토대로 담당자가 대상자를 선정합니다."
   ],
   "title": "저소득 주민 국민건강보험료 지원",
-  "verifiedAt": "2026-12-26"
+  "verifiedAt": "2026-12-27"
 }

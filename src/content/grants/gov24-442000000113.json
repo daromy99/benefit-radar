@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 보은군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-27",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,30 @@
   ],
   "documents": [],
   "eligibility": [
-    "관내 과수재배 농가"
+    "관내 주소를 두고 0.1ha 이상 과수재배를 하는 농업인 (생산자 단체인 농협을 통함)",
+    "관내 주소를 두고 0.2ha 이상 과수재배를 하는 농업인 (과수생리활성농자재 구입비 지원 대상)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "3a798dc9af38e243",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매년 1월 중입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "구입비 일부(50%)를 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "고품질과수생산지원",
   "howToApply": [
-    "방문신청"
+    "관할 읍면행정복지센터 방문 신청"
   ],
   "id": "gov24-442000000113",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-26",
+  "lastSeenAt": "2026-12-27",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +60,10 @@
   "sourceId": "442000000113",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 보은군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 관내 주소를 둔 0.1ha 이상 과수재배 농업인에 생산자 단체(농협)을 통하여 과실 품질향상 비료 및 과수재배용 유기질비료, 과일봉지, 반사필름, 냉해피해 경감제 구입비 일부(50%) 지원",
-    "신청 기간: 매년 1월중"
+    "보은군은 관내 과수재배 농가를 대상으로 고품질 과수생산 지원사업을 실시합니다.",
+    "과실 품질향상 비료, 유기질비료, 과일봉지, 반사필름, 냉해피해 경감제 및 생리활성농자재 구입비 일부(50%)를 지원합니다.",
+    "매년 1월 중에 관할 읍면행정복지센터를 방문하여 신청할 수 있습니다."
   ],
   "title": "고품질 과수생산 지원",
-  "verifiedAt": "2026-12-26"
+  "verifiedAt": "2026-12-27"
 }

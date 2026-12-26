@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 영월군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-27",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -22,18 +22,28 @@
   "eligibility": [
     "관내 일반음식점 중 모범업소로 지정된 음식점"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "326628ad2e40eafc",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상수도 사용요금 및 지하수 수질검사 비용, 쓰레기 종량제 봉투(50L기준)를 지원받을 수 있습니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    },
+    {
+      "a": "매 분기별 상수도요금은 월 징수요금의 30%, 월 20만원 한도로 지원되며 매 분기 익 월말 계좌이체됩니다. 단, 매 분기 기준 상수도 요금 체납액이 없어야 합니다.",
+      "q": "상수도 요금은 어떻게 지원되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "모범음식점인센티브지원",
   "howToApply": [
-    "방문신청"
+    "영월군청 환경위생과(위생팀) 방문 신청",
+    "한국외식업중앙회 강원도지회 영월군지부 방문 신청"
   ],
   "id": "gov24-427000000235",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-26",
+  "lastSeenAt": "2026-12-27",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +62,10 @@
   "sourceId": "427000000235",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 영월군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 상수도 사용요금 및 지하수 수질검사 비용 지원",
-    "신청 기간: 하반기(모범음식점 신청업소 모집공고)"
+    "영월군 내 모범업소로 지정된 일반음식점을 대상으로 인센티브를 지원합니다.",
+    "상수도 사용요금, 지하수 수질검사 비용, 쓰레기 종량제 봉투를 지원합니다.",
+    "영월군청 환경위생과 또는 한국외식업중앙회 영월군지부를 방문하여 신청할 수 있습니다."
   ],
   "title": "모범음식점 인센티브 지원",
-  "verifiedAt": "2026-12-26"
+  "verifiedAt": "2026-12-27"
 }

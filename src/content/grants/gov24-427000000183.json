@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 영월군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-27",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,24 +18,40 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신청서",
+    "귀농인 영농 정착 지원사업 계획서",
+    "주민등록등·초본(주소이력 포함)",
+    "영농기반 증빙 서류(농업경영체등록확인서, 농지원부, 임차농지현황, 농지경작현황 등)",
+    "영농교육확인서 및 수료증(해당자)",
+    "사회봉사활동 확인서(해당자)"
+  ],
   "eligibility": [
     "농촌 외의 지역에서 1년 이상 농업 외의 산업분야에 종사한 자 또는 타 시군 농촌지역에서 거주하면서 농업 외의 산업분야에 종사한 자",
     "농업경영을 목적으로 영월군에 이주하여 주민등록을 전입하고 실제 거주하면서 농업에 종사하는 자",
     "사업 신청년도 기준 농업경영체 등록 5년 이내인 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4fdbaa914d0620e1",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "1~2월 중입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "귀농인의 영농정착을 위한 영농시설 및 농기계 구입 지원을 받을 수 있습니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "귀농인영농정착지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청: 영월군농업기술센터 자원육성과 귀농귀촌팀(강원특별자치도 영월군 영월읍 덕포우회길 329)"
   ],
   "id": "gov24-427000000183",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-26",
+  "lastSeenAt": "2026-12-27",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +70,10 @@
   "sourceId": "427000000183",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 영월군에서 안내하는 지원사업입니다.",
-    "지원 내용: 귀농인의 영농정착을 위한 영농시설 및 농기계 구입 지원",
-    "신청 기간: 1~2월중"
+    "강원특별자치도 영월군에서 귀농인의 영농 정착을 지원합니다.",
+    "영농시설 및 농기계 구입 비용을 지원하는 사업입니다.",
+    "신청 기간은 1~2월 중이며 방문 접수로 진행됩니다."
   ],
   "title": "귀농인 영농 정착 지원",
-  "verifiedAt": "2026-12-26"
+  "verifiedAt": "2026-12-27"
 }

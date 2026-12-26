@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 부여군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-27",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,39 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "지원신청서"
+  ],
   "eligibility": [
+    "군내 거주 벼 재배농가",
     "관내 주소를 두고 벼 재배하는 농업인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "74f2f1b63a714359",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "15포/ha 입니다.",
+      "q": "지원 기준량은 어떻게 되나요?"
+    },
+    {
+      "a": "3월 중(영농기 이전)입니다.",
+      "q": "공급시기는 언제인가요?"
+    },
+    {
+      "a": "업체별 공급가격 중 70% 보조합니다.",
+      "q": "보조율은 얼마나 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "벼육묘상자처리제지원",
   "howToApply": [
-    "방문신청"
+    "지원신청서를 작성합니다.",
+    "주소지 읍면사무소(주민센터)에 방문하여 제출합니다."
   ],
   "id": "gov24-457000000133",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-26",
+  "lastSeenAt": "2026-12-27",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +67,10 @@
   "sourceId": "457000000133",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 부여군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원자격 : 군내 거주 벼 재배농가",
-    "신청 기간: 매년"
+    "충청남도 부여군에서 벼육묘 상자처리제 지원사업을 매년 진행합니다.",
+    "군내 거주하며 벼를 재배하는 농업인을 대상으로 사업단가의 70%를 보조합니다.",
+    "주소지 읍면사무소에 방문하여 지원신청서를 제출하면 됩니다."
   ],
   "title": "벼육묘 상자처리제 지원",
-  "verifiedAt": "2026-12-26"
+  "verifiedAt": "2026-12-27"
 }

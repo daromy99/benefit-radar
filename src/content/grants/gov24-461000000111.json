@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 예산군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-27",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,22 +17,33 @@
     "cash",
     "housing"
   ],
-  "documents": [],
-  "eligibility": [
-    "예산군으로 이주한 귀농인(귀농 5년 이하 우선), 만 19세 이상"
+  "documents": [
+    "신청서",
+    "주민등록 초본",
+    "주택수리계획서(사업양식)",
+    "주택등기대장(건물등기부등본)",
+    "임대차계약서",
+    "농지원부 등 증빙자료",
+    "교육이수 실적자료",
+    "견적서 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "예산군으로 이주한 귀농인 (귀농 5년 이하 우선)",
+    "만 19세 이상"
+  ],
+  "enrichedHash": "74dcf5685a9180fb",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "귀농인주택수리비지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "방문 신청 : 예산군농업기술센터 미래농업과 귀농지원팀(신암면 오신로 852 1층)",
+    "온라인 신청 : 예산군농업기술센터 알림마당 - 시범사업 온라인 접수"
   ],
   "id": "gov24-461000000111",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-26",
+  "lastSeenAt": "2026-12-27",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +62,10 @@
   "sourceId": "461000000111",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 예산군에서 안내하는 지원사업입니다.",
-    "지원 내용: 예산군으로 이주한 5년 이하 귀농인에게 농가주택 수리비 지원(개소당 450만원, 5개소 지원) 집 리모델링, 보일러 교체, 부엌, 화장실 개량 등",
-    "신청 기간: 사업이 있을 경우, 매년 1월 초순~하순"
+    "충청남도 예산군은 예산군으로 이주한 귀농인을 대상으로 농가주택 수리비를 지원합니다.",
+    "지원 내용은 집 리모델링, 보일러 교체, 부엌 및 화장실 개량 등이며 개소당 450만원, 5개소를 지원합니다.",
+    "신청 기간은 사업이 있을 경우 매년 1월 초순부터 하순까지입니다."
   ],
   "title": "귀농인 주택수리비 지원",
-  "verifiedAt": "2026-12-26"
+  "verifiedAt": "2026-12-27"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 논산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-27",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,33 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신청서"
+  ],
   "eligibility": [
     "논산시민 중에 농업경영체등록을 한 벼 재배 농업인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "2866faf5f7bc8c92",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매년 2~3월이나 지자체 일정에 따라 달라질 수 있습니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "주소지 관할 주민센터에 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "벼못자리용제조상토지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "주소지 관할 주민센터 방문 신청"
   ],
   "id": "gov24-454000000135",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-26",
+  "lastSeenAt": "2026-12-27",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +61,10 @@
   "sourceId": "454000000135",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 논산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 논산시 관내 벼 재배농가에게 못자리용 제조상토 구입비 일부 지원",
-    "신청 기간: 매년 2~3월(지자체 일정에 따라 달라질 수 있음)"
+    "충청남도 논산시는 논산시 관내 벼 재배농가에게 못자리용 제조상토 구입비 일부를 지원합니다.",
+    "신청 기간은 매년 2~3월이나 지자체 일정에 따라 달라질 수 있습니다.",
+    "방문 신청을 통해 주소지 관할 주민센터에 신청서를 제출하여 진행할 수 있습니다."
   ],
   "title": "벼 못자리용 제조상토 지원",
-  "verifiedAt": "2026-12-26"
+  "verifiedAt": "2026-12-27"
 }

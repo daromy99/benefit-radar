@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 청양군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-27",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,41 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "결혼이민자 중 입국 후 3년 이상 된 가정",
-    "(동 사업 기 수혜자 무조건 지원 대상 제외 원칙)"
+  "documents": [
+    "주민등록등본",
+    "가족관계증명서",
+    "혼인관계증명서",
+    "출입국사실증명서",
+    "건강보험료 납부확인서 또는 영수증",
+    "통장사본",
+    "기초생활수급자, 차상위, 기타 저소득 증빙 서류(해당 시)"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "eligibility": [
+    "결혼이민자 중 입국 후 3년 이상 된 가정"
+  ],
+  "enrichedHash": "2277f1a6eb6db1d0",
+  "exclusions": [
+    "동 사업 기 수혜자 무조건 지원 대상 제외 원칙"
+  ],
+  "faq": [
+    {
+      "a": "1가구 당 왕복 항공료 3,000,000원 이내(최대 4인/ 이코노미석 기준) 및 체재비 500,000원을 지원합니다.",
+      "q": "지원 내용은 무엇인가요?"
+    },
+    {
+      "a": "읍면 주민센터에 방문하여 신청할 수 있습니다.",
+      "q": "신청 방법은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "결혼이민자모국방문지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "읍면 주민센터 방문하여 신청"
   ],
   "id": "gov24-459000000123",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-26",
+  "lastSeenAt": "2026-12-27",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +69,10 @@
   "sourceId": "459000000123",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 청양군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 결혼이민자 가정이 모국 방문 시 항공료 및 체재비 지원",
-    "신청 기간: 1월"
+    "충청남도 청양군에서 결혼이민자 가정이 모국 방문 시 항공료 및 체재비를 지원합니다.",
+    "신청 기간은 1월이며, 읍면 주민센터를 방문하여 신청할 수 있습니다.",
+    "지원 금액은 1가구당 왕복 항공료 3,000,000원 이내와 체재비 500,000원입니다."
   ],
   "title": "결혼이민자 모국방문 지원",
-  "verifiedAt": "2026-12-26"
+  "verifiedAt": "2026-12-27"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 횡성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-27",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "횡성군에 주민등록을 하고 실제 거주중인 농업경영체 등록농가"
+  "documents": [
+    "가뭄대비 관수장비 지원 사업신청서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "횡성군에 주민등록을 하고 실제 거주중인 농업경영체 등록농가",
+    "횡성군에 주민등록을 하고 실제 거주중인 농업인"
+  ],
+  "enrichedHash": "428d3fb67e4c26f7",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매년 1월 1일부터 1월 31일까지 (1월 중) 신청할 수 있습니다.",
+      "q": "언제 신청할 수 있나요?"
+    },
+    {
+      "a": "주민등록주소지 관할 읍면행정복지센터 산업팀에 방문하여 신청합니다.",
+      "q": "어디서 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "가뭄대비관수장비지원",
   "howToApply": [
-    "방문신청"
+    "매년 1.1~1.31. 기간 내에 신청합니다.",
+    "주민등록주소지 관할 읍면행정복지센터 산업팀에 방문하여 신청합니다."
   ],
   "id": "gov24-426000000134",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-26",
+  "lastSeenAt": "2026-12-27",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "426000000134",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 횡성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 횡성군에 주민등록을 하고 실제 거주중인 농업인에게 한해 대책에 필요한 관수 농자재 구입비의 일부 지원",
-    "신청 기간: 1월중"
+    "횡성군은 가뭄에 대비하여 관수 농자재 구입비의 일부를 지원합니다.",
+    "신청 기간은 매년 1.1부터 1.31까지이며 1월 중에 진행됩니다.",
+    "주민등록주소지의 읍면행정복지센터 산업팀을 방문하여 신청할 수 있습니다."
   ],
   "title": "가뭄대비 관수장비 지원",
-  "verifiedAt": "2026-12-26"
+  "verifiedAt": "2026-12-27"
 }

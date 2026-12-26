@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 진안군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-27",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,28 @@
   "eligibility": [
     "사업별로 상이"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "cd110189d9f5318d",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "2026-08 ~ 2026-09입니다.",
+      "q": "신청 기간이 어떻게 되나요?"
+    },
+    {
+      "a": "지원신청서 작성 후 읍면에 본인(농업인)이 방문하여 제출하면 됩니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "쌀경쟁력제고",
   "howToApply": [
-    "방문신청"
+    "주민센터 방문 신청",
+    "지원신청서 작성 후 읍면에 본인(농업인)이 제출"
   ],
   "id": "gov24-473000000119",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-26",
+  "lastSeenAt": "2026-12-27",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +60,10 @@
   "sourceId": "473000000119",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 진안군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 곡물건조기, 소규모육묘장, 곡물건조기 집진장치, 벼 육묘지원, 공동육묘장 시설개보수 비용 지원",
-    "신청 기간: 2026-08 ~ 2026-09"
+    "전북특별자치도 진안군에서 쌀 경쟁력 제고를 위한 지원사업을 공고했습니다.",
+    "곡물건조기, 소규모육묘장, 곡물건조기 집진장치, 벼 육묘지원, 공동육묘장 시설개보수 비용을 지원합니다.",
+    "신청 기간은 2026-08부터 2026-09까지이며 방문 신청하면 됩니다."
   ],
   "title": "쌀 경쟁력 제고",
-  "verifiedAt": "2026-12-26"
+  "verifiedAt": "2026-12-27"
 }

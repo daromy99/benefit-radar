@@ -1,10 +1,10 @@
 {
   "agency": "보건복지부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-27",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,24 +18,31 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신청서",
+    "국민건강보험공단에서 발급한 요양급여내역",
+    "진료비 영수증",
+    "재학증명서 등 증빙서류"
+  ],
   "eligibility": [
     "의료급여 수급권자 중 본인부담 면제 대상자(외래)",
-    "의료급여 1종 수급권자 중 당연 적용(사유 발생식 일괄 적용) : 18세 미만자, 행려환자, 등록 결핵질환자, 등록 중증질환자, 등록 희귀질환자 및 등록 중증난치질환자, 선택의료급여 기관이용자",
-    "의료급여 1종 수급권자 중 신청 적용 : 20세 미만 재학자, 임산부, 가정간호대상자"
+    "의료급여 1종 수급권자 중 당연 적용 대상 (18세 미만자, 행려환자, 등록 결핵질환자, 등록 중증질환자, 등록 희귀질환자 및 등록 중증난치질환자, 선택의료급여 기관이용자)",
+    "의료급여 1종 수급권자 중 신청 적용 대상 (20세 미만 재학자, 임산부, 가정간호대상자)",
+    "의료급여 1종 수급권자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "48f23b982553f96e",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "의료급여본인부담면제외래",
   "howToApply": [
-    "방문신청"
+    "시군구청에 방문하여 신청합니다.",
+    "의료급여 수급자 또는 부양의무자가 증빙서류를 첨부하여 보장기관에 신청합니다."
   ],
   "id": "gov24-418000000089",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-26",
+  "lastSeenAt": "2026-12-27",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +61,10 @@
   "sourceId": "418000000089",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "보건복지부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 의료급여 수급권자에 대한 의료비를 지원",
-    "신청 기간: 접수기관 별 상이"
+    "보건복지부에서 의료급여 수급권자를 대상으로 의료비를 지원합니다.",
+    "외래 본인부담 면제 대상에 따라 당연 적용 및 신청 적용으로 구분됩니다.",
+    "신청은 시군구청 방문을 통해 가능합니다."
   ],
   "title": "의료급여 본인부담 면제(외래)",
-  "verifiedAt": "2026-12-26"
+  "verifiedAt": "2026-12-27"
 }

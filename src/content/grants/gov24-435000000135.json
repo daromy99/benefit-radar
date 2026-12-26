@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 양양군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-27",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,20 +20,30 @@
   ],
   "documents": [],
   "eligibility": [
-    "만18세 미만의 가정위탁보호 대상 아동(단, 연장보호 아동 포함)"
+    "만 18세 미만의 가정위탁보호 대상 아동 (단, 연장보호 아동 포함)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "0eeb6f6bc323b7d2",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "만 18세 미만의 가정위탁아동 1인당 매월 300천원~500천원 연령별 차등 지급됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "거주지 관할 읍면동 주민센터에 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "가정위탁양육보조금지원",
   "howToApply": [
-    "방문신청"
+    "가정위탁 결정 된 이후 신청",
+    "거주지 관할 읍면동 주민센터에 방문 신청"
   ],
   "id": "gov24-435000000135",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-26",
+  "lastSeenAt": "2026-12-27",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +62,10 @@
   "sourceId": "435000000135",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 양양군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 만 18세 미만의 가정위탁아동 1인당 매월 300천원~500천원 연령별 차등 지급(단, 연장보호아동 포함)",
-    "신청 기간: 가정위탁 결정 된 이후 신청"
+    "강원특별자치도 양양군에서 가정위탁 양육보조금을 지원합니다.",
+    "만 18세 미만의 가정위탁아동 1인당 매월 300천원~500천원이 연령별로 차등 지급됩니다.",
+    "거주지 관할 읍면동 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "가정위탁 양육보조금 지원",
-  "verifiedAt": "2026-12-26"
+  "verifiedAt": "2026-12-27"
 }

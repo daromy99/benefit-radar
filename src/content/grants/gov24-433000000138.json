@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 인제군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-27",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "내수면어업허가증",
+    "어업활동 사실확인서 (어업허가자의 가족종사자에 한함)"
+  ],
   "eligibility": [
     "내수면 어업법에 따라 어업허가를 득한 자 또는 그 가족원",
-    "가족원 : 주민등록표에 최근 6개월 이상 연속적으로 함께 등록하고 실제 거주하는 사람으로 연 60일 이상 어업에 종사하는 자"
+    "가족원: 주민등록표에 최근 6개월 이상 연속적으로 함께 등록하고 실제 거주하는 사람으로 연 60일 이상 어업에 종사하는 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5b28127a19803e6b",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "어선원재해보험보험료일부지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청 (인제군 농업기술센터)"
   ],
   "id": "gov24-433000000138",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-26",
+  "lastSeenAt": "2026-12-27",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +54,10 @@
   "sourceId": "433000000138",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 인제군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 어업인안전보험 및 생명보험 가입 지원",
-    "신청 기간: 6. 1.~6. 30."
+    "인제군에서 어선원재해보험 보험료 일부를 지원합니다.",
+    "내수면 어업허가를 득한 자 또는 가족원이 신청할 수 있습니다.",
+    "신청 기간은 6월 1일부터 6월 30일까지입니다."
   ],
   "title": "어선원재해보험 보험료 일부 지원",
-  "verifiedAt": "2026-12-26"
+  "verifiedAt": "2026-12-27"
 }

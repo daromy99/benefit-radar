@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 보은군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-27",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,23 @@
   ],
   "documents": [],
   "eligibility": [
-    "가축사육업 허가를 득한농가중 무허가 축산농가가 아니며 사업을 희망하는 축산농가"
+    "가축사육업 허가를 득한 농가",
+    "무허가 축산농가가 아닌 농가",
+    "사업을 희망하는 축산농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "adff89024e4d33b5",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "가축분뇨처리지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "관할 읍면행정복지센터 신청"
   ],
   "id": "gov24-442000000119",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-26",
+  "lastSeenAt": "2026-12-27",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "442000000119",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 보은군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 가축사육업 허가를 득한 농가 중 무허가 축산농가가 아니며 사업을 희망하는 축산농가에 퇴비사 건축비의 50% 지원",
-    "신청 기간: 2025-12~2026-12"
+    "충청북도 보은군에서 가축분뇨처리 지원사업을 진행합니다.",
+    "퇴비사 건축비의 50% 및 가축분뇨 처리기계 장비 등을 지원합니다.",
+    "신청기간은 2025-12부터 2026-12까지입니다."
   ],
   "title": "가축분뇨처리 지원",
-  "verifiedAt": "2026-12-26"
+  "verifiedAt": "2026-12-27"
 }

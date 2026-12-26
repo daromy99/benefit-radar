@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 보령시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-27",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -21,22 +21,33 @@
     "voucher",
     "startup"
   ],
-  "documents": [],
+  "documents": [
+    "청년창업 육성사업 모집공고에 따른 구비서류 등(공고참조)"
+  ],
   "eligibility": [
     "보령시에서 창업을 희망하는 만 18세 이상 45세 이하 청년"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f47f1fc5a4faa4c3",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매년 상반기에 진행됩니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "창업교육, 사업계획 수립, 엑셀러레이팅 등 초기창업 지원을 받을 수 있습니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청년창업육성사업",
   "howToApply": [
-    "직접입력"
+    "공고문에 게시된 이메일 주소로 사업 참여 희망 청년창업자 창업육성사업 신청서 제출"
   ],
   "id": "gov24-451000000141",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-26",
+  "lastSeenAt": "2026-12-27",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -55,10 +66,10 @@
   "sourceId": "451000000141",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 보령시에서 안내하는 지원사업입니다.",
-    "지원 내용: 보령시에서 창업을 희망하는 예비 청년창업자에게 창업교육 및 초기창업자금 지원",
-    "신청 기간: 매년 상반기"
+    "보령시에서 창업을 희망하는 예비 청년창업자에게 창업교육 및 초기창업자금을 지원합니다.",
+    "만 18세 이상 45세 이하의 청년이 신청할 수 있습니다.",
+    "매년 상반기에 공고문에 게시된 이메일 주소로 신청서를 제출하면 됩니다."
   ],
   "title": "청년창업 육성사업",
-  "verifiedAt": "2026-12-26"
+  "verifiedAt": "2026-12-27"
 }

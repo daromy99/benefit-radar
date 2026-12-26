@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 태백시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-27",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,23 +17,24 @@
     "cash",
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "사업신청서"
+  ],
   "eligibility": [
-    "ㅇ 사업대상",
     "관내거주하고 실제 영농에 종사하는 만20세~만75세 미만(1949.1.1~2004.12.31) 농업경영체 등록 여성농업인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "87417764c8d7277c",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "여성농업인복지바우처지원",
   "howToApply": [
-    "방문신청"
+    "태백시농업기술센터 내방신청"
   ],
   "id": "gov24-422000000133",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-26",
+  "lastSeenAt": "2026-12-27",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +53,10 @@
   "sourceId": "422000000133",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 태백시에서 안내하는 지원사업입니다.",
-    "지원 내용: ㅇ 여성농업인 복지바우처 지원사업",
-    "신청 기간: 접수기관 별 상이"
+    "태백시에서 관내 여성농업인을 대상으로 복지바우처 지원사업을 진행합니다.",
+    "지원 대상은 관내 거주하며 실제 영농에 종사하는 만 20세~만 75세 미만의 농업경영체 등록 여성농업인입니다.",
+    "1인당 200천원의 지원금이 지급되며, 태백시농업기술센터로 방문하여 신청할 수 있습니다."
   ],
   "title": "여성농업인 복지바우처 지원",
-  "verifiedAt": "2026-12-26"
+  "verifiedAt": "2026-12-27"
 }

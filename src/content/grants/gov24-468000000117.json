@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 익산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-27",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,34 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "익산에 거주하는 청년 중 중소,중견기업 동일 사업장에서 6개월 이상 근무한 청년에게 월 30만원씩 3년간 지급",
-    "1인당 최대 1,080만원"
+  "documents": [
+    "초본",
+    "가족관계증명서",
+    "중소중견기업확인서",
+    "사업자등록증명원",
+    "고용보험 자격이력내역서",
+    "근로계약서 사본",
+    "건강보험 자격확인서",
+    "건강보험 납부확인서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "익산에 거주하는 청년",
+    "중소, 중견기업 동일 사업장에서 6개월 이상 근무한 청년"
+  ],
+  "enrichedHash": "ec50c89e5308f63d",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "익산형근로청년수당",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "방문 접수",
+    "온라인 접수",
+    "우편 접수"
   ],
   "id": "gov24-468000000117",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-26",
+  "lastSeenAt": "2026-12-27",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +64,10 @@
   "sourceId": "468000000117",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 익산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 익산에 거주하는 청년 중 중소,중견기업 동일 사업장에서 6개월 이상 근무한 청년에게 월 30만원씩 3년간 지급",
-    "신청 기간: 매년 신청기간 내"
+    "익산시에 거주하며 중소 및 중견기업 동일 사업장에서 6개월 이상 근무한 청년을 지원합니다.",
+    "월 30만원씩 3년간, 1인당 최대 1,080만원을 지급합니다.",
+    "방문, 온라인, 우편 접수를 통해 신청할 수 있습니다."
   ],
   "title": "익산형 근로청년수당",
-  "verifiedAt": "2026-12-26"
+  "verifiedAt": "2026-12-27"
 }

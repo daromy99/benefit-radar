@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 보령시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-27",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "인구증가시책지원신청서",
+    "주민등록 등본",
+    "주민등록 초본(주소 변동내역 전체포함)",
+    "건강보험자격득실확인서",
+    "농업경영체등록확인서"
+  ],
   "eligibility": [
     "타 지자체 도시지역에서 1년 이상 거주 후 보령시 농촌지역으로 전입한 지 1년 이내 귀농 세대주"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b8f938bdf209fbb2",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "정착금 50만원을 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "보령시 농촌지역 전입일 기준 1년 이내에 신청할 수 있습니다.",
+      "q": "신청 기간은 언제까지인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "인구증가시책귀농인정착금지원",
   "howToApply": [
-    "방문신청"
+    "관할 주소지 읍면동 행정복지센터 방문"
   ],
   "id": "gov24-451000000113",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-26",
+  "lastSeenAt": "2026-12-27",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +65,10 @@
   "sourceId": "451000000113",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 보령시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 타 지자체에서 전입한 귀농세대에 정착금 50만원 지원",
-    "신청 기간: ○ 보령시 농촌지역 전입일 기준 1년 이내"
+    "충청남도 보령시는 타 지자체에서 전입한 귀농세대에 정착금을 지원합니다.",
+    "타 지자체 도시지역에서 1년 이상 거주 후 보령시 농촌지역으로 전입한 지 1년 이내의 귀농 세대주가 신청할 수 있습니다.",
+    "관할 주소지 읍면동 행정복지센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "인구증가시책 귀농인 정착금 지원",
-  "verifiedAt": "2026-12-26"
+  "verifiedAt": "2026-12-27"
 }

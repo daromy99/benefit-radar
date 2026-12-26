@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 횡성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-27",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "자부담입금확인서(입금표)",
+    "세금계산서",
+    "사진대장",
+    "거래명세서",
+    "견적(계약)서 등 증빙 서류"
+  ],
   "eligibility": [
     "깨끗한 축산농장 지정농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "61d39e4ecbd05212",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매년 1월에 신청할 수 있습니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "거주지 관할 읍면동 주민센터에 방문하여 신청합니다.",
+      "q": "어디서 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "깨끗한축산농장지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터에 방문하여 신청"
   ],
   "id": "gov24-426000000138",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-26",
+  "lastSeenAt": "2026-12-27",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +65,10 @@
   "sourceId": "426000000138",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 횡성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 깨끗한 축산농장 지정농가를 대상으로 인센티브 지원",
-    "신청 기간: 매년 1월"
+    "강원특별자치도 횡성군에서 깨끗한 축산농장 지정농가를 대상으로 인센티브를 지원합니다.",
+    "신청 기간은 매년 1월입니다.",
+    "거주지 관할 읍면동 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "깨끗한 축산농장 지원",
-  "verifiedAt": "2026-12-26"
+  "verifiedAt": "2026-12-27"
 }

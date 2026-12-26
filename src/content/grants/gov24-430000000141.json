@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 철원군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-27",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "기초생활보장수급자 및 차상위계층,냉 ·난방 취약가구 1,000가구"
+  "documents": [
+    "읍면 추천 공문 및 대상자 명단"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "eligibility": [
+    "기초생활보장수급자 및 차상위계층, 냉·난방 취약가구 1,000가구",
+    "정부사업(난방유 및 연탄 지원) 및 강원도사업(한부모가족난방비지원)을 받지 않는 기초생활수급자 및 차상위계층 대상자이거나 취약계층 가구 대상자"
+  ],
+  "enrichedHash": "71b4626cd7fe015d",
+  "exclusions": [
+    "타 기관(부서) 난방비 수급자"
+  ],
+  "faq": [
+    {
+      "a": "가구당 총 300,000원(냉방비 7월 1회 100,000원 + 난방비 12월 1회 200,000원)입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "매년 7월과 11월에 읍면장 추천으로 총 2회 진행됩니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득층냉난방비지원",
   "howToApply": [
-    "신청불필요"
+    "거주지 관할 읍면 행정복지센터에서 대상자 추천 진행"
   ],
   "id": "gov24-430000000141",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-26",
+  "lastSeenAt": "2026-12-27",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "430000000141",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 철원군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 저소득층(기초생활수급자 및 차상위계층,냉·난방 취약가구)에게 동절기 및 하절기 월동난방비 보충지원",
-    "신청 기간: 읍면장 추천(매년 7월, 11월 - 총 2회)"
+    "철원군은 저소득층을 대상으로 동절기 및 하절기 냉·난방비를 보충 지원합니다.",
+    "지원 금액은 가구당 총 300,000원이며 냉방비 100,000원(7월), 난방비 200,000원(12월)으로 나뉘어 지급됩니다.",
+    "읍면장 추천을 통해 매년 7월과 11월에 신청이 진행됩니다."
   ],
   "title": "저소득층 냉 · 난방비 지원",
-  "verifiedAt": "2026-12-26"
+  "verifiedAt": "2026-12-27"
 }

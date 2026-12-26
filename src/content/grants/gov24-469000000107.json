@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 정읍시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-27",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "신생아 출생일 기준 정읍시에 1년 전부터 주민등록을 두고 거주한 자가 출산한 자녀로 관내에 출생신고한 자(거주기간 1년 미만인 경우 1년 경과 후 지원)"
+  "documents": [
+    "행복출산통합서비스 처리신청서",
+    "주민등록등본 (공무원 확인 가능 서류)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "신생아 출생일 기준 정읍시에 1년 전부터 주민등록을 두고 거주한 자가 출산한 자녀로 관내에 출생신고한 자",
+    "거주기간 1년 미만인 경우 1년 경과 후 지원"
+  ],
+  "enrichedHash": "69c46be05815f8a8",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "출생일로부터 1년 이내에 신청해야 합니다.",
+      "q": "신청은 언제까지 해야 하나요?"
+    },
+    {
+      "a": "첫째는 200만원(출생 시 100만원, 6개월 후 100만원), 둘째는 300만원(출생 시 100만원, 6개월마다 100만원씩 2회), 셋째는 500만원(출생 시 200만원, 6개월마다 100만원씩 3회), 넷째 이상은 1,000만원(출생 시 200만원, 6개월마다 200만원씩 4회)이 지급됩니다.",
+      "q": "지원금은 어떻게 지급되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출생축하금지원",
   "howToApply": [
-    "방문신청"
+    "온라인 신청 : 정부24",
+    "방문 신청 : 주민등록 주소지 관할 읍면동 주민센터 방문신청"
   ],
   "id": "gov24-469000000107",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-26",
+  "lastSeenAt": "2026-12-27",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +66,10 @@
   "sourceId": "469000000107",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 정읍시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 첫째 : 200만원(출생 시 100만원, 6개월 후 100만원 지급)",
-    "신청 기간: 출생일로부터 1년 이내"
+    "정읍시에서 출생축하금을 지원합니다.",
+    "신청 기간은 출생일로부터 1년 이내입니다.",
+    "정부24 온라인 신청 또는 읍면동 주민센터 방문 신청이 가능합니다."
   ],
   "title": "출생축하금 지원",
-  "verifiedAt": "2026-12-26"
+  "verifiedAt": "2026-12-27"
 }

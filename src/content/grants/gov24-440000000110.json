@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 제천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-27",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,27 @@
   ],
   "documents": [],
   "eligibility": [
-    "지역가입자 월별 보험료액의 하한액 미만 관내 한부모 세대"
+    "제천시에 거주하는 국민건강보험 지역가입자",
+    "월별 보험료액의 하한액 미만인 관내 한부모 세대"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "fc7f5ab8888c8b72",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "개인 신청절차가 없으며, 건강보험공단이 대상자를 추출하여 자동으로 신청됩니다.",
+      "q": "개인이 직접 신청해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득한부모가족국민건강보험료지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "건강보험료액에 따라 자동 신청(건강보험공단 대상자 추출)"
   ],
   "id": "gov24-440000000110",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-26",
+  "lastSeenAt": "2026-12-27",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +57,10 @@
   "sourceId": "440000000110",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 제천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 제천시에 거주하는 국민건강보험 지역가입자로서 월별 보험료액의 하한액 미만 한부모 세대의 건강보험료 지원",
-    "신청 기간: 별도 신청기간 없음"
+    "제천시가 월별 보험료액의 하한액 미만인 저소득 한부모가족의 국민건강보험료를 지원합니다.",
+    "별도의 개인 신청 기간이나 절차가 없으며, 국민건강보험공단이 대상자를 추출하여 자동으로 진행됩니다.",
+    "시장이 지원대상자를 결정하여 공단에서 청구한 계좌로 일괄 지원합니다."
   ],
   "title": "저소득 한부모가족 국민건강보험료 지원",
-  "verifiedAt": "2026-12-26"
+  "verifiedAt": "2026-12-27"
 }

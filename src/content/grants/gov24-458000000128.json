@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 서천군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-27",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,22 +19,34 @@
     "cash",
     "startup"
   ],
-  "documents": [],
-  "eligibility": [
-    "지역의 역량 있는 청년 창업자를 발굴·육성하여 안정적 수익 및 일자리 창출을 통해 군민 삶의 질 향상과 지역경제 활성화 도모"
+  "documents": [
+    "신청서",
+    "사업계획서 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "지역의 역량 있는 청년 창업자"
+  ],
+  "enrichedHash": "cc1931a545b052da",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "별도 공고로 안내됩니다.",
+      "q": "신청 기간이 언제인가요?"
+    },
+    {
+      "a": "청년창업 컨설팅 및 교육 지원, 창업 사업화자금 지원을 받을 수 있습니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청년창업육성지원",
   "howToApply": [
-    "방문신청||직접입력"
+    "방문 또는 온라인(이메일) 신청"
   ],
   "id": "gov24-458000000128",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-26",
+  "lastSeenAt": "2026-12-27",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +65,10 @@
   "sourceId": "458000000128",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 서천군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 청년창업 지원사업 수행기관을 통한 운영",
-    "신청 기간: 별도 공고"
+    "충청남도 서천군에서 청년창업 육성 지원사업을 진행합니다.",
+    "청년창업 컨설팅 및 교육, 창업 사업화자금을 지원합니다.",
+    "신청 기간은 별도 공고로 확인해야 합니다."
   ],
   "title": "청년창업 육성 지원",
-  "verifiedAt": "2026-12-26"
+  "verifiedAt": "2026-12-27"
 }

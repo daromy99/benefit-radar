@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 옥천군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-27",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,26 +18,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "자격증 취득지원 사업: 신청서 지역자활센터 비치",
+    "지자체 대상 선정 후 유선 통보 별도 구비서류 없음(자산형성 지원사업 가입자 확인 가능)"
+  ],
   "eligibility": [
     "자활근로사업: 기초생활수급자 및 차상위계층",
-    "자산형성지원사업",
     "희망저축계좌 Ⅰ: 소득인정액이 기준 중위소득 40% 이하인 생계, 의료 수급가구",
     "희망저축계좌 Ⅱ: 소득인정액이 기준 중위소득 50% 이하인 주거, 교육 수급가구 및 기타 차상위 계층 가구",
     "청년내일저축계좌(차상위이하): 소득인정액이 기준 중위소득 50%이하인 기초생활수급자 및 차상위 가구 청년(만15세~39세)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "37a3362ac74f139c",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "자산형성상품별 모집기간이 상이합니다.",
+      "q": "신청기간은 언제인가요?"
+    },
+    {
+      "a": "복지로 또는 주소지 읍면행정복지센터에 방문하여 접수할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "자활사업지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "방문 신청",
+    "복지로 또는 주소지 읍면행정복지센터 방문하여 접수"
   ],
   "id": "gov24-443000000135",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-26",
+  "lastSeenAt": "2026-12-27",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -56,10 +68,10 @@
   "sourceId": "443000000135",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 옥천군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 일자리를 제공하여 안정적인 소득 지원",
-    "신청 기간: 자산형성상품별 모집기간이  상이"
+    "충청북도 옥천군에서 일자리 제공 및 자산형성 지원 등을 위한 자활사업을 시행합니다.",
+    "자산형성상품별로 모집기간이 상이하므로 확인이 필요합니다.",
+    "방문 신청은 복지로 또는 주소지 읍면행정복지센터를 통해 가능합니다."
   ],
   "title": "자활사업 지원",
-  "verifiedAt": "2026-12-26"
+  "verifiedAt": "2026-12-27"
 }

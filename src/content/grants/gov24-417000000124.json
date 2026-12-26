@@ -1,10 +1,10 @@
 {
   "agency": "경기도 양평군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-27",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,23 @@
   ],
   "documents": [],
   "eligibility": [
-    "경기도 로컬푸드 기본요건을 충족하는 로컬푸드 직매장 및 직매장 납품농가, 납품 생산자단체"
+    "경기도 로컬푸드 기본요건을 충족하는 로컬푸드 직매장",
+    "로컬푸드 직매장 납품농가",
+    "로컬푸드 직매장 납품 생산자단체"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "cc5e82e5033f262f",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "로컬푸드직매장및농가생산및가공지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면 주민센터에 방문 신청",
+    "양평군 농업기술센터 친환경농업과 방문 신청"
   ],
   "id": "gov24-417000000124",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-26",
+  "lastSeenAt": "2026-12-27",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "417000000124",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 양평군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 서비스 내용",
-    "신청 기간: 1~2월"
+    "경기도 양평군은 로컬푸드 직매장 및 납품농가 등을 대상으로 생산 및 가공시설 지원 사업을 실시합니다.",
+    "신청 기간은 1~2월이며, 거주지 관할 읍면 주민센터 또는 양평군 농업기술센터 친환경농업과에 방문하여 신청할 수 있습니다.",
+    "지원 비율은 보조금 50%와 자부담 50%로 구성됩니다."
   ],
   "title": "로컬푸드 직매장 및 농가 생산 및 가공 지원",
-  "verifiedAt": "2026-12-26"
+  "verifiedAt": "2026-12-27"
 }

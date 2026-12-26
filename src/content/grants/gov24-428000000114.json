@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 평창군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-27",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,22 @@
   ],
   "documents": [],
   "eligibility": [
-    "관내로 주민등록되어 있는 국가보훈대상자 및 병역명문가"
+    "관내로 주민등록되어 있는 국가보훈대상자",
+    "관내로 주민등록되어 있는 병역명문가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a0ef5a7c9dd88112",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국가유공자위문지원",
   "howToApply": [
-    "신청불필요"
+    "보훈영예수당 지급 대상자는 별도의 개인 신청 절차가 없습니다.",
+    "병역명문가는 강원지방병무청 자료 요청으로 처리되어 별도의 개인 신청 절차가 없습니다."
   ],
   "id": "gov24-428000000114",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-26",
+  "lastSeenAt": "2026-12-27",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +52,10 @@
   "sourceId": "428000000114",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 평창군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 국가보훈대상자 및 병역명문가를 대상으로 호국보훈의 달, 명절에 보훈위문금 지원(연3회)",
-    "신청 기간: 보훈영예수당 신청으로 인정"
+    "강원특별자치도 평창군은 국가보훈대상자와 병역명문가에게 보훈위문금을 지원합니다.",
+    "호국보훈의 달과 명절을 포함하여 연 3회 지원이 이루어집니다.",
+    "보훈영예수당 신청 및 강원지방병무청 자료 요청으로 처리되어 별도의 개인 신청 절차가 없습니다."
   ],
   "title": "국가유공자 위문 지원",
-  "verifiedAt": "2026-12-26"
+  "verifiedAt": "2026-12-27"
 }

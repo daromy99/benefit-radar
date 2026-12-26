@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 춘천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-27",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,35 @@
   ],
   "documents": [],
   "eligibility": [
-    "강원대법학전문대학원생(지역고교출신)"
+    "강원대법학전문대학원생(지역고교출신)",
+    "관내 고교 출신 법학전문대학원 재학생",
+    "현재 주민등록상 주소지 기준 충족"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e026bf4ec7c81d37",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "연 5명(상반기 3, 하반기 2)을 지원합니다.",
+      "q": "지원인원은 몇 명인가요?"
+    },
+    {
+      "a": "관내 고교 출신 법학전문대학원 재학생이면서 현재 주민등록상 주소지 요건을 갖춘 자 중 고학년 순으로 우선 선발하며, 동점 시 전 학기 성적 순으로 처리됩니다.",
+      "q": "선정 기준은 어떻게 되나요?"
+    },
+    {
+      "a": "매년 2-3월, 7-8월 중입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "강원대법학전문대학원생장학금지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청 (기타: 강원대 법학전문대학원)"
   ],
   "id": "gov24-418000000232",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-26",
+  "lastSeenAt": "2026-12-27",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +65,10 @@
   "sourceId": "418000000232",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 춘천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 장학금 지원",
-    "신청 기간: 매년 2-3월, 7-8월 중"
+    "강원특별자치도 춘천시에서 강원대법학전문대학원생(지역고교출신)을 대상으로 장학금을 지원합니다.",
+    "신청 기간은 매년 2-3월 및 7-8월 중이며, 연간 총 5명을 선정하여 지원합니다.",
+    "방문 신청으로 접수하며, 구비 서류는 해당없습니다."
   ],
   "title": "강원대법학전문 대학원생 장학금 지원",
-  "verifiedAt": "2026-12-26"
+  "verifiedAt": "2026-12-27"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 부여군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-27",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,23 +17,34 @@
     "cash",
     "housing"
   ],
-  "documents": [],
-  "eligibility": [
-    "부여군 전입 5년 이내 귀농인 , 귀농교육 50시간 이상 이수자, 전입 후 6개월 경과된자, 농업종사 기간이 6개월 이상인 자",
-    "귀농인 : 농어촌(읍면) 외 지역에서 1년이상 거주한 자가 농어촌지역(읍면)으로 전입하여 농업을 하고자 하는 사람"
+  "documents": [
+    "주민등록등본 1부",
+    "초본 1부",
+    "농업경영체등록확인서 1부",
+    "교육이수확인서 1부",
+    "견적서 1부",
+    "부동산등기부등본 1부"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "부여군 전입 5년 이내 귀농인",
+    "귀농교육 50시간 이상 이수자",
+    "전입 후 6개월 경과된 자",
+    "농업종사 기간이 6개월 이상인 자",
+    "농어촌(읍면) 외 지역에서 1년 이상 거주한 자가 농어촌지역(읍면)으로 전입하여 농업을 하고자 하는 사람"
+  ],
+  "enrichedHash": "6e1fcef135874ca7",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "귀농인소규모주택개선지원",
   "howToApply": [
-    "방문신청"
+    "읍면 행정복지센터 농산업지원팀 방문신청",
+    "부여군농업기술센터 귀농귀촌팀 방문신청"
   ],
   "id": "gov24-457000000106",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-26",
+  "lastSeenAt": "2026-12-27",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +63,10 @@
   "sourceId": "457000000106",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 부여군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 노후 농가주택 개보수 지원",
-    "신청 기간: 1월"
+    "부여군은 귀농인을 대상으로 노후 농가주택 개보수 지원 사업을 실시합니다.",
+    "신청 기간은 1월이며, 사업비용은 보조 500만 원과 자부담 500만 원을 포함해 총 1000만 원입니다.",
+    "신청 방법은 읍면 행정복지센터 농산업지원팀 또는 부여군농업기술센터 귀농귀촌팀에 방문하여 신청할 수 있습니다."
   ],
   "title": "귀농인 소규모 주택개선 지원",
-  "verifiedAt": "2026-12-26"
+  "verifiedAt": "2026-12-27"
 }

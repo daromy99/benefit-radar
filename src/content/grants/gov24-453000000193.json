@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 서산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-27",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,34 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신청서 (읍면동 행정복지센터에서 작성)",
+    "친환경농산물 인증서 사본 (인증농가)",
+    "필지별 상세내역",
+    "연명부",
+    "의무자조금 납부영수증 사본 (인증농가)",
+    "경영체등록증 (인증준비농가)"
+  ],
   "eligibility": [
     "서산시에 주소를 둔 친환경 인증농가 또는 인증 준비농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4954f73dcf4687a6",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매년 1~2월 중이며, 정확한 신청기간은 041-660-2374로 문의 바랍니다.",
+      "q": "정확한 신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "친환경농업및농산물육성지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 행정복지센터에 방문하여 신청합니다."
   ],
   "id": "gov24-453000000193",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-26",
+  "lastSeenAt": "2026-12-27",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +62,10 @@
   "sourceId": "453000000193",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 서산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 우렁이농법, 유기질비료, 친환경농자재 구입비 지원",
-    "신청 기간: 매년 1~2월중(정확한 신청기간은 041-660-2374로 문의바랍니다.)"
+    "충청남도 서산시에서 친환경 농업 및 농산물 육성 지원사업을 매년 1~2월 중에 접수합니다.",
+    "서산시에 주소를 둔 친환경 인증농가 또는 인증 준비농가를 대상으로 합니다.",
+    "우렁이농법, 유기질비료, 친환경농자재 구입비를 지원합니다."
   ],
   "title": "친환경 농업 및 농산물 육성 지원",
-  "verifiedAt": "2026-12-26"
+  "verifiedAt": "2026-12-27"
 }

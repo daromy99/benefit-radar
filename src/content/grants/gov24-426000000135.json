@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 횡성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-27",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "관내 2년이상 거주한 다문화가족 자녀 중 초중고 재학생"
+  "documents": [
+    "가족관계증명서",
+    "학원 또는 학습비 비용 영수증",
+    "수강확인서",
+    "통장사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "관내 2년 이상 거주한 다문화가족 자녀 중 초중고 재학생"
+  ],
+  "enrichedHash": "29435eca4404fd12",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "초등 최대 5만원, 중·고 최대 8만원입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "상·하반기 신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "다문화자녀학습능력향상지원",
   "howToApply": [
-    "방문신청"
+    "읍면 행정복지센터 방문 신청"
   ],
   "id": "gov24-426000000135",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-26",
+  "lastSeenAt": "2026-12-27",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +66,10 @@
   "sourceId": "426000000135",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 횡성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 초·중·고 학원비 또는 학습지비 지급",
-    "신청 기간: 상·하반기 신청"
+    "강원특별자치도 횡성군에서 다문화자녀 학습능력 향상 지원 사업을 진행합니다.",
+    "관내에 2년 이상 거주한 다문화가족 자녀 중 초중고 재학생을 대상으로 초등 최대 5만 원, 중·고 최대 8만 원의 학원비 또는 학습지비를 지급합니다.",
+    "상·하반기에 신청이 가능하며 읍면 행정복지센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "다문화자녀 학습능력 향상 지원",
-  "verifiedAt": "2026-12-26"
+  "verifiedAt": "2026-12-27"
 }

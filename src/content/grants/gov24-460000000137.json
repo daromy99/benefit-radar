@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 홍성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-27",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,20 +20,30 @@
   ],
   "documents": [],
   "eligibility": [
-    "기초생활수급자 및 차상위계층, 65세 이상 독거노인, 신체적·정신적 장애인"
+    "기초생활수급자",
+    "차상위계층",
+    "65세 이상 독거노인",
+    "신체적·정신적 장애인"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "enrichedHash": "cca666edf65c16e4",
+  "exclusions": [
+    "아파트 화재의무보험 가입대상(16층 이상 아파트)은 중복가입 어려움"
+  ],
+  "faq": [
+    {
+      "a": "예산범위 내에서 우선순위에 따라 지원되며 1순위 중증 장애인, 2순위 기초생활수급자, 3순위 독거노인, 4순위 차상위계층, 5순위 경증 장애인 순입니다.",
+      "q": "신청자가 많을 경우 어떻게 지원되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "재난취약가구화재보험가입지원",
   "howToApply": [
-    "방문신청"
+    "관할 행정복지센터 방문 신청 (서명 필수)"
   ],
   "id": "gov24-460000000137",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-26",
+  "lastSeenAt": "2026-12-27",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +62,10 @@
   "sourceId": "460000000137",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 홍성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 기초생활수급자 및 차상위계층, 독거노인, 장애인을 대상으로 화재보험 가입비 지원",
-    "신청 기간: 매년 2월~3월 초"
+    "충청남도 홍성군에서 재난취약가구를 대상으로 화재보험 가입비를 지원합니다.",
+    "신청 기간은 매년 2월부터 3월 초까지입니다.",
+    "관할 행정복지센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "재난취약가구 화재보험 가입 지원",
-  "verifiedAt": "2026-12-26"
+  "verifiedAt": "2026-12-27"
 }

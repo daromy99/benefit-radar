@@ -1,10 +1,10 @@
 {
   "agency": "경기도 연천군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-27",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "관내 거주하는 외국인주민(다문화가정)으로 자녀를 출생한 자",
-    "외국인주민의 정의: 관내에 90일을 초과하여 거주하며 생계 활동에 종사하고 있는 외국인과 한국 국적을 취득한 사람과 그 자녀 및 한국어 등 한국문화와 생활에 익숙하지 않은 사람"
+  "documents": [
+    "외국인주민가정 출산가사 돌보미 비용 지원 신청서",
+    "증빙서(신분증 등)",
+    "통장사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "관내 거주하는 외국인주민(다문화가정)으로 자녀를 출생한 자"
+  ],
+  "enrichedHash": "2414dad0a2a40ef7",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "출생일로부터 180일 이내에 신청해야 합니다.",
+      "q": "신청 기간은 언제까지인가요?"
+    },
+    {
+      "a": "출생아 1인당 60만원을 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "외국인여성출산가사돌보미지원",
   "howToApply": [
-    "방문신청"
+    "부 또는 모가 거주지 읍·면 사무소에 방문 신청"
   ],
   "id": "gov24-414000000428",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-26",
+  "lastSeenAt": "2026-12-27",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +65,10 @@
   "sourceId": "414000000428",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 연천군에서 안내하는 지원사업입니다.",
-    "지원 내용: 관내 거주하는 외국인주민(다문화가정)으로 자녀를 출생한 자에게 출생아 1인당 60만원 지원",
-    "신청 기간: 출생일로부터 180일 이내"
+    "경기도 연천군이 관내 거주하는 외국인주민(다문화가정) 출산 가정을 지원합니다.",
+    "출생아 1인당 60만원을 지원합니다.",
+    "출생일로부터 180일 이내에 거주지 읍·면 사무소에 방문하여 신청할 수 있습니다."
   ],
   "title": "외국인여성 출산가사 돌보미 지원",
-  "verifiedAt": "2026-12-26"
+  "verifiedAt": "2026-12-27"
 }

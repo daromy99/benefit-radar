@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 양구군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-27",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,34 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "봉양수당 지급신청서",
+    "통장사본"
+  ],
   "eligibility": [
     "만 80세 이상 어르신과 동일 주민등록, 같은 건물 내에서 어르신을 봉양하며 생활하는 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "ed37503a5b58432c",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "어르신이 만 80세가 속한 달부터 신청 가능하며, 신청월 다음달부터 지급됩니다.",
+      "q": "언제부터 신청할 수 있나요?"
+    },
+    {
+      "a": "1인 5만 원, 2인 7만 원을 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "어르신봉양수당",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "주소지 관할 읍면사무소 방문 신청"
   ],
   "id": "gov24-432000000229",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-26",
+  "lastSeenAt": "2026-12-27",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +64,10 @@
   "sourceId": "432000000229",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 양구군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 봉양수당 1인 5만원, 2인 7만원 지원",
-    "신청 기간: 어르신이 만 80세가 속한 달부터 신청 가능, 신청월 다음달부터 지급"
+    "강원특별자치도 양구군에서 만 80세 이상 어르신을 봉양하는 분들을 위한 어르신 봉양수당 지원사업입니다.",
+    "어르신을 봉양하며 생활하는 자에게 1인 5만 원, 2인 7만 원의 봉양수당을 지원합니다.",
+    "어르신이 만 80세가 속한 달부터 신청할 수 있으며, 주소지 관할 읍면사무소에 방문하여 신청합니다."
   ],
   "title": "어르신 봉양수당",
-  "verifiedAt": "2026-12-26"
+  "verifiedAt": "2026-12-27"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 정읍시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-27",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,32 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "효행장려금 지급신청서",
+    "신분증 및 통장사본",
+    "주민등록등본(1년이상 주소변동확인 가능 용도)"
+  ],
   "eligibility": [
     "4대 이상 가정으로 효도대상자와 직계비속이 1년 이상 정읍시에 주소를 두고 함께 거주하고 있는 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5369aa177c632118",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "설, 추석 명절 전 신청하실 수 있습니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "효행장려금지급",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "관할 읍면동 주민센터 방문 신청",
+    "온라인 신청"
   ],
   "id": "gov24-469000000105",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-26",
+  "lastSeenAt": "2026-12-27",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +60,10 @@
   "sourceId": "469000000105",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 정읍시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 설, 추석명절 전 4대 이상 가정으로 효도대상자와 직계비속이 1년 이상 정읍시에 주소를 두고 함께 거주하고 있는 자",
-    "신청 기간: 설, 추석 명절 전 신청"
+    "전북특별자치도 정읍시에서 4대 이상 가정을 대상으로 효행장려금을 지급합니다.",
+    "설과 추석 명절 전에 신청할 수 있습니다.",
+    "관할 읍면동 주민센터 방문 또는 온라인으로 신청이 가능합니다."
   ],
   "title": "효행장려금 지급",
-  "verifiedAt": "2026-12-26"
+  "verifiedAt": "2026-12-27"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 익산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-27",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,29 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "익산거주 3년이상, 영농경력 3년이상, 농지면적 5ha이하 농업인"
+  "documents": [
+    "주민등록초본 (거주이력 확인)",
+    "농업경영체등록확인서 (경지면적 확인)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "익산 거주 3년 이상",
+    "영농경력 3년 이상",
+    "농지면적 5ha 이하 농업인"
+  ],
+  "enrichedHash": "37ad0f764e202dd9",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "중소형농업기계지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "거주지 관할 읍면동 주민센터 산업계 또는 산업계 없는 동지역 농촌지원과에 방문 신청",
+    "신청서 제출"
   ],
   "id": "gov24-468000000103",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-26",
+  "lastSeenAt": "2026-12-27",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +57,10 @@
   "sourceId": "468000000103",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 익산시에서 안내하는 지원사업입니다.",
-    "지원 내용: 중소형 농업기계 구입 보조금 지원(1인당 최대 160만원)",
-    "신청 기간: 1월"
+    "익산시는 중소형 농업기계 구입 보조금을 지원합니다.",
+    "지원 금액은 1인당 최대 160만 원입니다.",
+    "신청 기간은 1월입니다."
   ],
   "title": "중소형 농업기계 지원",
-  "verifiedAt": "2026-12-26"
+  "verifiedAt": "2026-12-27"
 }

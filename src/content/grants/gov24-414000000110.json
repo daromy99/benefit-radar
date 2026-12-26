@@ -1,10 +1,10 @@
 {
   "agency": "경기도 연천군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-27",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신청서",
+    "성적증명서",
+    "주민등록초본"
+  ],
   "eligibility": [
     "중·고·대학생"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b6f95009e07e5932",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "중고대학생장학금지급",
   "howToApply": [
-    "방문신청"
+    "연천군 평생교육원에 중,고,대학생 장학금 신청"
   ],
   "id": "gov24-414000000110",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-26",
+  "lastSeenAt": "2026-12-27",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +54,10 @@
   "sourceId": "414000000110",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 연천군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 중, 고, 대학생 장학금 지급",
-    "신청 기간: 상반기 중 계획에 따라 변경"
+    "경기도 연천군에서 중, 고, 대학생 장학금을 지급합니다.",
+    "상반기 중 계획에 따라 신청기간이 변경될 수 있습니다.",
+    "연천군 평생교육원에 장학금을 신청할 수 있습니다."
   ],
   "title": "중,고,대학생 장학금 지급",
-  "verifiedAt": "2026-12-26"
+  "verifiedAt": "2026-12-27"
 }

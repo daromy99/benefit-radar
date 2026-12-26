@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 서산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-27",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "마늘의무 자조금을 납부하여야 하며, 지역농협 및 마늘법인과 계약재배를 체결하고 수매에 참여한 농가"
+  "documents": [
+    "신청서",
+    "6쪽마늘재배 농지내역"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "마늘의무자조금을 납부한 농가",
+    "지역농협 및 서산시농협조합공동사업법인과 서산6쪽마늘 계약재배를 체결하고 수매에 참여한 농가"
+  ],
+  "enrichedHash": "adc0b9d0d1c1f8ba",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "서산6쪽마늘생산장려금지원",
   "howToApply": [
-    "방문신청"
+    "농지소재지 지역 농협 방문 신청"
   ],
   "id": "gov24-453000000176",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-26",
+  "lastSeenAt": "2026-12-27",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +54,10 @@
   "sourceId": "453000000176",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 서산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 사업대상 : 지역농협 및 서산시농협조합공동사업법인과 서산6쪽마늘 계약재배 및 수매 참여 농가에게 장려금 지원(마늘의무자조금 납부)",
-    "신청 기간: 4월 중"
+    "서산6쪽마늘 계약재배 및 수매에 참여한 농가를 대상으로 생산장려금을 지원합니다.",
+    "4.0cm 이상 서산6쪽마늘 수매 시 kg당 2,500원을 지원합니다.",
+    "신청 기간은 4월 중이며, 농지소재지 지역 농협에 방문하여 신청할 수 있습니다."
   ],
   "title": "서산6쪽마늘 생산장려금 지원",
-  "verifiedAt": "2026-12-26"
+  "verifiedAt": "2026-12-27"
 }

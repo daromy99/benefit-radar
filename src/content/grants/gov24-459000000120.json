@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 청양군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-27",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,24 +18,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "주민등록등본(행정정보공동이용 시 미제출)",
+    "가족관계증명서(세대 분리 시 제출-출생순위 확인등)",
+    "통장사본"
+  ],
   "eligibility": [
     "신생아 출생일을 기준으로 관내에 1년 이상 주민등록을 두고 거주하고 있는 신생아의 부 또는 모",
-    "출생일 기준 1년 미만이더라도 이후 1년 이상 거주 시 지원)",
-    "※ 분할지원기간이 끝나기 전에 주소지 이전 시 잔여분에 대한 지원이 중단됨"
+    "출생일 기준 1년 미만이더라도 이후 1년 이상 거주 시 지원"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "1723fa710c516c70",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "신생아 출생일로부터 1년 이내에 신청해야 합니다.",
+      "q": "신청 기간은 언제까지인가요?"
+    },
+    {
+      "a": "분할지원기간이 끝나기 전에 주소지 이전 시 잔여분에 대한 지원이 중단됩니다.",
+      "q": "주소를 이전하면 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출산장려금지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청: 거주지 관할 읍면동 주민센터에 출생신고 후 '출산서비스 통합처리 신청서' 로 출산장려금 신청",
+    "온라인 신청: 정부24(www.gov.kr)에서 임신출산 관련 서비스 통합처리(행복출산 원스톱 서비스 신청)"
   ],
   "id": "gov24-459000000120",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-26",
+  "lastSeenAt": "2026-12-27",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +67,10 @@
   "sourceId": "459000000120",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 청양군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 신생아 출생일을 기준으로 관내에 1년 이상 주민등록을 두고 거주하고 있는 신생아의 부 또는 모에게 출생순위에 따라 출산장려금을 차등 지급(5년 분할)",
-    "신청 기간: 신생아 출생일로부터 1년이내에 신청"
+    "충청남도 청양군에서 출산장려금을 지원합니다.",
+    "신생아 출생일로부터 1년 이내에 신청할 수 있습니다.",
+    "출생순위에 따라 5년 분할하여 차등 지급합니다."
   ],
   "title": "출산장려금 지원",
-  "verifiedAt": "2026-12-26"
+  "verifiedAt": "2026-12-27"
 }

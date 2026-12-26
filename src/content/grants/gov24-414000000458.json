@@ -1,10 +1,10 @@
 {
   "agency": "경기도 연천군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-27",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,24 +18,29 @@
   ],
   "documents": [],
   "eligibility": [
-    "관내 어린이집 냉난방비 지원",
-    "현원 20인 이하 110천원",
-    "현원 40인 이하 130천원",
-    "현원 60인 이하 160천원",
-    "현원 61인 이상 180천원"
+    "관내 어린이집"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "09e7b41cfe58195b",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "연 5회(1, 2, 8, 11, 12월) 신청합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "현원 20인 이하 110천원, 40인 이하 130천원, 60인 이하 160천원, 61인 이상 180천원입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "어린이집냉난방비지원",
   "howToApply": [
-    "직접입력"
+    "보육통합정보시스템으로 신청"
   ],
   "id": "gov24-414000000458",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-26",
+  "lastSeenAt": "2026-12-27",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +59,10 @@
   "sourceId": "414000000458",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 연천군에서 안내하는 지원사업입니다.",
-    "지원 내용: 관내 어린이집 냉난방비 지원(연 5회, 1,2,8,11,12월)",
-    "신청 기간: 연 5회 신청(1, 2, 8, 11, 12월)"
+    "경기도 연천군 관내 어린이집을 대상으로 냉난방비를 지원합니다.",
+    "신청 기간은 연 5회(1, 2, 8, 11, 12월)입니다.",
+    "현원 기준에 따라 110천원에서 180천원까지 차등 지원됩니다."
   ],
   "title": "어린이집 냉난방비 지원",
-  "verifiedAt": "2026-12-26"
+  "verifiedAt": "2026-12-27"
 }

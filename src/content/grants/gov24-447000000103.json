@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 음성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-27",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,40 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "견적서",
+    "납품서",
+    "세금계산서",
+    "사업비 이체내역",
+    "공급사진",
+    "차량계근표",
+    "업체 사업자등록증",
+    "순환자원인정서(육계)"
+  ],
   "eligibility": [
     "축산업 허가 및 등록된 축산농가(한육우, 젖소, 육계, 염소 등)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "9c7175dcbca62373",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매년 연초(1~2월) 내 신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "수분조절제(톱밥, 왕겨) 구입지원 및 발효촉진제 구입지원을 받을 수 있습니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "가축분뇨악취저감수분조절제발효촉진제지원",
   "howToApply": [
-    "방문신청"
+    "읍면 행정복지센터 방문 신청(신청서 읍면 비치)"
   ],
   "id": "gov24-447000000103",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-26",
+  "lastSeenAt": "2026-12-27",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +68,10 @@
   "sourceId": "447000000103",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 음성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 가축분뇨 악취저감 지원",
-    "신청 기간: 매년 연초(1~2월) 내 신청 가능"
+    "충청북도 음성군에서 가축분뇨 악취저감(수분조절제, 발효촉진제) 지원사업을 공고합니다.",
+    "축산업 허가 및 등록된 축산농가가 신청할 수 있습니다.",
+    "매년 연초(1~2월) 내 읍면 행정복지센터로 방문하여 신청할 수 있습니다."
   ],
   "title": "가축분뇨 악취저감(수분조절제, 발효촉진제)  지원",
-  "verifiedAt": "2026-12-26"
+  "verifiedAt": "2026-12-27"
 }

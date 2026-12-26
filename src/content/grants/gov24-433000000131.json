@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 인제군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-27",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "일반장학금: 장학금 신청서, 재학증명서, 성적증명서, 가족관계증명서(수급자와 주소가 상이 할 경우), 통장사본",
+    "특수장학금: 장학금 신청서, 수상증명 및 학교장 추천서, 가족관계증명서(수급자와 주소가 상이할 경우), 통장사본",
+    "신청방법 안내 서류: 장학금 신청서, 개인정보 활용동의서, 증빙서류"
+  ],
   "eligibility": [
     "신청일 기준 관내에 주소를 둔 실거주자",
     "기초생활수급자 및 차상위계층"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "63a79702602265d8",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상반기 / 하반기로 나누어져 있습니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "거주지 관할 읍면동 주민센터에 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득주민자녀장학금지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터 방문",
+    "장학금 신청서, 개인정보 활용동의서 및 증빙서류 제출"
   ],
   "id": "gov24-433000000131",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-26",
+  "lastSeenAt": "2026-12-27",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +67,10 @@
   "sourceId": "433000000131",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 인제군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 저소득계층 자녀의 학업권 보장을 위한 장학금(정액) 지급",
-    "신청 기간: 상반기 / 하반기"
+    "저소득 주민자녀 장학금 지원 사업은 저소득계층 자녀의 학업권 보장을 위해 정액 장학금을 지급하는 사업입니다.",
+    "신청 자격은 신청일 기준 관내에 주소를 둔 실거주자이면서 기초생활수급자 및 차상위계층에 해당하는 경우입니다.",
+    "신청 기간은 상반기와 하반기로 나뉘며, 거주지 관할 읍면동 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "저소득 주민자녀 장학금 지원",
-  "verifiedAt": "2026-12-26"
+  "verifiedAt": "2026-12-27"
 }

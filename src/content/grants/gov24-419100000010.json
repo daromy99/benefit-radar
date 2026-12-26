@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 원주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-27",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,23 +17,41 @@
     "cash",
     "loan"
   ],
-  "documents": [],
-  "eligibility": [
-    "관내 대학생으로 타 시군에서 원주시 전입 후 1개월 이상 경과 한 주소지가 원주시인 대학생(기숙사 포함)",
-    "※ 제외대상 : 외국인, 재외국민, 휴학생"
+  "documents": [
+    "거주지 이동 학자금 지급 신청서 1부",
+    "재학증명서 1부",
+    "통장사본(본인) 1부"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "eligibility": [
+    "관내 대학생",
+    "타 시군에서 원주시 전입 후 1개월 이상 경과 한 주소지가 원주시인 대학생(기숙사 포함)"
+  ],
+  "enrichedHash": "8050cc815907a0c2",
+  "exclusions": [
+    "외국인",
+    "재외국민",
+    "휴학생"
+  ],
+  "faq": [
+    {
+      "a": "1인당 10만 원(학기별 신청 및 지급)입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "1학기는 4~5월 중, 2학기는 10~11월 중이며, 신청기간은 별도 공지됩니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "주소이전대학생학자금지원",
   "howToApply": [
-    "방문신청||직접입력"
+    "신분증 지참",
+    "본인의 주소지 읍·면·동 행정복지센터 방문 신청"
   ],
   "id": "gov24-419100000010",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-26",
+  "lastSeenAt": "2026-12-27",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +70,10 @@
   "sourceId": "419100000010",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 원주시에서 안내하는 지원사업입니다.",
-    "지원 내용: 1인당 10만 원 (학기별 신청 및 지급)",
-    "신청 기간: 1학기:4~5월중 / 2학기:10~11월중"
+    "원주시로 주소를 이전한 관내 대학생에게 학자금을 지원합니다.",
+    "지원금액은 1인당 10만 원이며 학기별로 신청 및 지급합니다.",
+    "1학기는 4~5월 중, 2학기는 10~11월 중에 신청할 수 있습니다."
   ],
   "title": "원주시 주소 이전 대학생 학자금 지원",
-  "verifiedAt": "2026-12-26"
+  "verifiedAt": "2026-12-27"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 단양군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-27",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -21,20 +21,23 @@
   ],
   "documents": [],
   "eligibility": [
-    "전입 직전 도시지역(동 지역 이상)에서 1년 이상 거주하다가 단양군으로 전입한지 만 5년 이내 세대주인 귀농인이며, 농업경영체 등록한 자(농업외 타 산업 근로자 및 사업자 제외)"
+    "전입 직전 도시지역(동 지역 이상)에서 1년 이상 거주하다가 단양군으로 전입한 지 만 5년 이내 세대주인 귀농인",
+    "농업경영체 등록한 자"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "enrichedHash": "e8800ca6c49eac34",
+  "exclusions": [
+    "농업외 타 산업 근로자 및 사업자"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "귀농인비닐하우스신축지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터에 방문 신청"
   ],
   "id": "gov24-448000000108",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-26",
+  "lastSeenAt": "2026-12-27",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +56,10 @@
   "sourceId": "448000000108",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 단양군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원목적 : 귀농인 농업생산 경쟁력 제고 및 안정적 영농정착 지원",
-    "신청 기간: 사업 공고시"
+    "단양군이 귀농인의 안정적인 영농 정착과 농업생산 경쟁력 제고를 위해 비닐하우스 신축을 지원합니다.",
+    "전입 직전 도시지역에서 1년 이상 거주 후 단양군으로 전입한 지 만 5년 이내의 세대주인 귀농인이 대상입니다.",
+    "신규 비닐하우스 설치 비용의 80%를 400만 원 한도로 지원하며 거주지 관할 읍면동 주민센터에 방문하여 신청합니다."
   ],
   "title": "귀농인 비닐하우스 신축 지원",
-  "verifiedAt": "2026-12-26"
+  "verifiedAt": "2026-12-27"
 }

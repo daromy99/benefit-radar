@@ -1,10 +1,10 @@
 {
   "agency": "경기도 양평군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-27",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,43 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "❍ (지원대상) 병역법에 따라 현역병 및 보충역으로 입영하는 양평군민",
-    "※ 최초 입영 1회에 한하며, 입영통지일부터 입영지원금 신청일까지 계속하여 양평군에 주민등록을 두고 있는 입영대상자"
+  "documents": [
+    "신청서 (대리인 신청 시 위임장 첨부)",
+    "신분증",
+    "주민등록초본",
+    "입영통지서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "병역법에 따라 현역병 및 보충역으로 입영하는 양평군민",
+    "최초 입영 1회에 한함",
+    "입영통지일부터 입영지원금 신청일까지 계속하여 양평군에 주민등록을 두고 있는 입영대상자"
+  ],
+  "enrichedHash": "2b31db0506b6ae68",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "입영(소집)통지서 수령 후 입영(소집) 전 신청할 수 있습니다.",
+      "q": "언제 신청할 수 있나요?"
+    },
+    {
+      "a": "거주지 읍·면사무소에 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청하나요?"
+    },
+    {
+      "a": "최초 입영 1회에 한하여 지원됩니다.",
+      "q": "지원 횟수에 제한이 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "입영지원금지급",
   "howToApply": [
-    "방문신청"
+    "입영(소집)통지서 수령 후 입영(소집) 전 신청",
+    "거주지 읍·면사무소 방문 신청"
   ],
   "id": "gov24-417000000463",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-26",
+  "lastSeenAt": "2026-12-27",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +71,10 @@
   "sourceId": "417000000463",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 양평군에서 안내하는 지원사업입니다.",
-    "지원 내용: ❍ 입영지원금 지급",
-    "신청 기간: 입영(소집)통지서 수령 후 입영(소집) 전 신청"
+    "경기도 양평군은 현역병 및 보충역으로 입영하는 군민을 대상으로 입영지원금을 지급합니다.",
+    "최초 입영 1회에 한하며, 입영통지일부터 신청일까지 계속해서 양평군에 주민등록을 두어야 합니다.",
+    "입영통지서 수령 후 입영 전까지 거주지 읍·면사무소에 방문하여 신청할 수 있습니다."
   ],
   "title": "입영지원금 지급",
-  "verifiedAt": "2026-12-26"
+  "verifiedAt": "2026-12-27"
 }

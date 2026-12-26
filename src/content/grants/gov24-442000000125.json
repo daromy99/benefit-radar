@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 보은군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-27",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,21 +18,30 @@
   ],
   "documents": [],
   "eligibility": [
-    "전입일 기준 6개월 이상, 5년이 경과하지 않은 만65세 이하 귀농 세대주, 실경작면적 3,000㎡ 이상 영농 종사자",
-    "(생활자재 구입지원은 영농조건 제외)"
+    "전입일 기준 6개월 이상, 5년이 경과하지 않은 만65세 이하 귀농 세대주",
+    "실경작면적 3,000㎡ 이상 영농 종사자 (생활자재 구입지원은 영농조건 제외)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f5091ad12f8967af",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매년 1월, 7월입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "관할 읍면행정복지센터에 방문하여 신청할 수 있습니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "귀농귀촌인유치정착지원",
   "howToApply": [
-    "방문신청"
+    "관할 읍면행정복지센터 방문 신청"
   ],
   "id": "gov24-442000000125",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-26",
+  "lastSeenAt": "2026-12-27",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +60,10 @@
   "sourceId": "442000000125",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 보은군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 귀농인 정착자금 지원",
-    "신청 기간: 매년 1월, 7월"
+    "충청북도 보은군에서 귀농(귀촌)인 유치 정착 지원 사업을 시행합니다.",
+    "신청 기간은 매년 1월과 7월입니다.",
+    "정착자금, 농지 취득세, 농기계 및 자재 구입비 등을 지원합니다."
   ],
   "title": "귀농(귀촌)인 유치 정착 지원",
-  "verifiedAt": "2026-12-26"
+  "verifiedAt": "2026-12-27"
 }

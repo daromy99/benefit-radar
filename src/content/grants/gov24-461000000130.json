@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 예산군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-27",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,25 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "경영체등록증"
+  ],
   "eligibility": [
     "고추재배농가 약 580명"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "bf50126e587064d7",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "부직포활용친환경고추생산지원",
   "howToApply": [
-    "방문신청"
+    "매년 1~2월 신청 기간 동안 관할 행정복지센터 산업팀에 방문 신청"
   ],
   "id": "gov24-461000000130",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-26",
+  "lastSeenAt": "2026-12-27",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "461000000130",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 예산군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 고추 부직포 지원(고정핀 제외)",
-    "신청 기간: 매년 1~2월 신청"
+    "충청남도 예산군에서 고추재배농가를 대상으로 부직포 활용 친환경 고추 생산을 지원합니다.",
+    "매년 1월부터 2월까지 신청할 수 있으며 고정핀을 제외한 고추 부직포를 지원합니다.",
+    "관할 행정복지센터 산업팀에 방문하여 신분증과 경영체등록증을 지참해 신청하면 됩니다."
   ],
   "title": "부직포 활용 친환경 고추 생산 지원",
-  "verifiedAt": "2026-12-26"
+  "verifiedAt": "2026-12-27"
 }

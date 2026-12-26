@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 김제시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-27",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "김제시 어린이집 재원아동(직장 제외)"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "eligibility": [
+    "김제시 어린이집 재원아동"
+  ],
+  "enrichedHash": "01d594f34cc1c9fc",
+  "exclusions": [
+    "직장"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "어린이집급간식비지원",
   "howToApply": [
-    "직접입력"
+    "어린이집에서 보육통합정보시스템을 통해 보조금 신청"
   ],
   "id": "gov24-471000000116",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-26",
+  "lastSeenAt": "2026-12-27",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +54,10 @@
   "sourceId": "471000000116",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 김제시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 매월 급간식비 지원 ",
-    "신청 기간: 매월"
+    "김제시에서 어린이집 재원아동을 대상으로 매월 급간식비를 지원합니다.",
+    "0~2세는 월 12,000원, 3~5세는 월 20,000원을 지원합니다.",
+    "어린이집에서 보육통합정보시스템을 통해 보조금을 신청합니다."
   ],
   "title": "어린이집 급간식비 지원",
-  "verifiedAt": "2026-12-26"
+  "verifiedAt": "2026-12-27"
 }

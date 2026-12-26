@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 청양군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-27",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "청양에 주소를 두고 농업경영체를 등록(벼 품목)한 벼 육묘 직접 생산 농가"
+  "documents": [
+    "사업신청서",
+    "자부담금이 확보된 보조사업 전용통장"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "청양에 주소를 둔 자",
+    "농업경영체를 등록(벼 품목)한 벼 육묘 직접 생산 농가"
+  ],
+  "enrichedHash": "8bc04e4b12ebeed9",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "접수기관 별로 상이합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "벼 육묘장 설치(관수시설 포함)를 지원하며, 100평 육묘장 8,000천원/동, 50평 육묘장 5,100천원/동, 관수시설(모터, 여과기)이 포함됩니다.",
+      "q": "지원 내용에는 어떤 것이 포함되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "벼육묘장설치지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "읍면 주민센터 산업팀 방문 신청"
   ],
   "id": "gov24-459000000141",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-26",
+  "lastSeenAt": "2026-12-27",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "459000000141",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 청양군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 벼 육묘장 설치(관수시설 포함) 지원",
-    "신청 기간: 접수기관 별 상이"
+    "청양군에서 벼 육묘 직접 생산 농가를 대상으로 벼 육묘장 설치를 지원합니다.",
+    "지원 내용은 100평 및 50평 육묘장 설치와 관수시설(모터, 여과기) 포함입니다.",
+    "신청 기간은 접수기관 별로 상이하며, 읍면 주민센터 산업팀에 방문하여 신청할 수 있습니다."
   ],
   "title": "벼 육묘장 설치 지원",
-  "verifiedAt": "2026-12-26"
+  "verifiedAt": "2026-12-27"
 }

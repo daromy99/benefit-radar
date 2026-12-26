@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 보령시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-27",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,24 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "지원대상 자녀 또는 그 보호자의 통장 사본"
+  ],
   "eligibility": [
     "신청일 현재 자녀와 보호자가 함께 보령시에 주소를 두고 실제 거주하고 있는 경우"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5712d1efb9382008",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출산양육지원금지원",
   "howToApply": [
-    "방문신청"
+    "읍·면·동 주민센터 방문신청"
   ],
   "id": "gov24-451000000142",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-26",
+  "lastSeenAt": "2026-12-27",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +54,10 @@
   "sourceId": "451000000142",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 보령시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 출산양육지원금 지원",
-    "신청 기간: 지원대상 자녀 출생일을 기준으로 1년 이내 신청"
+    "충청남도 보령시에서 출산양육지원금을 지원합니다.",
+    "지원대상 자녀의 출생일 기준 1년 이내에 신청해야 합니다.",
+    "첫째 500만원부터 다섯째 이상 3,000만원까지 자녀 수에 따라 분할 지급됩니다."
   ],
   "title": "출산양육지원금 지원",
-  "verifiedAt": "2026-12-26"
+  "verifiedAt": "2026-12-27"
 }

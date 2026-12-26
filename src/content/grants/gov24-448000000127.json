@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 단양군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-27",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -22,22 +22,31 @@
   ],
   "documents": [],
   "eligibility": [
-    "귀촌인자격: 1. 전입 직전 도시지역(동 지역 이상)에서 1년 이상 거주하다가 단양군으로 전입한지 만 5년 이내 세대주인 귀촌인",
-    "귀농인자격: 1. 전입 직전 도시지역(동 지역 이상)에서 1년 이상 거주하다가 단양군으로 전입한지 만 5년 이내 세대주인 귀농인",
-    "2. 농업경영체 등록한 경영주(농업외 타 산업 근로자 및 사업자 제외)"
+    "전입 직전 도시지역(동 지역 이상)에서 1년 이상 거주하다가 단양군으로 전입한지 만 5년 이내 세대주인 귀촌인",
+    "전입 직전 도시지역(동 지역 이상)에서 1년 이상 거주하다가 단양군으로 전입한지 만 5년 이내 세대주인 귀농인",
+    "농업경영체 등록한 경영주(농업외 타 산업 근로자 및 사업자 제외)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a4c2f741b2ae324d",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "500만원 한도입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "거주지 관할 읍면동 주민센터에 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "귀농귀촌인농가주택수리비지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터 방문 신청"
   ],
   "id": "gov24-448000000127",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-26",
+  "lastSeenAt": "2026-12-27",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -56,10 +65,10 @@
   "sourceId": "448000000127",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 단양군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원목적 : 귀농귀촌인의 안정적인 정착지원",
-    "신청 기간: 사업 공고시"
+    "충청북도 단양군은 귀농귀촌인의 안정적인 정착을 위해 농가주택 수리비를 지원합니다.",
+    "지원 금액은 500만 원 한도입니다.",
+    "거주지 관할 읍면동 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "귀농귀촌인 농가주택 수리비 지원",
-  "verifiedAt": "2026-12-26"
+  "verifiedAt": "2026-12-27"
 }

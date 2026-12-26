@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 청양군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-27",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "학원 영수증(대상 아동, 결제 금액, 사업자 등이 명확히 기재된 자료)",
+    "신분증",
+    "통장사본"
+  ],
   "eligibility": [
     "다문화가족 자녀 중 5세 ~ 초6학년 아동"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "bfb0bbc710aa7c94",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매 분기 익월 신청(4월, 7월, 10월, 12월)입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "1인당 분기별 10만원 이내 학습비 지원(학원, 학습지 등)을 받을 수 있습니다.",
+      "q": "얼마나 지원받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "다문화가족자녀학습비지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "읍면 주민센터 방문하여 신청"
   ],
   "id": "gov24-459000000103",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-26",
+  "lastSeenAt": "2026-12-27",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +65,10 @@
   "sourceId": "459000000103",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 청양군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 다문화가정 자녀 5세~초 6학년에게 1인당 분기별 10만원 이내 학습비 지원(학원, 학습지 등)",
-    "신청 기간: 매 분기 익월 신청(4월, 7월, 10월, 12월)"
+    "충청남도 청양군에서 다문화가족 자녀를 위한 학습비 지원 사업을 진행합니다.",
+    "지원 대상은 5세부터 초등학교 6학년 사이의 다문화가족 자녀입니다.",
+    "1인당 분기별 10만원 이내의 학습비를 지원합니다."
   ],
   "title": "다문화가족 자녀 학습비 지원",
-  "verifiedAt": "2026-12-26"
+  "verifiedAt": "2026-12-27"
 }

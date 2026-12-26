@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 영동군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-27",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "기초연금수급자 및 기초수급자로서 관내1년이상 주소지거주, 65세이상"
+  "documents": [
+    "신청서",
+    "진단서(전문의가 발급한 진단서만 인정)",
+    "주민등록 초본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "기초연금수급자 및 기초수급자",
+    "관내 1년 이상 주소지 거주",
+    "65세 이상"
+  ],
+  "enrichedHash": "97fa35b7cb2b6c2c",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "노인보청기구입비지원",
   "howToApply": [
-    "방문신청"
+    "주소지 읍면 주민센터 방문 신청"
   ],
   "id": "gov24-444000000110",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-26",
+  "lastSeenAt": "2026-12-27",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +58,10 @@
   "sourceId": "444000000110",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 영동군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 난청으로 불편을 겪는 어르신에게 보청기 구입비 지원",
-    "신청 기간: 상반기 중 별도 공지"
+    "충청북도 영동군에서 난청으로 불편을 겪는 어르신을 대상으로 노인 보청기 구입비를 지원합니다.",
+    "신청 기간은 상반기 중 별도로 공지될 예정입니다.",
+    "방문 신청을 통해 접수할 수 있습니다."
   ],
   "title": "노인 보청기 구입비 지원",
-  "verifiedAt": "2026-12-26"
+  "verifiedAt": "2026-12-27"
 }

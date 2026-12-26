@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 익산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-27",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,29 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "장학생 신청서 1부",
+    "개인정보 수집,이용 동의서 1부",
+    "신청자 및 부 또는 모 주민등록 초본 1부",
+    "부 또는 모 기준 가족관계증명서(상세) 1부",
+    "성적증명서 및 재학증명서 각 1부"
+  ],
   "eligibility": [
     "관내 5자녀 이상 가구 자녀 중 전국 소재 대학교 재학생"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "3dbf70c736eb7b74",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "다다익산장학생사업안내",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "방문신청: 익산시청 교육협력과(7층)",
+    "온라인신청: 익산시통합예약시스템"
   ],
   "id": "gov24-468100000015",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-26",
+  "lastSeenAt": "2026-12-27",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +59,10 @@
   "sourceId": "468100000015",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 익산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ■ 지원대상 : 관내 5자녀 이상 가구 자녀 중 전국 소재 대학교 재학생",
-    "신청 기간: 상반기(3월) / 하반기(9월)"
+    "전북특별자치도 익산시에서 다다익산 장학생 사업을 안내합니다.",
+    "관내 5자녀 이상 가구의 자녀 중 전국 소재 대학교 재학생을 대상으로 합니다.",
+    "상반기는 3월, 하반기는 9월에 신청할 수 있습니다."
   ],
   "title": "다다익산 장학생 사업 안내",
-  "verifiedAt": "2026-12-26"
+  "verifiedAt": "2026-12-27"
 }
