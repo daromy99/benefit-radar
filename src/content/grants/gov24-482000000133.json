@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 순천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-28",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,25 +16,30 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "‣ 순천시에 주소를 두고 농업경영체를 등록한 경작면적 0.8ha이하(임차 포함)",
-    "농가로 시설하우스를 보유하거나 임차하여 경작하고 있지 않은 농업인",
-    "사업예정지도 순천시에 소재해야 하며 사업예정지 소재 읍면동에 신청",
-    "‣ 원예작물 재배희망농가(축사 및 관상수 등 농업 외 사용불가)"
+  "documents": [
+    "사업신청서",
+    "농업경영체등록확인서 및 농지대장",
+    "건강보험 자격득실 확인서 및 건강보험증 사본",
+    "개인정보 수집활용제공 동의서",
+    "영세농가 소형 비닐하우스 평가표"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "순천시에 주소를 두고 농업경영체를 등록한 경작면적 0.8ha 이하(임차 포함) 농가로 시설하우스를 보유하거나 임차하여 경작하고 있는 농업인",
+    "사업예정지도 순천시에 소재해야 하며 사업예정지 소재 읍면동에 신청",
+    "원예작물 재배희망농가(축사 및 관상수 등 농업 외 사용불가)"
+  ],
+  "enrichedHash": "67829af3fd516357",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "시설원예생산시설지원",
   "howToApply": [
-    "방문신청"
+    "사업예정지 소재 읍면동 주민센터 방문신청"
   ],
   "id": "gov24-482000000133",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-27",
+  "lastSeenAt": "2026-12-28",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +58,10 @@
   "sourceId": "482000000133",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 순천시에서 안내하는 지원사업입니다.",
-    "지원 내용: 에너지 절감시설 3종(알루미늄 측벽, 보온덮개, 난방기)",
-    "신청 기간: 연초 사업신청기간내 신청"
+    "순천시가 에너지 절감시설과 노동력 절감시설 등을 지원하는 시설원예 생산시설 지원사업을 안내합니다.",
+    "순천시에 주소를 두고 농업경영체를 등록한 0.8ha 이하 경작 농가가 신청할 수 있습니다.",
+    "신청은 연초 사업신청기간 내에 주민센터를 방문하여 접수하면 됩니다."
   ],
   "title": "시설원예 생산시설 지원",
-  "verifiedAt": "2026-12-27"
+  "verifiedAt": "2026-12-28"
 }

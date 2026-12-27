@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 고흥군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-28",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,39 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신청서",
+    "출생증명서",
+    "주민등록등본",
+    "통장사본",
+    "산후조리원 이용영수증(관내 출산의 경우)",
+    "산후조리원 이용확인서(관내 출산의 경우)"
+  ],
   "eligibility": [
     "출산일 현재 고흥군에 주소를 둔 산모"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4b27723e27f7e65d",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "아이 출생등록일부터 3개월 이내에 신청해야 합니다.",
+      "q": "신청은 언제까지 해야 하나요?"
+    },
+    {
+      "a": "주소지 관할 읍면동 주민센터 방문 신청 또는 정부24 온라인 신청이 가능합니다.",
+      "q": "어떻게 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "산모건강회복비지원",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 읍면동 주민센터에 방문하여 신청",
+    "정부24 온라인 신청"
   ],
   "id": "gov24-488000000107",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-27",
+  "lastSeenAt": "2026-12-28",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +69,10 @@
   "sourceId": "488000000107",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 고흥군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 관내 분만 시: 첫째 200만원, 둘째이상 220만원 지원",
-    "신청 기간: 아이 출생등록일부터 3개월 이내"
+    "고흥군에 주소를 둔 산모를 대상으로 산모건강회복비를 지원합니다.",
+    "아이 출생등록일부터 3개월 이내에 신청할 수 있습니다.",
+    "관내 및 관외 분만 등 조건에 따라 지원금이 다르게 지급됩니다."
   ],
   "title": "산모건강회복비 지원",
-  "verifiedAt": "2026-12-27"
+  "verifiedAt": "2026-12-28"
 }

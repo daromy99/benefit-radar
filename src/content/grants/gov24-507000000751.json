@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 안동시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-28",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,30 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "무농약 지속 직불금 지급대상자 선정 신청서",
+    "친환경농산물 인증서 사본",
+    "농업경영체 등록확인서",
+    "통장사본"
+  ],
   "eligibility": [
-    "안동시에 주소를 두고, 친환경농업직불금(국비/무농약) 3년 차 이후 계속 무농약 농산물 인증을 유지하고 있는 농가",
+    "안동시에 주소를 둔 농가",
+    "친환경농업직불금(국비/무농약) 3년 차 이후 계속 무농약 농산물 인증을 유지하고 있는 농가",
     "친환경농산물 인증을 받고 농관원(인증기관)의 이행점검 결과 인증이 유효한 것으로 통보받은 농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "fd232f5875f751e4",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "친환경농산물무농약지속직불금",
   "howToApply": [
-    "방문신청"
+    "농지 소재지 읍면동 주민센터에 방문 신청",
+    "신청농지가 2개 이상 읍면동에 있는 경우 총 면적이 가장 넓은 농지 소재지 읍면동에 신청서 제출"
   ],
   "id": "gov24-507000000751",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-27",
+  "lastSeenAt": "2026-12-28",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +58,10 @@
   "sourceId": "507000000751",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 안동시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 안동시에 주소를 두고 친환경농업직불금(국비/무농약) 3년 차 이후 계속 무농약 농산물 인증을 유지하고 있는 농가에 정부지원 친환경농업직불금(무농약) 단가의 70% 지원",
-    "신청 기간: -"
+    "안동시에 주소를 두고 무농약 농산물 인증을 3년 차 이후에도 계속 유지하는 농가를 대상으로 합니다.",
+    "정부지원 친환경농업직불금 무농약 단가의 70%를 지원합니다.",
+    "농지 소재지 읍면동 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "친환경 농산물 무농약 지속직불금",
-  "verifiedAt": "2026-12-27"
+  "verifiedAt": "2026-12-28"
 }

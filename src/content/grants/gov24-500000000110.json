@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 진도군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-28",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,34 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "밀, 밭곡물 재배 농업인 및 농업법인(밀, 보리, 콩, 조, 수수, 옥수수, 기장, 메밀)"
+  "documents": [
+    "사업신청서",
+    "농업경영체등록확인서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "밀, 밭곡물 재배 농업인 및 농업법인 (밀, 보리, 콩, 조, 수수, 옥수수, 기장, 메밀)"
+  ],
+  "enrichedHash": "cd4ebd716be117e5",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "옥수수, 기장, 메밀, 밀, 보리, 콩, 조, 수수입니다.",
+      "q": "지원 품목은 무엇인가요?"
+    },
+    {
+      "a": "100만원/ha 내외입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "우리밀밭곡물재배장려지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "읍·면 사무소 방문신청"
   ],
   "id": "gov24-500000000110",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-27",
+  "lastSeenAt": "2026-12-28",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +62,10 @@
   "sourceId": "500000000110",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 진도군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 우리밀과 밭곡물 재배 소득보전 및 생산비 일부 지원",
-    "신청 기간: 1~2월중"
+    "전남광주통합특별시 진도군에서 우리밀 밭곡물 재배 장려 지원 사업을 진행합니다.",
+    "밀과 밭곡물 재배 농업인 및 농업법인을 대상으로 소득보전 및 생산비 일부를 지원합니다.",
+    "신청 기간은 1~2월 중이며 읍·면 사무소를 방문하여 신청할 수 있습니다."
   ],
   "title": "우리밀 밭곡물 재배 장려 지원",
-  "verifiedAt": "2026-12-27"
+  "verifiedAt": "2026-12-28"
 }

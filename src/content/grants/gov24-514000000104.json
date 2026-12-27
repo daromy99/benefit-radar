@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시 군위군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-28",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,31 @@
   ],
   "documents": [],
   "eligibility": [
-    "농업인, 영농조합법인"
+    "군위군에 주소를 두고 농업경영체를 등록한 과수농가",
+    "농업인",
+    "영농조합법인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "cab611d3e1bafe69",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "읍면 사무소 및 소재지 농협, 작물 농협을 방문하여 신청할 수 있습니다.",
+      "q": "신청은 어떻게 하나요?"
+    },
+    {
+      "a": "추후 공지예정이며 매년 1월 중순예정입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "과수농가자재지원",
   "howToApply": [
-    "방문신청"
+    "읍면 사무소 및 소재지 농협, 작물 농협 방문 신청"
   ],
   "id": "gov24-514000000104",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-27",
+  "lastSeenAt": "2026-12-28",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +61,10 @@
   "sourceId": "514000000104",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시 군위군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 군위군에 주소를 두고 농업경영체를 등록한 과수농가에게 농자재 지원",
-    "신청 기간: 추후 공지예정(매년 1월 중순예정)"
+    "대구광역시 군위군에서 과수농가를 대상으로 농자재를 지원합니다.",
+    "신청 기간은 추후 공지 예정이며 매년 1월 중순으로 예정되어 있습니다.",
+    "읍면 사무소 및 소재지 농협, 작물 농협을 방문하여 신청할 수 있습니다."
   ],
   "title": "과수농가 자재 지원",
-  "verifiedAt": "2026-12-27"
+  "verifiedAt": "2026-12-28"
 }

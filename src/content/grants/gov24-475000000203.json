@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 장수군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-28",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,29 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "농업법인, 영농회, 작목반"
+  "documents": [
+    "신청서",
+    "참여농가 명단",
+    "경영체등록"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "농업법인",
+    "영농회",
+    "작목반"
+  ],
+  "enrichedHash": "5c692613e86cdf48",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "항공방제확대를위한드론지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "농업인 상담소"
   ],
   "id": "gov24-475000000203",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-27",
+  "lastSeenAt": "2026-12-28",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +57,10 @@
   "sourceId": "475000000203",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 장수군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 관내 농업법인, 영농회, 작목반에 항공방제를 위한 드론 및 기타 부속품 구입비 지원",
-    "신청 기간: 매년 연초"
+    "장수군 관내 농업법인, 영농회, 작목반을 대상으로 항공방제용 드론 및 부속품 구입비를 지원합니다.",
+    "신청 기간은 매년 연초입니다.",
+    "방문 신청을 통해 접수할 수 있습니다."
   ],
   "title": "항공방제 확대를 위한 드론지원",
-  "verifiedAt": "2026-12-27"
+  "verifiedAt": "2026-12-28"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 상주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-28",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,33 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "지원신청서 농지별 사업신청 현황(신청서 붙임)"
+  ],
   "eligibility": [
     "상주시에 주소를 둔 논 타작물 재배 농업인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5d1c8cb2dff68752",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매년 3월 말까지입니다.",
+      "q": "신청 기간은 언제까지인가요?"
+    },
+    {
+      "a": "보조금 50%, 자부담 50%입니다.",
+      "q": "지원 비율은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "논타작물재배농업인기자재지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터에 방문하여 신청"
   ],
   "id": "gov24-511000000133",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-27",
+  "lastSeenAt": "2026-12-28",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +61,10 @@
   "sourceId": "511000000133",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 상주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 벼를 재배하던 논에 타작물(밭작물)을 재배하는 경우 농가당 400만원 이내에서 스프링클러, 양수기 등 지원(보조금 50%, 자부담 50%)",
-    "신청 기간: 매년 3월 말까지"
+    "경상북도 상주시는 논에 타작물을 재배하는 농업인을 대상으로 기자재를 지원합니다.",
+    "농가당 400만원 이내에서 스프링클러, 양수기 등의 구입비를 보조금 50%와 자부담 50% 조건으로 지원합니다.",
+    "매년 3월 말까지 거주지 관할 읍면동 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "논타작물 재배 농업인 기자재 지원",
-  "verifiedAt": "2026-12-27"
+  "verifiedAt": "2026-12-28"
 }

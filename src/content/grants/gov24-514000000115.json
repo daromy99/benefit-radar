@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시 군위군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-28",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,28 @@
   "eligibility": [
     "군위군 관내 한부모 가정"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "02e7259b814c5620",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "설, 추석 연 2회 자격 대상자 선정 및 지급됩니다.",
+      "q": "언제 지급되나요?"
+    },
+    {
+      "a": "가구당 7만 원씩 지급됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "한부모가정가계지원",
   "howToApply": [
-    "신청불필요"
+    "주소지 관할 읍면동 주민센터에 방문하여 한부모 자격 신청",
+    "자산조사 및 자격관리 확인 조사 후 한부모 자격 결정 및 대상자 지원"
   ],
   "id": "gov24-514000000115",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-27",
+  "lastSeenAt": "2026-12-28",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +60,10 @@
   "sourceId": "514000000115",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시 군위군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 한부모가정 설, 추석 명절 가계지원비 지급",
-    "신청 기간: 설,추석 연2회 자격 대상자 선정 및 지급"
+    "대구광역시 군위군은 한부모가정을 대상으로 설과 추석 명절에 가계지원비를 지급합니다.",
+    "지원 금액은 가구당 7만 원씩입니다.",
+    "주소지 관할 읍면동 주민센터를 방문하여 한부모 자격을 신청해야 합니다."
   ],
   "title": "한부모가정 가계 지원",
-  "verifiedAt": "2026-12-27"
+  "verifiedAt": "2026-12-28"
 }

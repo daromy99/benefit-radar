@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 해남군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-28",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "마을 공동체, 주민자치회 등"
+  "documents": [
+    "사업신청서",
+    "계획서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "마을 공동체",
+    "주민자치회 등"
+  ],
+  "enrichedHash": "f96f6677f6a97c71",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매년 2월 중입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "기후변화 교육, 고효율 에너지 사용 습관 기르기, 탄소흡수원 식재 등이 지원됩니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "탄소중립마을문화만들기",
   "howToApply": [
-    "방문신청"
+    "읍 면 사무소 총무팀 방문 접수"
   ],
   "id": "gov24-493000000302",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-27",
+  "lastSeenAt": "2026-12-28",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "493000000302",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 해남군에서 안내하는 지원사업입니다.",
-    "지원 내용: 기후변화 교육, 고효율 에너지 사용 습관 기르기, 탄소흡수원(나무, 꽃 등) 식재 등 ",
-    "신청 기간: 매년 2월 중"
+    "전남광주통합특별시 해남군에서 탄소중립 마을문화 만들기 사업을 매년 2월 중에 접수합니다.",
+    "마을 공동체와 주민자치회 등을 대상으로 기후변화 교육 및 탄소흡수원 식재 등을 지원합니다.",
+    "신청은 읍 면 사무소 총무팀을 방문하여 사업신청서 및 계획서를 제출하면 됩니다."
   ],
   "title": "탄소중립 마을문화 만들기",
-  "verifiedAt": "2026-12-27"
+  "verifiedAt": "2026-12-28"
 }

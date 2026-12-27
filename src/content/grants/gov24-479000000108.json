@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 부안군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-28",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,31 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "부안군에 주소를 두고 실제 거주하면서 채소과수작물등 밭농업 660㎡이상 경작하고 농업경영체 등록을 한 농업인"
+  "documents": [
+    "사업신청서 및 개인정보 동의서",
+    "가족관계증명서(신청인 기준)",
+    "농업경영체 등록증(직불금 수령 농가 제외)",
+    "소득금액증명원(직불금 수령 농가 제외)",
+    "설치위치 토지대장",
+    "평가항목 증빙서류"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "부안군에 주소를 두고 실제 거주하는 농업인",
+    "채소·과수작물 등 밭농업 1000㎡ 이상(또는 660㎡ 이상) 경작자",
+    "농업경영체 등록을 한 농업인"
+  ],
+  "enrichedHash": "87eca742918f64eb",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "소규모농산물저온저장고지원",
   "howToApply": [
-    "방문신청"
+    "관할 읍면사무소 주민센터 방문 신청"
   ],
   "id": "gov24-479000000108",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-27",
+  "lastSeenAt": "2026-12-28",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +59,10 @@
   "sourceId": "479000000108",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 부안군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 부안군에 주소를 두고 실제 거주하면서 채소과수작물등 밭농업 1000㎡ 이상 경작하고 농업경영체 등록을 한 농업인에게 10.56㎡ 이하 농산물 저온저장고 지원",
-    "신청 기간: 1월~2월중"
+    "부안군에 주소를 두고 거주하는 농업인을 대상으로 소규모 농산물 저온저장고를 지원합니다.",
+    "신청 기간은 1월~2월중이며 관할 읍면사무소를 방문하여 신청할 수 있습니다.",
+    "지원 사업의 최종 선정 여부는 공식 공고를 통해 반드시 확인해야 합니다."
   ],
   "title": "소규모 농산물 저온저장고 지원",
-  "verifiedAt": "2026-12-27"
+  "verifiedAt": "2026-12-28"
 }

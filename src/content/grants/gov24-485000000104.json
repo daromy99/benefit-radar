@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 담양군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-28",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "관내 축산업 허가˙등록 한우 농가"
+  "documents": [
+    "신분증",
+    "사업 신청서",
+    "지방세 납세 증명서",
+    "소득금액 증명원"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "관내 축산업 허가·등록 한우 농가"
+  ],
+  "enrichedHash": "8cbc21c7ff2eb1df",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "해년마다 상이하며 통상 12월 중입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "보조 50% 자담 50%입니다.",
+      "q": "지원 형태와 비율은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "한우고급육생산품질개선지원",
   "howToApply": [
-    "방문신청"
+    "관할 읍면사무소 산업계 방문"
   ],
   "id": "gov24-485000000104",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-27",
+  "lastSeenAt": "2026-12-28",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "485000000104",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 담양군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상 : 관내 축산업 허가˙등록 한우 농가",
-    "신청 기간: 해년마다 상이(통상 12월 중)"
+    "전남광주통합특별시 담양군에서 관내 축산업 허가 및 등록 한우 농가를 지원합니다.",
+    "고급육 생산 품질개선을 위한 단백질 사료(루핀콩 등)를 보조 50%, 자담 50% 형태로 지원합니다.",
+    "신청 기간은 매년 상이하며 통상 12월 중에 진행됩니다."
   ],
   "title": "한우 고급육생산 품질 개선 지원",
-  "verifiedAt": "2026-12-27"
+  "verifiedAt": "2026-12-28"
 }

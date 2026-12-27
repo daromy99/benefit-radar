@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 상주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-28",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "시술확인서",
+    "통장사본"
+  ],
   "eligibility": [
     "난임부부 시술비 지원사업 대상자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a04c967dba156485",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "난임 시술 완료일자로부터 1개월 이내에 신청해야 합니다.",
+      "q": "신청 기간은 언제까지인가요?"
+    },
+    {
+      "a": "시술 차수당 50,000원을 지원하며, 최대 연 5회 지원됩니다.",
+      "q": "지원 금액과 횟수가 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "난임시술관련교통비지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "방문 신청: 상주시 보건소 2층 건강증진과",
+    "온라인 신청: 정부24"
   ],
   "id": "gov24-511000000116",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-27",
+  "lastSeenAt": "2026-12-28",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "511000000116",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 상주시에서 안내하는 지원사업입니다.",
-    "지원 내용: 난임부부 시술비 지원사업 대상자에게난임시술 관련 교통비를 시술 차수당 50,000원 지원(최대 연 5회 지원)",
-    "신청 기간: 난임 시술 완료일자로부터 1개월 이내"
+    "상주시는 난임부부 시술비 지원사업 대상자에게 교통비를 지원합니다.",
+    "지원 금액은 시술 차수당 50,000원이며 최대 연 5회까지 지원됩니다.",
+    "신청은 난임 시술 완료일자로부터 1개월 이내에 가능합니다."
   ],
   "title": "난임 시술 관련 교통비 지원",
-  "verifiedAt": "2026-12-27"
+  "verifiedAt": "2026-12-28"
 }

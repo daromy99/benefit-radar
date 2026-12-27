@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 곡성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-28",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,22 +20,41 @@
     "cash",
     "startup"
   ],
-  "documents": [],
-  "eligibility": [
-    "사업신청일 기준 만 19세 이상 49세 이하 청년으로 곡성군에 주소를 둔 예비창업자"
+  "documents": [
+    "온라인 신청 시: 별도 구비서류 없음",
+    "방문 신청 시 - 사업 참여신청서 1부(필수)",
+    "방문 신청 시 - 개인정보 수집이용 제공 동의서 1부(필수)",
+    "방문 신청 시 - 사업자등록 사실증명 1부(필수)",
+    "방문 신청 시 - 사업계획서 1부(필수)",
+    "방문 신청 시 - 주민등록등본 1부(필수)",
+    "방문 신청 시 - 사업비 견적서 1부(필수)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "사업신청일 기준 만 19세 이상 49세 이하 청년",
+    "곡성군에 주소를 둔 예비창업자"
+  ],
+  "enrichedHash": "333d4b09d859d762",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "청년창업 지원금 최대 2,000만원을 지원합니다.",
+      "q": "지원금은 최대 얼마까지 지원되나요?"
+    },
+    {
+      "a": "사업신청일 기준 만 19세 이상 49세 이하 청년으로 곡성군에 주소를 둔 예비창업자가 대상입니다.",
+      "q": "신청 자격은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청년창업지원",
   "howToApply": [
-    "방문신청"
+    "매년 1분기 신청기간에 맞춰 직접 방문 또는 등기우편으로 제출",
+    "등기우편은 접수기한 내 도착분에 한함"
   ],
   "id": "gov24-486000000139",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-27",
+  "lastSeenAt": "2026-12-28",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +73,10 @@
   "sourceId": "486000000139",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 곡성군에서 안내하는 지원사업입니다.",
-    "지원 내용: 청년창업 지원금 최대 2,000만원 지원",
-    "신청 기간: 매년 1분기"
+    "곡성군은 청년창업 지원사업을 통해 최대 2,000만원의 지원금을 제공합니다.",
+    "신청 자격은 사업신청일 기준으로 만 19세 이상 49세 이하이며 곡성군에 주소를 둔 예비창업자입니다.",
+    "신청 기간은 매년 1분기이며, 직접 방문 또는 등기우편으로 접수할 수 있습니다."
   ],
   "title": "곡성군 청년창업 지원",
-  "verifiedAt": "2026-12-27"
+  "verifiedAt": "2026-12-28"
 }

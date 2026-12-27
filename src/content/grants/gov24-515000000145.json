@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 의성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-28",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,39 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "축산업 허가·등록된 관내 축산농가"
+  "documents": [
+    "전자세금계산서",
+    "거래 이체내역 확인서(입출금 예금주명 및 거래일자 기입)",
+    "사진대지",
+    "견적서",
+    "납품확인서",
+    "사업대상자 개인 통장사본",
+    "거래업체 사업자등록증"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "축산업 허가·등록된 관내 축산 농가"
+  ],
+  "enrichedHash": "9f8b0811f3c1c8c7",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "선정된 사업대상자에게 배정된 총사업비의 50%에 해당하는 금액을 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "농장소재지 관할 읍면사무소를 방문하여 신청할 수 있습니다.",
+      "q": "신청은 어떻게 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "순환농업활성화지원",
   "howToApply": [
-    "방문신청"
+    "농장소재지 관할 읍면사무소 방문신청"
   ],
   "id": "gov24-515000000145",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-27",
+  "lastSeenAt": "2026-12-28",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +67,10 @@
   "sourceId": "515000000145",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 의성군에서 안내하는 지원사업입니다.",
-    "지원 내용: □ 사업개요 ",
-    "신청 기간: 매년 전년 말(12월말)부터 금년 초(1월 중)까지 신청 접수"
+    "경상북도 의성군에서 축산업 허가·등록된 관내 축산농가를 대상으로 친환경축산 구축을 위한 축분처리용 톱밥 구매를 지원합니다.",
+    "선정된 사업대상자에게는 배정된 총사업비의 50%에 해당하는 금액이 지원됩니다.",
+    "매년 전년 말부터 금년 초까지 신청 접수를 받으며, 농장소재지 관할 읍면사무소에 방문하여 신청할 수 있습니다."
   ],
   "title": "순환농업활성화지원",
-  "verifiedAt": "2026-12-27"
+  "verifiedAt": "2026-12-28"
 }

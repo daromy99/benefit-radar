@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 광양시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-28",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,31 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "지원대상 : 가축사육업 허가·등록된 한우 농가, 가축분뇨 공동자원화시설, 액비유통전문조직*",
-    "액비유통전문조직은 2025년 가축분뇨 자원화조직체 점검 결과 A등급 이상이고 액비 살포량이 연간 15천톤 이상인 곳"
+  "documents": [
+    "사업신청서(계획서 등)",
+    "원목·폐목재 구입(수거)처 등 관련 증빙서류 (해당 시)",
+    "수입신고필증, 원산지 증명서, 제품 규격서, 원료·성분 확인 자료 등 관련 증빙서류 (수입 제품의 경우)"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "eligibility": [
+    "가축사육업 허가·등록된 한우 농가",
+    "가축분뇨 공동자원화시설",
+    "액비유통전문조직 (2025년 가축분뇨 자원화조직체 점검 결과 A등급 이상이고 액비 살포량이 연간 15천톤 이상인 곳)"
+  ],
+  "enrichedHash": "fc53fe37353ac9f1",
+  "exclusions": [
+    "생활폐목제 등을 가공한 톱밥",
+    "운임비, 마대포대 환급금 등은 사업비에서 제외"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "가축분뇨퇴비부숙용톱밥지원",
   "howToApply": [
-    "방문신청"
+    "사업장소재지 읍·면·동 주민센터 방문 신청"
   ],
   "id": "gov24-484000000104",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-27",
+  "lastSeenAt": "2026-12-28",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +59,10 @@
   "sourceId": "484000000104",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 광양시에서 안내하는 지원사업입니다.",
-    "지원 내용: 가. 지원대상 : 가축사육업 허가·등록된 한우 농가, 가축분뇨 공동자원화시설, 액비유통전문조직*",
-    "신청 기간: 연초(당해년도 1월)"
+    "전남광주통합특별시 광양시에서 가축분뇨 퇴비 부숙용 톱밥 지원사업을 안내합니다.",
+    "신청 기간은 연초(당해년도 1월)입니다.",
+    "가축사육업 허가·등록된 한우 농가, 가축분뇨 공동자원화시설, 액비유통전문조직을 대상으로 합니다."
   ],
   "title": "가축분뇨 퇴비 부숙용 톱밥 지원",
-  "verifiedAt": "2026-12-27"
+  "verifiedAt": "2026-12-28"
 }

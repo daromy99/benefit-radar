@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 순천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-28",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,7 +16,10 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "야생동물피해예방시설 설치지원 신청서(계획서 포함)",
+    "개인정보 수집 이용 동의서"
+  ],
   "eligibility": [
     "야생동물에 의한 피해를 예방하기 위한 시설을 설치하고자 하는 농업인 등 주민",
     "야생동물 피해신고 많은 지역",
@@ -25,18 +28,19 @@
     "과수,화훼,특용 및 밭작물 재배지역",
     "영농(농지) 규모(넓은 곳) 등"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c3545343ce39176e",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "야생동물피해예방시설지원",
   "howToApply": [
-    "방문신청"
+    "매년 1~2월중 지원사업 공고 이후",
+    "농지소재지 읍면동 주민센터에서 접수"
   ],
   "id": "gov24-482000000148",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-27",
+  "lastSeenAt": "2026-12-28",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -55,10 +59,10 @@
   "sourceId": "482000000148",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 순천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○야생동물에 의한 피해예방을 위한 직접 예방시설(윤형철조망, 전기울타리 등) 지원",
-    "신청 기간: 매년 1~2월 중"
+    "순천시에서 야생동물 피해예방시설 설치 지원사업을 진행합니다.",
+    "야생동물에 의한 피해를 예방하기 위한 직접 및 간접 예방시설을 지원합니다.",
+    "매년 1~2월 중 지원사업 공고 이후 농지소재지 읍면동 주민센터에서 접수할 수 있습니다."
   ],
   "title": "야생동물 피해예방시설 지원",
-  "verifiedAt": "2026-12-27"
+  "verifiedAt": "2026-12-28"
 }

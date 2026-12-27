@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 목포시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-28",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "청구서",
+    "진단서",
+    "신분증 등 기타 필요증빙서류"
+  ],
   "eligibility": [
     "목포시에 주민등록을 둔 시민 모두"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "dd32ddc4bc2b614b",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "시민안전보험",
   "howToApply": [
-    "직접입력"
+    "전화 1522-3556"
   ],
   "id": "gov24-480000000361",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-27",
+  "lastSeenAt": "2026-12-28",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +54,10 @@
   "sourceId": "480000000361",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 목포시에서 안내하는 지원사업입니다.",
-    "지원 내용: - 자연재해(일사병, 열사 포함)로 사망한 경우 2000만원",
-    "신청 기간: 보험가입일 1년간(보험 가입일 매년 7월 1일)"
+    "목포시 시민안전보험은 목포시에 주민등록을 둔 시민 모두를 대상으로 합니다.",
+    "자연재해, 폭발, 화재, 대중교통 사고 및 농기계 사고 등 다양한 일상 속 재난과 사고에 대해 보장합니다.",
+    "구체적인 보장 내용과 청구에 관한 사항은 공식 공고에서 최종 확인이 필요합니다."
   ],
   "title": "목포시 시민안전보험",
-  "verifiedAt": "2026-12-27"
+  "verifiedAt": "2026-12-28"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 진도군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-28",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,25 +19,31 @@
     "cash",
     "housing"
   ],
-  "documents": [],
+  "documents": [
+    "신청서",
+    "주거실태 현황 조사서",
+    "개인정보 수집·이용 동의서",
+    "수급자 및 차상위계층 증명서",
+    "(대리신청시)주택개량 동의서"
+  ],
   "eligibility": [
     "진도군 관내에 거주하며, 재래식화장실이나 재래식 부엌을 수세식 화장실, 입식부엌으로 변경하려는 자",
     "국민기초생활보장법 제2조에 의한 기준중위소득 44퍼센트 이상 60퍼센트 이하인 자",
     "장애인·고령자 등 주거약자 지원에 관한 법률 제2조에 따른 주거약자",
-    "「국민기초생활보장법」 제2조에 따른 수급권자 및 차상위"
+    "국민기초생활보장법 제2조에 따른 수급권자 및 차상위"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c234dd0e52f812d1",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "재래식주거환경정비지원",
   "howToApply": [
-    "방문신청"
+    "주소지 읍·면 사무소(주민센터) 방문신청"
   ],
   "id": "gov24-500000000109",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-27",
+  "lastSeenAt": "2026-12-28",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -56,10 +62,10 @@
   "sourceId": "500000000109",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 진도군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 주거환경이 열악하여 주택정비가 필요한 관내 주민을 대상으로 재래식 화장실 및 부엌을 수세식 화장실 및 입식부엌으로 개량",
-    "신청 기간: 1~2월 공고"
+    "전남광주통합특별시 진도군에서 재래식 주거환경정비 지원사업을 추진합니다.",
+    "재래식 화장실 및 부엌을 수세식 화장실 및 입식부엌으로 개량하는 사업입니다.",
+    "신청 기간은 1~2월 공고이며 주소지 읍·면 사무소(주민센터)에 방문하여 신청할 수 있습니다."
   ],
   "title": "재래식 주거환경정비 지원",
-  "verifiedAt": "2026-12-27"
+  "verifiedAt": "2026-12-28"
 }

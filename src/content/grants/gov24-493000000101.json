@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 해남군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-28",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,27 @@
   "eligibility": [
     "딸기재배 농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f82ef977f0d33fca",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "접수기관 별 상이합니다.",
+      "q": "신청기간은 언제인가요?"
+    },
+    {
+      "a": "지원단가는 40천원 / 병이며, 보조비율은 군비 50%, 자담 50%입니다.",
+      "q": "지원 금액이나 단가는 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "딸기자가수분증진제지원",
   "howToApply": [
-    "방문신청"
+    "신청서 작성하여 읍면사무소 제출 (방문 신청)"
   ],
   "id": "gov24-493000000101",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-27",
+  "lastSeenAt": "2026-12-28",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +59,10 @@
   "sourceId": "493000000101",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 해남군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 딸기 자가수분증진제 구입비 일부 지원",
-    "신청 기간: 접수기관 별 상이"
+    "전남광주통합특별시 해남군에서 딸기재배 농가를 대상으로 딸기 자가수분증진제 구입비 일부를 지원합니다.",
+    "지원단가는 병당 40천원이며 군비 50%, 자담 50%의 보조비율로 총 850병을 지원합니다.",
+    "신청방법은 신청서를 작성하여 읍면사무소에 방문하여 제출하면 됩니다."
   ],
   "title": "딸기 자가수분 증진제 지원",
-  "verifiedAt": "2026-12-27"
+  "verifiedAt": "2026-12-28"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 담양군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-28",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,27 @@
   "eligibility": [
     "시설하우스 내 과수, 채소류 재배농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4200dc4cf6b78a43",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "사업시행 전년도 12월입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "농가별 구입 후 보조금 50%를 지급합니다.",
+      "q": "지원 형태는 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "시설원예과수채소수정벌지원",
   "howToApply": [
-    "방문신청"
+    "토지 소재지 해당 읍면 주민센터 방문 신청"
   ],
   "id": "gov24-485000000117",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-27",
+  "lastSeenAt": "2026-12-28",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +59,10 @@
   "sourceId": "485000000117",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 담양군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원내용 : 시설원예 과수·채소류 재배농가 수정벌 지원",
-    "신청 기간: 사업시행 전년도 12월"
+    "시설하우스에서 과수와 채소류를 재배하는 농가를 대상으로 수정벌을 지원합니다.",
+    "농가가 직접 구입한 후 보조금 50%를 지급하는 방식으로 지원합니다.",
+    "신청은 사업시행 전년도 12월에 토지 소재지 해당 읍면 주민센터를 방문하여 할 수 있습니다."
   ],
   "title": "시설원예 과수·채소 수정벌 지원",
-  "verifiedAt": "2026-12-27"
+  "verifiedAt": "2026-12-28"
 }

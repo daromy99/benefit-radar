@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 진도군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-28",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "어르신 소농 직불금 신청서",
+    "농업경영체 증빙서류"
+  ],
   "eligibility": [
     "연령 : 65세 이상",
     "경작면적 : 0.1 ~ 1ha 이하 재배 농업인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "82bdc9db3f4537ec",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "어르신소농직불제",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "방문 신청",
+    "주민센터 : 읍·면 사무소 방문신청"
   ],
   "id": "gov24-500000000120",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-27",
+  "lastSeenAt": "2026-12-28",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +57,10 @@
   "sourceId": "500000000120",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 진도군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 어르신 소농 직불금 지원",
-    "신청 기간: 10~11월 중"
+    "전남광주통합특별시 진도군에서 어르신 소농 직불금 지원 사업을 진행합니다.",
+    "신청 기간은 10~11월 중입니다.",
+    "방문 신청은 읍·면 사무소 주민센터에서 가능합니다."
   ],
   "title": "어르신 소농 직불제",
-  "verifiedAt": "2026-12-27"
+  "verifiedAt": "2026-12-28"
 }

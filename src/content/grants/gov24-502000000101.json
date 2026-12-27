@@ -1,10 +1,10 @@
 {
   "agency": "보건복지부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-28",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,34 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "출산(예정) 후 미혼,이혼 한부모로서 지원 기간 입양(동의) 사실이 없으며, 아래 선정기준을 충족한 자",
-    "(단, 지원기간동안 입양(동의) 사실이 없을 것)"
+  "documents": [
+    "산후지원서비스 지원 신청서",
+    "혼인관계증명서",
+    "출산(예정)일 증빙서류",
+    "통장사본",
+    "미혼모자 가족시설 등 입소 사실 확인서(미혼모자가족시설 지원 신청의 경우에만 해당)",
+    "신청인과의 관계증명서(대리신청의 경우에만 해당)"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "eligibility": [
+    "출산(예정) 후 미혼, 이혼 한부모",
+    "지원 기간 입양(동의) 사실이 없는 자",
+    "출산(예정)일 전 40일 또는 후 7일 이내에 있는 자",
+    "혼인관계 증명서상 혼인관계에 있지 아니한 자"
+  ],
+  "enrichedHash": "48c7712ca6fe3d14",
+  "exclusions": [
+    "산모신생아건강관리지원사업, 해산급여 등 출산 후 돌봄 지원 관련 유사사업과 중복지원 금지"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "입양숙려기간모자지원",
   "howToApply": [
-    "방문신청"
+    "시군구청에 신청"
   ],
   "id": "gov24-502000000101",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-27",
+  "lastSeenAt": "2026-12-28",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +64,10 @@
   "sourceId": "502000000101",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "보건복지부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 선정기준 ",
-    "신청 기간: 출산(예정)일 전 40일 또는 후 7일 이내 신청 가능"
+    "출산 전후 미혼 및 이혼 한부모를 대상으로 입양숙려기간 동안 모자를 지원합니다.",
+    "출산(예정)일 전 40일 또는 후 7일 이내에 신청할 수 있습니다.",
+    "가정 내 보호, 미혼모자 가족복지시설 내 입소자, 산후조리원 보호 지원 등을 제공합니다."
   ],
   "title": "입양숙려기간 모자지원",
-  "verifiedAt": "2026-12-27"
+  "verifiedAt": "2026-12-28"
 }

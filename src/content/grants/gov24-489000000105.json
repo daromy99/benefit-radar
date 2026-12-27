@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 보성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-28",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,20 +20,26 @@
   ],
   "documents": [],
   "eligibility": [
-    "차상위계층(노인, 장애인세대) 중 10,000원 이하 건강보험료 대상에게 건강보험료 비용 지원"
+    "차상위계층(노인, 장애인세대) 중 10,000원 이하 건강보험료 대상"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "853f0385abf1213f",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "개인 신청 절차는 없으며, 건강보험료 기준으로 자동 선정됩니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "차상위계층노인장기요양보험료지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "건강보험료 기준 자동 선정 (국민건강보험공단 명단 통보)"
   ],
   "id": "gov24-489000000105",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-27",
+  "lastSeenAt": "2026-12-28",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +58,10 @@
   "sourceId": "489000000105",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 보성군에서 안내하는 지원사업입니다.",
-    "지원 내용: 차상위계층(노인, 장애인세대) 중 10,000원 이하 건강보험료 대상에게 건강보험료 지원",
-    "신청 기간: 해당없음"
+    "전남광주통합특별시 보성군에서 차상위계층(노인, 장애인세대)을 대상으로 건강보험료를 지원합니다.",
+    "지원 대상은 10,000원 이하 건강보험료 대상자입니다.",
+    "개인 신청 절차 없이 건강보험료 기준에 따라 자동 선정됩니다."
   ],
   "title": "차상위계층(노인) 장기요양보험료 지원",
-  "verifiedAt": "2026-12-27"
+  "verifiedAt": "2026-12-28"
 }

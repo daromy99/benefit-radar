@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 영암군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-28",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,42 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "사업신청서",
+    "조리원보건증",
+    "보조금 청구서 (사업정산시)",
+    "사업추진 결과 (사업정산시)",
+    "마을공동급식 일지(25일) (사업정산시)",
+    "부식비 지출내역(영수증 포함)-자체급식 (사업정산시)",
+    "사진 1장 (사업정산시)",
+    "입금 통장 (사업정산시)",
+    "도시락/반찬 계약서 (도시락/반찬배달 이용시)",
+    "지급위임장 (필요시, 도시락/반찬배달 이용시)"
+  ],
   "eligibility": [
     "영암군 관내 마을"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d2f76ef610b8420f",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "사업신청 안내 시( 2~3월)에 신청할 수 있습니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "중위 242만원(부식비 129.5만, 인건비 112.5만)이며, 마을당 농가수에 비례하여 중위기준 지원금액의 10%씩 차등지급됩니다.",
+      "q": "지원 금액은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "농번기마을공동급식지원",
   "howToApply": [
-    "방문신청"
+    "해당 읍면 문의 및 해당 읍면 방문하여 신청접수"
   ],
   "id": "gov24-494000000105",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-27",
+  "lastSeenAt": "2026-12-28",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +70,10 @@
   "sourceId": "494000000105",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 영암군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 농번기 마을 공동급식 지원",
-    "신청 기간: 사업신청 안내 시( 2~3월)"
+    "영암군 관내 마을을 대상으로 농번기 마을공동급식을 지원합니다.",
+    "마을별 농번기(4~6월, 9~11월) 공동급식에 따른 인건비 및 부식비를 지원합니다.",
+    "사업 신청은 해당 읍면을 방문하여 접수할 수 있습니다."
   ],
   "title": "농번기 마을공동급식 지원",
-  "verifiedAt": "2026-12-27"
+  "verifiedAt": "2026-12-28"
 }

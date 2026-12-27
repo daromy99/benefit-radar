@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 광양시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-28",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신청서",
+    "문화체험 활동보고서 및 증빙자료(숙박비, 교통비, 유류비, 식비, 입장권 등 영수증)",
+    "통장사본"
+  ],
   "eligibility": [
     "광양시에 주소를 두고 실제 거주하는 법정 저소득한부모 가정"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5530afc4503c013f",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "2026.01. ~ 2026.12. 입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "세대 당 40만원 지원 (25세대, 선착순 지원)",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득한부모가족가족사랑문화체험지원",
   "howToApply": [
-    "방문신청"
+    "문화체험 활동 진행",
+    "주소지 읍면동사무소에 방문하여 신청"
   ],
   "id": "gov24-484000000141",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-27",
+  "lastSeenAt": "2026-12-28",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "484000000141",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 광양시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 한부모가정 문화체험비 지원",
-    "신청 기간: 2026.01. ~ 2026.12."
+    "광양시에 거주하는 법정 저소득 한부모 가정을 대상으로 문화체험비를 지원합니다.",
+    "선착순 25세대를 대상으로 세대 당 40만원을 지원합니다.",
+    "체험활동 후 주소지 읍면동사무소에 방문하여 신청할 수 있습니다."
   ],
   "title": "저소득 한부모가족 가족사랑 문화체험 지원",
-  "verifiedAt": "2026-12-27"
+  "verifiedAt": "2026-12-28"
 }

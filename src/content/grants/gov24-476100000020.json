@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 임실군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-28",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "(농가)’16년 이후 직불금 수령자, 정책대상자(후계농업경영인 등), 신규자, 승계자 등",
-    "(농지)종전의 쌀‧밭‧조건불리 직불금 대상 농지요건을 충족하는 농지"
+  "documents": [
+    "직불제 신청서",
+    "경작사실확인서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "농가: '16년 이후 직불금 수령자, 정책대상자(후계농업경영인 등), 신규자, 승계자 등",
+    "농지: 종전의 쌀‧밭‧조건불리 직불금 대상 농지요건을 충족하는 농지"
+  ],
+  "enrichedHash": "7d1152c85cde8bb0",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "기본형공익직불금",
   "howToApply": [
-    "방문신청||직접입력"
+    "방문신청 또는 온라인 신청 진행"
   ],
   "id": "gov24-476100000020",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-27",
+  "lastSeenAt": "2026-12-28",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +54,10 @@
   "sourceId": "476100000020",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 임실군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 농업활동을 통해 환경보전, 농촌유지, 식품안전 등 농업·농촌의 공익기능을 증진할 수 있도록 농업인에게 보상금 지원",
-    "신청 기간: 2월~4월"
+    "농업활동을 통해 환경보전과 농촌유지 등의 공익기능을 증진할 수 있도록 농업인에게 보상금을 지원합니다.",
+    "소관기관은 전북특별자치도 임실군이며, 신청 기간은 2월부터 4월까지입니다.",
+    "방문 신청 또는 온라인 신청을 통해 접수할 수 있습니다."
   ],
   "title": "기본형 공익직불금",
-  "verifiedAt": "2026-12-27"
+  "verifiedAt": "2026-12-28"
 }

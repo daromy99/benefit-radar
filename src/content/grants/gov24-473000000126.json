@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 진안군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-28",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,43 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "관내 중고등학교를 졸업하고 진안군에 공고일기준 1년 이상 계속하여 주민등록이 되어있는 대학교 재학중인 자로 c학점 이상인 자(단, 공고일기준 2년이상 계속하여 주민등록이 되어있는 대학교 재학중인 자)"
+  "documents": [
+    "신청서",
+    "개인정보 동의서",
+    "재학증명서",
+    "성적증명서",
+    "주민등록초본",
+    "통장사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "관내 중고등학교를 졸업한 자",
+    "진안군에 공고일 기준 주민등록이 계속하여 1년 이상(단, 공고일 기준 2년 이상 계속하여 주민등록이 되어 있는 자 포함) 되어 있는 자",
+    "대학교 재학 중인 자",
+    "C학점 이상인 자"
+  ],
+  "enrichedHash": "19d316e92cd58d09",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매년 하반기입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "연 1회, 1백만원입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "대학생생활안정비지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터 방문 신청",
+    "관할 군청 방문 신청",
+    "등기우편 신청"
   ],
   "id": "gov24-473000000126",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-27",
+  "lastSeenAt": "2026-12-28",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +71,10 @@
   "sourceId": "473000000126",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 진안군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 진안군 대학생 대상 생활안정비 지원",
-    "신청 기간: 매년 하반기"
+    "진안군 대학생을 대상으로 생활안정비를 지원하는 사업입니다.",
+    "지원 금액은 연 1회, 1백만원입니다.",
+    "매년 하반기에 방문 또는 등기우편으로 신청할 수 있습니다."
   ],
   "title": "진안군 대학생 생활안정비 지원",
-  "verifiedAt": "2026-12-27"
+  "verifiedAt": "2026-12-28"
 }

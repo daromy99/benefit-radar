@@ -1,10 +1,10 @@
 {
   "agency": "산림청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-28",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,22 +17,26 @@
     "cash",
     "loan"
   ],
-  "documents": [],
-  "eligibility": [
-    "자격 : 임업인, 생산자단체(영농조합법인, 농업회사법인, 산림조합), 지리적표시등록단체(법인)"
+  "documents": [
+    "사업신청서(시군구 비치)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "임업인",
+    "생산자단체(영농조합법인, 농업회사법인, 산림조합)",
+    "지리적표시등록단체(법인)"
+  ],
+  "enrichedHash": "777cf01c5c61ba5c",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임산물상품화지원",
   "howToApply": [
-    "방문신청"
+    "시군구청(산림부서)에 방문하여 신청"
   ],
   "id": "gov24-475000000091",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-27",
+  "lastSeenAt": "2026-12-28",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +55,10 @@
   "sourceId": "475000000091",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "산림청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 사업내용:임산물 표준규격출하 및 상품화촉진을 위한 포장디자인개선 및 내·외부포장재 지원",
-    "신청 기간: 사업전년도 1월~2월"
+    "임산물 표준규격출하와 상품화 촉진을 위해 포장디자인 개선 및 내·외부 포장재를 지원합니다.",
+    "신청 기간은 사업 전년도 1월부터 2월까지입니다.",
+    "시군구청 산림부서에 방문하여 신청할 수 있습니다."
   ],
   "title": "임산물 상품화 지원",
-  "verifiedAt": "2026-12-27"
+  "verifiedAt": "2026-12-28"
 }

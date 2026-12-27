@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 해남군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-28",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,20 +20,34 @@
   ],
   "documents": [],
   "eligibility": [
-    "관내 일반음식점"
+    "관내 일반음식점",
+    "해남군에 주소를 두고 일반음식점을 운영하는 영업주"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c38ff41c2efe8d62",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "해남군에 주소를 두고 일반음식점을 운영하는 영업주에게 저온저장고 및 입식테이블 설치 비용 50%를 지원합니다.",
+      "q": "지원 내용은 무엇인가요?"
+    },
+    {
+      "a": "저온저장고 최대 3,150천원, 입식테이블 최대 2,000천원까지 지원됩니다.",
+      "q": "지원 범위는 어떻게 되나요?"
+    },
+    {
+      "a": "관광실 관광위생팀에 방문하여 신청할 수 있습니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "식품위생업소시설개선설치지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청 (관광실 관광위생팀)"
   ],
   "id": "gov24-493000000111",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-27",
+  "lastSeenAt": "2026-12-28",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +66,10 @@
   "sourceId": "493000000111",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 해남군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 해남군에 주소를 두고 일반음식점을 운영하는 영업주에게 저온저장고 및 입식테이블 설치 비용 50% 지원",
-    "신청 기간: 공고 게시"
+    "해남군에 주소를 두고 일반음식점을 운영하는 영업주에게 저온저장고 및 입식테이블 설치 비용 50%를 지원합니다.",
+    "지원 범위는 저온저장고 최대 3,150천원, 입식테이블 최대 2,000천원입니다.",
+    "신청 기간은 공고 게시이며, 관광실 관광위생팀에 방문하여 신청할 수 있습니다."
   ],
   "title": "식품위생업소 시설개선 설치 지원",
-  "verifiedAt": "2026-12-27"
+  "verifiedAt": "2026-12-28"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 영암군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-28",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신청서",
+    "수매확인서",
+    "경영체"
+  ],
   "eligibility": [
     "관내 농협에 매입 권장품종을 출하한 농업인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f06d00d029b5cfb5",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "권장품종수매장려금지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "해당 농협 등"
   ],
   "id": "gov24-494000000106",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-27",
+  "lastSeenAt": "2026-12-28",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +55,10 @@
   "sourceId": "494000000106",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 영암군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 농협 권장품종을 출하한 농가에 장려금 지원",
-    "신청 기간: 사업계획 시달 시기에 따라 상이(농협 일괄신청)"
+    "농협 권장품종을 출하한 농가에 장려금을 지원합니다.",
+    "관내 농협에 매입 권장품종을 출하한 농업인을 대상으로 합니다.",
+    "신청은 방문 신청으로 진행됩니다."
   ],
   "title": "권장품종 수매 장려금 지원",
-  "verifiedAt": "2026-12-27"
+  "verifiedAt": "2026-12-28"
 }

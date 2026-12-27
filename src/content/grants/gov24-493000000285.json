@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 해남군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-28",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,27 +18,43 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신청서(가정용) 1부. [서식 1-1]",
+    "개인정보 수집‧이용 및 고유식별정보 처리에 관한 동의서 1부. [서식 2]",
+    "준수사항 확인서 1부. [서식 3]",
+    "주민등록등본 1부.",
+    "기초생활수급자(해당자에 한하여 제출) 1부.",
+    "거동불편자 증빙(장애확인서, 장기요양인정서 / 해당자에 한하여 제출) 1부."
+  ],
   "eligibility": [
-    "신청자격: 공고일 기준",
-    "가정: 해남군에 주소를 둔 세대",
-    "제외대상",
+    "공고일 기준 해남군에 주소를 둔 세대 (가정)"
+  ],
+  "enrichedHash": "169d4e6ba244de7e",
+  "exclusions": [
     "지방세 및 세외수입 체납자",
     "최근 3년이내 음식물감량기 설치 보조금을 받은 자",
     "음식물 감량기 설치된 아파트 거주자(다우아르미안, 하늘연가, 백두3차, 주공 1차)"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매년 2~3월 경입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "음식물 감량기 설치 금액의 50%를 지원하며, 가정용 최대 300천원까지 지원됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "음식물감량기설치지원",
   "howToApply": [
-    "방문신청"
+    "대상자 선정 후 구입",
+    "읍사무소 환경팀, 면사무소 총무팀에 서면 접수"
   ],
   "id": "gov24-493000000285",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-27",
+  "lastSeenAt": "2026-12-28",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -57,10 +73,10 @@
   "sourceId": "493000000285",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 해남군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 음식물 감량기 설치 금액의 50% 지원",
-    "신청 기간: 매년 2~3월 경"
+    "전남광주통합특별시 해남군에서 음식물 감량기 설치 비용의 50%를 지원합니다.",
+    "해남군에 주소를 둔 세대를 대상으로 하며 매년 2~3월 경 신청을 받습니다.",
+    "지원금은 가정용 최대 300천원까지 지원됩니다."
   ],
   "title": "음식물 감량기 설치 지원",
-  "verifiedAt": "2026-12-27"
+  "verifiedAt": "2026-12-28"
 }

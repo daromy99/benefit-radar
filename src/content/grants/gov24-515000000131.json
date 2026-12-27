@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 의성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-28",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,23 +17,37 @@
     "cash",
     "loan"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
-    "사업대상(지원대상)",
     "관내 농촌지역에 거주하면서 외국인과 결혼한 농가로 실제 영농에 종사하는 농어업인"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "enrichedHash": "edcc202ca01148e8",
+  "exclusions": [
+    "농지 및 건물(주택) 구입(임차)비",
+    "축산분야 FTA 피해보전직불금 대상 축종(한우, 양돈, 양계, 염소, 오리)의 축사 신‧증축(개보수) 및 입식자금",
+    "인건비, 유류비, 공공요금 및 객관적 증빙(전자세금계산서 등)이 불가능한 기타 운영비"
+  ],
+  "faq": [
+    {
+      "a": "농가당 30백만원 범위 내(최소 5백만원, 최대 30백만원)입니다.",
+      "q": "지원 한도는 얼마인가요?"
+    },
+    {
+      "a": "연리 1.0%입니다.",
+      "q": "대출금리는 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "결혼이민자농가농어촌진흥기금",
   "howToApply": [
-    "방문신청"
+    "읍면사무소 방문하여 사업 신청"
   ],
   "id": "gov24-515000000131",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-27",
+  "lastSeenAt": "2026-12-28",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +66,10 @@
   "sourceId": "515000000131",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 의성군에서 안내하는 지원사업입니다.",
-    "지원 내용: 사업대상(지원대상)",
-    "신청 기간: 매년  1월  신청 문의"
+    "경상북도 의성군에서 결혼이민자농가를 위한 농어촌진흥기금을 지원합니다.",
+    "관내 농촌지역에 거주하며 외국인과 결혼하여 실제 영농에 종사하는 농어업인이 대상입니다.",
+    "농가당 30백만원 범위 내에서 시설자금과 운영자금을 연리 1.0%로 지원합니다."
   ],
   "title": "결혼이민자농가 농어촌진흥기금",
-  "verifiedAt": "2026-12-27"
+  "verifiedAt": "2026-12-28"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 무주군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-28",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "무주군에 주소를 두고 ｢농어업경영체 육성 및 지원에 관한 법률｣ 제4조에 따라 농가 등록을 한 농업경영체"
+  "documents": [
+    "신청서",
+    "농업경영체 등록 확인서",
+    "임대차 계약서 또는 토지 사용승낙서 (본인 소유 토지 아닐 시)",
+    "가족관계증명서 (가족 소유 토지 시)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "무주군에 주소를 둔 농업경영체",
+    "｢농어업경영체 육성 및 지원에 관한 법률｣ 제4조에 따라 농가 등록을 한 농업경영체"
+  ],
+  "enrichedHash": "d15f37644ab6a19b",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매년 1월입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "인삼 해가림시설(지주목, 차광막) 설치 및 미생물제제, 추비 비용 일부를 지원합니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "인삼농자재지원",
   "howToApply": [
-    "방문신청"
+    "지원신청서 작성",
+    "해당지역 행정복지센터(주민센터)에 방문하여 신청"
   ],
   "id": "gov24-474000000155",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-27",
+  "lastSeenAt": "2026-12-28",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +66,10 @@
   "sourceId": "474000000155",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 무주군에서 안내하는 지원사업입니다.",
-    "지원 내용: 인삼 해가림시설(지주목, 차광막) 설치 및 미생물제제, 추비 비용 일부 지원",
-    "신청 기간: 매년1월"
+    "무주군에서 인삼 농자재 지원 사업을 진행합니다.",
+    "인삼 해가림시설 설치와 미생물제제, 추비 비용 일부를 지원합니다.",
+    "신청 기간은 매년 1월입니다."
   ],
   "title": "인삼 농자재 지원",
-  "verifiedAt": "2026-12-27"
+  "verifiedAt": "2026-12-28"
 }

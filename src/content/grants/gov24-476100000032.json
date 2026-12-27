@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 임실군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-28",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,34 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신청서",
+    "개인정보수집이용제공동의서"
+  ],
   "eligibility": [
     "임실군 관내 낙농가(착유농가)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "37c37f74f31f7d56",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "2월~4월입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "젖소 검정사업(등록비, 검정비, 심사료 등)을 지원합니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "젖소산유능력검정지원",
   "howToApply": [
-    "방문신청"
+    "임실축협 방문신청"
   ],
   "id": "gov24-476100000032",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-27",
+  "lastSeenAt": "2026-12-28",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +62,10 @@
   "sourceId": "476100000032",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 임실군에서 안내하는 지원사업입니다.",
-    "지원 내용: 젖소 검정사업(등록비, 검정비, 심사료 등) 지원",
-    "신청 기간: 2월~4월"
+    "임실군 관내 낙농가를 대상으로 젖소 산유능력 검정 지원사업을 진행합니다.",
+    "등록비, 검정비, 심사료 등을 지원합니다.",
+    "신청기간은 2월부터 4월까지이며 임실축협에 방문하여 신청할 수 있습니다."
   ],
   "title": "젖소 산유능력 검정 지원",
-  "verifiedAt": "2026-12-27"
+  "verifiedAt": "2026-12-28"
 }

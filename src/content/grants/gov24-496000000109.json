@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 함평군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-28",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,31 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "카드수수료 지원 신청서",
+    "전년도 매출액 증빙서류",
+    "전년도 카드매출액 증빙서류",
+    "사업자등록증",
+    "국세 및 지방세 납입증명서",
+    "건강보험가입자별 부과내역서",
+    "주민등록초본",
+    "통장사본"
+  ],
   "eligibility": [
     "함평군 소상공인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "8e39bef738b56fe7",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "소상공인카드수수료지원",
   "howToApply": [
-    "방문신청"
+    "사업장 소재지 읍면사무소 주민센터 방문 신청"
   ],
   "id": "gov24-496000000109",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-27",
+  "lastSeenAt": "2026-12-28",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +61,10 @@
   "sourceId": "496000000109",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 함평군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 전년도 카드 매출액의 0.8% 지원(최대 40만원)",
-    "신청 기간: 2026. 6.~ 12. 예정"
+    "함평군 소상공인을 대상으로 전년도 카드 매출액의 0.8%를 최대 40만 원까지 지원합니다.",
+    "신청 기간은 2026년 6월부터 12월까지로 예정되어 있습니다.",
+    "사업장 소재지 읍면사무소를 방문하여 신청할 수 있습니다."
   ],
   "title": "소상공인 카드수수료 지원",
-  "verifiedAt": "2026-12-27"
+  "verifiedAt": "2026-12-28"
 }

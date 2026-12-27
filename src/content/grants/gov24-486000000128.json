@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 곡성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-28",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,26 +18,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "주민등록초본",
+    "소득금액증명원",
+    "지방세 세목별과세증명서",
+    "농업경영체 등록 확인서"
+  ],
   "eligibility": [
-    "관내 고령 영세농업인",
     "6개월 이상 관내에 주민등록을 두고, 실제 거주하고 있는 만 65세 이상 농업인",
     "전년도 농업외 종합소득금액 3,700만원 미만",
     "농지 소유면적 5,000㎡ 이하이고, 벼 경작면적 1,000㎡ 이상 5,000㎡ 이하 농가",
-    "ㆍ제외 대상 : 원예·축산·과수·특용작물 전업농가 및 농업이 주업이 아닌 농가"
+    "농업경영체 등록되어 있고, 실제 벼를 재배하고 있는 농지"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "enrichedHash": "93f0b9d271af1c18",
+  "exclusions": [
+    "원예·축산·과수·특용작물 전업농가 및 농업이 주업이 아닌 농가"
+  ],
+  "faq": [
+    {
+      "a": "매년 10월 ~ 11월 경이며, 자세한 일정은 곡성군 미래농업팀(360-8343)으로 문의바랍니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "고령영세농업인영농경영비지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "주민등록지 읍·면 주민센터에 방문하여 신청"
   ],
   "id": "gov24-486000000128",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-27",
+  "lastSeenAt": "2026-12-28",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -56,10 +67,10 @@
   "sourceId": "486000000128",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 곡성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 고령 영세농업인 영농경영비 지원",
-    "신청 기간: 매년 10월 ~ 11월 경이며, 자세한 일정은 곡성군 미래농업팀(360-8343)으로 문의바랍니다."
+    "전남광주통합특별시 곡성군에서 고령 영세농업인의 영농경영비를 지원합니다.",
+    "매년 10월에서 11월경에 신청할 수 있으며 정확한 일정은 곡성군 미래농업팀으로 문의해야 합니다.",
+    "주민등록지 읍·면 주민센터를 방문하여 신청할 수 있습니다."
   ],
   "title": "고령 영세농업인 영농경영비 지원",
-  "verifiedAt": "2026-12-27"
+  "verifiedAt": "2026-12-28"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 영암군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-28",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신청서",
+    "경영체확인서",
+    "등"
+  ],
   "eligibility": [
     "경영체를 등록한 벼 재배농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b3e1504eba2cd570",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "사업계획 시달 시기에 따라 상이합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "원문에 금액 정보가 없습니다.",
+      "q": "지원금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "벼재배농가경영안정대책비",
   "howToApply": [
-    "방문신청"
+    "개인 신청절차 없음",
+    "시스템에서 해당농가 별도 추출하여 바로 지급"
   ],
   "id": "gov24-494000000120",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-27",
+  "lastSeenAt": "2026-12-28",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "494000000120",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 영암군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 벼 재배농가의 소득안정을 위해 소득보전금 지원",
-    "신청 기간: 사업계획 시달 시기에 따라 상이"
+    "영암군에서 벼 재배농가의 소득안정을 위해 소득보전금을 지원합니다.",
+    "지원대상은 경영체를 등록한 벼 재배농가입니다.",
+    "개인 신청절차가 없으며 시스템에서 해당 농가를 별도 추출하여 바로 지급합니다."
   ],
   "title": "벼 재배농가 경영안정대책비",
-  "verifiedAt": "2026-12-27"
+  "verifiedAt": "2026-12-28"
 }

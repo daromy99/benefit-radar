@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 영광군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-28",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,24 +16,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "사업신청서",
+    "증빙서류(주민등록등초본, 가족관계등록부, 농업경영체 확인서 등 귀농귀촌인 자격 확인 서류)",
+    "* 사업별로 구비서류 상이함."
+  ],
   "eligibility": [
     "65세 이하 귀농인 또는 귀촌인",
     "도시지역 1년이상 거주하다 농촌지역 전입 6개월이상 5년 이하",
-    "사업마다 지원 조건 상이함"
+    "*사업마다 지원 조건 상이함"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a60f3856c9f44721",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "귀농귀촌인지원",
   "howToApply": [
-    "방문신청"
+    "방문신청 : 영광군농업기술센터 농촌지원과 귀농지원팀 (주소 : 전남 영광군 군서면 백수로 1481 2층)"
   ],
   "id": "gov24-497000000112",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-27",
+  "lastSeenAt": "2026-12-28",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +56,10 @@
   "sourceId": "497000000112",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 영광군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 귀농 농업창업 및 주택구입 지원(융자)",
-    "신청 기간: 연1회(1~2월, 필요시 추가 모집)"
+    "영광군은 귀농귀촌인을 위한 창업, 주택 구입, 교육 등을 지원합니다.",
+    "신청 기간은 연 1회(1~2월, 필요시 추가 모집)입니다.",
+    "방문 신청은 영광군농업기술센터 농촌지원과 귀농지원팀으로 하시면 됩니다."
   ],
   "title": "귀농귀촌인 지원",
-  "verifiedAt": "2026-12-27"
+  "verifiedAt": "2026-12-28"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 영주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-28",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,24 @@
   "eligibility": [
     "영주시에 전입신고가 되어있는 시민"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "56a6fe352fef6905",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "보험금 청구권 발생 후 3년 이내 청구 가능합니다.",
+      "q": "보험금은 언제까지 청구할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "영주시민안전보험",
   "howToApply": [
-    "직접입력"
+    "2024. 4. 18. 이후 발생한 사고 : 보험사에 팩스접수 FAX. 0507-774-0662 (영주시민안전보험 접수센터 T.1522-3556)",
+    "2024. 4. 17. 이전 발생한 사고 : 보험사에 우편접수 (서울특별시 영등포구 선유로49길 23, 아이에스비즈타워2차 1206호, 한국지방재정공제회 T.1577-5939)"
   ],
   "id": "gov24-509000000129",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-27",
+  "lastSeenAt": "2026-12-28",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +56,10 @@
   "sourceId": "509000000129",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 영주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 2026. 4. 18. ~ 2027. 4. 17. 보장항목",
-    "신청 기간: 보험금 청구권 발생 후 3년 이내 청구 가능"
+    "영주시에 전입신고가 되어있는 시민은 영주시민 안전보험의 보장항목에 따라 혜택을 받을 수 있습니다.",
+    "보험금은 보험금 청구권 발생 후 3년 이내에 청구할 수 있습니다.",
+    "사고 발생 시기에 따라 팩스 또는 우편을 통해 보험사에 접수할 수 있습니다."
   ],
   "title": "영주시민 안전보험",
-  "verifiedAt": "2026-12-27"
+  "verifiedAt": "2026-12-28"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 해남군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-28",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,34 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "해남군청 공고문 게시"
+  ],
   "eligibility": [
     "해남군 내 거주하고 있는 청년 3인 이상으로 이루어진 소모임"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "990efe50b7f93055",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매년 4~5월경 신청할 수 있습니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "팀별 1백만원 내외를 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청년소모임활동지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청 (해남군청 미래공동체과 청년팀)",
+    "이메일 신청 (hn070302@korea.kr)"
   ],
   "id": "gov24-493000000276",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-27",
+  "lastSeenAt": "2026-12-28",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +64,10 @@
   "sourceId": "493000000276",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 해남군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 청년들의 커뮤니티(소모임, 동아리 등) 활동비 지원",
-    "신청 기간: 매년 4~5월경 신청"
+    "전남광주통합특별시 해남군에서 청년 소모임 활동 지원사업을 매년 4~5월경에 신청받습니다.",
+    "해남군 내 거주하는 청년 3인 이상으로 이루어진 소모임이 지원할 수 있습니다.",
+    "모임비, 소모품비, 강사료 등으로 팀별 1백만원 내외를 지원합니다."
   ],
   "title": "청년 소모임 활동 지원",
-  "verifiedAt": "2026-12-27"
+  "verifiedAt": "2026-12-28"
 }

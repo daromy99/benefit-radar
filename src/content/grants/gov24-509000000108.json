@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 영주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-28",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -19,20 +19,33 @@
   "documents": [],
   "eligibility": [
     "경상북도 지정 수출단지",
-    "관내 생산된 과수(사과, 복숭아, 포도 등) 에 대한 보조금 50% 지원"
+    "관내 생산된 과수(사과, 복숭아, 포도 등)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4eab5581e89e8cd6",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "각 년도별 2~3월입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "퇴비, 포장재, 필름, 과일봉지 등 수출 확대를 위한 기자재 구입을 지원합니다.",
+      "q": "어떤 품목을 지원받을 수 있나요?"
+    },
+    {
+      "a": "50:50 지원입니다.",
+      "q": "지원 비율은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "과수수출농가기자재지원",
   "howToApply": [
-    "방문신청"
+    "영주시 유통지원과 방문 신청"
   ],
   "id": "gov24-509000000108",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-27",
+  "lastSeenAt": "2026-12-28",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +64,10 @@
   "sourceId": "509000000108",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 영주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 경상북도 지정 과수 수출단지 대상 지원",
-    "신청 기간: 각 년도별 2~3월"
+    "경상북도 지정 과수 수출단지를 대상으로 수출 확대용 기자재 구입비를 지원합니다.",
+    "사과, 복숭아, 포도 등 관내 생산 과수의 보조금은 50퍼센트 지원합니다.",
+    "신청 기간은 매년 2월에서 3월이며, 영주시 유통지원과에 방문하여 신청합니다."
   ],
   "title": "과수 수출농가 기자재 지원",
-  "verifiedAt": "2026-12-27"
+  "verifiedAt": "2026-12-28"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 해남군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-28",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "신청일 기준 해남군에 주민등록을 두고 보조사업 산모 신생아 건강관리 지원 서비스를 지원받은 산모"
+  "documents": [
+    "본인부담금 환급 신청서",
+    "본인부담금 납부영수증",
+    "통장 사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "신청일 기준 해남군에 주민등록을 둔 자",
+    "보조사업 산모 신생아 건강관리 지원 서비스를 지원받은 산모"
+  ],
+  "enrichedHash": "d46fee51b91d14d2",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "서비스 종료 후 6개월 이내에 신청해야 합니다.",
+      "q": "신청 기간은 언제까지인가요?"
+    },
+    {
+      "a": "산모 신생아 건강관리 지원사업 서비스 비용 중 본인부담금 90%를 지원하며, 최대 표준형 기준으로 현금 지원됩니다(연장형 이용 시 표준형 가격으로 지원).",
+      "q": "지원 금액은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "산모신생아건강관리사업본인부담금지원",
   "howToApply": [
-    "방문신청"
+    "보건소 방문 신청"
   ],
   "id": "gov24-493000000297",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-27",
+  "lastSeenAt": "2026-12-28",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "493000000297",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 해남군에서 안내하는 지원사업입니다.",
-    "지원 내용: 산모 신생아 건강관리 지원사업 서비스 비용 중 본인부담금 90% 지원",
-    "신청 기간: 서비스 종료 후 6개월 이내"
+    "해남군은 산모신생아 건강관리 지원사업 서비스 비용 중 본인부담금의 90%를 지원합니다.",
+    "신청 자격은 신청일 기준 해남군에 주민등록을 두고 해당 서비스를 지원받은 산모입니다.",
+    "신청 기간은 서비스 종료 후 6개월 이내이며, 보건소를 방문하여 신청할 수 있습니다."
   ],
   "title": "산모신생아 건강관리사업 본인부담금 지원",
-  "verifiedAt": "2026-12-27"
+  "verifiedAt": "2026-12-28"
 }

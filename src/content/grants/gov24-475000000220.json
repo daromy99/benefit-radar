@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 장수군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-28",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신청서",
+    "본인부담금 납부내역서",
+    "통장사본 등"
+  ],
   "eligibility": [
     "출산일 기준 장수군에 주민등록이 되어있는 산모"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "32e206543cd3b72c",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "산모신생아 건강관리 서비스 종료 후 6개월 이내에 신청해야 합니다.",
+      "q": "언제까지 신청해야 하나요?"
+    },
+    {
+      "a": "정부지원금 제외 본인부담금의 90%를 지원합니다.",
+      "q": "얼마나 지원받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "산모신생아건강관리본인부담금지원",
   "howToApply": [
-    "방문신청"
+    "산모신생아 건강관리 서비스 종료 후 보건소 방문 신청"
   ],
   "id": "gov24-475000000220",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-27",
+  "lastSeenAt": "2026-12-28",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +65,10 @@
   "sourceId": "475000000220",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 장수군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 정부지원금 제외 본인부담금의 90% 지원",
-    "신청 기간: 산모신생아 건강관리 서비스 종료 후 6개월 이내"
+    "출산일 기준 장수군에 주민등록이 되어있는 산모를 지원합니다.",
+    "정부지원금을 제외한 본인부담금의 90%를 지원합니다.",
+    "산모신생아 건강관리 서비스 종료 후 6개월 이내에 보건소로 방문 신청합니다."
   ],
   "title": "산모·신생아 건강관리 본인부담금 지원",
-  "verifiedAt": "2026-12-27"
+  "verifiedAt": "2026-12-28"
 }

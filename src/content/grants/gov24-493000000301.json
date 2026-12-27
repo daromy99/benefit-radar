@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 해남군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-28",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,22 +19,37 @@
     "cash",
     "loan"
   ],
-  "documents": [],
-  "eligibility": [
-    "출산 또는 입양으로 셋째 이상 자녀를 양육하는 다자녀 가정의 자녀"
+  "documents": [
+    "합격통지서 또는 재학증명서",
+    "학자금 납입 증명서",
+    "신청서 및 개인정보 수집 이용 및 제공 동의서, 행저정보 공동이용 사전 동의서",
+    "주민등록등본(초본)",
+    "가족관계증명서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "출산 또는 입양으로 셋째 이상 자녀를 양육하는 다자녀 가정의 자녀 대학생"
+  ],
+  "enrichedHash": "fb3d516315e516da",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "학기당 최대 150만 원, 최대 8학기 지원합니다.",
+      "q": "지원 금액과 기간은 어떻게 되나요?"
+    },
+    {
+      "a": "4월 중, 11월 중에 신청하실 수 있습니다.",
+      "q": "신청은 언제 할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "세자녀이상다자녀가정대학교학자금지원",
   "howToApply": [
-    "방문신청"
+    "관할 읍면동 주민센터 방문신청"
   ],
   "id": "gov24-493000000301",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-27",
+  "lastSeenAt": "2026-12-28",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +68,10 @@
   "sourceId": "493000000301",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 해남군에서 안내하는 지원사업입니다.",
-    "지원 내용: 출산 또는 입양으로 셋째 이상 자녀를 양육하는 다자녀 가정 자녀 대학생에게 학기당 최대 150만원, 최대 8학기 지원",
-    "신청 기간: 4월 중, 11월 중"
+    "전남광주통합특별시 해남군에서 셋째 이상 자녀를 양육하는 다자녀 가정의 대학생에게 학자금을 지원합니다.",
+    "학기당 최대 150만 원씩 최대 8학기까지 지원받을 수 있습니다.",
+    "신청 기간은 4월 중과 11월 중이며, 관할 읍면동 주민센터를 방문하여 신청해야 합니다."
   ],
   "title": "세자녀 이상 다자녀가정 대학교 학자금지원",
-  "verifiedAt": "2026-12-27"
+  "verifiedAt": "2026-12-28"
 }

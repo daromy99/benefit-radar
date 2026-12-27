@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 영광군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-28",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,40 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "부부중 한명이라도 혼인신고일 기준 영광군에 1년 전부터 계속하여 주민등록을 두고 거주 하는 49세 이하 남자 또는 여자",
-    "※ 재혼 가정의 경우 부부중 1명이라도 결혼장려금 지원 받은 경우 제외"
+  "documents": [
+    "영광군 결혼장려금 지원 신청서",
+    "혼인관계증명서",
+    "주민등록초본",
+    "신청자 통장사본",
+    "신분증"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "eligibility": [
+    "부부 중 한명이라도 혼인신고일 기준 영광군에 1년 전부터 계속하여 주민등록을 두고 거주 하는 49세 이하 남자 또는 여자"
+  ],
+  "enrichedHash": "a44d82cf1a5f7937",
+  "exclusions": [
+    "재혼 가정의 경우 부부중 1명이라도 결혼장려금 지원 받은 경우 제외"
+  ],
+  "faq": [
+    {
+      "a": "총 500만원을 2년간 3회 분할지원하며, 1회차 200만원은 지역화폐로 전액 지급, 2회차 150만원과 3회차 150만원은 현금계좌이체로 지급됩니다.",
+      "q": "결혼장려금은 얼마를 어떻게 지급받나요?"
+    },
+    {
+      "a": "혼인신고일 기준 60일 이내에 신청해야 합니다.",
+      "q": "신청은 언제까지 해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "결혼장려금지원",
   "howToApply": [
-    "방문신청"
+    "주소지 읍면사무소 방문 신청",
+    "신분증, 통장사본 지참"
   ],
   "id": "gov24-497000000111",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-27",
+  "lastSeenAt": "2026-12-28",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +68,10 @@
   "sourceId": "497000000111",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 영광군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 결혼장려금 500만원 지원",
-    "신청 기간: 혼인신고일 기준 60일 이내"
+    "영광군은 혼인신고일 기준 60일 이내에 결혼장려금을 신청할 수 있습니다.",
+    "부부 중 한 명이 1년 전부터 영광군에 거주한 49세 이하인 경우 대상이 됩니다.",
+    "결혼장려금 500만원이 2년간 3회에 걸쳐 분할 지원됩니다."
   ],
   "title": "영광군 결혼장려금 지원",
-  "verifiedAt": "2026-12-27"
+  "verifiedAt": "2026-12-28"
 }
