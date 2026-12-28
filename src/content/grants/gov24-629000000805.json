@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신청서(서식 1~4)",
+    "사업자등록증",
+    "4대보험가입자명부",
+    "우수중소기업 및 육아휴직실적 등 가족친화제도 운영 자료(해당기업)"
+  ],
   "eligibility": [
     "가족친화경영에 모범적인 전남광주통합특별시 300인미만 중소사업장"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "0429f5cafdc81b75",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "중소사업장가족친화경영지원",
   "howToApply": [
-    "직접입력"
+    "사업 담당자에게 전자우편 제출"
   ],
   "id": "gov24-629000000805",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-28",
+  "lastSeenAt": "2026-12-29",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +58,10 @@
   "sourceId": "629000000805",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: ㅇ가족친화문화조성프로그램 운영비 지원",
-    "신청 기간: 공고 기간내 신청가능"
+    "전남광주통합특별시의 300인 미만 중소사업장을 대상으로 가족친화경영을 지원합니다.",
+    "가족친화문화조성프로그램 운영비를 지원하며, 가족기념일 조기퇴근제 등을 운영합니다.",
+    "공고 기간 내에 사업 담당자에게 전자우편으로 신청할 수 있습니다."
   ],
   "title": "중소사업장 가족친화경영 지원",
-  "verifiedAt": "2026-12-28"
+  "verifiedAt": "2026-12-29"
 }

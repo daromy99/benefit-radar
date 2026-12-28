@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 함안군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "관내 중, 고등학교에 재학중인 학생으로 신청일 현재 한 부모 이상과 학생이 함안군에 주소를 둔자로 출연자 뜻에 따라 선발"
+  "documents": [
+    "신청서",
+    "개인정보이용동의서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "관내 중, 고등학교에 재학중인 학생",
+    "신청일 현재 한 부모 이상과 학생이 함안군에 주소를 둔 자"
+  ],
+  "enrichedHash": "218c2bafb3216058",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상반기(1월), 하반기(7월)입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "함안군장학재단 사무국으로 우편 및 방문 신청합니다.",
+      "q": "어디로 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "중고대학생특지장학금",
   "howToApply": [
-    "방문신청"
+    "함안군장학재단 사무국으로 우편 및 방문 신청"
   ],
   "id": "gov24-540000000129",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-28",
+  "lastSeenAt": "2026-12-29",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "540000000129",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 함안군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 재단에 3천만원 이상 기탁한 출연자의 뜻에 따라 지급하는 장학금",
-    "신청 기간: 상반기(1월), 하반기(7월)"
+    "경상남도 함안군에서 중·고·대학생 특지 장학금을 지원합니다.",
+    "신청 기간은 상반기 1월, 하반기 7월입니다.",
+    "우편 및 방문을 통해 신청할 수 있습니다."
   ],
   "title": "중·고·대학생 특지 장학금",
-  "verifiedAt": "2026-12-28"
+  "verifiedAt": "2026-12-29"
 }

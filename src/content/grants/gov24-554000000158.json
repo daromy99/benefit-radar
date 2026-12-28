@@ -1,10 +1,10 @@
 {
   "agency": "경기도 광주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,29 @@
   "eligibility": [
     "자연채 인증 생산자단체 또는 개인"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "enrichedHash": "e1169bd533b48e04",
+  "exclusions": [
+    "유사사업으로 지원받은 경우 중복지원 불가"
+  ],
+  "faq": [
+    {
+      "a": "포장재 구입비용 50% 지원",
+      "q": "지원 비율은 어떻게 되나요?"
+    },
+    {
+      "a": "매년 말에 익년도 사업수요량을 확인합니다.",
+      "q": "신청은 언제 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "자연채포장재지원사업",
   "howToApply": [
-    "방문신청"
+    "사업신청서를 작성하여 광주시 농업정책과로 제출"
   ],
   "id": "gov24-554000000158",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-28",
+  "lastSeenAt": "2026-12-29",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +61,10 @@
   "sourceId": "554000000158",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 광주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 자연채 포장재 지원사업",
-    "신청 기간: 매년 말에 익년도 사업수요량 확인"
+    "경기도 광주시에서 자연채 인증 생산자단체 또는 개인을 대상으로 자연채 포장재 지원사업을 진행합니다.",
+    "포장재 구입비용의 50%를 지원합니다.",
+    "매년 말에 익년도 사업수요량을 확인하여 사업신청서를 광주시 농업정책과로 제출합니다."
   ],
   "title": "자연채 포장재 지원사업",
-  "verifiedAt": "2026-12-28"
+  "verifiedAt": "2026-12-29"
 }

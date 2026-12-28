@@ -1,10 +1,10 @@
 {
   "agency": "경기도 광주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신분증",
+    "통장사본",
+    "세부내역서 1,2차",
+    "등본(방문신청일 경우, 신청일 기준 1달 이내 발급된 것)"
+  ],
   "eligibility": [
     "신청일 기준 등본 상 광주시민인 임신부",
-    "(기형아 검사일로부터 6개월 이내 신청)"
+    "기형아 검사일로부터 6개월 이내 신청"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "27a97a7d982e701e",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "기형아 검사 1, 2차 검사비 중 3만원 범위 내 실비 지급입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "기형아 검사일로부터 6개월 이내에 신청해야 합니다.",
+      "q": "신청 기간은 언제까지인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "기형아검사비지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "방문신청",
+    "온라인신청 정부24(혜택알리미)"
   ],
   "id": "gov24-554000000131",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-28",
+  "lastSeenAt": "2026-12-29",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +66,10 @@
   "sourceId": "554000000131",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 광주시에서 안내하는 지원사업입니다.",
-    "지원 내용: 기형아 검사 1, 2차 검사비 중 3만원 범위 내 실비 지급",
-    "신청 기간: 기형아 검사일로부터 6개월 이내"
+    "경기도 광주시는 등본 상 광주시민인 임신부를 대상으로 기형아 검사비를 지원합니다.",
+    "기형아 검사 1, 2차 검사비 중 3만원 범위 내에서 실비로 지급됩니다.",
+    "신청은 기형아 검사일로부터 6개월 이내에 방문 또는 정부24를 통해 가능합니다."
   ],
   "title": "기형아 검사비 지원(경기도 광주시)",
-  "verifiedAt": "2026-12-28"
+  "verifiedAt": "2026-12-29"
 }

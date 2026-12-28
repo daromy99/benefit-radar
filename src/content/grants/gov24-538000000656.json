@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 양산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,26 +16,31 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "신청대상",
-    "양산시에 주민등록을 둔 난임부부 중 여성",
-    "닌임부부 시술비 지원사업 대상자 중 해당 지원 회차의 정부지원금 잔액이 남은 경우에 한함",
-    "※ 지원금 상한액 : 신선 110만원, 동결 50만원, 인공 30만원",
-    "※ 시술비로 지원 혜택을 다 받은 경우 약제비 신청 대상 아님, 시술확인서 상 보건소 청구비용 확인할 것"
+  "documents": [
+    "시술확인서",
+    "처방전",
+    "약제비 상세영수증(약별 금액이 나와 있어야함)",
+    "여성 통장사본"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "eligibility": [
+    "양산시에 주민등록을 둔 난임부부 중 여성",
+    "난임부부 시술비 지원사업 대상자 중 해당 지원 회차의 정부지원금 잔액이 남은 경우"
+  ],
+  "enrichedHash": "2b4e8a058a2e52b4",
+  "exclusions": [
+    "시술비로 지원 혜택을 다 받은 경우 약제비 신청 대상 아님"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "양산시보건소난임부부난임시술약제비지원",
   "howToApply": [
-    "정부24온라인신청||직접입력"
+    "시술종료 후 1개월 이내 신청",
+    "정부24 온라인 신청"
   ],
   "id": "gov24-538000000656",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-28",
+  "lastSeenAt": "2026-12-29",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +59,10 @@
   "sourceId": "538000000656",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 양산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 신청대상",
-    "신청 기간: 시술종료 후 1개월 이내 신청"
+    "양산시에 주민등록을 둔 난임부부 중 여성으로서 정부지원금 잔액이 남은 경우 신청할 수 있습니다.",
+    "난임 시술과 직접 관련이 있는 외래처방약의 약제비를 지원하며, 시술 종료 후 1개월 이내에 신청해야 합니다.",
+    "시술확인서, 처방전, 약제비 상세영수증, 여성 통장사본을 구비하여 정부24에서 온라인으로 신청할 수 있습니다."
   ],
   "title": "(경상남도 양산시보건소)난임부부 난임시술 약제비 지원",
-  "verifiedAt": "2026-12-28"
+  "verifiedAt": "2026-12-29"
 }

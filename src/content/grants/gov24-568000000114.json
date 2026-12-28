@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 당진시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,26 +18,31 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "관내 경영정보를 등록한 농업인·농업법인과 생산자단체로부터 신청을 받아 공급대상자를 선정하되 신청이 많을 경우 아래의 우선순위 기준으로 대상자 선정 제출",
-    "①논타작물 재배농업인",
-    "②청년후계농업인(만40세미만) *후계농증명서 확인 필수",
-    "③청년농업인(만50세 미만)",
-    "④여성농업인(여성경영주 또는 경영주외농업인)"
+  "documents": [
+    "사업신청서 1부.",
+    "농기계 견적서 1부.",
+    "후계농증명서 확인 필수 (청년후계농업인 해당 시)"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "eligibility": [
+    "관내 경영정보를 등록한 농업인·농업법인과 생산자단체"
+  ],
+  "enrichedHash": "bec1b3c330e7bd07",
+  "exclusions": [
+    "최근 5개년간 각종 농기계를 지원받은 농가",
+    "관외(당진 외 거주자) 경작자 및 경작규모가 0.1ha미만 농가",
+    "세외수입 및 지방세 체납 시 보조금 관리규정에 따라 지원금지",
+    "기타 사업추진 당해연도 타 유사사업 중복 지원금지"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "맞춤형농기계지원",
   "howToApply": [
-    "방문신청"
+    "주민등록지 관할 주민센터 방문 신청"
   ],
   "id": "gov24-568000000114",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-28",
+  "lastSeenAt": "2026-12-29",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -56,10 +61,10 @@
   "sourceId": "568000000114",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 당진시에서 안내하는 지원사업입니다.",
-    "지원 내용: 농가의 농기계 구입비용 일부 보조",
-    "신청 기간: 매년 1~3월 사이(기간 조정 될 수 있음)"
+    "충청남도 당진시에서 농가의 농기계 구입비용 일부를 보조하는 맞춤형 농기계 지원사업을 진행합니다.",
+    "신청기간은 매년 1~3월 사이이며 기간은 조정될 수 있습니다.",
+    "관내 경영정보를 등록한 농업인·농업법인과 생산자단체가 신청할 수 있습니다."
   ],
   "title": "맞춤형 농기계 지원",
-  "verifiedAt": "2026-12-28"
+  "verifiedAt": "2026-12-29"
 }

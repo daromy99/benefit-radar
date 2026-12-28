@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 당진시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "서비스 이용 본인부담금 영수증 원본",
+    "산모 명의 통장 사본",
+    "거주지 확인 불가 시: 주민등록 초본(산모 기준, 주소이전 포함, 신청일 당일 발급)"
+  ],
   "eligibility": [
     "기준중위소득 150% 초과 첫째 아 출산가정 중 산모∙신생아 건강관리 지원 서비스 이용 가정",
-    "(산모 기준 당진시 6개월 이상 거주)"
+    "산모 기준 당진시 6개월 이상 거주"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "066e614b1f7f7a41",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "서비스 이용 종료 후 6개월 이내 신청해야 합니다.",
+      "q": "언제까지 신청해야 하나요?"
+    },
+    {
+      "a": "본인부담금의 90%를 최대 40만 원까지 지원합니다.",
+      "q": "얼마나 지원받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "산모신생아건강관리지원사업본인부담금지원첫째아",
   "howToApply": [
-    "방문신청"
+    "관할 보건소 모자건강팀 방문"
   ],
   "id": "gov24-568000000124",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-28",
+  "lastSeenAt": "2026-12-29",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +66,10 @@
   "sourceId": "568000000124",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 당진시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 기준중위소득 150%를 초과하는 첫째아 출산 가정이 산모·신생아 건강관리 지원 서비스를 이용한 경우, 본인부담금의 90% 지원(최대 40만원)",
-    "신청 기간: 서비스 이용 종료 후 6개월 이내 신청"
+    "충청남도 당진시는 기준중위소득 150%를 초과하는 첫째아 출산 가정을 지원합니다.",
+    "산모·신생아 건강관리 지원 서비스 이용 시 본인부담금의 90%를 최대 40만 원까지 지원합니다.",
+    "서비스 이용 종료 후 6개월 이내에 관할 보건소 모자건강팀을 방문하여 신청할 수 있습니다."
   ],
   "title": "산모·신생아 건강관리 지원사업 본인부담금 지원(첫째아)",
-  "verifiedAt": "2026-12-28"
+  "verifiedAt": "2026-12-29"
 }

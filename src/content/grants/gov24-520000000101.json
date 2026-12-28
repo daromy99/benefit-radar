@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 고령군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,30 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "보조금 청구서",
+    "견적서",
+    "계약서",
+    "세금계산서",
+    "공급인수확인서",
+    "공급사진대지"
+  ],
   "eligibility": [
     "어업인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "73d6e7be6909fad5",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "동물자원자체사업",
   "howToApply": [
-    "방문신청"
+    "주민센터 방문 신청",
+    "지원신청서를 작성하여 해당지역 지자체에 제출"
   ],
   "id": "gov24-520000000101",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-28",
+  "lastSeenAt": "2026-12-29",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +58,10 @@
   "sourceId": "520000000101",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 고령군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 내수면 어업장비지원[자부담 8,000]",
-    "신청 기간: 접수기관 별 상이"
+    "경상북도 고령군에서 동물자원 자체사업 중 내수면 어업장비지원을 진행합니다.",
+    "신청 자격은 어업인이며, 접수 기간은 접수기관 별로 다릅니다.",
+    "방문 신청을 통해 지원신청서를 작성하여 해당지역 지자체에 제출할 수 있습니다."
   ],
   "title": "동물자원 자체사업",
-  "verifiedAt": "2026-12-28"
+  "verifiedAt": "2026-12-29"
 }

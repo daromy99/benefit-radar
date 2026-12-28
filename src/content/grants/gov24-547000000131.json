@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 거창군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,27 @@
   "eligibility": [
     "관내 우렁이농법 실천 벼 재배 농업인 및 단체"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "aa8c70ca5d645e1c",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "새끼우렁이(치패) 0.8 ~ 1.2cm 크기가 지원됩니다.",
+      "q": "지원되는 우렁이의 종류와 크기는 어떻게 되나요?"
+    },
+    {
+      "a": "거창군에서 실시하는 우렁이 일제수거 운영기간(연간 2~3회 실시)에 참여해야 합니다.",
+      "q": "지원받기 위한 조건이 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "친환경제초용우렁이지원",
   "howToApply": [
-    "방문신청"
+    "매년 2월 전후 신청접수 기간에 농지소재지 관할 읍면 행정복지센터 경제산업담당에 문의 및 방문 신청"
   ],
   "id": "gov24-547000000131",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-28",
+  "lastSeenAt": "2026-12-29",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +59,10 @@
   "sourceId": "547000000131",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 거창군에서 안내하는 지원사업입니다.",
-    "지원 내용: 1. 사업대상 : 관내 우렁이농법 실천 벼 재배 농업인 및 단체",
-    "신청 기간: 매년 2월 전후 신청접수"
+    "경상남도 거창군은 관내 우렁이농법 실천 벼 재배 농업인 및 단체를 대상으로 제초용 우렁이를 공급합니다.",
+    "지원량은 15kg/ha이며 상한단가는 12,000원/kg으로 친환경농가는 100%, 일반농가는 70%를 지원합니다.",
+    "매년 2월 전후에 농지소재지 관할 읍면 행정복지센터 경제산업담당에 방문하여 신청할 수 있습니다."
   ],
   "title": "친환경 제초용 우렁이 지원",
-  "verifiedAt": "2026-12-28"
+  "verifiedAt": "2026-12-29"
 }

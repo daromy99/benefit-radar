@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 계룡시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "기초생활보장수급자, 차상위계층, 한부모"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "기초생활보장수급자",
+    "차상위계층",
+    "한부모"
+  ],
+  "enrichedHash": "3f964ff05612ba9f",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득주민생활안정지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "별도의 신청없이 법정저소득 자격이 책정된 자에게 지원"
   ],
   "id": "gov24-558000000116",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-28",
+  "lastSeenAt": "2026-12-29",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +55,10 @@
   "sourceId": "558000000116",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 계룡시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 법정 저소득층(기초생활수급자, 차상위계층확인, 저소득 한부모가족)에게 월동대책비, 건강증진보조비, 교육비 등 지원",
-    "신청 기간: 신청시기 없음(조례에 따른 지급시기에 지급)"
+    "충청남도 계룡시에서 저소득 주민 생활 안정을 지원합니다.",
+    "기초생활보장수급자, 차상위계층, 한부모가족을 대상으로 합니다.",
+    "별도의 개인 신청 절차 없이 자격이 책정된 자에게 지원됩니다."
   ],
   "title": "저소득 주민 생활 안정 지원",
-  "verifiedAt": "2026-12-28"
+  "verifiedAt": "2026-12-29"
 }

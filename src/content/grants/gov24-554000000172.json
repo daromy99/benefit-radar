@@ -1,10 +1,10 @@
 {
   "agency": "경기도 광주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,29 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "사업완료 확인서"
+  ],
   "eligibility": [
     "관내 축산농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f97c2636382bb5e4",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "사업시행 시 신청기한이 설정됩니다.",
+      "q": "신청기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "가축분뇨위탁처리지원사업",
   "howToApply": [
     "방문신청"
   ],
   "id": "gov24-554000000172",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-28",
+  "lastSeenAt": "2026-12-29",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +57,10 @@
   "sourceId": "554000000172",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 광주시에서 안내하는 지원사업입니다.",
-    "지원 내용: 도시화 및 가축분뇨법에 따른 퇴비 부숙도 기준 준수 등 가축분뇨 처리에 어려움을 겪고 있는 축산농가의 분뇨처리 해소 지원을 위한 가축분뇨 위탁처리 지원",
-    "신청 기간: 사업시행 시 신청기한 설정"
+    "경기도 광주시에서 가축분뇨 처리에 어려움을 겪는 축산농가를 위해 위탁처리를 지원합니다.",
+    "관내 축산농가를 대상으로 하며, 신청기간은 사업시행 시 설정됩니다.",
+    "신청방법은 방문신청이며, 구비서류는 사업완료 확인서입니다."
   ],
   "title": "가축분뇨 위탁처리 지원사업",
-  "verifiedAt": "2026-12-28"
+  "verifiedAt": "2026-12-29"
 }

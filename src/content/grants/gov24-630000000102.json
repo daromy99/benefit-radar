@@ -1,10 +1,10 @@
 {
   "agency": "대전광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "관내 곤충사육농가"
+  "documents": [
+    "사업신청서",
+    "견적서 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "대전시에 주소를 둔 자",
+    "곤충산업법 제12조에 따라 곤충 생산업 또는 가공, 유통업 신고를 한 농업인"
+  ],
+  "enrichedHash": "830b678458e68273",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "곤충사육농가소득증대지원",
   "howToApply": [
-    "방문신청"
+    "관할 자치구 농축산부서에 방문하여 신청서 제출"
   ],
   "id": "gov24-630000000102",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-28",
+  "lastSeenAt": "2026-12-29",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +54,10 @@
   "sourceId": "630000000102",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대전광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 사업내용 : 곤충 생산, 가공, 유통에 필요한 기자재 등 구입비 지원",
-    "신청 기간: 접수기관별상이(매년6~7월초 경)"
+    "대전광역시에서 관내 곤충사육농가를 대상으로 곤충 생산, 가공, 유통 기자재 등 구입비를 지원합니다.",
+    "신청 기간은 접수기관별로 상이하며, 매년 6~7월 초경에 진행됩니다.",
+    "관할 자치구 농축산부서에 방문하여 사업신청서와 견적서 등을 제출하면 됩니다."
   ],
   "title": "곤충사육농가소득증대지원",
-  "verifiedAt": "2026-12-28"
+  "verifiedAt": "2026-12-29"
 }

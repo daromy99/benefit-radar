@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 거창군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,7 +18,10 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "장학생 신청서",
+    "각종 자격확인서류 등(매년 초 공고에 따름)"
+  ],
   "eligibility": [
     "고등학교 재학 장학생",
     "대학 입학 장학생",
@@ -28,18 +31,18 @@
     "한국외식업중앙회거창군지부 지정 장학생",
     "만학도 장학생"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7c540c81e925088c",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장학금지원",
   "howToApply": [
-    "방문신청"
+    "관할 학교 또는 거창군장학회에 방문하여 신청"
   ],
   "id": "gov24-547000000149",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-28",
+  "lastSeenAt": "2026-12-29",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -58,10 +61,10 @@
   "sourceId": "547000000149",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 거창군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 장학금 지원",
-    "신청 기간: 매년 1~2월"
+    "경상남도 거창군에서 장학금 지원 사업을 진행합니다.",
+    "신청기간은 매년 1~2월입니다.",
+    "고등학교 재학생, 대학 입학자, 특기자 등을 대상으로 장학금을 지급합니다."
   ],
   "title": "장학금 지원",
-  "verifiedAt": "2026-12-28"
+  "verifiedAt": "2026-12-29"
 }

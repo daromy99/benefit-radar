@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 봉화군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,22 +17,27 @@
     "cash",
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "지원신청서",
+    "보조사업 청렴 이행서약서",
+    "개인정보 수집 및 이용 . 제공에 관한 사항",
+    "자부담 납부 확인서"
+  ],
   "eligibility": [
     "농업경영체를 등록한 농업인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e5fc3c6b3f7ffab2",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "농업용드론교육훈련비지원",
   "howToApply": [
-    "방문신청"
+    "주소지 읍면 사무소 방문 신청"
   ],
   "id": "gov24-524000000146",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-28",
+  "lastSeenAt": "2026-12-29",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +56,10 @@
   "sourceId": "524000000146",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 봉화군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 농업용드론교육훈련비지원",
-    "신청 기간: 매년 1~3월 중"
+    "경상북도 봉화군에서 농업용 드론 교육 훈련비를 지원합니다.",
+    "신청 기간은 매년 1~3월 중입니다.",
+    "농업경영체를 등록한 농업인이 신청할 수 있습니다."
   ],
   "title": "농업용 드론 교육 훈련비 지원",
-  "verifiedAt": "2026-12-28"
+  "verifiedAt": "2026-12-29"
 }

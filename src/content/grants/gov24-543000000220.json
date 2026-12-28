@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 남해군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,11 +18,14 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "65세 이상의 독거노인, 노인가장세대 등 취약한 노인"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "65세 이상의 독거노인",
+    "노인가장세대 등 취약한 노인"
+  ],
+  "enrichedHash": "3cf5f58d74cf2e38",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
@@ -31,9 +34,9 @@
     "신청불필요"
   ],
   "id": "gov24-543000000220",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-28",
+  "lastSeenAt": "2026-12-29",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +55,10 @@
   "sourceId": "543000000220",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 남해군에서 안내하는 지원사업입니다.",
-    "지원 내용: - 공동거주시설 운영비 및 난방비 지원",
-    "신청 기간: 접수기관 별 상이"
+    "경상남도 남해군에서 홀로 사는 노인을 위한 공동거주시설 운영비 및 난방비를 지원합니다.",
+    "지원 대상은 65세 이상의 독거노인, 노인가장세대 등 취약한 노인입니다.",
+    "신청 기간은 접수기관 별 상이하며 별도의 신청은 불필요합니다."
   ],
   "title": "홀로사는 노인 공동거주시설 난방비 지원",
-  "verifiedAt": "2026-12-28"
+  "verifiedAt": "2026-12-29"
 }

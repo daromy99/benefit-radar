@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 봉화군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,39 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "보조금 완료실적 보고서",
+    "견적서",
+    "납품서",
+    "세금계산서",
+    "자부담 납입증명서",
+    "공급사진",
+    "기타 지출증빙 서류"
+  ],
   "eligibility": [
     "관내 벼 재배농가 중 육묘용 못자리를 직접 설치하는 농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7ee985450e4fcb1f",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매년 1~2월입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "관내 벼 재배를 위한 육묘용 못자리 설치농가에 18만원/ha 상토를 지원합니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "벼재배농가상토지원",
   "howToApply": [
-    "방문신청||직접입력"
+    "관할 읍·면사무소 산업팀 방문 (영농회별 신청)"
   ],
   "id": "gov24-524000000144",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-28",
+  "lastSeenAt": "2026-12-29",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +67,10 @@
   "sourceId": "524000000144",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 봉화군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 관내 벼 재배를 위한 육묘용 못자리 설치농가에 18만원/ha 상토 지원",
-    "신청 기간: 매년 1~2월"
+    "경상북도 봉화군에서 벼 재배농가를 대상으로 상토를 지원합니다.",
+    "관내에서 육묘용 못자리를 직접 설치하는 벼 재배농가에 18만원/ha의 상토를 지원합니다.",
+    "신청 기간은 매년 1~2월이며, 관할 읍·면사무소 산업팀에서 영농회별로 신청할 수 있습니다."
   ],
   "title": "벼 재배농가 상토 지원",
-  "verifiedAt": "2026-12-28"
+  "verifiedAt": "2026-12-29"
 }

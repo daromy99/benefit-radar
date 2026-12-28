@@ -1,10 +1,10 @@
 {
   "agency": "세종특별자치시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "기초수급자, 차상위계층 등"
+  "documents": [
+    "구비서류 없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "기초수급자",
+    "차상위계층 등"
+  ],
+  "enrichedHash": "dfee2a37603c91f8",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "명절위문금지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청절차 없음",
+    "읍면동장 추천"
   ],
   "id": "gov24-569000000351",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-28",
+  "lastSeenAt": "2026-12-29",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +54,10 @@
   "sourceId": "569000000351",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "세종특별자치시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 명절위문금 지원",
-    "신청 기간: 명절기간"
+    "세종특별자치시에서 명절 위문금을 지원합니다.",
+    "지원 대상은 기초수급자와 차상위계층 등입니다.",
+    "개인 신청 절차는 없으며 읍면동장이 추천합니다."
   ],
   "title": "명절 위문금 지원",
-  "verifiedAt": "2026-12-28"
+  "verifiedAt": "2026-12-29"
 }

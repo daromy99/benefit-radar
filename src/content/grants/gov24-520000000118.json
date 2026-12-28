@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 고령군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,25 +19,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "모국방문 지원 신청서 1부(원본) (서식1)",
+    "개인정보 수집 및 활용 동의서 1부(원본) (서식2)",
+    "결혼이민여성 기준 주민등록초본 1부",
+    "결혼이민여성 기준 가족관계증명서 1부",
+    "기준중위소득 100% 이하 증빙서류(건강보험증 및 건강보험 납부확인서) 1부",
+    "기초생활 수급자 또는 차상위계층 증명서 1부(해당자에 한함)",
+    "모국방문 선정자 제출서류 : 항공권 영수증 각 1부, 모국방문 사진 1장, 감사 편지 1장, 출입국에 관한 사실확인서 각 1부",
+    "장애인증명서 1부(해당자에 한함)"
+  ],
   "eligibility": [
     "고령군 관내에 주민등록을 두고 거주하는 다문화가족",
     "고령군에 주소를 두고 4년 이상 거주한 가정",
     "신청대상자 모두 해외여행 결격사유가 없는 가정",
     "부부, 자녀가 동반하여 함께 출국 가능한 가정(별도 출국 불가)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "45f68db58d5a0ef1",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "다문화가족모국방문지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "접수처: 고령군 가족센터"
   ],
   "id": "gov24-520000000118",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-28",
+  "lastSeenAt": "2026-12-29",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -56,10 +66,10 @@
   "sourceId": "520000000118",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 고령군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 고령군에 주민등록을 두고 거주하는 다문화가족을 대상으로 매년 8가구를 선정하여 항공료 등 체제료 지원(코로나 상황에 따라 변동될 수 있음)",
-    "신청 기간: 접수기관 별 상이"
+    "경상북도 고령군은 다문화가족을 대상으로 매년 8가구를 선정하여 항공료 등 체제료를 지원합니다.",
+    "신청 자격은 고령군에 주민등록을 두고 4년 이상 거주한 다문화가족 등으로 구성됩니다.",
+    "신청 기간은 접수기관 별로 상이하며, 고령군 가족센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "다문화가족 모국방문 지원",
-  "verifiedAt": "2026-12-28"
+  "verifiedAt": "2026-12-29"
 }

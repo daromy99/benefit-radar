@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 김해시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "축산업 등록·허가를 받은 관내 젖소 사육농가 중 착유농가"
+  "documents": [
+    "신청서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "축산업 등록·허가를 받은 관내 젖소 사육농가 중 착유농가",
+    "유업체에 납유한 원유 중 체세포 1등급과 세균수 및 1A 또는 1B등급 두 가지 조건을 모두 만족하는 원유"
+  ],
+  "enrichedHash": "c40271985461e240",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "원유생산장려금지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "해당 시군 축산부서 문의"
   ],
   "id": "gov24-535000000166",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-28",
+  "lastSeenAt": "2026-12-29",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +54,10 @@
   "sourceId": "535000000166",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 김해시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 약 10원/kg 원유 생산 장려금 지원",
-    "신청 기간: 매년 1-2월"
+    "경상남도 김해시에서 축산업 등록·허가를 받은 관내 젖소 사육농가 중 착유농가를 대상으로 원유생산 장려금을 지원합니다.",
+    "유업체에 납유한 원유 중 체세포 1등급과 세균수 및 1A 또는 1B등급 두 가지 조건을 모두 만족하는 원유가 지원 대상입니다.",
+    "신청 기간은 매년 1-2월이며, 해당 시군 축산부서로 방문하여 신청할 수 있습니다."
   ],
   "title": "원유생산 장려금 지원",
-  "verifiedAt": "2026-12-28"
+  "verifiedAt": "2026-12-29"
 }

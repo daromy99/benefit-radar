@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,25 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "우리밀 생산비 지원 신청서 1부",
+    "우리밀 수매확인서 1부"
+  ],
   "eligibility": [
     "관내 농업경영체 등록된 농업인 중 밀 재배 농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "062596bbcc0e4155",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "우리밀생산비지원",
   "howToApply": [
-    "방문신청"
+    "주민센터: 밀재배 농지 소재 관할 동 주민센터 방문 신청"
   ],
   "id": "gov24-629000000167",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-28",
+  "lastSeenAt": "2026-12-29",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +54,10 @@
   "sourceId": "629000000167",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: - 찾아가는 우리밀 체험학습 장비 등 지원",
-    "신청 기간: 8-9월"
+    "전남광주통합특별시에서 관내 밀 재배 농가를 대상으로 우리밀생산비지원 사업을 진행합니다.",
+    "밀 재배 농가에 생산비용(종자대, 비료대)과 체험학습 장비, 소비촉진 캠페인 및 마케팅 비용을 지원합니다.",
+    "신청 기간은 8-9월이며, 밀재배 농지 소재 관할 동 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "우리밀생산비지원",
-  "verifiedAt": "2026-12-28"
+  "verifiedAt": "2026-12-29"
 }

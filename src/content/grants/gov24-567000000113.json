@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 창원시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,24 +16,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "가축사육업 등록 기준 및 사육두수 기준을 동시에 충족하여야 함",
     "관내 가축사육업 등록한 한우∙젖소∙돼지∙닭∙오리 사육농가",
     "농장소재지가 창원시 소재인 농가 및 거주지가 창원시 소재인 시민"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "3f10ad69f7454528",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "접수기관 별 상이합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "시 지원금(3,700원/포 기준)으로 1포당 1,850원 정액 지원합니다. 1포의 가격이 3,700원 미만일 경우 50% 지원하며, 초과일 경우 초과분은 자부담입니다.",
+      "q": "지원 금액은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "가축분뇨처리톱밥구입비지원",
   "howToApply": [
-    "방문신청"
+    "농업기술센터 축산과에 방문 신청",
+    "주소지 관할 읍면동 주민센터에 방문 신청"
   ],
   "id": "gov24-567000000113",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-28",
+  "lastSeenAt": "2026-12-29",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +64,10 @@
   "sourceId": "567000000113",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 창원시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 서비스내용",
-    "신청 기간: 접수기관 별 상이"
+    "경상남도 창원시에서 가축분뇨처리 톱밥구입비 지원 사업을 진행합니다.",
+    "창원시 관내에 가축사육업을 등록하고 농장과 거주지를 둔 한우, 젖소, 돼지, 닭, 오리 사육농가가 대상입니다.",
+    "톱밥구입비의 50%를 시 지원금으로 정액 지원합니다."
   ],
   "title": "가축분뇨처리 톱밥구입비 지원",
-  "verifiedAt": "2026-12-28"
+  "verifiedAt": "2026-12-29"
 }

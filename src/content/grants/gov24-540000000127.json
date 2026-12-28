@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 함안군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,20 +20,30 @@
   ],
   "documents": [],
   "eligibility": [
-    "2015년 1월 31일 현재 「함안군 장수수당 지급 조례」에 따라 수당을 받고 있는 만 85세이상 장수노인 중「기초연금법」 제3조에 따른 기초연금 수급을 받지 않는 자"
+    "2015년 1월 31일 현재 「함안군 장수수당 지급 조례」에 따라 수당을 받고 있는 만 85세 이상 장수노인",
+    "「기초연금법」 제3조에 따른 기초연금 수급을 받지 않는 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "797928d1b7b48188",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "2016년 1월 이후부터 현재까지 신규 신청이 불가합니다.",
+      "q": "지금 새로 장수수당을 신청할 수 있나요?"
+    },
+    {
+      "a": "월 30,000원의 수당이 지급됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장수수당",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터에 방문 신청 (2016년 1월 이후 신규신청 불가)"
   ],
   "id": "gov24-540000000127",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-28",
+  "lastSeenAt": "2026-12-29",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +62,10 @@
   "sourceId": "540000000127",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 함안군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 월 30,000원 수당 지급",
-    "신청 기간: 신규신청불가"
+    "경상남도 함안군에서 만 85세 이상 장수노인을 대상으로 장수수당을 지원합니다.",
+    "월 30,000원의 수당이 지급됩니다.",
+    "2016년 1월 이후부터는 신규 신청이 불가합니다."
   ],
   "title": "장수수당",
-  "verifiedAt": "2026-12-28"
+  "verifiedAt": "2026-12-29"
 }

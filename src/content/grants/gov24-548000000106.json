@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 합천군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,23 +17,31 @@
     "cash",
     "loan"
   ],
-  "documents": [],
+  "documents": [
+    "사업비 산출근거 견적서",
+    "체납(부과)정보현황",
+    "사업예정지 토지대장 (건조기, 저온저장고, 비가림시설 등 설치시설인 경우)",
+    "농기계 구매 가족 동의서 (75세 이상 고령자인 경우)",
+    "자연재해(읍면사무소) 혹은 화재피해(소방서) 사실확인서 (사업 기수혜자 중 재해 혹은 재난으로 농기계를 잃은 경우)",
+    "농업봅인 지원 자격 서류(법인 등기부등본, 1억 이상 출자 증비) (법인이 사업신청하는 경우)"
+  ],
   "eligibility": [
     "관내 농업경영체로 등록한 농업인",
     "곡물건조기, 농산물건조기, 저온저장고 등 고정형 장비와 비가림 시설의 경우 본인 소유의 토지(대지)를 보유한 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "efdacd26cfbcb2e4",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-12-12",
   "groupKey": "농업기계화맞춤형지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터에 방문 신청합니다.",
+    "읍면에서 신청서를 작성하고 필요한 서류를 첨부하여 접수합니다."
   ],
   "id": "gov24-548000000106",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-28",
+  "lastSeenAt": "2026-12-29",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +60,10 @@
   "sourceId": "548000000106",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 합천군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상 기종",
-    "신청 기간: 2026. 12 ~ 2027. 1"
+    "경상남도 합천군에서 농업기계화 맞춤형 지원 사업을 진행합니다.",
+    "관내 농업경영체로 등록한 농업인을 대상으로 합니다.",
+    "보조금은 50%, 자부담은 50% 조건으로 지원됩니다."
   ],
   "title": "농업기계화 맞춤형 지원",
-  "verifiedAt": "2026-12-28"
+  "verifiedAt": "2026-12-29"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "세종특별자치시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "세종시에 주소를 두고 거주를 하고 있으며 관내 해당작물 1,000㎡ 이상 재배 농업경영체"
+  "documents": [
+    "농기계 지원사업 신청서",
+    "농기계 견적서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "세종시에 주소를 두고 거주하는 농업인",
+    "농업경영체 등록을 한 농업인",
+    "관내 해당작물 1,000㎡ 이상 재배 농업경영체"
+  ],
+  "enrichedHash": "335a786ca15c9d1c",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "농기계지원",
   "howToApply": [
-    "방문신청"
+    "농기계 지원신청서를 작성합니다.",
+    "주민등록상 주소지 또는 토지 주소지의 읍면동장에게 방문하여 신청합니다."
   ],
   "id": "gov24-569000000360",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-28",
+  "lastSeenAt": "2026-12-29",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +56,10 @@
   "sourceId": "569000000360",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "세종특별자치시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 세종시에 주소를 두고 농업경영체 등록한 농업인에게 농업기계 가격집에 등재된 농업기계 지원",
-    "신청 기간: 매년 1월 중"
+    "세종시는 농업경영체로 등록한 농업인을 대상으로 농기계 지원사업을 실시합니다.",
+    "매년 1월 중에 방문을 통해 신청할 수 있습니다.",
+    "농기계 지원사업 신청서와 농기계 견적서가 필요합니다."
   ],
   "title": "농기계 지원",
-  "verifiedAt": "2026-12-28"
+  "verifiedAt": "2026-12-29"
 }

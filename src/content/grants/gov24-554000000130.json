@@ -1,10 +1,10 @@
 {
   "agency": "경기도 광주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,24 +17,41 @@
     "cash",
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "광주시에 주민등록이 되어 있는",
-    "1. 비인가 대안학교 중, 고 입학생",
-    "2. 타 시,도 소재 정규 중,고 입학생"
+  "documents": [
+    "학생 교복 지원 신청서",
+    "학교 교복규정",
+    "재학증명서(1개월 이내)",
+    "통장사본",
+    "교복구입 영수증 및 구입내역서",
+    "교육과정 관련 서류(대안교육기관만 해당)",
+    "주민등록등본, 초본(공무원 확인가능 서류, 행정정보공동이용 사전 동의 필요)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "광주시에 주민등록이 되어 있는 비인가 대안학교 중, 고 입학생",
+    "광주시에 주민등록이 되어 있는 타 시,도 소재 정규 중,고 입학생"
+  ],
+  "enrichedHash": "b3b34eef5b8b1c29",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "2026.3. ~ 2026.12. 입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "학생 1인당 400,000원까지 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "비인가대안교육기관등학생교복지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인 신청",
+    "온라인 접수가 어려울 경우 읍면동 주민센터(행정복지센터)에 신청"
   ],
   "id": "gov24-554000000130",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-28",
+  "lastSeenAt": "2026-12-29",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +70,10 @@
   "sourceId": "554000000130",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 광주시에서 안내하는 지원사업입니다.",
-    "지원 내용: 광주시에 주민등록이 되어있는",
-    "신청 기간: 2026.3. ~ 2026.12."
+    "경기도 광주시에서 비인가 대안교육기관 등의 학생을 대상으로 교복을 지원합니다.",
+    "광주시에 주민등록이 되어 있는 중·고등학교 입학생이 지원 대상입니다.",
+    "학생 1인당 최대 400,000원까지 지원합니다."
   ],
   "title": "비인가 대안교육기관 등 학생교복 지원",
-  "verifiedAt": "2026-12-28"
+  "verifiedAt": "2026-12-29"
 }

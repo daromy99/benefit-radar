@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 함양군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,24 +16,29 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "견적서 1부",
+    "농업경영체 등록 확인서 1부",
+    "농기계 공급확대 사업 신청서 1부"
+  ],
   "eligibility": [
     "농어업경영체법에 따라 농업경영체를 등록한 농업인(경영주)",
-    "농어업경영체법에 따른 영농조합법인, 생산자단체, 농약관리법에 따라 항공방제업을 신고한 법인(실제 농작물을 직접 생산하는 경우에 한함)",
-    "※ 최근 5년이내 동일 사업 지원자 후순위"
+    "농어업경영체법에 따른 영농조합법인, 생산자단체, 농약관리법에 따라 항공방제업을 신고한 법인(실제 농작물을 직접 생산하는 경우에 한함)"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "enrichedHash": "31404e44c86e281e",
+  "exclusions": [
+    "농축산과, 친환경농업과, 같은 과 다른 담당 지원 농업기계 지원 대상 제외"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "농기계구입비용지원",
   "howToApply": [
-    "방문신청"
+    "읍면사무소 산업경제담당 문의 후 방문 신청"
   ],
   "id": "gov24-546000000122",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-28",
+  "lastSeenAt": "2026-12-29",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +57,10 @@
   "sourceId": "546000000122",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 함양군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 정부지원 농업기계 목록집 융자지원한도액 100만원 이상 농업기계(농기계 가격 대비 최대 50% 지원)",
-    "신청 기간: 수요조사 후 읍면사무소 신청"
+    "경상남도 함양군에서 농기계 구입 비용 지원 사업의 수요조사 후 읍면사무소 신청을 안내하고 있습니다.",
+    "정부지원 농업기계 목록집 융자지원한도액 100만원 이상 농기계를 대상으로 농기계 가격 대비 최대 50%를 지원합니다.",
+    "자세한 지원 기준과 대상 여부는 공식 공고에서 최종 확인하시기 바랍니다."
   ],
   "title": "농기계 구입 비용 지원",
-  "verifiedAt": "2026-12-28"
+  "verifiedAt": "2026-12-29"
 }

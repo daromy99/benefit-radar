@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 의령군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "의령군 관내 축산업 허가·등록 한우 사육농가"
+  "documents": [
+    "신청서",
+    "가축사육업허가증"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "의령군 관내 축산업 허가·등록 한우 사육농가",
+    "관내 사육업허가 농가"
+  ],
+  "enrichedHash": "9c94edc4695e6a51",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "한우헬퍼및우수정액지원",
   "howToApply": [
-    "방문신청"
+    "관할 읍면사무소 또는 의령축협 방문 신청"
   ],
   "id": "gov24-539000000112",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-28",
+  "lastSeenAt": "2026-12-29",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +54,10 @@
   "sourceId": "539000000112",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 의령군에서 안내하는 지원사업입니다.",
-    "지원 내용: 1. 서비스 정의: 농가소득 증대를 위한 관내 한우 사육기반 조성",
-    "신청 기간: 연초"
+    "농가소득 증대와 한우 사육기반 조성을 위한 지원사업입니다.",
+    "의령군 관내 축산업 허가 및 등록을 마친 한우 사육농가를 대상으로 합니다.",
+    "고품질 한우우수정액을 지원하며 연초에 신청할 수 있습니다."
   ],
   "title": "한우 헬퍼 및 우수정액 지원",
-  "verifiedAt": "2026-12-28"
+  "verifiedAt": "2026-12-29"
 }

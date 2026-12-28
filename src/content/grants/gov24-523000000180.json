@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 예천군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,27 @@
   "eligibility": [
     "사업실시지역에서 보험대상 농작물을 경작하는 개인 또는 법인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c91917e2e2edf98b",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "작물별 가입시기가 상이합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "자연재해, 조수해, 태풍, 동·상해, 병충해 등 모든 재해를 대상으로 합니다.",
+      "q": "어떤 재해가 보장되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "농작물재해보험료지원",
   "howToApply": [
-    "방문신청"
+    "지역 농·축협 방문 신청"
   ],
   "id": "gov24-523000000180",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-28",
+  "lastSeenAt": "2026-12-29",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +59,10 @@
   "sourceId": "523000000180",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 예천군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상 농작물 : 사과, 배, 복숭아, 포도, 담감, 떫은감 등 (52종)",
-    "신청 기간: 작물별 가입시기 상이"
+    "경상북도 예천군에서 농작물 재해보험료 지원 사업을 시행합니다.",
+    "사과, 배, 복숭아, 포도 등을 포함한 52종의 농작물을 경작하는 개인 또는 법인이 대상입니다.",
+    "신청은 지역 농·축협을 통해 방문하여 진행할 수 있습니다."
   ],
   "title": "농작물 재해보험료 지원",
-  "verifiedAt": "2026-12-28"
+  "verifiedAt": "2026-12-29"
 }

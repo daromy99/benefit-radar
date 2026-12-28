@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 봉화군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,40 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "기초생활보장수급자, 차상위, 기타 저소득층자녀"
+  "documents": [
+    "장학금 신청서 1부",
+    "학교장 확인서(장학금 수혜여부 확인서) 1부",
+    "직전학기 성적증명서 1부",
+    "신청일 기준 전월분 건강보험료 납부증명서 1부(기타 저소득층만 해당)",
+    "주민등록등본 1부",
+    "신청인 통장사본(장학금 수령계좌) 1부"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "기초생활보장수급자 자녀",
+    "차상위 자녀",
+    "기타 저소득층 자녀"
+  ],
+  "enrichedHash": "a44e3caa8123246d",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매년 11월 경에 신청할 수 있습니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "고등학생은 50만 원(타 장학금과 중복수혜자는 차액분만 지급), 대학생은 200만 원(국가장학금 수령자의 경우 지급대상자에서 제외)입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "희망복지장학금지원",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 읍면동 주민센터에 방문 신청"
   ],
   "id": "gov24-524000000172",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-28",
+  "lastSeenAt": "2026-12-29",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +70,10 @@
   "sourceId": "524000000172",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 봉화군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 기초생활보장수급자, 차상위, 기타저소득층자녀 장학금 지원",
-    "신청 기간: 매년 11월 경"
+    "경상북도 봉화군에서 기초생활보장수급자, 차상위, 기타 저소득층 자녀를 대상으로 희망복지 장학금을 지원합니다.",
+    "고등학생은 50만 원, 대학생은 200만 원의 장학금이 지원되며 타 장학금이나 국가장학금 수혜 여부에 따라 지급이 제한될 수 있습니다.",
+    "매년 11월경 주소지 관할 읍면동 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "희망복지 장학금 지원",
-  "verifiedAt": "2026-12-28"
+  "verifiedAt": "2026-12-29"
 }

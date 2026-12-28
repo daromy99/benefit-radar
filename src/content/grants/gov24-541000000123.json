@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 창녕군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,22 +19,38 @@
     "cash",
     "startup"
   ],
-  "documents": [],
+  "documents": [
+    "보조금 신청서, 신규투자 및 고용 내역서, 성실이행각서 각 1부",
+    "개인정보 수집이용 및 제3자 제공, 업체 실태조사, 중소기업 지원사업 통합관리시스템 정보 활용 동의서 1부",
+    "개인정보 이용에 대한 동의서 수급 대상자 개인별 각 1부",
+    "창업지역 및 창업시점 확인서류 (사업자등록증명원 또는 사업자등록증 또는 법인등기 또는 연구소 등록증 등)",
+    "기업현황 확인서류 (중소기업 확인서, 벤처기업 확인서)",
+    "투자 증빙 서류 (세금계산서, 건축물사용승인서, 지급증명 통장사본 등)"
+  ],
   "eligibility": [
     "창업 7년 미만인 사업을 영위하는 관내 중소기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a5778f963ce1ed90",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매년 2월입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "창녕군청 3층 일자리경제과 기업유치팀에 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "창업기업신규고용인력보조금지원",
   "howToApply": [
-    "방문신청"
+    "구비서류를 준비하여 창녕군청 3층 일자리경제과 기업유치팀에 방문하여 신청"
   ],
   "id": "gov24-541000000123",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-28",
+  "lastSeenAt": "2026-12-29",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +69,10 @@
   "sourceId": "541000000123",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 창녕군에서 안내하는 지원사업입니다.",
-    "지원 내용: 신규 투자를 통해 신규 고용창출시 신규 고용인력에 대한 고용보조금 지원",
-    "신청 기간: 매년 2월"
+    "경상남도 창녕군은 창업 7년 미만의 관내 중소기업을 대상으로 신규 고용인력 보조금을 지원합니다.",
+    "신청 기간은 매년 2월이며, 창녕군청 3층 일자리경제과 기업유치팀에 방문하여 신청할 수 있습니다.",
+    "자세한 지원 조건과 최종 선정 여부는 공식 공고를 통해 반드시 확인해야 합니다."
   ],
   "title": "창업 기업 신규 고용인력 보조금 지원",
-  "verifiedAt": "2026-12-28"
+  "verifiedAt": "2026-12-29"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 고령군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,20 +20,35 @@
   ],
   "documents": [],
   "eligibility": [
-    "고령군에 주소를 둔 위탁육묘 농가"
+    "고령군에 주소를 둔 위탁육묘 농가",
+    "관내에 위치하고 육묘업을 등록한 육묘업체에서 구입한 농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "ec57da718c94f652",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매년 2월~3월입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "200원/1상자입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "지원신청서를 작성하여 해당지역 주민센터에 방문하여 신청합니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "위탁육묘농가상토대지원",
   "howToApply": [
-    "방문신청"
+    "지원신청서 작성",
+    "해당지역 주민센터에 방문 신청"
   ],
   "id": "gov24-520000000108",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-28",
+  "lastSeenAt": "2026-12-29",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +67,10 @@
   "sourceId": "520000000108",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 고령군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 고령군에 주소를 둔 위탁육묘 농가 중 관내에 위치하고 육묘업을 등록한 육묘업체에서 구입한 농가에 한하여 상토대 일부(50%정도) 지원",
-    "신청 기간: 매년 2월~3월"
+    "고령군에 주소를 둔 위탁육묘 농가를 대상으로 상토대 일부를 지원합니다.",
+    "관내 위치하며 육묘업을 등록한 육묘업체에서 구입한 경우에 한해 1상자당 200원이 지원됩니다.",
+    "신청은 매년 2월부터 3월 사이에 지원신청서를 작성하여 해당지역 주민센터에 방문하면 됩니다."
   ],
   "title": "위탁 육묘농가 상토대 지원",
-  "verifiedAt": "2026-12-28"
+  "verifiedAt": "2026-12-29"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경기도 광주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "주민등록등본(상세)"
+  ],
   "eligibility": [
     "주민등록표에 기재 되어 있는 3자녀 이상을 양육하는 가정 중 만18세 이하의 자녀가 1명 이상인 가구"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "1f4158ee7c574c76",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매달 1일 ~ 20일에 신청하면 익월 고지부터 감면되며, 21일 ~ 말일에 신청하면 익익월 고지부터 감면됩니다.",
+      "q": "신청 시기에 따라 감면 적용 시기가 어떻게 달라지나요?"
+    },
+    {
+      "a": "매월 사용량에서 10톤에 해당하는 가정용 요금을 감면합니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "다자녀가구감면상하수도",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "정부24 온라인 신청",
+    "방문 신청 (거주지 관할 읍면동 행정복지센터 또는 맑은물사업소 수도과)",
+    "기타 (전화, 우편, FAX)"
   ],
   "id": "gov24-554000000115",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-28",
+  "lastSeenAt": "2026-12-29",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +65,10 @@
   "sourceId": "554000000115",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 광주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 3자녀 이상을 양육하는 가정으로 자녀 중 만 18세 이하의 자녀가 1명 이상인 가구의 경우에는 매월 사용량에서 10톤에 해당하는 가정용 요금 감면",
-    "신청 기간: 매달 1일 ~ 20일: 익월 고지부터 감면, 21일 ~ 말일: 익익월 고지부터 감면"
+    "경기도 광주시에서 3자녀 이상을 양육하는 가정 중 만 18세 이하 자녀가 1명 이상인 가구를 대상으로 상·하수도 요금을 감면합니다.",
+    "매월 사용량에서 10톤에 해당하는 가정용 요금을 감면하며, 신청 기간은 매월 1일~20일 또는 21일~말일에 따라 감면 시기가 다릅니다.",
+    "정부24 온라인 신청 또는 거주지 관할 행정복지센터, 수도과 방문 등을 통해 신청할 수 있습니다."
   ],
   "title": "경기도 광주시 다자녀 가구 감면(상·하수도)",
-  "verifiedAt": "2026-12-28"
+  "verifiedAt": "2026-12-29"
 }

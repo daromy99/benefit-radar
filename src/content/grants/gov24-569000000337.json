@@ -1,10 +1,10 @@
 {
   "agency": "세종특별자치시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,27 @@
   "eligibility": [
     "세종시에 주소와 농지를 두고 농업경영체를 등록한 농업인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "aa6c36ff6c109ca2",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매년 11월~1월 중 접수하며, 필요시 읍면을 통해 추가 접수합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "농지 소재지 읍·면사무소 주민센터에 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "과수채소농가영농자재지원",
   "howToApply": [
-    "방문신청"
+    "농지 소재지 읍·면사무소 주민센터 방문 신청"
   ],
   "id": "gov24-569000000337",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-28",
+  "lastSeenAt": "2026-12-29",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +59,10 @@
   "sourceId": "569000000337",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "세종특별자치시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 세종시에 주소를 두고 농업경영체를 등록한 농업인에게 과수시설채소 영농자재 구매용 체크카드, 과실봉지, 미량요소(연작장해 방지), 배 인공수분용 꽃가루, 드론 활용 과수 인공수정, 포도 비가림시설 비닐 등 지원",
-    "신청 기간: 매년 11월~1월 중 접수, 필요시 읍면을 통해 추가 접수"
+    "세종시에 주소를 두고 농업경영체를 등록한 농업인을 대상으로 영농자재를 지원합니다.",
+    "지원 항목에는 과수시설채소 영농자재 구매용 체크카드, 과실봉지, 미량요소, 배 인공수분용 꽃가루, 드론 활용 과수 인공수정, 포도 비가림시설 비닐 등이 포함됩니다.",
+    "신청은 매년 11월부터 1월 중 접수하며 필요시 읍면을 통해 추가 접수할 수 있습니다."
   ],
   "title": "과수·채소농가 영농자재 지원",
-  "verifiedAt": "2026-12-28"
+  "verifiedAt": "2026-12-29"
 }

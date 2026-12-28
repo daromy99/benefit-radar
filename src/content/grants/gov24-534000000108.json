@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 사천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "4대 이상 가정(본인 또는 배우자의 직계존속과 직계비속을 합하여 4대 이상의 가구원이 실제 거주하면서 동일 주소지로 주민등록이 되어 있는 가정)으로 세대주가 사천시에 3년 이상 주소를 두고 실제 거주하는 가구"
+  "documents": [
+    "신청서",
+    "최고령자의 통장사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "본인 또는 배우자의 직계존속과 직계비속을 합하여 4대 이상의 가구원이 실제 거주하면서 동일 주소지로 주민등록이 되어 있는 가정",
+    "세대주가 사천시에 3년 이상 주소를 두고 실제 거주하는 가구"
+  ],
+  "enrichedHash": "1120ca53ee67f69b",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "1월 또는 8~9월에 신청할 수 있습니다.",
+      "q": "언제 신청할 수 있나요?"
+    },
+    {
+      "a": "주소지 관할 읍면동 행정복지센터에 방문하여 신청할 수 있습니다.",
+      "q": "어디서 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "명절추석설맞이효도수당지원",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 읍면동 행정복지센터 방문 신청"
   ],
   "id": "gov24-534000000108",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-28",
+  "lastSeenAt": "2026-12-29",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "534000000108",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 사천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 4대 이상 가정(본인 또는 배우자의 직계존속과 직계비속을 합하여 4대 이상의 가구원이 실제 거주하면서 동일 주소지로 주민등록이 되어 있는 가정)으로 세대주가 사천시에 3년 이상 주소를 두고 실제 거주하는 가구의 최고령자에게 수당 지급",
-    "신청 기간: 1월/8~9월신청"
+    "경상남도 사천시에서 명절(추석, 설) 맞이 효도수당 지원 사업을 진행합니다.",
+    "4대 이상 가정으로 세대주가 사천시에 3년 이상 주소를 두고 거주하는 가구의 최고령자에게 수당이 지급됩니다.",
+    "신청 기간은 1월 및 8~9월이며, 주소지 관할 읍면동 행정복지센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "명절(추석,설) 맞이 효도수당 지원",
-  "verifiedAt": "2026-12-28"
+  "verifiedAt": "2026-12-29"
 }

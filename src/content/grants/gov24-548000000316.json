@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 합천군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,24 +16,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "농업인 또는 생산자 조직(작목반, 농업법인 등)",
-    "재배희망농가가 농업경영체 등록 경영주이며, 사업예정지가 신청자 농업경영체 등록정보에 등록되어 있어야함",
-    "생산자 조직 : 농업, 농촌 식품산업기본법 시행령 제 4조(생산자단체의 범위)에서 정의된 단체(영농조합법인 등 법인화된 조직) 또는 작목반"
+  "documents": [
+    "신청서 및 농업경영체등록증",
+    "농업단체 증명서",
+    "개인정보 수집 및 이용 동의서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "농업경영체 등록 경영주인 농업인",
+    "사업예정지가 신청자 농업경영체 등록정보에 등록되어 있는 자",
+    "농업, 농촌 식품산업기본법 시행령 제 4조에서 정의된 단체 또는 작목반인 생산자 조직"
+  ],
+  "enrichedHash": "a848a051d4502203",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "접수기관 별 상이합니다.",
+      "q": "신청기간은 언제인가요?"
+    },
+    {
+      "a": "종묘(종근) 또는 종자, 퇴비(유박), 비닐, 부직포, 관수시설, 세척기 및 절단기 등 가공기반, 토양개량제(생석회) 및 유해조수 퇴치를 위한 생산기반 등이 지원됩니다.",
+      "q": "지원 내용에는 어떤 것들이 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "신소득작물재배지원사업",
   "howToApply": [
-    "방문신청"
+    "사업신청기간 준수하여 읍·면사무소 제출"
   ],
   "id": "gov24-548000000316",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-28",
+  "lastSeenAt": "2026-12-29",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +65,10 @@
   "sourceId": "548000000316",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 합천군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원내용",
-    "신청 기간: 접수기관 별 상이"
+    "경상남도 합천군에서 신소득 작물 재배지원 사업을 진행합니다.",
+    "농업인 또는 생산자 조직(작목반, 농업법인 등)을 대상으로 합니다.",
+    "종묘, 퇴비, 가공기반 및 생산기반 등을 지원합니다."
   ],
   "title": "신소득 작물 재배지원 사업",
-  "verifiedAt": "2026-12-28"
+  "verifiedAt": "2026-12-29"
 }

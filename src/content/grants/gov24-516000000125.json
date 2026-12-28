@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 청송군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,7 +16,11 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신청단계 : 신청서(읍면사무소 비치)",
+    "보조사업 대상자 선정후 : 보조금교부신청서, 사업계획서(읍면사무소 비치)",
+    "보조금 청구 : 사업완료확인 및 보조금 청구서 및 증빙자료 (읍면사무소 비치 및 안내)"
+  ],
   "eligibility": [
     "벼 재배규모 일정이상인 농가",
     "공공비축미 대형포대 출하실적이 있는 농가",
@@ -24,18 +28,18 @@
     "벼 육묘 생산농가 및 육묘장",
     "벼 육묘업을 등록한 육묘장"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "def5b9b617a1d0f2",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "고품질쌀생산지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터에 방문 신청"
   ],
   "id": "gov24-516000000125",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-28",
+  "lastSeenAt": "2026-12-29",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +58,10 @@
   "sourceId": "516000000125",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 청송군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 벼병충해방제사업비지원",
-    "신청 기간: 접수기관 별 상이"
+    "경상북도 청송군에서 고품질 쌀 생산을 지원합니다.",
+    "벼병충해방제사업비, 벼육묘상토 및 처리제, 곡물건조기 등을 지원합니다.",
+    "신청 기간은 접수기관 별로 상이합니다."
   ],
   "title": "고품질 쌀 생산 지원",
-  "verifiedAt": "2026-12-28"
+  "verifiedAt": "2026-12-29"
 }

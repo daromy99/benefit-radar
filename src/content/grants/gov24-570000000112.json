@@ -1,10 +1,10 @@
 {
   "agency": "경기도 여주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -23,18 +23,27 @@
   "eligibility": [
     "저소득주민자녀(기초생활수급자, 차상위계층) 중·고등·대학생"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4dd72db05038741e",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "중학생 400,000원, 고등학생 600,000원, 대학생 1,000,000원을 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "10월 말부터 11월 중순까지입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득주민자녀학력향상생활자금지원",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 읍·면·동 행정복지센터 방문 신청"
   ],
   "id": "gov24-570000000112",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-28",
+  "lastSeenAt": "2026-12-29",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +62,10 @@
   "sourceId": "570000000112",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 여주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 저소득주민의 자녀들이 학업에 전념하여 학력 향상을 위해 생활자금을 지원",
-    "신청 기간: 10월 말~ 11월 중순"
+    "경기도 여주시에서 저소득 주민 자녀의 학력 향상을 위한 생활자금을 지원합니다.",
+    "지원 대상은 기초생활수급자 및 차상위계층의 중·고등·대학생입니다.",
+    "주소지 관할 읍·면·동 행정복지센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "저소득 주민 자녀 학력향상 생활자금 지원",
-  "verifiedAt": "2026-12-28"
+  "verifiedAt": "2026-12-29"
 }

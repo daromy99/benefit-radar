@@ -1,10 +1,10 @@
 {
   "agency": "경기도 광주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,23 @@
   "eligibility": [
     "관내 초,중,고등학생 및 학교 밖 청소년"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f4fd7fddb9e70057",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "접수기관 별 상이합니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "학생승마체험지원사업",
   "howToApply": [
-    "기타 온라인신청"
+    "온라인 접수 신청"
   ],
   "id": "gov24-554000000151",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-28",
+  "lastSeenAt": "2026-12-29",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +55,10 @@
   "sourceId": "554000000151",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 광주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 관내 초,중,고등학생 및 학교 밖 청소년",
-    "신청 기간: 접수기관 별 상이"
+    "경기도 광주시에서 학생승마체험 지원사업을 진행합니다.",
+    "관내 초,중,고등학생 및 학교 밖 청소년을 대상으로 합니다.",
+    "신청은 온라인으로 접수하며 기간은 접수기관 별로 다릅니다."
   ],
   "title": "학생승마체험 지원사업",
-  "verifiedAt": "2026-12-28"
+  "verifiedAt": "2026-12-29"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 함안군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,33 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "보조사업 지원 신청서(견적서 1부 포함)"
+  ],
   "eligibility": [
     "관내 축산업 허가(등록)된 농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "87df6fba80c02e5b",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "연말~연초 중 신청시기 별도 공지",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "읍·면사무소에 해당 사업신청서 제출",
+      "q": "어디서 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "축산환경개선지원",
   "howToApply": [
-    "방문신청"
+    "읍·면사무소 방문 신청"
   ],
   "id": "gov24-540000000118",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-28",
+  "lastSeenAt": "2026-12-29",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +61,10 @@
   "sourceId": "540000000118",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 함안군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 구입비",
-    "신청 기간: 연말~연초 중 신청시기 별도 공지"
+    "경상남도 함안군에서 관내 축산업 허가 및 등록 농가를 대상으로 축산 환경 개선 지원사업을 추진합니다.",
+    "신청 기간은 연말에서 연초 중 신청 시기가 별도로 공지될 예정입니다.",
+    "방문 신청을 통해 읍·면사무소에 해당 사업신청서를 제출하면 됩니다."
   ],
   "title": "축산 환경 개선 지원",
-  "verifiedAt": "2026-12-28"
+  "verifiedAt": "2026-12-29"
 }

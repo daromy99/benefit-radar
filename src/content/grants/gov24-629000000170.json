@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,25 +17,29 @@
     "cash",
     "loan"
   ],
-  "documents": [],
+  "documents": [
+    "주민등록초본",
+    "가족관계증명서",
+    "학교 관련 서류 등"
+  ],
   "eligibility": [
-    "지원대상",
     "본인 또는 직계존속이 1년이상 전남광주통합특별시에 주민등록이 되어있는 자",
     "대학교 및 대학원 재학, 휴학생 및 졸업 후 5년 이내의 졸업생",
     "전남광주통합특별시 소재 대학교 및 대학원"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "094f7a1554abec30",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "대학생등학자금대출이자지원",
   "howToApply": [
-    "기타 온라인신청"
+    "상/하반기 학자금대출 이자지원 공고 확인",
+    "광주청년통합플랫폼(https://youth.gwangju.go.kr/)에서 온라인 신청"
   ],
   "id": "gov24-629000000170",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-28",
+  "lastSeenAt": "2026-12-29",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -55,10 +59,10 @@
   "sourceId": "629000000170",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상",
-    "신청 기간: 상/하반기 학자금대출 이자지원 공고후 신청 가능"
+    "대학생 등 학자금 대출이자 지원 사업입니다.",
+    "본인 또는 직계존속이 1년 이상 전남광주통합특별시에 주민등록이 되어 있는 자를 대상으로 합니다.",
+    "광주청년통합플랫폼을 통해 온라인으로 신청할 수 있습니다."
   ],
   "title": "대학생 등 학자금 대출이자 지원",
-  "verifiedAt": "2026-12-28"
+  "verifiedAt": "2026-12-29"
 }

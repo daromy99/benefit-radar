@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 사천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,22 +18,32 @@
   ],
   "documents": [],
   "eligibility": [
-    "지급대상 : 기초생활보장수급자(생계, 의료급여 대상자) 중 중·고·대학교 재학생",
-    "일반장학생 : 중학생, 고등학생, 대학생 중 성적 해당자",
-    "특별장학생 : 중·고등학생 중 소년소녀가장, 학교 내외의 학업 및 실기대회 입상자"
+    "기초생활보장수급자(생계, 의료급여 대상자) 중 중·고·대학교 재학생",
+    "일반장학생: 중학생, 고등학생, 대학생 중 성적 해당자",
+    "특별장학생: 중·고등학생 중 소년소녀가장, 학교 내외의 학업 및 실기대회 입상자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "3c3589fc72a1c93d",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "9월~11월(미정)입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "중학생 40만원, 고등학생 60만원, 대학생 120만원입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "기초생활보장수급자장학금지원",
   "howToApply": [
-    "방문신청"
+    "(중·고등학생) 해당학교를 거쳐 읍면동행정복지센터를 통해 시로 신청",
+    "(대학생) 신청인이 직접 읍면동행정복지센터를 통해 시로 신청"
   ],
   "id": "gov24-534000000121",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-28",
+  "lastSeenAt": "2026-12-29",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +62,10 @@
   "sourceId": "534000000121",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 사천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 장학금 지원",
-    "신청 기간: 9월~11월(미정)"
+    "경상남도 사천시에서 기초생활보장수급자 학생들을 위한 장학금을 지원합니다.",
+    "지원 대상은 생계 및 의료급여 대상자인 중·고·대학교 재학생입니다.",
+    "중학생 40만원, 고등학생 60만원, 대학생 120만원의 장학금이 지원됩니다."
   ],
   "title": "기초생활보장수급자 장학금 지원",
-  "verifiedAt": "2026-12-28"
+  "verifiedAt": "2026-12-29"
 }

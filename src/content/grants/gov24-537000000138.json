@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 거제시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,21 +18,33 @@
   ],
   "documents": [],
   "eligibility": [
-    "지원대상: 7월 10일 현재 근무하고 있는 보육교직원",
-    "지원금액: 1인 50천원"
+    "7월 10일 현재 근무하고 있는 보육교직원"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "18655df7c3f68795",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "1인당 5만원(50천원)입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "7월 10일까지 신청해야 합니다.",
+      "q": "신청은 언제까지 해야 하나요?"
+    },
+    {
+      "a": "보육통합정보시스템에서 어린이집(원장)이 온라인으로 신청합니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "보육교직원여름휴가비지원",
   "howToApply": [
-    "기타 온라인신청"
+    "보육통합정보시스템(https://cpms.childcare.go.kr/index3.jsp)을 통해 어린이집(원장)이 온라인 신청"
   ],
   "id": "gov24-537000000138",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-28",
+  "lastSeenAt": "2026-12-29",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +63,10 @@
   "sourceId": "537000000138",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 거제시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 보육교직원의 처우개선을 위해 여름휴가비 1인당 5만원 지원",
-    "신청 기간: 7월 10일까지 신청"
+    "경상남도 거제시에서 보육교직원의 처우개선을 위해 여름휴가비를 지원합니다.",
+    "지원 금액은 1인당 5만원(50천원)입니다.",
+    "신청 기간은 7월 10일까지입니다."
   ],
   "title": "보육교직원 여름휴가비 지원",
-  "verifiedAt": "2026-12-28"
+  "verifiedAt": "2026-12-29"
 }

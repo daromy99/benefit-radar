@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 봉화군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,40 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "보조금교부 신청서 및 사업계획서",
+    "마을 공동이용 약정서",
+    "보조사업 완료실적 보고서 및 사업완료 확인서",
+    "지원사업 관리대장",
+    "보조금 지불위임장",
+    "사후봉사이행 서약서",
+    "농업기계 구입 보조지원 대상자 확인서",
+    "농업기계 보조사업 사후관리 대장"
+  ],
   "eligibility": [
     "농어업경영체 육성 및 지원에 관한 법률에 따라 경영정보를 등록한 관내 벼 재배농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "9f2c64fadb88bda1",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매년 2~3월입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "이앙기 부착형 측조시비기(사업비 5백만원), 로타베이터(사업비 10백만원), 대형저울(사업비 2백만원)을 지원하며 모두 보조 50%, 자부담 50%입니다.",
+      "q": "지원되는 농기계 종류와 비용 부담은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "벼재배농가특화농기계지원",
   "howToApply": [
-    "방문신청"
+    "관할 읍·면사무소 방문 신청"
   ],
   "id": "gov24-524000000122",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-28",
+  "lastSeenAt": "2026-12-29",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +68,10 @@
   "sourceId": "524000000122",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 봉화군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 이앙기 부착형 측조시비기 및 로타베이터 지원 ",
-    "신청 기간: 매년 2~3월"
+    "경상북도 봉화군에서 벼 재배농가를 위한 특화 농기계 지원사업을 매년 2~3월에 진행합니다.",
+    "이앙기 부착형 측조시비기, 로타베이터, 대형저울을 지원하며 사업비의 50%는 보조, 50%는 자부담입니다.",
+    "농어업경영체 경영정보를 등록한 관내 벼 재배농가가 대상이며 관할 읍·면사무소에 방문하여 신청합니다."
   ],
   "title": "벼 재배농가 특화 농기계 지원",
-  "verifiedAt": "2026-12-28"
+  "verifiedAt": "2026-12-29"
 }

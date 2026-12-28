@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-29",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "광주 거주하는 19~39세 미취업 청년 중 기준 중위소득(건강보험료 기준) 150% 이하 가구원"
+  "documents": [
+    "지원신청서 1부",
+    "구직활동계획서 1부",
+    "최종학교 졸업증명서 또는 제적증명서 1부",
+    "주민등록표 등본 1부",
+    "가족관계증명서 1부",
+    "건강보험자격확인(통보)서 1부",
+    "건강보험료 납부확인서 1부",
+    "개인정보 수집ㆍ이용ㆍ제공 및 고유식별정보 처리에 관한 동의서 1부",
+    "건강보험자격득실확인서 1부",
+    "근로계약서 1부",
+    "휴.폐업증명서 1부",
+    "주민등록표 초본 1부"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "광주 거주하는 19~39세 미취업 청년",
+    "기준 중위소득 150% 이하 가구원 (건강보험료 기준)"
+  ],
+  "enrichedHash": "4e1e82f47e84715c",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "광주청년구직활동수당지원사업",
   "howToApply": [
-    "기타 온라인신청"
+    "광주청년통합플랫폼 홈페이지 신청",
+    "신청 -> 대상자 선정 -> 구직활동계획서에 따른 구직활동 이행시 구직수당 지급 및 프로그램 지원"
   ],
   "id": "gov24-629000000149",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-28",
+  "lastSeenAt": "2026-12-29",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +68,10 @@
   "sourceId": "629000000149",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상 : 광주 거주하는 19~39세 미취업청년, 기준 중위소득 150% 이하 가구원(건강보험료 기준)",
-    "신청 기간: 대상자 선정 공고 접수 기간"
+    "광주 거주하는 19~39세 미취업 청년 중 기준 중위소득 150% 이하 가구원을 지원합니다.",
+    "월 50만원씩 6개월간 최대 300만원 및 구직역량강화 프로그램을 지원합니다.",
+    "광주청년통합플랫폼 홈페이지에서 온라인으로 신청할 수 있습니다."
   ],
   "title": "광주청년구직활동수당 지원사업",
-  "verifiedAt": "2026-12-28"
+  "verifiedAt": "2026-12-29"
 }
