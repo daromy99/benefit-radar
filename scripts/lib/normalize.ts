@@ -31,9 +31,34 @@ export function splitLines(text: string, limit = 12): string[] {
 
 const DATE_RE = /(20\d{2})\s*[.\-/년]\s*(\d{1,2})\s*[.\-/월]\s*(\d{1,2})|(?<!\d)(20\d{2})(\d{2})(\d{2})(?!\d)/g;
 
+// 두 자리 연도(20YY 보정) 날짜 표기. 왼쪽부터 토큰 단위로 읽어 기존 4자리 연도 날짜·YYYYMMDD를
+// 먼저 통째로 소비한다('2026. 11. 30. 23:59'의 '11. 30. 23' 같은 조각을 두 자리 연도로 오인 방지).
+// - 아포스트로피로 연도임을 밝힌 형태: '26.7.1. / ’25. 12. 29. / '26년 7월 1일
+// - 따옴표 없이 점으로 구분한 전체 날짜: 26.9.1. (20~39년만 허용해 조항·버전 번호와 구분)
+const DATED_TOKEN_RE =
+  /(?:20\d{2})\s*[.\-/년]\s*\d{1,2}\s*[.\-/월]\s*\d{1,2}|(?<!\d)20\d{2}\d{2}\d{2}(?!\d)|['’‘ʼ]\s*(\d{2})\s*[.\-/]\s*(\d{1,2})\s*[.\-/]\s*(\d{1,2})(?!\d)|['’‘ʼ]\s*(\d{2})\s*년\s*(\d{1,2})\s*월\s*(\d{1,2})\s*일|(?<![\d.'’‘ʼ])((?:2\d|3\d))\s*\.\s*(\d{1,2})\s*\.\s*(\d{1,2})(?!\d)/g;
+
+// '2026. 3. 3. ~ 4. 6.'처럼 종료일이 월.일만 쓴 기간은 시작일의 연도를 물려준다(연말을 넘으면 +1년).
+const RANGE_END_RE =
+  /(20\d{2})\s*[.\-/]\s*(\d{1,2})\s*[.\-/]\s*(\d{1,2})\.?\s*(?:\([^)]{1,4}\))?\s*[~∼～]\s*(\d{1,2})\s*\.\s*(\d{1,2})(?!\d)/g;
+
+/** 추출용 사본에서 두 자리 연도를 4자리(20YY)로 펼치고, 연도 없는 종료일에 시작 연도를 채운다. */
+function expandShortYearDates(text: string): string {
+  const expanded = text.replace(DATED_TOKEN_RE, (m, qy, qm, qd, ny, nm, nd, by, bm, bd) => {
+    if (qy) return `20${qy}.${qm}.${qd}`;
+    if (ny) return `20${ny}.${nm}.${nd}`;
+    if (by) return `20${by}.${bm}.${bd}`;
+    return m;
+  });
+  return expanded.replace(RANGE_END_RE, (_m, sy, sm, sd, em, ed) => {
+    const rollsOver = Number(em) * 100 + Number(ed) < Number(sm) * 100 + Number(sd);
+    return `${sy}.${sm}.${sd} ~ ${rollsOver ? Number(sy) + 1 : sy}.${em}.${ed}`;
+  });
+}
+
 export function extractDates(text: string): string[] {
   const out: string[] = [];
-  for (const m of text.matchAll(DATE_RE)) {
+  for (const m of expandShortYearDates(text).matchAll(DATE_RE)) {
     const [y, mo, d] = m[1] ? [m[1], m[2], m[3]] : [m[4], m[5], m[6]];
     const ymd = `${y}-${mo.padStart(2, '0')}-${d.padStart(2, '0')}`;
     if (isValidYmd(ymd)) out.push(ymd);

@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { groupKey, normalizeTitle, seriesKey } from '../scripts/lib/dedup';
-import { mapAudiences, mapBenefitTypes, mapRegions, parseAmount, parsePeriod, splitLines, stripHtml } from '../scripts/lib/normalize';
+import { extractDates, mapAudiences, mapBenefitTypes, mapRegions, parseAmount, parsePeriod, splitLines, stripHtml } from '../scripts/lib/normalize';
 
 describe('parsePeriod', () => {
   it('날짜 범위 (여러 표기)', () => {
@@ -22,6 +22,43 @@ describe('parsePeriod', () => {
     expect(parsePeriod('2026.12.31까지')).toMatchObject({ kind: 'fixed', startDate: null, endDate: '2026-12-31' });
     expect(parsePeriod('2026.12.01부터')).toMatchObject({ kind: 'fixed', startDate: '2026-12-01', endDate: null });
     expect(parsePeriod('2026.02.30 ~ 2026.03.10')).toMatchObject({ kind: 'fixed', endDate: '2026-03-10' });
+  });
+});
+
+describe('parsePeriod — 두 자리 연도 표기', () => {
+  it('아포스트로피 두 자리 연도(20YY 보정)와 연도 없는 종료일', () => {
+    expect(parsePeriod("'26.7.1.~12.31.(하반기)")).toMatchObject({ kind: 'fixed', startDate: '2026-07-01', endDate: '2026-12-31' });
+    expect(parsePeriod('’25.12.29.~ ’26.1.28.')).toMatchObject({ kind: 'fixed', startDate: '2025-12-29', endDate: '2026-01-28' });
+    expect(parsePeriod("(1차) '25.2.24.~3.7.  (2차) '25.7.10.~7.18.")).toMatchObject({ kind: 'fixed', startDate: '2025-02-24', endDate: '2025-03-07' });
+    expect(parsePeriod("'26. 2. 9. ~ 12. 31.(예산소진시 마감)")).toMatchObject({ kind: 'fixed', startDate: '2026-02-09', endDate: '2026-12-31' });
+    expect(parsePeriod('’25. 7. 21.  ~ \'25. 11. 21')).toMatchObject({ kind: 'fixed', startDate: '2025-07-21', endDate: '2025-11-21' });
+  });
+  it('요일 괄호·따옴표 없는 두 자리 연도·한 학기 구분 표기', () => {
+    expect(parsePeriod("'26. 2. 25.(수) ~ 6. 30.(화) / (2차) '26. 8. 10.(월) ~ 11.30.(월)")).toMatchObject({
+      kind: 'fixed', startDate: '2026-02-25', endDate: '2026-06-30',
+    });
+    expect(parsePeriod("2026-1학기: '26. 2. 25.(수) ~ 3. 12.(목), 2026-2학기: '26. 8. 26.(수) ~ 9. 10.(목)")).toMatchObject({
+      kind: 'fixed', startDate: '2026-02-25', endDate: '2026-03-12',
+    });
+    expect(parsePeriod('26.9.1.~26.9.18.')).toMatchObject({ kind: 'fixed', startDate: '2026-09-01', endDate: '2026-09-18' });
+    expect(parsePeriod('26.1.29. ~ 2.13.')).toMatchObject({ kind: 'fixed', startDate: '2026-01-29', endDate: '2026-02-13' });
+    expect(parsePeriod('상반기 공고(~26. 2. 4.)')).toMatchObject({ kind: 'fixed', startDate: null, endDate: '2026-02-04' });
+    expect(parsePeriod("'26년 7월 1일 ~ '26년 12월 31일")).toMatchObject({ kind: 'fixed', startDate: '2026-07-01', endDate: '2026-12-31' });
+  });
+  it('연도 없는 종료일은 시작 연도를 물려받고 연말을 넘으면 이듬해로 본다', () => {
+    expect(parsePeriod('2026. 8. 3.(월) ~ 9. 4.(금)')).toMatchObject({ kind: 'fixed', startDate: '2026-08-03', endDate: '2026-09-04' });
+    expect(parsePeriod('2025.12.20. ~ 1. 5.')).toMatchObject({ kind: 'fixed', startDate: '2025-12-20', endDate: '2026-01-05' });
+  });
+  it('오탐 방지: 금액·전화번호·조항 번호·시각·월만 있는 표기는 날짜로 보지 않는다', () => {
+    expect(parsePeriod('최대 1.5억원 (연 2.5%)')).toMatchObject({ kind: 'unknown' });
+    expect(parsePeriod('문의 010.1234.5678 / 02-1234-5678')).toMatchObject({ kind: 'unknown' });
+    expect(parsePeriod('제10.2.3조 제1.2.3항')).toMatchObject({ kind: 'unknown' });
+    expect(parsePeriod('10.2.3.')).toMatchObject({ kind: 'unknown' });
+    expect(parsePeriod('2026. 11. 30. 23:59')).toMatchObject({ kind: 'fixed', startDate: null, endDate: '2026-11-30' });
+    expect(extractDates('2026. 11. 30. 23:59')).toEqual(['2026-11-30']);
+    expect(parsePeriod("연간 4회('26. 1월, 4월, 상세일 공고문 참조)")).toMatchObject({ kind: 'unknown' });
+    expect(parsePeriod("'26.1월 ~ 예산 소진 시까지")).toMatchObject({ kind: 'budget' });
+    expect(parsePeriod("'25.1월중")).toMatchObject({ kind: 'unknown' });
   });
 });
 
