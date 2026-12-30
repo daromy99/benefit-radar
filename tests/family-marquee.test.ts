@@ -39,12 +39,21 @@ describe('패밀리 마퀴 — 푸터 위 도도넥스트 무료 도구 띠', ()
     expect(src).toContain('tabindex={silent ? -1 : undefined}');
   });
 
-  it('애니메이션: CSS @keyframes 만 쓰고, hover·focus 멈춤과 reduced-motion 대체를 둔다', () => {
+  it('애니메이션: CSS @keyframes 만 쓰고, 마우스 호버·키보드 포커스에만 멈추고, 손으로 밀 수 있고, reduced-motion 대체를 둔다', () => {
     expect(src).toContain('@keyframes family-marquee-scroll');
     expect(src).toContain('animation: family-marquee-scroll');
-    expect(src).toContain('.family-marquee:hover .family-marquee__track');
-    expect(src).toContain('.family-marquee:focus-within .family-marquee__track');
-    expect(src).toContain('animation-play-state: paused');
+    // 터치 탭 뒤에는 :hover·:focus-within 이 남으므로, 멈춤은 마우스 호버·키보드 포커스에만 건다
+    const pause = src.match(/@media \(hover: hover\) and \(pointer: fine\) \{[\s\S]*?\n\s*\}\n\s*\}/)?.[0] ?? '';
+    expect(pause).toContain('.family-marquee:hover .family-marquee__group');
+    expect(pause).toContain('.family-marquee:has(:focus-visible) .family-marquee__group');
+    expect(pause.match(/animation-play-state: paused/g)).toHaveLength(2);
+    expect(src.match(/animation-play-state: paused/g)).toHaveLength(2);
+    expect(src).not.toContain('.family-marquee:focus-within');
+    // 손가락으로 옆으로 밀 수 있고(스크롤바는 숨김), 스크롤 범위는 흐름과 무관하게 고정된다
+    expect(src).toContain('overflow-x: auto;');
+    expect(src).toContain('scrollbar-width: none;');
+    expect(src).toContain('::-webkit-scrollbar');
+    expect(src).toContain('overflow: clip;');
     expect(src).toContain('@media (prefers-reduced-motion: reduce)');
     expect(src).toContain('animation: none');
     expect(src).toContain('flex-wrap: wrap');
