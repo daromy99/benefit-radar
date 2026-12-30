@@ -1,10 +1,10 @@
 {
   "agency": "경기도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,22 +19,42 @@
     "cash",
     "loan"
   ],
-  "documents": [],
-  "eligibility": [
-    "도내에 본사 또는 사업장이 있는 중소기업, 소상공인"
+  "documents": [
+    "신청서 및 사업계획서",
+    "사업자등록증 사본",
+    "최근 3개년 재무제표 및 당해년도 부가세 신고서",
+    "주주명부 사본",
+    "법인등기사항전부증명서(해당시)",
+    "국세 및 지방세 납세증명서",
+    "사업장 산업재해율 조회 결과",
+    "자금별 기타 해당 서류 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "도내에 본사 또는 사업장이 있는 중소기업",
+    "도내에 본사 또는 사업장이 있는 소상공인"
+  ],
+  "enrichedHash": "9383c76c801a52c0",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "자금별 상이합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "기금융자(금리 2.9%) 및 이차보전금(이차보전율 0.3%~2.0%)을 지원합니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "중소기업육성자금지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "방문신청 : 경기신용보증재단 영업점",
+    "온라인신청 : 경기도중소기업육성자금 지원 서비스(https://g-money.gg.go.kr/)"
   ],
   "id": "gov24-641000000690",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-29",
+  "lastSeenAt": "2026-12-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +73,10 @@
   "sourceId": "641000000690",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도에서 안내하는 지원사업입니다.",
-    "지원 내용: 기금융자(금리 2.9%) 및 이차보전금(이차보전율 0.3%~2.0%) 지원",
-    "신청 기간: 자금별상이"
+    "경기도 내 중소기업과 소상공인을 대상으로 기금융자 및 이차보전금을 지원합니다.",
+    "운전자금과 창업및경쟁력강화자금 등의 융자를 지원합니다.",
+    "방문신청 또는 온라인신청을 통해 접수할 수 있습니다."
   ],
   "title": "경기도 중소기업육성자금 지원",
-  "verifiedAt": "2026-12-29"
+  "verifiedAt": "2026-12-30"
 }

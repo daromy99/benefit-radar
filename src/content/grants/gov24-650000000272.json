@@ -1,10 +1,10 @@
 {
   "agency": "제주특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "향토재래귤 보존 관리를 위한 약제구입비 지원 구비서류(보호수 지정 관리 대상자에 한함): 신청서, 통장사본, 개인정보제공 동의서 각 1부"
+  ],
   "eligibility": [
     "향토재래귤 재배 및 관리농가",
     "감귤원 원지정비완료농가(최근 3년)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f97f9c5997f565a8",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "고품질감귤생산지원원지정비생산자재지원및향토재래귤지원",
   "howToApply": [
-    "방문신청"
+    "주민센터: 신청 소재지 읍면동사무소 방문신청",
+    "시청: 감귤유통과 감귤팀 방문신청"
   ],
   "id": "gov24-650000000272",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-29",
+  "lastSeenAt": "2026-12-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +54,10 @@
   "sourceId": "650000000272",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "제주특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 향토재래귤 관리 농가에 약제구입비 지원",
-    "신청 기간: 접수기관 별 상이"
+    "제주특별자치도에서 향토재래귤 및 원지정비 완료 농가를 지원합니다.",
+    "향토재래귤 관리 농가에는 약제구입비를, 감귤원 원지정비 농가에는 생산자재비를 지원합니다.",
+    "신청은 접수기관별로 상이하며, 소재지 읍면동사무소 또는 시청 감귤유통과 감귤팀에 방문하여 접수할 수 있습니다."
   ],
   "title": "고품질 감귤 생산지원(원지정비 생산자재 지원 및 향토재래귤 지원)",
-  "verifiedAt": "2026-12-29"
+  "verifiedAt": "2026-12-30"
 }

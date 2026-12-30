@@ -1,10 +1,10 @@
 {
   "agency": "고용노동부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "개별연장급여 신청서",
+    "실업인정신청서",
+    "재산세 과세증명서, 전ㆍ월세계약서, 무료임대주택 확인서, 원천징수 영수증, 회사 급여명세서 사본 등 본인.배우자의 재산규모를 확인할 수 있는 자료 1부"
+  ],
   "eligibility": [
     "취업이 특히 곤란하고 생활이 어려운 수급자로서 대통령령으로 정하는 요건(시행령 제 73조 제1항 각 호)을 모두 충족하는 수급자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "8269f742cb1f4549",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "개별연장급여",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "수급기간 내에 가까운 고용센터 방문 또는 온라인 신청",
+    "심의 후 연장 여부 결정"
   ],
   "id": "gov24-999000000002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-29",
+  "lastSeenAt": "2026-12-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +55,10 @@
   "sourceId": "999000000002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "고용노동부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 구직급여일액의 70%를 최대 60일간 연장하여 지급",
-    "신청 기간: 정확한 날짜는 개인별 수급기간에 따라 달라짐"
+    "구직급여일액의 70%를 최대 60일간 연장하여 지급하는 지원사업입니다.",
+    "취업이 특히 곤란하고 생활이 어려운 수급자로서 대통령령으로 정하는 요건을 모두 충족하는 수급자가 대상입니다.",
+    "신청기간은 개인별 수급기간에 따라 달라지며, 수급기간 내에 고용센터 방문 또는 온라인으로 신청합니다."
   ],
   "title": "개별연장급여",
-  "verifiedAt": "2026-12-29"
+  "verifiedAt": "2026-12-30"
 }

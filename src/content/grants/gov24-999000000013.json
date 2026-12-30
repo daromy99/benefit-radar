@@ -1,10 +1,10 @@
 {
   "agency": "교육부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,34 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "직업계고 및 일반고 직업교육위탁과정(6개월) 3학년 중 중소/중견기업에 취업한 자"
+  "documents": [
+    "수혜약정서등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "직업계고 및 일반고 직업교육위탁과정(6개월) 3학년 중 중소/중견기업에 취업한 자",
+    "지원 대상 중 심사를 통해 선착순 지급"
+  ],
+  "enrichedHash": "de51e33dabcac872",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "학생 1인당 총 500만원을 지원하며, 3개월 재직 시 2백만원, 추가 9개월 재직 시 3백만원이 후지급됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "2024년 5~6월, 9~12월입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "고교취업연계장려금",
   "howToApply": [
-    "기타 온라인신청"
+    "한국장학재단 홈페이지에서 신청"
   ],
   "id": "gov24-999000000013",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-29",
+  "lastSeenAt": "2026-12-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +62,10 @@
   "sourceId": "999000000013",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "교육부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 학생 1인당 총 500만원 지원(3개월 재직 시 2백만원, 추가 9개월 재직 시 3백만원 후지급)",
-    "신청 기간: 2024년 5~6월, 9~12월"
+    "교육부에서 주관하는 고교 취업연계 장려금 사업입니다.",
+    "직업계고 및 일반고 직업교육위탁과정 3학년 중 중소·중견기업 취업자를 대상으로 합니다.",
+    "학생 1인당 총 500만 원을 지원하며, 한국장학재단 홈페이지에서 신청할 수 있습니다."
   ],
   "title": "고교 취업연계 장려금",
-  "verifiedAt": "2026-12-29"
+  "verifiedAt": "2026-12-30"
 }

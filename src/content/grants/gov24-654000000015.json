@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,22 +19,27 @@
     "cash",
     "loan"
   ],
-  "documents": [],
+  "documents": [
+    "창업 및 경쟁력 강화자금: 신청서 및 개인정보 제공 활용 동의서, 사업계획서, 사업자등록증 및 공장등록증명서 사본, 중소기업 확인서, 최근 2개년도 결산 재무제표, 자금신청 증빙자료, 국세 및 지방세 완납증명서 등",
+    "벤처기업 육성자금: 신청서 및 개인정보 제공 활용 동의서, 사업계획서, 사업자등록증 및 공장등록증, 최근 1년간 재무재표, 중소기업 확인서, 시설자금 신청 증빙서류, 벤처기업확인서 등",
+    "경영안정자금: 신청서 및 개인정보 제공 활용 동의서, 사업계획서, 사업자등록증, 공장등록증명서, 중소기업확인서, 최근 2개년도 재무재표, 경영안정자금 평가지원 동의서 등"
+  ],
   "eligibility": [
     "전북특별자치도 중소기업 육성기금 설치 및 운용 조례 제 10조 및 동 조례 시행규칙 제8조에 해당하는 도내 소재 중소기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "238e279f81896bfd",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "중소기업육성자금융자지원",
   "howToApply": [
-    "기타 온라인신청"
+    "온라인 자금신청",
+    "융자종류별 신청"
   ],
   "id": "gov24-654000000015",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-29",
+  "lastSeenAt": "2026-12-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +58,10 @@
   "sourceId": "654000000015",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: 중소기업육성자금을 활용한 기금 융자 및 이차보전 지원",
-    "신청 기간: 분기별 접수(매년 접수기간 변동될 수 있음)"
+    "전북특별자치도에서 중소기업 육성자금 융자 및 이차보전을 지원합니다.",
+    "신청 기간은 분기별 접수이며, 매년 접수 기간이 변동될 수 있습니다.",
+    "지원 대상은 전북특별자치도 내 소재 중소기업입니다."
   ],
   "title": "중소기업 육성자금 융자 지원",
-  "verifiedAt": "2026-12-29"
+  "verifiedAt": "2026-12-30"
 }

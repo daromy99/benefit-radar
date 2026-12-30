@@ -1,10 +1,10 @@
 {
   "agency": "경기도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,29 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "사업신청서",
+    "개인정보 수집 및 이용 동의서",
+    "사업자등록증",
+    "납세증명서",
+    "재무제표 등"
+  ],
   "eligibility": [
     "스타기업: 3년 이상 도내 기업, 매출액 50억 원 이상 700억 원 미만 등",
     "글로벌강소기업: 수출액 500만 달러 이상 중소기업으로 중소벤처기업부 선정 기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5eed8549729b2dda",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지방강소기업육성프로젝트",
   "howToApply": [
-    "기타 온라인신청"
+    "온라인 신청"
   ],
   "id": "gov24-641000000833",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-29",
+  "lastSeenAt": "2026-12-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +59,10 @@
   "sourceId": "641000000833",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 스타기업",
-    "신청 기간: 매년 1분기 예정"
+    "경기도의 지방 강소기업육성 프로젝트 공고입니다.",
+    "스타기업과 글로벌강소기업을 대상으로 제품 혁신 및 시장개척 등을 지원합니다.",
+    "신청은 매년 1분기 예정이며 온라인으로 접수합니다."
   ],
   "title": "지방 강소기업육성 프로젝트",
-  "verifiedAt": "2026-12-29"
+  "verifiedAt": "2026-12-30"
 }

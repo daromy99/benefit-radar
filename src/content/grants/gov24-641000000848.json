@@ -1,10 +1,10 @@
 {
   "agency": "경기도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,40 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "경기도 단위로 중소기업 회원사가 등록된 사업자로서, 등록된 사업자 주소가 경기도인 비영리 경제단체(협회, 연합회 등)",
-    "※ 경제단체는 각각 개별 사업자로 등록되어야 하며, 기업은 신청대상이 아님."
+  "documents": [
+    "사업신청서",
+    "사업계획서",
+    "단체소개서"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "eligibility": [
+    "경기도 단위로 중소기업 회원사가 등록된 사업자",
+    "등록된 사업자 주소가 경기도인 비영리 경제단체(협회, 연합회 등)",
+    "각 경제단체는 각각 개별 사업자로 등록되어야 함"
+  ],
+  "enrichedHash": "c820ca1d6ae91320",
+  "exclusions": [
+    "기업은 신청대상이 아님"
+  ],
+  "faq": [
+    {
+      "a": "기업은 신청대상이 아니며, 경기도 내 비영리 경제단체가 대상입니다.",
+      "q": "개인 기업도 신청할 수 있나요?"
+    },
+    {
+      "a": "경기도 수원시 영통구 광교로 107 1층, 경기도경제과학진흥원 본관동 기업성장팀으로 방문 또는 우편 접수할 수 있습니다.",
+      "q": "어디로 방문 접수하면 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "경제단체우수프로그램지원",
   "howToApply": [
-    "기타 온라인신청||직접입력"
+    "경기기업비서(www.egbiz.or.kr) 신청",
+    "담당자 이메일(매년 2월 공고문 참조) 또는 방문, 우편 접수"
   ],
   "id": "gov24-641000000848",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-29",
+  "lastSeenAt": "2026-12-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +70,10 @@
   "sourceId": "641000000848",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도에서 안내하는 지원사업입니다.",
-    "지원 내용: 각 경제단체에서 자체역량을 활용하여 지역경제 활성화에 기여할 수 있는 기업지원 사업을 발굴 및 공모하면 심의를 통해 선정하여 사업비 지원",
-    "신청 기간: 매년 2월 사업공고일부터~ 접수마감일까지"
+    "경기도 내 비영리 경제단체를 대상으로 지역경제 활성화 기업지원 사업비를 지원합니다.",
+    "매년 2월 사업공고일부터 접수마감일까지 신청을 받습니다.",
+    "경기기업비서 홈페이지, 이메일, 방문 또는 우편을 통해 접수할 수 있습니다."
   ],
   "title": "경제단체 우수프로그램 지원",
-  "verifiedAt": "2026-12-29"
+  "verifiedAt": "2026-12-30"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,22 +17,34 @@
     "cash",
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "특수교육대상자 방과후 신청서",
+    "개인정보 수집이용동의서 등"
+  ],
   "eligibility": [
     "특수학교 유치원에 취원하는 특수교육대상유아"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e247b474d57a2233",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "3월초입니다.",
+      "q": "신청 시기는 언제인가요?"
+    },
+    {
+      "a": "내부강사는 시간당 30,000원, 외부강사는 시간당 40,000원입니다.",
+      "q": "강사비 지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "공립유치원특수교육대상자방과후지원",
   "howToApply": [
-    "방문신청"
+    "학부모가 학교로 방문하여 신청서 및 제출서류 제출"
   ],
   "id": "gov24-724000000001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-29",
+  "lastSeenAt": "2026-12-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +63,10 @@
   "sourceId": "724000000001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 1인당 방과후 강사비 지원",
-    "신청 기간: 3월초"
+    "대구광역시교육청에서 공립유치원 특수교육대상자 방과후 지원 사업을 진행합니다.",
+    "지원대상은 특수학교 유치원에 취원하는 특수교육대상유아입니다.",
+    "1인당 방과후 강사비로 내부강사 시간당 30,000원, 외부강사 시간당 40,000원을 지원합니다."
   ],
   "title": "공립유치원 특수교육대상자 방과후 지원",
-  "verifiedAt": "2026-12-29"
+  "verifiedAt": "2026-12-30"
 }

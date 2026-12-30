@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,22 +20,35 @@
     "cash",
     "housing"
   ],
-  "documents": [],
+  "documents": [
+    "청년 취업자 주거비 지원 사업신청서",
+    "개인정보 수집 및 이용 동의서",
+    "사회보장급여 제공(변경) 신청서",
+    "소득재산 신고서",
+    "가족관계증명서(상세)",
+    "배우자의 가족관계증명서(상세)",
+    "주민등록등본",
+    "주민등록초본",
+    "노동확인 서류(노동자), 사업자등록증명원 및 부가가치세 증명원(사업자)",
+    "본인신용정보조회서",
+    "전세 또는 월세 임대차계약서 사본",
+    "전세금 또는 월 임대료 납부확인서"
+  ],
   "eligibility": [
     "도내 거주 18세~45세 청년 노동자 및 사업자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e7b4b13548f1577c",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청년취업자주거비지원",
   "howToApply": [
-    "방문신청"
+    "주민등록 소재지 읍면동 주민센터 방문 신청"
   ],
   "id": "gov24-646000000136",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-29",
+  "lastSeenAt": "2026-12-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -55,10 +68,10 @@
   "sourceId": "646000000136",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 청년 노동자 및 사업자에게 월 20만원 지원(최대 12개월)",
-    "신청 기간: 사업공고에 따른 신청"
+    "전남광주통합특별시에서 청년 노동자 및 사업자에게 주거비를 지원합니다.",
+    "도내 거주하는 18세부터 45세까지의 청년 노동자 및 사업자가 대상입니다.",
+    "월 20만 원씩 최대 12개월 동안 지원합니다."
   ],
   "title": "청년 취업자 주거비 지원",
-  "verifiedAt": "2026-12-29"
+  "verifiedAt": "2026-12-30"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "충청남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신청서",
+    "사업계획서",
+    "각종 증빙서류 등"
+  ],
   "eligibility": [
+    "충남에 정착을 희망하는 만 18세~45세 미만 신규 창업 청년농(신청일 기준)",
     "영농기반이 부족한 신규 창업 청년농업인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4c6a2174748ef535",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청년자립형스마트팜신축지원",
   "howToApply": [
-    "방문신청"
+    "각 시‧군‧구청 및 읍‧면‧동 사무소 방문신청"
   ],
   "id": "gov24-644000000849",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-29",
+  "lastSeenAt": "2026-12-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +57,10 @@
   "sourceId": "644000000849",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도에서 안내하는 지원사업입니다.",
-    "지원 내용: 사업규모 : 스마트팜 신축 50개소",
-    "신청 기간: 익년도 사업대상자 모집 : 전년도 하반기(9~10월)"
+    "충청남도는 충남 정착을 희망하는 청년농업인을 대상으로 청년자립형 스마트팜 신축 지원사업을 추진합니다.",
+    "익년도 사업대상자 모집은 전년도 하반기(9~10월)에 진행되며, 스마트팜 신축 50개소를 지원합니다.",
+    "자세한 사항은 공식 공고에서 최종 확인해야 합니다."
   ],
   "title": "청년자립형 스마트팜 신축 지원",
-  "verifiedAt": "2026-12-29"
+  "verifiedAt": "2026-12-30"
 }

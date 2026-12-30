@@ -1,10 +1,10 @@
 {
   "agency": "경상남도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,34 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "지급신청서",
+    "출하내역서"
+  ],
   "eligibility": [
     "한우지예 참여농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4419442f68ffd305",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "1++A,B등급은 300천원, 1+A,B등급은 200천원을 지원합니다.",
+      "q": "지원 금액은 어떻게 되나요?"
+    },
+    {
+      "a": "접수기관 별 상이합니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "고급육출하농가장려금지원사업",
   "howToApply": [
-    "방문신청"
+    "축협 방문 신청 (한우지예 참여 및 신청서 작성 제출)"
   ],
   "id": "gov24-648000001045",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-29",
+  "lastSeenAt": "2026-12-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +62,10 @@
   "sourceId": "648000001045",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 고급육 출하농가 장려금 지원",
-    "신청 기간: 접수기관 별 상이"
+    "경상남도에서 고급육 출하농가 장려금 지원사업을 진행합니다.",
+    "한우지예 참여농가를 대상으로 고급육 등급에 따라 장려금을 지원합니다.",
+    "접수 기간은 접수기관 별로 상이하며 축협에 방문하여 신청할 수 있습니다."
   ],
   "title": "고급육 출하농가 장려금 지원사업",
-  "verifiedAt": "2026-12-29"
+  "verifiedAt": "2026-12-30"
 }

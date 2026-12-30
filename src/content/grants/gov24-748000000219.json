@@ -1,10 +1,10 @@
 {
   "agency": "울산광역시교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,30 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "직업계고 3학년 현장실습생(취업) 중 자격증 취득자"
+  "documents": [
+    "현장실습표준협약서",
+    "근로계약서",
+    "자격증 취득확인서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "직업계고 3학년",
+    "현장실습 및 취업 학생",
+    "자격증 취득자",
+    "위 3가지 조건을 동시에 보유한 자"
+  ],
+  "enrichedHash": "2cb319c98bb62589",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "취업역량자격증취득지원금",
   "howToApply": [
-    "직접입력"
+    "자격을 갖춘 학생이 학교로 신청합니다.",
+    "학교에서 자격검증 후 지급합니다."
   ],
   "id": "gov24-748000000219",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-29",
+  "lastSeenAt": "2026-12-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +58,10 @@
   "sourceId": "748000000219",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "울산광역시교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: 기간: 2026년 12월 ~ 2027년 2월 ",
-    "신청 기간: 2026년 12월~2027년 2월"
+    "직업계고 3학년 현장실습생 중 자격증 취득자를 대상으로 지원금을 지급합니다.",
+    "자격증 취득 비용을 1인당 최대 100만원 지원하며, 대상자 초과 시 학교별 지급금액이 변경될 수 있습니다.",
+    "신청 기간은 2026년 12월부터 2027년 2월까지입니다."
   ],
   "title": "취업역량 자격증 취득지원금",
-  "verifiedAt": "2026-12-29"
+  "verifiedAt": "2026-12-30"
 }

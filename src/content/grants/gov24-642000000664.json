@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -21,18 +21,27 @@
   "eligibility": [
     "기존 또는 신축 주택의 소유자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "27248da9655b9846",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "접수기관 별로 상이합니다.",
+      "q": "신청 기간이 어떻게 되나요?"
+    },
+    {
+      "a": "개별주택에 신재생에너지설비(태양광, 태양열, 지열 등) 설치비를 지원합니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "그린홈주택지원",
   "howToApply": [
-    "기타 온라인신청"
+    "그린홈 온라인 신청 (nr.energy.or.kr)"
   ],
   "id": "gov24-642000000664",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-29",
+  "lastSeenAt": "2026-12-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +60,10 @@
   "sourceId": "642000000664",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 개별주택에 신재생에너지설비(태양광, 태양열, 지열 등) 설치비 지원",
-    "신청 기간: 접수기관 별 상이"
+    "강원특별자치도에서 그린홈 주택지원 사업을 안내합니다.",
+    "개별주택에 신재생에너지설비(태양광, 태양열, 지열 등) 설치비를 지원합니다.",
+    "신청은 그린홈 온라인 사이트(nr.energy.or.kr)를 통해 가능합니다."
   ],
   "title": "그린홈 주택지원",
-  "verifiedAt": "2026-12-29"
+  "verifiedAt": "2026-12-30"
 }

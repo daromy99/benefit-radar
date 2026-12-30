@@ -1,10 +1,10 @@
 {
   "agency": "제주특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,32 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "중장년 취업지원 프로젝트 : 중장년(만 40세 이상 65세 미만) 미취업자 고용 제주도내 중소기업"
+  "documents": [
+    "중장년 취업지원 프로젝트 사업 참여신청서(서식1)",
+    "사업자등록증 1부",
+    "자격확인 및 정보이용동의서 각 1부(서식2,3,4)",
+    "4대 보험 완납증명서 1부",
+    "4대 보험 사업장 가입자 명부",
+    "채용예정자 주민등록 초본 또는 등본 1부",
+    "지방보조사업 청렴 이행서약서(서식5)",
+    "기타 선택서류(고용 우수기업 인증 등)",
+    "근로자고용정보현황조회(기업) ※사업장 전체 고용보험 상실내역 조회 및 상실사유 제출"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "중장년(만 40세 이상 65세 미만) 미취업자 고용 제주도내 중소기업"
+  ],
+  "enrichedHash": "1e94acd71426b3c7",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "중장년취업지원프로젝트",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "노사발전재단 제주중장년내일센터 방문 신청(주소: 제주시 중앙로 165, 고용복지플러스센터 3층)"
   ],
   "id": "gov24-650000000316",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-29",
+  "lastSeenAt": "2026-12-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +62,10 @@
   "sourceId": "650000000316",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "제주특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 중장년 취업지원 프로젝트 : 중장년(만40세 이상 65세 미만) 신규채용 중소기업에 1인당 인건비 50만원 지원(1년)",
-    "신청 기간: 사업참여신청접수-분기별(2월, 4월, 7월, 10월) 1일~10일까지"
+    "제주특별자치도에서 중장년(만 40세 이상 65세 미만)을 신규 채용하는 중소기업을 지원합니다.",
+    "신규 채용된 중장년 1인당 인건비 50만 원을 1년간 지원합니다.",
+    "신청 기간은 분기별(2월, 4월, 7월, 10월) 1일~10일까지이며 방문 신청을 받습니다."
   ],
   "title": "중장년 취업지원프로젝트",
-  "verifiedAt": "2026-12-29"
+  "verifiedAt": "2026-12-30"
 }

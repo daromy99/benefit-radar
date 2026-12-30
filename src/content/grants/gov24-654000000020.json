@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,22 +17,33 @@
     "cash",
     "housing"
   ],
-  "documents": [],
+  "documents": [
+    "신청서",
+    "주민등록등본",
+    "가족관계증명서(필요시)",
+    "대출사실확인서(금융거래확인서)",
+    "대출이자납부 증빙서류",
+    "전세사기피해자등 결정문 사본",
+    "피해주택 및 이주주택 임대차계약서 사본",
+    "통장사본",
+    "개인정보수집이용 등 동의서 등"
+  ],
   "eligibility": [
     "전세사기피해자법 상 전세사기피해자등 결정자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "2281abe872831d08",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전세피해주택임차인주거비지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "구비서류 지참 후 현 주소지 시군 담당부서 방문 접수",
+    "전주시 인터넷 온라인 접수"
   ],
   "id": "gov24-654000000020",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-29",
+  "lastSeenAt": "2026-12-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +62,10 @@
   "sourceId": "654000000020",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: 전세사기 피해자등으로 결정된 사람 중 전세대출 진행중인 세대 또는 월세로 거주 중인 세대에 대출이자 또는 월세 지원(실비)",
-    "신청 기간: 접수기관 별 상이"
+    "전세사기피해자등으로 결정된 사람을 지원합니다.",
+    "전세대출 이자나 월세를 실비로 지원합니다.",
+    "현 주소지의 시군 담당부서에 방문하여 신청할 수 있습니다."
   ],
   "title": "전세피해 주택임차인 주거비 지원",
-  "verifiedAt": "2026-12-29"
+  "verifiedAt": "2026-12-30"
 }

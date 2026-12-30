@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,21 +18,22 @@
   ],
   "documents": [],
   "eligibility": [
-    "도내 고교출신 도내 대학생 재학생으로 한국장학재단 국가장학금 지급대상자",
+    "도내 고교 출신 도내 대학생 재학생",
+    "한국장학재단 국가장학금 지급대상자",
     "학자금 지원구간 5구간 이하 (예산에 따라 지원구간 변동 가능)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e6cd11f0a5fbde80",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "도내대학생장학금지원등록금",
   "howToApply": [
-    "신청불필요"
+    "대학별 신청방법 상이 (해당 대학 장학부서 문의)"
   ],
   "id": "gov24-642000000669",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-29",
+  "lastSeenAt": "2026-12-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +52,10 @@
   "sourceId": "642000000669",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 도내 고교출신 도내 대학생 등록금 지원 장학금",
-    "신청 기간: 접수기관 별 상이"
+    "강원특별자치도에서 도내 고교 출신 대학생을 대상으로 등록금 지원 장학금을 지급합니다.",
+    "지원 대상은 한국장학재단 국가장학금 지급대상자인 도내 대학생 재학생입니다.",
+    "신청 방법은 대학별로 상이하므로 해당 대학 장학부서에 문의해야 합니다."
   ],
   "title": "도내 대학생 장학금 지원(등록금)",
-  "verifiedAt": "2026-12-29"
+  "verifiedAt": "2026-12-30"
 }

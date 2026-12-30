@@ -1,10 +1,10 @@
 {
   "agency": "제주특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,42 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "보조금 지원신청서",
+    "사업계획서",
+    "단체소개서(정관, 등기부등본 포함)",
+    "견적서",
+    "어업허가증 사본",
+    "어업경영체등록확인서 (공동대표 전원제출, 유효기간은 등록, 변경한 날부터 3년)",
+    "지방세 납세증명서 (공동대표 전원 제출)",
+    "기타 우선순위를 증명할 수 있는 서류",
+    "청렴이행서약서"
+  ],
   "eligibility": [
     "제주시 관내 양식어가 등"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "8d7973771c435571",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "제주시 공고를 참조해야 합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "원문에 금액이 기재되어 있지 않습니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "양식산업육성및관리",
   "howToApply": [
-    "방문신청"
+    "제주시청 방문 신청",
+    "우편 신청"
   ],
   "id": "gov24-650000000244",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-29",
+  "lastSeenAt": "2026-12-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +70,10 @@
   "sourceId": "650000000244",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "제주특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 운영비 지원 : 해조류 종자 구입지원, 양식품종 다양화 종자 구입 지원 등",
-    "신청 기간: 제주시 공고  참조"
+    "제주시 관내 양식어가 등을 대상으로 양식산업 육성 및 관리를 지원합니다.",
+    "해조류 종자 구입 및 양식품종 다양화 종자 구입 등의 운영비를 지원합니다.",
+    "신청은 제주시청 방문 또는 우편을 통해 가능하며, 상세 일정은 제주시 공고를 참조해야 합니다."
   ],
   "title": "양식산업 육성 및 관리",
-  "verifiedAt": "2026-12-29"
+  "verifiedAt": "2026-12-30"
 }

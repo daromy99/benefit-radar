@@ -1,10 +1,10 @@
 {
   "agency": "제주특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,25 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "개인정보 동의서",
+    "신분증 (공무원 확인가능 서류로 신청인 미제출)"
+  ],
   "eligibility": [
     "만 65세 이상 의료급여 수급권자 중 희망자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "6291ce0d995e8e51",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "노인사회활동및생활안정지원",
   "howToApply": [
-    "방문신청"
+    "노인건강진단 실시 계획 수립 후 읍면동 방문 신청"
   ],
   "id": "gov24-650000000268",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-29",
+  "lastSeenAt": "2026-12-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +55,10 @@
   "sourceId": "650000000268",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "제주특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 의료급여수급권자 중 희망자에게 노인건강진단 지원",
-    "신청 기간: 노인건강진단 실시 계획 수립 후 읍면동 방문 신청"
+    "제주특별자치도에서 노인사회활동 및 생활안정 지원의 일환으로 노인건강진단을 지원합니다.",
+    "지원대상은 만 65세 이상 의료급여 수급권자 중 희망자입니다.",
+    "노인건강진단 실시 계획 수립 후 읍면동을 방문하여 신청할 수 있습니다."
   ],
   "title": "노인사회활동 및 생활안정 지원",
-  "verifiedAt": "2026-12-29"
+  "verifiedAt": "2026-12-30"
 }

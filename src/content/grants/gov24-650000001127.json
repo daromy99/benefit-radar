@@ -1,10 +1,10 @@
 {
   "agency": "제주특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,40 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "수산사업지원신청서(서식)",
+    "지방세 납세 증명서",
+    "어업허가증 사본",
+    "어선검사증서 사본",
+    "선박국적(선적)증서 사본",
+    "해양경찰서 어선출입항 신고서, 수협 위판실적 확인서, 세금계산서 중 택 1",
+    "기타 우선순위를 증명할 수 있는 서류(해당자에 한함)",
+    "견적서"
+  ],
   "eligibility": [
     "제주시 선적 연근해어선"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e613d5203da09a84",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "제주시 공고를 참조하시기 바랍니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "어선자동조타기, 자동투양묘기, 조수기, 채낚기자동투승기 등 어선자동화 장비를 지원합니다.",
+      "q": "어떤 장비를 지원받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "어선자동화시설지원사업",
   "howToApply": [
-    "방문신청"
+    "주민등록상 거주지를 기준으로 읍면지역은 해당 읍면사무소, 동지역은 제주시청 해양수산과에 방문하여 신청합니다."
   ],
   "id": "gov24-650000001127",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-29",
+  "lastSeenAt": "2026-12-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +68,10 @@
   "sourceId": "650000001127",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "제주특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: 어선자동조타기, 자동투양묘기, 조수기, 채낚기자동투승기 등 어선자동화 장비 지원",
-    "신청 기간: 제주시 공고 참조"
+    "제주특별자치도는 제주시 선적 연근해어선을 대상으로 어선자동화시설 지원사업을 실시합니다.",
+    "지원 내용은 어선자동조타기, 자동투양묘기, 조수기, 채낚기자동투승기 등의 어선자동화 장비입니다.",
+    "신청 기간은 제주시 공고를 참조해야 하며, 주민등록상 거주지 기준 읍면사무소 또는 제주시청 해양수산과로 방문 신청하면 됩니다."
   ],
   "title": "어선자동화시설 지원사업",
-  "verifiedAt": "2026-12-29"
+  "verifiedAt": "2026-12-30"
 }

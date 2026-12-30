@@ -1,10 +1,10 @@
 {
   "agency": "경상북도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,23 +17,30 @@
     "cash",
     "loan"
   ],
-  "documents": [],
+  "documents": [
+    "신청서 (개인정보동의서 포함)",
+    "주민등록표초본 (주소이력 포함)",
+    "가족관계증명서 (다자녀가구 또는 직계존속의 도내 1년 이상 거주요건 충족 필요 시)",
+    "건강보험 자격득실확인서 (졸업 후 2년 이내 미취업자)"
+  ],
   "eligibility": [
-    "대학생 본인 또는 직계존속이 경상북도 내에 1년 이상 거주자(주민등록상)",
+    "대학생 본인 또는 직계존속이 경상북도 내에 1년 이상 거주자 (주민등록상)",
     "경북 또는 대구 소재 대학의 재학생(휴학생) 또는 졸업생(졸업 후 2년 이내 미취업자)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d366b559a30493fc",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "대학생학자금대출이자지원",
   "howToApply": [
-    "기타 온라인신청"
+    "경상북도 누리집(https://www.gb.go.kr)에 접속",
+    "공고기간 중 생성되는 '대학생 학자금대출 이자지원' 탭 선택",
+    "구비서류를 첨부하여 온라인 신청"
   ],
   "id": "gov24-647000000102",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-29",
+  "lastSeenAt": "2026-12-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +59,10 @@
   "sourceId": "647000000102",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 한국장학재단으로부터 대출받은 학자금의 이자 지원",
-    "신청 기간: 접수기관 별 상이"
+    "경상북도에서 한국장학재단 학자금 대출이자를 지원합니다.",
+    "대학생 본인 또는 직계존속이 경북 내에 1년 이상 거주해야 합니다.",
+    "경상북도 누리집을 통해 온라인으로 신청할 수 있습니다."
   ],
   "title": "대학생 학자금 대출이자 지원",
-  "verifiedAt": "2026-12-29"
+  "verifiedAt": "2026-12-30"
 }

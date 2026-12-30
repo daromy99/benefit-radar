@@ -1,10 +1,10 @@
 {
   "agency": "중소벤처기업부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,22 +20,30 @@
     "cash",
     "startup"
   ],
-  "documents": [],
-  "eligibility": [
-    "장애인 예비창업자, 7년 미만 장애인기업"
+  "documents": [
+    "지원신청서",
+    "장애인증명서",
+    "사업자등록증명원",
+    "사업자등록 사실증명",
+    "개인정보 수집 및 이용 동의서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "장애인 예비창업자",
+    "7년 미만 장애인기업"
+  ],
+  "enrichedHash": "5ada7891c2e93895",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인창업아이템경진대회",
   "howToApply": [
-    "방문신청"
+    "방문 접수 (서울특별시 영등포구 버드나루로 14길 25, 6층)",
+    "우편 접수"
   ],
   "id": "gov24-999000000070",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-29",
+  "lastSeenAt": "2026-12-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +62,10 @@
   "sourceId": "999000000070",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "중소벤처기업부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 우수 창업아이템 발굴을 통한 정부포상 및 상금지급(대상 10백만원, 최우수상 5백만원 등 총 11건, 32백만원)",
-    "신청 기간: 2월"
+    "장애인 창업아이템 경진대회를 통해 우수 창업아이템을 발굴하고 정부포상 및 상금을 지급합니다.",
+    "장애인 예비창업자 및 7년 미만 장애인기업을 대상으로 합니다.",
+    "신청은 방문 또는 우편으로 가능합니다."
   ],
   "title": "장애인 창업아이템 경진대회",
-  "verifiedAt": "2026-12-29"
+  "verifiedAt": "2026-12-30"
 }

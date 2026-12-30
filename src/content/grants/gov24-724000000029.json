@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,22 +19,39 @@
     "cash",
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "특수교육대상자 계절제학교 신청서",
+    "개인정보 수집이용동의서 등"
+  ],
   "eligibility": [
     "유·초·중·고 특수교육대상학생과 학부모"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "6ed50a7bd912ba8b",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "7월, 12월입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "여름과 겨울방학 각 2주간 교육과정 연계 프로그램과 계절제 강사비, 프로그램 운영비가 지원됩니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    },
+    {
+      "a": "학부모가 학교로 신청서를 제출하는 방문 신청 방식입니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "특수교육대상학생계절학교",
   "howToApply": [
-    "방문신청"
+    "학부모가 학교로 신청서 제출",
+    "방문 신청"
   ],
   "id": "gov24-724000000029",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-29",
+  "lastSeenAt": "2026-12-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +70,10 @@
   "sourceId": "724000000029",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 유·초·중·고 특수교육대상학생에게 여름과 겨울방학 각 2주간 교육과정 연계한 다양한 프로그램 지원",
-    "신청 기간: 7월, 12월"
+    "유·초·중·고 특수교육대상학생과 학부모를 위한 특수교육대상학생 계절학교 지원 사업입니다.",
+    "여름과 겨울방학 각 2주간 교육과정과 연계한 다양한 프로그램, 계절제 강사비 및 프로그램 운영비를 지원합니다.",
+    "신청 기간은 7월과 12월이며, 학부모가 학교로 방문하여 신청할 수 있습니다."
   ],
   "title": "특수교육대상학생 계절학교",
-  "verifiedAt": "2026-12-29"
+  "verifiedAt": "2026-12-30"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "대전광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,23 +17,26 @@
     "cash",
     "loan"
   ],
-  "documents": [],
+  "documents": [
+    "대전시 소재 대학교에 다닐 경우: (본인) 재학증명서(휴학)증명서, (본인) 주민등록초본",
+    "대전시 외 소재 대학교에 다닐 경우: (본인) 재학증명서(휴학)증명서, (본인 또는 부모 중 대전시 거주자) 주민등록초본 (주소변동사항 5년 이상 포함), (본인) 가족관계증명서 (부모가 대전에 거주하는 경우로써 본인과 부모의 관계가 나와야 함)"
+  ],
   "eligibility": [
     "대전시 소재 대학교에 다니는 대학생(대학원생)",
-    "대전시외 소재 대학교에 다니는 대학생(대학원생)의 경우 본인 또는 직계존속(부모 등)이 1년 이상 대전시에 거주하는 경우"
+    "대전시 외 소재 대학교에 다니는 대학생(대학원생)의 경우 본인 또는 직계존속(부모 등)이 1년 이상 대전시에 거주하는 경우"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "9aff1d97647babf7",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "대학생학자금대출이자지원",
   "howToApply": [
-    "기타 온라인신청"
+    "공고기간 중 대전청년포털(https://www.daejeonyouthportal.kr/)을 통해 온라인 신청"
   ],
   "id": "gov24-630000000132",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-29",
+  "lastSeenAt": "2026-12-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +55,10 @@
   "sourceId": "630000000132",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대전광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 대학생 학자금대출 이자지원",
-    "신청 기간: 매년 1월~3월"
+    "대전광역시에서 대학생 및 대학원생을 대상으로 학자금 대출 이자를 지원합니다.",
+    "한국장학재단 학자금 대출의 전년도 발생 이자 전액을 지원하며, 이자 미납 시 이자 지원, 완납 시 원금 상환 방식으로 이루어집니다.",
+    "신청 기간은 매년 1월~3월이며 대전청년포털을 통해 온라인으로 신청할 수 있습니다."
   ],
   "title": "대전 대학생 학자금 대출 이자 지원",
-  "verifiedAt": "2026-12-29"
+  "verifiedAt": "2026-12-30"
 }

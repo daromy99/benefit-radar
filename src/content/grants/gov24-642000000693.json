@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -21,21 +21,29 @@
   "eligibility": [
     "도내 고교출신 도내 대학생 중 주소지 이외의 도내 대학 재학생(학자금 지원구간 5구간 이하)",
     "장학금 지급연도에 본인 또는 보호자 명의로 소속학교 소재지역에 4개월 이상 월세 계약을 체결하고 거주한 자 또는 거주 중인 자",
-    "본인이 도내 1년 이상 주민등록 되어있는자",
-    "장학금 지급연도에 본인 또는 보호자 명의로 소속학교 소재지역에 4개월 이상 월세 계약을 체결하고 거주한 자 또는 거주 중인 자"
+    "본인이 도내 1년 이상 주민등록 되어있는 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "9cd6776384bc1222",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "학기당 100만 원입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "학기 중(3~4월, 9~10월)입니다.",
+      "q": "지원 시기는 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "도내대학생장학금지원주거비",
   "howToApply": [
-    "기타 온라인신청"
+    "온라인 신청 (강원인재원 : http://injae.gwd.go.kr/injae)"
   ],
   "id": "gov24-642000000693",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-29",
+  "lastSeenAt": "2026-12-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +62,10 @@
   "sourceId": "642000000693",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 도내 고교출신 도내 대학생 주거비 지원 장학금",
-    "신청 기간: 주거비지원 장학생 선발 공고 시"
+    "강원특별자치도에서 도내 고교 출신 대학생을 대상으로 주거비 지원 장학생을 선발합니다.",
+    "지원 대상은 도내 대학 재학생 중 주소지 이외의 지역에 거주하며 학자금 지원구간 5구간 이하인 자 등 조건에 부합하는 학생입니다.",
+    "선정 시 학기당 100만 원의 주거비를 지원받을 수 있습니다."
   ],
   "title": "도내 대학생 장학금 지원(주거비)",
-  "verifiedAt": "2026-12-29"
+  "verifiedAt": "2026-12-30"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "도내 고교출신 도내 대학생(학자금 지원구간 3구간 이하)"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "도내 고교출신 도내 대학생 (학자금 지원구간 3구간 이하)"
+  ],
+  "enrichedHash": "796198b539221c89",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "1인 100만원입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "생활비지원 장학생 선발 공고 시(접수는 9월 예정)에 가능합니다.",
+      "q": "신청은 언제 할 수 있나요?"
+    },
+    {
+      "a": "10월에 지급됩니다.",
+      "q": "지급은 언제 이루어지나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "도내대학생장학금지원생활비",
   "howToApply": [
-    "기타 온라인신청"
+    "생활비지원 장학생 선발 공고 시 온라인 신청",
+    "강원인재원 홈페이지(http://injae.gwd.go.kr/injae) 이용"
   ],
   "id": "gov24-642000000737",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-29",
+  "lastSeenAt": "2026-12-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +66,10 @@
   "sourceId": "642000000737",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 도내 고교출신 도내 대학생 생활비 지원 장학금",
-    "신청 기간: 생활비지원 장학생 선발 공고 시"
+    "강원특별자치도에서 도내 고교 출신 대학생을 대상으로 생활비 지원 장학생을 선발합니다.",
+    "지원 대상은 도내 고교 출신이면서 학자금 지원구간 3구간 이하인 대학생입니다.",
+    "1인당 100만 원의 생활비 장학금이 지원되며, 9월에 접수 및 선발을 거쳐 10월에 지급됩니다."
   ],
   "title": "도내 대학생 장학금 지원(생활비)",
-  "verifiedAt": "2026-12-29"
+  "verifiedAt": "2026-12-30"
 }

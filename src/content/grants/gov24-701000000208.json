@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,22 +17,33 @@
     "cash",
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "신청서(학부모→학교)"
+  ],
   "eligibility": [
     "공·사립 중·고·특수학교에 재학 중인 특수교육대상자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "002fafba848ed9a3",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "1학기와 2학기, 연 2회 신청할 수 있습니다.",
+      "q": "언제 신청할 수 있나요?"
+    },
+    {
+      "a": "일 2천원, 보호자 동행 시 4천원이 실제 등교일수를 기준으로 지원됩니다.",
+      "q": "통학비는 얼마큼 지원되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "특수교육대상자통학비지원",
   "howToApply": [
-    "방문신청"
+    "학부모가 재학 중인 학교로 신청서 제출 (방문 신청)"
   ],
   "id": "gov24-701000000208",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-29",
+  "lastSeenAt": "2026-12-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +62,10 @@
   "sourceId": "701000000208",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 통학비 지원",
-    "신청 기간: 1학기, 2학기(연2회)"
+    "서울특별시교육청에서 특수교육대상자의 통학비를 지원합니다.",
+    "일 2천원, 보호자 동행 시 4천원을 실제 등교일수만큼 지원합니다.",
+    "재학 중인 학교로 신청서를 제출하여 방문 신청할 수 있습니다."
   ],
   "title": "특수교육대상자 통학비 지원",
-  "verifiedAt": "2026-12-29"
+  "verifiedAt": "2026-12-30"
 }

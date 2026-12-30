@@ -1,10 +1,10 @@
 {
   "agency": "충청북도교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,23 +17,28 @@
     "cash",
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "일반학교(유치원) 및 특수학교에 재학 중인 유ㆍ초ㆍ중ㆍ고 특수교육대상자 중 신청자",
-    "해당교육지원청 치료지원전담팀 (특수학교 치료지원운영팀) 진단평가 및 선정심사를 통해 선정"
+  "documents": [
+    "치료지원 신청서",
+    "각 해당교육청에서 요구하는 서류"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "일반학교(유치원) 및 특수학교에 재학 중인 유·초·중·고 특수교육대상자 중 신청자",
+    "해당교육지원청 치료지원전담팀 및 특수학교 치료지원운영팀 진단평가와 선정심사를 통해 선정된 자"
+  ],
+  "enrichedHash": "f307e639aeb41bb6",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "특수교육대상자치료비지원",
   "howToApply": [
-    "방문신청"
+    "보호자(학부모 등)가 특수교육대상학생 치료지원 신청서를 작성합니다.",
+    "해당 학교로 방문하여 신청합니다.",
+    "신청 시기는 학교 별도 안내에 따릅니다."
   ],
   "id": "gov24-800000000011",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-29",
+  "lastSeenAt": "2026-12-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +57,10 @@
   "sourceId": "800000000011",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 일반학교(유치원) 및 특수학교에 재학 중인 특수교육대상자 중 치료지원을 희망하여 치료지원대상자로 선정된 자",
-    "신청 기간: 학교 별도 안내"
+    "충청북도교육청에서 특수교육대상자의 치료비를 지원합니다.",
+    "일반학교와 특수학교에 재학 중인 유·초·중·고 특수교육대상자가 신청할 수 있습니다.",
+    "치료비는 1인당 월 14만원이 지원됩니다."
   ],
   "title": "특수교육대상자 치료비 지원",
-  "verifiedAt": "2026-12-29"
+  "verifiedAt": "2026-12-30"
 }

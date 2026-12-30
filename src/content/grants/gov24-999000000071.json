@@ -1,10 +1,10 @@
 {
   "agency": "중소벤처기업부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,22 +20,30 @@
     "cash",
     "startup"
   ],
-  "documents": [],
-  "eligibility": [
-    "장애인 예비창업자, 업종전환 희망 장애인기업"
+  "documents": [
+    "지원신청서",
+    "장애인증명서",
+    "사업자등록 사실증명",
+    "개인정보 수집 및 이용 동의서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "장애인 예비창업자",
+    "업종전환 희망 장애인기업",
+    "평가우수자 선정"
+  ],
+  "enrichedHash": "8921cf39c38c3519",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인맞춤형사업화지원",
   "howToApply": [
-    "방문신청"
+    "방문 접수 (서울특별시 영등포구 버드나루로 14길 25, 6층)",
+    "우편 접수"
   ],
   "id": "gov24-999000000071",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-29",
+  "lastSeenAt": "2026-12-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +62,10 @@
   "sourceId": "999000000071",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "중소벤처기업부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 시설, 인테리어, 마케팅 등 창업초기비용 지원(최대 20백만원)",
-    "신청 기간: 3월~4월"
+    "장애인맞춤형사업화지원은 중소벤처기업부에서 주관하는 사업입니다.",
+    "장애인 예비창업자와 업종전환 희망 장애인기업을 대상으로 합니다.",
+    "시설, 인테리어, 마케팅 등 창업초기비용을 최대 20백만원까지 지원합니다."
   ],
   "title": "장애인맞춤형사업화지원",
-  "verifiedAt": "2026-12-29"
+  "verifiedAt": "2026-12-30"
 }

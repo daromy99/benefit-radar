@@ -1,10 +1,10 @@
 {
   "agency": "경기도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,20 +20,22 @@
   ],
   "documents": [],
   "eligibility": [
-    "도내 거주 기준중위소득 120%이하 가구, 19세~39세 청년 노동자"
+    "도내 거주",
+    "기준중위소득 120% 이하 가구",
+    "19세~39세 청년 노동자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f9bcd2c84ae9ba4e",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청년노동자통장",
   "howToApply": [
-    "기타 온라인신청"
+    "청년노동자 통장 홈페이지 온라인신청(https://account.gfgf.kr)"
   ],
   "id": "gov24-641000000192",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-29",
+  "lastSeenAt": "2026-12-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +54,10 @@
   "sourceId": "641000000192",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도에서 안내하는 지원사업입니다.",
-    "지원 내용: - 대상 : 도내 거주 기준중위소득 120%이하 가구, 19세~39세 청년노동자",
-    "신청 기간: 공고 시 별도 안내"
+    "경기도 청년 노동자 통장은 도내 거주 청년을 지원하는 사업입니다.",
+    "매월 10만 원씩 저축하면 2년 만기 시 580만 원(지역화폐 100만 원 포함)을 지급합니다.",
+    "신청 기간은 공고 시 별도 안내됩니다."
   ],
   "title": "경기도 청년 노동자 통장",
-  "verifiedAt": "2026-12-29"
+  "verifiedAt": "2026-12-30"
 }

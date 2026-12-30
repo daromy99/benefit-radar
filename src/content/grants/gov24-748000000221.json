@@ -1,10 +1,10 @@
 {
   "agency": "울산광역시교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "직업계고 실습능력 우수학생, 11교 254명(학급당 1명 기준)"
+  "documents": [
+    "학교별 운영계획",
+    "실습연구생 지원 사업 이행 서약서",
+    "결과보고서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "직업계고 실습능력 우수학생"
+  ],
+  "enrichedHash": "7ec91d339017ff0d",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "실습연구생지원장려금",
   "howToApply": [
-    "직접입력"
+    "학교별 운영계획에 따라 선발 공고 및 신청",
+    "실습연구생선발위원회 심의"
   ],
   "id": "gov24-748000000221",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-29",
+  "lastSeenAt": "2026-12-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +55,10 @@
   "sourceId": "748000000221",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "울산광역시교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 실습연구생 지원 사업",
-    "신청 기간: 접수기관 별 상이"
+    "울산광역시교육청에서 직업계고 실습연구생 지원(장려금) 사업을 진행합니다.",
+    "직업계고 실습능력 우수학생을 대상으로 하며, 11개교 254명을 지원합니다.",
+    "신청 기간은 접수기관 별로 상이하므로 공식 공고에서 최종 확인해야 합니다."
   ],
   "title": "실습연구생 지원(장려금)",
-  "verifiedAt": "2026-12-29"
+  "verifiedAt": "2026-12-30"
 }

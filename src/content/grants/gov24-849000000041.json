@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,24 +16,42 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "도내 유, 초, 중, 고, 특수, 각종학교 저소득 세대 학생 중",
-    "정부등록 난치성 질환을 앓고 있는 학생",
-    "암 또는 중증의 심,뇌혈관계 질환으로서 장기적으로 치료 및 요양을 요하는 질환"
+  "documents": [
+    "신청서",
+    "개인정보 수집, 활용 및 제3자 제공 동의서",
+    "보호자 서약서",
+    "진단서(신청 전 3개월 이내 발급)",
+    "경제상황 증빙서류(수급자 증명서, 차상위계층, 세대주 건강보험료 납부확인서 중위소득 150% 이하 등)",
+    "주민등록등본",
+    "학생 본인 통장사본",
+    "의료비 영수증"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "도내 유, 초, 중, 고, 특수, 각종학교 저소득 세대 학생",
+    "정부등록 난치성 질환을 앓고 있는 학생",
+    "암 또는 중증의 심,뇌혈관계 질환으로서 장기적으로 치료 및 요양을 요하는 질환을 앓고 있는 학생"
+  ],
+  "enrichedHash": "a0c9b600653d5599",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매년 9월입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "소속학교로 신청서 및 구비서류를 제출하여 신청합니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "난치병학생의료비지원",
   "howToApply": [
-    "직접입력"
+    "소속학교로 신청서 및 구비서류 제출"
   ],
   "id": "gov24-849000000041",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-29",
+  "lastSeenAt": "2026-12-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +71,10 @@
   "sourceId": "849000000041",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: 수술 및 입원치료 등으로 발생한 치료비(약제비) 본인부담금",
-    "신청 기간: 매년 9월"
+    "전남광주통합특별시교육청에서 난치병 학생 의료비 지원 사업을 진행합니다.",
+    "정부등록 난치성 질환 및 암, 중증 심·뇌혈관계 질환을 앓고 있는 저소득 세대 학생을 대상으로 합니다.",
+    "수술 및 입원치료 등으로 발생한 치료비 본인부담금을 지원합니다."
   ],
   "title": "난치병 학생 의료비 지원",
-  "verifiedAt": "2026-12-29"
+  "verifiedAt": "2026-12-30"
 }

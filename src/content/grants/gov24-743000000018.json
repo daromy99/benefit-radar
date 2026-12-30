@@ -1,10 +1,10 @@
 {
   "agency": "대전광역시교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,24 +17,40 @@
     "cash",
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "지원서 1부",
+    "개인정보 수집 이용 및 제3자 제공 동의서 1부",
+    "장애인 등록증 또는 복지카드 사본 1부",
+    "관련 자격증 사본 1부(해당자만)",
+    "재학증명서 1부(해당자만)"
+  ],
   "eligibility": [
     "장애인복지법상 장애의 정도가 심한 자(복지카드에 '1~3급' 또는 '중증'으로 표기된 자)",
     "주민등록상 대전광역시 거주자",
     "만 18세 이상, 계약 종료 시점 만 60세 미만 등록 장애인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "8a20f8d4d5b3a952",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "신청 일정은 모집 공고에 따르며 상반기는 2~3월, 하반기는 7~8월입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "1일 4시간, 주 5일, 계약기간 1년입니다.",
+      "q": "근무 조건은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "학교내장애인일자리지원",
   "howToApply": [
-    "직접입력"
+    "대전광역시교육청 및 대전특수교육원 홈페이지에서 모집 공고 확인",
+    "모집공고 기간에 대전특수교육원(채용 협력 기관) 이메일 접수"
   ],
   "id": "gov24-743000000018",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-29",
+  "lastSeenAt": "2026-12-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +69,10 @@
   "sourceId": "743000000018",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대전광역시교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 중증장애인 학교 내 일자리 제공",
-    "신청 기간: 신청 일정은 모집 공고에 따름(상반기: 2~3월, 하반기: 7~8월)"
+    "대전광역시교육청은 중증장애인에게 학교 내 일자리를 제공합니다.",
+    "신청 일정은 모집 공고에 따르며 상반기는 2~3월, 하반기는 7~8월입니다.",
+    "배식보조, 청소보조, 도서관보조 등의 직종을 지원합니다."
   ],
   "title": "학교 내 장애인 일자리 지원",
-  "verifiedAt": "2026-12-29"
+  "verifiedAt": "2026-12-30"
 }

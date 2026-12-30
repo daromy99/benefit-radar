@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,29 +16,32 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신청서",
+    "개인정보 제공 및 활용동의서",
+    "난임 진단서",
+    "주민등록등본 등"
+  ],
   "eligibility": [
     "신청일 기준, 우리 도에 주민등록 된 난임부부(사실혼 포함)",
-    "(부부 모두 해당, 부부 중 한명이라도 타 시도 거주인 경우 지원불가)",
     "산부인과 및 난임 시술을 요하는 의사의 ‘난임진단서’ 제출자",
-    "난임부부 모두 불임을 유발할 수 있는 기질적 이상*이 없는 경우",
-    "예) 구조적 문제가 있는 정‧난관 폐쇄, 무정자증 등",
+    "난임부부 모두 불임을 유발할 수 있는 기질적 이상이 없는 경우",
     "한약복용, 침구치료 등에 알러지 반응 및 심리적 거부감이 없고, 사업기간 동안 한방 난임치료에 성실히 임할 것을 동의한 자",
     "사업 참여기간(치료 시작일로부터 6개월까지) 중 양방보조생식술(체외‧인공수정) 받지 않기로 동의한 자",
     "사업 참여기간 동안 추적관찰이 가능한 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "cc6f9b56e39c71a7",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "한방난임부부지원",
   "howToApply": [
-    "방문신청"
+    "보건소 방문신청"
   ],
   "id": "gov24-654000000011",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-29",
+  "lastSeenAt": "2026-12-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -57,10 +60,10 @@
   "sourceId": "654000000011",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: 한방 난임 치료비 중 지원한도 내 발생한 본인부담금 및 비급여 지원",
-    "신청 기간: 접수기관 별 상이"
+    "전북특별자치도에서 한방 난임부부 지원사업을 진행합니다.",
+    "한방 난임 치료비 중 지원한도 내 발생한 본인부담금 및 비급여를 지원합니다.",
+    "신청은 접수기관 별로 상이하며 보건소 방문을 통해 가능합니다."
   ],
   "title": "한방 난임부부 지원",
-  "verifiedAt": "2026-12-29"
+  "verifiedAt": "2026-12-30"
 }

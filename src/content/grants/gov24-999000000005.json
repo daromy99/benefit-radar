@@ -1,10 +1,10 @@
 {
   "agency": "고용노동부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,25 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "실업인정신청서",
+    "질병·부상·출산 관련 증명서"
+  ],
   "eligibility": [
     "실업신고를 한 이후 발생한 질병, 부상, 출산으로 취업이 불가능하여 실업의 인정을 받지 못한 수급자격자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7d3b0815d536f129",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "상병급여",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "관할 고용센터를 방문 신청"
   ],
   "id": "gov24-999000000005",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-29",
+  "lastSeenAt": "2026-12-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +55,10 @@
   "sourceId": "999000000005",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "고용노동부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 구직급여 수급 중 발생한 질병, 부상, 출산으로 취업이 불가능하여 실업인정을 받지 못한 날에 지급",
-    "신청 기간: 상병이 치유된 이후 14일 이내 신청 가능"
+    "구직급여 수급 중 발생한 질병, 부상, 출산으로 취업이 불가능하여 실업인정을 받지 못한 날에 지급합니다.",
+    "상병이 치유된 이후 14일 이내 신청 가능합니다.",
+    "관할 고용센터를 방문하여 신청할 수 있습니다."
   ],
   "title": "상병급여",
-  "verifiedAt": "2026-12-29"
+  "verifiedAt": "2026-12-30"
 }

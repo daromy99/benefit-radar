@@ -1,10 +1,10 @@
 {
   "agency": "제주특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,31 @@
   "eligibility": [
     "해녀증을 소지한 전현직 해녀"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c6ac2485074ec3ae",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "국민건강보험법상 요양 급여대상 외래진료비의 본인부담금을 지원합니다. 단, 초음파 검사비용, 약제비, 수술비는 제외됩니다.",
+      "q": "어떤 진료비가 지원되나요?"
+    },
+    {
+      "a": "1인당 연간 4,000천원 지원 한도로 지원됩니다.",
+      "q": "얼마까지 지원받을 수 있나요?"
+    },
+    {
+      "a": "행정시장이 지정한 병․의원에서 진료를 받아야 합니다.",
+      "q": "어디서 진료를 받아야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "해녀진료비지원",
   "howToApply": [
-    "신청불필요"
+    "해당 서비스는 신청없이 자격대상자에게 자동적으로 제공됩니다."
   ],
   "id": "gov24-650000001160",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-29",
+  "lastSeenAt": "2026-12-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "650000001160",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "제주특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 사업집행주체: 행정시",
-    "신청 기간: 해당없음"
+    "제주특별자치도에서 해녀증을 소지한 전현직 해녀를 대상으로 진료비를 지원합니다.",
+    "국민건강보험법상 요양 급여대상 외래진료비의 본인부담금을 1인당 연간 4,000천원 지원 한도로 지원합니다.",
+    "해당 서비스는 별도의 신청 없이 자격대상자에게 자동적으로 제공됩니다."
   ],
   "title": "해녀 진료비 지원",
-  "verifiedAt": "2026-12-29"
+  "verifiedAt": "2026-12-30"
 }

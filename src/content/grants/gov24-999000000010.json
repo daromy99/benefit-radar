@@ -1,10 +1,10 @@
 {
   "agency": "고용노동부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "만 18세 이상 69세 이하 구직장애인(중위소득 60% 이하 저소득층 포함)"
+  "documents": [
+    "참여신청서",
+    "개인정보이용 동의서 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "만 18세 이상 69세 이하 구직장애인 (중위소득 60% 이하 저소득층 포함)",
+    "취업성공패키지 참여를 희망하는 구직 등록한 장애인"
+  ],
+  "enrichedHash": "db786563ae992190",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인취업성공패키지",
   "howToApply": [
-    "방문신청"
+    "한국장애인고용공단 서비스담당자 확인필요",
+    "한국장애인고용공단에 방문, 유선 신청"
   ],
   "id": "gov24-999000000010",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-29",
+  "lastSeenAt": "2026-12-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +55,10 @@
   "sourceId": "999000000010",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "고용노동부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ [1단계] : 상담 및 취업활동계획",
-    "신청 기간: 한국장애인고용공단 서비스담당자 확인필요"
+    "고용노동부에서 구직 장애인을 위한 취업성공패키지 사업을 지원합니다.",
+    "상담 및 취업활동계획, 취업역량 강화, 고용 유지 단계로 나누어 지원합니다.",
+    "한국장애인고용공단에 방문하거나 유선으로 신청할 수 있습니다."
   ],
   "title": "장애인 취업성공패키지",
-  "verifiedAt": "2026-12-29"
+  "verifiedAt": "2026-12-30"
 }

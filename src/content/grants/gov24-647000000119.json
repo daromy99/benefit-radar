@@ -1,10 +1,10 @@
 {
   "agency": "경상북도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "사업신청서",
+    "자격여부 확인 증빙서류(주민등록등본, 병역관련 증명서, 가족관계증명서, 농업경영체등록확인서)",
+    "기타 증빙서(농업계교 졸업시 증명서, 농업교육 이수증, 수상실적, 자격증사본, 본인명의 거래증명서 사본, 법인등기부등본(해당시) 등)",
+    "사업계획서"
+  ],
   "eligibility": [
     "가업을 승계한 농업인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "707f8acd2b23ba28",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "접수기관 별 상이합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "가업승계농업인의 시설개보수 및 첨단화 지원(보조 70%)입니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "가업승계농업인정착지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "관할 시군 농정부서 문의 및 방문 (시군구)"
   ],
   "id": "gov24-647000000119",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-29",
+  "lastSeenAt": "2026-12-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +65,10 @@
   "sourceId": "647000000119",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 가업승계농업인의 시설개보수 및 첨단화 지원(보조 70%)",
-    "신청 기간: 접수기관 별 상이"
+    "경상북도에서 가업승계 농업인을 대상으로 정착을 지원합니다.",
+    "가업승계농업인의 시설개보수 및 첨단화를 보조 70%로 지원합니다.",
+    "신청 기간은 접수기관 별로 다릅니다."
   ],
   "title": "가업승계 농업인 정착 지원",
-  "verifiedAt": "2026-12-29"
+  "verifiedAt": "2026-12-30"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "해양수산부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,26 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "지원대상",
-    "근해어업 허가를 받은 어업인"
+  "documents": [
+    "사업신청서",
+    "어업허가증 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "근해어업 허가를 받은 어업인",
+    "허가정수 대비 허가건수가 많은 어업, 수산자원관리법 제20조에 따라 조업척수가 제한되는 어업 등"
+  ],
+  "enrichedHash": "2561a31d8e1ff9a3",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "근해어업어선어구감척",
   "howToApply": [
-    "방문신청"
+    "시군구청에 방문하거나 우편으로 신청"
   ],
   "id": "gov24-999000000053",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-29",
+  "lastSeenAt": "2026-12-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +54,10 @@
   "sourceId": "999000000053",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "해양수산부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 근해어선 : 국고보조 100%",
-    "신청 기간: 자세한 날짜는 시군구청에 따라 다를 수 있음"
+    "근해어업 허가를 받은 어업인을 대상으로 근해어선·어구 감척을 지원합니다.",
+    "지원 내용으로 국고보조 100%, 폐업지원금, 어선어구잔존가액, 실직어선원 생활안정자금이 있습니다.",
+    "신청은 시군구청에 방문하거나 우편으로 가능합니다."
   ],
   "title": "근해어업 어선·어구 감척",
-  "verifiedAt": "2026-12-29"
+  "verifiedAt": "2026-12-30"
 }

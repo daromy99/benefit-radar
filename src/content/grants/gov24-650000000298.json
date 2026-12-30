@@ -1,10 +1,10 @@
 {
   "agency": "제주특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "농업,임업경영체",
+    "신분증 사본",
+    "지방세 납부증명서",
+    "지원받고자하는 사업 견적서 각 2부"
+  ],
   "eligibility": [
     "서귀포시 관내 임산물 생산지를 둔 임업인 또는 임업인 단체"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "1057fe1d014b29fb",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "임산물생산및유통지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "해당 시군구 산림부서 문의",
+    "방문 신청"
   ],
   "id": "gov24-650000000298",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-29",
+  "lastSeenAt": "2026-12-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +56,10 @@
   "sourceId": "650000000298",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "제주특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 톱밥배지, 표고자목 운송비 지원",
-    "신청 기간: 매년 초(공고 시)"
+    "제주특별자치도는 매년 초 임산물 생산 및 유통지원 사업 공고를 진행합니다.",
+    "서귀포시 관내 임산물 생산지를 둔 임업인 또는 임업인 단체를 대상으로 톱밥배지와 표고자목 운송비를 지원합니다.",
+    "해당 시군구 산림부서에 방문하여 신청할 수 있습니다."
   ],
   "title": "임산물 생산 및 유통지원",
-  "verifiedAt": "2026-12-29"
+  "verifiedAt": "2026-12-30"
 }

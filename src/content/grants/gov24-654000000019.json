@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,22 +19,35 @@
     "cash",
     "startup"
   ],
-  "documents": [],
-  "eligibility": [
-    "농식품부 청년창업농 또는 전북형 청년창업농로 선발된자( 2021년~2025년)"
+  "documents": [
+    "사업신청서",
+    "건강보험 자격확인서",
+    "임대차 계약서 등 (자세한 사항은 사업공고시 참고)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "2021년~2025년 농식품부 청년창업농 또는 전북형 청년창업농로 선발된자"
+  ],
+  "enrichedHash": "e4c7dd581dfa898f",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "2026. 1. ~ 2026. 1. (연도별 상이)입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "농지, 농산물 재배시설, 축사 등 임차료 일부를 지원합니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청년창업농영농기반임차지원",
   "howToApply": [
-    "방문신청"
+    "시군 농업기술센터 오프라인 문의"
   ],
   "id": "gov24-654000000019",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-29",
+  "lastSeenAt": "2026-12-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +66,10 @@
   "sourceId": "654000000019",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 농지, 농산물 재배시설, 축사 등 임차료 일부 지원",
-    "신청 기간: 2026. 1.  ~ 2026. 1. (연도별 상이)"
+    "농식품부 또는 전북형 청년창업농으로 선발된 자를 대상으로 농지, 농산물 재배시설, 축사 등 임차료 일부를 지원합니다.",
+    "신청 기간은 2026. 1. ~ 2026. 1. (연도별 상이)입니다.",
+    "자세한 사항은 시군 농업기술센터로 오프라인 문의 및 사업공고시 참고하시기 바랍니다."
   ],
   "title": "청년창업농 영농기반 임차지원",
-  "verifiedAt": "2026-12-29"
+  "verifiedAt": "2026-12-30"
 }

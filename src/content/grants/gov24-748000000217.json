@@ -1,10 +1,10 @@
 {
   "agency": "울산광역시교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,34 @@
   ],
   "documents": [],
   "eligibility": [
-    "울산 관내 초등학교(특수학교 초등과정 포함) 1학년 입학생"
+    "울산 관내 초등학교 1학년 입학생",
+    "특수학교 초등과정 1학년 입학생"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "673da1b1ef6efc5c",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "3월중입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "10만원(1회)입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "신청 없이 자격대상자에게 자동적으로 제공됩니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "초등학교입학준비금지원",
   "howToApply": [
-    "신청불필요"
+    "해당 서비스는 신청 없이 자격대상자에게 자동적으로 제공됩니다."
   ],
   "id": "gov24-748000000217",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-29",
+  "lastSeenAt": "2026-12-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "748000000217",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "울산광역시교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 초등학교 입학준비금 지원",
-    "신청 기간: 3월중"
+    "울산광역시교육청에서 초등학교 입학준비금을 지원합니다.",
+    "지원 대상은 울산 관내 초등학교 및 특수학교 초등과정 1학년 입학생입니다.",
+    "별도의 신청 절차 없이 자격 대상자에게 자동 제공됩니다."
   ],
   "title": "초등학교 입학준비금 지원",
-  "verifiedAt": "2026-12-29"
+  "verifiedAt": "2026-12-30"
 }

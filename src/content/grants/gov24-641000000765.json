@@ -1,10 +1,10 @@
 {
   "agency": "경기도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -22,18 +22,27 @@
   "eligibility": [
     "국내·외 조달시장 진출을 희망하는 경기도 내 중소기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "fd35a32bec1ce1c2",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매년 12월부터 차년도 2월 말까지입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "킨텍스(KINTEX) 사무국으로 이메일 신청을 하시면 됩니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "코리아나라장터엑스포참가지원",
   "howToApply": [
-    "직접입력"
+    "킨텍스(KINTEX) 사무국으로 이메일 신청"
   ],
   "id": "gov24-641000000765",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-29",
+  "lastSeenAt": "2026-12-30",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +61,10 @@
   "sourceId": "641000000765",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 경기도 특별관 참가비 지원",
-    "신청 기간: 매년 12월~차년도 2월 말까지"
+    "경기도는 국내외 조달시장 진출을 희망하는 도내 중소기업을 대상으로 코리아 나라장터 엑스포 참가 지원사업을 실시합니다.",
+    "경기도 특별관 참가비와 구매 및 수출상담회, 교육·세미나·설명회 등을 지원합니다.",
+    "신청은 매년 12월부터 차년도 2월 말까지 킨텍스(KINTEX) 사무국으로 이메일을 통해 가능합니다."
   ],
   "title": "코리아 나라장터 엑스포 참가 지원",
-  "verifiedAt": "2026-12-29"
+  "verifiedAt": "2026-12-30"
 }
