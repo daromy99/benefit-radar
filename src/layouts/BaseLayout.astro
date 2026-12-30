@@ -1,6 +1,7 @@
 ---
 import '../styles/global.css';
 import Header from '../components/Header.astro';
+import FamilyMarquee from '../components/FamilyMarquee.astro';
 import Footer from '../components/Footer.astro';
 import SampleBanner from '../components/SampleBanner.astro';
 import { loadAllGrants } from '../lib/grants';
@@ -97,6 +98,7 @@ const ldItems = [websiteLd(), ...jsonLd].filter(Boolean);
     <div id="main" class="flex-1" tabindex="-1">
       <slot />
     </div>
+    <FamilyMarquee />
     <Footer />
     <script>
       import '../scripts/live-status';
