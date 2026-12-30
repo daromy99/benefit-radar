@@ -1,10 +1,10 @@
 {
   "agency": "중소벤처기업부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,20 +17,36 @@
     "cash",
     "startup"
   ],
-  "documents": [],
-  "eligibility": [
-    "광역자치단체(민간과 컨소시엄 구성 필수)"
+  "documents": [
+    "사업신청서",
+    "사업계획서",
+    "개인정보동의서",
+    "기타 증빙서류"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "광역자치단체 (민간과 컨소시엄 구성 필수)",
+    "혁신주체가 소통과 교류를 활발하게 할 수 있는 창업클러스터 조성계획을 가지고 있는 지자체"
+  ],
+  "enrichedHash": "42b59032aaba5401",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "추후 신청시기가 공개될 예정이며 3~5월 예정입니다.",
+      "q": "신청기간은 언제인가요?"
+    },
+    {
+      "a": "민간과 컨소시엄 구한 광역자치단체이며, 혁신주체가 소통과 교류를 활발하게 할 수 있는 창업클러스터 조성계획을 가지고 있는 지자체입니다.",
+      "q": "지원대상은 누구인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "스타트업파크",
   "howToApply": [
-    "기타 온라인신청||직접입력"
+    "e나라도움에 접속",
+    "지자체 공무원이 직접 사업 신청"
   ],
   "id": "gov24-999000000088",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-30",
   "lifecycle": "active",
@@ -51,9 +67,9 @@
   "sourceId": "999000000088",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "중소벤처기업부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 스타트업 파크 설계용역비, 건립비 지원을 통한 혁신창업 클러스터 조성",
-    "신청 기간: 추후 신청시기 공개(3~5월 예정)"
+    "중소벤처기업부에서 혁신창업 클러스터 조성을 위한 스타트업 파크 지원사업을 추진합니다.",
+    "스타트업 파크 설계용역비와 건립비를 지원합니다.",
+    "추후 3~5월 중 신청시기가 공개될 예정입니다."
   ],
   "title": "스타트업 파크",
   "verifiedAt": "2026-12-30"

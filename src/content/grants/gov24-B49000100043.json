@@ -1,10 +1,10 @@
 {
   "agency": "고용노동부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,25 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "재활보조기구 지급 대상에 해당하는 산재근로자"
+  "documents": [
+    "산재보험 재활보조기구 처방전 및 검수확인서",
+    "세금계산서 또는 거래명세서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "재활보조기구 지급 대상에 해당하는 산재근로자",
+    "재활보조기구 각 품목별 지급 대상 요건을 충족한 경우"
+  ],
+  "enrichedHash": "dcdea0881bad8699",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "요양급여보조기산재보험급여",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "현물급여(진료비): 의료기관에서 해당 전문의가 재활보조기구를 처방 및 검수, 직접 제공 후 공단에 비용 청구",
+    "현금급여(요양비): 산재근로자가 재활보조기구 의사 처방을 받아 민간 공급업체에서 구입하고 공단에 비용 청구"
   ],
   "id": "gov24-B49000100043",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-30",
   "lifecycle": "active",
@@ -52,9 +57,9 @@
   "sourceId": "B49000100043",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "고용노동부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 요양 종결 시 지급",
-    "신청 기간: 구입일(지급일)로부터 3년이내"
+    "재활보조기구 지급 대상에 해당하는 산재근로자를 지원합니다.",
+    "구입일(지급일)로부터 3년 이내에 신청해야 합니다.",
+    "의료기관을 통한 현물급여 방식 또는 민간 구입 후 청구하는 현금급여 방식으로 지원됩니다."
   ],
   "title": "요양급여(보조기)-산재보험급여",
   "verifiedAt": "2026-12-30"

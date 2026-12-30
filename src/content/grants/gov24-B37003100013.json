@@ -1,10 +1,10 @@
 {
   "agency": "서울올림픽기념국민체육진흥공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,22 +19,34 @@
     "cash",
     "loan"
   ],
-  "documents": [],
+  "documents": [
+    "사업자등록증 등 16종 (업체 및 신청자금 종류에 따라 서류 상이, 튼튼론 홈페이지 참고)"
+  ],
   "eligibility": [
     "체육용구생산업체",
     "스포츠서비스업체",
     "민간체육시설업체"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4641261908b85355",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매년 사업계획에 따릅니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "분기별 변동금리가 적용되며 26년 4분기 기준 4.08%입니다.",
+      "q": "적용되는 금리는 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국민체육진흥기금스포츠산업융자",
   "howToApply": [
-    "기타 온라인신청"
+    "스포츠산업지원(spobiz.kspo.or.kr) 기업회원으로 회원가입 후 온라인 신청",
+    "튼튼론 홈페이지(https://www.kspo.or.kr/tuntun) 참고"
   ],
   "id": "gov24-B37003100013",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-30",
   "lifecycle": "active",
@@ -55,9 +67,9 @@
   "sourceId": "B37003100013",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울올림픽기념국민체육진흥공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 국내 체육용구생산, 서비스, 체육시설업체 관련 업체의 자금조달 애로사항 해소에 기여",
-    "신청 기간: 매년 사업계획에 따름"
+    "국내 체육용구생산, 서비스, 체육시설업체 관련 업체의 자금조달 애로사항 해소에 기여합니다.",
+    "은행담보대리대출을 통한 융자금을 지원하며 분기별 변동금리가 적용됩니다.",
+    "매년 사업계획에 따라 신청할 수 있으며 관련 홈페이지를 통해 상세 내용을 확인할 수 있습니다."
   ],
   "title": "국민체육진흥기금 스포츠산업 융자",
   "verifiedAt": "2026-12-30"

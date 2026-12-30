@@ -1,10 +1,10 @@
 {
   "agency": "중소벤처기업부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,20 +19,24 @@
     "cash",
     "startup"
   ],
-  "documents": [],
+  "documents": [
+    "사업계획서"
+  ],
   "eligibility": [
     "예비창업자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b1549daaa2b8e92e",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "예비창업패키지",
   "howToApply": [
-    "기타 온라인신청"
+    "K-스타트업 홈페이지(www.K-startup.go.kr) 접속 및 개인 회원가입",
+    "로그인 후 예비창업패키지 예비창업자 모집공고 신청하기 클릭",
+    "신청서 작성 및 사업계획서 업로드"
   ],
   "id": "gov24-999000000074",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-30",
   "lifecycle": "active",
@@ -53,9 +57,9 @@
   "sourceId": "999000000074",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "중소벤처기업부에서 안내하는 지원사업입니다.",
-    "지원 내용: 시제품제작, 마케팅 등에 소요되는 사업화 자금(평균 0.5억원), 창업프로그램(MVP 제작, 멘토링 등) 등을 지원",
-    "신청 기간: 공고 확인"
+    "중소벤처기업부에서 예비창업자를 대상으로 예비창업패키지를 지원합니다.",
+    "시제품 제작 및 마케팅 등에 소요되는 사업화 자금(평균 0.5억원)과 창업프로그램을 제공합니다.",
+    "K-스타트업 홈페이지를 통해 회원가입 후 신청서를 작성하고 사업계획서를 업로드하여 신청할 수 있습니다."
   ],
   "title": "예비창업패키지",
   "verifiedAt": "2026-12-30"

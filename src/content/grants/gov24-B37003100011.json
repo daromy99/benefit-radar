@@ -1,10 +1,10 @@
 {
   "agency": "서울올림픽기념국민체육진흥공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,34 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "기업",
-    "국내 중·소 스포츠산업체 및 협·단체 등",
-    "인턴",
-    "스포츠산업분야 구직 희망자"
+  "documents": [
+    "기업: 참여신청서 및 제반서류 제출",
+    "인턴: 공고 확인 후 기업 채용 절차에 따라 준비"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "국내 중·소 스포츠산업체 및 협·단체 등 기업",
+    "스포츠산업분야 구직 희망자 인턴"
+  ],
+  "enrichedHash": "23e32ae278e96265",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "인턴 1인당 월 173만원의 인건비가 지원되며, 기간은 3개월 및 정규직 전환 시 3개월이 추가됩니다.",
+      "q": "지원 금액과 기간은 어떻게 되나요?"
+    },
+    {
+      "a": "매년 상반기에 진행됩니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "스포츠산업인턴십지원",
   "howToApply": [
-    "기타 온라인신청"
+    "잡스포이즈(spobiz.kspo.or.kr/job) 가입 (기업은 기업회원, 인턴은 개인회원 가입)",
+    "온라인 신청 진행"
   ],
   "id": "gov24-B37003100011",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-30",
   "lifecycle": "active",
@@ -53,9 +64,9 @@
   "sourceId": "B37003100011",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울올림픽기념국민체육진흥공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ (사업개요) 국내 스포츠산업 분야 인턴십 운영을 위한 인건비 등 지원",
-    "신청 기간: 매년 상반기"
+    "국내 스포츠산업 분야 인턴십 운영을 위한 인건비 등을 지원합니다.",
+    "지원 대상은 국내 중·소 스포츠산업체 및 협·단체 등 기업과 스포츠산업분야 구직 희망자입니다.",
+    "잡스포이즈(spobiz.kspo.or.kr/job)를 통해 온라인으로 신청할 수 있습니다."
   ],
   "title": "스포츠산업 인턴십 지원",
   "verifiedAt": "2026-12-30"

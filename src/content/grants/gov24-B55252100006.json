@@ -1,10 +1,10 @@
 {
   "agency": "한국중부발전(주)",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,18 +18,20 @@
   ],
   "documents": [],
   "eligibility": [
-    "서울시 마포구, 서대문구, 영등포구 소재 중고등학교 재학생으로 취약계층 및 성적우수학생"
+    "서울시 마포구, 서대문구, 영등포구 소재 중고등학교 재학생",
+    "취약계층 및 성적우수학생"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a6326abbd4a1a8b1",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "발전소주변지역장학금지원",
   "howToApply": [
-    "신청불필요"
+    "개인 신청 불필요",
+    "학교에서 지원대상 학생을 선정하여 공문 제출"
   ],
   "id": "gov24-B55252100006",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-30",
   "lifecycle": "active",
@@ -50,9 +52,9 @@
   "sourceId": "B55252100006",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국중부발전(주)에서 안내하는 지원사업입니다.",
-    "지원 내용: 발전소주변지역 중고등학생 중 취약계층 및 성적우수학생 장학금 지원",
-    "신청 기간: 2026. 8.~2026. 10.예정"
+    "한국중부발전(주)에서 서울 발전소주변지역 중고등학생을 대상으로 장학금을 지원합니다.",
+    "지원 대상은 서울시 마포구, 서대문구, 영등포구 소재 중고등학교 재학생 중 취약계층 및 성적우수학생입니다.",
+    "신청 기간은 2026. 8.~2026. 10.예정이며, 학교에서 지원대상 학생을 선정하여 공문으로 제출합니다."
   ],
   "title": "발전소 주변지역 장학금 지원(서울)",
   "verifiedAt": "2026-12-30"

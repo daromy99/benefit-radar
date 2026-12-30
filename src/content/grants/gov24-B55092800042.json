@@ -1,10 +1,10 @@
 {
   "agency": "국민건강보험공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-30",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,21 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "조산아 및 저체중 출생아 외래진료비 본인부담률 경감신청서",
+    "출생증명서",
+    "주민등록등본"
+  ],
   "eligibility": [
     "조산아: 재태기간(임신기간) 37주 미만 출생아",
     "저체중 출생아: 출생체중 2,500g 이하 출생아"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "287fe5ea8798e2bf",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "주민등록 이후 출생일로부터 최대 5년 4개월 이내입니다.",
+      "q": "신청기간은 언제인가요?"
+    },
+    {
+      "a": "외래진료 시 요양기관 종별 및 상병 구분없이 동일하게 요양급여비용 총액의 5%를 적용합니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "조산아및저체중출생아외래진료비본인부담률경감",
   "howToApply": [
-    "기타 온라인신청||방문신청||직접입력"
+    "국민건강보험공단 지사 내방, 우편, 팩스, 홈페이지, 어플을 통해 신청",
+    "요양기관을 통해 신청"
   ],
   "id": "gov24-B55092800042",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-30",
   "lifecycle": "active",
@@ -51,9 +65,9 @@
   "sourceId": "B55092800042",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "국민건강보험공단에서 안내하는 지원사업입니다.",
-    "지원 내용: 조산아(재태기간 37주 미만 출생아) 및 저체중 출생아(출생체중 2,500g 이하)에 대하여 외래진료 시 요양기관 종별 및 상병 구분없이 동일하게 요양급여비용 총액의 5% 적용",
-    "신청 기간: 주민등록 이후 출생일로부터 최대 5년 4개월 이내"
+    "조산아 및 저체중 출생아를 대상으로 외래진료비 본인부담률을 경감해 드립니다.",
+    "재태기간과 출생체중에 따라 출생일로부터 최대 5년 4개월까지 혜택을 받을 수 있습니다.",
+    "국민건강보험공단 지사(내방, 우편, 팩스, 홈페이지, 어플) 또는 요양기관을 통해 신청할 수 있습니다."
   ],
   "title": "조산아 및 저체중 출생아 외래진료비 본인부담률 경감",
   "verifiedAt": "2026-12-30"
