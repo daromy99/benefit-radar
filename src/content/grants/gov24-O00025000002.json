@@ -1,10 +1,10 @@
 {
   "agency": "울산시설공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-31",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,25 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "기본증명서(사망자)",
+    "가족관계증명서(사망자)"
+  ],
   "eligibility": [
-    "국민기초생활수급자(생계,의료급여 수급자)",
+    "국민기초생활수급자(생계, 의료급여 수급자)",
     "국가유공자, 독립유공자, 민주유공자 및 그 배우자",
     "관내에서 사망한 무연고자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "08f2c90824583eb4",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장사시설이용요금감면",
   "howToApply": [
-    "방문신청"
+    "울산하늘공원 방문 신청"
   ],
   "id": "gov24-O00025000002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-31",
   "lifecycle": "active",
@@ -52,9 +55,9 @@
   "sourceId": "O00025000002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "울산시설공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 승화원(화장) 전액면제",
-    "신청 기간: 상시신청"
+    "울산시설공단에서 장사시설 이용요금 감면 사업을 상시 신청받습니다.",
+    "대상에 따라 승화원 화장 비용, 장례식장 시설사용료, 추모의집 및 자연장지 사용료 등을 감면 또는 전액 면제받을 수 있습니다.",
+    "울산하늘공원에 방문하여 신청할 수 있습니다."
   ],
   "title": "장사시설 이용요금 감면",
   "verifiedAt": "2026-12-31"

@@ -1,10 +1,10 @@
 {
   "agency": "법무부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-31",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,33 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "중소기업"
+  "documents": [
+    "지원신청서",
+    "기업현황표",
+    "사업자등록증사본",
+    "소기업확인서",
+    "법인등기부등본(법인인 경우)",
+    "대표자확인서"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "eligibility": [
+    "중소기업",
+    "상시근로자수가 1천명 미만, 자산총액이 5천억원 미만으로서 ｢중소기업기본법 시행령 ｣제3조 [별표 1]의 기준에 해당하는 중소기업",
+    "현재 중소기업을 운영하고 있지 않더라도 중소기업 창업 과정에서 발생하는 법률 문제로 고민중이신 개인"
+  ],
+  "enrichedHash": "720d34256de85f97",
+  "exclusions": [
+    "형사사건, 행정사건, 단순집행 사건의 경우 지원대상에서 제외"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "중소기업법률지원신청",
   "howToApply": [
-    "기타 온라인신청"
+    "온라인 신청 및 접수",
+    "지원 타당성 검토 및 확정",
+    "서비스 실시"
   ],
   "id": "gov24-PTR000051535",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2026-12-31",
   "lifecycle": "active",
@@ -52,9 +65,9 @@
   "sourceId": "PTR000051535",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "법무부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 법률 지원 분야",
-    "신청 기간: 접수기관 별 상이"
+    "법무부에서 중소기업을 대상으로 법률 지원을 실시합니다.",
+    "신청 기간은 접수기관 별로 다릅니다.",
+    "미지급 대금 회수, 계약서 검토 등 중소기업 관련 제반 법률문제 상담과 자문을 제공합니다."
   ],
   "title": "중소기업 법률 지원 신청",
   "verifiedAt": "2026-12-31"

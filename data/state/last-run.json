@@ -1,42 +1,42 @@
 {
   "active": {
-    "after": 11221,
-    "before": 11196
+    "after": 11178,
+    "before": 11221
   },
   "ai": {
-    "candidates": 1695,
-    "deferred": 1345,
-    "detailCalls": 318,
-    "failed": 75,
-    "processed": 275,
+    "candidates": 1427,
+    "deferred": 1331,
+    "detailCalls": 96,
+    "failed": 72,
+    "processed": 24,
     "provider": "gemini:gemini-3.5-flash-lite",
-    "rateLimited": 0,
-    "stoppedReason": null,
-    "ungrounded": 7
+    "rateLimited": 3,
+    "stoppedReason": "quota",
+    "ungrounded": 8
   },
   "counts": {
-    "changed": 6,
-    "missed": 91,
-    "new": 38,
-    "prunedClosed": 6262,
+    "changed": 0,
+    "missed": 77,
+    "new": 0,
+    "prunedClosed": 6203,
     "purgedSamples": 0,
-    "reactivated": 1,
-    "removed": 14,
-    "unchanged": 11100
+    "reactivated": 0,
+    "removed": 43,
+    "unchanged": 11144
   },
   "dryRun": false,
   "failureReason": null,
   "guard": {
-    "after": 11221,
-    "before": 11196,
-    "dropRatio": 0,
+    "after": 11178,
+    "before": 11221,
+    "dropRatio": 0.0038321005257998396,
     "ok": true,
     "threshold": 0.3
   },
   "mode": "real",
   "ok": true,
   "retentionDays": 30,
-  "runAt": "2026-12-30T23:48:51.212Z",
+  "runAt": "2026-12-31T01:34:43.390Z",
   "sources": {
     "bizinfo": {
       "apiCalls": 1,
