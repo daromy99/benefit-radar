@@ -1,10 +1,10 @@
 {
   "agency": "재단법인경기문화재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-31",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,25 +16,25 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "⚬ 경기도 주소 예술인·예술단체의 지속가능한 활동을 위한 창작기반 조성",
-    "예술인 창작 준비지원(문학, 시각예술, 융복합예술 분야)",
-    "창작공간 임차료 지원",
-    "창작공간 기획프로그램 지원"
+  "documents": [
+    "지원신청서 내 기재된 서류"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "경기도 주소 예술인·예술단체"
+  ],
+  "enrichedHash": "1aca062160bad843",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "예술인창작기반지원창작준비창작공간임차료창작공간기획프로그램",
   "howToApply": [
-    "기타 온라인신청"
+    "경기문화재단 누리집(www.ggcf.kr)에서 공고문 확인",
+    "국가문화예술지원시스템(www.ncas.or.kr)을 통해 온라인 신청"
   ],
   "id": "gov24-O00045300001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-30",
+  "lastSeenAt": "2026-12-31",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +53,10 @@
   "sourceId": "O00045300001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "재단법인경기문화재단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 예술인 창작기반지원",
-    "신청 기간: 상반기 중"
+    "경기도 주소 예술인과 예술단체의 지속가능한 활동을 위한 창작기반 지원사업입니다.",
+    "지원 분야는 예술인 창작 준비지원, 창작공간 임차료 지원, 창작공간 기획프로그램 지원으로 구성되어 있습니다.",
+    "신청은 상반기 중에 경기문화재단 누리집에서 공고 확인 후 국가문화예술지원시스템을 통해 온라인으로 할 수 있습니다."
   ],
   "title": "예술인 창작기반지원(창작준비, 창작공간 임차료, 창작공간 기획프로그램)",
-  "verifiedAt": "2026-12-30"
+  "verifiedAt": "2026-12-31"
 }

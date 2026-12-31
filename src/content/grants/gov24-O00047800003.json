@@ -1,10 +1,10 @@
 {
   "agency": "광주시민장학회",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-31",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,24 +18,31 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "장학금 신청서",
+    "주민등록초본",
+    "재학증명서",
+    "성적증명서 등",
+    "모집분야별 신청서류(장학생 모집 공고문 확인 필요)"
+  ],
   "eligibility": [
     "성적우수자, 저소득가정 학생, 예체능 특기자 등",
     "만 30세 미만의 학생(중,고,대학생)",
     "광주시에 2년 이상 계속 거주 중인 시민 또는 시민의 자녀"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b9a9dafe65020005",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "광주시민장학회장학금지원",
   "howToApply": [
-    "방문신청"
+    "신청기간 내 광주시민장학회 방문",
+    "장학생 모집 공고문에 안내된 구비서류 제출"
   ],
   "id": "gov24-O00047800003",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-30",
+  "lastSeenAt": "2026-12-31",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +61,10 @@
   "sourceId": "O00047800003",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "광주시민장학회에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 장학금 지원",
-    "신청 기간: 매년 3월 중순 ~ 3월 말"
+    "광주시민장학회에서 성적우수자, 저소득가정 학생, 예체능 특기자 등을 대상으로 장학금을 지원합니다.",
+    "중학생 60만원, 고등학생 100만원, 대학생 300만원이 지원됩니다.",
+    "매년 3월 중순부터 3월 말까지 신청기간 내에 광주시민장학회에 방문하여 신청할 수 있습니다."
   ],
   "title": "광주시민장학회 장학금 지원",
-  "verifiedAt": "2026-12-30"
+  "verifiedAt": "2026-12-31"
 }

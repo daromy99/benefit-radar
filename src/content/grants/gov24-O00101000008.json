@@ -1,10 +1,10 @@
 {
   "agency": "재단법인전북특별자치도평생교육장학진흥원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-31",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,40 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "전북특별자치도 내 학교 밖 청소년 및 청소년 쉼터 거주 청소년 중 청소년 지원센터 및 쉼터에서 추천받은 자",
-    "심사기준 : 도내 학교밖 청소년 및 청소년쉼터에 거주중인 교육소외계층 청소년으로서 진흥원의 추천기준(진학,자격증취득, 취업준비 등)에 부합하는 자"
+  "documents": [
+    "홈페이지 참조(https://www.jbiles.or.kr)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "전북특별자치도 내 학교 밖 청소년 및 청소년 쉼터 거주 청소년",
+    "청소년 지원센터 및 쉼터에서 추천받은 자",
+    "진흥원의 추천기준(진학, 자격증 취득, 취업 준비 등)에 부합하는 자"
+  ],
+  "enrichedHash": "1945de6711c660d6",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "1인당 지원금액은 100만원입니다.",
+      "q": "지원금액은 얼마인가요?"
+    },
+    {
+      "a": "선발인원은 30명입니다.",
+      "q": "선발인원은 몇 명인가요?"
+    },
+    {
+      "a": "전북특별자치도 내 청소년지원센터, 쉼터의 추천을 받은 자가 신청할 수 있습니다.",
+      "q": "신청 방법은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "꿈키움장학금",
   "howToApply": [
-    "직접입력"
+    "전북특별자치도 내 청소년지원센터 및 쉼터의 추천을 받음",
+    "진흥원 장학생선발심사위원회에서 심의 확정"
   ],
   "id": "gov24-O00101000008",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-30",
+  "lastSeenAt": "2026-12-31",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +68,10 @@
   "sourceId": "O00101000008",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "재단법인전북특별자치도평생교육장학진흥원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 꿈키움 장학금",
-    "신청 기간: 2026.3월"
+    "전북특별자치도 내 학교 밖 청소년과 청소년 쉼터 거주 청소년을 대상으로 꿈키움 장학금을 지원합니다.",
+    "선발인원은 30명이며 1인당 지원금액은 100만원입니다.",
+    "신청기간은 2026.3월이며 청소년지원센터 및 쉼터의 추천을 받아 진행됩니다."
   ],
   "title": "전북특별자치도 꿈키움 장학금",
-  "verifiedAt": "2026-12-30"
+  "verifiedAt": "2026-12-31"
 }

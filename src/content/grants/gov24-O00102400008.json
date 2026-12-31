@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 김제시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-31",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,20 +20,31 @@
   ],
   "documents": [],
   "eligibility": [
-    "김제시에 1년 이상 주소를 두고 거주하는 김제시민 및 김제시민의 자녀로 김제지역 학교 출신 초·중·고등·대학생"
+    "김제시에 1년 이상 주소를 두고 거주하는 김제시민 및 김제시민의 자녀",
+    "김제지역 학교 출신 초·중·고등·대학생"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "10b1efee4aa47eab",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "초·중·고등학생은 100만원, 대학생은 100~600만원을 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "일반장학금(계속/당해년도), 이·통장 자녀 장학금, 꿈키움장학금, 희망나눔장학금이 있습니다.",
+      "q": "장학생은 어떤 종류가 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "김제사랑장학생선발",
   "howToApply": [
-    "방문신청"
+    "주소지 읍면동 행정복지센터에 방문하여 신청",
+    "지원요건 충족자가 기간 내 구비서류 제출"
   ],
   "id": "gov24-O00102400008",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-30",
+  "lastSeenAt": "2026-12-31",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +63,10 @@
   "sourceId": "O00102400008",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 김제시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지역 우수인재 발굴 및 관내학교보내기 실현을 위한 김제사랑 장학금 지원",
-    "신청 기간: 공고게시"
+    "김제사랑 장학생 선발 공고입니다.",
+    "초·중·고등학생 및 대학생을 대상으로 장학금을 지원합니다.",
+    "주소지 읍면동 행정복지센터를 통해 방문 신청할 수 있습니다."
   ],
   "title": "김제사랑장학생 선발",
-  "verifiedAt": "2026-12-30"
+  "verifiedAt": "2026-12-31"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "화성시인재육성재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-31",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,39 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "화성 into 테크노폴 : 본인 또는 부모, 친권자가 1년이상 화성시 거주 중인 고등학생 및 대학생"
+  "documents": [
+    "주민등록초본",
+    "재학 증명서",
+    "통장사본",
+    "여권사본",
+    "참가서약서",
+    "장학금 지급 신청서",
+    "가족관계증명서(필요시)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "본인 또는 부모, 친권자가 1년 이상 화성시 거주 중인 고등학생 및 대학생"
+  ],
+  "enrichedHash": "63c4c67d68a174b0",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "공고별 상이하므로 공고문을 참조해야 합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "해외탐방 활동 비용 지원(일부 자부담) 및 사전, 사후 역량강화 활동을 지원합니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "화성into테크노폴",
   "howToApply": [
-    "기타 온라인신청"
+    "화성시인재육성재단 화성 into 테크노폴 신청 페이지(www.hstree.org)에서 신청"
   ],
   "id": "gov24-O00058400001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-30",
+  "lastSeenAt": "2026-12-31",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +67,10 @@
   "sourceId": "O00058400001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "화성시인재육성재단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 화성 into 테크노폴",
-    "신청 기간: 공고별 상이(공고문 참조)"
+    "화성 into 테크노폴 사업은 고등학생 및 대학생을 대상으로 해외탐방 활동 비용 등을 지원합니다.",
+    "본인 또는 부모, 친권자가 1년 이상 화성시에 거주 중인 학생이 신청할 수 있습니다.",
+    "신청 기간은 공고별로 상이하므로 화성시인재육성재단 홈페이지를 확인해야 합니다."
   ],
   "title": "화성 into 테크노폴",
-  "verifiedAt": "2026-12-30"
+  "verifiedAt": "2026-12-31"
 }

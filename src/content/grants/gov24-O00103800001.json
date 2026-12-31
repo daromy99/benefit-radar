@@ -1,10 +1,10 @@
 {
   "agency": "재단법인완주군인재육성재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-31",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,7 +16,14 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신청서",
+    "졸업증명서",
+    "건강보험료납입증명서",
+    "성적증명서",
+    "주민등록초본",
+    "가족관계증명서 등"
+  ],
   "eligibility": [
     "일반장학생 : 2~4년제 대학생",
     "특별-생활 : 부모합계 건강보험료 10만원 미만의 대학생",
@@ -24,18 +31,27 @@
     "특별-지역고교입학(재학) : 지역 중학교 졸업 후 지역 고등학교 입학한 학생",
     "특별-예체기능상업 : 완주지역 중고등학생 또는 중고등학교 출신의 학생"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "871eed706f51fad2",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "접수기관 별로 상이합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "대학생 대상으로 년 2회 각 150만원을 지원합니다.",
+      "q": "일반장학생 지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "완주군인재육성재단애향장학금",
   "howToApply": [
-    "방문신청"
+    "재단 또는 각 읍, 면사무소 방문 신청"
   ],
   "id": "gov24-O00103800001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-30",
+  "lastSeenAt": "2026-12-31",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +70,10 @@
   "sourceId": "O00103800001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "재단법인완주군인재육성재단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 일반장학생 : 대학생 대상으로 년 2회 각 150만원",
-    "신청 기간: 접수기관 별 상이"
+    "완주군인재육성재단에서 다양한 유형의 애향장학금 지원 사업을 시행합니다.",
+    "일반장학생 및 특별장학생(생활, 지역대학입학, 지역고교입학, 예체기능상업 등)을 대상으로 합니다.",
+    "신청 기간은 접수기관 별로 상이하며 재단 또는 각 읍, 면사무소를 방문하여 신청할 수 있습니다."
   ],
   "title": "완주군인재육성재단 애향장학금",
-  "verifiedAt": "2026-12-30"
+  "verifiedAt": "2026-12-31"
 }

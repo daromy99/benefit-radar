@@ -1,10 +1,10 @@
 {
   "agency": "재단법인화성시여성가족청소년재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-31",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,7 +20,9 @@
     "cash",
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "신청서에 사용료 등의 감면사유를 증명할 수 있는 서류"
+  ],
   "eligibility": [
     "국민기초생활수급권자",
     "국가 유공자증을 소지한 본인 및 국가유공자유족증을 소지한 가족",
@@ -35,18 +37,29 @@
     "본인 그린카드로 결제 가능한자",
     "경기아이플러스카드로 결제 가능한자(본인 및 자녀에 한함)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "bd7b59dcafd69742",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "접수기관 별 상이합니다.",
+      "q": "신청기간은 언제인가요?"
+    },
+    {
+      "a": "대상에 따라 50%, 30%, 10% 감면을 받을 수 있습니다.",
+      "q": "수강료 감면 비율은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "여성비전센터교육운영",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "유앤아이센터 온라인 신청 (www.hswf.or.kr/unicenter 가입 후 진행)",
+    "모두누림센터 온라인 신청 (www.hswf.or.kr/modunurim가입 후 진행)",
+    "화성시여성비전센터 직접 방문 신청"
   ],
   "id": "gov24-O00058000005",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-30",
+  "lastSeenAt": "2026-12-31",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -65,10 +78,10 @@
   "sourceId": "O00058000005",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "재단법인화성시여성가족청소년재단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 수강료 감면(50%)",
-    "신청 기간: 접수기관 별 상이"
+    "화성시여성비전센터 교육 운영과 관련하여 수강료 감면 혜택이 제공됩니다.",
+    "수강료는 대상에 따라 50%, 30%, 10% 감면을 받을 수 있습니다.",
+    "신청기간은 접수기관 별로 상이하며, 온라인 또는 방문을 통해 신청할 수 있습니다."
   ],
   "title": "여성비전센터 교육 운영",
-  "verifiedAt": "2026-12-30"
+  "verifiedAt": "2026-12-31"
 }

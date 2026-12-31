@@ -1,10 +1,10 @@
 {
   "agency": "(재)달성교육재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-31",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "장학생 선발신청서",
+    "학교장추천서",
+    "주민등록등본",
+    "주민등록초본(주소변동 유)",
+    "개인(신용)정보 수집·이용·제공 및 조회 동의서",
+    "신청인 서약서",
+    "건강보험료 납부증명서(전년도 전체, 부·모 모두)",
+    "지방세 세목별 과세 증명서(부·모 모두, 전국단위 전년도 7, 9월 토지, 건축물, 주택분)",
+    "성적증명서",
+    "교육비납입증명서",
+    "재학증명서",
+    "가족관계증명서(다자녀가점)"
+  ],
   "eligibility": [
     "공고일 기준 달성군에 등록기준지 및 주소지를 2년 이상 두고 있는 군민 또는 그의 자녀",
     "달성군 북한이탈주민 지원업무 담당과장이 추천한 학생"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "58350004c97f55b5",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "달성장학금북한이탈주민가정특별장학생",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 행정복지센터 방문 신청"
   ],
   "id": "gov24-O00228500005",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-30",
+  "lastSeenAt": "2026-12-31",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +66,10 @@
   "sourceId": "O00228500005",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "(재)달성교육재단에서 안내하는 지원사업입니다.",
-    "지원 내용: 북한이탈주민 학생의 교육격차 문제 해소 및 생활안정 지원을 위해 달성군 북한이탈주민 지원(60만원)",
-    "신청 기간: 추후 공지"
+    "북한이탈주민 가정 학생의 교육격차 해소와 생활안정을 지원하는 장학 사업입니다.",
+    "달성군 북한이탈주민 지원업무 담당과장이 추천한 학생을 대상으로 합니다.",
+    "신청 기간은 추후 공지될 예정이며, 거주지 관할 행정복지센터에 방문하여 신청합니다."
   ],
   "title": "달성 장학금(북한이탈주민 가정 특별장학생)",
-  "verifiedAt": "2026-12-30"
+  "verifiedAt": "2026-12-31"
 }

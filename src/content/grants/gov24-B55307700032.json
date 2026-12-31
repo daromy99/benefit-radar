@@ -1,10 +1,10 @@
 {
   "agency": "소상공인시장진흥공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-31",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,23 +19,36 @@
     "cash",
     "loan"
   ],
-  "documents": [],
-  "eligibility": [
-    "(재해) 집중호우, 태풍, 폭설, 화재 등으로 피해를 입고, 지자체에서 \"재해 중소기업(소상공인) 확인증\"을 발급받은 소상공인",
-    "(일시적 경영애로) 매출감소 등 경영애로를 겪고 있는 소상공인"
+  "documents": [
+    "소상공인정책자금 사이트(ols.semas.or.kr) 내 공지사항에서 별도 안내"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "집중호우, 태풍, 폭설, 화재 등으로 피해를 입고, 지자체에서 \"재해 중소기업(소상공인) 확인증\"을 발급받은 소상공인",
+    "매출감소 등 경영애로를 겪고 있는 소상공인"
+  ],
+  "enrichedHash": "26f1b8f3c0417acc",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "소상공인정책자금 사이트 별도 안내",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "대출신청 접수는 본인만 가능합니다.",
+      "q": "대출 신청은 누가 할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "긴급경영안정자금",
   "howToApply": [
-    "기타 온라인신청"
+    "소상공인 정책자금 사이트(ols.semas.or.kr)에서 온라인 접수 (필요시 취급은행 등을 통한 신청서류 접수 대행 가능)",
+    "고령층 등 디지털 소외 소상공인의 경우 공단 관할 지역센터 방문 접수 가능",
+    "대출신청 접수는 본인만 가능함"
   ],
   "id": "gov24-B55307700032",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-30",
+  "lastSeenAt": "2026-12-31",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +67,10 @@
   "sourceId": "B55307700032",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "소상공인시장진흥공단에서 안내하는 지원사업입니다.",
-    "지원 내용: □ 융자범위",
-    "신청 기간: 소상공인정책자금 사이트 별도 안내"
+    "집중호우, 태풍, 폭설, 화재 등으로 피해를 입고 확인증을 발급받은 소상공인과 매출감소 등 일시적 경영애로를 겪고 있는 소상공인을 위한 긴급경영안정자금 지원 사업입니다.",
+    "재해 소상공인은 연 2.0%의 고정금리와 5년 이내 대출기간, 최대 1억원의 대출한도로 융자 지원을 받을 수 있습니다.",
+    "일시적 경영애로 소상공인은 정책자금 기준금리의 변동금리와 5년 이내 대출기간, 최대 7천만원의 대출한도로 융자 지원을 받을 수 있습니다."
   ],
   "title": "긴급경영안정자금",
-  "verifiedAt": "2026-12-30"
+  "verifiedAt": "2026-12-31"
 }

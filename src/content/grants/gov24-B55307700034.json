@@ -1,10 +1,10 @@
 {
   "agency": "소상공인시장진흥공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-31",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,22 +19,35 @@
     "cash",
     "loan"
   ],
-  "documents": [],
-  "eligibility": [
-    "소상공인 지식배움터(http://edu.sbiz.or.kr) 내 제휴교육 중 신용회복위원회의 신용관리교육을 사전 이수한 중‧저신용(대출신청일 기준 NCB 개인신용평점 839점 이하) 소상공인"
+  "documents": [
+    "소상공인정책자금 사이트 내 공지사항에서 별도 안내"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "소상공인 지식배움터 내 제휴교육 중 신용회복위원회의 신용관리교육을 사전 이수한 소상공인",
+    "대출신청일 기준 NCB 개인신용평점 839점 이하인 중‧저신용 소상공인"
+  ],
+  "enrichedHash": "90989e0e21de0a9e",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "소상공인정책자금 사이트에서 별도 안내합니다.",
+      "q": "신청기간은 언제인가요?"
+    },
+    {
+      "a": "대출금리는 정책자금 기준금리 + 1.6%p의 변동금리이며, 대출기간은 거치기간 2년을 포함하여 5년 이내입니다.",
+      "q": "대출금리와 대출기간은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "신용취약소상공인자금",
   "howToApply": [
-    "기타 온라인신청"
+    "온라인: 소상공인 정책자금 사이트에서 온라인 접수 (필요시 취급은행 등을 통한 신청서류 접수 대행 가능, 고령층 등 디지털 소외 소상공인의 경우 공단 관할 지역센터 방문 접수 가능)",
+    "본인접수: 대출신청 접수는 본인만 가능함"
   ],
   "id": "gov24-B55307700034",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-30",
+  "lastSeenAt": "2026-12-31",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +66,10 @@
   "sourceId": "B55307700034",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "소상공인시장진흥공단에서 안내하는 지원사업입니다.",
-    "지원 내용: □ 융자범위",
-    "신청 기간: 소상공인정책자금 사이트 별도 안내"
+    "신용취약소상공인자금의 소관기관은 소상공인시장진흥공단입니다.",
+    "대출한도는 3천만원이며 융자방식은 소진공을 통한 직접대출입니다.",
+    "신청은 소상공인 정책자금 사이트를 통해 온라인으로 접수할 수 있습니다."
   ],
   "title": "신용취약소상공인자금",
-  "verifiedAt": "2026-12-30"
+  "verifiedAt": "2026-12-31"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "한국에너지공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-31",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,29 @@
   ],
   "documents": [],
   "eligibility": [
-    "온실가스 배출권의 할당 및 거래에 관한 법률 제 8조 규정에 따른 배출권거래제 할당대상업체 내 중소 중견기업"
+    "온실가스 배출권의 할당 및 거래에 관한 법률 제 8조 규정에 따른 배출권거래제 할당대상업체 내 중소·중견기업"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b4107f8dd72f9bad",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "온실가스 감축설비 도입 총 사업비의 70% 이내(중소 70%, 중견 50% 이내)로 지원합니다.",
+      "q": "지원 금액은 얼마나 되나요?"
+    },
+    {
+      "a": "공고에 따릅니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "배출권거래제감축설비지원",
   "howToApply": [
-    "기타 온라인신청"
+    "홈페이지 주소 (https://min24.energy.or.kr/etsg/sg/main/main.do)를 통해 신청"
   ],
   "id": "gov24-B55353000220",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-30",
+  "lastSeenAt": "2026-12-31",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +59,10 @@
   "sourceId": "B55353000220",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국에너지공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 중소 중견 할당대상업체의 실질적인 온실가스 감축을 위한 온실가스 감축 지원",
-    "신청 기간: 공고에 따름"
+    "중소·중견 할당대상업체의 온실가스 감축설비 도입을 지원하는 사업입니다.",
+    "온실가스 감축설비 도입 총 사업비의 중소기업 70%, 중견기업 50% 이내를 지원합니다.",
+    "신청은 한국에너지공단 홈페이지를 통해 가능합니다."
   ],
   "title": "배출권거래제 감축설비 지원",
-  "verifiedAt": "2026-12-30"
+  "verifiedAt": "2026-12-31"
 }

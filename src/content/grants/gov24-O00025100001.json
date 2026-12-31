@@ -1,10 +1,10 @@
 {
   "agency": "울산광역시도시공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-31",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,22 +17,24 @@
     "cash",
     "loan"
   ],
-  "documents": [],
+  "documents": [
+    "기초생활수급자 증명서"
+  ],
   "eligibility": [
     "「국민기초생활 보장법」에 의한 국민기초생활보장 수급자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "dbaa45d74a96454a",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "기초수급자임대보증금및임대료할인",
   "howToApply": [
-    "방문신청"
+    "울산광역시도시공사 계약 시 기초생활수급자 증명서 제출"
   ],
   "id": "gov24-O00025100001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-30",
+  "lastSeenAt": "2026-12-31",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +53,10 @@
   "sourceId": "O00025100001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "울산광역시도시공사에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 50년 공공임대주택 아파트 국민기초생활보장 수급자 임대보증금 및 임대료 감면",
-    "신청 기간: 신규(재)계약시 신청"
+    "울산광역시도시공사에서 50년 공공임대주택 아파트에 거주하는 국민기초생활보장 수급자를 대상으로 임대보증금 및 임대료를 감면합니다.",
+    "신청 기간은 신규 또는 재계약 시에 신청할 수 있습니다.",
+    "계약 시 기초생활수급자 증명서를 제출해야 합니다."
   ],
   "title": "기초수급자 임대보증금 및 임대료 할인",
-  "verifiedAt": "2026-12-30"
+  "verifiedAt": "2026-12-31"
 }

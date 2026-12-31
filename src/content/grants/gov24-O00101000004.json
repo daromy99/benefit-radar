@@ -1,10 +1,10 @@
 {
   "agency": "재단법인전북특별자치도평생교육장학진흥원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-31",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,24 +18,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "신청요건 : 전북특별자치도 소재 고등학교 재학생으로 다음 어느 하나에 해당하는 자",
-    "전북도민자녀(보호자 또는 학생의 주민등록이 공고일6개월전부터 전북자치도에 등록)",
-    "보호자의 등록기준지가 전북자치도이고 신청학생이 전북자치도 소재 중학교 졸업한 자"
+  "documents": [
+    "홈페이지 참조(https://www.jbiles.or.kr)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "전북특별자치도 소재 고등학교 재학생",
+    "전북도민자녀(보호자의 주민등록이 공고일 6개월 전부터 전북에 등록된 자)",
+    "보호자의 등록기준지가 전북이고 신청 학생이 전북 소재 중학교를 졸업한 자"
+  ],
+  "enrichedHash": "3ef6d51d9f33662d",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "희망장학금",
   "howToApply": [
-    "기타 온라인신청"
+    "재단법인전북특별자치도평생교육장학진흥원 홈페이지(https://www.jbiles.or.kr) 접속",
+    "온라인 신청"
   ],
   "id": "gov24-O00101000004",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-30",
+  "lastSeenAt": "2026-12-31",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +57,10 @@
   "sourceId": "O00101000004",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "재단법인전북특별자치도평생교육장학진흥원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 학업장려 생활비 지원 서비스",
-    "신청 기간: 2026.8월중"
+    "전북특별자치도 소재 고등학교 재학생을 대상으로 학업장려 생활비를 지원합니다.",
+    "선발 인원은 총 100명이며 1인당 지원 금액은 50만원입니다.",
+    "신청 기간은 2026.8월중이며 공식 홈페이지에서 온라인으로 신청할 수 있습니다."
   ],
   "title": "전북특별자치도 희망 장학금",
-  "verifiedAt": "2026-12-30"
+  "verifiedAt": "2026-12-31"
 }

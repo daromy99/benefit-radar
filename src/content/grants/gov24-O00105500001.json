@@ -1,10 +1,10 @@
 {
   "agency": "(재)전주인재육성재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-31",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,44 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "전주시민의 자녀로서 전주시 소재 고등학생, 대학생(전국), 전북도내 초,중,고등학교 특기생(개인,단체)"
+  "documents": [
+    "신청서",
+    "개인정보동의서",
+    "주민등록등본",
+    "성적증명서(수상실적증명서)",
+    "재학증명서",
+    "고등학교 졸업증명서(대학생)",
+    "등록금 고지서(대학생)",
+    "건강보험 관련서류 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "전주시민의 자녀",
+    "전주시 소재 고등학생",
+    "대학생(전국)",
+    "전북도내 초, 중, 고등학교 특기생(개인, 단체)"
+  ],
+  "enrichedHash": "6cfe4fc795df9381",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상, 하반기 기간을 정하여 신청합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "원문에 금액 정보가 없습니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역우수인재장학생선발",
   "howToApply": [
-    "방문신청||직접입력"
+    "방문신청 : 재단 사무국 (전주시 완산구 현무1길 31-5, 청년이음전주 4층)",
+    "인터넷(이메일)신청 : jhyou04@jinjar.kr"
   ],
   "id": "gov24-O00105500001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-30",
+  "lastSeenAt": "2026-12-31",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +74,10 @@
   "sourceId": "O00105500001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "(재)전주인재육성재단에서 안내하는 지원사업입니다.",
-    "지원 내용: 전주시민의 자녀로서 고등학생, 대학생, 특기장학생(초,중,고) 장학금 지급",
-    "신청 기간: 상,하반기 기간을 정하여 신청"
+    "(재)전주인재육성재단에서 지역우수인재 장학생을 선발합니다.",
+    "전주시민의 자녀인 고등학생, 대학생 및 전북도내 초·중·고 특기장학생을 대상으로 장학금을 지급합니다.",
+    "신청은 상·하반기 기간을 정하여 진행되며 방문 또는 이메일로 접수할 수 있습니다."
   ],
   "title": "지역우수인재 장학생 선발",
-  "verifiedAt": "2026-12-30"
+  "verifiedAt": "2026-12-31"
 }

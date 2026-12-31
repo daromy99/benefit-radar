@@ -1,10 +1,10 @@
 {
   "agency": "재단법인전북특별자치도콘텐츠융합진흥원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-31",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,51 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "과제신청서 및 수행계획서",
+    "사업비 산출내역서",
+    "위탁사업 계획서",
+    "자산취득 계획서",
+    "수행기업 소개서",
+    "참여인력 이력",
+    "신규채용 계획",
+    "참여인력 과제참여 현황",
+    "정부지원 수혜실적",
+    "직접참여인력 및 이해관계자 리스트",
+    "개인정보 수집 이용 제공 동의서",
+    "중복지원 여부 확인서",
+    "기업자부담금 확약서",
+    "권리확약서",
+    "지역특화소재 증빙",
+    "사업자등록증",
+    "4대보험 가입자 명부",
+    "표준재무제표 등"
+  ],
   "eligibility": [
     "전북 내에 본사 사업장을 둔 콘텐츠 관련 기업체"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "4057c09a6fd4f210",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "전북 내에 본사 사업장을 둔 콘텐츠 관련 기업체입니다.",
+      "q": "지원 대상은 어떻게 되나요?"
+    },
+    {
+      "a": "공간기반형(설치형 콘텐츠 제작지원)과 자율형(다분야 콘텐츠 제작지원)으로 지원합니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역특화콘텐츠개발지원",
   "howToApply": [
-    "기타 온라인신청"
+    "e나라도움(www.gosims.go.kr) 공모신청을 통해 온라인 신청",
+    "홈페이지 내 공고 신청 확인"
   ],
   "id": "gov24-O00101100005",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-30",
+  "lastSeenAt": "2026-12-31",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +79,10 @@
   "sourceId": "O00101100005",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "재단법인전북특별자치도콘텐츠융합진흥원에서 안내하는 지원사업입니다.",
-    "지원 내용: 1. 공간기반형",
-    "신청 기간: 홈페이지 내 공고 신청"
+    "전북 내 본사 사업장을 둔 콘텐츠 관련 기업체를 대상으로 합니다.",
+    "공간기반형과 자율형으로 나누어 지역 특화콘텐츠 제작을 지원합니다.",
+    "e나라도움(www.gosims.go.kr)을 통해 온라인으로 신청할 수 있습니다."
   ],
   "title": "지역특화콘텐츠 개발지원",
-  "verifiedAt": "2026-12-30"
+  "verifiedAt": "2026-12-31"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "울산연구원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-31",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "시 소재 고등학교 졸업자로 공고일 현재 본인 또는 보호자 울산 거주자",
-    "직전학기 취득학점이 12학점 이상, 성적이 4.0/4.5 또는 3.7/4.3 이상인 학생"
+  "documents": [
+    "신청서 등 공고문에 적혀있는 서류"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "울산 소재 고등학교 졸업자",
+    "공고일 현재 본인 또는 보호자가 울산에 거주하는 자",
+    "직전학기 취득학점이 12학점 이상인 학생",
+    "직전학기 성적이 4.0/4.5 또는 3.7/4.3 이상인 학생"
+  ],
+  "enrichedHash": "7530772bee8f0109",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상반기 3~4월, 하반기 9~10월에 신청하실 수 있습니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "등록금성 장학금으로 1인당 최대 1.5백만원을 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "우수장학금",
   "howToApply": [
-    "기타 온라인신청"
+    "재단법인 울산연구원 평생교육연구실 홈페이지(https://uill.uri.re.kr/)에서 온라인 신청",
+    "온라인 신청 후 공고문에 적혀있는 서류 제출"
   ],
   "id": "gov24-O00089500007",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-30",
+  "lastSeenAt": "2026-12-31",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +65,10 @@
   "sourceId": "O00089500007",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "울산연구원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 학업성적 우수학생들에 대한 격려 및 애향심 고취를 위해 지급하는 장학금",
-    "신청 기간: 상반기 3~4월. 하반기 9~10월"
+    "학업성적 우수 학생들을 격려하고 애향심을 고취하기 위해 지급하는 장학금입니다.",
+    "등록금성 장학금으로 1인당 최대 1.5백만원을 지원합니다.",
+    "신청 기간은 상반기 3~4월, 하반기 9~10월입니다."
   ],
   "title": "우수장학금",
-  "verifiedAt": "2026-12-30"
+  "verifiedAt": "2026-12-31"
 }

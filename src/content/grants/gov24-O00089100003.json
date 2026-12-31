@@ -1,10 +1,10 @@
 {
   "agency": "울산신용보증재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-31",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "홈페이지 공고서 참고"
+  ],
   "eligibility": [
-    "사업대상",
     "울산광역시 내 창업 6개월 이상 소상공인 중 세부 기준에 해당하는 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "346e7e1e2fc8b207",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "점포환경개선비는 최대250만원 이내(공급가액의 90%), 홍보·광고비는 최대 200만원 이내(공급가액의 90%), 위생·안전 및 시스템개선비는 최대200만원 이내(공급가액의 90%)입니다.",
+      "q": "지원금액은 얼마인가요?"
+    },
+    {
+      "a": "3개 단위 사업 中 택 1 하셔야 합니다.",
+      "q": "여러 사업을 동시에 신청할 수 있나요?"
+    },
+    {
+      "a": "052-283-8390으로 문의하실 수 있습니다.",
+      "q": "문의처는 어디인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "소상공인경영환경개선사업",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "행복드림센터 홈페이지(www.uhdc.kr/)를 통한 온라인 신청"
   ],
   "id": "gov24-O00089100003",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-30",
+  "lastSeenAt": "2026-12-31",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +67,10 @@
   "sourceId": "O00089100003",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "울산신용보증재단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 점포환경개선비",
-    "신청 기간: 접수기관 별 상이"
+    "울산광역시 내 창업 6개월 이상 소상공인을 대상으로 경영환경개선사업을 지원합니다.",
+    "점포환경개선비, 홍보·광고비, 위생·안전 및 시스템개선비 중 3개 단위 사업 중 택 1하여 신청할 수 있습니다.",
+    "신청은 행복드림센터 홈페이지를 통해 온라인으로 가능하며 접수기간은 접수기관 별로 다릅니다."
   ],
   "title": "소상공인 경영환경개선사업",
-  "verifiedAt": "2026-12-30"
+  "verifiedAt": "2026-12-31"
 }

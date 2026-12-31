@@ -1,10 +1,10 @@
 {
   "agency": "재단법인용산복지재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-31",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -21,18 +21,25 @@
     "기준중위소득 120% 이내 용산구 관내 저소득층",
     "학교장 추천 등 기타 자체 기준"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5b41aa5f0b56e1c0",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "접수기관 별 상이합니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청소년자립지원",
   "howToApply": [
-    "신청불필요"
+    "학업우수 교육비 : 학교장 추천",
+    "자격증 취득비 지원 : 동주민센터, 관내 사회복지기관 및 시설, 학교장 추천",
+    "주거비 지원 : 관내 아동보육시설 및 서울특별시 자립 지원 전담 기관 추천"
   ],
   "id": "gov24-O00087500005",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-30",
+  "lastSeenAt": "2026-12-31",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +58,10 @@
   "sourceId": "O00087500005",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "재단법인용산복지재단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 아동양육시설 퇴소 청소년의 자립을 위한 주거비 지원",
-    "신청 기간: 접수기관 별 상이"
+    "용산복지재단은 청소년 자립 지원 사업을 통해 아동양육시설 퇴소 청소년의 주거비를 지원합니다.",
+    "기준중위소득 120% 이내 용산구 관내 저소득층 등을 대상으로 합니다.",
+    "신청 기간은 접수기관 별로 상이합니다."
   ],
   "title": "청소년 자립 지원",
-  "verifiedAt": "2026-12-30"
+  "verifiedAt": "2026-12-31"
 }

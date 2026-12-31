@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 군산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-31",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,39 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "관내 중 고등학생 대회 수상자 및 국가대표, 상비군 선발자/대학생(국가대표, 상비군)"
+  "documents": [
+    "장학생 추천서(학교장 직인 필)",
+    "수상 증명 자료(상장, 경기실적증명서)",
+    "대회 요강 자료",
+    "지원자 통장사본(학생 본인)",
+    "개인정보 제공 및 활용 동의서",
+    "주민등록초본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "관내 중고등학생 중 전국단위대회 수상자 및 국가대표, 상비군 선발자",
+    "대학생 중 국가대표, 상비군 선발자"
+  ],
+  "enrichedHash": "096991babd7b9a26",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매년 상반기입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "대회 우수자 심사 선발로 이루어집니다.",
+      "q": "선발은 어떻게 이루어지나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "예술체육기능상업과학분야지역인재장학금지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청 : 군산교육발전진흥재단 (군산시청 7층 교육지원과)"
   ],
   "id": "gov24-O00102100001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-30",
+  "lastSeenAt": "2026-12-31",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +67,10 @@
   "sourceId": "O00102100001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 군산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 예술체육기능상업과학분야 지역인재 장학금",
-    "신청 기간: 매년 상반기"
+    "군산시에서 예술체육기능상업과학분야 지역인재 장학금 지원 사업을 진행합니다.",
+    "관내 중·고등학생 대회 수상자 및 국가대표·상비군, 그리고 대학생 국가대표·상비군을 대상으로 합니다.",
+    "신청은 군산교육발전진흥재단(군산시청 7층 교육지원과)으로 방문하여 접수할 수 있습니다."
   ],
   "title": "예술체육기능상업과학분야 지역인재 장학금 지원",
-  "verifiedAt": "2026-12-30"
+  "verifiedAt": "2026-12-31"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "울산연구원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-31",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,43 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "장학금 지원 신청서",
+    "신청인 서약서",
+    "개인정보 수집이용제공 및 조회 동의서",
+    "주민등록등본",
+    "가족관계증명서",
+    "재학증명서",
+    "등록금 납입 영수증",
+    "대학 총장 추천서"
+  ],
   "eligibility": [
-    "울산시 소재 대학에 신입학 한 학생으로 공고일 현재 본인 또는 보호자 주민등록상 울산 거주자",
+    "울산시 소재 대학에 신입학 한 학생",
+    "공고일 현재 본인 또는 보호자 주민등록상 울산 거주자",
     "각 대학교 만학도 전형 또는 만 25세 이상으로 입학하신 신입생"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "1971acdfb709f5b7",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상반기 3~4월입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "울산시 소재 대학에 신입학한 학생으로 공고일 현재 본인 또는 보호자 주민등록상 울산 거주자이며, 각 대학교 만학도 전형 또는 만 25세 이상으로 입학하신 신입생이어야 합니다.",
+      "q": "지원 대상 연령이나 조건이 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "만학도장학금",
   "howToApply": [
-    "기타 온라인신청||직접입력"
+    "총장추천을 통한 공문신청",
+    "안내: http://uill.uri.re.kr"
   ],
   "id": "gov24-O00089000001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-30",
+  "lastSeenAt": "2026-12-31",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +71,10 @@
   "sourceId": "O00089000001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "울산연구원에서 안내하는 지원사업입니다.",
-    "지원 내용: 만학도 장학금(생활비성)",
-    "신청 기간: 상반기 3~4월"
+    "울산시 소재 대학에 신입학한 만학도 학생에게 생활비성 장학금을 지원합니다.",
+    "신청 기간은 상반기 3~4월이며, 총장추천을 통한 공문신청으로 진행됩니다.",
+    "자세한 안내 및 정보는 울산연구원 홈페이지에서 확인할 수 있습니다."
   ],
   "title": "만학도장학금",
-  "verifiedAt": "2026-12-30"
+  "verifiedAt": "2026-12-31"
 }

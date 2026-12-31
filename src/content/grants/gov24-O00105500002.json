@@ -1,10 +1,10 @@
 {
   "agency": "(재)전주인재육성재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-31",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,25 +16,42 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "신청서",
+    "학교장 추천서",
+    "개인정보 동의서",
+    "건강보험 관련서류",
+    "재학증명서",
+    "기타서류 등"
+  ],
   "eligibility": [
-    "가정형편 또는 경제적 사정으로 교육법에 정한 고등학교 입학․졸업이 어려운 청소년(고등학생)",
+    "전주시민의 저소득층 자녀 고등학생",
+    "가정형편 또는 경제적 사정으로 교육법에 정한 고등학교 입학·졸업이 어려운 청소년(고등학생)",
     "소년·소녀 가장 세대 및 조손가정 청소년",
     "저소득 모자·부자세대 청소년, 차상위 계층 청소년",
     "기타 생활형편이 곤란한 청소년"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "8ff2719e7ace4100",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "1인당 50만원의 장학금이 지급됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "상반기에 학교장 추천으로 선발이 진행됩니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청소년자립지원장학생선발",
   "howToApply": [
-    "직접입력"
+    "전주시 소재 고등학교장 추천을 통해 신청"
   ],
   "id": "gov24-O00105500002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-30",
+  "lastSeenAt": "2026-12-31",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +70,10 @@
   "sourceId": "O00105500002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "(재)전주인재육성재단에서 안내하는 지원사업입니다.",
-    "지원 내용: 전주시민의 저소득층 자녀 고등학생 장학금 지급",
-    "신청 기간: 상반기에 학교장 추천으로 선발"
+    "전주시민의 저소득층 자녀 고등학생을 위한 청소년 자립지원 장학생 선발 공고입니다.",
+    "가정형편 등으로 고등학교 학업이 어려운 청소년에게 1인당 50만원의 장학금을 지급합니다.",
+    "상반기에 학교장 추천을 통해 신청할 수 있습니다."
   ],
   "title": "청소년 자립지원 장학생 선발",
-  "verifiedAt": "2026-12-30"
+  "verifiedAt": "2026-12-31"
 }

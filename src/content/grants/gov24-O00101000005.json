@@ -1,10 +1,10 @@
 {
   "agency": "재단법인전북특별자치도평생교육장학진흥원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-31",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,34 @@
   ],
   "documents": [],
   "eligibility": [
-    "선발대상 : 도내 특수학교 및 특수학급 재학 중인 장애인 고등학생"
+    "도내 특수학교 및 특수학급 재학 중인 장애인 고등학생",
+    "가정형편이 어렵고 장애 정도가 심한 학생 우선 선발"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "8de9bc75cb0884cb",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "1인당지원금액은 30만원입니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "선발인원은 100명입니다.",
+      "q": "선발 인원은 몇 명인가요?"
+    },
+    {
+      "a": "해당 학교(도내 특수학교 및 일반학교 특수학급)장이 진흥원장에게 장학생을 추천합니다.",
+      "q": "신청은 어떻게 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전북사랑장학금",
   "howToApply": [
-    "직접입력"
+    "해당 학교(도내 특수학교 및 일반학교 특수학급)장이 진흥원장에게 장학생 추천"
   ],
   "id": "gov24-O00101000005",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-30",
+  "lastSeenAt": "2026-12-31",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "O00101000005",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "재단법인전북특별자치도평생교육장학진흥원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 전북사랑 장학금",
-    "신청 기간: 2026.7~8월중"
+    "도내 특수학교 및 특수학급에 재학 중인 장애인 고등학생을 대상으로 전북사랑 장학금을 지원합니다.",
+    "선발인원은 100명이며, 1인당 30만원의 학업장려 생활비를 지원합니다.",
+    "신청 기간은 2026.7~8월중이며, 해당 학교장이 진흥원장에게 장학생을 추천합니다."
   ],
   "title": "전북사랑 장학금",
-  "verifiedAt": "2026-12-30"
+  "verifiedAt": "2026-12-31"
 }

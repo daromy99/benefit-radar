@@ -1,10 +1,10 @@
 {
   "agency": "재단법인세종특별자치시인재육성평생교육진흥원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-31",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "전국대회 3위이내 입상자 중 세종시 초·중·고·대학생(거주 또는 재학)"
+  "documents": [
+    "홈페이지 공고문 참고"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "전국대회 3위 이내 입상자",
+    "세종시 초·중·고·대학생(거주 또는 재학)"
+  ],
+  "enrichedHash": "f39e9862ac5c0cbc",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상,하반기 각 1회 진행됩니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "1인당 100만원이 지급됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "특기적성장학금",
   "howToApply": [
-    "기타 온라인신청"
+    "진흥원 홈페이지(www.sjhle.or.kr) 가입",
+    "장학금 신청 탭에서 온라인 신청 진행"
   ],
   "id": "gov24-O00088400009",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-30",
+  "lastSeenAt": "2026-12-31",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "O00088400009",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "재단법인세종특별자치시인재육성평생교육진흥원에서 안내하는 지원사업입니다.",
-    "지원 내용: 세종시 거주 전국대회 3위 이상 입상자(초,중,고,대) 대상 1인당 100만원 장학금 지급",
-    "신청 기간: 상,하반기 각 1회"
+    "세종시 거주 전국대회 3위 이상 입상자를 대상으로 장학금을 지원합니다.",
+    "초·중·고·대학생을 대상으로 하며, 1인당 100만 원의 장학금을 지급합니다.",
+    "신청은 진흥원 홈페이지를 통해 온라인으로 진행할 수 있습니다."
   ],
   "title": "특기적성 장학금",
-  "verifiedAt": "2026-12-30"
+  "verifiedAt": "2026-12-31"
 }

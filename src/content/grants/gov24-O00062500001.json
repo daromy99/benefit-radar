@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 사천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-31",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -21,18 +21,28 @@
     "사천시에 주소를 둔 관내 중고등학교 학생 및 한국폴리텍대학 학생",
     "보호자가 사천시에 주소를 둔 관내고등학교 출신 관외대학교 입학생"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "1f66bcecf1610bdd",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "꿈드림 장학금은 방문 및 우편신청을 통해 개별 신청이 가능합니다.",
+      "q": "개별 신청이 가능한 장학금은 무엇인가요?"
+    },
+    {
+      "a": "매년 초 공고됩니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "사천시인재육성장학생장학금",
   "howToApply": [
-    "직접입력"
+    "학교장 추천 장학금: 학교장 추천 접수(개별신청 불가)",
+    "꿈드림 장학금: 방문 및 우편신청"
   ],
   "id": "gov24-O00062500001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-30",
+  "lastSeenAt": "2026-12-31",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +61,10 @@
   "sourceId": "O00062500001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 사천시에서 안내하는 지원사업입니다.",
-    "지원 내용: - 입학성적 장학금",
-    "신청 기간: 매년 초 공고"
+    "사천시인재육성장학생 장학금은 매년 초에 공고됩니다.",
+    "사천시에 주소를 둔 관내 중고등학교 학생 및 한국폴리텍대학 학생 등이 지원 대상입니다.",
+    "장학금 종류에 따라 학교장 추천 접수 또는 방문 및 우편신청을 할 수 있습니다."
   ],
   "title": "사천시인재육성장학생 장학금",
-  "verifiedAt": "2026-12-30"
+  "verifiedAt": "2026-12-31"
 }

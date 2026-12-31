@@ -1,10 +1,10 @@
 {
   "agency": "재단법인세종특별자치시인재육성평생교육진흥원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-31",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -19,20 +19,23 @@
   ],
   "documents": [],
   "eligibility": [
-    "한국장학재단 6구간 이하의 세종시 거주 1년 이상 대학생"
+    "한국장학재단 6구간 이하",
+    "세종시 거주 1년 이상",
+    "대학생"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "049ee8092cfa2edd",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "학자금원금상환지원",
   "howToApply": [
-    "기타 온라인신청"
+    "진흥원 홈페이지(www.sjhle.or.kr) 가입",
+    "장학금 신청 탭에서 온라인 신청 진행"
   ],
   "id": "gov24-O00088400005",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-30",
+  "lastSeenAt": "2026-12-31",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +54,10 @@
   "sourceId": "O00088400005",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "재단법인세종특별자치시인재육성평생교육진흥원에서 안내하는 지원사업입니다.",
-    "지원 내용: 한국장학재단 학자금 대출에 따른 원금 대리상환 지원",
-    "신청 기간: 상,하반기 각 1회"
+    "한국장학재단 학자금 대출에 따른 원금 대리상환을 지원합니다.",
+    "상반기와 하반기 각 1회씩 신청 기간이 운영됩니다.",
+    "진흥원 홈페이지를 통해 온라인으로 신청할 수 있습니다."
   ],
   "title": "학자금 원금상환 지원",
-  "verifiedAt": "2026-12-30"
+  "verifiedAt": "2026-12-31"
 }

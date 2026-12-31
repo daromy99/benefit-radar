@@ -1,10 +1,10 @@
 {
   "agency": "화성시인재육성재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-31",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,37 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "주민등록초본",
+    "통장사본",
+    "수강 강좌 결제 영수증(카드영수증, 이체확인증 등)"
+  ],
   "eligibility": [
     "화성시 1년 이상 거주한 만 19세 이상 화성시민 2,100명"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "6405b12fb04134a7",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매년 2월 ~ 3월입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "화성시인재육성재단과 업무협약된 교육가맹점 내에서 평생직업교육 강좌 수강 시 사용할 수 있습니다.",
+      "q": "어디서 사용할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "화성시민평생장학금",
   "howToApply": [
-    "기타 온라인신청"
+    "공고확인: 화성시인재육성재단 홈페이지(www.hstree.org)",
+    "온라인 접수: www.lls-hstree.org",
+    "온라인 접수 후 추첨에 의한 선정"
   ],
   "id": "gov24-O00058400002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-30",
+  "lastSeenAt": "2026-12-31",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +65,10 @@
   "sourceId": "O00058400002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "화성시인재육성재단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 화성시민 평생장학금",
-    "신청 기간: 매년 2월 ~3월"
+    "화성시민에게 평생학습 수강료 30만원을 지원합니다.",
+    "매년 2월부터 3월까지 신청할 수 있습니다.",
+    "온라인 접수 후 추첨을 통해 선정됩니다."
   ],
   "title": "화성시민 평생장학금",
-  "verifiedAt": "2026-12-30"
+  "verifiedAt": "2026-12-31"
 }

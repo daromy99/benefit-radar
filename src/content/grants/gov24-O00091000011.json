@@ -1,10 +1,10 @@
 {
   "agency": "(재)인천인재평생교육진흥원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-31",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "인천시 꿈드림센터(인천시 학교 밖 청소년지원센터)에 등록된 9 ~ 24세 청소년"
+  "documents": [
+    "인천인재평생교육진흥원 홈페이지 확인"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "인천시 꿈드림센터(인천시 학교 밖 청소년지원센터)에 등록된 9 ~ 24세 청소년",
+    "가정형편: 학생 또는 부모가 기초생활수급자, 차상위계층, 한부모가족으로 등록된 가정의 학생",
+    "성과실적: 학업복귀 및 사회진입 준비 관련 자립성취 성과 우수자"
+  ],
+  "enrichedHash": "6588dc4df98a8f07",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "학교밖꿈드림장학금",
   "howToApply": [
-    "직접입력"
+    "기관별 장학생 추천",
+    "인천인재평생교육진흥원 홈페이지 확인"
   ],
   "id": "gov24-O00091000011",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-30",
+  "lastSeenAt": "2026-12-31",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +55,10 @@
   "sourceId": "O00091000011",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "(재)인천인재평생교육진흥원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 인천시 꿈드림센터(인천시 학교 밖 청소년지원센터)에 등록된 9 ~ 24세 청소년",
-    "신청 기간: 기관별 장학생 추천"
+    "(재)인천인재평생교육진흥원에서 학교 밖 꿈드림 장학금 지원 사업을 진행합니다.",
+    "인천시 꿈드림센터에 등록된 9세부터 24세까지의 청소년이 신청 대상입니다.",
+    "신청 기간과 구비 서류 등 자세한 사항은 인천인재평생교육진흥원 홈페이지에서 확인할 수 있습니다."
   ],
   "title": "학교 밖 꿈드림 장학금",
-  "verifiedAt": "2026-12-30"
+  "verifiedAt": "2026-12-31"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "(재)충북문화재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-31",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "지원신청서",
+    "사업계획서"
+  ],
   "eligibility": [
     "도내 생활문화예술동호회 및 강사"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "dd6194590b909d63",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "3~4월입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "강사파견, 공간 대관 지원, 발표 및 전시 등 활동지원금이 제공됩니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    },
+    {
+      "a": "충북문화재단 홈페이지에 등록하여 신청합니다.",
+      "q": "어디서 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "충북생활문화예술동호회지원",
   "howToApply": [
-    "직접입력"
+    "충북문화재단 홈페이지등록"
   ],
   "id": "gov24-O00113600012",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-30",
+  "lastSeenAt": "2026-12-31",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +66,10 @@
   "sourceId": "O00113600012",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "(재)충북문화재단에서 안내하는 지원사업입니다.",
-    "지원 내용: 도내 활동 동호회를 대상으로 강사파견, 공간 대관 지원, 발표 및 전시 등 활동지원금 제공",
-    "신청 기간: 3~4월"
+    "충북생활문화예술동호회지원 사업은 도내 활동 동호회를 대상으로 합니다.",
+    "강사파견, 공간 대관 지원, 발표 및 전시 등의 활동지원금을 제공합니다.",
+    "신청 기간은 3~4월이며 충북문화재단 홈페이지를 통해 신청할 수 있습니다."
   ],
   "title": "충북생활문화예술동호회지원",
-  "verifiedAt": "2026-12-30"
+  "verifiedAt": "2026-12-31"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "(재)달성교육재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-31",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "공통: 장학생 선발신청서, 학교장추천서, 주민등록등본, 주민등록초본(주소변동 유), 개인(신용)정보 수집·이용·제공 및 조회 동의서, 신청인 서약서, 건강보험료 납부증명서(전년도 전체, 부·모 모두), 지방세 세목별 과세 증명서(부·모 모두, 전국단위 전년도 7, 9월 토지, 건축물, 주택분), 성적증명서, 교육비납입증명서, 재학증명서, 가족관계증명서(다자녀가정)",
+    "행정기관 또는 교육기관 추천서"
+  ],
   "eligibility": [
     "공고일 기준 달성군에 등록기준지 및 주소지를 2년 이상 두고 있는 군민 또는 그의 자녀",
     "지역사회에 봉사정신을 적극적으로 실천하여 타의 모범이 되고 특별한 공로를 인정받아 행정기관 또는 교육기관의 추천을 받은 학생"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "62800ab8e8746b0d",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "추후 공지",
+      "q": "신청기간은 언제인가요?"
+    },
+    {
+      "a": "1,000만원 이내 지급",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "달성장학금지역사회공헌",
   "howToApply": [
     "방문신청"
   ],
   "id": "gov24-O00228500003",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-30",
+  "lastSeenAt": "2026-12-31",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +65,10 @@
   "sourceId": "O00228500003",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "(재)달성교육재단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지역사회에 봉사정신을 적극적으로 실천하여 타의 모범이 되고 특별한 공로를 인정받아 행정기관 또는 교육기관의 추천을 받은 학생(1,000만원 이내 지급)",
-    "신청 기간: 추후 공지"
+    "달성 장학금(지역사회 공헌) 사업은 (재)달성교육재단에서 주관합니다.",
+    "지역사회에 봉사하고 특별한 공로를 인정받아 행정기관 또는 교육기관의 추천을 받은 학생을 대상으로 합니다.",
+    "신청 기간은 추후 공지될 예정이며 방문 신청으로 진행됩니다."
   ],
   "title": "달성 장학금(지역사회 공헌)",
-  "verifiedAt": "2026-12-30"
+  "verifiedAt": "2026-12-31"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "남양주시복지재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-31",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,42 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "사회복지사업법에 의거하여 설립된 남양주시 소재의 기관·단체·시설 중 사회복지, 저소득 대상 고유목적 사업을 정관에 명시한 단체"
+  "documents": [
+    "제출공문",
+    "배분신청서",
+    "신청기관현황",
+    "사업계획서",
+    "조직도 및 이사회 명단",
+    "기관 증명서류(고유번호증, 시설신고증 등)",
+    "견적 및 비교견적(기능보강만 해당)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "사회복지사업법에 의거하여 설립된 남양주시 소재의 기관·단체·시설",
+    "사회복지, 저소득 대상 고유목적 사업을 정관에 명시한 단체"
+  ],
+  "enrichedHash": "8473bafd5e66933b",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "이메일을 통해 신청할 수 있습니다.",
+      "q": "신청 방법이 어떻게 되나요?"
+    },
+    {
+      "a": "선정 심사 후 문자 안내된 일자로 하며, 접수기간으로부터 약 1개월이 소요됩니다.",
+      "q": "지원금은 언제 지급되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "사회복지시설공모사업지원프로그램및기능보강",
   "howToApply": [
-    "직접입력"
+    "연 1회 공고 확인 후 이메일 신청",
+    "선정 심사 진행 (접수기간으로부터 약 1개월 소요)",
+    "선정 시 문자 안내된 일자에 계좌입금으로 지급"
   ],
   "id": "gov24-O00049300001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-30",
+  "lastSeenAt": "2026-12-31",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +70,10 @@
   "sourceId": "O00049300001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "남양주시복지재단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 우수프로그램 공모",
-    "신청 기간: 연 1회 공고 후 신청 가능(남양주시복지재단 홈페이지 확인)"
+    "남양주시복지재단에서 사회복지시설 공모사업 지원(프로그램 및 기능보강)을 진행합니다.",
+    "우수프로그램 공모와 기능보강 지원 공모를 통해 복지서비스 향상과 환경개선을 지원합니다.",
+    "연 1회 공고 후 이메일로 신청할 수 있으며, 자세한 사항은 남양주시복지재단 홈페이지를 확인해야 합니다."
   ],
   "title": "사회복지시설 공모사업 지원(프로그램 및 기능보강)",
-  "verifiedAt": "2026-12-30"
+  "verifiedAt": "2026-12-31"
 }

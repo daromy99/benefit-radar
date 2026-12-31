@@ -1,10 +1,10 @@
 {
   "agency": "재단법인충남평생교육진흥원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-31",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,25 +16,28 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "본인 또는 부모가 충청남도에 계속하여 1년 이상 거주중인 대학교 재학생",
-    "학업성적 등 서류 심사를 거쳐 선발 및 지원",
-    "충남 도내 1년 이상 주소지를 둔 도내 방송통신 중·고등 학교 만 50세 이상 재학생",
-    "충남 도내 1년 이상 주소지를 둔 도내 중 · 고교생 중 성적 우수자"
+  "documents": [
+    "홈페이지 내 선발 공고 확인"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "본인 또는 부모가 충청남도에 계속하여 1년 이상 거주 중인 대학교 재학생 (학업성적 등 서류 심사 거쳐 선발 및 지원)",
+    "충남 도내 1년 이상 주소지를 둔 도내 방송통신 중·고등학교 만 50세 이상 재학생",
+    "충남 도내 1년 이상 주소지를 둔 도내 중·고교생 중 성적 우수자"
+  ],
+  "enrichedHash": "873897a00af331fe",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "재능키움장학서비스",
   "howToApply": [
-    "기타 온라인신청||직접입력"
+    "충남평생교육진흥원 홈페이지(www.clehrd.or.kr) 접속",
+    "진흥원 사업-장학사업-장학금신청 메뉴로 이동",
+    "신청 기간 내 해당 사업명 클릭 후 온라인 접수"
   ],
   "id": "gov24-O00107500001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-30",
+  "lastSeenAt": "2026-12-31",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +56,10 @@
   "sourceId": "O00107500001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "재단법인충남평생교육진흥원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 중 · 고교생 자기개발 역량강화 지원(1인 500~1,000천원)",
-    "신청 기간: 지원대상별 신청기간 상이"
+    "충청남도에서 중·고교생과 대학생, 중장년층을 대상으로 재능키움 장학서비스를 지원합니다.",
+    "지원대상별로 신청 기간이 다르므로 공식 공고를 확인해야 합니다.",
+    "충남평생교육진흥원 홈페이지를 통해 온라인으로 신청할 수 있습니다."
   ],
   "title": "재능키움 장학서비스",
-  "verifiedAt": "2026-12-30"
+  "verifiedAt": "2026-12-31"
 }

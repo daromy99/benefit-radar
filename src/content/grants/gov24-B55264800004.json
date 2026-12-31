@@ -1,10 +1,10 @@
 {
   "agency": "한국언론진흥재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-31",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,20 +20,30 @@
   ],
   "documents": [],
   "eligibility": [
-    "방송사(지상파,종합유선방송,위성방송),방송채널 사용사업자(*2025년도 법인회계 공모사업 지원 자격 충족)"
+    "방송사(지상파, 종합유선방송, 위성방송)",
+    "방송채널 사용사업자(*2025년도 법인회계 공모사업 지원 자격 충족)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "822d2a1ecfa4b2f7",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "연 2회 공모로 진행되며, 공모횟수는 내외부 상황에 따라 달라질 수 있습니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "단편 연속보도는 건당 30백만 원 이내, 장편보도는 건당 70백만 원 이내로 지원됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "기획취재지원방송영상",
   "howToApply": [
-    "직접입력"
+    "온라인 신청 (https://www.kpf.or.kr/front/board/boardContentsListPage.do?board_id=254)"
   ],
   "id": "gov24-B55264800004",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-30",
+  "lastSeenAt": "2026-12-31",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +62,10 @@
   "sourceId": "B55264800004",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국언론진흥재단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 방송영상 뉴스콘텐츠(단편/장편)에 대한 취재·제작비 지원",
-    "신청 기간: 연 2회 공모(공모횟수는 내외부 상황에 따라 달라질 수 있음)"
+    "한국언론진흥재단에서 방송영상 뉴스콘텐츠 취재 및 제작비를 지원하는 사업입니다.",
+    "지원 유형은 단편 연속보도와 장편보도로 나뉘어 각각 지원됩니다.",
+    "신청은 온라인을 통해 할 수 있습니다."
   ],
   "title": "기획취재 지원(방송, 영상)",
-  "verifiedAt": "2026-12-30"
+  "verifiedAt": "2026-12-31"
 }

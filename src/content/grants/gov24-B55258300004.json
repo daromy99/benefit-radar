@@ -1,10 +1,10 @@
 {
   "agency": "한국장애인고용공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-31",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,25 +17,34 @@
     "cash",
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "장애인 직업재활시설* 최저임금 적용제외 근로장애인",
-    "(참고) 직업재활시설",
-    "「장애인복지법」 제58조제1항제3호에 따른 장애인복지시설(근로사업장, 보호작업장)",
-    "「정신건강 증진 및 정신질환자 복지서비스 지원에 관한 법률」 제27조에 따른 정신재활시설 중 직업재활시설 및 생산품판매시설"
+  "documents": [
+    "참여신청서 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "장애인 직업재활시설 최저임금 적용제외 근로장애인"
+  ],
+  "enrichedHash": "d4d480ed6684a3be",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "접수기관 별 상이합니다.",
+      "q": "신청기간은 언제인가요?"
+    },
+    {
+      "a": "공단 지역본부 및 지사 1588-1519로 문의할 수 있습니다.",
+      "q": "문의할 수 있는 연락처가 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "근로장애인전환지원",
   "howToApply": [
-    "직접입력"
+    "최저임금 적용제외 근로자를 고용한 장애인 직업재활시설이 신청",
+    "자세한 신청방법은 관할 지역본부 및 지사에 문의(1588-1519)"
   ],
   "id": "gov24-B55258300004",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-30",
+  "lastSeenAt": "2026-12-31",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +63,10 @@
   "sourceId": "B55258300004",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국장애인고용공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 사업개요",
-    "신청 기간: 접수기관 별 상이"
+    "장애인 직업재활시설 최저임금 적용제외 근로장애인의 양질의 일자리 전환을 지원합니다.",
+    "직업역량 강화, 전환지원, 고용안정의 3단계 맞춤형 프로그램을 제공합니다.",
+    "신청기간과 구체적인 방법은 접수기관 별로 다르며 관할 지역본부 및 지사로 문의해야 합니다."
   ],
   "title": "근로장애인 전환지원",
-  "verifiedAt": "2026-12-30"
+  "verifiedAt": "2026-12-31"
 }

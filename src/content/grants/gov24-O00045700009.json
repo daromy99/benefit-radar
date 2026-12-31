@@ -1,10 +1,10 @@
 {
   "agency": "재단법인경기도시장상권진흥원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-31",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,22 +20,39 @@
     "cash",
     "startup"
   ],
-  "documents": [],
-  "eligibility": [
-    "도내 청년 중 창업 희망자 및 3년 미만의 초기 창업자"
+  "documents": [
+    "사업신청서",
+    "개인신용정보 등 수집 이용에 관한 동의서",
+    "사실증명원(총사업자등록내역)",
+    "주민등록초본",
+    "청년 창업 계획서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "도내 청년 중 창업 희망자",
+    "도내 청년 중 3년 미만의 초기 창업자"
+  ],
+  "enrichedHash": "84cb1813d485467a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매년신청으로 공고되어 있습니다. 공식 공고에서 최종 확인이 필요합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "예비 창업자 교육과정 수료생 중 우수 청년 창업가 총 10명을 대상으로 경쟁 오디션을 통해 선정하여 지원합니다.",
+      "q": "지원금은 모든 예비 창업자에게 지급되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "소상공인청년창업원스텝",
   "howToApply": [
-    "기타 온라인신청"
+    "경기도 소상공인 종합지원 플랫폼 '경기바로' 접속",
+    "온라인 신청 접수"
   ],
   "id": "gov24-O00045700009",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-30",
+  "lastSeenAt": "2026-12-31",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +71,10 @@
   "sourceId": "O00045700009",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "재단법인경기도시장상권진흥원에서 안내하는 지원사업입니다.",
-    "지원 내용: □ 지원내용",
-    "신청 기간: 매년신청"
+    "경기도 내 청년 창업 희망자와 3년 미만 초기 창업자를 지원합니다.",
+    "창업역량강화교육, 맞춤형 컨설팅, 사업화 지원금 및 이자비 등을 지원합니다.",
+    "경기도 소상공인 종합지원 플랫폼 '경기바로'를 통해 온라인으로 신청할 수 있습니다."
   ],
   "title": "소상공인 청년 창업 원스텝",
-  "verifiedAt": "2026-12-30"
+  "verifiedAt": "2026-12-31"
 }

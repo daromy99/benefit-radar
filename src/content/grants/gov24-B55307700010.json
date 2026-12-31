@@ -1,10 +1,10 @@
 {
   "agency": "소상공인시장진흥공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-31",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,23 +19,41 @@
     "cash",
     "loan"
   ],
-  "documents": [],
-  "eligibility": [
-    "｢소상공인기본법｣제2조의 소상공인(업력 무관)",
-    "융자 제외업종인 부동산업(표준산업분류 68) 중 비주거용 건물 임대업(68112)은 ’착한 임대인‘에 한해 허용"
+  "documents": [
+    "소상공인정책자금 사이트(ols.semas.or.kr) 내 공지사항에서 별도 안내"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "｢소상공인기본법｣ 제2조의 소상공인 (업력 무관)",
+    "융자 제외업종인 부동산업 중 비주거용 건물 임대업은 '착한 임대인'에 한해 허용"
+  ],
+  "enrichedHash": "e99a37ca687d8e79",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "정책자금 기준금리 + 0.6%p의 변동금리가 적용됩니다.",
+      "q": "대출금리는 어떻게 되나요?"
+    },
+    {
+      "a": "대출기간은 거치기간 2년을 포함하여 5년 이내이며, 대출한도는 연간 7천만원입니다.",
+      "q": "대출기간과 한도는 어떻게 되나요?"
+    },
+    {
+      "a": "대출신청 접수는 본인만 가능합니다.",
+      "q": "신청은 누가 할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "일반경영안정자금",
   "howToApply": [
-    "기타 온라인신청"
+    "(온라인) 소상공인 정책자금 사이트(ols.semas.or.kr)에서 온라인 접수",
+    "필요시 취급은행 등을 통한 신청서류 접수 대행 가능",
+    "고령층 등 디지털 소외 소상공인의 경우 공단 관할 지역센터 방문 접수 가능",
+    "대출신청 접수는 본인만 가능함"
   ],
   "id": "gov24-B55307700010",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-30",
+  "lastSeenAt": "2026-12-31",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +72,10 @@
   "sourceId": "B55307700010",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "소상공인시장진흥공단에서 안내하는 지원사업입니다.",
-    "지원 내용: □ 융자범위 및 형태",
-    "신청 기간: 소상공인정책자금 사이트 별도 안내"
+    "소상공인시장진흥공단에서 일반경영안정자금을 지원합니다.",
+    "제품생산 비용 및 기업경영에 필요한 운전자금을 융자 형태로 지원합니다.",
+    "소상공인정책자금 사이트를 통해 온라인으로 접수할 수 있습니다."
   ],
   "title": "일반경영안정자금",
-  "verifiedAt": "2026-12-30"
+  "verifiedAt": "2026-12-31"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "국가보훈부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-31",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,23 +19,37 @@
     "cash",
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "소득 신고서",
+    "가족관계 기록에 관한 증명서"
+  ],
   "eligibility": [
     "본인 교육지원: 10년 이상 군복무한 장기복무 제대군인 등록자로서 전역 후 3년 이내에 대학 입학한 사람",
     "자녀교육지원: 10년 이상 군복무자로 국가보훈부 생활수준 조사 결과 지원 대상으로 결정된 제대군인의 고등학교 재학 자녀"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "77f6bfd952e555e9",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "제대군인 본인 전역 후 3년 이내에 신청할 수 있습니다.",
+      "q": "본인 교육지원은 전역 후 언제까지 신청할 수 있나요?"
+    },
+    {
+      "a": "본인 대학 입학 및 재학 시 입학금 및 수업료 50% 보조, 고등학교 취학자녀는 입학금 및 수업료 전액 보조입니다.",
+      "q": "지원 내용은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "제대군인교육지원",
   "howToApply": [
-    "방문신청"
+    "지방보훈청 또는 보훈지청 방문",
+    "온라인 신청",
+    "우편 신청"
   ],
   "id": "gov24-GPV000000070",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-30",
+  "lastSeenAt": "2026-12-31",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +68,10 @@
   "sourceId": "GPV000000070",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "국가보훈부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 본인 교육지원 : 본인이 대학에 입학하거나 재학 중인 경우 입학금 및 수업료 50% 보조 ",
-    "신청 기간: 제대군인 본인 전역 후 3년 이내"
+    "제대군인 본인과 자녀를 위한 교육지원 사업입니다.",
+    "본인은 10년 이상 복무한 장기복무 제대군인으로 전역 후 3년 이내 대학 입학 시 입학금과 수업료 50%를 보조받습니다.",
+    "자녀는 10년 이상 복무자 중 생활수준 조사 결과 지원대상으로 결정된 고등학교 재학 자녀의 입학금 및 수업료 전액을 보조받습니다."
   ],
   "title": "제대군인 교육지원",
-  "verifiedAt": "2026-12-30"
+  "verifiedAt": "2026-12-31"
 }

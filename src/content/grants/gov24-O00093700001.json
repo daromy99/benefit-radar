@@ -1,10 +1,10 @@
 {
   "agency": "재단법인전남인재평생교육진흥원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-31",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,29 +16,38 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "자세한 사항은 누리집(www.jntle.kr) 공고문 참고"
+  ],
   "eligibility": [
-    "※ 자세한 사항은 누리집(www.jntle.kr) 공고 예정으로 기관 사정에 따라 향후 변경 될 수 있음",
-    "신청자격 : 공고일 기준으로 아래 어느 하나에 해당하는 경우",
-    "학생 본인 또는 보호자(부 또는 모, 후견인)가 1년 이상 전라남도에 주소를 두고 있는 초‧중‧고‧대학생 (특별격려 장학금과 외국인 장학금은 대학원생 가능)",
-    "※ 참고",
+    "공고일 기준으로 학생 본인 또는 보호자(부 또는 모, 후견인)가 1년 이상 전라남도에 주소를 두고 있는 초‧중‧고‧대학생 (특별격려 장학금과 외국인 장학금은 대학원생 가능)",
     "｢초중등교육법｣ 제2조에 따른 도내 소재 초‧중‧고등학교 재학생",
     "｢학교밖청소년법｣ 제2조에 따른 도내 소재 청소년",
     "｢고등교육법｣ 제2조 및 그밖에 다른 법률에 따른 국내 대학 재학생",
     "｢평생교육법｣ 제31조에 따라 지정된 도내 학력인정평생교육시설 재학생"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "6915e239f878de51",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "누리집 공고문 참고(www.jntle.kr)",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "(없음)",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전남인재육성장학금",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인 신청: www.jntle.kr",
+    "방문 신청: 시군 주민센터 방문 신청"
   ],
   "id": "gov24-O00093700001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-30",
+  "lastSeenAt": "2026-12-31",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -57,10 +66,10 @@
   "sourceId": "O00093700001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "재단법인전남인재평생교육진흥원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 균등한 교육기회 보장 및 재능있는 미래인재의 도약을 지원하기 위한 장학금 지급",
-    "신청 기간: 누리집 공고문 참고(www.jntle.kr)"
+    "균등한 교육기회 보장과 재능 있는 미래인재 도약을 위해 장학금을 지급합니다.",
+    "학생 본인 또는 보호자가 1년 이상 전라남도에 주소를 두고 있는 초‧중‧고‧대학생 등이 신청할 수 있습니다.",
+    "신청 기간, 금액, 구비서류 등 자세한 사항은 누리집 공고문을 참고해야 합니다."
   ],
   "title": "전남인재육성 장학금",
-  "verifiedAt": "2026-12-30"
+  "verifiedAt": "2026-12-31"
 }

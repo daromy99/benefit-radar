@@ -1,10 +1,10 @@
 {
   "agency": "재단법인고성교육재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-31",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,27 +19,30 @@
     "cash",
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "장학금(관내 초중고학생)",
-    "모범: 학교장 추천 모범이 되는 학생",
-    "예체기특: 예체능, 기술, 특별한 재능이 있는 학생 지원(전국대회 3위, 도내 1위)",
-    "다자녀: 3자녀 이상의 가구",
-    "자립: 수급자 자녀 대학 생활비 지원",
-    "인재육성 : 관내 아동청소년 교육 기관"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "관내 초중고학생 (장학금)",
+    "학교장 추천 모범이 되는 학생 (모범)",
+    "예체능, 기술, 특별한 재능이 있는 학생으로 전국대회 3위, 도내 1위 입상자 (예체기특)",
+    "3자녀 이상의 가구 (다자녀)",
+    "수급자 자녀 대학 생활비 지원 대상 (자립)",
+    "관내 아동청소년 교육 기관 (인재육성)"
+  ],
+  "enrichedHash": "ff2569aa4e1738f1",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장학및교육환경개선인재육성",
   "howToApply": [
-    "방문신청||직접입력"
+    "장학금: 소속학교",
+    "인재육성: 해당기관에서 기준에 맞추어 재단 제출"
   ],
   "id": "gov24-O00060800011",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-30",
+  "lastSeenAt": "2026-12-31",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -58,10 +61,10 @@
   "sourceId": "O00060800011",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "재단법인고성교육재단에서 안내하는 지원사업입니다.",
-    "지원 내용: * 장학금",
-    "신청 기간: 장학금: 해당기간, 인재육성: 해당기간"
+    "고성교육재단에서 장학 및 교육환경개선, 인재육성 사업을 지원합니다.",
+    "장학금은 성적, 모범, 예체기특, 다자녀, 자립장학 등으로 구분됩니다.",
+    "인재육성은 관내 아동청소년 교육 기관 및 청소년 행사 등을 지원합니다."
   ],
   "title": "장학 및 교육환경개선, 인재육성",
-  "verifiedAt": "2026-12-30"
+  "verifiedAt": "2026-12-31"
 }

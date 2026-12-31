@@ -1,10 +1,10 @@
 {
   "agency": "제주특별자치도서귀포의료원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-31",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -22,18 +22,33 @@
   "eligibility": [
     "서귀포시 동부/서부 지역 등록임산부"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d49f7c8e9138f669",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "산전기본진찰, 초음파검사, 혈액검사, 혈압체크, 자궁경부암 검사 등을 지원합니다.",
+      "q": "어떤 검사비를 지원받을 수 있나요?"
+    },
+    {
+      "a": "제공기간은 12개월입니다.",
+      "q": "지원 기간은 얼마나 되나요?"
+    },
+    {
+      "a": "서귀포의료원 보건의료복지통합지원센터(전화: 064-730-3186, 팩스: 064-730-3187)로 문의할 수 있습니다.",
+      "q": "문의는 어디로 해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "찾아가는산부인과진료비지원",
   "howToApply": [
-    "직접입력"
+    "서귀포시 동부보건소 전화 신청",
+    "서귀포시 서부보건소 전화 신청",
+    "서귀포의료원 보건의료복지통합지원센터 전화 또는 팩스 신청"
   ],
   "id": "gov24-O00107100001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-30",
+  "lastSeenAt": "2026-12-31",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +67,10 @@
   "sourceId": "O00107100001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "제주특별자치도서귀포의료원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 서귀포시 동부/서부 지역 등록 임산부 대상으로 산부인과 방문검진 진료비 및 검사비 지원 ",
-    "신청 기간: 접수기관 별 상이"
+    "서귀포시 동부 및 서부 지역에 등록된 임산부를 대상으로 산부인과 방문검진 진료비와 검사비를 지원합니다.",
+    "산전기본진찰, 초음파검사, 혈액검사, 혈압체크, 자궁경부암 검사 등의 검사비를 12개월 동안 제공합니다.",
+    "신청은 접수기관 별로 상이하며, 전화 또는 팩스를 통해 신청할 수 있습니다."
   ],
   "title": "찾아가는 산부인과 진료비 지원",
-  "verifiedAt": "2026-12-30"
+  "verifiedAt": "2026-12-31"
 }

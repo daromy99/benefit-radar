@@ -1,10 +1,10 @@
 {
   "agency": "소상공인시장진흥공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-31",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,39 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "사업신청서(시스템 상 정보입력)",
+    "사업계획서",
+    "사업자등록증명원",
+    "소상공인확인서",
+    "부가가치세과세표준증명",
+    "국세, 지방세납세증명서",
+    "기타 우대지원 증빙서류"
+  ],
   "eligibility": [
     "소상공인기본법 제2조에 따른 소상공인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "ab3ad1d9d1877d72",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "2026. 2월 ~ 3월이며 지원 유형별로 상이하므로 공고문 참고가 필요합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "사업화 자금으로 최대 1억원 이내를 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "강한소상공인성장지원",
   "howToApply": [
-    "기타 온라인신청"
+    "온라인 신청 : www.sbiz24.kr 접속 (본인인증 필수)"
   ],
   "id": "gov24-B55307700024",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-30",
+  "lastSeenAt": "2026-12-31",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +69,10 @@
   "sourceId": "B55307700024",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "소상공인시장진흥공단에서 안내하는 지원사업입니다.",
-    "지원 내용: 팀빌딩 프로그램 및 교육, 멘토링과 사업모델 고화 및 스케일업(확장)에 필요한 사업화 자금 지원 (최대 1억원 이내)",
-    "신청 기간: 2026. 2월 ~ 3월 (지원 유형별 상이, 공고문 참고 필요)"
+    "소상공인시장진흥공단에서 '강한 소상공인 성장지원' 사업을 진행합니다.",
+    "팀빌딩 교육, 멘토링 및 사업화 자금을 최대 1억원 이내로 지원합니다.",
+    "신청 기간은 2026년 2월부터 3월까지이며 지원 유형별로 상이합니다."
   ],
   "title": "강한 소상공인 성장지원",
-  "verifiedAt": "2026-12-30"
+  "verifiedAt": "2026-12-31"
 }

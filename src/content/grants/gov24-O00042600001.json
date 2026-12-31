@@ -1,10 +1,10 @@
 {
   "agency": "재단법인태백시문화재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-31",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,23 +18,31 @@
   ],
   "documents": [],
   "eligibility": [
-    "지역문화예술단체(인)",
     "각 공모 분야별 지원목적과 대상에 부합하는 예술인(단체)",
     "태백시 관내 주소지의 전문, 생활예술단체 및 개인(공고일 기준 주소지)",
     "2025년 12월 31일까지 사업수행 완료 및 정산완료 가능한 예술인(단체)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7fc219c8106dd0bf",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "사업 시작 시기에 따라 다릅니다.",
+      "q": "신청기간은 언제인가요?"
+    },
+    {
+      "a": "해당없음입니다.",
+      "q": "구비서류는 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "문화예술지원",
   "howToApply": [
-    "방문신청"
+    "방문 또는 등기"
   ],
   "id": "gov24-O00042600001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-30",
+  "lastSeenAt": "2026-12-31",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +61,10 @@
   "sourceId": "O00042600001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "재단법인태백시문화재단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 문화예술지원서비스",
-    "신청 기간: 사업 시작 시기에 따라 다름"
+    "태백시 관내 예술인과 단체를 대상으로 문화예술 지원사업을 추진합니다.",
+    "2025년 12월 31일까지 사업수행 및 정산완료가 가능해야 합니다.",
+    "신청방법은 방문 또는 등기로 접수할 수 있습니다."
   ],
   "title": "문화예술 지원",
-  "verifiedAt": "2026-12-30"
+  "verifiedAt": "2026-12-31"
 }

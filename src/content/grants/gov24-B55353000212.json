@@ -1,10 +1,10 @@
 {
   "agency": "한국에너지공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-31",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "ㅇ 에너지 사용량이 500toe 이상인 산업계 중소 및 중견기업"
+  "documents": [
+    "2026년도 산업계 에너지관리시스템 보급 지원사업 공고문 참조"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "에너지 사용량이 500toe 이상인 산업계 중소 및 중견기업"
+  ],
+  "enrichedHash": "54f5d37d27fb8233",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "중견기업은 총 사업비의 40%, 중소기업은 총 사업비의 70%를 기업규모에 따라 차등 지원합니다.",
+      "q": "지원 금액은 어떻게 되나요?"
+    },
+    {
+      "a": "사업신청서류를 e-mail(enms2025@energy.or.kr)로 제출하면 됩니다.",
+      "q": "신청은 어디로 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "산업계에너지관리시스템보급지원",
   "howToApply": [
-    "직접입력"
+    "사업 공고문에 기재된 접수기간 내 신청(매년 2-3월 중)",
+    "사업신청서류 e-mail(enms2025@energy.or.kr) 제출",
+    "한국에너지공단 공지사항(www.energy.or.kr) 공고 확인"
   ],
   "id": "gov24-B55353000212",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-30",
+  "lastSeenAt": "2026-12-31",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "B55353000212",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국에너지공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ㅇ 산업계 중소, 중견기업 대상 에너지관리시스템 도입 컨설팅 및 인프라 구축 지원",
-    "신청 기간: 사업 공고문에 기재된 접수기간 내 신청(매년 2-3월 중)"
+    "한국에너지공단이 산업계 중소 및 중견기업을 대상으로 에너지관리시스템 도입 컨설팅 및 인프라 구축을 지원합니다.",
+    "에너지 사용량이 500toe 이상인 산업계 중소 및 중견기업이 신청할 수 있습니다.",
+    "중견기업은 총 사업비의 40%, 중소기업은 총 사업비의 70%를 차등 지원합니다."
   ],
   "title": "산업계 에너지관리시스템 보급 지원",
-  "verifiedAt": "2026-12-30"
+  "verifiedAt": "2026-12-31"
 }

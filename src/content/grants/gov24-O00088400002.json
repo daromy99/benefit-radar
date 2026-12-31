@@ -1,10 +1,10 @@
 {
   "agency": "재단법인세종특별자치시인재육성평생교육진흥원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2026-12-31",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,35 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "국가유공자·의사상자 본인이나 자녀인 세종시 중·고·대학생(거주 또는 재학)"
+  "documents": [
+    "홈페이지 공고문 참고"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "국가유공자·의사상자 본인이나 자녀",
+    "세종시 중·고·대학생(거주 또는 재학)"
+  ],
+  "enrichedHash": "98d5bd6d12432545",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "중학생 60만원, 고등학생 90만원, 대학생 100만원으로 1인당 60~100만원이 지급됩니다.",
+      "q": "장학금 지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "진흥원 홈페이지(www.sjhle.or.kr)에 가입 후 장학금 신청 탭에서 온라인으로 신청할 수 있습니다.",
+      "q": "신청은 어떻게 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "공익발전기여장학금",
   "howToApply": [
-    "기타 온라인신청"
+    "진흥원 홈페이지(www.sjhle.or.kr) 가입",
+    "장학금 신청 탭에서 온라인 신청 진행"
   ],
   "id": "gov24-O00088400002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-30",
+  "lastSeenAt": "2026-12-31",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +65,10 @@
   "sourceId": "O00088400002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "재단법인세종특별자치시인재육성평생교육진흥원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 1인당 60~100만원 장학금 지급",
-    "신청 기간: 상,하반기 1회"
+    "국가유공자 및 의사상자 본인이나 자녀인 세종시 중·고·대학생을 대상으로 합니다.",
+    "중학생 60만원, 고등학생 90만원, 대학생 100만원의 장학금을 1인당 지급합니다.",
+    "상, 하반기 각 1회씩 진흥원 홈페이지를 통해 온라인으로 신청할 수 있습니다."
   ],
   "title": "공익발전기여 장학금",
-  "verifiedAt": "2026-12-30"
+  "verifiedAt": "2026-12-31"
 }
