@@ -32,6 +32,13 @@ export function addDays(ymd: string, days: number): string {
   return new Date(Date.UTC(y, m - 1, d + days)).toISOString().slice(0, 10);
 }
 
+/** 달을 더한다. 그 달에 없는 날이면 말일로 맞춘다 (1월 31일 + 1개월 = 2월 28일). */
+export function addMonths(ymd: string, months: number): string {
+  const [y, m, d] = ymd.split('-').map(Number);
+  const lastDay = new Date(Date.UTC(y, m + months, 0)).getUTCDate();
+  return new Date(Date.UTC(y, m - 1 + months, Math.min(d, lastDay))).toISOString().slice(0, 10);
+}
+
 /** 2026-11-28 → 2026.11.28 */
 export function formatDotted(ymd: string): string {
   return ymd.replaceAll('-', '.');

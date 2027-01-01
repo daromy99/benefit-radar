@@ -1,14 +1,16 @@
 # 새는돈 캘린더
 
-할인·약정·무료체험·렌탈 계약이 끝나는 날을 등록하면 12개월 예상 추가 지출을 계산하고, D-7·D-1·당일 일정을 내 캘린더에 넣도록 돕는 정적 사이트입니다 (Astro + Tailwind v4, Cloudflare Workers Static Assets).
+고정비 손실 진단 서비스입니다. 지금 해지할지 만료까지 유지할지 비용을 비교하고, 안내 문자에서 만료일·금액 후보를 찾아 종료 후 12개월간 예상 추가 부담을 계산하며, D-7·D-1·당일 일정을 내 캘린더에 넣도록 돕는 정적 사이트입니다 (Astro + Tailwind v4, Cloudflare Workers Static Assets).
 
 저장소와 Worker 이름(`benefit-radar`), 도메인(`mybenefitradar.com`)은 이전 서비스 「혜택레이더」의 것을 그대로 씁니다.
 
 ## 원칙
 
-- 서버 DB·회원가입·금융 연동·AI 추천·문자 파싱·서버 푸시가 없습니다. 데이터는 `localStorage` 와 JSON 백업 파일에만 있습니다.
+- 서버 DB·회원가입·금융 연동·AI(LLM)·서버 푸시가 없습니다. 데이터는 `localStorage` 와 이용자가 만든 백업(코드·JSON 파일)에만 있습니다.
+- 붙여넣은 문자는 브라우저 안에서 정규식으로만 읽고, 개인정보를 가린 뒤 후보만 보여 줍니다. 원문은 저장하지 않고, 모호한 값은 자동으로 확정하지 않습니다.
+- 백업 데이터를 URL(`#data=` 등)에 담지 않습니다. 백업 코드는 암호화가 아니므로 화면에 반드시 알립니다.
 - 항목명·금액·날짜·메모를 외부로 보내는 코드를 넣지 않습니다. 예외는 이용자가 직접 누르는 ‘Google 캘린더에 추가’ 링크뿐이며, 금액과 메모는 넣지 않습니다.
-- ‘12개월 예상 추가 지출’은 입력값 기반 추정입니다. 실제 절약액은 자동으로 계산하거나 표시하지 않습니다.
+- ‘종료 후 12개월간 예상 추가 부담’은 입력값 기반 추정입니다. 실제 절약액은 자동으로 계산하거나 표시하지 않습니다.
 
 ## 명령
 
@@ -25,8 +27,9 @@ Node 22 이상이 필요합니다.
 ## 구조
 
 ```
-src/lib/money/   types(저장소 타입) · calc(계산) · validate(입력) · store(저장·백업·복원) · calendar(.ics·Google) · share · templates
-src/scripts/     money-calendar.ts — 메인 화면 동작
+src/lib/money/   types(저장소 타입) · calc(계산) · validate(입력) · store(저장·JSON 백업) · backup(압축 코드·백업 상태)
+                 compare(해지 vs 유지) · sms(문자 진단) · dashboard(30일 이내) · calendar(.ics·Google) · share · inapp · templates
+src/scripts/     money-calendar.ts — 메인 화면 동작 (compare.ts · sms.ts · dom.ts)
 src/pages/       /, /about, /privacy, /terms, /contact, 404, robots.txt
 worker/          이전 서비스의 옛 경로 뒷정리 (수신거부, 나머지 410)
 migrations/      이전 서비스의 구독자 DB. deploy.yml 의 마이그레이션 단계가 사용

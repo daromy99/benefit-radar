@@ -1,8 +1,11 @@
 // 메인 화면 동작. 서버 요청은 한 건도 하지 않는다 — 읽고 쓰는 곳은 localStorage 뿐이다.
 // 이용자가 적은 글자는 항상 textContent 로만 넣는다.
-import { diffDays, todayKST } from '../lib/date';
+import { addMonths, todayKST } from '../lib/date';
+import { BACKUP_LABEL, BACKUP_META_KEY, backupState, dataVersion, decodeBackup, encodeBackup, loadBackupMeta, saveBackupMeta } from '../lib/money/backup';
 import { buildIcs, eventsFor, googleCalendarUrl } from '../lib/money/calendar';
-import { estimate, formula, summarize, won } from '../lib/money/calc';
+import { chicken, estimate, formula, summarize, won } from '../lib/money/calc';
+import { dday, dueSoon } from '../lib/money/dashboard';
+import { isInAppBrowser } from '../lib/money/inapp';
 import { countThisMonth, shareText } from '../lib/money/share';
 import {
   MAX_BACKUP_BYTES,
@@ -11,21 +14,20 @@ import {
   parseBackup,
   removeItem,
   saveStore,
+  setItemStatus,
   toBackup,
   updateItem,
   STORAGE_KEY,
   type KeyValue,
   type LoadResult,
+  type ParseResult,
 } from '../lib/money/store';
 import { TEMPLATES } from '../lib/money/templates';
-import type { LeakKind, MoneyItem, StoreData } from '../lib/money/types';
-import { LIMITS, isLeakKind, parseFee, validateDraft, type DraftInput, type FieldErrors } from '../lib/money/validate';
-
-function $<T extends HTMLElement = HTMLElement>(selector: string, root: ParentNode = document): T {
-  const el = root.querySelector<T>(selector);
-  if (!el) throw new Error(`missing element: ${selector}`);
-  return el;
-}
+import { STATUS_LABEL, type ItemStatus, type LeakKind, type MoneyItem, type StoreData } from '../lib/money/types';
+import { LIMITS, isItemStatus, isLeakKind, parseFee, validateDraft, type Draft, type DraftInput, type FieldErrors } from '../lib/money/validate';
+import { initCompare } from './compare';
+import { $, clone, feeText, setText } from './dom';
+import { initSms } from './sms';
 
 /** localStorage 접근 자체가 예외를 던지는 환경이 있어 호출할 때마다 꺼낸다. */
 const kv: KeyValue = {
@@ -44,6 +46,9 @@ let data: StoreData;
 let editingId: string | null = null;
 /** 저장 직후 결과를 보여 주는 항목 */
 let resultId: string | null = null;
+
+const inApp = isInAppBrowser(navigator.userAgent);
+$('[data-inapp]').hidden = !inApp;
 
 const nowIso = () => new Date().toISOString();
 
@@ -79,11 +84,6 @@ function commit(change: (current: StoreData) => StoreData): boolean {
 
 // ---------- 그리기 ----------
 
-function clone(templateId: string): HTMLElement {
-  const fragment = $<HTMLTemplateElement>(templateId).content.cloneNode(true) as DocumentFragment;
-  return fragment.firstElementChild as HTMLElement;
-}
-
 function shortDate(ymd: string, today: string): string {
   const [y, m, d] = ymd.split('-').map(Number);
   return y === Number(today.slice(0, 4)) ? `${m}월 ${d}일` : `${y}년 ${m}월 ${d}일`;
@@ -109,12 +109,6 @@ function renderEvents(list: HTMLElement, item: MoneyItem, today: string): void {
   );
 }
 
-function dday(item: MoneyItem, today: string): string {
-  const left = diffDays(today, item.endDate);
-  if (left === 0) return '오늘 종료';
-  return left > 0 ? `D-${left}` : `${-left}일 지남`;
-}
-
 function renderItem(item: MoneyItem, today: string): HTMLElement {
   const el = clone('#tpl-item');
   const [, month, day] = item.endDate.split('-').map(Number);
@@ -126,21 +120,31 @@ function renderItem(item: MoneyItem, today: string): HTMLElement {
   $('[data-month]', el).textContent = `${month}월`;
   $('[data-day]', el).textContent = String(day);
   $('[data-kind]', el).textContent = TEMPLATES[item.kind].label;
-  $('[data-dday]', el).textContent = item.endDate.slice(0, 4) === today.slice(0, 4) ? dday(item, today) : `${item.endDate.slice(0, 4)}년 · ${dday(item, today)}`;
+  $('[data-dday]', el).textContent = item.endDate.slice(0, 4) === today.slice(0, 4) ? dday(item.endDate, today) : `${item.endDate.slice(0, 4)}년 · ${dday(item.endDate, today)}`;
   $('[data-name]', el).textContent = item.name;
 
   if (!e) {
-    badge.textContent = '확인 필요';
+    badge.textContent = '요금 확인 필요';
     badge.dataset.tone = 'check';
   } else if (e.annualExtra > 0) {
-    badge.textContent = `12개월 예상 +${won(e.annualExtra)}`;
-    badge.dataset.tone = 'leak';
+    badge.textContent = `종료 후 12개월간 +${won(e.annualExtra)}`;
+    // 이미 바꾸거나 해지했다면 더 낼 돈이 아니므로 강조하지 않는다.
+    if (item.status === 'pending') badge.dataset.tone = 'leak';
   } else {
-    badge.textContent = '예상 추가 지출 없음';
+    badge.textContent = '예상 추가 부담 없음';
   }
   $('[data-formula]', el).textContent = e ? (formula(item) ?? '') : missingFee(item);
   $('[data-memo]', el).textContent = item.memo;
   renderEvents($('[data-events]', el), item, today);
+
+  $('[data-status-group]', el).setAttribute('aria-label', `${item.name} 처리 상태`);
+  for (const button of el.querySelectorAll<HTMLElement>('[data-status-value]')) {
+    const status = button.dataset.statusValue;
+    button.setAttribute('aria-pressed', String(status === item.status));
+    button.addEventListener('click', () => {
+      if (isItemStatus(status)) changeStatus(item, status);
+    });
+  }
 
   const edit = $('[data-edit]', el);
   const remove = $('[data-delete]', el);
@@ -154,7 +158,7 @@ function renderItem(item: MoneyItem, today: string): HTMLElement {
 function missingFee(item: MoneyItem): string {
   const t = TEMPLATES[item.kind];
   const missing = [item.currentFee === null && t.currentLabel, item.afterFee === null && t.afterLabel].filter(Boolean);
-  return `${missing.join(', ')}을 확인해 채우면 예상 추가 지출을 계산합니다.`;
+  return `${missing.join(', ')}을 확인해 채우면 예상 추가 부담을 계산합니다.`;
 }
 
 /** 다가오는 날짜가 먼저, 지난 항목은 뒤로. */
@@ -175,11 +179,56 @@ function renderResult(today: string): void {
   $('[data-result-title]').textContent = `‘${item.name}’ 저장했습니다`;
   $('[data-result-estimate]').hidden = !e || e.annualExtra === 0;
   $('[data-result-amount]').textContent = e ? `+${won(e.annualExtra)}` : '';
+  setText($('[data-result-chicken]'), e && chicken(e.annualExtra));
   $('[data-result-formula]').textContent = formula(item) ?? '';
   const message = $('[data-result-message]');
-  message.textContent = !e ? `확인 필요: ${missingFee(item)}` : '종료 후 요금이 같거나 내려가서 예상 추가 지출이 없습니다.';
+  message.textContent = !e ? `요금 확인 필요: ${missingFee(item)}` : '종료 후 요금이 같거나 내려가서 예상 추가 부담이 없습니다.';
   message.hidden = e !== null && e.annualExtra > 0;
-  renderEvents($('[data-result-events]'), item, today);
+  const events = $('[data-result-events]');
+  renderEvents(events, item, today);
+  // 캘린더에 실제로 들어갔는지는 알 수 없으므로 언제나 ‘미등록’ 이다.
+  for (const mark of events.querySelectorAll<HTMLElement>('[data-unregistered]')) mark.hidden = false;
+}
+
+const SOON_MAX = 5;
+
+function renderSoon(today: string): void {
+  const soon = dueSoon(data.items, today);
+  const sum = summarize(soon);
+  const pending = soon.filter((it) => it.status === 'pending').length;
+  $('[data-soon]').hidden = soon.length === 0;
+  $('[data-soon-count]').textContent = `${soon.length}건`;
+  $('[data-soon-summary]').textContent =
+    pending === 0 ? '모두 처리했습니다.' : `확인 전 ${pending}건${sum.annualExtra > 0 ? ` · 그대로 두면 종료 후 12개월간 +${won(sum.annualExtra)}` : ''}`;
+  $('[data-soon-list]').replaceChildren(
+    ...soon.slice(0, SOON_MAX).map((item) => {
+      const row = clone('#tpl-soon');
+      const badge = $('[data-dday]', row);
+      badge.textContent = dday(item.endDate, today);
+      if (item.status === 'pending') badge.dataset.tone = 'leak';
+      $('[data-name]', row).textContent = item.name;
+      $('[data-info]', row).textContent = `${TEMPLATES[item.kind].label} · ${STATUS_LABEL[item.status]}`;
+      const open = $('[data-open]', row);
+      open.setAttribute('aria-label', `${item.name} 보기`);
+      open.addEventListener('click', (e) => {
+        e.preventDefault();
+        const card = document.querySelector<HTMLElement>(`[data-list] [data-id="${item.id}"]`);
+        card?.scrollIntoView({ block: 'center' });
+        card?.focus({ preventScroll: true });
+      });
+      return row;
+    }),
+  );
+  setText($('[data-soon-more]'), soon.length > SOON_MAX ? `외 ${soon.length - SOON_MAX}건은 아래 ‘내 고정비’에서 볼 수 있습니다.` : '');
+}
+
+function renderBackupState(): void {
+  const state = backupState(data, loadBackupMeta(kv));
+  for (const badge of document.querySelectorAll<HTMLElement>('[data-backup-badge]')) {
+    setText(badge, BACKUP_LABEL[state]);
+    if (state === 'fresh') delete badge.dataset.tone;
+    else badge.dataset.tone = 'check';
+  }
 }
 
 function render(): void {
@@ -193,12 +242,17 @@ function render(): void {
   $('[data-sum-count]').textContent = `${sum.count}개`;
   $('[data-sum-check]').textContent = `${sum.needsCheck}개`;
   $('[data-sum-extra]').textContent = won(sum.annualExtra);
+  setText($('[data-sum-chicken]'), chicken(sum.annualExtra));
   $('[data-list]').replaceChildren(...sorted(items, today).map((it) => renderItem(it, today)));
 
   for (const button of icsButtons) button.disabled = !has;
   $<HTMLButtonElement>('[data-export-json]').disabled = !has && data.holds.length === 0;
   $<HTMLButtonElement>('[data-share]').disabled = !has;
-  if (has) $('[data-share-preview]').textContent = currentShareText();
+  $<HTMLButtonElement>('[data-share-native]').disabled = !has;
+  $('[data-share-preview]').textContent = has ? currentShareText() : '항목을 등록하면 공유할 문구가 여기에 나타납니다.';
+  renderSoon(today);
+  renderBackupState();
+  void refreshCode();
 
   const registered = new Set(items.map((it) => it.kind));
   let suggestions = 0;
@@ -230,6 +284,8 @@ function selectedKind(): LeakKind {
 function applyKindLabels(): void {
   const t = TEMPLATES[selectedKind()];
   $('[data-label="date"]').textContent = t.dateLabel;
+  $('[data-date-help]').textContent = t.dateHelp;
+  for (const list of document.querySelectorAll<HTMLElement>('[data-where]')) list.hidden = list.dataset.where !== selectedKind();
   $('[data-label="current"]').textContent = t.currentLabel;
   $('[data-label="after"]').textContent = t.afterLabel;
   input('name').placeholder = t.namePlaceholder;
@@ -273,7 +329,7 @@ function showFormError(message: string): void {
 
 function setEditing(item: MoneyItem | null): void {
   editingId = item?.id ?? null;
-  $('[data-form-title]').textContent = item ? `‘${item.name}’ 수정하기` : '종료일 등록하기';
+  $('[data-form-title]').textContent = item ? `‘${item.name}’ 수정하기` : '만료일 등록하기';
   $('[data-submit]').textContent = item ? '수정한 내용 저장하기' : '저장하기';
   $('[data-cancel]').hidden = !item;
 }
@@ -285,10 +341,9 @@ function resetForm(kind: LeakKind): void {
   applyDefaultFee();
   showErrors({});
   showFormError('');
+  setText($('[data-date-guess]'), '');
   setEditing(null);
 }
-
-const feeText = (fee: number | null) => (fee === null ? '' : fee.toLocaleString('ko-KR'));
 
 function startEdit(item: MoneyItem): void {
   resetForm(item.kind);
@@ -322,26 +377,39 @@ function submit(event: SubmitEvent): void {
   showFormError('');
   if (!checked.ok) return;
 
-  const id = editingId ?? newId();
+  const error = persist(editingId ?? newId(), checked.draft);
+  if (error) showFormError(error);
+}
+
+/** 저장하고 결과를 보여 준다. 실패하면 오류 문구를 돌려준다. */
+function persist(id: string, draft: Draft): string | null {
   const current = loadStore(kv).data;
   // 다른 탭에서 지운 항목을 수정하던 중이면 새 항목으로 저장한다.
   const exists = current.items.some((it) => it.id === id);
   if (!exists && current.items.length >= LIMITS.items) {
-    return showFormError(`항목은 ${LIMITS.items}개까지 저장할 수 있습니다.`);
+    return `항목은 ${LIMITS.items}개까지 저장할 수 있습니다.`;
   }
-  const moved = current.items.some((it) => it.id === id && it.endDate !== checked.draft.endDate);
-  if (!commit((d) => (exists ? updateItem(d, id, checked.draft, nowIso()) : addItem(d, checked.draft, id, nowIso())))) {
-    return showFormError(SAVE_FAILED);
-  }
+  const moved = current.items.some((it) => it.id === id && it.endDate !== draft.endDate);
+  if (!commit((d) => (exists ? updateItem(d, id, draft, nowIso()) : addItem(d, draft, id, nowIso())))) return SAVE_FAILED;
 
   $('[data-storage-notice]').hidden = true;
-  resetForm(checked.draft.kind);
+  resetForm(draft.kind);
   resultId = id;
   render();
   $('[data-result-moved]').hidden = !moved;
   setStatus('');
   result.scrollIntoView({ block: 'nearest' });
   result.focus({ preventScroll: true });
+  return null;
+}
+
+function changeStatus(item: MoneyItem, status: ItemStatus): void {
+  if (status === item.status) return;
+  if (!commit((d) => setItemStatus(d, item.id, status, nowIso()))) return setStatus(SAVE_FAILED);
+  render();
+  // 목록을 다시 그렸으므로 누르던 버튼으로 초점을 되돌린다.
+  document.querySelector<HTMLElement>(`[data-list] [data-id="${item.id}"] [data-status-value="${status}"]`)?.focus({ preventScroll: true });
+  setStatus(`‘${item.name}’ 상태를 ‘${STATUS_LABEL[status]}’로 바꿨습니다.`);
 }
 
 // ---------- 내보내기 · 가져오기 · 공유 ----------
@@ -366,24 +434,92 @@ async function importBackup(file: File): Promise<void> {
   } catch {
     return setStatus('파일을 읽지 못했습니다. 다시 골라 주세요.');
   }
-  const parsed = parseBackup(text);
-  if (!parsed.ok) return setStatus(`복원하지 않았습니다. ${parsed.error} 지금 저장된 항목은 그대로입니다.`);
+  restore(parseBackup(text));
+}
+
+/** 검증을 통과한 백업으로 바꾼다. 거부·취소·실패하면 기존 데이터는 그대로다. */
+function restore(parsed: ParseResult): boolean {
+  if (!parsed.ok) {
+    setStatus(`복원하지 않았습니다. ${parsed.error} 지금 저장된 항목은 그대로입니다.`);
+    return false;
+  }
 
   const before = loadStore(kv).data.items.length;
   const after = parsed.data.items.length;
-  if (before > 0 && !window.confirm(`지금 저장된 ${before}개 항목을 백업 파일의 ${after}개 항목으로 바꿀까요?\n지금 항목은 사라집니다.`)) {
-    return setStatus('복원을 취소했습니다.');
+  if (before > 0 && !window.confirm(`지금 저장된 ${before}개 항목을 백업의 ${after}개 항목으로 바꿀까요?\n지금 항목은 사라집니다.`)) {
+    setStatus('복원을 취소했습니다.');
+    return false;
   }
-  if (!commit(() => parsed.data)) return setStatus(SAVE_FAILED);
+  if (!commit(() => parsed.data)) {
+    setStatus(SAVE_FAILED);
+    return false;
+  }
+  markBackedUp(dataVersion(data)); // 방금 읽은 백업을 이용자가 갖고 있다
   $('[data-storage-notice]').hidden = true;
   resultId = null;
   resetForm('mobile');
   render();
   setStatus(`${after}개 항목을 복원했습니다.`);
+  return true;
+}
+
+function markBackedUp(version: string): void {
+  saveBackupMeta(kv, { version, at: nowIso() });
+  renderBackupState();
+}
+
+const codeOut = $<HTMLTextAreaElement>('[data-code-out]');
+const codeCopy = $<HTMLButtonElement>('[data-code-copy]');
+/** 화면에 있는 코드가 담고 있는 데이터 버전 */
+let codeVersion = '';
+
+/** 압축은 비동기라, 누르는 순간 바로 복사할 수 있게 미리 만들어 둔다 (Safari 는 기다렸다 복사하면 막는다). */
+async function refreshCode(): Promise<void> {
+  const source = data;
+  const version = dataVersion(source);
+  if (version === codeVersion) {
+    codeCopy.disabled = !codeOut.value;
+    return;
+  }
+  codeCopy.disabled = true;
+  const code = source.items.length + source.holds.length > 0 ? await encodeBackup(source, nowIso()).catch(() => '') : '';
+  if (source !== data) return; // 그사이 데이터가 바뀌었으면 다음 호출이 만든다
+  codeOut.value = code;
+  codeVersion = version;
+  codeCopy.disabled = !code;
+}
+
+async function copyCode(): Promise<void> {
+  const version = codeVersion;
+  try {
+    await navigator.clipboard.writeText(codeOut.value);
+    markBackedUp(version);
+    setStatus('백업 코드를 복사했습니다. 메모 앱처럼 나만 보는 곳에 붙여넣어 보관하세요.');
+  } catch {
+    codeOut.focus();
+    codeOut.select();
+    setStatus('자동으로 복사하지 못했습니다. 선택된 코드를 직접 복사해 주세요.');
+  }
+}
+
+async function restoreFromCode(): Promise<void> {
+  const field = $<HTMLTextAreaElement>('[data-code-in]');
+  const parsed = await decodeBackup(field.value);
+  setText($('[data-code-error]'), parsed.ok ? '' : `${parsed.error} 지금 저장된 항목은 그대로입니다.`);
+  if (parsed.ok && restore(parsed)) field.value = '';
 }
 
 function currentShareText(): string {
   return shareText(countThisMonth(data.items, todayKST()), app.dataset.siteUrl ?? '');
+}
+
+/** 공유 시트를 닫은 것은 오류가 아니다. 열지 못했을 때만 복사로 대신한다. */
+async function shareNative(): Promise<void> {
+  try {
+    await navigator.share({ text: currentShareText() });
+  } catch (e) {
+    if (!(e instanceof DOMException && e.name === 'AbortError')) await copyShareText();
+  }
 }
 
 async function copyShareText(): Promise<void> {
@@ -431,6 +567,9 @@ for (const button of icsButtons) {
 }
 $('[data-export-json]').addEventListener('click', () => {
   download(`money-leak-calendar-backup-${todayKST()}.json`, toBackup(data, nowIso()), 'application/json');
+  // 앱 안의 브라우저는 내려받기를 조용히 막기도 해서 백업됐다고 표시하지 않는다.
+  if (inApp) return setStatus('파일이 저장되지 않았다면 ‘백업 코드 복사’를 이용하거나 Safari·Chrome에서 열어 주세요.');
+  markBackedUp(dataVersion(data));
   setStatus('백업 파일을 만들었습니다. 서비스명과 요금이 들어 있으니 안전한 곳에 보관하세요.');
 });
 const fileInput = $<HTMLInputElement>('[data-import-file]');
@@ -441,12 +580,28 @@ fileInput.addEventListener('change', () => {
   if (file) void importBackup(file);
 });
 $('[data-share]').addEventListener('click', () => void copyShareText());
+const shareButton = $('[data-share-native]');
+shareButton.hidden = typeof navigator.share !== 'function';
+shareButton.addEventListener('click', () => void shareNative());
+codeCopy.addEventListener('click', () => void copyCode());
+$('[data-code-restore]').addEventListener('click', () => void restoreFromCode());
 
 window.addEventListener('storage', (e) => {
-  if (e.key !== STORAGE_KEY && e.key !== null) return;
+  if (e.key !== STORAGE_KEY && e.key !== BACKUP_META_KEY && e.key !== null) return;
   data = loadStore(kv).data;
   render();
 });
+
+// 비교기에는 정확한 만료일이 없으므로 남은 개월로 추정한 날짜를 넣고, 고쳐 달라고 알린다.
+initCompare(({ months, currentFee }) => {
+  resetForm('internet');
+  input('endDate').value = addMonths(todayKST(), months);
+  input('currentFee').value = feeText(currentFee);
+  setText($('[data-date-guess]'), `남은 약정 ${months}개월로 추정한 날짜입니다. 실제 만료일로 고친 뒤 저장해 주세요.`);
+  $('#register').scrollIntoView();
+  input('name').focus({ preventScroll: true });
+});
+initSms(todayKST, (draft) => persist(newId(), draft));
 
 const loaded = loadStore(kv);
 data = loaded.data;

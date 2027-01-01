@@ -1,7 +1,12 @@
 import { describe, expect, it } from 'vitest';
-import { addDays, diffDays, isValidYmd, todayKST } from '../src/lib/date';
+import { addDays, addMonths, diffDays, isValidYmd, todayKST } from '../src/lib/date';
 
 describe('date (KST)', () => {
+  it('addMonths 는 없는 날을 말일로 맞춘다', () => {
+    expect(addMonths('2027-01-31', 1)).toBe('2027-02-28');
+    expect(addMonths('2027-12-15', 14)).toBe('2029-02-15');
+    expect(addMonths('2027-01-31', 0)).toBe('2027-01-31');
+  });
   it('todayKST 는 UTC 15시에 날짜가 바뀐다', () => {
     expect(todayKST(new Date('2026-11-27T14:59:59Z'))).toBe('2026-11-27');
     expect(todayKST(new Date('2026-11-27T15:00:00Z'))).toBe('2026-11-28');

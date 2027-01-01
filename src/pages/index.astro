@@ -1,27 +1,40 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import ComparePanel from '../components/ComparePanel.astro';
+import SmsPanel from '../components/SmsPanel.astro';
+import SoonDashboard from '../components/SoonDashboard.astro';
 import { FAQ } from '../lib/faq';
 import { faqLd, webApplicationLd } from '../lib/jsonld';
 import { STAGES } from '../lib/money/calendar';
-import { estimate, formula, won } from '../lib/money/calc';
+import { BURDEN_LABEL, CHICKEN_PRICE, chicken, estimate, formula, won } from '../lib/money/calc';
 import { TEMPLATES } from '../lib/money/templates';
-import { LEAK_KINDS } from '../lib/money/types';
+import { ITEM_STATUSES, LEAK_KINDS, STATUS_LABEL } from '../lib/money/types';
 import { LIMITS } from '../lib/money/validate';
 import { CALENDAR_NOTICE, ESTIMATE_NOTICE, SITE_DESCRIPTION, SITE_TAGLINE, SITE_URL } from '../lib/site';
 
 const EXAMPLE = { currentFee: 17_600, afterFee: 39_600 };
 const exampleExtra = estimate(EXAMPLE)!.annualExtra;
 const first = TEMPLATES[LEAK_KINDS[0]];
+const PROMISES = ['로그인 없음', '카드/은행 연결 없음', '브라우저 내 처리(서버 전송 0건)'];
 ---
 
 <BaseLayout title={SITE_TAGLINE} description={SITE_DESCRIPTION} path="/" isHome jsonLd={[webApplicationLd(), faqLd(FAQ)]}>
   <main data-app data-site-url={SITE_URL}>
-    {/* ---------- 첫 화면: 손실 예시 먼저 ---------- */}
+    <SoonDashboard />
+    <p class="container-x py-4" data-inapp hidden>
+      <span class="notice block">지금 메신저·SNS 앱 안의 브라우저로 보고 있어요. 여기서 저장한 항목은 Safari나 Chrome에서 보이지 않습니다. 메뉴에서 ‘다른 브라우저로 열기’를 눌러 쓰는 편이 안전합니다.</span>
+    </p>
+
+    {/* ---------- 첫 화면 ---------- */}
     <section class="border-b border-brand-100 bg-brand-50">
       <div class="container-x grid gap-5 py-7 sm:py-12 md:grid-cols-2 md:items-center md:gap-x-10">
         <div>
-          <h1 class="text-[1.7rem] font-extrabold leading-tight text-brand-900 sm:text-4xl">할인이 끝나면,<br />요금은 말없이 오릅니다</h1>
-          <p class="mt-3 text-muted sm:text-lg">할인·약정·무료체험이 끝나는 날을 적어 두고, 미리 확인할 일정을 내 캘린더에 넣으세요.</p>
+          <p class="font-bold text-brand-600">{SITE_TAGLINE}</p>
+          <h1 class="mt-1 text-[1.6rem] font-extrabold leading-tight text-brand-900 sm:text-4xl">지금 해지하면 손해일까?<br />기다리면 돈이 샐까?</h1>
+          <p class="mt-3 text-muted sm:text-lg">통신·구독·렌탈 요금을 넣으면 해지와 유지 중 무엇이 덜 드는지, 할인이 끝난 뒤 얼마가 더 나갈지 바로 계산합니다.</p>
+          <ul class="mt-3 flex flex-wrap gap-2">
+            {PROMISES.map((p) => <li class="badge !bg-white border border-brand-100">{p}</li>)}
+          </ul>
         </div>
 
         <div class="panel md:row-span-2" data-example>
@@ -35,22 +48,29 @@ const first = TEMPLATES[LEAK_KINDS[0]];
             <p><span class="block text-sm text-muted">종료 후</span><span class="text-lg font-bold tabular-nums">{won(EXAMPLE.afterFee)}</span></p>
           </div>
           <p class="mt-3 border-t border-line pt-3">
-            <span class="block text-sm text-muted">12개월 동안</span>
+            <span class="block text-sm text-muted">{BURDEN_LABEL}</span>
             <span class="text-[2rem] font-extrabold leading-tight tabular-nums text-leak-600 sm:text-4xl">+{won(exampleExtra)}</span>
+            <span class="block text-sm font-semibold text-muted">{chicken(exampleExtra)}</span>
           </p>
           <p class="mt-2 text-sm text-muted">예시 요금이며 실제 청구액이 아닙니다.</p>
         </div>
 
         <div>
-          <a href="#register" class="btn btn-primary w-full !min-h-13 text-base sm:w-auto">내 할인 종료일 등록하기 (회원가입 없음)</a>
-          <p class="mt-2 text-sm text-muted">입력한 내용은 이 브라우저에만 저장됩니다.</p>
+          <div class="flex flex-wrap gap-2">
+            <a href="#compare" class="btn btn-primary w-full !min-h-13 text-base sm:w-auto">해지 vs 유지 계산하기</a>
+            <a href="#sms" class="btn btn-secondary w-full !min-h-13 text-base sm:w-auto">안내 문자로 진단하기</a>
+          </div>
+          <p class="mt-2 text-sm text-muted">만료일을 이미 안다면 <a href="#register" class="inline-block py-1 font-semibold">바로 등록하고 캘린더에 넣기</a></p>
         </div>
       </div>
     </section>
 
+    <ComparePanel />
+    <SmsPanel />
+
     {/* ---------- 등록 폼 ---------- */}
     <section id="register" class="container-x scroll-mt-4 pt-10" aria-labelledby="register-h">
-      <h2 id="register-h" class="text-xl font-extrabold sm:text-2xl" data-form-title>종료일 등록하기</h2>
+      <h2 id="register-h" class="text-xl font-extrabold sm:text-2xl" data-form-title>만료일 등록하기</h2>
       <p class="mt-1 text-muted">서비스명과 날짜만 있으면 저장됩니다. 요금은 나중에 채워도 됩니다.</p>
       <noscript><p class="notice mt-4">등록·계산·캘린더 기능에는 JavaScript가 필요합니다. 브라우저 설정에서 JavaScript를 켠 뒤 새로고침해 주세요.</p></noscript>
 
@@ -78,8 +98,20 @@ const first = TEMPLATES[LEAK_KINDS[0]];
           </div>
           <div class="field">
             <label for="f-endDate"><span data-label="date">{first.dateLabel}</span> <span class="text-leak-600">(필수)</span></label>
-            <input id="f-endDate" name="endDate" type="date" min="2000-01-01" max="2100-12-31" required aria-describedby="e-endDate" />
+            <input id="f-endDate" name="endDate" type="date" min="2000-01-01" max="2100-12-31" required aria-describedby="date-help e-endDate" />
+            <p class="mt-1 text-sm text-muted" id="date-help" data-date-help>{first.dateHelp}</p>
+            <p class="notice mt-2" data-date-guess hidden></p>
             <p class="field-error" id="e-endDate" data-error="endDate" hidden></p>
+            <details class="where">
+              <summary>내 만료일 어디서 확인하나요?</summary>
+              {
+                LEAK_KINDS.map((kind, i) => (
+                  <ul class="list-disc space-y-1 pb-2 pl-5 text-sm" data-where={kind} hidden={i !== 0}>
+                    {TEMPLATES[kind].whereToCheck.map((line) => <li>{line}</li>)}
+                  </ul>
+                ))
+              }
+            </details>
           </div>
           <div class="field">
             <label for="f-currentFee"><span data-label="current">{first.currentLabel}</span> <span class="font-normal text-muted">(선택)</span></label>
@@ -110,16 +142,19 @@ const first = TEMPLATES[LEAK_KINDS[0]];
       <div class="panel mt-4 !border-brand-600" tabindex="-1" role="region" aria-labelledby="result-h" data-result hidden>
         <h3 id="result-h" class="text-lg font-extrabold" data-result-title></h3>
         <div data-result-estimate>
-          <p class="mt-2 text-sm text-muted">12개월 예상 추가 지출</p>
+          <p class="mt-2 text-sm text-muted">{BURDEN_LABEL}</p>
           <p class="text-3xl font-extrabold tabular-nums text-leak-600" data-result-amount></p>
+          <p class="text-sm font-semibold text-muted" data-result-chicken hidden></p>
           <p class="mt-1 tabular-nums" data-result-formula></p>
           <p class="mt-1 text-sm text-muted">{ESTIMATE_NOTICE}</p>
         </div>
         <p class="mt-2" data-result-message></p>
         <p class="notice mt-4 font-semibold">{CALENDAR_NOTICE}</p>
-        <p class="mt-3" data-result-moved hidden>날짜가 바뀌었습니다. 캘린더에 넣어 둔 이전 일정은 지우고 새로 등록해 주세요.</p>
+        <p class="mt-3" data-result-moved hidden>날짜가 바뀌어 상태를 ‘확인 전’으로 두었습니다. 캘린더에 넣어 둔 이전 일정은 지우고 새로 등록해 주세요.</p>
+        <h4 class="mt-4 font-extrabold">다음 단계: 캘린더에 등록하기</h4>
         <ul class="mt-2" data-result-events></ul>
-        <button type="button" class="btn btn-primary mt-2 w-full sm:w-auto" data-export-ics>전체 일정 내려받기 (.ics)</button>
+        <button type="button" class="btn btn-primary mt-2 w-full sm:w-auto" data-export-ics>전체 .ics 내려받기</button>
+        <p class="mt-2 text-sm text-muted">이 사이트는 캘린더에 실제로 등록됐는지 알 수 없어 계속 ‘미등록’으로 표시합니다. 등록 여부는 캘린더 앱에서 확인해 주세요.</p>
       </div>
 
       {/* 나머지 종류 추천 */}
@@ -142,22 +177,26 @@ const first = TEMPLATES[LEAK_KINDS[0]];
 
     {/* ---------- 내 목록 ---------- */}
     <section id="my" class="container-x scroll-mt-4 pt-12" aria-labelledby="my-h">
-      <h2 id="my-h" class="text-xl font-extrabold sm:text-2xl">내 캘린더</h2>
+      <h2 id="my-h" class="flex flex-wrap items-center gap-2 text-xl font-extrabold sm:text-2xl">내 고정비 <a href="#backup" class="badge no-underline" data-backup-badge hidden></a></h2>
 
       <div class="notice mt-3" role="alert" data-storage-notice hidden>
         <p data-storage-message></p>
         <button type="button" class="btn btn-secondary btn-sm mt-2" data-download-damaged hidden>읽지 못한 원본 내려받기</button>
       </div>
 
-      <p class="mt-2 text-muted" data-empty>아직 등록한 항목이 없습니다. 위에서 첫 종료일을 등록해 보세요.</p>
+      <p class="mt-2 text-muted" data-empty>아직 등록한 항목이 없습니다. 위에서 첫 만료일을 등록해 보세요.</p>
 
       <div data-has-items hidden>
         <dl class="mt-3 flex flex-wrap gap-x-8 gap-y-2">
           <div><dt class="text-sm text-muted">등록한 항목</dt><dd class="text-xl font-extrabold tabular-nums" data-sum-count></dd></div>
-          <div><dt class="text-sm text-muted">확인 필요</dt><dd class="text-xl font-extrabold tabular-nums" data-sum-check></dd></div>
-          <div><dt class="text-sm text-muted">12개월 예상 추가 지출</dt><dd class="text-xl font-extrabold tabular-nums text-leak-600" data-sum-extra></dd></div>
+          <div><dt class="text-sm text-muted">요금 확인 필요</dt><dd class="text-xl font-extrabold tabular-nums" data-sum-check></dd></div>
+          <div>
+            <dt class="text-sm text-muted">{BURDEN_LABEL}</dt>
+            <dd class="text-xl font-extrabold tabular-nums text-leak-600" data-sum-extra></dd>
+            <dd class="text-sm font-semibold text-muted" data-sum-chicken hidden></dd>
+          </div>
         </dl>
-        <p class="mt-1 text-sm text-muted">{ESTIMATE_NOTICE} 실제로 절약한 돈이 아닙니다.</p>
+        <p class="mt-1 text-sm text-muted">‘확인 전’ 항목만 더합니다. {ESTIMATE_NOTICE} 실제로 절약한 돈이 아닙니다.</p>
 
         <ul class="mt-4 grid gap-3 lg:grid-cols-2" data-list></ul>
       </div>
@@ -176,24 +215,43 @@ const first = TEMPLATES[LEAK_KINDS[0]];
             ))
           }
         </ul>
-        <button type="button" class="btn btn-primary mt-4 w-full sm:w-auto" data-export-ics disabled>전체 일정 내려받기 (.ics)</button>
+        <button type="button" class="btn btn-primary mt-4 w-full sm:w-auto" data-export-ics disabled>전체 .ics 내려받기</button>
       </div>
 
       <div class="mt-3 grid gap-3 md:grid-cols-2">
-        <div class="panel">
-          <h3 class="text-lg font-extrabold">백업과 복원</h3>
-          <p class="mt-1 text-muted">브라우저 데이터를 지우면 항목도 사라집니다. 백업 파일로 다른 기기에서도 이어 쓸 수 있습니다.</p>
-          <div class="mt-3 flex flex-wrap gap-2">
+        <div class="panel scroll-mt-4" id="backup">
+          <h3 class="flex flex-wrap items-center gap-2 text-lg font-extrabold">백업과 복원 <span class="badge" data-backup-badge hidden></span></h3>
+          <p class="mt-1 text-muted">브라우저 데이터를 지우면 항목도 사라집니다. 카카오톡 같은 앱 안의 브라우저에서 저장한 항목은 Safari·Chrome 등 다른 브라우저에서 보이지 않습니다.</p>
+
+          <div class="field mt-4">
+            <label for="code-out">백업 코드</label>
+            <textarea id="code-out" rows="2" readonly class="!font-mono !text-sm break-all" placeholder="항목을 등록하면 코드가 만들어집니다." aria-describedby="code-help" data-code-out></textarea>
+            <p class="mt-1 text-sm font-semibold" id="code-help">암호화되지 않은 코드입니다. 받은 사람은 서비스명·요금·메모를 볼 수 있으니 나만 보는 곳에 보관하세요.</p>
+          </div>
+          <button type="button" class="btn btn-primary mt-2" data-code-copy disabled>백업 코드 복사</button>
+
+          <div class="field mt-5">
+            <label for="code-in">백업 코드로 복원</label>
+            <textarea id="code-in" rows="2" autocomplete="off" spellcheck="false" class="!font-mono !text-sm break-all" placeholder="MLC1. 로 시작하는 코드를 붙여넣으세요." aria-describedby="code-error" data-code-in></textarea>
+            <p class="field-error" id="code-error" role="alert" data-code-error hidden></p>
+          </div>
+          <button type="button" class="btn btn-secondary mt-2" data-code-restore>코드로 복원</button>
+
+          <p class="field-label mt-5">파일로 백업·복원</p>
+          <div class="flex flex-wrap gap-2">
             <button type="button" class="btn btn-secondary" data-export-json disabled>JSON 백업 다운로드</button>
             <button type="button" class="btn btn-secondary" data-import-json>JSON 복원</button>
             <input type="file" accept=".json,application/json" class="hidden" aria-label="복원할 JSON 백업 파일" data-import-file />
           </div>
         </div>
         <div class="panel">
-          <h3 class="text-lg font-extrabold">확인했다고 알리기</h3>
-          <p class="mt-1 text-muted">서비스명·금액·날짜 없이 개수만 들어갑니다.</p>
+          <h3 class="text-lg font-extrabold">가족에게 공유하기</h3>
+          <p class="mt-1 text-muted">서비스명·금액·날짜 없이 이번 달 ‘확인 전’ 항목의 유형별 개수만 들어갑니다.</p>
           <p class="mt-3 whitespace-pre-line rounded-lg bg-surface p-3 text-sm" data-share-preview>항목을 등록하면 공유할 문구가 여기에 나타납니다.</p>
-          <button type="button" class="btn btn-secondary mt-3" data-share disabled>문구 복사하기</button>
+          <div class="mt-3 flex flex-wrap gap-2">
+            <button type="button" class="btn btn-primary" data-share-native disabled hidden>공유하기</button>
+            <button type="button" class="btn btn-secondary" data-share disabled>문구 복사하기</button>
+          </div>
         </div>
       </div>
       <p class="sticky bottom-3 mt-3 rounded-lg bg-brand-900 px-4 py-3 font-semibold text-white empty:invisible" role="status" data-status></p>
@@ -203,26 +261,30 @@ const first = TEMPLATES[LEAK_KINDS[0]];
     <section class="container-x pt-10" aria-labelledby="how-h">
       <h2 id="how-h" class="text-xl font-extrabold sm:text-2xl">새는돈 캘린더는 무엇인가요?</h2>
       <p class="mt-2 max-w-[46rem]">
-        알뜰폰 할인, 인터넷 약정, OTT 무료체험, 렌탈 계약은 끝나는 날이 지나면 요금이 오르거나 자동으로 결제됩니다. 그 날짜를 등록하면 12개월 동안 더 낼 수 있는 돈을 계산하고, 일주일 전·하루 전·당일에 확인할 일정을 만들어 드립니다.
+        알뜰폰 할인, 인터넷 약정, OTT 무료체험, 렌탈 계약은 끝나는 날이 지나면 요금이 오르거나 자동으로 결제됩니다. 새는돈 캘린더는 지금 해지할지 만료까지 기다릴지 비용을 비교하고, 그대로 두었을 때 더 낼 수 있는 돈을 계산하는 고정비 손실 진단 서비스입니다. 만료일을 저장하면 일주일 전·하루 전·당일에 확인할 일정도 만들어 드립니다.
       </p>
 
       <div class="mt-8 grid gap-8 md:grid-cols-2">
         <div>
           <h3 id="basis" class="text-lg font-extrabold">계산 기준</h3>
-          <p class="mt-2 rounded-lg bg-surface p-3 font-semibold">(종료 후 월 요금 − 현재 월 요금) × 12개월</p>
+          <p class="mt-2 font-semibold">{BURDEN_LABEL}</p>
+          <p class="mt-1 rounded-lg bg-surface p-3 font-semibold">(종료 후 월 요금 − 현재 월 요금) × 12개월</p>
           <p class="mt-2 text-sm text-muted">예: {formula(EXAMPLE)}</p>
           <ul class="mt-2 list-disc space-y-1 pl-5">
             <li>입력한 요금이 12개월 동안 그대로라고 가정한 예상치입니다.</li>
             <li>위약금, 부가세, 결합할인, 중도 해지는 반영하지 않습니다.</li>
-            <li>요금이 같거나 내려가면 추가 지출은 0원으로 봅니다.</li>
+            <li>요금이 같거나 내려가면 추가 부담은 0원으로 봅니다.</li>
             <li>실제로 절약한 돈은 계산하지 않습니다.</li>
+            <li>치킨 환산은 한 마리 {won(CHICKEN_PRICE)}으로 계산한 체감용 표기입니다.</li>
           </ul>
+          <p class="mt-4 font-semibold">지금 해지 vs 만료까지 유지</p>
+          <p class="mt-1 rounded-lg bg-surface p-3 font-semibold">지금 해지 = 위약금 + 변경 후 월 요금 × 남은 약정<br />만료까지 유지 = 현재 월 요금 × 남은 약정</p>
         </div>
         <div>
           <h3 class="text-lg font-extrabold">개인정보</h3>
           <ul class="mt-2 list-disc space-y-1 pl-5">
             <li>서비스명·금액·날짜·메모는 이 브라우저의 로컬 저장소에만 저장되고 서버로 보내지 않습니다.</li>
-            <li>회원가입, 금융 계정 연결, 문자 읽기가 없습니다.</li>
+            <li>회원가입과 금융 계정 연결이 없습니다. 문자함에 접근하지 않으며, 붙여넣은 문자는 이 브라우저 안에서만 읽고 원문을 저장하지 않습니다.</li>
             <li>‘Google 캘린더에 추가’를 누를 때만 그 일정의 제목과 날짜가 Google로 전달됩니다. 금액과 메모는 넣지 않습니다.</li>
             <li>계좌번호·카드번호·비밀번호는 입력하지 마세요.</li>
           </ul>
@@ -254,6 +316,9 @@ const first = TEMPLATES[LEAK_KINDS[0]];
             <p class="mt-1"><span class="badge" data-badge></span></p>
           </div>
         </div>
+        <div class="status-toggle mt-3" role="group" data-status-group>
+          {ITEM_STATUSES.map((s) => <button type="button" data-status-value={s}>{STATUS_LABEL[s]}</button>)}
+        </div>
         <p class="mt-2 text-sm tabular-nums" data-formula></p>
         <p class="mt-1 whitespace-pre-line text-sm text-muted" data-memo></p>
         <ul class="mt-2" data-events></ul>
@@ -265,7 +330,7 @@ const first = TEMPLATES[LEAK_KINDS[0]];
     </template>
     <template id="tpl-event">
       <li class="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 border-t border-line py-2">
-        <span class="text-sm"><strong data-stage></strong> <span class="whitespace-nowrap text-muted" data-date></span></span>
+        <span class="text-sm"><strong data-stage></strong> <span class="whitespace-nowrap text-muted" data-date></span> <span class="badge" data-tone="check" data-unregistered hidden>미등록</span></span>
         <a class="btn btn-secondary btn-sm" target="_blank" rel="noopener noreferrer" data-google>Google 캘린더에 추가</a>
         <span class="text-sm text-muted" data-past hidden>지난 날짜</span>
       </li>

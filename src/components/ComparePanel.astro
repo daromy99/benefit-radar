@@ -1,0 +1,62 @@
+---
+import { COMPARE_NOTICE } from '../lib/money/compare';
+
+const FIELDS = [
+  { name: 'currentFee', label: '현재 월 요금', unit: '원', placeholder: '예: 38,500' },
+  { name: 'months', label: '남은 약정', unit: '개월', placeholder: '예: 8' },
+  { name: 'penalty', label: '지금 해지 위약금', unit: '원', placeholder: '없으면 0' },
+  { name: 'nextFee', label: '변경 후 월 요금', unit: '원', placeholder: '예: 22,000' },
+];
+const SIDES = [
+  { key: 'cancel', label: '지금 해지 총비용' },
+  { key: 'keep', label: '만료까지 유지 총비용' },
+];
+---
+
+<section id="compare" class="container-x scroll-mt-4 pt-10" aria-labelledby="compare-h" data-compare>
+  <h2 id="compare-h" class="text-xl font-extrabold sm:text-2xl">지금 해지 vs 만료까지 유지</h2>
+  <p class="mt-1 text-muted">네 칸을 채우면 남은 약정 동안 어느 쪽이 덜 드는지 바로 비교합니다.</p>
+
+  <div class="panel mt-4 grid gap-5 md:grid-cols-2 md:gap-8">
+    <div>
+      <div class="grid gap-4 min-[360px]:grid-cols-2">
+        {
+          FIELDS.map(({ name, label, unit, placeholder }) => (
+            <div class="field">
+              <label for={`c-${name}`}>{label} <span class="font-normal text-muted">({unit})</span></label>
+              <input id={`c-${name}`} name={name} type="text" inputmode="numeric" autocomplete="off" placeholder={placeholder} aria-describedby={`ce-${name}`} />
+              <p class="field-error" id={`ce-${name}`} data-compare-error={name} hidden />
+            </div>
+          ))
+        }
+      </div>
+      <button type="button" class="btn btn-secondary btn-sm mt-4" data-compare-example>예시 숫자로 채우기</button>
+    </div>
+
+    <div>
+      <p class="rounded-lg bg-surface p-4 text-muted" data-compare-empty>네 칸을 모두 채우면 결과가 여기에 나옵니다. 위약금이 없으면 0을 입력하세요.</p>
+      <div role="status">
+        <p class="text-xl font-extrabold leading-snug text-brand-900 sm:text-2xl" data-compare-headline hidden></p>
+      </div>
+      <div data-compare-result hidden>
+        <p class="text-sm font-semibold text-muted" data-compare-chicken></p>
+        <dl class="mt-3 grid gap-2">
+          {
+            SIDES.map(({ key, label }) => (
+              <div class="side" data-side={key}>
+                <dt class="flex flex-wrap items-center justify-between gap-x-2 text-sm font-bold">
+                  {label} <span class="badge !bg-brand-600 !text-white" data-cheaper-badge={key} hidden>더 저렴</span>
+                </dt>
+                <dd class="text-xl font-extrabold tabular-nums" data-total={key} />
+                <dd class="text-sm tabular-nums text-muted" data-how={key} />
+              </div>
+            ))
+          }
+        </dl>
+        <p class="mt-2 text-sm" data-compare-zero hidden>남은 약정이 0개월이면 위약금이 정말 남아 있는지 먼저 확인해 보세요.</p>
+        <button type="button" class="btn btn-primary mt-4 w-full" data-compare-save>만료일 일정으로 저장하기</button>
+      </div>
+    </div>
+    <p class="notice md:col-span-2">{COMPARE_NOTICE}</p>
+  </div>
+</section>

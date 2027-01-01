@@ -2,8 +2,8 @@
 //
 // 원칙: 검증을 통과한 데이터만 저장소에 쓴다. 백업 파일은 한 항목이라도 잘못되면 통째로 거부하고
 // 기존 데이터를 건드리지 않는다.
-import { LIMITS, isFee, isItemDate, isLeakKind, type Draft } from './validate';
-import { SCHEMA_VERSION, emptyStore, type HoldItem, type MoneyItem, type StoreData } from './types';
+import { LIMITS, isFee, isItemDate, isItemStatus, isLeakKind, type Draft } from './validate';
+import { SCHEMA_VERSION, emptyStore, type HoldItem, type ItemStatus, type MoneyItem, type StoreData } from './types';
 
 export const STORAGE_KEY = 'money-leak-calendar';
 /** 읽을 수 없는 데이터를 발견했을 때 원본을 옮겨 두는 키. 새로 저장해도 덮어쓰지 않는다. */
@@ -40,9 +40,10 @@ function parseBase(v: Record<string, unknown>) {
 function parseMoney(v: unknown): MoneyItem | null {
   if (!isRecord(v) || v.type !== 'money') return null;
   const base = parseBase(v);
-  const { kind, endDate, currentFee, afterFee } = v;
-  if (!base || !isLeakKind(kind) || !isItemDate(endDate) || !isFee(currentFee) || !isFee(afterFee)) return null;
-  return { type: 'money', ...base, kind, endDate, currentFee, afterFee };
+  // 상태가 생기기 전에 저장한 항목은 ‘확인 전’ 으로 읽는다.
+  const { kind, endDate, currentFee, afterFee, status = 'pending' } = v;
+  if (!base || !isLeakKind(kind) || !isItemDate(endDate) || !isFee(currentFee) || !isFee(afterFee) || !isItemStatus(status)) return null;
+  return { type: 'money', ...base, kind, endDate, currentFee, afterFee, status };
 }
 
 function parseHold(v: unknown): HoldItem | null {
@@ -127,12 +128,22 @@ export function saveStore(kv: KeyValue, data: StoreData): boolean {
 // ---------- 변경 (순수 함수) ----------
 
 export function addItem(data: StoreData, draft: Draft, id: string, nowIso: string): StoreData {
-  const item: MoneyItem = { type: 'money', id, ...draft, createdAt: nowIso, updatedAt: nowIso };
+  const item: MoneyItem = { type: 'money', id, ...draft, status: 'pending', createdAt: nowIso, updatedAt: nowIso };
   return { ...data, items: [...data.items, item] };
 }
 
+/** 날짜가 바뀌면 새로 확인할 만료일이므로 상태를 ‘확인 전’ 으로 되돌린다. */
 export function updateItem(data: StoreData, id: string, draft: Draft, nowIso: string): StoreData {
-  return { ...data, items: data.items.map((it) => (it.id === id ? { ...it, ...draft, updatedAt: nowIso } : it)) };
+  return {
+    ...data,
+    items: data.items.map((it) =>
+      it.id === id ? { ...it, ...draft, status: it.endDate === draft.endDate ? it.status : 'pending', updatedAt: nowIso } : it,
+    ),
+  };
+}
+
+export function setItemStatus(data: StoreData, id: string, status: ItemStatus, nowIso: string): StoreData {
+  return { ...data, items: data.items.map((it) => (it.id === id ? { ...it, status, updatedAt: nowIso } : it)) };
 }
 
 export function removeItem(data: StoreData, id: string): StoreData {
@@ -141,8 +152,8 @@ export function removeItem(data: StoreData, id: string): StoreData {
 
 // ---------- 백업 / 복원 ----------
 
-export function toBackup(data: StoreData, nowIso: string): string {
-  return JSON.stringify({ app: BACKUP_APP, exportedAt: nowIso, ...data }, null, 2);
+export function toBackup(data: StoreData, nowIso: string, indent = 2): string {
+  return JSON.stringify({ app: BACKUP_APP, exportedAt: nowIso, ...data }, null, indent);
 }
 
 export function parseBackup(text: string): ParseResult {
