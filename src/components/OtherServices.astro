@@ -9,15 +9,22 @@ import { OTHER_SERVICES, OTHER_SERVICES_TITLE } from '../lib/other-services';
     {
       OTHER_SERVICES.map((s) => (
         <li>
-          <a href={s.href} target="_blank" rel="noopener" class="service-card" data-service={s.id}>
-            <span class="service-card__mark" aria-hidden="true">{s.mark}</span>
+          <a
+            href={s.href}
+            target="_blank"
+            rel="noopener"
+            class="service-card"
+            data-service={s.id}
+            style={`--svc-accent:${s.brand.accent};--svc-ink:${s.brand.ink};--svc-soft:${s.brand.soft};`}
+          >
+            <img class="service-card__logo" src={s.logo} alt="" width="52" height="52" loading="lazy" decoding="async" />
             <span class="min-w-0 flex-1">
               <span class="flex flex-wrap items-center gap-x-2 gap-y-0.5">
-                <strong class="text-lg font-extrabold leading-snug text-brand-900">{s.name}</strong>
-                {s.sub && <span class="badge">{s.sub}</span>}
+                <strong class="service-card__name text-lg font-extrabold leading-snug">{s.name}</strong>
+                {s.sub && <span class="service-card__badge badge">{s.sub}</span>}
               </span>
               <span class="mt-1 block text-sm text-muted">{s.description}</span>
-              <span class="mt-2 inline-block text-sm font-bold text-brand-600">
+              <span class="service-card__cta mt-2 inline-block text-sm font-bold">
                 바로 가기 <span aria-hidden="true">↗</span>
                 <span class="sr-only"> (새 창)</span>
               </span>
