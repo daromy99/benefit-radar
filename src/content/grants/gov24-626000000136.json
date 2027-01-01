@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,18 +18,26 @@
   ],
   "documents": [],
   "eligibility": [
-    "초등학교 5학년, 지역아동센터 초등학생"
+    "초등학교 5학년",
+    "지역아동센터 초등학생"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "dd06494e6fa68a16",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "접수기관 별 상이합니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "보건소구강보건사업지원아동치과주치의",
   "howToApply": [
-    "직접입력"
+    "전화, 가정통신문 등으로 신청",
+    "보건소 : 관할 보건소 방문, 전화",
+    "학교, 지역아동센터 담당자 통해 보건소 신청"
   ],
   "id": "gov24-626000000136",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
@@ -50,9 +58,9 @@
   "sourceId": "626000000136",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 치과주치의 대상: 지역아동센터 초등아동, 초등 5학년 중 신청자 ",
-    "신청 기간: 접수기관 별 상이"
+    "부산광역시에서 보건소구강보건사업지원(아동치과주치의) 사업을 진행합니다.",
+    "초등학교 5학년 및 지역아동센터 초등학생 중 신청자를 대상으로 합니다.",
+    "구강검진, 불소도포, 치아홈메우기 등 예방진료와 구강보건교육을 지원합니다."
   ],
   "title": "보건소구강보건사업지원(아동치과주치의)",
   "verifiedAt": "2027-01-01"

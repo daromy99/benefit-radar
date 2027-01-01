@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 고성군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,21 +16,31 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "(지류) 구매신청서, 신분증, 휴대폰 또는 카드를 통한 본인인증"
+  ],
   "eligibility": [
     "지류: 만 19세 이상, 본인인증 필수",
     "모바일, 카드: 만 14세 이상, 본인인증 필수"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b72b316b438b9cbf",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "구입 충전 시 10% 할인을 받을 수 있습니다.",
+      "q": "구입 충전 시 할인율은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역화폐고성사랑상품권",
   "howToApply": [
-    "방문신청||직접입력"
+    "(모바일 온라인) 스마트폰에서 제로페이 연결 어플 설치 후 상품권 구매",
+    "(카드 온라인) 스마트폰에서 지역사랑상품권 chak 어플 설치 후 회원가입 진행 및 카드 신청",
+    "(지류 방문) 고성군 관내 금융기관(우체국 제외)",
+    "(카드 방문) 관내 농협, 신협"
   ],
   "id": "gov24-542000000132",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
@@ -51,9 +61,9 @@
   "sourceId": "542000000132",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 고성군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 소비자",
-    "신청 기간: 매월 1일 오전 9시"
+    "고성사랑상품권은 구입 및 충전 시 10% 할인을 지원합니다.",
+    "신청 기간은 매월 1일 오전 9시입니다.",
+    "지류, 모바일, 카드 등 종류별로 연령 및 신청 방법이 다릅니다."
   ],
   "title": "지역화폐(고성사랑상품권)",
   "verifiedAt": "2027-01-01"

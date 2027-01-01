@@ -1,10 +1,10 @@
 {
   "agency": "충청북도 증평군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,33 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "각 프로그램별 상이 (자세한 내용은 증평군립도서관 홈페이지 참고)"
+  ],
   "eligibility": [
     "증평군민 및 증평군립도서관 이용자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "3e501cd8706064ed",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매 프로그램별 기간 상이합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "정기 프로그램, 북스타트 프로그램, 도서관 주간 및 독서의 달 행사, 북페스티벌이 운영됩니다.",
+      "q": "어떤 프로그램들이 운영되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "증평군립도서관프로그램운영",
   "howToApply": [
-    "기타 온라인신청"
+    "증평군립도서관 홈페이지 접속",
+    "문화프로그램 메뉴 선택",
+    "프로그램 신청"
   ],
   "id": "gov24-557000000119",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
@@ -50,9 +63,9 @@
   "sourceId": "557000000119",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청북도 증평군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○정기 프로그램",
-    "신청 기간: 매 프로그램별 기간 상이"
+    "증평군립도서관에서 정기 프로그램, 북스타트, 독서의 달 행사를 운영합니다.",
+    "증평군민 및 증평군립도서관 이용자를 대상으로 진행됩니다.",
+    "신청은 증평군립도서관 홈페이지를 통해 온라인으로 가능합니다."
   ],
   "title": "증평군립도서관 프로그램 운영",
   "verifiedAt": "2027-01-01"

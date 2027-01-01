@@ -1,9 +1,9 @@
 {
   "agency": "경상남도 창녕군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
     "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
@@ -16,20 +16,34 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "혼인신고일을 기준으로 3개월 이상 계속하여 군내에 주민등록을 하고 있고 1년 이내 결혼축하금 신청한 사람(단, 19~49세인 부부)"
+  "documents": [
+    "혼인관계증명서(매 신청 시 첨부)",
+    "신분증(방문 시 지참)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "혼인신고일을 기준으로 3개월 이상 계속하여 창녕군내에 주민등록을 하고 있는 사람",
+    "혼인신고 1년 이내 결혼축하금 신청한 사람",
+    "19~49세인 부부"
+  ],
+  "enrichedHash": "23977e03b2171f53",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "부부 1인당 총 100만원을 지원하며, 1차 신청 시 50만원, 1차 신청 12개월 후 별도 신청을 통해 50만원을 받습니다.",
+      "q": "결혼축하금은 얼마를 지원받나요?"
+    },
+    {
+      "a": "신분증을 지참하여 주소지 읍면사무소에 방문 신청하시면 됩니다.",
+      "q": "신청은 어떻게 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "결혼축하금",
   "howToApply": [
-    "방문신청"
+    "주소지 읍면사무소에 방문하여 신청합니다."
   ],
   "id": "gov24-541000000150",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
@@ -50,9 +64,9 @@
   "sourceId": "541000000150",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 창녕군에서 안내하는 지원사업입니다.",
-    "지원 내용: 결혼축하금 부부 1인당 100만원",
-    "신청 기간: 혼인신고 1년 이내"
+    "경상남도 창녕군은 혼인신고 1년 이내의 대상자에게 결혼축하금을 지원합니다.",
+    "지원 금액은 부부 1인당 총 100만원으로, 1차 신청 시 50만원과 12개월 후 별도 신청을 통한 50만원으로 나누어 지급됩니다.",
+    "신청은 주소지 읍면사무소를 방문하여 신분증 등을 지참하고 진행할 수 있습니다."
   ],
   "title": "결혼축하금",
   "verifiedAt": "2027-01-01"

@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 창원시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,33 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "지류 상품권: 할인구매 신청서, 신분증",
+    "모바일 상품권: 별도 없음(상품권 구매앱에서 구매 가능)"
+  ],
   "eligibility": [
     "만 14세 이상 개인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "0fedbbd3f3f5a547",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매월 초입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "개인 10%이며, 발행 계획에 따라 할인율 변동이 가능합니다.",
+      "q": "할인율은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역화폐창원사랑상품권",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "지류: 금융기관 판매대행점 방문(경남은행, 농협, 새마을금고, 신협)",
+    "모바일: 모바일 앱에서 상품권 구매(창원 누비전, 비플페이 등)"
   ],
   "id": "gov24-567000000122",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
@@ -50,9 +63,9 @@
   "sourceId": "567000000122",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 창원시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 창원사랑상품권 누비전 할인 구입",
-    "신청 기간: 매월 초"
+    "창원사랑상품권 누비전 할인 구입을 지원합니다.",
+    "만 14세 이상 개인이 신청할 수 있습니다.",
+    "매월 초에 신청이 가능합니다."
   ],
   "title": "지역화폐(창원사랑상품권)",
   "verifiedAt": "2027-01-01"

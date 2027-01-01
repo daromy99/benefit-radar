@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 봉화군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,31 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "글로벌 GAP인증단체"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e9d507f28b7ba669",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "글로벌 GAP인증 획득을 위한 일괄 컨설팅 및 교육비 지원 100%를 제공합니다.",
+      "q": "지원 내용은 무엇인가요?"
+    },
+    {
+      "a": "거주지 관할 읍면동 주민센터 산업팀에 방문하여 신청할 수 있습니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "글로벌gap인증단체육성지원시범",
   "howToApply": [
-    "방문신청"
+    "매년 1월~1월 말 기간 내 거주지 관할 읍면동 주민센터 산업팀에 방문 신청"
   ],
   "id": "gov24-524000000169",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
@@ -50,9 +61,9 @@
   "sourceId": "524000000169",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 봉화군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 글로벌 GAP인증 획득을 위한 일괄 컨설팅 및 교육비 지원 100%",
-    "신청 기간: 매년 1월~1월 말"
+    "경상북도 봉화군에서 글로벌 GAP인증단체 육성 지원(시범) 사업을 진행합니다.",
+    "글로벌 GAP인증 획득을 위한 일괄 컨설팅 및 교육비를 100% 지원합니다.",
+    "매년 1월부터 1월 말까지 거주지 관할 읍면동 주민센터 산업팀에 방문하여 신청할 수 있습니다."
   ],
   "title": "글로벌 GAP인증단체 육성 지원(시범)",
   "verifiedAt": "2027-01-01"

@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,37 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "기준중위소득 150%이하, 둘째아이상 출산 가정, 분만취약지, 희귀난친성질환 산모, 장애인산모 및 장애신생아, 쌍태아 이상 출산가정, 새터민, 결혼이민 산모, 미혼모, 이른둥이(미숙아) 출산가정"
+  "documents": [
+    "사회보장급여 제공신청서",
+    "신분증",
+    "출산일 증빙자료",
+    "산모 및 배우자 건강보험증 사본",
+    "산모 및 배우자 소득증빙자료"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "기준중위소득 150% 이하",
+    "둘째아이상 출산 가정",
+    "분만취약지",
+    "희귀난친성질환 산모",
+    "장애인산모 및 장애신생아",
+    "쌍태아 이상 출산가정",
+    "새터민",
+    "결혼이민 산모",
+    "미혼모",
+    "이른둥이(미숙아) 출산가정"
+  ],
+  "enrichedHash": "f9a3feae3c709399",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "산모신생아건강관리지원",
   "howToApply": [
-    "방문신청"
+    "관할 보건소 방문 신청",
+    "복지로(https://www.bokjiro.go.kr) 온라인 신청",
+    "정부24(https://www.gov.kr) 온라인 신청"
   ],
   "id": "gov24-628000000106",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
@@ -52,9 +69,9 @@
   "sourceId": "628000000106",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 산모신생아 건강관리 지원 : 건강관리사가 출산가정을 방문하여 산후관리를 도와주는 서비스 이용권 지급(5~40일 바우처)",
-    "신청 기간: 출산예정일 40일전부터 출산후 60일 이내"
+    "인천광역시에서 산모와 신생아의 건강관리를 위해 출산가정에 건강관리사 방문 서비스 이용권을 지급합니다.",
+    "신청 기간은 출산예정일 40일 전부터 출산 후 60일 이내입니다.",
+    "관할 보건소를 방문하거나 복지로 및 정부24를 통해 온라인으로 신청할 수 있습니다."
   ],
   "title": "산모·신생아 건강관리 지원",
   "verifiedAt": "2027-01-01"

@@ -1,10 +1,10 @@
 {
   "agency": "경상남도 김해시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,16 +20,25 @@
   "eligibility": [
     "김해사랑상품권 구입자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "65b5dcbe4f62462a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매월 첫번째 평일 오전 11시, 오후 2시 발행됩니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "김해사랑상품권 7~13% 할인, 1인 구매한도 월 30만원입니다. (발행상황에 따라 할인혜택 및 구매한도 변경 가능)",
+      "q": "구매 한도와 할인율은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역화폐김해사랑상품권",
   "howToApply": [
-    "직접입력"
+    "모바일 어플을 통한 구매 (비플제로페이, 경남지역사랑상품권, 각종 은행어플 등)"
   ],
   "id": "gov24-535000000182",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
@@ -50,9 +59,9 @@
   "sourceId": "535000000182",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도 김해시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 김해사랑상품권 7~13%할인 (1인 구매한도 월 30만원)",
-    "신청 기간: 매월 첫번째 평일 오전 11시, 오후 2시 발행"
+    "경상남도 김해시에서 지역화폐인 김해사랑상품권을 발행합니다.",
+    "김해사랑상품권 구입 시 7~13% 할인을 받을 수 있습니다.",
+    "1인당 구매 한도는 월 30만 원입니다."
   ],
   "title": "지역화폐(김해사랑상품권)",
   "verifiedAt": "2027-01-01"

@@ -1,10 +1,10 @@
 {
   "agency": "세종특별자치시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,16 +20,25 @@
   "eligibility": [
     "장애인 활동지원 서비스 국비지원대상자 중 시간부족으로 추가지원이 필요한 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5ae6dfffada4c592",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "연말 신청입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "활동보조(신체활동, 가사활동, 이동보조 등 지원)를 월 10~330시간 이내로 개인별 특성에 따라 차등 지원합니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인활동지원추가",
   "howToApply": [
-    "방문신청"
+    "관할 주민센터 방문 신청"
   ],
   "id": "gov24-569000000348",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
@@ -50,9 +59,9 @@
   "sourceId": "569000000348",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "세종특별자치시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상 : 장애인 활동지원 서비스 국비지원대상자 중 시간부족으로 추가지원이 필요한 자",
-    "신청 기간: 연말 신청"
+    "장애인 활동지원 서비스 국비지원대상자 중 시간 부족으로 추가 지원이 필요한 분을 대상으로 합니다.",
+    "월 10~330시간 이내로 개인별 특성에 따라 차등 지원합니다.",
+    "관할 주민센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "장애인 활동지원(추가)",
   "verifiedAt": "2027-01-01"

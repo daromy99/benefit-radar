@@ -1,10 +1,10 @@
 {
   "agency": "경상북도 울릉군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,22 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "관내 청소년 9세 ~ 24세"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "38ab366c60564f86",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청소년센터프로그램운영",
   "howToApply": [
-    "기타 온라인신청"
+    "온라인신청(울릉군 누리집(고시공고) 및 평생교육원 신청)"
   ],
   "id": "gov24-526000000130",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
@@ -50,9 +52,9 @@
   "sourceId": "526000000130",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도 울릉군에서 안내하는 지원사업입니다.",
-    "지원 내용: 청소년센터 프로그램 운영 ",
-    "신청 기간: 운영프로그램별상이"
+    "경상북도 울릉군에서 청소년센터 프로그램을 운영합니다.",
+    "지원 대상은 관내 9세부터 24세까지의 청소년입니다.",
+    "신청 기간은 운영 프로그램별로 상이합니다."
   ],
   "title": "청소년센터프로그램운영",
   "verifiedAt": "2027-01-01"
