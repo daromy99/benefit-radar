@@ -104,7 +104,7 @@ function contentItems(input: RssInput, base: string): FeedItem[] {
 function grantItems(input: RssInput, base: string, limit: number): FeedItem[] {
   const grants = input.grants ?? [];
   if (limit <= 0 || grants.length === 0) return [];
-  const indexable = indexableGrantIds(grants);
+  const indexable = indexableGrantIds(grants, input.today);
   return grants
     .filter((g) => !g.isSample && indexable.has(g.id) && getStatus(g.period, input.today) !== 'closed')
     .sort(

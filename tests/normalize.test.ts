@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { groupKey, normalizeTitle, seriesKey } from '../scripts/lib/dedup';
 import { extractDates, mapAudiences, mapBenefitTypes, mapRegions, parseAmount, parsePeriod, splitLines, stripHtml } from '../scripts/lib/normalize';
+import { getStatus } from '../src/lib/status';
 
 describe('parsePeriod', () => {
   it('날짜 범위 (여러 표기)', () => {
@@ -13,7 +14,7 @@ describe('parsePeriod', () => {
     expect(parsePeriod('상시 접수')).toMatchObject({ kind: 'always', rawText: '상시 접수' });
     expect(parsePeriod('연중')).toMatchObject({ kind: 'always' });
     expect(parsePeriod('예산 소진 시까지')).toMatchObject({ kind: 'budget' });
-    expect(parsePeriod('2026.03.01 ~ 예산 소진 시까지')).toMatchObject({ kind: 'budget' });
+    expect(parsePeriod('2026.03.01 ~ 예산 소진 시까지', '2026-06-01')).toMatchObject({ kind: 'budget' });
     expect(parsePeriod('별도 공지')).toMatchObject({ kind: 'unknown', rawText: '별도 공지' });
     expect(parsePeriod('')).toMatchObject({ kind: 'unknown' });
     expect(parsePeriod(undefined)).toMatchObject({ kind: 'unknown' });
@@ -56,9 +57,40 @@ describe('parsePeriod — 두 자리 연도 표기', () => {
     expect(parsePeriod('10.2.3.')).toMatchObject({ kind: 'unknown' });
     expect(parsePeriod('2026. 11. 30. 23:59')).toMatchObject({ kind: 'fixed', startDate: null, endDate: '2026-11-30' });
     expect(extractDates('2026. 11. 30. 23:59')).toEqual(['2026-11-30']);
-    expect(parsePeriod("연간 4회('26. 1월, 4월, 상세일 공고문 참조)")).toMatchObject({ kind: 'unknown' });
-    expect(parsePeriod("'26.1월 ~ 예산 소진 시까지")).toMatchObject({ kind: 'budget' });
-    expect(parsePeriod("'25.1월중")).toMatchObject({ kind: 'unknown' });
+    expect(parsePeriod("연간 4회('26. 1월, 4월, 상세일 공고문 참조)", '2026-06-01')).toMatchObject({ kind: 'unknown' });
+    expect(parsePeriod("'26.1월 ~ 예산 소진 시까지", '2026-06-01')).toMatchObject({ kind: 'budget' });
+    expect(parsePeriod("'25.1월중", '2025-06-01')).toMatchObject({ kind: 'unknown' });
+  });
+});
+
+describe('parsePeriod — 마감 문구·지난 연도 (2027-01-01 기준)', () => {
+  const TODAY = '2027-01-01';
+  it('예산소진·선착순·상시가 함께 있어도 접수 마감·마감완료를 먼저 판정해 마감으로 본다', () => {
+    const a = parsePeriod('2026. 3월 중 ~ 12. 11. 선착순 접수(현재 접수 마감-예산소진)', TODAY);
+    expect(a).toMatchObject({ kind: 'closed', rawText: '2026. 3월 중 ~ 12. 11. 선착순 접수(현재 접수 마감-예산소진)' });
+    expect(getStatus(a, TODAY)).toBe('closed');
+
+    const b = parsePeriod('2026.4.~ 9.  매월 1~10일 신청 ※ 26년 선착순 마감완료', TODAY);
+    expect(b).toMatchObject({ kind: 'closed' });
+    expect(getStatus(b, TODAY)).toBe('closed');
+
+    expect(parsePeriod('상시 신청(2026년 접수 마감)', TODAY)).toMatchObject({ kind: 'closed' });
+    expect(parsePeriod('신청마감', TODAY)).toMatchObject({ kind: 'closed' });
+  });
+  it('아직 접수 중일 수 있는 표현은 마감으로 보지 않는다', () => {
+    expect(parsePeriod('상시신청(예산 소진 시 사업종료)', TODAY)).toMatchObject({ kind: 'budget' });
+    expect(parsePeriod('상시신청, 선착순 마감', TODAY)).toMatchObject({ kind: 'budget' });
+    expect(parsePeriod('연중(예산소진시 조기마감)', TODAY)).toMatchObject({ kind: 'budget' });
+    expect(parsePeriod('2027.1.1.~2027.2.28. (예산 소진 시 사업 종료)', TODAY)).toMatchObject({ kind: 'fixed', endDate: '2027-02-28' });
+  });
+  it('지난 연도만 적힌 문구는 해가 바뀌면 마감으로 본다 (올해 연도면 그대로)', () => {
+    expect(parsePeriod('2026년 1월 ~ 예산 소진시까지', TODAY)).toMatchObject({ kind: 'closed' });
+    expect(parsePeriod("'26년 3월 ~ 예산 소진시까지", TODAY)).toMatchObject({ kind: 'closed' });
+    expect(parsePeriod('2026년 1월 ~ 예산 소진시까지', '2026-06-01')).toMatchObject({ kind: 'budget' });
+    // 올해 연도가 함께 있으면 지난 연도가 아니다
+    expect(parsePeriod('2026. 12 ~ 2027. 2 예산 소진 시', TODAY)).toMatchObject({ kind: 'budget' });
+    // '2026년 기준'은 기간 연도로 보지 않는다
+    expect(parsePeriod('매달 15일까지 제출(2026년 기준) (예산소진시 까지)', TODAY)).toMatchObject({ kind: 'budget' });
   });
 });
 

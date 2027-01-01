@@ -18,7 +18,7 @@ const HAY_MAX = 200;
 const FILE_WARN_BYTES = 2.5 * 1024 * 1024;
 const BUCKET_WARN_BYTES = 24 * 1024;
 
-const KIND_CHAR = { fixed: 'f', always: 'a', budget: 'b', unknown: 'u' } as const;
+const KIND_CHAR = { fixed: 'f', always: 'a', budget: 'b', unknown: 'u', closed: 'c' } as const;
 
 export interface McpIndexInput {
   grants: Grant[];

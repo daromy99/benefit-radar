@@ -85,14 +85,17 @@ describe('mock 파이프라인 (샘플 20건)', () => {
 });
 
 type FakePeriod = GrantDraft['period'];
-function fakeAdapter(ids: string[], opts: { fail?: boolean; periods?: Record<string, FakePeriod>; onDetail?: (id: string) => void } = {}): SourceAdapter<string> {
+function fakeAdapter(
+  ids: string[],
+  opts: { fail?: boolean; truncated?: boolean; periods?: Record<string, FakePeriod>; onDetail?: (id: string) => void } = {},
+): SourceAdapter<string> {
   return {
     id: 'fake',
     sources: ['gov24'],
     gate: () => ({ enabled: true }),
     async fetchList() {
       if (opts.fail) throw new Error('HTTP 500');
-      return { items: ids, apiCalls: 1 };
+      return { items: ids, apiCalls: 1, ...(opts.truncated ? { truncated: true } : {}) };
     },
     ...(opts.onDetail
       ? {
@@ -140,6 +143,20 @@ describe('라이프사이클·가드', () => {
     await run(ids(20)); // 복귀
     g = readGrants(join(dir, 'grants')).find((x) => x.sourceId === '100')!;
     expect(g).toMatchObject({ missCount: 0, lifecycle: 'active' });
+  });
+
+  it('수집 상한에 닿은(truncated) 실행은 안 보인 공고의 missCount 를 올리지 않는다', async () => {
+    const run = (list: string[], truncated = false) =>
+      runSync({ source: 'real', ...base(), ai: null, adapters: [fakeAdapter(list, { truncated })] });
+    await run(ids(20));
+    const limited = await run(ids(12), true);
+    expect(limited.exitCode).toBe(0);
+    expect(limited.report.sources.fake).toMatchObject({ status: 'ok', fetched: 12, truncated: true });
+    expect(limited.report.counts.missed).toBe(0);
+    expect(readGrants(join(dir, 'grants')).every((g) => g.missCount === 0 && g.lifecycle === 'active')).toBe(true);
+    // 공고가 다시 다 보이면 truncated 가 사라진다
+    const full = await run(ids(20));
+    expect(full.report.sources.fake.truncated).toBeUndefined();
   });
 
   it('소스 수집 실패 시 missCount 를 올리지 않는다', async () => {

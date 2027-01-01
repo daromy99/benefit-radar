@@ -76,7 +76,7 @@ export const kstartupAdapter: SourceAdapter<KStartupRow> = {
     return { items, apiCalls };
   },
 
-  toDraft(raw): GrantDraft | null {
+  toDraft(raw, ctx): GrantDraft | null {
     const title = (raw.biz_pbanc_nm || raw.intg_pbanc_biz_nm || '').trim();
     if (!raw.pbanc_sn || !title) return null;
     const content = stripHtml(raw.pbanc_ctnt ?? '');
@@ -86,7 +86,7 @@ export const kstartupAdapter: SourceAdapter<KStartupRow> = {
     const [start] = extractDates(raw.pbanc_rcpt_bgng_dt ?? '');
     const [end] = extractDates(raw.pbanc_rcpt_end_dt ?? '');
     const rawPeriod = start && end ? `${start} ~ ${end}` : start ? `${start} 부터` : end ? `${end} 까지` : '';
-    const period = parsePeriod(rawPeriod);
+    const period = parsePeriod(rawPeriod, ctx.today);
 
     const audiences = mapAudiences(`${target} ${title}`);
     const sourceUrl = raw.detl_pg_url || 'https://www.k-startup.go.kr/';

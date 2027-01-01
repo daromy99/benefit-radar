@@ -64,7 +64,7 @@ export const gov24Adapter: SourceAdapter<Gov24Row> = {
     return { items, apiCalls };
   },
 
-  toDraft(raw): GrantDraft | null {
+  toDraft(raw, ctx): GrantDraft | null {
     if (!raw.서비스ID || !raw.서비스명) return null;
     const agency = raw.소관기관명?.trim() || '소관기관 확인 필요';
     // 시·도 교육청은 소관기관유형이 지자체가 아니어도 지역 사업이다 (예: 서울특별시교육청 → 서울)
@@ -87,7 +87,7 @@ export const gov24Adapter: SourceAdapter<Gov24Row> = {
       regionDetail,
       benefitTypes,
       benefit: { headline: clip(support.split('\n')[0] || raw.서비스목적요약 || raw.서비스명, 140), amountText: null },
-      period: parsePeriod(raw.신청기한),
+      period: parsePeriod(raw.신청기한, ctx.today),
       sections: {
         target,
         support,

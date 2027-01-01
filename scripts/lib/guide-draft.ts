@@ -184,8 +184,13 @@ export function validateDraft(raw: unknown, ctx: DraftContext): DraftResult {
   return { ok: true, errors: [], slug, guide: parsed.data, body };
 }
 
+/**
+ * 프런트매터 직렬화. 날짜(publishedAt·updatedAt)는 큰따옴표 문자열로 쓴다.
+ * 따옴표 없이 `2027-01-01` 로 쓰면 YAML 이 날짜(Date)로 해석해 Astro 콘텐츠 스키마(string) 빌드가 실패한다.
+ * yaml-1.1 스키마가 날짜 모양 문자열을 알아서 인용하고, 나머지 필드 모양은 기존 가이드와 같다.
+ */
 export function serializeGuide(guide: Guide, body: string): string {
-  return `---\n${stringify(guide, { lineWidth: 0 }).trimEnd()}\n---\n\n${body.trim()}\n`;
+  return `---\n${stringify(guide, { lineWidth: 0, schema: 'yaml-1.1' }).trimEnd()}\n---\n\n${body.trim()}\n`;
 }
 
 /** 새 가이드와 같은 카테고리를 우선해 내부 연결 3개 + 전체 목록. */

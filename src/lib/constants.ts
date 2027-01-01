@@ -6,7 +6,7 @@ export const REGIONS = [
 ] as const;
 export const BENEFIT_TYPES = ['cash', 'voucher', 'loan', 'housing', 'startup'] as const;
 export const SOURCES = ['gov24', 'bizinfo', 'kstartup', 'sample'] as const;
-export const PERIOD_KINDS = ['fixed', 'always', 'budget', 'unknown'] as const;
+export const PERIOD_KINDS = ['fixed', 'always', 'budget', 'unknown', 'closed'] as const;
 
 export type Audience = (typeof AUDIENCES)[number];
 export type Region = (typeof REGIONS)[number];

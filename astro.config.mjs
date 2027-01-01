@@ -5,6 +5,7 @@ import { readdirSync, readFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { assertNoSampleInProduction } from './scripts/lib/guards.ts';
 import { indexableGrantIds } from './src/lib/dedupe.ts';
+import { todayKST } from './src/lib/date.ts';
 
 const site = process.env.PUBLIC_SITE_URL || 'https://benefit-radar.example.com';
 const isProduction = process.env.SITE_ENV === 'production';
@@ -24,7 +25,7 @@ const hasSample = grants.some((g) => g.isSample);
 
 // 인덱싱 가능한 URL만 사이트맵에 넣는다 (noindex 페이지 제외).
 // 같은 groupKey(같은 사업)는 대표 1장만 남기고 지역 변형은 뺀다 — 공고 상세 noindex 와 같은 기준.
-const indexableIds = indexableGrantIds(grants);
+const indexableIds = indexableGrantIds(grants, todayKST());
 const excluded = new Set(['/saved', '/404']);
 for (const g of grants) if (!indexableIds.has(g.id)) excluded.add(`/grants/${g.id}`);
 if (existsSync(refundsDir)) {

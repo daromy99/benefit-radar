@@ -3,6 +3,8 @@ import type { Grant } from './schema';
 import type { GrantIndexItem } from './filter';
 import { extractBenefit, type BenefitParts } from './benefit-amount';
 import { refineAudiences } from './audience';
+import { todayKST } from './date';
+import { isExplicitlyClosedText, isPastYearText } from './status';
 
 /** 목록·추천에 노출할 공고 (active 만). */
 export function isListed(g: Grant): boolean {
@@ -36,6 +38,10 @@ function amountHintFor(g: Grant): BenefitParts {
 
 export function toIndexItem(g: Grant): GrantIndexItem {
   const hint = amountHintFor(g);
+  // 저장된 kind 가 옛 파싱 결과여도 기간 문구가 마감·지난 연도를 뜻하면 카드에서 마감으로 보이게 한다.
+  // (빌드 시점의 KST 오늘로 판정 — 카드의 실시간 상태 갱신은 closed 플래그를 그대로 마감으로 본다.)
+  const closedByText =
+    g.period.kind !== 'fixed' && (isExplicitlyClosedText(g.period.rawText) || isPastYearText(g.period.rawText, todayKST()));
   return {
     id: g.id,
     title: g.title,
@@ -55,6 +61,7 @@ export function toIndexItem(g: Grant): GrantIndexItem {
       startDate: g.period.startDate,
       endDate: g.period.endDate,
       ...(g.period.noApply ? { noApply: true } : {}),
+      ...(g.period.kind === 'closed' || closedByText ? { closed: true } : {}),
     },
     ...(g.period.noApply && g.period.rawText ? { periodNote: g.period.rawText.replace(/\s+/g, ' ').slice(0, 60) } : {}),
   };

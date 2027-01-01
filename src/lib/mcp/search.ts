@@ -20,7 +20,7 @@ export interface IndexRecord {
   hay: string;
 }
 
-const KIND_FROM_CHAR: Record<string, PeriodKind> = { f: 'fixed', a: 'always', b: 'budget', u: 'unknown' };
+const KIND_FROM_CHAR: Record<string, PeriodKind> = { f: 'fixed', a: 'always', b: 'budget', u: 'unknown', c: 'closed' };
 
 function dateFrom8(s: string | undefined): string | null {
   if (!s || s.length !== 8) return null;

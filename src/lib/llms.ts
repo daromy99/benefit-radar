@@ -115,7 +115,7 @@ function mcpSection(input: LlmsInput): string[] {
     `  - \`get_grant_detail(id | title)\`: 공고 상세 — 핵심 요약·신청 자격·제외 대상·준비 서류·신청 방법·FAQ (search_benefits 결과의 id 권장)`,
     `  - \`get_refund_detail(slug)\`: 숨은 환급금 상세 (slug: ${slugs})`,
     '  - `list_urgent_deadlines(days?)`: N일(1–30, 기본 7) 이내 마감되는 접수 중 공고',
-    '- 금액·기간·신청 URL은 원문 데이터 그대로이며, 결과마다 공식 링크(officialUrl)와 AI 요약 완료 여부(summarized)가 포함됩니다.',
+    '- 기간·신청 URL은 원문 데이터 그대로이고, 금액(amountText)은 원천에 값이 있을 때만 실립니다(없으면 비움). 사이트 화면의 보조 금액은 요약문에서 추출하며 "요약에서 추출"로 표시합니다. 결과마다 공식 링크(officialUrl)와 AI 요약 완료 여부(summarized)가 포함됩니다.',
     '- 주민등록번호·전화번호·이메일 등 개인정보는 입력하지 마세요. 호출 횟수(메서드·도구명·접속 AI 라벨)와 검색어별 횟수만 익명 집계합니다. 검색어는 공백·대소문자 정리 뒤 40자로 줄여 저장하고 이메일·전화번호 등 개인정보가 든 검색어는 버리며, IP·User-Agent 원문은 저장하지 않습니다.',
     '',
   ];
@@ -143,7 +143,7 @@ function exploreSections(input: LlmsInput): string[] {
 function principles(): string[] {
   return [
     '## 이용 원칙',
-    '- 금액·신청기간·신청 URL은 공공 API 원문 데이터를 그대로 사용합니다.',
+    '- 신청기간·신청 URL은 공공 API 원문 데이터를 그대로 사용하고, 금액은 원천에 값이 있을 때만 싣습니다(없으면 금액 항목을 생략). 사이트 화면의 보조 금액은 요약문에서 추출하며 "요약에서 추출"로 표시합니다.',
     '- 공고 요약·체크리스트·FAQ는 AI가 원문을 바탕으로 정리한 것으로 오류가 있을 수 있습니다.',
     '- 환급금 사칭 문자 주의: 문자·메신저 링크 대신 공식 사이트 주소로 직접 접속하세요.',
     '',
