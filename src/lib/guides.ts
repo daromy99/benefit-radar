@@ -104,7 +104,7 @@ export const GUIDES: readonly Guide[] = [
       { label: 'Google Play 고객센터: 정기 결제 취소', href: 'https://support.google.com/googleplay/answer/7018481?hl=ko&co=GENIE.Platform%3DAndroid', check: 'Android 메뉴 경로와 앱을 지워도 결제가 계속된다는 안내' },
       { label: 'Apple 환불 요청', href: 'https://reportaproblem.apple.com', check: 'App Store로 이미 결제된 구독의 환불 신청' },
       { label: '정책브리핑: 유료 전환 전 30일 이내 소비자 동의', href: 'https://www.korea.kr/news/policyNewsView.do?newsId=148939436', check: '무료에서 유료로 바꿀 때 사업자가 지켜야 하는 동의·고지 의무' },
-      { label: '1372 소비자상담센터 (국번 없이 1372)', href: 'https://www.1372.go.kr', check: '동의 없이 결제됐거나 해지를 받아 주지 않을 때 상담' },
+      { label: '소비자24 · 1372 소비자상담센터 (국번 없이 1372)', href: 'https://www.consumer.go.kr', check: '동의 없이 결제됐거나 해지를 받아 주지 않을 때 상담' },
     ],
   },
   {
@@ -160,7 +160,7 @@ export const GUIDES: readonly Guide[] = [
       { label: '국가법령정보센터: 소비자분쟁해결기준', href: 'https://www.law.go.kr/행정규칙/소비자분쟁해결기준', check: '별표의 물품대여(렌탈) 항목에서 중도 해지 위약금과 철거비 기준' },
       { label: '소비자24: 정수기 렌탈계약 해지 위약금 상담 사례', href: 'https://www.consumer.go.kr/user/ftc/consumer/cnsltcase/114/selectCnsltCaseView.do?prgnCnsltCaseSn=52539', check: '의무사용기간이 1년을 넘는 계약에 10% 기준을 적용한 설명' },
       { label: '정책브리핑: 소비자분쟁해결기준 개정안', href: 'https://www.korea.kr/briefing/pressReleaseView.do?newsId=156789325', check: '부품 단종으로 소유권을 넘길 수 없을 때의 기준 등 바뀌는 내용' },
-      { label: '1372 소비자상담센터 (국번 없이 1372)', href: 'https://www.1372.go.kr', check: '위약금이나 만료 뒤 인출 문제로 회사와 합의가 안 될 때 상담' },
+      { label: '소비자24 · 1372 소비자상담센터 (국번 없이 1372)', href: 'https://www.consumer.go.kr', check: '위약금이나 만료 뒤 인출 문제로 회사와 합의가 안 될 때 상담' },
     ],
   },
 ];
