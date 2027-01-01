@@ -1,0 +1,20 @@
+---
+// 눌러서 표시하는 점검 목록. 표시한 내용은 저장하지도 보내지도 않는다.
+interface Props {
+  items: readonly string[];
+}
+const { items } = Astro.props;
+---
+
+<ul class="checklist">
+  {
+    items.map((item) => (
+      <li>
+        <label>
+          <input type="checkbox" autocomplete="off" />
+          <span>{item}</span>
+        </label>
+      </li>
+    ))
+  }
+</ul>

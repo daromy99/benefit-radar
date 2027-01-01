@@ -385,3 +385,86 @@ details.where summary::before {
 details.where[open] summary::before {
   content: "▾";
 }
+
+/* ---------- 계약 진단 가이드 ---------- */
+.guide-body > :first-child {
+  margin-top: 0;
+}
+.guide-body table {
+  width: 100%;
+  margin-block: 0.8rem;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+.guide-body :is(th, td) {
+  padding: 0.55rem 0.5rem;
+  border-bottom: 1px solid var(--color-line);
+  text-align: left;
+  vertical-align: top;
+}
+.guide-body thead th {
+  background: var(--color-surface);
+  font-size: 0.85rem;
+}
+.guide-body tbody th {
+  min-width: 5.2rem;
+  font-weight: 700;
+}
+.guide-body .num {
+  text-align: right;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.guide-body tr.total :is(th, td) {
+  border-top: 2px solid var(--color-brand-600);
+  font-weight: 800;
+}
+.guide-body caption {
+  padding-bottom: 0.4rem;
+  text-align: left;
+  font-weight: 700;
+}
+@media (max-width: 359px) {
+  .guide-body table {
+    font-size: 0.82rem;
+  }
+  .guide-body :is(th, td) {
+    padding-inline: 0.2rem;
+  }
+  .guide-body tbody th {
+    min-width: 0;
+  }
+}
+.example {
+  margin-block: 1rem;
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--color-line);
+  border-radius: 0.75rem;
+}
+.prose-kr ul.checklist {
+  list-style: none;
+  padding-left: 0;
+}
+.checklist li {
+  margin-block: 0;
+  border-bottom: 1px solid var(--color-line);
+}
+.checklist label {
+  display: flex;
+  gap: 0.7rem;
+  min-height: 2.75rem;
+  padding-block: 0.6rem;
+  cursor: pointer;
+}
+.checklist input {
+  flex: none;
+  width: 1.25rem;
+  height: 1.25rem;
+  margin-top: 0.2rem;
+  accent-color: var(--color-brand-600);
+}
+.checklist input:checked + span {
+  color: var(--color-muted);
+  text-decoration: line-through;
+}

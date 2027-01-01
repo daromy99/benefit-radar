@@ -1,0 +1,23 @@
+---
+// 메인 화면 비교기와 같은 계산 함수를 쓰는 예제. 글 속 숫자와 도구의 결과가 어긋나지 않는다.
+import { won } from '../../lib/money/calc';
+import { type CompareInput, compare, compareHeadline } from '../../lib/money/compare';
+
+interface Props {
+  title: string;
+  input: CompareInput;
+}
+const { title, input } = Astro.props;
+const r = compare(input);
+---
+
+<div class="example">
+  <p class="font-bold">{title} <span class="badge">예시</span></p>
+  <table>
+    <tbody>
+      <tr><th scope="row">지금 해지</th><td>{won(input.penalty)} + {won(input.nextFee)} × {input.months}개월</td><td class="num">{won(r.cancelTotal)}</td></tr>
+      <tr><th scope="row">만료까지 유지</th><td>{won(input.currentFee)} × {input.months}개월</td><td class="num">{won(r.keepTotal)}</td></tr>
+    </tbody>
+  </table>
+  <p class="font-bold text-brand-700">{compareHeadline(r)}</p>
+</div>

@@ -28,6 +28,7 @@ export function absoluteUrl(path: string): string {
 
 export const NAV_LINKS = [
   { href: '/', label: '손실 진단' },
+  { href: '/guides', label: '가이드' },
   { href: '/about', label: '소개' },
   { href: '/contact', label: '문의' },
 ] as const;

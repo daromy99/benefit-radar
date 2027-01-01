@@ -1,0 +1,40 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import { formatDotted } from '../../lib/date';
+import { GUIDES, GUIDES_DESCRIPTION, GUIDES_TITLE, guidePath } from '../../lib/guides';
+import { breadcrumbLd } from '../../lib/jsonld';
+
+const crumbs = [{ name: '홈', href: '/' }, { name: GUIDES_TITLE }];
+---
+
+<BaseLayout title={GUIDES_TITLE} description={GUIDES_DESCRIPTION} path="/guides" jsonLd={[breadcrumbLd(crumbs, '/guides')]}>
+  <Breadcrumbs items={crumbs} />
+  <main class="container-x py-6">
+    <h1 class="text-[1.6rem] font-extrabold leading-tight text-brand-900 sm:text-3xl">{GUIDES_TITLE}</h1>
+    <p class="mt-2 max-w-[46rem] text-muted">
+      지금 궁금한 질문을 고르세요. 글마다 눌러서 표시하는 체크리스트와 계산 예제가 있고, 마지막에 내 숫자로 계산해 볼 수 있습니다.
+    </p>
+    <ul class="mt-6 grid gap-3 md:grid-cols-2">
+      {
+        GUIDES.map((g) => (
+          <li class="panel relative flex flex-col hover:!border-brand-600">
+            <h2 class="text-lg font-extrabold leading-snug">
+              <a href={guidePath(g.slug)} class="text-brand-900 no-underline after:absolute after:inset-0 after:rounded-2xl">{g.question}</a>
+            </h2>
+            <p class="mt-2">{g.title}</p>
+            <p class="mt-auto pt-3 text-sm text-muted">최종 확인일 {formatDotted(g.last_verified)}</p>
+          </li>
+        ))
+      }
+    </ul>
+    <section class="mt-10" aria-labelledby="direct-h">
+      <h2 id="direct-h" class="text-lg font-extrabold">숫자가 이미 있다면 바로 계산하세요</h2>
+      <p class="mt-1 text-muted">입력한 내용은 브라우저 안에서만 처리하고 서버로 보내지 않습니다.</p>
+      <div class="mt-3 flex flex-wrap gap-2">
+        <a href="/#compare" class="btn btn-primary w-full sm:w-auto">해지 vs 유지 계산하기</a>
+        <a href="/#sms" class="btn btn-secondary w-full sm:w-auto">안내 문자로 진단하기</a>
+      </div>
+    </section>
+  </main>
+</BaseLayout>

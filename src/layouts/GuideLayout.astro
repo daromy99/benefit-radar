@@ -1,0 +1,74 @@
+---
+import BaseLayout from './BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import { formatKorean } from '../lib/date';
+import { GUIDES, GUIDES_TITLE, findGuide, guidePath } from '../lib/guides';
+import { articleLd, breadcrumbLd } from '../lib/jsonld';
+import { OPERATOR_NAME } from '../lib/site';
+
+interface Props {
+  slug: string;
+}
+
+const guide = findGuide(Astro.props.slug);
+const path = guidePath(guide.slug);
+const crumbs = [{ name: '홈', href: '/' }, { name: GUIDES_TITLE, href: '/guides' }, { name: guide.title }];
+const others = GUIDES.filter((g) => g.slug !== guide.slug);
+---
+
+<BaseLayout title={guide.title} description={guide.description} path={path} ogType="article" jsonLd={[articleLd(guide), breadcrumbLd(crumbs, path)]}>
+  <Breadcrumbs items={crumbs} />
+  <main class="container-x py-6">
+    <article class="max-w-[46rem]">
+      <header>
+        <h1 class="text-[1.6rem] font-extrabold leading-tight text-brand-900 sm:text-3xl">{guide.title}</h1>
+        <p class="mt-2 text-sm text-muted">
+          최종 확인일 <time datetime={guide.last_verified}>{formatKorean(guide.last_verified)}</time> · {OPERATOR_NAME}
+        </p>
+      </header>
+
+      <div class="prose-kr guide-body mt-5" data-guide-body>
+        <slot />
+      </div>
+
+      <section class="panel mt-10 !border-brand-600 !bg-brand-50" aria-labelledby="tool-h">
+        <h2 id="tool-h" class="text-lg font-extrabold">내 계약으로 계산해 보기</h2>
+        <ul class="mt-3 grid gap-4">
+          {
+            guide.tools.map(({ href, label, how }, i) => (
+              <li>
+                <a href={href} class:list={['btn w-full sm:w-auto', i === 0 ? 'btn-primary' : 'btn-secondary']}>{label}</a>
+                <p class="mt-1 text-sm text-muted">{how}</p>
+              </li>
+            ))
+          }
+        </ul>
+      </section>
+
+      <section class="mt-10" aria-labelledby="source-h">
+        <h2 id="source-h" class="text-[1.2rem] font-extrabold">출처와 공식 확인 경로</h2>
+        <ul class="mt-2 grid gap-3">
+          {
+            guide.sources.map(({ label, href, check }) => (
+              <li>
+                {href ? <a href={href} target="_blank" rel="noopener" class="font-semibold">{label}</a> : <strong>{label}</strong>}
+                <span class="block text-sm text-muted">{check}</span>
+              </li>
+            ))
+          }
+        </ul>
+      </section>
+
+      <p class="notice mt-8">
+        ‘예시’로 표시한 금액과 날짜는 계산 방법을 보여 주려고 정한 값이며 특정 회사의 요금이 아닙니다. 이 글은 일반 정보이고 법률·금융 자문이 아닙니다. 약관과 제도는 바뀔 수 있으니 해지·변경 전에 가입한 회사에서 내 계약의 날짜와 금액을 확인하세요.
+      </p>
+    </article>
+
+    <nav class="mt-10 border-t border-line pt-6" aria-labelledby="more-h">
+      <h2 id="more-h" class="text-lg font-extrabold">다른 계약도 점검하기</h2>
+      <ul class="mt-2 grid gap-x-8 md:grid-cols-2">
+        {others.map((g) => <li><a href={guidePath(g.slug)} class="inline-flex min-h-11 items-center">{g.title}</a></li>)}
+      </ul>
+    </nav>
+  </main>
+</BaseLayout>
