@@ -30,6 +30,18 @@ describe('buildRobots', () => {
     }
   });
 
+  it('검색·AI 크롤러가 메인과 안내 페이지를 읽을 수 있다', () => {
+    const named = groups(txt).find((g) => g.includes('User-agent: GPTBot'))!;
+    const fallback = groups(txt).find((g) => g.includes('User-agent: *'))!;
+    for (const ua of ['GPTBot', 'OAI-SearchBot', 'PerplexityBot', 'Googlebot']) {
+      const group = named.includes(`User-agent: ${ua}`) ? named : fallback;
+      const disallowed = group.filter((l) => l.startsWith('Disallow: ')).map((l) => l.slice('Disallow: '.length));
+      for (const path of ['/', '/about', '/privacy', '/terms', '/contact']) {
+        expect(disallowed.some((d) => path.startsWith(d)), `${ua} ${path}`).toBe(false);
+      }
+    }
+  });
+
   it('사이트맵 주소는 끝 슬래시 없이 만든다', () => {
     expect(txt).toContain('Sitemap: https://example.com/sitemap-index.xml\n');
   });

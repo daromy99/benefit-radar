@@ -73,7 +73,7 @@ describe('public/_headers — workers.dev 색인 가드', () => {
     ['배포 Worker', () => workerName],
     ['프리뷰 Worker', () => previewName],
   ])('%s 의 workers.dev 주소(모든 경로)에 noindex, nofollow 가 걸린다', (_label, name) => {
-    for (const path of ['/', '/grants', '/guides/some-guide']) {
+    for (const path of ['/', '/about', '/grants/some-old-page']) {
       const rules = noindexRulesFor(`https://${name()}.${ACCOUNT}.workers.dev${path}`);
       expect(rules.length, `${name()}${path} 를 덮는 규칙이 없다`).toBeGreaterThan(0);
       expect(rules[0]?.headers.get('x-robots-tag')).toBe('noindex, nofollow');
@@ -85,7 +85,7 @@ describe('public/_headers — workers.dev 색인 가드', () => {
   });
 
   it('본도메인(mybenefitradar.com)에는 noindex 를 걸지 않는다 — 실서비스가 검색에서 빠지면 안 된다', () => {
-    for (const url of ['https://mybenefitradar.com/', 'https://www.mybenefitradar.com/grants', 'https://mybenefitradar.com/guides/x']) {
+    for (const url of ['https://mybenefitradar.com/', 'https://www.mybenefitradar.com/about', 'https://mybenefitradar.com/privacy']) {
       expect(noindexRulesFor(url), `${url} 이 noindex 규칙에 걸린다`).toHaveLength(0);
     }
   });
@@ -97,7 +97,7 @@ describe('public/_headers — workers.dev 색인 가드', () => {
   });
 });
 
-describe('public/_redirects — /sitemap.xml', () => {
+describe('public/_redirects', () => {
   const txt = readFileSync('public/_redirects', 'utf8');
 
   it('/sitemap.xml 을 /sitemap-index.xml 로 301 한다 (404 대신)', () => {
@@ -106,6 +106,15 @@ describe('public/_redirects — /sitemap.xml', () => {
       .map((l) => l.trim())
       .find((l) => l.startsWith('/sitemap.xml '));
     expect(line).toBe('/sitemap.xml /sitemap-index.xml 301');
+  });
+
+  it('사이트맵 말고는 리다이렉트가 없다 — 삭제된 /grants/* 를 홈으로 보내지 않는다 (soft 404 방지)', () => {
+    const rules = txt.split('\n').filter((l) => l.trim() && !l.startsWith('#'));
+    expect(rules).toEqual(['/sitemap.xml /sitemap-index.xml 301']);
+  });
+
+  it('없는 경로는 404 로 응답하도록 설정돼 있다 (SPA 폴백 아님)', () => {
+    expect(wrangler).toContain('"not_found_handling": "404-page"');
   });
 
   it('리다이렉트 대상이 사이트맵 통합이 실제로 만드는 경로다', () => {
@@ -146,5 +155,11 @@ describe('public/favicon.ico — 네이버 서치어드바이저 파비콘', () 
     const layout = readFileSync('src/layouts/BaseLayout.astro', 'utf8');
     expect(layout).toContain('<link rel="icon" href="/favicon.ico" sizes="any" />');
     expect(layout).toContain('<link rel="icon" href="/favicon.svg" type="image/svg+xml" />');
+  });
+});
+
+describe('public/ads.txt', () => {
+  it('기존 애드센스 판매자 정보를 유지한다', () => {
+    expect(readFileSync('public/ads.txt', 'utf8').trim()).toBe('google.com, pub-3917540873579229, DIRECT, f08c47fec0942fa0');
   });
 });

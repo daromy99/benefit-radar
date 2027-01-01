@@ -1,38 +1,40 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
-import { CONTACT_EMAIL, NOT_OFFICIAL_NOTICE, OPERATOR_NAME, OPERATOR_NAME_EN, SITE_NAME } from '../lib/site';
+import { CALENDAR_NOTICE, CONTACT_EMAIL, OPERATOR_NAME, OPERATOR_NAME_EN, SITE_NAME } from '../lib/site';
 ---
 
-<BaseLayout title="이용약관 및 면책조항" description="서비스 이용 조건과 정보의 정확성에 대한 면책 안내입니다." path="/terms">
-  <Breadcrumbs items={[{ name: '홈', href: '/' }, { name: '이용약관·면책' }]} />
+<BaseLayout title="이용약관" description="새는돈 캘린더의 이용 조건, 예상 금액의 한계, 데이터 보관 책임을 안내합니다." path="/terms">
+  <Breadcrumbs items={[{ name: '홈', href: '/' }, { name: '이용약관' }]} />
   <main class="container-x prose-kr py-6">
-    <h1>이용약관 및 면책조항</h1>
-    <p class="notice notice--danger"><strong>{NOT_OFFICIAL_NOTICE}.</strong> {SITE_NAME}는 어떤 정부·공공기관과도 제휴·위탁 관계가 없으며 정부 상징을 사용하지 않습니다.</p>
+    <h1>이용약관</h1>
 
     <h2>1. 서비스의 성격</h2>
-    <p>{SITE_NAME}는 공개된 공공 정보를 정리해 소개하는 민간 정보 서비스입니다. 지원금 신청·심사·지급은 각 소관 기관이 하며 사이트는 이에 관여하지 않습니다.</p>
+    <p>{SITE_NAME}는 이용자가 직접 입력한 종료일과 요금을 바탕으로 예상 금액을 계산하고 캘린더 일정을 만드는 무료 도구입니다. 금융·법률 자문이 아니며, 계약의 해지·변경을 대신하지 않습니다.</p>
 
-    <h2>2. 정보의 정확성</h2>
+    <h2>2. 예상 금액</h2>
     <ul>
-      <li>정보는 &lsquo;기준일&rsquo; 시점의 공개 데이터를 바탕으로 하며, 이후 변경·마감·중단될 수 있습니다.</li>
-      <li>AI가 정리한 요약·체크리스트·FAQ에는 오류나 누락이 있을 수 있습니다.</li>
-      <li>신청 전 반드시 해당 기관의 공식 공고에서 자격·금액·기간·서류를 최종 확인해야 합니다.</li>
+      <li>‘12개월 예상 추가 지출’은 (종료 후 월 요금 − 현재 월 요금) × 12로 계산한 추정치입니다.</li>
+      <li>요금 변동, 부가세, 위약금, 결합할인, 중도 해지는 반영하지 않으므로 실제 청구액과 다를 수 있습니다.</li>
+      <li>실제로 절약한 금액을 뜻하지 않습니다.</li>
     </ul>
 
-    <h2>3. 책임의 제한</h2>
-    <p>사이트의 정보를 이용해 발생한 손해(신청 기한 도과, 자격 불충족, 외부 사이트 이용 등)에 대해 사이트는 고의 또는 중대한 과실이 없는 한 책임을 지지 않습니다.</p>
+    <h2>3. 일정과 알림</h2>
+    <p>{CALENDAR_NOTICE} 알림이 울리는지와 시각은 이용하는 캘린더 앱과 기기 설정에 따라 다릅니다. 정확한 종료일과 해지 마감 시각은 가입한 회사에서 확인해야 합니다.</p>
 
-    <h2>4. 환급금 사칭 주의</h2>
-    <p>환급금·지원금을 빙자한 문자·전화·가짜 사이트에 주의하세요. 사이트는 문자로 링크를 보내거나 개인정보·계좌 비밀번호를 요구하지 않습니다.</p>
+    <h2>4. 데이터 보관</h2>
+    <p>항목은 이용자의 브라우저에만 저장됩니다. 브라우저 데이터 삭제, 기기 변경·고장으로 잃어버린 내용은 운영자가 복구할 수 없으니 필요하면 JSON 백업을 받아 두세요.</p>
 
-    <h2>5. 저작권 및 출처</h2>
-    <p>공공데이터는 해당 이용 조건(공공누리 등)에 따라 출처를 표시하며, 사이트가 작성한 요약과 디자인의 저작권은 운영자에게 있습니다.</p>
+    <h2>5. 책임의 제한</h2>
+    <p>사이트 이용으로 발생한 손해(종료일 경과, 자동결제, 데이터 유실, 외부 서비스 이용 등)에 대해 운영자는 고의 또는 중대한 과실이 없는 한 책임을 지지 않습니다.</p>
 
-    <h2>6. 운영자 및 문의</h2>
-    <p>{SITE_NAME}는 {OPERATOR_NAME}({OPERATOR_NAME_EN})가 운영합니다. 약관·서비스 관련 문의는 <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>로 보내 주세요.</p>
+    <h2>6. 저작권</h2>
+    <p>사이트의 문구와 디자인에 대한 권리는 운영자에게 있습니다. 이용자가 입력한 내용은 이용자의 것입니다.</p>
 
-    <h2>7. 약관의 변경</h2>
-    <p>약관은 필요 시 변경될 수 있으며 변경 내용은 이 페이지에 게시합니다.</p>
+    <h2>7. 운영자 및 문의</h2>
+    <p>{OPERATOR_NAME}({OPERATOR_NAME_EN})가 운영합니다. 문의는 <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>로 보내 주세요.</p>
+
+    <h2>8. 약관의 변경</h2>
+    <p>약관은 필요 시 변경될 수 있으며 변경 내용은 이 페이지에 게시합니다. 최종 수정일: 2027년 1월 1일</p>
   </main>
 </BaseLayout>

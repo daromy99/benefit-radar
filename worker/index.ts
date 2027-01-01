@@ -1,94 +1,53 @@
-// Cloudflare Worker 엔트리. 정적 사이트는 그대로 Static Assets 가 서빙하고,
-// wrangler.jsonc 의 run_worker_first 로 지정한 경로(/mcp, /api/*)만 이 스크립트를 거친다.
-// (정적 요청은 Worker 를 호출하지 않으므로 무료 티어 요청 한도를 쓰지 않는다)
-import { ADMIN_PATH, handleAdmin } from '../src/lib/admin/http';
-import { handleMcp } from '../src/lib/mcp/http';
-import { recordMcpMetrics } from '../src/lib/mcp/metrics';
-import { handleRegistryAuth, MCP_REGISTRY_AUTH_PATH } from '../src/lib/mcp/registry-auth';
-import { createStore } from '../src/lib/mcp/store';
+// Cloudflare Worker 엔트리. 정적 사이트는 Static Assets 가 직접 서빙하고,
+// wrangler.jsonc 의 run_worker_first 로 지정한 옛 경로만 이 스크립트를 거친다.
+//
+// 「새는돈 캘린더」는 서버 기능을 쓰지 않는다. 여기 남은 것은 이전 서비스(혜택레이더)의 뒷정리뿐이다.
+//   - /api/unsubscribe : 이미 보낸 알림 메일의 수신거부 링크. 구독자 행을 D1 에서 삭제한다.
+//   - 그 밖의 옛 경로  : 410 Gone
 import { withHostNoindex } from '../src/lib/seo/host';
-import { STATS_PATH, handleStatsApi } from '../src/lib/stats/http';
-import { createBrevoSender } from '../src/lib/subscribe/brevo';
-import { SUBSCRIBE_PATHS, handleSubscribeApi } from '../src/lib/subscribe/http';
-import { DEFAULT_SITE_URL } from '../src/lib/subscribe/mail';
-import { d1Db, type D1Like } from '../src/lib/subscribe/types';
+
+interface D1Like {
+  prepare(sql: string): { bind(...params: unknown[]): { run(): Promise<unknown> } };
+}
 
 interface Env {
-  ASSETS: { fetch(request: Request): Promise<Response> };
-  /** D1 (subscribers) */
   DB?: D1Like;
-  /** 시크릿: `wrangler secret put BREVO_API_KEY` */
-  BREVO_API_KEY?: string;
-  BREVO_SENDER_EMAIL?: string;
   SITE_URL?: string;
-  /** 선택 시크릿: IP 해시 솔트 */
-  RATE_LIMIT_SALT?: string;
-  /** 시크릿: 일별 통계 API 토큰 (`wrangler secret put STATS_TOKEN`). 없으면 /api/stats/daily 는 503 */
-  STATS_TOKEN?: string;
-  /** 시크릿: 관리자 페이지(/admin) 토큰 (`wrangler secret put ADMIN_TOKEN`). 없으면 STATS_TOKEN 폴백, 둘 다 없으면 503 */
-  ADMIN_TOKEN?: string;
 }
 
-/** Worker 실행 컨텍스트 중 여기서 쓰는 부분만 (테스트에서 생략 가능). */
-interface ExecutionContext {
-  waitUntil?(promise: Promise<unknown>): void;
+const UNSUBSCRIBE_PATH = '/api/unsubscribe';
+
+function page(status: number, title: string, body: string): Response {
+  const html = `<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>${title}</title>
+<style>body{font-family:system-ui,sans-serif;max-width:480px;margin:12vh auto;padding:0 20px;color:#14212b;line-height:1.6;word-break:keep-all}h1{font-size:22px}</style></head>
+<body><h1>${title}</h1><p>${body}</p></body></html>`;
+  return new Response(html, {
+    status,
+    headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-store', 'x-robots-tag': 'noindex' },
+  });
 }
 
-/** run_worker_first 로 들어온 요청을 담당 핸들러로 넘긴다. */
-async function route(request: Request, env: Env, url: URL, ctx?: ExecutionContext): Promise<Response> {
-  if (url.pathname === '/mcp') {
-    // 인덱스는 같은 배포의 정적 에셋(/mcp-data/*)에서 읽는다. 서브리퀘스트 없이 에셋 바인딩으로 조회.
-    const store = createStore((path) => env.ASSETS.fetch(new Request(new URL(path, url))));
-    const db = env.DB ? d1Db(env.DB) : null;
-    return handleMcp(request, {
-      store,
-      // 호출 계측: 메서드·도구명 횟수와 접속 AI 라벨·익명 검색어 횟수만 D1 rate_limits 에 일별로 올린다 (IP·원문 UA·공고 ID 미저장).
-      // 기록 실패는 응답에 영향을 주지 않는다. 응답을 기다리게 하지 않도록 waitUntil 로 넘긴다.
-      onEvents:
-        db === null
-          ? undefined
-          : (events, date, nowMs) => {
-              const p = recordMcpMetrics(db, date, events, nowMs).catch(() => {});
-              if (ctx?.waitUntil) ctx.waitUntil(p);
-            },
-    });
+/** GET(메일 링크)·POST(메일 앱의 원클릭 수신거부) 모두 한 번에 처리한다. 토큰 존재 여부는 알려 주지 않는다. */
+async function unsubscribe(request: Request, url: URL, db: D1Like | undefined): Promise<Response> {
+  if (request.method !== 'GET' && request.method !== 'POST') return page(405, '지원하지 않는 요청', '잘못된 접근입니다.');
+  const token = url.searchParams.get('token') ?? '';
+  if (!/^[0-9a-f]{64}$/.test(token)) return page(400, '유효하지 않은 링크', '메일의 수신거부 링크를 다시 눌러 주세요.');
+  try {
+    if (!db) throw new Error('DB binding missing');
+    await db.prepare('DELETE FROM subscribers WHERE unsubscribe_token = ?').bind(token).run();
+  } catch {
+    return page(503, '잠시 후 다시 시도해 주세요', '지금은 수신거부를 처리하지 못했습니다. 잠시 후 메일의 링크를 다시 눌러 주세요.');
   }
-  if (url.pathname === MCP_REGISTRY_AUTH_PATH) {
-    return handleRegistryAuth(request);
-  }
-  if (url.pathname === STATS_PATH) {
-    // 읽기 전용 통계. STATS_TOKEN 이 없으면 핸들러가 503 으로 끈다.
-    if (!env.DB) return new Response('Service unavailable', { status: 503, headers: { 'cache-control': 'no-store' } });
-    return handleStatsApi(request, { db: d1Db(env.DB), token: env.STATS_TOKEN });
-  }
-  if (url.pathname === ADMIN_PATH || url.pathname === `${ADMIN_PATH}/`) {
-    if (!env.DB) return new Response('Service unavailable', { status: 503, headers: { 'cache-control': 'no-store', 'x-robots-tag': 'noindex' } });
-    return handleAdmin(request, {
-      db: d1Db(env.DB),
-      adminToken: env.ADMIN_TOKEN,
-      statsToken: env.STATS_TOKEN,
-      siteUrl: env.SITE_URL,
-    });
-  }
-  if ((SUBSCRIBE_PATHS as readonly string[]).includes(url.pathname)) {
-    if (!env.DB) return new Response('Service unavailable', { status: 503, headers: { 'cache-control': 'no-store' } });
-    const siteUrl = (env.SITE_URL ?? DEFAULT_SITE_URL).replace(/\/$/, '');
-    const sendMail =
-      env.BREVO_API_KEY && env.BREVO_SENDER_EMAIL
-        ? createBrevoSender({ apiKey: env.BREVO_API_KEY, senderEmail: env.BREVO_SENDER_EMAIL })
-        : null;
-    return handleSubscribeApi(request, { db: d1Db(env.DB), sendMail, siteUrl, rateSalt: env.RATE_LIMIT_SALT });
-  }
-  // 그 외 경로가 들어오면 기존 정적 서빙(404 페이지 포함)으로 넘긴다.
-  return env.ASSETS.fetch(request);
+  return page(200, '수신거부가 완료되었습니다', '이메일 주소를 삭제했습니다.');
 }
 
 export default {
-  async fetch(request: Request, env: Env, ctx?: ExecutionContext): Promise<Response> {
+  async fetch(request: Request, env: Env): Promise<Response> {
     const url = new URL(request.url);
-    const response = await route(request, env, url, ctx);
-    // 본도메인(mybenefitradar.com)이 아닌 호스트 — workers.dev·프리뷰 — 는 색인 금지.
-    // 정적 페이지는 public/_headers 의 호스트 규칙이 담당하고, 여기서는 Worker 가 만든 응답을 덮는다.
+    const response =
+      url.pathname === UNSUBSCRIBE_PATH
+        ? await unsubscribe(request, url, env.DB)
+        : page(410, '종료된 기능입니다', '혜택레이더의 마감 알림과 관련 기능은 종료되었습니다.');
     return withHostNoindex(response, url.hostname, env.SITE_URL);
   },
 };

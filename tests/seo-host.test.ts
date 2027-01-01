@@ -1,10 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import worker from '../worker/index';
 import { NOINDEX_TAG, isIndexableHost, withHostNoindex } from '../src/lib/seo/host';
-
-const CANON = 'https://mybenefitradar.com';
-/** 실서비스 Worker 의 workers.dev 주소 (계정 하위 도메인 hyetaek-radar). */
-const STAGING = 'https://benefit-radar.hyetaek-radar.workers.dev';
 
 describe('isIndexableHost', () => {
   it('본도메인과 www 변형만 색인을 허용한다 (대소문자·포트·끝점 무시)', () => {
@@ -62,46 +57,5 @@ describe('withHostNoindex', () => {
     expect(res.status).toBe(204);
     expect(res.headers.get('x-robots-tag')).toBe(NOINDEX_TAG);
     expect(res.body).toBeNull();
-  });
-});
-
-describe('Worker 호스트 가드', () => {
-  const env = (over: Record<string, unknown> = {}) =>
-    ({
-      ASSETS: { fetch: async () => new Response('<html>static</html>', { status: 200, headers: { 'content-type': 'text/html' } }) },
-      SITE_URL: CANON,
-      ...over,
-    }) as never;
-
-  it('workers.dev 로 들어온 정적 페이지에 noindex, nofollow 를 붙인다', async () => {
-    const res = await worker.fetch(new Request(`${STAGING}/grants`), env());
-    expect(res.status).toBe(200);
-    expect(res.headers.get('x-robots-tag')).toBe(NOINDEX_TAG);
-    expect(await res.text()).toBe('<html>static</html>');
-  });
-
-  it('본도메인으로 들어온 요청은 기존대로 둔다', async () => {
-    const res = await worker.fetch(new Request(`${CANON}/grants`), env());
-    expect(res.headers.get('x-robots-tag')).toBeNull();
-  });
-
-  it('SITE_URL 이 없으면 기본 본도메인(mybenefitradar.com)을 기준으로 삼는다', async () => {
-    const res = await worker.fetch(new Request(`${CANON}/grants`), env({ SITE_URL: undefined }));
-    expect(res.headers.get('x-robots-tag')).toBeNull();
-  });
-
-  it('Worker 가 직접 만든 /api 응답에도 workers.dev 에서는 헤더가 붙는다', async () => {
-    const res = await worker.fetch(new Request(`${STAGING}/api/stats/daily`, { headers: { authorization: 'Bearer x' } }), env());
-    expect(res.status).toBe(503); // DB·토큰 없음
-    expect(res.headers.get('x-robots-tag')).toBe(NOINDEX_TAG);
-
-    const canon = await worker.fetch(new Request(`${CANON}/api/stats/daily`, { headers: { authorization: 'Bearer x' } }), env());
-    expect(canon.headers.get('x-robots-tag')).toBeNull();
-  });
-
-  it('/admin 은 workers.dev 에서 noindex, nofollow 로 강화된다 (기존 noindex 유지)', async () => {
-    const res = await worker.fetch(new Request(`${STAGING}/admin`), env());
-    expect(res.status).toBe(503);
-    expect(res.headers.get('x-robots-tag')).toBe(NOINDEX_TAG);
   });
 });

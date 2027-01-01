@@ -3,8 +3,8 @@
 // 배경: Workers Static Assets 는 같은 dist 를 커스텀 도메인과 `<worker>.<account>.workers.dev`
 // 양쪽에서 서빙한다. 정적 HTML 의 <meta name="robots"> 는 빌드 값이라 호스트별로 달라질 수 없으므로,
 // 본도메인이 아닌 호스트(workers.dev·프리뷰)는 응답 헤더 `X-Robots-Tag` 로 색인을 막는다.
-// (정적 페이지는 `public/_headers` 의 호스트 규칙이, Worker 가 처리하는 /api·/mcp·/admin 은 이 함수가 맡는다)
-import { DEFAULT_SITE_URL } from '../subscribe/mail';
+// (정적 페이지는 `public/_headers` 의 호스트 규칙이, Worker 가 처리하는 경로는 이 함수가 맡는다)
+const DEFAULT_SITE_URL = 'https://mybenefitradar.com';
 
 /** 색인 금지 응답에 붙이는 값. nofollow 까지 걸어 링크를 따라 색인을 넓히지 못하게 한다. */
 export const NOINDEX_TAG = 'noindex, nofollow';

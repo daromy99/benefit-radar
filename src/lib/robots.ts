@@ -18,7 +18,7 @@ export const AI_CRAWLERS = [
   'Yeti', // 네이버 검색·AI 브리핑
 ] as const;
 
-/** 크롤링 대상이 아닌 경로: MCP 엔드포인트(POST 전용)와 MCP용 내부 인덱스. */
+/** 크롤링 대상이 아닌 경로: 종료된 MCP 엔드포인트와 그 내부 인덱스. */
 export const DISALLOWED_PATHS = ['/mcp', '/mcp-data/'] as const;
 
 function rules(): string[] {
