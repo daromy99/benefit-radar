@@ -11,15 +11,8 @@
     "build": "astro build",
     "preview": "astro preview",
     "test": "vitest run",
-    "sync": "tsx scripts/sync.ts",
-    "sync:mock": "tsx scripts/sync.ts --source=mock",
-    "notify": "tsx scripts/notify.ts",
-    "notify:dry": "tsx scripts/notify.ts --dry-run",
     "check": "astro check",
-    "deploy": "wrangler deploy",
-    "draft:guides": "tsx scripts/draft-guides.ts",
-    "og": "tsx scripts/make-og.ts",
-    "bench:mcp": "tsx scripts/bench-mcp.ts"
+    "deploy": "wrangler deploy"
   },
   "dependencies": {
     "@astrojs/check": "^0.9.12",
@@ -31,10 +24,7 @@
   },
   "devDependencies": {
     "@types/node": "^26.6.11",
-    "sharp": "^0.35.5",
-    "tsx": "^4.23.15",
     "vitest": "^5.1.2",
-    "wrangler": "^4.169.0",
-    "yaml": "^2.9.1"
+    "wrangler": "^4.169.0"
   }
 }

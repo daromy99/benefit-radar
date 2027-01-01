@@ -2,8 +2,6 @@
 import '../styles/global.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
-import SampleBanner from '../components/SampleBanner.astro';
-import { loadAllGrants } from '../lib/grants';
 import { websiteLd } from '../lib/jsonld';
 import {
   ADSENSE_CLIENT,
@@ -18,10 +16,10 @@ import {
 interface Props {
   title: string;
   description?: string;
-  /** 사이트 루트 기준 경로 (예: "/grants/gov24-1"). canonical 에 사용. */
+  /** 사이트 루트 기준 경로 (예: "/about"). canonical 에 사용. */
   path: string;
   ogImage?: string;
-  /** true 면 noindex 강제 (그 외에도 샘플/비프로덕션 빌드면 자동 noindex) */
+  /** true 면 noindex 강제 (비프로덕션 빌드는 항상 noindex) */
   noindex?: boolean;
   jsonLd?: Array<Record<string, unknown> | null>;
   ogType?: 'website' | 'article';
@@ -30,17 +28,8 @@ interface Props {
 
 const { title, description = SITE_DESCRIPTION, path, ogImage = '/og/default.png', noindex = false, jsonLd = [], ogType = 'website', isHome = false } = Astro.props;
 
-const grants = await loadAllGrants();
-const hasSample = grants.some((g) => g.isSample);
-// noindex: 개별 요청 / 샘플 데이터 존재 / 프로덕션이 아닌 빌드
-const robotsNoindex = noindex || hasSample || !IS_PRODUCTION;
-// 사이트 전체가 비공개 상태(샘플·비프로덕션)면 링크도 따라가지 않게 nofollow.
-// 개별 페이지 noindex(AI 미요약 공고 등)는 follow 를 유지해 크롤러가 요약 완료 공고로 이동할 수 있게 한다.
-const robotsContent = !robotsNoindex
-  ? 'index, follow, max-image-preview:large'
-  : hasSample || !IS_PRODUCTION
-    ? 'noindex, nofollow'
-    : 'noindex, follow';
+// 프로덕션이 아닌 빌드(프리뷰·로컬)는 전체 noindex, nofollow.
+const robotsContent = !IS_PRODUCTION ? 'noindex, nofollow' : noindex ? 'noindex, follow' : 'index, follow, max-image-preview:large';
 
 const fullTitle = isHome ? `${SITE_NAME} — ${SITE_TAGLINE}` : `${title} | ${SITE_NAME}`;
 const canonical = absoluteUrl(path === '/' ? '/' : path.replace(/\/$/, ''));
@@ -56,12 +45,11 @@ const ldItems = [websiteLd(), ...jsonLd].filter(Boolean);
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
-    <link rel="alternate" type="application/rss+xml" title={`${SITE_NAME} RSS`} href={absoluteUrl('/rss.xml')} />
     <meta name="robots" content={robotsContent} />
     <meta name="naver-site-verification" content="ffb86e3e892e9a8f62693fd7861ebe5be2115f99" />
     <link rel="icon" href="/favicon.ico" sizes="any" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <meta name="theme-color" content="#1c5bc4" />
+    <meta name="theme-color" content="#0b5f7a" />
     {ADSENSE_CLIENT && <meta name="google-adsense-account" content={ADSENSE_CLIENT} />}
 
     <meta property="og:type" content={ogType} />
@@ -92,16 +80,11 @@ const ldItems = [websiteLd(), ...jsonLd].filter(Boolean);
   </head>
   <body class="min-h-screen flex flex-col">
     <a class="skip-link" href="#main">본문 바로가기</a>
-    {hasSample && <SampleBanner />}
     <Header />
     <div id="main" class="flex-1" tabindex="-1">
       <slot />
     </div>
     <Footer />
-    <script>
-      import '../scripts/live-status';
-      import '../scripts/favorites';
-    </script>
     {/*
       Cloudflare Web Analytics — 쿠키를 쓰지 않는 방문 통계.
       내 접속·자동화 브라우저는 집계에서 뺀다.

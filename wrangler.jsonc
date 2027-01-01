@@ -2,13 +2,13 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "benefit-radar",
   "compatibility_date": "2026-11-01",
-  // /mcp (읽기 전용 MCP 서버) 전용 Worker. 코어 로직은 src/lib/mcp/ 에 있다.
+  // 새 서비스는 정적 파일만 쓴다. Worker 는 이전 서비스(혜택레이더)의 옛 경로 뒷정리용이다 (worker/index.ts).
   "main": "worker/index.ts",
   "assets": {
     "directory": "./dist",
     "binding": "ASSETS",
     "not_found_handling": "404-page",
-    // /mcp 와 /api/* 만 Worker 를 먼저 실행한다. 나머지 정적 페이지는 Worker 없이 무료·무제한으로 서빙.
+    // 이전 서비스의 옛 경로만 Worker 를 먼저 실행한다 (수신거부 처리, 나머지는 410). 나머지 정적 페이지는 Worker 없이 무료·무제한으로 서빙.
     "run_worker_first": [
       "/mcp",
       "/.well-known/mcp-registry-auth",
@@ -21,7 +21,7 @@
       "/admin/"
     ]
   },
-  // 마감 알림 구독자 DB. database_id 는 `wrangler d1 create benefit-radar` 출력값으로 교체한다 (docs/ALERTS.md).
+  // 이전 서비스의 마감 알림 구독자 DB. 수신거부(행 삭제)에만 쓴다. 새 서비스는 DB 를 쓰지 않는다.
   "d1_databases": [
     {
       "binding": "DB",
@@ -30,7 +30,7 @@
       "migrations_dir": "migrations"
     }
   ],
-  // 공개 값. 시크릿(BREVO_API_KEY, STATS_TOKEN, ADMIN_TOKEN)은 `wrangler secret put` 으로 따로 등록한다.
+  // 공개 값.
   "vars": {
     "SITE_URL": "https://mybenefitradar.com",
     "BREVO_SENDER_EMAIL": "noreply@mybenefitradar.com"

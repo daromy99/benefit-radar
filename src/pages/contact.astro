@@ -4,18 +4,21 @@ import Breadcrumbs from '../components/Breadcrumbs.astro';
 import { CONTACT_EMAIL, OPERATOR_NAME, OPERATOR_NAME_EN } from '../lib/site';
 ---
 
-<BaseLayout title="문의" description="정보 오류 제보, 제휴·광고, 개인정보 관련 문의 방법을 안내합니다." path="/contact">
+<BaseLayout title="문의" description="새는돈 캘린더 오류 제보, 개선 제안, 개인정보 관련 문의 방법을 안내합니다." path="/contact">
   <Breadcrumbs items={[{ name: '홈', href: '/' }, { name: '문의' }]} />
   <main class="container-x prose-kr py-6">
     <h1>문의</h1>
-    <p>정보 오류 제보, 삭제 요청, 제휴 문의는 아래 이메일로 보내 주세요. 영업일 기준 3일 이내 회신을 목표로 합니다.</p>
+    <p>오류 제보, 개선 제안, 제휴와 개인정보 문의는 아래 이메일로 보내 주세요. 영업일 기준 3일 이내 회신을 목표로 합니다.</p>
     <p><strong>운영사:</strong> {OPERATOR_NAME}({OPERATOR_NAME_EN})</p>
     <p><strong>이메일:</strong> <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a></p>
-    <h2>문의 시 알려 주세요</h2>
+
+    <h2>오류를 알려 주실 때</h2>
     <ul>
-      <li>문제가 있는 페이지 주소</li>
-      <li>틀린 내용과 올바른 내용, 확인한 공식 출처</li>
+      <li>기기와 브라우저 종류 (예: 아이폰 Safari, 갤럭시 Chrome)</li>
+      <li>누른 버튼과 화면에 나온 안내 문구</li>
+      <li>캘린더 문제라면 사용하는 캘린더 앱 이름</li>
     </ul>
-    <p class="notice">지원금 신청 자체에 대한 문의는 각 공고의 소관 기관으로 해 주세요. 본 사이트는 신청을 대행하지 않습니다.</p>
+    <p class="notice">백업 파일에는 서비스명과 요금이 들어 있으니 첨부하지 않으셔도 됩니다. 저장된 항목은 운영자가 볼 수 없어 대신 복구해 드릴 수 없습니다.</p>
+    <p>요금, 해지, 약정 조건은 가입한 회사의 고객센터에 문의해 주세요.</p>
   </main>
 </BaseLayout>
