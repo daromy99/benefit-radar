@@ -1,10 +1,10 @@
 {
   "agency": "보건복지부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,36 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "국내입양에 관한 특별법에 따라 보호대상아동을 국내입양한 가정 중에서 가정법원 입양확정일이 2026.1.1. 이후인 가정"
+  "documents": [
+    "입양아동 양육보조금 등 신청서 1부",
+    "입양 확정증명원 사본 1부",
+    "통장사본 1부"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "국내입양에 관한 특별법에 따라 보호대상아동을 국내입양한 가정",
+    "가정법원 입양확정일이 2026.1.1. 이후인 가정"
+  ],
+  "enrichedHash": "51a55c45a302d5a2",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "1회, 100만원을 지급합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "가정법원 입양확정일이 2026.1.1. 이후인 가정입니다.",
+      "q": "어떤 가정법원 입양확정일 기준인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "입양비용지원",
   "howToApply": [
-    "방문신청"
+    "입양부모가 신청서류를 첨부하여 시군구청에 신청"
   ],
   "id": "gov24-SCY000000040",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-31",
+  "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "SCY000000040",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "보건복지부에서 안내하는 지원사업입니다.",
-    "지원 내용: ㅇ 국내입양에 관한 특별법에 따라 보호대상아동을 국내입양한 가정 중에서 가정법원 입양확정일이 2026.1.1. 이후인 가정에 1회, 100만원 지급",
-    "신청 기간: 입양부모가 신청서류를 첨부하여 시군구청에 신청"
+    "보건복지부의 입양비용지원 사업은 국내입양 가정에 1회 100만 원을 지급합니다.",
+    "국내입양에 관한 특별법에 따라 보호대상아동을 국내입양한 가정 중 가정법원 입양확정일이 2026.1.1. 이후인 가정이 대상입니다.",
+    "입양부모가 신청서류를 첨부하여 시군구청에 신청할 수 있습니다."
   ],
   "title": "입양비용지원",
-  "verifiedAt": "2026-12-31"
+  "verifiedAt": "2027-01-01"
 }

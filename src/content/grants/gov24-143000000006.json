@@ -1,10 +1,10 @@
 {
   "agency": "지식재산처",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,26 @@
   ],
   "documents": [],
   "eligibility": [
-    "대한민국 여성"
+    "대한민국 여성",
+    "발명 아이디어를 통한 창업에 관심있는 여성"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "5ed76f6824cec706",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "접수기관 별 상이합니다.",
+      "q": "신청기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "생활발명발굴지원생활발명코리아",
   "howToApply": [
-    "기타 온라인신청"
+    "웹페이지를 통해 아이디어 등록"
   ],
   "id": "gov24-143000000006",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-31",
+  "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +56,10 @@
   "sourceId": "143000000006",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "지식재산처에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 아이디어 접수 후 멘토링 및 특허출원 지원",
-    "신청 기간: 접수기관 별 상이"
+    "대한민국 여성을 대상으로 아이디어 접수 후 멘토링 및 특허출원을 지원합니다.",
+    "지원 대상작으로 선정되면 교육, 개별 상담, 시제품 제작 등을 지원받을 수 있습니다.",
+    "웹페이지를 통해 아이디어를 등록하여 신청할 수 있습니다."
   ],
   "title": "생활발명 발굴 지원(생활발명 코리아)",
-  "verifiedAt": "2026-12-31"
+  "verifiedAt": "2027-01-01"
 }

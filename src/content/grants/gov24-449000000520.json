@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 천안시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,24 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "신청서(구글폼 및 고용24)"
+  ],
   "eligibility": [
     "18세~39세 청년"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "418dda7917d66894",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청년성장프로젝트",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인신청(구글폼 및 고용24)"
   ],
   "id": "gov24-449000000520",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-31",
+  "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +54,10 @@
   "sourceId": "449000000520",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 천안시에서 안내하는 지원사업입니다.",
-    "지원 내용: - 심리정서프로그램(마음이음) : TCI 검사, 소통교육, 불안감소 교육 등",
-    "신청 기간: 1월~12월 예정(변동가능)"
+    "충청남도 천안시에서 청년성장프로젝트를 진행합니다.",
+    "지원대상은 18세부터 39세까지의 청년입니다.",
+    "심리정서, 진로설계, 자기계발 프로그램 등을 지원합니다."
   ],
   "title": "청년성장프로젝트",
-  "verifiedAt": "2026-12-31"
+  "verifiedAt": "2027-01-01"
 }

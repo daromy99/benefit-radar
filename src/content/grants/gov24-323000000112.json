@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 송파구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,27 @@
   "eligibility": [
     "전 국민(제한없음)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f78351ef533701d4",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "접수기관 별 상이합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "설, 추석 명절 맞이 연 2회 발행되며 상황에 따라 변동 가능성이 있습니다.",
+      "q": "언제 발행되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역화폐송파사랑상품권송파땡겨요상품권",
   "howToApply": [
-    "직접입력"
+    "서울페이플러스 앱 설치 후 모바일 상품권 구매"
   ],
   "id": "gov24-323000000112",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-31",
+  "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +59,10 @@
   "sourceId": "323000000112",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 송파구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 송파구 내 서울페이 가맹점에서 소비 가능한 모바일상품권 할인 판매",
-    "신청 기간: 접수기관 별 상이"
+    "송파구에서 지역화폐인 송파사랑상품권과 송파땡겨요상품권을 할인 판매합니다.",
+    "전 국민 누구나 제한 없이 신청할 수 있습니다.",
+    "서울페이플러스 앱을 설치하여 온라인으로 구매할 수 있습니다."
   ],
   "title": "지역화폐(송파사랑상품권·송파땡겨요상품권)",
-  "verifiedAt": "2026-12-31"
+  "verifiedAt": "2027-01-01"
 }

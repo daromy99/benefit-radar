@@ -1,10 +1,10 @@
 {
   "agency": "중소벤처기업부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,31 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "중소기업, 별도의 평가표에 의해 선정된 기업 대상"
+  "documents": [
+    "해외규격인증 획득 지원 신청서",
+    "신용 정보 제공 및 이용 동의서",
+    "중소기업 여부 자가진단 확인서 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "중소기업",
+    "별도의 평가표에 의해 선정된 기업 대상"
+  ],
+  "enrichedHash": "bbcd38869663042a",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "중소기업해외규격인증획득지원",
   "howToApply": [
-    "기타 온라인신청"
+    "온라인 신청",
+    "신청서 및 첨부문서 지방청 접수",
+    "신청업체 평가",
+    "참여기업 선정",
+    "협약 체결"
   ],
   "id": "gov24-SD0000002709",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-31",
+  "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +61,10 @@
   "sourceId": "SD0000002709",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "중소벤처기업부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 수출에 필요한 해외규격인증 획득에 소요되는 비용을 지원(50~70%)",
-    "신청 기간: 연 3회(2월, 5월, 8월 예정)"
+    "중소기업의 수출에 필요한 해외규격인증 획득 비용을 50~70% 지원합니다.",
+    "신청 기간은 연 3회(2월, 5월, 8월 예정)로 진행됩니다.",
+    "온라인 신청 후 지방청 접수, 평가, 선정 및 협약 체결 순으로 진행됩니다."
   ],
   "title": "중소기업 해외규격인증 획득 지원",
-  "verifiedAt": "2026-12-31"
+  "verifiedAt": "2027-01-01"
 }

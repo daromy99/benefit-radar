@@ -1,10 +1,10 @@
 {
   "agency": "농림축산식품부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,22 +20,33 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "영유아, 청소년, 청년, 노인 등 전 국민 대상"
+  "documents": [
+    "지원신청서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "영유아, 청소년, 청년, 노인 등 전 국민 대상",
+    "만3~5세유아와 학부모, 20~30대 청년 1인가구 및 전 국민"
+  ],
+  "enrichedHash": "5ec2f491d9e50de4",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "사업공고에 따름",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "식생활교육지원",
   "howToApply": [
-    "방문신청"
+    "농식품부에서 식생활교육지원센터지정",
+    "사업 추진계획 알림",
+    "연도내 사업비로 사업대상자와 사업비를 확정하고 그에 따라 사업대상자 수시 공고",
+    "신청서를 교육지원센터로 접수받아 지원대상자 선정"
   ],
   "id": "gov24-154300000329",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-31",
+  "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +65,10 @@
   "sourceId": "154300000329",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "농림축산식품부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 식생활교육 인프라 구축(교재, 인력, 시설등), 맞춤형 식생활 교육, 건전한 식생활 가치 홍보",
-    "신청 기간: 사업공고에 따름"
+    "농림축산식품부에서 식생활교육 지원 사업을 추진합니다.",
+    "영유아, 청소년, 청년, 노인 등 전 국민을 대상으로 맞춤형 식생활 교육 등을 지원합니다.",
+    "신청은 지원신청서를 작성하여 교육지원센터로 접수합니다."
   ],
   "title": "식생활교육 지원",
-  "verifiedAt": "2026-12-31"
+  "verifiedAt": "2027-01-01"
 }

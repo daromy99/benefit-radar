@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 임실군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,31 @@
   ],
   "documents": [],
   "eligibility": [
-    "결혼이주여성"
+    "결혼이주여성",
+    "지역여성멘토 10명, 다문화여성 10명"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a4fa3027ef8412cb",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "9월~10월 중 접수합니다.",
+      "q": "언제 신청할 수 있나요?"
+    },
+    {
+      "a": "다문화교류과(임실군가족센터) 전화 063-640-4643으로 문의할 수 있습니다.",
+      "q": "어디로 문의해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "다문화가정한국사회적응활동지원",
   "howToApply": [
-    "직접입력"
+    "임실군청 및 임실군가족센터 홈페이지 방문",
+    "다문화교류과(임실군가족센터) 전화 063-640-4643 문의 및 접수"
   ],
   "id": "gov24-476000000162",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-31",
+  "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +61,10 @@
   "sourceId": "476000000162",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 임실군에서 안내하는 지원사업입니다.",
-    "지원 내용: ㅇ 사업목적 : 다문화여성과 지역여성 간 멘토-멘티 만남의 장을 통한 한국사회 적응 촉진 및 지역주민과의 통합유도",
-    "신청 기간: 9월~10월 중 접수"
+    "임실군에서 다문화가정의 한국사회 적응과 지역주민 통합을 위한 활동을 지원합니다.",
+    "결혼이주여성을 대상으로 지역여성 멘토와 함께하는 소통, 격려, 체험활동을 진행합니다.",
+    "9월부터 10월 중에 접수를 진행하며, 임실군청 및 임실군가족센터 홈페이지 등을 통해 신청할 수 있습니다."
   ],
   "title": "다문화가정 한국사회 적응활동 지원",
-  "verifiedAt": "2026-12-31"
+  "verifiedAt": "2027-01-01"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "성평등가족부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,31 @@
   ],
   "documents": [],
   "eligibility": [
-    "인터넷·스마트폰 과의존 및 사이버도박 문제 청소년(중·고등학생)"
+    "인터넷·스마트폰 과의존 및 사이버도박 문제 청소년(중·고등학생)",
+    "서류심사 및 심층 면접, 입·퇴교 판정위원회 심사를 통해 최종 선정된 청소년"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "7a8ea81488b7a6e9",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "접수기관 별 상이합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "1, 2, 3, 4주 과정 총 22회의 심층 및 일반 프로그램이 운영되며, 전문가 진단, 개인·집단·가족 상담, 대안놀이 체험 및 수련활동, 자치활동, 사후 상담 등이 진행됩니다.",
+      "q": "어떤 프로그램이 운영되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "국립청소년인터넷드림마을운영지원",
   "howToApply": [
-    "기타 온라인신청"
+    "전화문의 (063-323-2646, 2285 또는 국번없이 1388)",
+    "홈페이지 방문 (https://nyit.or.kr)"
   ],
   "id": "gov24-138300000008",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-31",
+  "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +61,10 @@
   "sourceId": "138300000008",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "성평등가족부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 운영 규모 : 1, 2, 3, 4주 과정 총 22회",
-    "신청 기간: 접수기관 별 상이"
+    "인터넷·스마트폰 과의존 및 사이버도박 문제 중·고등학생 청소년을 지원합니다.",
+    "1, 2, 3, 4주 과정의 총 22회 운영 규모로 심층 및 일반 프로그램을 제공합니다.",
+    "서류심사, 심층 면접, 입·퇴교 판정위원회 심사를 거쳐 최종 선정됩니다."
   ],
   "title": "국립청소년인터넷드림마을 운영 지원",
-  "verifiedAt": "2026-12-31"
+  "verifiedAt": "2027-01-01"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "농림축산식품부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,25 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "고추비가림재배시설지원 사업신청서",
+    "고추비가림재배시설지원 사업계획서"
+  ],
   "eligibility": [
     "고추비가림재배시설에서 건고추용 고추 재배를 희망하는 농업인, 농업법인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "50b4b196331e5211",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "고추비가림재배시설지원",
   "howToApply": [
-    "방문신청"
+    "시군구청 원예과/유통과에 방문하여 신청"
   ],
   "id": "gov24-SD0000015802",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-31",
+  "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +53,10 @@
   "sourceId": "SD0000015802",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "농림축산식품부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 관수시설(점적관수, 스프링클러, 관정), 환경관리시설(자동개폐기, 차광망)을 포함한 고추비가림재배시설 지원",
-    "신청 기간: 매년12월"
+    "농림축산식품부에서 고추비가림재배시설 지원사업을 매년 12월에 접수합니다.",
+    "관수시설 및 환경관리시설을 포함한 고추비가림재배시설을 지원합니다.",
+    "시군구청 원예과 또는 유통과에 방문하여 신청할 수 있습니다."
   ],
   "title": "고추비가림 재배시설 지원",
-  "verifiedAt": "2026-12-31"
+  "verifiedAt": "2027-01-01"
 }

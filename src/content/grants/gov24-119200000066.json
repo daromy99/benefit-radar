@@ -1,10 +1,10 @@
 {
   "agency": "해양수산부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,35 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "어업인 및 단체의 역량 강화 교육이 가능한 기관 혹은 단체"
+  "documents": [
+    "모집공고에 명시된 서류(단체소개서, 사업계획서 등)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "어업인 및 단체의 역량 강화 교육이 가능한 기관 혹은 단체",
+    "사업계획 서류심사 및 대면 발표 평가, 선정위원회 위원의 평가에 따름"
+  ],
+  "enrichedHash": "be14e0c50657628f",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매년초 모집공고에 따릅니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "원문에 금액은 (없음)으로 표기되어 있습니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "어업인역량강화교육지원",
   "howToApply": [
-    "방문신청"
+    "매년초 모집공고에 따름",
+    "모집공고에 명시된 이메일, 방문, 우편 접수"
   ],
   "id": "gov24-119200000066",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-31",
+  "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "119200000066",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "해양수산부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 어업인 혹은 어업인 단체의 역량강화 교육",
-    "신청 기간: 매년초 모집공고에 따름"
+    "어업인 및 단체의 역량 강화를 위한 교육 지원 사업입니다.",
+    "여성어업인, 수산업경영인, 해양수산신지식인 등을 대상으로 합니다.",
+    "박람회 참가, 벤치마킹, 기술교류, 학술대회 등의 활동을 지원합니다."
   ],
   "title": "어업인 역량 강화 교육 지원",
-  "verifiedAt": "2026-12-31"
+  "verifiedAt": "2027-01-01"
 }

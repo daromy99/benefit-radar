@@ -1,10 +1,10 @@
 {
   "agency": "중소벤처기업부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,22 +20,43 @@
     "loan",
     "startup"
   ],
-  "documents": [],
-  "eligibility": [
-    "모든 중소기업(단, 일반유흥 주점업, 무도유흥 주점업, 기타 주점업, 기타 사행시설 관리 및 운영업, 무도장 운영업은 제외)"
+  "documents": [
+    "재무제표",
+    "원천징수이행상황신고서",
+    "개인 및 기업정보 수집이용제공조회 동의서 등"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "eligibility": [
+    "모든 중소기업",
+    "대표자의 인재육성 의지, 기업의 이익창출능력, 일자리 양.질, 직원 근무환경, 교육훈련 등을 충족하는 기업"
+  ],
+  "enrichedHash": "7ca6f4ad4cb2e129",
+  "exclusions": [
+    "일반유흥 주점업",
+    "무도유흥 주점업",
+    "기타 주점업",
+    "기타 사행시설 관리 및 운영업",
+    "무도장 운영업"
+  ],
+  "faq": [
+    {
+      "a": "중소기업인력지원사업 종합관리시스템(https://www.smes.go.kr/sanhakin)에서 접수할 수 있습니다.",
+      "q": "어디서 신청할 수 있나요?"
+    },
+    {
+      "a": "중기부 지원사업(수출, R&D 등) 신청시 가점 부여, 중소기업 정책자금 한도 확대, 신규 병역지정업체 선정평가시 가점 부여, 전용채용관을 통한 기업 구인정보 제공, 중소벤처기업진흥공단 연수원 교육비용 50% 할인 등이 있습니다.",
+      "q": "인재육성형 중소기업으로 지정되면 어떤 혜택이 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "인재육성형중소기업발굴및지원",
   "howToApply": [
-    "기타 온라인신청"
+    "중소기업인력지원사업 종합관리시스템 홈페이지 회원가입 및 로그인",
+    "참여 신청"
   ],
   "id": "gov24-142000000084",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-31",
+  "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +75,10 @@
   "sourceId": "142000000084",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "중소벤처기업부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 인재육성형 중소기업 지정시 혜택 내용",
-    "신청 기간: 상반기"
+    "중소벤처기업부에서 인재육성형 중소기업 발굴 및 지원 사업을 상반기에 진행합니다.",
+    "대표자의 인재육성 의지, 이익창출능력, 일자리 질, 근무환경, 교육훈련 등을 평가하여 지원합니다.",
+    "지정 시 중기부 지원사업 가점, 정책자금 한도 확대, 병역지정업체 가점 등의 혜택을 받을 수 있습니다."
   ],
   "title": "인재육성형 중소기업 발굴 및 지원",
-  "verifiedAt": "2026-12-31"
+  "verifiedAt": "2027-01-01"
 }

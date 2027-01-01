@@ -1,10 +1,10 @@
 {
   "agency": "교육부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,24 +16,36 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "신청자격 : '장애인복지법' 제32조에 따라 등록된 19세이상 장애인",
-    "지원규모 : 전체 12,000명(저소득층(기초생활수급자, 차상위계층 등) 우선 선정)",
-    "※ 중복수혜 불가 : 타 평생교육이용권 수급자"
+  "documents": [
+    "정부24 혜택알리미 신청서 탑재"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "eligibility": [
+    "'장애인복지법' 제32조에 따라 등록된 19세 이상 장애인"
+  ],
+  "enrichedHash": "af6c212dd38d43b1",
+  "exclusions": [
+    "타 평생교육이용권 수급자"
+  ],
+  "faq": [
+    {
+      "a": "이용권 수급자로 선정된 자에게 1인당 35만원을 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "장애인 평생교육이용권 상담콜센터 1668-0420으로 문의할 수 있습니다.",
+      "q": "상담을 받을 수 있는 연락처가 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인평생교육이용권지원",
   "howToApply": [
-    "방문신청"
+    "'정부24 혜택알리미' 누리집(http://www.gov.kr) 또는 모바일앱에서 신청",
+    "지자체 방문 접수"
   ],
   "id": "gov24-134200005006",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-31",
+  "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +64,10 @@
   "sourceId": "134200005006",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "교육부에서 안내하는 지원사업입니다.",
-    "지원 내용: - 신청기간 : 지자체별 상이함",
-    "신청 기간: 접수기관 별 상이"
+    "'장애인복지법' 제32조에 따라 등록된 19세 이상 장애인을 대상으로 합니다.",
+    "전체 12,000명 규모로 수급자로 선정된 자에게 1인당 35만원을 지원합니다.",
+    "신청은 '정부24 혜택알리미' 누리집이나 모바일 앱, 지자체 방문을 통해 가능합니다."
   ],
   "title": "장애인 평생교육이용권 지원",
-  "verifiedAt": "2026-12-31"
+  "verifiedAt": "2027-01-01"
 }

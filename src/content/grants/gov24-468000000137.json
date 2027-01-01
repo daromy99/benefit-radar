@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 익산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,40 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "부부신분증 각 1부, 총 2부",
+    "산모수첩, 제왕절개 수술일자가 나온 진단서 등의 서류(분만전) 또는 출생증명서(분만후)",
+    "배우자와 주민등록 주소지가 다를 경우 혹은 부부 중 외국인이 있을 경우 - 가족관계증명서(상세본) 1부",
+    "부부 중 휴직자가 있을 경우 - 휴직증명서 1부 및 신청 전 월의 급여명세서 1부, 총 2부",
+    "수급자 자격 보유 시 - 수급자증명서 1부",
+    "차상위 자격 보유 시 - 전화 문의",
+    "사실혼 관계 일 시 - 전화 문의"
+  ],
   "eligibility": [
     "기준중위 소득 160% 이하 또는 둘째아 이상 출산가정"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "12af8242e5c7d2bd",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "분만 예정일 40일 전 부터 분만 후 60일 이내 신청할 수 있습니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "소득기준, 출산순위별 건강관리사 파견 비용에 대한 정부지원금 일부를 지원합니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "산모신생아건강관리지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인 신청: 정부24(www.gov.kr) 또는 복지로(http://www.bokjiro.go.kr) 이용",
+    "방문 신청: 관할 보건소 방문"
   ],
   "id": "gov24-468000000137",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-31",
+  "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +70,10 @@
   "sourceId": "468000000137",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 익산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 소득기준, 출산순위별 건강관리사 파견 비용에 대한 정부지원금 일부 지원",
-    "신청 기간: 분만 예정일 40일 전 부터 분만 후 60일 이내 신청"
+    "산모와 신생아 건강관리 지원 사업은 기준중위 소득 160% 이하 또는 둘째아 이상 출산가정을 대상으로 합니다.",
+    "소득기준 및 출산순위별로 건강관리사 파견 비용에 대한 정부지원금 일부를 지원합니다.",
+    "신청 기간은 분만 예정일 40일 전부터 분만 후 60일 이내입니다."
   ],
   "title": "산모·신생아 건강관리 지원",
-  "verifiedAt": "2026-12-31"
+  "verifiedAt": "2027-01-01"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "법무부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,43 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "소년원 출원생, 보호관찰 대상자 등 소외계층 청소년"
+  "documents": [
+    "입주(이용)신청서",
+    "주민등록등본",
+    "보건소 건강진단서 1부(소년원 건강검진표 가능)",
+    "반명함사진 2장",
+    "입주(서약서)규정",
+    "입주추천서 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "소년원 출원생, 보호관찰 대상자 등 소외계층 청소년",
+    "만 12세 ~ 만 24세"
+  ],
+  "enrichedHash": "fe8113aa05c71ae9",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "만 12세 ~ 만 24세입니다.",
+      "q": "지원 대상의 나이 기준은 어떻게 되나요?"
+    },
+    {
+      "a": "접수기관 별로 상이합니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "소년원출원생등소외계층청소년을위한청소년자립생활관운영지원",
   "howToApply": [
-    "방문신청"
+    "방문 (강원, 대구, 대전, 의왕, 안양, 광주, 부산, 전북청소년자립생활관 및 화성, 안산청소년창업비전센터)",
+    "우편",
+    "전화",
+    "FAX",
+    "이메일"
   ],
   "id": "gov24-127000000037",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-31",
+  "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +71,10 @@
   "sourceId": "127000000037",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "법무부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 소년원 무의탁 출원생 등 소외계층 청소년에게 그룹홈(Gruoup Home) 형태의 생활공간을 제공하여 무료숙식, 대학진학, 직업교육, 취업알선 등 성공적 사회정착 지원",
-    "신청 기간: 접수기관 별 상이"
+    "소년원 출원생 등 소외계층 청소년에게 그룹홈 형태의 생활공간을 제공합니다.",
+    "무료숙식, 대학진학, 직업교육, 취업알선 등을 통해 성공적인 사회 정착을 지원합니다.",
+    "신청 기간은 접수기관 별로 다릅니다."
   ],
   "title": "소년원 출원생 등 소외계층 청소년을 위한 청소년자립생활관 운영 지원",
-  "verifiedAt": "2026-12-31"
+  "verifiedAt": "2027-01-01"
 }

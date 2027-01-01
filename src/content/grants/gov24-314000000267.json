@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 양천구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,27 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "(교육기관)직업능력개발훈련기관 등",
-    "(교육참여자)양천구 거주 미취업 청년(19~39세)"
+  "documents": [
+    "사업제안서, 요약서, 계획서, 예산운용계획서, 기타 증빙자료 등 (교육기관)",
+    "교육참여신청서, 주민등록초본, 고용보험 피보험 자격이력내역서, 개인정보동의서, 기타 참여자격 확인을 위해 교육기관이 요구하는 서류 (교육참가자)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "직업능력개발훈련기관 등 (교육기관)",
+    "양천구 거주 미취업 청년(19~39세) (교육참여자)"
+  ],
+  "enrichedHash": "23de2c0f673c580b",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청년취업교육프로그램지원",
   "howToApply": [
-    "기타 온라인신청"
+    "지방보조금관리시스템을 통한 온라인 접수 (교육기관)",
+    "교육기관별 온라인 또는 방문 접수 (교육참여자)"
   ],
   "id": "gov24-314000000267",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-31",
+  "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +57,10 @@
   "sourceId": "314000000267",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 양천구에서 안내하는 지원사업입니다.",
-    "지원 내용: - 사업대상 : 양천구 거주 미취업 청년(19~39세)",
-    "신청 기간: 접수기관 별 상이"
+    "서울특별시 양천구에서 청년 취업교육 프로그램 지원 사업을 진행합니다.",
+    "양천구 거주 미취업 청년(19~39세) 등을 대상으로 취업진입이 용이한 전문직업교육 프로그램을 운영합니다.",
+    "신청 기간은 접수기관 별로 상이하므로 공식 공고에서 최종 확인하시기 바랍니다."
   ],
   "title": "청년 취업교육 프로그램 지원",
-  "verifiedAt": "2026-12-31"
+  "verifiedAt": "2027-01-01"
 }

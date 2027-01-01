@@ -1,10 +1,10 @@
 {
   "agency": "농림축산식품부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,36 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "직거래장터",
-    "대상: 직거래장터 운영을 희망하는 지방정부, 생산자단체, 소비자단체 및 민간단체 등(단, 지방정부의 경우 민간위탁 주체 필요)"
+  "documents": [
+    "공모 신청서류",
+    "지방정부 공문 안내"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "직거래장터 운영을 희망하는 지방정부, 생산자단체, 소비자단체 및 민간단체 등",
+    "지방정부의 경우 민간위탁 주체 필요"
+  ],
+  "enrichedHash": "3ff832d3e75b5e7e",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "별도 안내",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "사업신청 후 전문가평가(서면평가, 현장실사 등)를 통해 선정됩니다.",
+      "q": "지원 대상으로 선정되는 절차가 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "농산물직거래활성화지원",
   "howToApply": [
-    "방문신청"
+    "사업신청서를 한국농수산식품유통공사에 제출",
+    "정례직거래장터의 경우 공고 및 접수 후 평가·선정 진행"
   ],
   "id": "gov24-154300000141",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-31",
+  "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +64,10 @@
   "sourceId": "154300000141",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "농림축산식품부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 직거래장터 개설 및 운영비용 ",
-    "신청 기간: 별도 안내"
+    "농림축산식품부에서 농산물 직거래 활성화를 지원합니다.",
+    "직거래장터 개설 및 운영 비용, 온라인 활성화 교육 및 컨설팅, 홍보 비용 등을 지원합니다.",
+    "지방정부, 생산자단체, 소비자단체 및 민간단체 등이 신청할 수 있습니다."
   ],
   "title": "농산물 직거래 활성화 지원",
-  "verifiedAt": "2026-12-31"
+  "verifiedAt": "2027-01-01"
 }

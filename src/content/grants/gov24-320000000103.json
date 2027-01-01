@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 관악구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,27 +16,41 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "1. 기본 대상",
-    "관악구에 주민등록을 두고 실제로 거주하는 장애인과 장애인가족 중 인터넷·스마트폰 사용이 어려워 디지털 역량 강화 교육 참여를 원하는 사람",
-    "2. 제외 대상",
-    "관악구에 주민등록이 없거나 실제로 거주하지 않는 사람은 신청 불가",
-    "3. 지역 범위",
-    "관악구 거주자만 이용 가능한 관악구 한정 서비스"
+  "documents": [
+    "복지카드 지참",
+    "수강신청서 1부(교육장 비치, 방문 시 작성)"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "eligibility": [
+    "관악구에 주민등록을 두고 실제로 거주하는 장애인과 장애인가족",
+    "인터넷·스마트폰 사용이 어려워 디지털 역량 강화 교육 참여를 원하는 사람"
+  ],
+  "enrichedHash": "48faca200cb7a7b8",
+  "exclusions": [
+    "관악구에 주민등록이 없거나 실제로 거주하지 않는 사람"
+  ],
+  "faq": [
+    {
+      "a": "각 과정별 별도 문의",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "문서작성, 엑셀 활용, 스마트폰 활용, 키오스크 활용법 등을 주 2회 실습 중심 교육으로 배웁니다.",
+      "q": "어떤 내용을 교육받나요?"
+    },
+    {
+      "a": "무료로 교육 서비스가 제공됩니다.",
+      "q": "교육 비용이 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인정보화교육지원",
   "howToApply": [
-    "방문신청"
+    "장애인정보화교육장(관악구 남부순환로 1696, 6층) 방문 신청"
   ],
   "id": "gov24-320000000103",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-31",
+  "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -55,10 +69,10 @@
   "sourceId": "320000000103",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 관악구에서 안내하는 지원사업입니다.",
-    "지원 내용: 1.서비스 정의",
-    "신청 기간: 각 과정별 별도 문의"
+    "인터넷과 스마트폰 사용이 어려운 관악구 거주 장애인과 장애인가족을 위한 디지털 역량 강화 교육입니다.",
+    "문서작성, 엑셀, 스마트폰 및 키오스크 활용법 등을 무료로 배울 수 있습니다.",
+    "신청 기간은 각 과정별로 별도 문의해야 합니다."
   ],
   "title": "장애인 정보화교육 지원",
-  "verifiedAt": "2026-12-31"
+  "verifiedAt": "2027-01-01"
 }

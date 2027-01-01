@@ -1,10 +1,10 @@
 {
   "agency": "농림축산식품부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,30 @@
   ],
   "documents": [],
   "eligibility": [
-    "군 운수사업체, 비영리법인 등 농어촌 지역에 교통서비스 제공이 가능한 자로서 소재한 군의 군수 추천을 받은 자 중 사업 계획서를 토대로 선정"
+    "군 운수사업체, 비영리법인 등 농어촌 지역에 교통서비스 제공이 가능한 자로서 소재한 군의 군수 추천을 받은 자 중 사업 계획서를 토대로 선정된 자",
+    "군 운수사업체, 비영리법인 등 농촌 지역에 교통서비스 제공이 가능한 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "730cc425aa28bf93",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "접수기관 별 상이합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "교통서비스 운영비(차량 유지·보수비, 운행손실 보상비, 택시요금 차액 보조비, 보험료, 유류비, 콜센터 운영비, 홍보비 등) 및 인건비(운수사업 종사자 인건비) 등 대체 교통사업 추진에 필요한 비용 전반이 지원됩니다.",
+      "q": "어떤 비용이 지원되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "농촌형교통모델지원",
   "howToApply": [
-    "방문신청"
+    "군에서 시도를 거쳐 공문으로 신청"
   ],
   "id": "gov24-154300000058",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-31",
+  "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +60,10 @@
   "sourceId": "154300000058",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "농림축산식품부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 대중교통 미운행 지역 등 교통여건이 취약한 농촌 지역을 위한 대체 교통사업 추진에 필요한 비용 전반",
-    "신청 기간: 접수기관 별 상이"
+    "농촌형 교통모델 지원사업은 대중교통 미운행 지역 등 교통여건이 취약한 농촌 지역을 위한 대체 교통사업 추진 비용을 지원합니다.",
+    "교통서비스 운영비와 운수사업 종사자 인건비 등의 비용 전반을 지원합니다.",
+    "신청 기간은 접수기관 별로 상이합니다."
   ],
   "title": "농촌형 교통모델 지원",
-  "verifiedAt": "2026-12-31"
+  "verifiedAt": "2027-01-01"
 }

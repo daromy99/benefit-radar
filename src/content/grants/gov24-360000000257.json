@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 서구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,21 +20,32 @@
   ],
   "documents": [],
   "eligibility": [
-    "전남광주통합특별시 서구 소재 사업장을 둔 소상공인*",
-    "(경영환경개선 : 창업 6개월 이상, 홍보‧마케팅 : 창업 3개월 이상)"
+    "전남광주통합특별시 서구 소재 사업장을 둔 소상공인",
+    "경영환경개선 : 창업 6개월 이상",
+    "홍보‧마케팅 : 창업 3개월 이상"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "b48e5ddfb9fe2b26",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "접수기관 별 상이합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "경영환경개선은 점포당 최대 200만 원, 홍보‧마케팅은 점포당 최대 100만 원 시설개선비 및 홍보‧마케팅비가 지원됩니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "소상공인희망길라잡이운영",
   "howToApply": [
-    "방문신청||직접입력"
+    "방문 신청: 서구 소상공인경영지원센터(서구 대남대로 440, 2층)",
+    "이메일 신청"
   ],
   "id": "gov24-360000000257",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-31",
+  "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +64,10 @@
   "sourceId": "360000000257",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 서구에서 안내하는 지원사업입니다.",
-    "지원 내용: ☐ 지원내용",
-    "신청 기간: 접수기관 별 상이"
+    "전남광주통합특별시 서구 소재 사업장을 둔 소상공인을 대상으로 소상공인 희망길라잡이 운영 사업을 지원합니다.",
+    "경영환경개선은 점포당 최대 200만 원, 홍보 및 마케팅은 점포당 최대 100만 원을 지원합니다.",
+    "신청은 접수기관 별 상이하며, 방문 또는 이메일로 접수할 수 있습니다."
   ],
   "title": "소상공인 희망길라잡이 운영",
-  "verifiedAt": "2026-12-31"
+  "verifiedAt": "2027-01-01"
 }

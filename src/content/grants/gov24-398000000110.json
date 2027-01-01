@@ -1,10 +1,10 @@
 {
   "agency": "경기도 구리시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,30 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "신청서",
+    "장애인증명서(복지카드)"
+  ],
   "eligibility": [
     "구리시 거주 18세 이상 발달장애인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "009be4b914e612ea",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "신청자 모집 공고 시(10월~11월 사이)입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "성인발달장애인교육지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "거주지 관할 동 행정복지센터 방문 신청"
   ],
   "id": "gov24-398000000110",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-31",
+  "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +58,10 @@
   "sourceId": "398000000110",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 구리시에서 안내하는 지원사업입니다.",
-    "지원 내용: 구리시 거주 18세 이상 발달장애인에게 언어·청능·미술심리·음악·행동발달·놀이심리·재활심리·감각발달·운동발달·심리운동 등 발달재활서비스를 지원",
-    "신청 기간: 신청자 모집 공고 시(10월~11월 사이)"
+    "구리시 거주 18세 이상 발달장애인을 대상으로 발달재활서비스를 지원합니다.",
+    "언어, 청능, 미술심리, 음악, 행동발달, 놀이심리, 재활심리, 감각발달, 운동발달, 심리운동 등을 지원합니다.",
+    "신청은 거주지 관할 동 행정복지센터를 방문하여 진행할 수 있습니다."
   ],
   "title": "성인 발달장애인 교육 지원",
-  "verifiedAt": "2026-12-31"
+  "verifiedAt": "2027-01-01"
 }

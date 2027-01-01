@@ -1,10 +1,10 @@
 {
   "agency": "중소벤처기업부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,24 +18,27 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "지원대상",
-    "(주관연구개발기관) 중소기업기본법 제2조 중소기업에 따른 중소기업 중 기업부설연구소 또는 연구개발전담부서를 보유하고 있거나 설립계획이 있는 중소기업",
-    "(공동연구개발기관) 중소기업 지원 전담조직을 보유하고 있는 대학 또는 연구기관"
+  "documents": [
+    "중소기업 기술개발지원 연구개발계획서 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "주관연구개발기관: 중소기업기본법 제2조에 따른 중소기업 중 기업부설연구소 또는 연구개발전담부서를 보유하고 있거나 설립계획이 있는 중소기업",
+    "공동연구개발기관: 중소기업 지원 전담조직을 보유하고 있는 대학 또는 연구기관"
+  ],
+  "enrichedHash": "e6442d27e10f804d",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "산학연협력기술개발지원산학연collabord",
   "howToApply": [
-    "기타 온라인신청"
+    "www.iris.go.kr 접속 후 회원가입 및 로그인",
+    "QUICK LINK > R&D업무포털 > 과제접수 > 신청공고 목록에서 '산학연Collabo R&D' 검색",
+    "시스템 내 정보 입력 및 구비서류 등록"
   ],
   "id": "gov24-SD0000012622",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-31",
+  "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +57,10 @@
   "sourceId": "SD0000012622",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "중소벤처기업부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 산학협력기술개발 : 대학의 보유자원(인력·기술·장비 등)을 활용하여 연구인력 확보가 어려운 중소기업의 협력R&D 지원",
-    "신청 기간: '27년도 신규과제 지원 없음('28년도 종료 사업)"
+    "대학과 연구기관의 자원을 활용해 중소기업의 협력R&D를 지원하는 사업입니다.",
+    "'27년도 신규과제 지원은 없습니다.",
+    "www.iris.go.kr을 통해 신청할 수 있습니다."
   ],
   "title": "산학연협력 기술개발 지원(산학연 Collabo R&D)",
-  "verifiedAt": "2026-12-31"
+  "verifiedAt": "2027-01-01"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 동대문구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,24 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "관내 장애인 시설 이용자 이름, 생년월일, 장애등급 등 정보 제공"
+  ],
   "eligibility": [
     "관내 장애인 시설 이용자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "60af65fd86518c92",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인이동치과방문검진사업",
   "howToApply": [
-    "신청불필요"
+    "해당 서비스는 신청없이 자격대상자에게 자동적으로 제공됩니다."
   ],
   "id": "gov24-305000000117",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-31",
+  "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +52,10 @@
   "sourceId": "305000000117",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 동대문구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 장애인 이동치과 방문검진 사업",
-    "신청 기간: 접수기관 별 상이"
+    "서울특별시 동대문구에서 장애인 이동치과 방문검진 사업을 진행합니다.",
+    "관내 장애인 시설 이용자를 대상으로 구강검진 및 상담, 불소도포 등을 제공합니다.",
+    "해당 서비스는 별도의 신청 없이 자격대상자에게 자동으로 제공됩니다."
   ],
   "title": "장애인 이동치과 방문검진 사업",
-  "verifiedAt": "2026-12-31"
+  "verifiedAt": "2027-01-01"
 }

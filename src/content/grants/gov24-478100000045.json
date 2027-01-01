@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 고창군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,27 +20,27 @@
   ],
   "documents": [],
   "eligibility": [
-    "❍ 지원대상",
-    "관내 저소득세대 자녀 중 저시력으로 안경 신규착용 및 교체가 필요한 학생(초·중·고등학생)",
-    "저소득세대 : 기초생활수급자, 차상위계층(기준 중위소득 50% 이하)",
-    "❍ 사 업 량 : 50명",
-    "❍ 지원기준",
-    "신규착용(시력 0.7이하), 교체(안경 착용 1년 이상)",
-    "미용목적 착용자 및 타 지원사업(안경지원) 중복지원 불가",
-    "드림스타트 대상 아동 안경지원 , 교육복지사업으로 안경지원 수혜자 등"
+    "관내 저소득세대 자녀(기초생활수급자, 차상위계층) 중 초·중·고등학생",
+    "저시력으로 안경 신규 착용 및 교체가 필요한 학생",
+    "신규착용 시력 0.7 이하 또는 교체 안경 착용 1년 이상 기준 충족자"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "enrichedHash": "f6845888dc86acdf",
+  "exclusions": [
+    "미용목적 착용자",
+    "타 지원사업(안경지원) 중복지원자",
+    "드림스타트 대상 아동 안경지원 및 교육복지사업으로 안경지원 수혜자",
+    "콘텍트렌즈 지원"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "저소득층자녀안경지원",
   "howToApply": [
-    "신청불필요"
+    "상반기 중 학교 연계를 통한 대상자 발굴 예정"
   ],
   "id": "gov24-478100000045",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-31",
+  "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -59,10 +59,10 @@
   "sourceId": "478100000045",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 고창군에서 안내하는 지원사업입니다.",
-    "지원 내용: ❍ 지원내용",
-    "신청 기간: 상반기 중 학교 연계를 통한 대상자 발굴 예정"
+    "고창군은 관내 저소득세대 자녀 중 안경 신규 착용 및 교체가 필요한 초·중·고등학생을 지원합니다.",
+    "대상 학생에게는 1인 50,000원 상당의 안경 무료 제작 및 시력 측정을 지원합니다.",
+    "상반기 중 학교 연계를 통한 대상자 발굴이 진행될 예정입니다."
   ],
   "title": "저소득층 자녀 안경지원",
-  "verifiedAt": "2026-12-31"
+  "verifiedAt": "2027-01-01"
 }

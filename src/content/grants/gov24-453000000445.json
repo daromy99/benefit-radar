@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 서산시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,33 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "만 18세 이상 장애인복지법상 등록된 미취업 장애인(사업유형별로 일부 상이)"
+  "documents": [
+    "신청서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "만 18세 이상 장애인복지법상 등록된 미취업 장애인 (사업유형별로 일부 상이)"
+  ],
+  "enrichedHash": "d62499d1d1101c8c",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "연말 모집공고 확인 필요",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "주민센터에 직접 방문하여 신청할 수 있습니다.",
+      "q": "신청 방법은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인일자리사업안내",
   "howToApply": [
-    "방문신청"
+    "주민센터 직접 방문하여 신청"
   ],
   "id": "gov24-453000000445",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-31",
+  "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +61,10 @@
   "sourceId": "453000000445",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 서산시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○일반형 일자리 : 만 18세 이상 장애인복지법상 등록된 미취업 장애인",
-    "신청 기간: 연말 모집공고 확인 필요"
+    "충청남도 서산시에서 장애인 일자리 사업 참여자를 모집합니다.",
+    "일반형 일자리와 복지일자리 등으로 나누어 지원합니다.",
+    "매년 연말 일자리사업 대상자 모집공고 후 우선선발 기준에 의해 대상자를 선정합니다."
   ],
   "title": "장애인 일자리 사업  안내",
-  "verifiedAt": "2026-12-31"
+  "verifiedAt": "2027-01-01"
 }

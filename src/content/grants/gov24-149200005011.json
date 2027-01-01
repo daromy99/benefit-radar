@@ -1,10 +1,10 @@
 {
   "agency": "고용노동부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,34 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "100인 이상 기업"
+  "documents": [
+    "신청서 및 증빙서류"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "100인 이상 기업",
+    "재취업지원서비스를 시행 중이거나 시행하려는 사업주(담당자)"
+  ],
+  "enrichedHash": "b2196373650a62be",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "차수별 신청으로 진행되며 1분기 중 1차 신청이 예정되어 있습니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "제도설계 컨설팅, 프로그램 개발·보급, 기업담당자 교육 등을 지원합니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "특화프로그램재취업지원서비스시행지원",
   "howToApply": [
-    "기타 온라인신청"
+    "전자 우편 접수(newstart@nosa.or.kr)"
   ],
   "id": "gov24-149200005011",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-31",
+  "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +62,10 @@
   "sourceId": "149200005011",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "고용노동부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ (지원대상) 재취업지원서비스를 시행 중이거나 시행하려는 사업주(담당자)",
-    "신청 기간: 차수별 신청(1분기 중 1차 신청 예정)"
+    "고용노동부에서 재취업지원서비스를 시행 중이거나 시행하려는 사업주를 지원합니다.",
+    "제도설계 컨설팅, 프로그램 개발·보급, 기업담당자 교육 등을 제공합니다.",
+    "신청은 차수별로 진행되며(1분기 중 1차 신청 예정) 전자 우편으로 접수합니다."
   ],
   "title": "특화프로그램(재취업지원서비스시행지원)",
-  "verifiedAt": "2026-12-31"
+  "verifiedAt": "2027-01-01"
 }

@@ -2,7 +2,7 @@
   "agency": "전북특별자치도 군산시",
   "ai": {
     "generated": true,
-    "generatedAt": "2026-12-05",
+    "generatedAt": "2027-01-01",
     "grounded": true,
     "provider": "gemini:gemini-3.5-flash-lite"
   },
@@ -20,20 +20,31 @@
   ],
   "documents": [],
   "eligibility": [
-    "신생아의 출생일 기준으로 부 또는 모가 1년 이상 군산시에 거주하고 출생일 기준 1년 이내에 신청한 신생아"
+    "신생아의 출생일 기준으로 부 또는 모가 1년 이상 군산시에 거주하는 경우",
+    "출생일 기준 1년 이내에 신청하는 경우"
   ],
-  "enrichedHash": "cb9d0017935c0127",
+  "enrichedHash": "e014aa5f1ae121f2",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "첫째아 100만원, 둘째아 200만원, 셋째아 400만원, 넷째아 600만원, 다섯째이상 1,500만원으로 지원됩니다.",
+      "q": "출산지원금은 출생순위별로 얼마씩 지원되나요?"
+    },
+    {
+      "a": "상시신청 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "출산지원금지급",
   "howToApply": [
-    "주소지 관할 주민센터 신청"
+    "방문 신청 : 주소지 관할 읍·면·동 주민센터 방문 후 출산 관련 서비스 통합처리 신청서 작성",
+    "온라인 신청 : 정부24(www.gov.kr) 접속 후 출산 관련 서비스 통합처리 신청(행복출산)"
   ],
   "id": "gov24-467000000114",
   "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-31",
+  "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -48,14 +59,14 @@
   ],
   "seriesKey": null,
   "source": "gov24",
-  "sourceHash": "cb9d0017935c0127",
+  "sourceHash": "e014aa5f1ae121f2",
   "sourceId": "467000000114",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "군산시에서 출산지원금을 지원합니다.",
-    "신생아 출생일 기준으로 부 또는 모가 1년 이상 군산시에 거주해야 합니다.",
-    "주소지 관할 주민센터에서 상시 신청할 수 있습니다."
+    "군산시에서 출산지원금을 지급하는 사업입니다.",
+    "신생아의 출생일 기준 부 또는 모가 1년 이상 군산시에 거주해야 합니다.",
+    "출생일 기준 1년 이내에 신청해야 합니다."
   ],
   "title": "출산지원금 지급",
-  "verifiedAt": "2026-12-31"
+  "verifiedAt": "2027-01-01"
 }

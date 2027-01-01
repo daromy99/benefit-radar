@@ -1,10 +1,10 @@
 {
   "agency": "농림축산식품부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,22 +17,35 @@
     "cash",
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "친환경농산물인증을 받고 사업기간(전년 11월∼10월) 중 친환경농업을 충실히 이행한 농지·농업인"
+  "documents": [
+    "직불금신청서",
+    "친환경농산물인증서(사본)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "친환경농산물인증을 받고 사업기간(전년 11월∼10월) 중 친환경농업을 충실히 이행한 농지·농업인",
+    "친환경인증 및 농업경영체등록 농업인, 법인"
+  ],
+  "enrichedHash": "692d635ac76fed55",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매년 3월입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "유기 5년(5회), 무농약 3년(3회), 유기지속(영구)입니다.",
+      "q": "지원 기간은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "공익직불친환경농업직불",
   "howToApply": [
-    "방문신청"
+    "읍면동 주민센터에 방문하거나 우편, 팩스로 신청"
   ],
   "id": "gov24-SD0000001579",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-31",
+  "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +64,10 @@
   "sourceId": "SD0000001579",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "농림축산식품부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원기간 : 유기 5년(5회), 무농약 3년(3회), 유기지속(영구)",
-    "신청 기간: 매년3월"
+    "친환경농산물인증을 받고 사업기간 동안 친환경농업을 이행한 농업인과 법인을 지원합니다.",
+    "지원기간은 유기 5년, 무농약 3년, 유기지속은 영구이며, 논과 밭의 재배 작물별로 단가가 다릅니다.",
+    "매년 3월에 직불금신청서와 친환경농산물인증서 사본을 지참하여 신청할 수 있습니다."
   ],
   "title": "(공익직불) 친환경농업직불",
-  "verifiedAt": "2026-12-31"
+  "verifiedAt": "2027-01-01"
 }

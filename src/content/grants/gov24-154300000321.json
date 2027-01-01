@@ -1,10 +1,10 @@
 {
   "agency": "농림축산식품부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,25 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "청년, 도시민 등 (예비) 귀농·귀촌인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "6ac4d29232e5d3eb",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "귀농귀촌종합센터운영",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "직접 방문하거나 인터넷 또는 전화 상담가능",
+    "귀농·귀촌 종합센터: aT센터 4층, 1899-9097"
   ],
   "id": "gov24-154300000321",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-31",
+  "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +55,10 @@
   "sourceId": "154300000321",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "농림축산식품부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 청년, 도시민 등 (예비) 귀농귀촌인에게 상담, 교육, 홍보, 협의회 운영 등",
-    "신청 기간: 접수기관 별 상이"
+    "농림축산식품부에서 주관하는 귀농귀촌종합센터 운영 사업입니다.",
+    "청년, 도시민 등 예비 귀농귀촌인에게 상담, 교육, 홍보, 협의회 운영 등을 지원합니다.",
+    "신청 기간은 접수기관 별로 상이합니다."
   ],
   "title": "귀농귀촌종합센터 운영",
-  "verifiedAt": "2026-12-31"
+  "verifiedAt": "2027-01-01"
 }

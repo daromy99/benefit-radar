@@ -1,10 +1,10 @@
 {
   "agency": "경기도 안양시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,31 +18,46 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "등본",
+    "가족관계증명서",
+    "건강보험료 납부확인서 및 자격확인서",
+    "이사비 및 중개보수 지출 증빙서류",
+    "임대차계약서 사본",
+    "지방세 세목별 미과세 증명서 등"
+  ],
   "eligibility": [
     "기간 내 안양시로 전입 또는 안양시 내에서 이사 후 전입신고 완료한 청년가구",
-    "{주민등록등본상 동거인(가족 등)이 있는 경우에도 지원 가능}",
     "19세~39세 이하",
     "세대주 및 임대차계약서 기준 임차인은 신청자 청년 본인이어야 함",
-    "소득기준 : 가구당 기준 중위소득 150% 이하",
-    "재산기준 : 신청자 청년 본인 무주택자",
-    "거주기준 : 거래금액 2억원 이하 전월세 거주",
-    "※ 거래금액 = 임차보증금 + (월세액 x 100)"
+    "소득기준: 가구당 기준 중위소득 150% 이하",
+    "재산기준: 신청자 청년 본인 무주택자",
+    "거주기준: 거래금액 2억원 이하 전월세 거주 (거래금액 = 임차보증금 + (월세액 x 100))",
+    "주민등록등본상 동거인(가족 등)이 있는 경우에도 지원 가능"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d080aa6e7ffe3c2b",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "이사비 및 중개보수비 포함하여 1인당 최대 50만원 한도내 실비 지원(생애 1회)합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "상반기 3월, 하반기 7월 예정입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청년이사비지원",
   "howToApply": [
-    "기타 온라인신청"
+    "온라인신청: 잡아바어플라이 통합접수시스템(https://www.jobaba.net/main/main.do)"
   ],
   "id": "gov24-383000000553",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-11",
-  "lifecycle": "removed",
-  "missCount": 3,
+  "lastSeenAt": "2027-01-01",
+  "lifecycle": "active",
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "unknown",
@@ -59,10 +74,10 @@
   "sourceId": "383000000553",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 안양시에서 안내하는 지원사업입니다.",
-    "지원 내용: 이사비 및 중개보수비 포함하여 1인당 최대 50만원 한도내 실비 지원(생애 1회)",
-    "신청 기간: (상반기) 3월  (하반기) 7월 예정"
+    "안양시 청년 이사비 지원 사업은 이사비와 중개보수비를 1인당 최대 50만 원 한도 내에서 실비로 지원합니다.",
+    "신청 기간은 상반기 3월, 하반기 7월로 예정되어 있습니다.",
+    "지원 대상은 안양시로 전입 또는 이사 후 전입신고를 완료한 19세에서 39세 이하의 청년 가구입니다."
   ],
   "title": "안양시 청년 이사비 지원",
-  "verifiedAt": "2026-12-11"
+  "verifiedAt": "2027-01-01"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "기후에너지환경부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,22 +17,40 @@
     "cash",
     "loan"
   ],
-  "documents": [],
-  "eligibility": [
-    "에너지이용합리화 사업을 위한 자금지원 지침에서 정하는 에너지절약형 설비(사업)"
+  "documents": [
+    "계약서",
+    "상세내역 집계표",
+    "사업자등록증",
+    "대출심사가능 사전확인서",
+    "중소기업확인서",
+    "설비별제출서류 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "에너지이용합리화 사업을 위한 자금지원 지침에서 정하는 에너지절약형 설비(사업)",
+    "융자추천 심사 결과 70점 이상인 경우"
+  ],
+  "enrichedHash": "41c7a1472b5d2eee",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "총사업비의 90% 이내 융자지원이 가능하며, 중소기업은 100% 이내까지 지원됩니다.",
+      "q": "얼마나 융자를 받을 수 있나요?"
+    },
+    {
+      "a": "매월 첫째 주에 신청하실 수 있습니다.",
+      "q": "신청은 언제 할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "에너지절약시설설치융자지원",
   "howToApply": [
-    "기타 온라인신청"
+    "자금 신청자의 공인인증서를 이용하여 한국에너지공단 자금신청 홈페이지 접속",
+    "매월 첫째 주에 신청 진행"
   ],
   "id": "gov24-SD0000002244",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-31",
+  "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +69,10 @@
   "sourceId": "SD0000002244",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "기후에너지환경부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 총사업비의 90% 이내 융자지원(중소기업은 100% 이내)",
-    "신청 기간: 매월 첫째주 신청"
+    "기후에너지환경부에서 에너지 절약시설 설치 융자를 지원합니다.",
+    "총사업비의 90% 이내(중소기업은 100% 이내)로 융자를 지원합니다.",
+    "신청은 매월 첫째 주에 한국에너지공단 자금신청 홈페이지를 통해 가능합니다."
   ],
   "title": "에너지 절약시설 설치 융자 지원",
-  "verifiedAt": "2026-12-31"
+  "verifiedAt": "2027-01-01"
 }

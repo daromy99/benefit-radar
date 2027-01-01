@@ -1,10 +1,10 @@
 {
   "agency": "경기도 의왕시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,33 @@
   ],
   "documents": [],
   "eligibility": [
-    "고혈압, 당뇨병, 이상지질혈증 등 만성질환자 중 만성질환자 교육(고혈압, 당뇨교실) 에 참여하여 1기 4회 모두 참석한 대상자"
+    "고혈압, 당뇨병, 이상지질혈증 등 만성질환자",
+    "만성질환자 교육(고혈압, 당뇨교실)에 참여하여 1기 4회 모두 참석한 대상자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "51d14b0a58c5fbd9",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "교육 수료 후 발급 가능합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "해당없음입니다.",
+      "q": "구비서류가 따로 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "안과정밀검진지원",
   "howToApply": [
-    "방문신청"
+    "관할 보건소 방문",
+    "보건소에서 운영하는 만성질환자 교육 참여 및 수료",
+    "교육 수료 후 보건소에서 무료 검사 쿠폰 지급받기",
+    "협약된 관내 안과 의료기관 방문하여 무료 검진 및 진료 받기"
   ],
   "id": "gov24-403000000108",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-31",
+  "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +63,10 @@
   "sourceId": "403000000108",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 의왕시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 만성질환 합병증 예방(고혈압, 당뇨, 고지혈증 등) 을 위해 관내 안과 의료기관과 연계하여 안과 정밀검진 실시",
-    "신청 기간: 교육 수료 후 발급"
+    "경기도 의왕시에서 만성질환 합병증 예방을 위한 안과 정밀 검진을 지원합니다.",
+    "고혈압, 당뇨병, 이상지질혈증 등 만성질환자 교육에 참여하여 1기 4회 모두 참석한 대상자가 신청할 수 있습니다.",
+    "보건소를 방문하여 교육 수료 후 무료 검사 쿠폰을 발급받아 협약된 관내 안과에서 검진을 받을 수 있습니다."
   ],
   "title": "안과 정밀 검진 지원",
-  "verifiedAt": "2026-12-31"
+  "verifiedAt": "2027-01-01"
 }

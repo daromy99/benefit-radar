@@ -1,10 +1,10 @@
 {
   "agency": "보건복지부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,33 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
-  "eligibility": [
-    "만 65세 이상 노인으로 소득 인정액이 선정기준액(보건복지부 장관이 매년 결정·고시하는 금액) 이하인 자",
-    "대상자 : 만 65세 이상 노인인구의 70% 수준"
+  "documents": [
+    "신분증",
+    "사회복지서비스 및 급여 제공(변경) 신청서",
+    "소득·재산 신고서",
+    "금융 정보 등(금융, 신용, 보험정보) 제공 동의서(본인, 배우자)",
+    "통장 사본"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "eligibility": [
+    "만 65세 이상 노인으로 소득 인정액이 선정기준액 이하인 자",
+    "2026년도 선정기준액: 단독 가구 247만 원, 부부 가구 395.2만 원"
+  ],
+  "enrichedHash": "8fc086561b89044d",
+  "exclusions": [
+    "공무원연금, 사립학교교직원연금, 군인연금, 별정우체국직원연금의 수급권자 및 배우자는 원칙적으로 제외 대상 (단, 퇴직일시금 수령자 및 퇴직유족(연금) 일시금 수령 후 5년 경과자 등 일부 예외 있음)"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "기초연금",
   "howToApply": [
-    "직접입력"
+    "읍면동 행정복지센터(주민센터) 방문",
+    "국민연금공단지사 방문",
+    "복지로 온라인 신청"
   ],
   "id": "gov24-SSE000000170",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-31",
+  "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +63,10 @@
   "sourceId": "SSE000000170",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "보건복지부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 단독가구 최고 349,700원(2026년)",
-    "신청 기간: 만 65세 생일이 속하는 달의 1개월 전부터 신청 가능"
+    "보건복지부에서 만 65세 이상 노인을 대상으로 기초연금을 지원합니다.",
+    "2026년 기준 단독가구 최고 349,700원, 부부가구 최고 559,520원을 지원합니다.",
+    "만 65세 생일이 속하는 달의 1개월 전부터 신청할 수 있습니다."
   ],
   "title": "기초연금",
-  "verifiedAt": "2026-12-31"
+  "verifiedAt": "2027-01-01"
 }

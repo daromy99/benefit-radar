@@ -1,10 +1,10 @@
 {
   "agency": "경기도 군포시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,27 +19,31 @@
     "cash",
     "loan"
   ],
-  "documents": [],
-  "eligibility": [
-    "장기연체자 학자금상환 지원",
-    "군포시에 1년 이상 주민등록을 두고 계속 거주중인 만19세 – 만39세 청년",
-    "분활상환약정 1년 이상 유지하고 약정금액의 50%이상을 상환한 장기연체자 중 가구소득인정액이 기준중위소득 150% 이하인 자",
-    "※ 장기연체채권 보유여부 등은 한국장학재단에서 별도심사"
+  "documents": [
+    "지원 신청서(시스템 입력)",
+    "개인정보 수집․이용 및 제3자 제공․조회 동의서(시스템 입력)",
+    "주민등록초본(공고일 이후 발급본, 최근 5년 이내 주소변동사항 포함)",
+    "건강보험료납부확인서(국민건강보험공단 발급)",
+    "건강보험 자격확인서(피부양자인 경우 부양자의 서류 추가 제출)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "군포시에 1년 이상 주민등록을 두고 계속 거주 중인 만19세 – 만39세 청년",
+    "분할상환약정 1년 이상 유지하고 약정금액의 50% 이상을 상환한 장기연체자 중 가구소득인정액이 기준중위소득 150% 이하인 자"
+  ],
+  "enrichedHash": "adb3c5d013b45a9f",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청년학자금대출장기연체자학자금상환지원",
   "howToApply": [
-    "기타 온라인신청"
+    "일자리지원사업 통합접수시스템 온라인 접수(https://apply.jobaba.net)"
   ],
   "id": "gov24-402000000146",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-01",
-  "lifecycle": "removed",
-  "missCount": 3,
+  "lastSeenAt": "2027-01-01",
+  "lifecycle": "active",
+  "missCount": 0,
   "period": {
     "endDate": null,
     "kind": "unknown",
@@ -56,10 +60,10 @@
   "sourceId": "402000000146",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 군포시에서 안내하는 지원사업입니다.",
-    "지원 내용: ❍ 사 업 명: 청년 학자금대출 장기연체자 지원사업",
-    "신청 기간: 2026년 상반기 예정"
+    "군포시는 부실채무를 꾸준히 변제한 청년의 경제적 재기를 위한 학자금 조기 상환을 지원합니다.",
+    "채무액 범위 내에서 최대 100만 원의 학자금 대출 원리금 일부를 시에서 한국장학재단으로 교부합니다.",
+    "2026년 상반기에 공개모집으로 진행될 예정입니다."
   ],
   "title": "청년 학자금대출 장기연체자 학자금상환 지원",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2027-01-01"
 }

@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 남원시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,37 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "70세이상 남원시에 주소를 둔 노인"
+  "documents": [
+    "신청서",
+    "개인정보동의서 작성",
+    "신분증 지참"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "70세 이상 노인",
+    "남원시에 주소를 둔 노인"
+  ],
+  "enrichedHash": "b2ee26968661840f",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "1회 지원액 7,000원, 분기별 21,000원 지원, 연 84,000원이 지원됩니다.",
+      "q": "얼마나 지원받을 수 있나요?"
+    },
+    {
+      "a": "분기별로 신청하실 수 있습니다.",
+      "q": "언제 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "노인목욕비지원",
   "howToApply": [
-    "방문신청"
+    "주민센터 방문",
+    "신분증 지참 후 읍면동 행정복지센터 신청"
   ],
   "id": "gov24-470000000109",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-31",
+  "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -52,10 +67,10 @@
   "sourceId": "470000000109",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 남원시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 남원시에 주소를 둔 70세이상 노인에게 어르신 목욕비 바우처카드 지급(1회 지원액 7,000원, 분기별 21,000원 지원, 연84,000원 지원)",
-    "신청 기간: 분기별 신청"
+    "남원시에 주소를 둔 70세 이상 노인을 대상으로 어르신 목욕비 바우처카드를 지급합니다.",
+    "1회 7,000원, 분기별 21,000원, 연간 최대 84,000원을 지원합니다.",
+    "분기별로 신청 가능하며 신분증을 지참하여 읍면동 행정복지센터에 방문하여 신청할 수 있습니다."
   ],
   "title": "남원시 노인 목욕비 지원",
-  "verifiedAt": "2026-12-31"
+  "verifiedAt": "2027-01-01"
 }

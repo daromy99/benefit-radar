@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 노원구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,18 +20,27 @@
   "eligibility": [
     "다문화에 대한 관심을 갖고 있는 노원구 주민"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "19e76424a8e11d95",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "사업추진 기간에 따라 신청 시기가 상이합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "노원구가족센터(02-979-3501)로 문의하시면 됩니다.",
+      "q": "어디로 문의해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "다문화이해교육제공",
   "howToApply": [
-    "직접입력"
+    "사업추진 기간에 따라 신청시기가 상이하므로 노원구가족센터(02-979-3501)로 문의"
   ],
   "id": "gov24-310000000124",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-31",
+  "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +59,10 @@
   "sourceId": "310000000124",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 노원구에서 안내하는 지원사업입니다.",
-    "지원 내용: 1. 문화 소개지 발간(온라인)",
-    "신청 기간: 사업추진 기간에 따라 신청시기 상이"
+    "서울특별시 노원구에서 다문화 이해 교육 제공 사업을 추진합니다.",
+    "다문화에 대한 관심을 갖고 있는 노원구 주민을 대상으로 합니다.",
+    "온라인 문화 소개지 발간 및 다문화 인식개선 교육을 지원합니다."
   ],
   "title": "다문화 이해 교육 제공",
-  "verifiedAt": "2026-12-31"
+  "verifiedAt": "2027-01-01"
 }

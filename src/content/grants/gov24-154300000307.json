@@ -1,10 +1,10 @@
 {
   "agency": "농림축산식품부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,25 +16,30 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "(단계별 농업교육) 기초정착 초기 단계 결혼이민여성, 심화기초교육 수료 결혼이민여성",
-    "(1:1맞춤형 농업교육) 전문적으로 작물별 재배농법 습득 희망 결혼이민여성",
-    "(다문화가족 농촌정착지원) 현장과정결혼이민 여성 및 가족, 지역주민, 미래세대캠프다문화가정 청소년, 농촌지역 청소년",
-    "(농외소득창출(자격증)) 농촌정착 및 소득창출을 희망하는 결혼이민여성"
+  "documents": [
+    "각 과정별 참가신청서",
+    "개인정보 수집,이용,제공 동의서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "기초정착 초기 단계 결혼이민여성",
+    "심화기초교육 수료 결혼이민여성",
+    "전문적으로 작물별 재배농법 습득 희망 결혼이민여성",
+    "현장과정결혼이민 여성 및 가족, 지역주민, 미래세대캠프다문화가정 청소년, 농촌지역 청소년",
+    "농촌정착 및 소득창출을 희망하는 결혼이민여성"
+  ],
+  "enrichedHash": "c779ff41838129e7",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "결혼이민여성농업교육지원",
   "howToApply": [
-    "방문신청"
+    "참가신청서를 작성합니다.",
+    "거주지 인근 지역농협에 제출합니다."
   ],
   "id": "gov24-154300000307",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-31",
+  "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +58,10 @@
   "sourceId": "154300000307",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "농림축산식품부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ (단계별 농업교육) 결혼이민여성 정착 단계별 기초·심화 과정 구분 운영",
-    "신청 기간: 교육과정별 교육생 모집 일정 다름"
+    "농림축산식품부에서 결혼이민여성을 위한 농업교육을 지원합니다.",
+    "정착 단계별 맞춤형 농업교육, 1:1 맞춤형 농업교육, 다문화가족 농촌정착지원, 농외소득창출 자격증 취득 과정을 운영합니다.",
+    "교육과정별 모집 일정은 다를 수 있으며, 선발위원회 심사를 거쳐 선정됩니다."
   ],
   "title": "결혼이민여성 농업교육 지원",
-  "verifiedAt": "2026-12-31"
+  "verifiedAt": "2027-01-01"
 }

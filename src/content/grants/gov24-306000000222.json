@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 중랑구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,22 +19,37 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "30세이상 중랑구민, 중랑구 관내사업자 및 재직자"
+  "documents": [
+    "교육 시작 시 본인확인용 신분증",
+    "관내 사업자 및 재직자임을 증명할 수 있는 서류"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "30세 이상 중랑구민",
+    "중랑구 관내사업자",
+    "재직자"
+  ],
+  "enrichedHash": "035979acf0482e38",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "수강료는 무료이며 교재비는 별도입니다.",
+      "q": "수강료가 유료인가요?"
+    },
+    {
+      "a": "매월 25일 이후 2~3일 접수 기간입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "구민정보화교육",
   "howToApply": [
-    "기타 온라인신청"
+    "인터넷접수: 구청 홈페이지(www.jungnang.go.kr) 접속 후 구민참여-구민청-구민정보화교육 '교육과정안내/신청'에서 접수",
+    "전화접수: 02-2094-0579 (기초반만 전화접수 가능)"
   ],
   "id": "gov24-306000000222",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-31",
+  "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +68,10 @@
   "sourceId": "306000000222",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 중랑구에서 안내하는 지원사업입니다.",
-    "지원 내용: 구민의 정보화 격차 해소 및 디지털역량 강화를 위한 교육 기회를 제공하여 실생활에 도움이 될 수 있도록 지원합니다.",
-    "신청 기간: 매월 25일 이후 2~3일 접수 기간"
+    "구민의 정보화 격차 해소와 디지털역량 강화를 위해 정보화교육을 지원합니다.",
+    "30세 이상 중랑구민과 중랑구 관내 사업자 및 재직자를 대상으로 합니다.",
+    "수강료는 무료이며 교재비는 별도이고, 매월 25일 이후 2~3일간 접수합니다."
   ],
   "title": "구민 정보화교육",
-  "verifiedAt": "2026-12-31"
+  "verifiedAt": "2027-01-01"
 }

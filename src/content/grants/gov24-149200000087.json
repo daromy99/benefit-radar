@@ -1,10 +1,10 @@
 {
   "agency": "고용노동부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -21,20 +21,26 @@
   "documents": [],
   "eligibility": [
     "신규설립 사업장 등 상시근로자 30인 미만 사업장",
-    "단, 사업주가 자율점검 지원을 신청한 경우 100인 미만 사업장"
+    "사업주가 자율점검 지원을 신청한 경우 100인 미만 사업장"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "ee596d62f01dd0cf",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "접수기관 별로 상이하며, 실시 시기는 3 ~ 10월(예정)입니다. 고용노동부 홈페이지에서 '근로조건 자율개선 지원사업'으로 검색하여 공고를 참조하시기 바랍니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "근로조건자율개선지원사업",
   "howToApply": [
-    "방문신청||직접입력"
+    "지방고용노동관서(노동기준조사과) 근로조건 자율개선 지원사업 담당자에 신청",
+    "별도 신청서류 없음"
   ],
   "id": "gov24-149200000087",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-31",
+  "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +59,10 @@
   "sourceId": "149200000087",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "고용노동부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 근로기준법 등 3개 법률 10개 조항 집중점검(최저임금 준수, 서면근로계약서 체결, 임금체불에 대한 점검 등)을 통한 자율개선을 지원",
-    "신청 기간: 접수기관 별 상이"
+    "고용노동부에서 상시근로자 30인 미만 등의 사업장을 대상으로 근로조건 자율개선 지원사업을 실시합니다.",
+    "최저임금 준수, 서면근로계약서 체결, 임금체불 등 3개 법률 10개 조항에 대한 집중점검을 통한 자율개선을 지원합니다.",
+    "신청 기간은 접수기관 별로 상이하며, 3월부터 10월 사이에 실시될 예정입니다."
   ],
   "title": "근로조건 자율개선 지원사업",
-  "verifiedAt": "2026-12-31"
+  "verifiedAt": "2027-01-01"
 }

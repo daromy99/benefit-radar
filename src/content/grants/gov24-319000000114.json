@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 동작구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,24 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "할인된 비용으로 상품권을 구매하는 간접 혜택"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e03a5aead9422645",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역화폐동작사랑상품권",
   "howToApply": [
-    "직접입력"
+    "동작사랑상품권 구매 시 자동 연계되며, 개인별 별도 신청절차 없음"
   ],
   "id": "gov24-319000000114",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-31",
+  "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +52,10 @@
   "sourceId": "319000000114",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 동작구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 할인판매된 동작사랑상품권의 할인비용 보전",
-    "신청 기간: 동작사랑상품권 발행시기에 따라 상이"
+    "동작사랑상품권 발행시기에 따라 상이한 일정으로 진행됩니다.",
+    "할인판매된 동작사랑상품권의 할인비용을 보전합니다.",
+    "할인된 비용으로 상품권을 구매하는 간접 혜택을 제공합니다."
   ],
   "title": "지역화폐(동작사랑상품권)",
-  "verifiedAt": "2026-12-31"
+  "verifiedAt": "2027-01-01"
 }

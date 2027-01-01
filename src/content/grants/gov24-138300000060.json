@@ -1,10 +1,10 @@
 {
   "agency": "성평등가족부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,23 +18,29 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "결혼이민자, 중도입국자녀 등",
-    "※ 센터별 동일 교육과정 강좌 중복 수강 불가"
+  "documents": [
+    "다문화 가족지원센터 서비스 개인 정보 수집ㆍ이용 동의서",
+    "다문화 가족지원센터 서비스 개인 정보 제3자 제공 동의서",
+    "회원 등록 신청서",
+    "프로그램 신청서",
+    "주민등록등본(결혼이민자가 또는 귀화자가 등본 상 기재) 또는 가족관계증명서와 외국인 등록증 사본 또는 가족관계증명서와 여권사본 중 택 1"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "결혼이민자",
+    "중도입국자녀 등"
+  ],
+  "enrichedHash": "7dd97716fb6262ad",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "결혼이민자역량강화지원",
   "howToApply": [
-    "방문신청"
+    "다문화가족지원센터를 방문하여 신청"
   ],
   "id": "gov24-138300000060",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-31",
+  "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +59,10 @@
   "sourceId": "138300000060",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "성평등가족부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 결혼이민자 역량강화지원 교육과정",
-    "신청 기간: 접수기관 별 상이"
+    "결혼이민자와 중도입국자녀 등을 위한 역량강화지원 교육과정이 운영됩니다.",
+    "실생활에 유용한 7개 과정의 한국어 교육으로 구성되어 있습니다.",
+    "접수 기간은 접수기관 별로 다릅니다."
   ],
   "title": "결혼이민자 역량강화지원",
-  "verifiedAt": "2026-12-31"
+  "verifiedAt": "2027-01-01"
 }

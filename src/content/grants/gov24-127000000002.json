@@ -1,10 +1,10 @@
 {
   "agency": "법무부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,36 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "수급자 증명서",
+    "장애인 등록증",
+    "취약계층별 확인서 등 지원 대상 취약계층에 해당함을 증명할 수 있는 서류"
+  ],
   "eligibility": [
     "기초생활수급자, 장애인, 범죄피해자 등 사회적, 경제적 취약계층"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "c56ddbc48fd44bd8",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "접수기관 별 상이합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "맞춤형 법률상담, 법률문서 작성 조력, 유관기관 연계, 법교육 등 1차 무료 법률서비스를 제공합니다.",
+      "q": "어떤 서비스를 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "취약계층무료법률서비스제공법률홈닥터변호사",
   "howToApply": [
-    "기타 온라인신청"
+    "법률홈닥터 홈페이지에서 지역별 법률홈닥터 상담 전화번호 검색",
+    "해당 기관 전화 예약 후 전화 및 방문 상담 진행"
   ],
   "id": "gov24-127000000002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-31",
+  "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +64,10 @@
   "sourceId": "127000000002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "법무부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○법무부가 변호사 자격자를 법률홈닥터로 채용, 지방자치단체․사회복지협의회 등에 배치하여 기초생활수급자, 장애인, 범죄피해자 등 취약계층을 대상으로 출장, 방문 상담 등 ‘찾아가는 법률서비스’ 제공",
-    "신청 기간: 접수기관 별 상이"
+    "법무부가 채용한 변호사(법률홈닥터)가 지자체 등에 배치되어 취약계층에게 찾아가는 법률서비스를 무료로 제공합니다.",
+    "기초생활수급자, 장애인, 범죄피해자 등 사회적·경제적 취약계층을 대상으로 합니다.",
+    "맞춤형 법률상담, 법률문서 작성 조력, 유관기관 연계, 법교육 등의 1차 법률서비스를 지원합니다."
   ],
   "title": "취약계층 무료 법률서비스 제공(법률홈닥터 변호사)",
-  "verifiedAt": "2026-12-31"
+  "verifiedAt": "2027-01-01"
 }

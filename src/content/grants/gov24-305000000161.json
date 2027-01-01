@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 동대문구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,33 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "❍ 장애인 및 예비장애인",
-    "뇌병변장애 및 지체장애 우선"
+  "documents": [
+    "문의"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "장애인 및 예비장애인 (뇌병변장애 및 지체장애 우선)"
+  ],
+  "enrichedHash": "c003a3a6560bc903",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "접수기관 별 상이합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "로봇재활 운동교실 운영, 장애인 복지관 대여 및 재활서비스, 가정대여 및 찾아가는 로봇재활 서비스 등이 제공됩니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인로봇재활시범사업",
   "howToApply": [
-    "방문신청||직접입력"
+    "방문 및 전화 접수 (02)2127-5185)"
   ],
   "id": "gov24-305000000161",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-31",
+  "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -51,10 +61,10 @@
   "sourceId": "305000000161",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 동대문구에서 안내하는 지원사업입니다.",
-    "지원 내용: ❍ 로봇재활 운동교실 운영",
-    "신청 기간: 접수기관 별 상이"
+    "장애인 및 예비장애인을 대상으로 로봇재활 운동교실이 운영됩니다.",
+    "장애인 복지관 대여 및 가정대여, 찾아가는 로봇재활 서비스가 제공됩니다.",
+    "신청 기간은 접수기관 별로 상이하며 방문 및 전화로 접수할 수 있습니다."
   ],
   "title": "장애인 로봇재활 시범사업",
-  "verifiedAt": "2026-12-31"
+  "verifiedAt": "2027-01-01"
 }

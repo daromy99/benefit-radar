@@ -1,10 +1,10 @@
 {
   "agency": "농림축산식품부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -17,25 +17,28 @@
     "cash",
     "loan"
   ],
-  "documents": [],
-  "eligibility": [
-    "과원 매도, 임대 대상자",
-    "비농가, 전업(轉業). 은퇴 또는 과원 규모를 축소하는 농가, 비농업 법인 등",
-    "과원 매입, 임차대상자",
-    "과수 전업농육성대상자, 20·30세대 농지 지원 대상자, 과수를 주 작목으로 설립된 법인 등"
+  "documents": [
+    "사업 신청서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "과원 매도, 임대 대상자: 비농가, 전업, 은퇴 또는 과원 규모를 축소하는 농가, 비농업 법인 등",
+    "과원 매입, 임차대상자: 과수 전업농육성대상자, 20·30세대 농지 지원 대상자, 과수를 주 작목으로 설립된 법인 등",
+    "과수전업농육성대상자로 등록된 자로서 사업시행 연도 1월 1일 현재 만 64세 이하이고 과원 경영규모가 0.3ha(시설의 경우 0.1ha)이상인 자",
+    "과수를 주작목으로 하여 설립된 농업법인 중 직접 경작하고 있는 과원이 영농조합법인은 3ha 이상, 농업회사법인은 5ha 이상인 자"
+  ],
+  "enrichedHash": "4ffa87b9c9240a7b",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "과원규모화",
   "howToApply": [
-    "방문신청"
+    "농어촌 지사 방문하여 사업 신청서 제출",
+    "사업 신청 기간 동안 한국농어촌공사 지사에 신청"
   ],
   "id": "gov24-SD0000010100",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-31",
+  "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +57,10 @@
   "sourceId": "SD0000010100",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "농림축산식품부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 과원 매매사업",
-    "신청 기간: 접수기관 별 상이"
+    "농림축산식품부의 과원규모화 사업은 과원 매매와 임대차를 지원합니다.",
+    "신청 기간은 접수기관 별로 다릅니다.",
+    "한국농어촌공사 지사에 방문하여 신청할 수 있습니다."
   ],
   "title": "과원규모화",
-  "verifiedAt": "2026-12-31"
+  "verifiedAt": "2027-01-01"
 }

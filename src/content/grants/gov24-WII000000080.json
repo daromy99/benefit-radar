@@ -1,10 +1,10 @@
 {
   "agency": "통일부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,23 +19,31 @@
     "cash",
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "교육지원 신청서(교육지원 대상자 증명서)",
+    "학력인정증명서류",
+    "재적 사실 및 성적 증명서"
+  ],
   "eligibility": [
-    "지원 대상",
+    "북향민",
     "북향민 자녀(북한 출생, 제3국 출생, 국내 출생 포함)"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "enrichedHash": "6a5f7575ff96dd40",
+  "exclusions": [
+    "국내에서 4년제 대학 이상을 졸업한 자 (사립교육기관 지원 제한)",
+    "직전 학기 평균 성적이 100점 만점 중 0점 또는 연속 2회 70점(C 학점) 미만인 사람 (사립교육기관 지원 제한)"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "북향민자녀교육지원",
   "howToApply": [
-    "방문신청"
+    "초중고등학교 및 국공립대는 북향민 자녀가 교육지원 대상자 증명서를 학교에 제출하여 학교 자체 면제 처리",
+    "사립대는 북향민 자녀가 교육지원 대상자 증명서를 학교에 제출하면 학교가 북한이탈주민지원재단에 재학 사실 및 성적 통보 후 재단이 보조금 교부"
   ],
   "id": "gov24-WII000000080",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-31",
+  "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +62,10 @@
   "sourceId": "WII000000080",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "통일부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원 대상 ",
-    "신청 기간: 대학 등에 최초로 신입학 또는 편입한 날부터 6년의 범위"
+    "통일부에서 북향민 및 북향민 자녀의 교육 지원을 실시합니다.",
+    "중·고등학교 및 대학 과정에 따라 입학금, 수업료 등이 면제 또는 보조됩니다.",
+    "신청은 교육지원 대상자 증명서를 학교에 제출하여 진행할 수 있습니다."
   ],
   "title": "북향민 자녀 교육 지원",
-  "verifiedAt": "2026-12-31"
+  "verifiedAt": "2027-01-01"
 }

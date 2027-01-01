@@ -1,10 +1,10 @@
 {
   "agency": "경기도 하남시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,24 +18,26 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "85세이상 하남시민",
-    "2026년 상반기 대상 4,249명",
-    "2026년 11월 기준 등록가맹업소 107개소"
+  "documents": [
+    "사업이용신청자: 신분증",
+    "가맹업소신청자(사업자): 신분증, 사업자등록증, 농협 통장사본"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "85세 이상 하남시민"
+  ],
+  "enrichedHash": "5f00fb9119b1e4aa",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "어르신이미용비및목욕비지원",
   "howToApply": [
-    "방문신청"
+    "주민센터: 거주지 관할 동 행정복지센터에 직접 또는 대리 방문하여 신청",
+    "온라인 신청(가맹업소): 담당자 메일로 서류 송부 (031-790-5773으로 유선연락 요망)"
   ],
   "id": "gov24-404000000117",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-31",
+  "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +56,10 @@
   "sourceId": "404000000117",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 하남시에서 안내하는 지원사업입니다.",
-    "지원 내용: 85세이상 하남시 거주 어르신에게 관내 가맹업소(이미용업소 및 목욕탕)에서 이용 가능한 바우처 카드(반기별4만원) 지급",
-    "신청 기간: 사용기한과 동일(1월 10일 ~ 12월 25일)"
+    "경기도 하남시는 85세 이상 거주 어르신에게 관내 가맹업소에서 이용 가능한 바우처 카드를 지급합니다.",
+    "바우처 카드는 반기별 4만 원이 지원되며, 사용기한은 1월 10일부터 12월 25일까지입니다.",
+    "신청은 거주지 관할 동 행정복지센터에 방문하여 신분증 등을 지참하여 진행할 수 있습니다."
   ],
   "title": "어르신 이·미용비 및 목욕비 지원",
-  "verifiedAt": "2026-12-31"
+  "verifiedAt": "2027-01-01"
 }

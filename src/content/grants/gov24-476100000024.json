@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 임실군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,21 +20,30 @@
   ],
   "documents": [],
   "eligibility": [
-    "임실군에 주민등록을 두고 거주하는 65세 이상 주민 중 작은목욕탕을 이용하기 어려운 분",
-    "(임실읍, 운암(광석, 학암, 선거, 월면, 지천), 신평(창인, 대리), 성수, 관촌, 오수, 지사 대상)"
+    "임실군에 주민등록을 두고 거주하는 65세 이상 주민",
+    "작은목욕탕을 이용하기 어려운 분 (임실읍, 운암면(광석, 학암, 선거, 월면, 지천), 신평면(창인, 대리), 성수면, 관촌면, 오수면, 지사면 대상)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "13d01f5aa4088c26",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "해당 서비스는 신청없이 자격대상자에게 자동적으로 제공됩니다.",
+      "q": "어떻게 신청하나요?"
+    },
+    {
+      "a": "작은목욕탕을 이용하기 어려운 주민에게 목욕비(쿠폰) 연 13매(1매당 5천원)를 지원합니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "노인목욕비지원",
   "howToApply": [
-    "신청불필요"
+    "해당 서비스는 신청없이 자격대상자에게 자동적으로 제공됩니다."
   ],
   "id": "gov24-476100000024",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-31",
+  "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +62,10 @@
   "sourceId": "476100000024",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 임실군에서 안내하는 지원사업입니다.",
-    "지원 내용: 작은목욕탕을 이용하기 어려운 주민에게 목욕비(쿠폰) 연 13매 지원(1매당 5천원)",
-    "신청 기간: 상반기, 하반기 1회 지급"
+    "임실군에 거주하는 65세 이상 주민 중 작은목욕탕을 이용하기 어려운 분을 대상으로 목욕비를 지원합니다.",
+    "목욕비는 연 13매의 쿠폰으로 지원되며 1매당 5천원입니다.",
+    "해당 서비스는 별도의 신청 없이 자격대상자에게 자동적으로 제공됩니다."
   ],
   "title": "노인 목욕비 지원",
-  "verifiedAt": "2026-12-31"
+  "verifiedAt": "2027-01-01"
 }

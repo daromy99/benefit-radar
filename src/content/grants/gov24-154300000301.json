@@ -1,10 +1,10 @@
 {
   "agency": "농림축산식품부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,31 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "전략작물산업화지원 인정기준, 사업 지원자격 및 요건 등을 충족한 농업법인, 농협조직, 협동조합"
+  "documents": [
+    "신청서",
+    "세부사업계획서",
+    "법인등기부등본",
+    "결산재무제표",
+    "지방세납입증명서 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "전략작물산업화지원 인정기준, 사업 지원자격 및 요건 등을 충족한 농업법인, 농협조직, 협동조합",
+    "단계별 선정절차에 따라 평가를 통과한 공동경영체"
+  ],
+  "enrichedHash": "ba43c909406b3fdb",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "전략작물산업화",
   "howToApply": [
-    "방문신청"
+    "전년도 3월말까지 시군구 신청",
+    "지자체를 통하여 5월말 제출(농식품부)",
+    "해당 시·군 담당부서 방문 및 등기"
   ],
   "id": "gov24-154300000301",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-31",
+  "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +59,10 @@
   "sourceId": "154300000301",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "농림축산식품부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ (교육·컨설팅) 경영체당 총사업비 3천만원이내",
-    "신청 기간: 전년도 3월말까지(시군구 신청), 지자체를 통하여 5월말 제출(농식품부)"
+    "농림축산식품부에서 전략작물산업화 사업을 지원합니다.",
+    "교육·컨설팅, 시설·장비, 사업다각화, 국산콩가공산업 등을 지원합니다.",
+    "지자체를 통해 신청할 수 있습니다."
   ],
   "title": "전략작물산업화",
-  "verifiedAt": "2026-12-31"
+  "verifiedAt": "2027-01-01"
 }

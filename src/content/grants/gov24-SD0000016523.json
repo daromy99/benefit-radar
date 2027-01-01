@@ -1,10 +1,10 @@
 {
   "agency": "산업통상부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,22 +19,47 @@
     "cash",
     "loan"
   ],
-  "documents": [],
-  "eligibility": [
-    "LPG충전사업자, LPG판매사업자, 집단공급사업자, 가스용품 및 용기 등 제조사업자, 수입사, 도시가스사업자, 전문검사기관"
+  "documents": [
+    "자금 추천서",
+    "자금 사용내역서",
+    "사업자등록증",
+    "세금계산서",
+    "계약금 납입영수증",
+    "계약서 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "LPG충전사업자",
+    "LPG판매사업자",
+    "집단공급사업자",
+    "가스용품 및 용기 등 제조사업자",
+    "수입사",
+    "도시가스사업자",
+    "전문검사기관",
+    "소상공인, 중소·중견·대기업 등 대출을 받고자 하는 자"
+  ],
+  "enrichedHash": "cc63812f0f8e69dd",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매년 사업공고 후 신청합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "가스 유통구조 개선 사업입니다.",
+      "q": "지원 내용은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "가스안전관리자금융자지원",
   "howToApply": [
-    "방문신청"
+    "추천기관(한국도시가스협회 등 6개 기관)에서 대출추천 받기",
+    "대출취급기관(전국 15개 시중은행)에 대출 신청",
+    "오프라인(우편, 이메일 등) 접수"
   ],
   "id": "gov24-SD0000016523",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-31",
+  "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -53,10 +78,10 @@
   "sourceId": "SD0000016523",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "산업통상부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 가스 유통구조 개선 사업",
-    "신청 기간: 매년 사업공고 후 신청"
+    "산업통상부에서 가스안전 관리자금 융자 지원 사업을 안내하고 있습니다.",
+    "가스 유통구조 개선 사업을 대상으로 자금을 융자 지원합니다.",
+    "추천기관에서 대출추천을 받아 대출취급기관에 신청할 수 있습니다."
   ],
   "title": "가스안전 관리자금 융자 지원",
-  "verifiedAt": "2026-12-31"
+  "verifiedAt": "2027-01-01"
 }

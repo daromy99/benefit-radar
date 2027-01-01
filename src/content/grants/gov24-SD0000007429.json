@@ -1,10 +1,10 @@
 {
   "agency": "중소벤처기업부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,23 +19,37 @@
     "cash",
     "loan"
   ],
-  "documents": [],
+  "documents": [
+    "신청서",
+    "사업자등록증 등"
+  ],
   "eligibility": [
     "「소상공인 기본법」에 따른 소상공인",
-    "※ 단, 소상공인 정책자금 융자공고에 따른 융자제외업종은 지원 불가"
+    "매출, 사업성 등을 고려하여 종합적으로 평가"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "enrichedHash": "d21dfe5477916f6e",
+  "exclusions": [
+    "소상공인 정책자금 융자공고에 따른 융자제외업종"
+  ],
+  "faq": [
+    {
+      "a": "자금별로 상이합니다.",
+      "q": "신청기간은 언제인가요?"
+    },
+    {
+      "a": "직접대출의 경우 지역별 소상공인 지원센터에 방문 접수 또는 온라인 신청 후 소상공인시장진흥공단에서 대출 심사 및 실행을 진행하며, 대리대출의 경우 지원센터 신청 후 '지원 대상 확인서'를 발급받아 금융기관 또는 신용보증 기관을 거쳐 대출을 실행합니다.",
+      "q": "신청 방법은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "소상공인정책자금융자지원일반경영안정자금특별경영안정자금성장기반자금등",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "지역별 소상공인 지원센터에 방문 접수 또는 온라인 신청"
   ],
   "id": "gov24-SD0000007429",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-31",
+  "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -54,10 +68,10 @@
   "sourceId": "SD0000007429",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "중소벤처기업부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 정책목적에 따라 일반경영안정자금, 특별경영안정자금, 성장기반자금 등 지원",
-    "신청 기간: 자금별 상이"
+    "중소벤처기업부는 소상공인을 대상으로 정책자금 융자를 지원합니다.",
+    "일반경영안정자금, 특별경영안정자금, 성장기반자금 등이 목적에 따라 지원됩니다.",
+    "신청기간은 자금별로 상이합니다."
   ],
   "title": "소상공인 정책자금 융자 지원(일반경영안정자금, 특별경영안정자금, 성장기반자금 등)",
-  "verifiedAt": "2026-12-31"
+  "verifiedAt": "2027-01-01"
 }

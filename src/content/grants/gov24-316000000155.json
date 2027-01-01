@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 구로구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,34 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "관내 증빙 서류"
+  ],
   "eligibility": [
     "구로구 관내 초등학생"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d2f1bf4869419129",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "접수기관 별 상이합니다.",
+      "q": "신청기간은 언제인가요?"
+    },
+    {
+      "a": "원문에 금액 정보는 없습니다.",
+      "q": "지원 금액이 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "원어민영어방학특강",
   "howToApply": [
-    "기타 온라인신청"
+    "학습지원센터 홈페이지 회원가입",
+    "홈페이지에서 신청"
   ],
   "id": "gov24-316000000155",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-31",
+  "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +62,10 @@
   "sourceId": "316000000155",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 구로구에서 안내하는 지원사업입니다.",
-    "지원 내용: 원어민 영어방학특강(겨울, 여름)",
-    "신청 기간: 접수기관 별 상이"
+    "구로구 관내 초등학생을 대상으로 원어민 영어방학특강이 진행됩니다.",
+    "겨울과 여름 방학 기간에 1~2주간 원어민 영어수업을 지원합니다.",
+    "신청은 학습지원센터 홈페이지 회원가입 후 가능합니다."
   ],
   "title": "원어민 영어방학특강",
-  "verifiedAt": "2026-12-31"
+  "verifiedAt": "2027-01-01"
 }

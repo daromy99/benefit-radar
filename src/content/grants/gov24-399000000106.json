@@ -1,10 +1,10 @@
 {
   "agency": "경기도 남양주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,43 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "독립유공자 확인서",
+    "특수임무유공자 확인서",
+    "참전유공자 확인서",
+    "고엽제후유(의)증환자 등 확인서",
+    "제적증명서",
+    "정원외관리증명서",
+    "미진학사실확인서",
+    "검정고시 합격증명서",
+    "북한이탈주민등록확인서",
+    "자격 확인용 증빙서류 (취약계층)"
+  ],
   "eligibility": [
     "남양주시 13~19세 청소년"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "cb6322430ad6bad6",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "2026년 3월부터 12월까지입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "강남구청 인터넷 수능방송 전과목 수강권을 지원합니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청소년인터넷수능방송수강권지원",
   "howToApply": [
-    "기타 온라인신청"
+    "단위학교: 행정 담당자를 통한 공문 신청",
+    "취약계층(차상위, 수급자, 한부모, 장애인, 유공자, 학교 밖 청소년 등): 031-590-1461(남양주시 미래교육과)로 문의 후 자격 확인용 증빙서류 제출"
   ],
   "id": "gov24-399000000106",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
-  "lastSeenAt": "2026-12-31",
+  "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
   "missCount": 0,
   "period": {
@@ -50,10 +71,10 @@
   "sourceId": "399000000106",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 남양주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 인터넷 수강권 전과목 수강권(강남구청) 지원",
-    "신청 기간: 2026. 3. ~ 12."
+    "남양주시는 13~19세 청소년을 대상으로 강남구청 인터넷 수능방송 전과목 수강권을 지원합니다.",
+    "신청 기간은 2026년 3월부터 12월까지입니다.",
+    "단위학교 행정 담당자 공문 신청 또는 남양주시 미래교육과 문의를 통해 신청할 수 있습니다."
   ],
   "title": "남양주시 청소년 인터넷 수능방송 수강권 지원",
-  "verifiedAt": "2026-12-31"
+  "verifiedAt": "2027-01-01"
 }
