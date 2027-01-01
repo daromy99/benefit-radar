@@ -1,10 +1,10 @@
 {
   "agency": "성평등가족부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,27 @@
     "housing",
     "startup"
   ],
-  "documents": [],
+  "documents": [
+    "본인 동의서(청소년)",
+    "법정대리인 동의서",
+    "시설입소·이용요청서",
+    "상담기록카드",
+    "인계요청서"
+  ],
   "eligibility": [
     "성매매피해자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d4e27c6ff09289cd",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "성매매피해자지원",
   "howToApply": [
-    "방문신청"
+    "방문",
+    "전화"
   ],
   "id": "gov24-PTR000050703",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
@@ -52,9 +59,9 @@
   "sourceId": "PTR000050703",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "성평등가족부에서 안내하는 지원사업입니다.",
-    "지원 내용: 1. 성매매피해자 지원체계",
-    "신청 기간: 접수기관 별 상이"
+    "성매매 피해자를 위한 긴급구조, 상담, 의료, 법률지원 등을 제공합니다.",
+    "상담소, 지원시설, 그룹홈, 자활지원센터 등 다양한 지원 체계를 운영합니다.",
+    "신청 기간은 접수기관 별로 상이하며, 신청은 방문 및 전화로 가능합니다."
   ],
   "title": "성매매 피해자 지원",
   "verifiedAt": "2027-01-01"

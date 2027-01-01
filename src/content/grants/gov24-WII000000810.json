@@ -1,10 +1,10 @@
 {
   "agency": "성평등가족부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,33 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "청소년증, 여권, 주민등록초본, 주민등록증 중 한가지 신분증",
+    "학교 밖 청소년임을 증명할 수 있는 서류",
+    "개인정보수집이용동의서"
+  ],
   "eligibility": [
     "9세 이상~ 24세 이하 청소년"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "217581271fe70a10",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "자세한 날짜는 학교밖청소년지원센터 서비스담당자 확인 필요",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "전화, 문자, 사이버 채팅 등의 유·무선 상담과 학업복귀 및 직업체험 프로그램 등이 제공됩니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "학교밖청소년지원센터운영",
   "howToApply": [
-    "방문신청||직접입력"
+    "학교밖청소년지원센터에 방문하거나 온라인, 전화로 신청"
   ],
   "id": "gov24-WII000000810",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
@@ -50,9 +63,9 @@
   "sourceId": "WII000000810",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "성평등가족부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 유·무선 상담 : 전화(지역 번호+1338), 휴대전화 문자상담 (#1388), 사이버 채팅 상담(www.cyber1388.kr)",
-    "신청 기간: 자세한 날짜는 학교밖청소년지원센터 서비스담당자 확인 필요"
+    "9세 이상 24세 이하 청소년을 대상으로 학교 밖 청소년 지원센터가 운영됩니다.",
+    "유·무선 상담 및 학업복귀, 직업체험 프로그램 등이 지원됩니다.",
+    "방문, 온라인, 전화로 신청할 수 있으며 상세 일정은 센터 담당자 확인이 필요합니다."
   ],
   "title": "학교 밖 청소년 지원센터 운영",
   "verifiedAt": "2027-01-01"

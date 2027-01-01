@@ -1,10 +1,10 @@
 {
   "agency": "재단법인충남콘텐츠진흥원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,23 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "사업별 지원대상 상이"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "2481fc38cf694306",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역콘텐츠창작인력양성",
   "howToApply": [
-    "기타 온라인신청"
+    "온라인 신청",
+    "충남콘텐츠진흥원 홈페이지(www.ccon.kr) 및 충남콘텐츠코리아랩 홈페이지(www.cckl.kr) 공고에 따름"
   ],
   "id": "gov24-O00107900002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
@@ -50,9 +53,9 @@
   "sourceId": "O00107900002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "재단법인충남콘텐츠진흥원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 캐릭터, 웹툰 등 특화분야 전문교육",
-    "신청 기간: 공고에 따름"
+    "충남콘텐츠진흥원에서 캐릭터, 웹툰 등 특화분야 전문교육을 지원합니다.",
+    "콘텐츠 아이디어 발굴 기획 및 실무 교육을 통해 지역인재의 역량을 강화합니다.",
+    "신청 방법과 자격 등 세부 내용은 공고에 따릅니다."
   ],
   "title": "지역콘텐츠 창작인력 양성",
   "verifiedAt": "2027-01-01"

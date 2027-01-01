@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시 수성구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,18 +18,29 @@
   ],
   "documents": [],
   "eligibility": [
-    "자립을 희망하는 시설 퇴소예정 장애인 또는 재가 중증장애인"
+    "자립을 희망하는 시설 퇴소예정 장애인",
+    "재가 중증장애인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "0632e8b0d5c83a61",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "입주자 결원 발생 시 모집합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "독립생활이 가능한 임시 주거공간 제공 및 자립생활 기술훈련을 지원합니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "중증장애인자립생활가정주택지원",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 읍면동 주민센터에 방문하여 신청",
+    "함께하는장애인부모회 전화 문의 후 신청(053-751-6902)"
   ],
   "id": "gov24-346000000101",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
@@ -50,9 +61,9 @@
   "sourceId": "346000000101",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시 수성구에서 안내하는 지원사업입니다.",
-    "지원 내용: 자립을 희망하는 시설퇴소 및 재가 장애인에게 독립생활이 가능한 임시 주거공간 제공 및 자립생활 기술훈련 지원",
-    "신청 기간: 입주자 결원 발생 시 모집"
+    "자립을 희망하는 시설퇴소 및 재가 중증장애인에게 임시 주거공간을 제공합니다.",
+    "독립생활을 위한 자립생활 기술훈련을 함께 지원합니다.",
+    "입주자 결원 발생 시 모집하며 거주지 관할 읍면동 주민센터 등에 신청할 수 있습니다."
   ],
   "title": "중증장애인 자립생활가정(주택) 지원",
   "verifiedAt": "2027-01-01"

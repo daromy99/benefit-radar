@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 무주군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,34 @@
   "benefitTypes": [
     "housing"
   ],
-  "documents": [],
+  "documents": [
+    "소득관련 서류(수급자, 차상위계층이 아닌 경우)"
+  ],
   "eligibility": [
     "관내 거주하는 등록장애인",
-    "소득기준 : 전년도 도시근로자 가구당 월평균 소득액 이하",
-    "유사 주택개조 지원을 받고 3년이 경과하지 아니한 자는 지원제외"
+    "소득기준: 전년도 도시근로자 가구당 월평균 소득액 이하"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
-  "faq": [],
+  "enrichedHash": "8b43997e9543a5d7",
+  "exclusions": [
+    "유사 주택개조 지원을 받고 3년이 경과하지 아니한 자"
+  ],
+  "faq": [
+    {
+      "a": "주소지 관할 읍·면 행정복지센터에 방문하여 신청할 수 있습니다.",
+      "q": "신청은 어떻게 하나요?"
+    },
+    {
+      "a": "주택 출입로 및 경사로 보수·설치, 외부화장실 개조, 출입문, 손잡이, 바닥, 현관, 거실 등의 편의시설을 지원합니다.",
+      "q": "지원 내용에는 어떤 것이 포함되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인주택개조지원",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 읍·면 행정복지센터 방문하여 신청"
   ],
   "id": "gov24-474100000029",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
@@ -54,9 +66,9 @@
   "sourceId": "474100000029",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 무주군에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 장애인 주택 내 편의시설 지원",
-    "신청 기간: 신청시기 별도 안내"
+    "무주군은 관내 거주하는 등록장애인을 대상으로 장애인주택 개조 지원사업을 실시합니다.",
+    "주택 출입로, 경사로, 외부화장실, 출입문, 손잡이 등의 편의시설을 지원합니다.",
+    "신청 시기와 관련한 자세한 사항은 별도로 안내됩니다."
   ],
   "title": "장애인주택 개조 지원",
   "verifiedAt": "2027-01-01"

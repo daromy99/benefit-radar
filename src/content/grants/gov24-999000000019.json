@@ -1,10 +1,10 @@
 {
   "agency": "국가보훈부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,34 @@
   "benefitTypes": [
     "housing"
   ],
-  "documents": [],
-  "eligibility": [
-    "국가보훈부에 등록된 10년 이상 장기복무 제대군인중 신청일 현재 「주택공급에 관한 규칙」에 따른 무주택세대구성원"
+  "documents": [
+    "가족관계증명서",
+    "무주택입증서류"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "국가보훈부에 등록된 10년 이상 장기복무 제대군인 중 신청일 현재 주택공급에 관한 규칙에 따른 무주택세대구성원",
+    "신청일 현재 무주택세대구성원으로서 주택공급에 관한 규칙 등에서 정한 요건에 저촉되지 않는 자",
+    "주택공급에 관한 규칙 제48조에 의하여 입주자저축의 종류별 요건을 갖춘 자 (국민임대 신청자 제외)"
+  ],
+  "enrichedHash": "5d07fdf0cd4043f8",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매년 초에 신청할 수 있습니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "주소지 관할 보훈(지)청에 방문하여 신청합니다.",
+      "q": "어디서 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "제대군인주택우선공급",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 보훈(지)청에 방문하여 신청"
   ],
   "id": "gov24-999000000019",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
@@ -50,9 +64,9 @@
   "sourceId": "999000000019",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "국가보훈부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 무주택 장기복무 제대군인에 대하여 공공 및 민간분양 아파트 특별공급 추천",
-    "신청 기간: 매년 초"
+    "무주택 장기복무 제대군인을 대상으로 공공 및 민간분양 아파트 특별공급 추천을 지원합니다.",
+    "국가보훈부에 등록된 10년 이상 장기복무 제대군인 중 무주택세대구성원 등이 신청할 수 있습니다.",
+    "매년 초 주소지 관할 보훈(지)청에 방문하여 신청합니다."
   ],
   "title": "제대군인 주택우선공급",
   "verifiedAt": "2027-01-01"

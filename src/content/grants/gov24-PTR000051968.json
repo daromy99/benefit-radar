@@ -1,10 +1,10 @@
 {
   "agency": "기후에너지환경부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,21 +19,24 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "(법적취약계층) 저소득층 아동, 노인, 다문화가정, 장애인 등",
-    "(사회적 약자) 위기청소년, 임산부, 미혼모 등"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "저소득층 아동, 노인, 다문화가정, 장애인 등 법적취약계층",
+    "위기청소년, 임산부, 미혼모 등 사회적 약자",
+    "예산 범위 내 사회복지시설 추천 대상자"
+  ],
+  "enrichedHash": "56ec9915dce1b9ce",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "사회취약계층생태체험기회제공등지원",
   "howToApply": [
-    "방문신청||직접입력"
+    "사회복지시설 등을 통해 국립공원관리공단 지역 사무소에 유선으로 신청"
   ],
   "id": "gov24-PTR000051968",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
@@ -54,9 +57,9 @@
   "sourceId": "PTR000051968",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "기후에너지환경부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 취약계층 및 사회적 약자 대상 생태관광 프로그램 제공(46종)",
-    "신청 기간: 매년 6월~10월(연도별 상이)"
+    "기후에너지환경부에서 취약계층과 사회적 약자를 대상으로 생태체험 기회를 지원합니다.",
+    "국립공원 등 생태 우수지역 방문 및 장애별 맞춤형 생태체험 서비스를 제공합니다.",
+    "매년 6월부터 10월까지 사회복지시설 등을 통해 국립공원관리공단 지역 사무소에 유선으로 신청할 수 있습니다."
   ],
   "title": "사회 취약계층 생태체험 기회 제공 등 지원",
   "verifiedAt": "2027-01-01"

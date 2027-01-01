@@ -1,10 +1,10 @@
 {
   "agency": "법무부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,33 @@
   "benefitTypes": [
     "housing"
   ],
-  "documents": [],
-  "eligibility": [
-    "난민인정 신청자, 인도적 체류허가자, 난민인정자 등"
+  "documents": [
+    "이용 신청서",
+    "신분증 사본",
+    "가족관계 입증서류",
+    "생활실태 기술서",
+    "건강진단 신청서 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "난민인정 신청자",
+    "인도적 체류허가자",
+    "난민인정자 등"
+  ],
+  "enrichedHash": "b00bb3188753373e",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "접수기관 별 상이합니다.",
+      "q": "신청기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "난민인정신청자등에대한주거지원",
   "howToApply": [
-    "방문신청"
+    "체류지 관할 출입국·외국인사무소에 직접 방문 신청"
   ],
   "id": "gov24-SD0000007484",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
@@ -50,9 +63,9 @@
   "sourceId": "SD0000007484",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "법무부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 숙소 및 식사 제공, 일용품 급여, 침구 및 물품 대여, 의료지원, 사회 적응교육 등",
-    "신청 기간: 접수기관 별 상이"
+    "법무부에서 난민인정 신청자 등을 위한 주거지원을 제공합니다.",
+    "숙소와 식사 제공, 일용품 급여, 의료지원 및 사회 적응교육 등이 지원됩니다.",
+    "신청은 체류지 관할 출입국·외국인사무소에 직접 방문하여 접수할 수 있습니다."
   ],
   "title": "난민인정 신청자 등에 대한 주거지원",
   "verifiedAt": "2027-01-01"

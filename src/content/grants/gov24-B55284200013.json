@@ -1,10 +1,10 @@
 {
   "agency": "북한이탈주민지원재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,18 +18,26 @@
   ],
   "documents": [],
   "eligibility": [
-    "만 18세 이상 구직을 희망하는 북한이탈주민, 산재보험 가입 가능한 기업·기관·업체"
+    "만 18세 이상 구직을 희망하는 북한이탈주민",
+    "산재보험 가입 가능한 기업·기관·업체"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "599c113854b0fb41",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "홈페이지 공고 참조",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "북한이탈주민일자리성공패키지지원",
   "howToApply": [
-    "직접입력"
+    "방문, 우편, 담당자 메일 신청",
+    "담당자 메일주소: kubjil@nkrf.or.kr, lmk626@nkrf.or.kr",
+    "우편주소: 서울시 마포구 새창로 7 4층, 일자리성공패키지 담당자 앞"
   ],
   "id": "gov24-B55284200013",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
@@ -50,9 +58,9 @@
   "sourceId": "B55284200013",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "북한이탈주민지원재단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 온·오프라인 언어 클리닉 : 스피치 역량 강화, 직장 매너 교육 등 직무역량 향상",
-    "신청 기간: 홈페이지 공고 참조"
+    "북한이탈주민과 관련 기업을 대상으로 일자리성공패키지 지원 사업을 진행합니다.",
+    "온오프라인 언어 클리닉과 일자리 클리닉, 일자리 체험 지원을 제공합니다.",
+    "방문, 우편, 담당자 메일을 통해 신청할 수 있습니다."
   ],
   "title": "북한이탈주민 일자리성공패키지 지원",
   "verifiedAt": "2027-01-01"

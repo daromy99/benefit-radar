@@ -1,10 +1,10 @@
 {
   "agency": "한국청소년상담복지개발원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,16 +20,25 @@
   "eligibility": [
     "15세 이상 24세 이하 학교 밖 청소년"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "25dd3a5bbb65aa52",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "접수기관 별로 상이합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "1단계(진로상담), 2단계(자립동기부여), 3단계(기초기술훈련), 4단계(직장체험), 5단계(취업)의 단계별 프로그램이 지원됩니다.",
+      "q": "어떤 단계의 프로그램이 지원되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "학교밖청소년직업역량강화프로그램",
   "howToApply": [
-    "방문신청||직접입력"
+    "가까운 학교밖청소년지원센터로 문의"
   ],
   "id": "gov24-B55291900011",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
@@ -50,9 +59,9 @@
   "sourceId": "B55291900011",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국청소년상담복지개발원에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 학교밖청소년의 진로탐색 및 직업역량 제고를 위한 단계별 취업지원 ",
-    "신청 기간: 접수기관 별 상이"
+    "학교 밖 청소년의 진로 탐색과 직업 역량 제고를 위한 단계별 취업 지원 프로그램입니다.",
+    "15세 이상 24세 이하의 학교 밖 청소년을 대상으로 진로상담, 자립동기부여, 기초기술훈련, 직장체험, 취업연계를 지원합니다.",
+    "접수 기간은 접수기관 별로 상이하며, 가까운 학교밖청소년지원센터로 문의하여 신청할 수 있습니다."
   ],
   "title": "학교밖청소년 직업역량강화 프로그램",
   "verifiedAt": "2027-01-01"

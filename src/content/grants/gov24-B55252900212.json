@@ -1,10 +1,10 @@
 {
   "agency": "한국장학재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,20 +18,37 @@
     "housing",
     "startup"
   ],
-  "documents": [],
-  "eligibility": [
-    "대한민국 국적을 소지하고, 국내 소재 대학(원) 에 재학 또는 휴학 중인 대학(원) 생 중 창업에 관심이 있거나 기 창업한 대학(원) 생"
+  "documents": [
+    "(필수) 입주신청서 및 사업계획서",
+    "(필수) 학적증명서류",
+    "(필수, 기창업자의 경우) 사업자등록증",
+    "(선택) 창업 활동 증빙서류 등(창업경진대회 수상, 특허권 또는 실용실안권 출원)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "대한민국 국적을 소지한 자",
+    "국내 소재 대학(원)에 재학 또는 휴학 중인 대학(원)생",
+    "창업에 관심이 있거나 기 창업한 대학(원)생"
+  ],
+  "enrichedHash": "bd197a1ce0eaefca",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "기숙사비는 무상으로 지원되나, 공공요금 등 실비는 부담할 수 있습니다.",
+      "q": "기숙사비는 무료인가요?"
+    },
+    {
+      "a": "입주 기간은 1년 단위입니다.",
+      "q": "입주 기간은 얼마나 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "창업기숙사",
   "howToApply": [
-    "직접입력"
+    "한국장학재단 누리집에 접속합니다.",
+    "기숙사 > 창업기숙사 > 입주신청 경로를 통해 신청합니다."
   ],
   "id": "gov24-B55252900212",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
@@ -52,9 +69,9 @@
   "sourceId": "B55252900212",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국장학재단에서 안내하는 지원사업입니다.",
-    "지원 내용: 창업을 준비하는 대학(원)생이 창업에만 전념할 수 있도록 주거와 창업을 한 공간에서 무상으로 지원",
-    "신청 기간: 매년 11월~12월 중"
+    "창업을 준비하는 대학생과 대학원생에게 주거와 창업 공간을 무상으로 지원합니다.",
+    "대한민국 국적의 국내 대학(원) 재학생 및 휴학생 중 창업 관심자 또는 기창업자가 신청할 수 있습니다.",
+    "매년 11월에서 12월 중에 한국장학재단 누리집을 통해 입주를 신청할 수 있습니다."
   ],
   "title": "창업기숙사",
   "verifiedAt": "2027-01-01"

@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,16 +20,17 @@
   "eligibility": [
     "24시간 돌봄이 필요한 와상의 최중증장애인으로 독거 세대 및 취약가구"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "36e4bdea196b117d",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "최중중장애인활동지원24시간지원",
   "howToApply": [
-    "방문신청"
+    "거주지 읍면동사무소 주민센터 방문 신청",
+    "군구청에 문의하여 신청"
   ],
   "id": "gov24-628000000154",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
@@ -50,9 +51,9 @@
   "sourceId": "628000000154",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 상시돌봄이 필요한 와상의 최중증장애인에게 24시간 활동지원서비스 지원(월 465시간)",
-    "신청 기간: 매년시기변동"
+    "상시 돌봄이 필요한 와상의 최중증장애인에게 24시간 활동지원서비스를 지원합니다.",
+    "지원 시간은 월 465시간입니다.",
+    "신청 기간은 매년 시기가 변동됩니다."
   ],
   "title": "최중중장애인활동지원24시간 지원",
   "verifiedAt": "2027-01-01"

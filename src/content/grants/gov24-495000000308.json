@@ -1,10 +1,10 @@
 {
   "agency": "산림청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,25 @@
   "benefitTypes": [
     "housing"
   ],
-  "documents": [],
-  "eligibility": [
-    "농,산촌 취업 취약계층"
+  "documents": [
+    "신청서",
+    "주민등록등본 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "농,산촌 취업 취약계층",
+    "산림청 직접일자리 사업 종합지침에 따름"
+  ],
+  "enrichedHash": "a923f4cd3a1c1894",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "공공산림관리단",
   "howToApply": [
-    "방문신청"
+    "방문",
+    "우편"
   ],
   "id": "gov24-495000000308",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
@@ -50,9 +55,9 @@
   "sourceId": "495000000308",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "산림청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ (숲가꾸기자원조사단) 산림자원 조사 및 숲가꾸기 DB 구축(연202명 모집)",
-    "신청 기간: 연 중(각 운영기관별 자체 공고에 따라)"
+    "산림청에서 공공산림관리단 사업을 연중 운영합니다.",
+    "숲가꾸기자원조사단과 숲가꾸기패트롤 분야에서 참여자를 모집합니다.",
+    "농·산촌 취업 취약계층을 대상으로 지원합니다."
   ],
   "title": "공공산림관리단",
   "verifiedAt": "2027-01-01"

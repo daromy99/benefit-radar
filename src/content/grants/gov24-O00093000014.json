@@ -1,10 +1,10 @@
 {
   "agency": "전남신용보증재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -24,16 +24,26 @@
   "eligibility": [
     "전남광주통합특별시 내 소상공인 및 예비창업자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "07c66ec542c87e3c",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "재료비, 교육비용 무료입니다.",
+      "q": "교육 비용과 재료비는 얼마인가요?"
+    },
+    {
+      "a": "강의당 수강 가능인원 10명 내외입니다.",
+      "q": "강의당 수강 가능 인원은 몇 명인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "소상공인예비창업자실전형역량강화단체멘토링",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "온라인 신청: 전남신용보증재단 홈페이지(https://www.jnsinbo.or.kr) 자영업종합지원센터 메뉴의 교육탭을 통해 본인인증 후 접수",
+    "방문 신청: 전남신용보증재단 지점으로 방문하여 접수"
   ],
   "id": "gov24-O00093000014",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
@@ -54,9 +64,9 @@
   "sourceId": "O00093000014",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남신용보증재단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 전남광주통합특별시 소상공인 및 예비창업자의 현장실전 능력 증대를 위한 실습 프로그램",
-    "신청 기간: 접수기관 별 상이"
+    "전남광주통합특별시 내 소상공인 및 예비창업자를 대상으로 현장실전 능력 증대를 위한 실습 프로그램을 지원합니다.",
+    "상업사진촬영, 디저트메뉴개발, 미용 과정을 동·서부 권역별로 실시하며 재료비와 교육비용은 무료입니다.",
+    "신청은 접수기관 별 상이하며, 전남신용보증재단 홈페이지 또는 방문을 통해 접수할 수 있습니다."
   ],
   "title": "소상공인·예비창업자 실전형 역량강화 단체멘토링",
   "verifiedAt": "2027-01-01"

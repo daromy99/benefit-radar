@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,37 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "40세 이상 ~ 59세 이하, 가구소득 기준중위소득 60%초과 150% 이하인 미취업 여성"
+  "documents": [
+    "주민등록초본",
+    "주민등록등본",
+    "가족관계증명서",
+    "고용보험자격(상용)이력내역서",
+    "개인정보 수집·제공·활용 동의서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "40세 이상 ~ 59세 이하 미취업 여성",
+    "가구소득 기준중위소득 60%초과 150% 이하인 자"
+  ],
+  "enrichedHash": "3c71544f2cc5e6af",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "온라인 포인트 배정‧사용 또는 오프라인(체크카드) 사용 후 환급 방식으로 지원됩니다.",
+      "q": "지원금은 어떻게 지급되나요?"
+    },
+    {
+      "a": "신규는 1인당 최대 300만 원(월 50만 원 * 6개월), 재참여는 1인당 최대 150만 원(월 50만 원 * 3개월)입니다.",
+      "q": "지원금 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "여성구직활동지원",
   "howToApply": [
-    "기타 온라인신청"
+    "강원일자리정보망(https://job.gwd.go.kr/gwjob) 접속",
+    "온라인 신청"
   ],
   "id": "gov24-642000000731",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
@@ -50,9 +67,9 @@
   "sourceId": "642000000731",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지원대상 : 40세 이상 ~ 59세 이하, 가구소득 기준중위소득 60%초과 150% 이하인 미취업 여성",
-    "신청 기간: 매년 초(2~3월)"
+    "강원특별자치도에서 40세 이상 59세 이하 미취업 여성을 대상으로 구직활동을 지원합니다.",
+    "취업 준비에 필요한 교육비, 도서구입비, 자격증 취득비, 면접활동비 등을 지원합니다.",
+    "신청은 매년 초(2~3월)에 강원일자리정보망을 통해 온라인으로 할 수 있습니다."
   ],
   "title": "여성구직활동 지원",
   "verifiedAt": "2027-01-01"

@@ -1,10 +1,10 @@
 {
   "agency": "부산광역시교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,19 +18,28 @@
   ],
   "documents": [],
   "eligibility": [
-    "중학교 신입생 및 1학년 중 타시도 전입생",
-    "1인 1회 동하계 체육복 1벌씩 7만원 지원"
+    "중학교 신입생",
+    "1학년 중 타시도 전입생"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "1bd5519015b96ee7",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "접수기관 별 상이합니다.",
+      "q": "신청기간은 언제인가요?"
+    },
+    {
+      "a": "1인 1회 동하계 체육복 1벌씩 7만 원 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "중학교신입생체육복지원",
   "howToApply": [
-    "직접입력"
+    "가정통신문 등 안내에 따라 신청기간에 소속학교로 신청서 제출"
   ],
   "id": "gov24-715000000221",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
@@ -51,9 +60,9 @@
   "sourceId": "715000000221",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "부산광역시교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 중학교 신입생 체육복 지원 서비스",
-    "신청 기간: 접수기관 별 상이"
+    "부산광역시교육청에서 중학교 신입생 체육복 지원 사업을 시행합니다.",
+    "중학교 신입생 및 1학년 중 타시도 전입생에게 동하계 체육복 1벌씩 7만 원을 1인 1회 지원합니다.",
+    "가정통신문 등 안내에 따라 신청기간에 소속학교로 신청서를 제출하면 됩니다."
   ],
   "title": "중학교 신입생 체육복 지원",
   "verifiedAt": "2027-01-01"

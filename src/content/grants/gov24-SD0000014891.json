@@ -1,10 +1,10 @@
 {
   "agency": "경상남도교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,26 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "교육복지우선지원사업학교의 학생(경남 도내 98개 초·중학교) 중 기초생활보장 수급자, 법정 한 부모 가정, 법정 차상위 저소득층"
+  "documents": [
+    "교육복지우선지원사업 해당학교로 문의"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "교육복지우선지원사업학교의 학생(경남 도내 98개 초·중학교)",
+    "기초생활보장 수급자",
+    "법정 한 부모 가정",
+    "법정 차상위 저소득층"
+  ],
+  "enrichedHash": "2a5cdab78536800b",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "교육복지우선지원",
   "howToApply": [
-    "신청불필요"
+    "신청 방식: 신청불필요",
+    "신청 절차: 교육복지우선지원사업 해당 학교에 문의"
   ],
   "id": "gov24-SD0000014891",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
@@ -50,9 +56,9 @@
   "sourceId": "SD0000014891",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상남도교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: 교육복지지원우선지원사업 학교에서 교육취약계층 학생을 대상으로 하는 학습 영역, 문화체험영역, 심리 정서 영역, 복지 영역 등 다양한 프로그램 지원 및 지역 서비스 연계 지원",
-    "신청 기간: 접수기관 별 상이"
+    "경상남도교육청에서 교육취약계층 학생을 위한 교육복지 우선 지원 사업을 운영합니다.",
+    "경남 도내 98개 교육복지우선지원사업학교의 학생 중 수급자, 한부모, 차상위 저소득층 학생을 대상으로 합니다.",
+    "학습, 문화체험, 심리정서, 복지 영역의 프로그램과 지역 서비스 연계를 지원합니다."
   ],
   "title": "교육복지 우선 지원",
   "verifiedAt": "2027-01-01"

@@ -1,10 +1,10 @@
 {
   "agency": "(재)원주문화재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,28 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "입주작가 총 4인(원주시 거주자/국내·외 타 레지던시 입주 지간과 중복되지 않는 자 등)"
+  "documents": [
+    "입주신청서 및 작가이력서 1부",
+    "활동계획서 1부",
+    "포트폴리오 1부",
+    "개인정보수집 및 이용동의서 1부",
+    "입주 준수 서약서 1부 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "입주작가 총 4인",
+    "원주시 거주자",
+    "국내·외 타 레지던시 입주 기간과 중복되지 않는 자 등"
+  ],
+  "enrichedHash": "1485ff83ac79a7c6",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "남산골문화센터레지던시운영사업",
   "howToApply": [
-    "직접입력"
+    "이메일 접수"
   ],
   "id": "gov24-O00040300002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
@@ -50,9 +58,9 @@
   "sourceId": "O00040300002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "(재)원주문화재단에서 안내하는 지원사업입니다.",
-    "지원 내용: 예술인에게 안정적인 창작환경 제공을 위한 레지던시 운영",
-    "신청 기간: 매년 3~4월 예정"
+    "(재)원주문화재단에서 남산골문화센터 레지던시 운영사업을 진행합니다.",
+    "예술인에게 안정적인 창작환경 제공을 위해 입주작가 총 4인을 지원합니다.",
+    "매년 3~4월 예정이며 이메일로 접수할 수 있습니다."
   ],
   "title": "남산골문화센터 레지던시 운영사업",
   "verifiedAt": "2027-01-01"

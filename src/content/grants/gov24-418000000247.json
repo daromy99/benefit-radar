@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도 춘천시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,29 @@
   "benefitTypes": [
     "loan"
   ],
-  "documents": [],
+  "documents": [
+    "사업신청서",
+    "농업경영체등록확인서",
+    "임대차서류(해당농가만)",
+    "견적서",
+    "기타 증빙서류(공동생산, 공동판매, 수출실적, 재해보험증서 등)",
+    "사업계획서",
+    "개인정보 수집이용 동의서",
+    "지방세(세외수입) 체납여부 확인 개인정보 수집 동의서"
+  ],
   "eligibility": [
     "시설원예 생산자단체(법인, 작목반 등) 및 농가"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "762a99355664692f",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "기능성필름지원",
   "howToApply": [
-    "방문신청"
+    "농지소재지 읍면동 행정복지센터 산업경제팀 방문 신청"
   ],
   "id": "gov24-418000000247",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
@@ -50,9 +59,9 @@
   "sourceId": "418000000247",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도 춘천시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 기능성 필름 지원",
-    "신청 기간: 매년 1월"
+    "춘천시에서 시설원예 생산자단체와 농가를 대상으로 기능성 필름을 지원합니다.",
+    "지원 조건은 0.15㎜ 이상 및 내구년수 5년 이상이며, 보조 50%와 자부담 50%로 구성됩니다.",
+    "신청은 매년 1월에 농지소재지 읍면동 행정복지센터 산업경제팀에 방문하여 접수할 수 있습니다."
   ],
   "title": "기능성 필름 지원",
   "verifiedAt": "2027-01-01"

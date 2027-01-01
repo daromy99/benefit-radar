@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,22 +18,25 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "사회보장급여(사회서비스이용권) 신청(변경)서",
+    "필요 시 소득 증빙자료"
+  ],
   "eligibility": [
     "산모신생아 건강관리 기본지원 대상자(기준중위소득 150%이하 출산가정)",
     "생활의료주거교육급여 수급자 또는 차상위계층의 출산가구",
     "강원도 예외지원 대상자(희귀질환중증난치질환 산모, 장애인 산모 또는 장애 신생아, 쌍생아 이상 출산 가정, 둘째아 이상 출산 가정, 새터민 산모, 결혼이민 산모, 미혼모 산모, 분만 취약지 산모)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "17c334d9d0381024",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "산모신생아건강관리지원",
   "howToApply": [
-    "방문신청"
+    "관할 보건소 방문"
   ],
   "id": "gov24-642000000684",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
@@ -54,9 +57,9 @@
   "sourceId": "642000000684",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 산모 및 신생아 건강관리, 산모정보제공, 가사활동지원, 정서지원 등",
-    "신청 기간: 출산 예정일 40일 전부터 출산일로부터 60일까지 바우처 신청"
+    "출산 예정일 40일 전부터 출산일로부터 60일까지 산모·신생아 건강관리 지원 바우처를 신청할 수 있습니다.",
+    "기준중위소득 150% 이하 출산가정, 수급자 및 차상위계층, 그리고 강원도 예외지원 대상자가 지원받을 수 있습니다.",
+    "관할 보건소에 방문하여 사회보장급여 신청서와 필요 시 소득 증빙자료를 제출하여 신청합니다."
   ],
   "title": "산모·신생아 건강관리 지원",
   "verifiedAt": "2027-01-01"

@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 금산군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,27 @@
   "benefitTypes": [
     "housing"
   ],
-  "documents": [],
+  "documents": [
+    "청년쉐어하우스 입주 신청서",
+    "무주택자 확인 각서",
+    "주민등록 등.초본",
+    "가족관계증명서",
+    "소득증빙서류(건강보험 자격득실확인서, 소득입증 제출서류)",
+    "개인정보 수집 이용 동의서"
+  ],
   "eligibility": [
     "금산군에 거주 또는 직장을 두거나, 활동 및 생활하고자 하는 18 ~ 45세 무주택 청년"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "94763aca5e5e559b",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지역사회청년쉐어하우스운영",
   "howToApply": [
-    "방문신청"
+    "방문 신청"
   ],
   "id": "gov24-455000000125",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
@@ -52,9 +59,9 @@
   "sourceId": "455000000125",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 금산군에서 안내하는 지원사업입니다.",
-    "지원 내용: 청년에게 저렴한 월세의 주거공간인 쉐어하우스 11개소 제공(월세의 60% 지원)",
-    "신청 기간: 공고시 신청"
+    "충청남도 금산군에서 지역사회 청년쉐어하우스 운영 사업을 안내합니다.",
+    "금산군에 거주하거나 직장을 두는 등 활동하고자 하는 18~45세 무주택 청년을 대상으로 합니다.",
+    "월세의 60%를 지원하는 쉐어하우스 11개소를 제공합니다."
   ],
   "title": "지역사회 청년쉐어하우스 운영",
   "verifiedAt": "2027-01-01"

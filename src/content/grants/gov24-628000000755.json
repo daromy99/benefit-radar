@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,18 +20,35 @@
   ],
   "documents": [],
   "eligibility": [
-    "재학생, 졸업생, 고졸청년 모두 (지역청년 누구나)"
+    "재학생",
+    "졸업생",
+    "고졸청년",
+    "지역청년 누구나"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "2383323634ac5f10",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "접수기관 별로 상이합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "인천대, 인하대, 재능대, 인하공전 4개 대학입니다.",
+      "q": "운영 대학은 어디인가요?"
+    },
+    {
+      "a": "각 대학 홈페이지에서 온라인으로 신청할 수 있습니다.",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "대학일자리플러스센터운영지원",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "접수기관 별 상이한 신청기간 확인",
+    "각 대학 홈페이지 온라인 신청 (인천대, 인하대, 재능대, 인하공업전문대학)"
   ],
   "id": "gov24-628000000755",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
@@ -52,9 +69,9 @@
   "sourceId": "628000000755",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 주요내용 : 구직스킬 향상 취업스터디, 현직자 직무특강, 커리어 매칭 프로그램, 청년층 선호기업(공기업·대기업 등) 특별반 운영 등",
-    "신청 기간: 접수기관 별 상이"
+    "인천광역시는 대학일자리플러스센터 운영 지원 사업을 실시합니다.",
+    "취업스터디, 직무특강, 커리어 매칭 및 청년층 선호기업 특별반 등을 운영합니다.",
+    "재학생, 졸업생, 고졸청년 등 지역청년 누구나 참여할 수 있습니다."
   ],
   "title": "대학일자리플러스센터 운영 지원",
   "verifiedAt": "2027-01-01"

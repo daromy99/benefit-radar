@@ -1,10 +1,10 @@
 {
   "agency": "경기도 안성시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,33 @@
   "benefitTypes": [
     "loan"
   ],
-  "documents": [],
+  "documents": [
+    "주민등록등본 또는 초본(본인 기준, 공고일 이전부터 주민등록상 안성 거주, 주민등록번호 뒷번호 미표시, 주소이력 5년 포함하여 발급)",
+    "대학(대학원) 재학(휴학) 증명서(재학생의 경우 공고일 기준 재학생 확인이 가능해야 함)"
+  ],
   "eligibility": [
     "공고일 기준 안성시에 주민등록을 두고 있는 대학생 및 대학원생(휴학생 포함)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "ed88d43b48fab423",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "상반기(3~5월 중), 하반기(9~11월 중)에 신청할 수 있습니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "공고일 기준 안성시에 주민등록을 두고 있는 휴학생도 지원 대상에 포함됩니다.",
+      "q": "휴학생도 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "대학생학자금대출이자지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "주소지 읍면동 행정복지센터 또는 시청(미래교육과)으로 신청서 및 구비서류 제출",
+    "우편 제출 가능"
   ],
   "id": "gov24-408000000520",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
@@ -50,9 +63,9 @@
   "sourceId": "408000000520",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 안성시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 한국장학재단에서 대출받은 학자금에 대한 이자 지원",
-    "신청 기간: 상반기(3~5월 중), 하반기(9~11월 중)"
+    "안성시 대학생 학자금 대출 이자 지원 사업은 상반기와 하반기로 나누어 진행됩니다.",
+    "안성시에 주민등록을 둔 대학생 및 대학원생(휴학생 포함)이 신청할 수 있습니다.",
+    "한국장학재단에서 대출받은 학자금에 대한 이자를 지원합니다."
   ],
   "title": "안성시 대학생 학자금 대출 이자 지원",
   "verifiedAt": "2027-01-01"

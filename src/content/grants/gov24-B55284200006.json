@@ -1,10 +1,10 @@
 {
   "agency": "북한이탈주민지원재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -24,20 +24,22 @@
   "eligibility": [
     "북한이탈주민 의류수선 및 리폼, 미용, 사회복지 예비창업자",
     "해당분야 경력자 및 자격증 소지자 우대",
-    "신청일 기준 예비창업자*",
-    "ㆍ예비창업자 : 최종 선정 시점까지 사업자등록(비영리포함)을 하지 않은 자 또는 폐업일로부터 모집공고일 기준 60일을 경과한 자",
-    "신청제외 대상 : 재단 자립지원사업 수혜자, 금융기관 등으로부터 채무불이행으로 규제중인 자"
+    "신청일 기준 예비창업자 (최종 선정 시점까지 사업자등록을 하지 않은 자 또는 폐업일로부터 모집공고일 기준 60일을 경과한 자)"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "enrichedHash": "94405eb2edd9b33b",
+  "exclusions": [
+    "재단 자립지원사업 수혜자",
+    "금융기관 등으로부터 채무불이행으로 규제중인 자"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "북한이탈주민생활밀착형창업지원",
   "howToApply": [
-    "방문신청||직접입력"
+    "방문신청 (북한이탈주민지원재단)",
+    "우편 신청"
   ],
   "id": "gov24-B55284200006",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
@@ -58,9 +60,9 @@
   "sourceId": "B55284200006",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "북한이탈주민지원재단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 생활밀착형(의류수선, 미용, 사회복지) 창업 희망하는 북한이탈주민에게 현장실습 및 재정지원 제공",
-    "신청 기간: 1분기 중"
+    "생활밀착형 창업을 희망하는 북한이탈주민에게 현장실습과 재정지원을 제공합니다.",
+    "의류수선, 미용, 사회복지 분야의 예비창업자를 대상으로 지원합니다.",
+    "신청은 1분기 중에 방문 또는 우편으로 가능합니다."
   ],
   "title": "북한이탈주민 생활밀착형 창업 지원",
   "verifiedAt": "2027-01-01"

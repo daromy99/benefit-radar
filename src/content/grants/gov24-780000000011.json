@@ -1,10 +1,10 @@
 {
   "agency": "강원특별자치도교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,22 +16,35 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "대상",
-    "영아 및 유, 초, 중, 고, 특수학교(전공과 포함)에 재학하고 있는 특수교육대상자 중 치료지원을 희망하여 치료지원 대상자로 선정된 자",
-    "(단, 영아의 경우 재택 보육하고 있는 경우만 해당)"
+  "documents": [
+    "치료지원기관 이용계획서"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "영아 및 유, 초, 중, 고, 특수학교(전공과 포함)에 재학하고 있는 특수교육대상자 중 치료지원을 희망하여 치료지원 대상자로 선정된 자",
+    "영아의 경우 재택 보육하고 있는 경우만 해당"
+  ],
+  "enrichedHash": "fa1b9d064c52c369",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "1인당 월 16만원 이내 실소요액을 강원도 특수교육 바우처 카드로 지원합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "매년 3월입니다.",
+      "q": "신청 기간은 언제인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "특수교육대상자치료지원",
   "howToApply": [
-    "방문신청"
+    "치료지원 대상자 선정(선정 절차에 따라 대상자 선정)",
+    "치료지원 이용계획서 등록 후 승인",
+    "강원도교육청 특수교육 바우처 카드 발급",
+    "치료지원 실시"
   ],
   "id": "gov24-780000000011",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
@@ -52,9 +65,9 @@
   "sourceId": "780000000011",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "강원특별자치도교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 대상",
-    "신청 기간: 매년 3월"
+    "강원특별자치도교육청에서 특수교육대상자를 위한 치료지원을 제공합니다.",
+    "1인당 월 16만원 이내 실소요액을 강원도 특수교육 바우처 카드로 지원합니다.",
+    "매년 3월에 신청할 수 있습니다."
   ],
   "title": "특수교육대상자 치료지원",
   "verifiedAt": "2027-01-01"

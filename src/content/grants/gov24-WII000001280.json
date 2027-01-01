@@ -1,10 +1,10 @@
 {
   "agency": "보건복지부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,23 +19,34 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "서비스 제공에 따른 대상자 제한",
-    "치매관리 : 노인",
-    "영양플러스 : 취약계층 임산부 및 영유아",
-    "철분제, 엽산제 제공 : 임산부"
+  "documents": [
+    "관할 보건소에서 확인"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "치매관리: 노인",
+    "영양플러스: 취약계층 임산부 및 영유아",
+    "철분제, 엽산제 제공: 임산부",
+    "사업분야에 따라 다르므로 상세 내용은 지역사회 통합건강증진사업 분야별 안내(지침) 참고"
+  ],
+  "enrichedHash": "bf61125d4cf4195f",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "접수기관 별로 상이합니다.",
+      "q": "신청기간은 언제인가요?"
+    },
+    {
+      "a": "관할 보건소에서 확인해야 합니다.",
+      "q": "필요한 구비서류는 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "통합건강증진서비스제공",
   "howToApply": [
-    "방문신청"
+    "관할 보건소 방문"
   ],
   "id": "gov24-WII000001280",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
@@ -56,9 +67,9 @@
   "sourceId": "WII000001280",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "보건복지부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 지역주민의 건강증진을 위한 예방적 교육, 보건의료 서비스 제공",
-    "신청 기간: 접수기관 별 상이"
+    "보건복지부에서 지역주민의 건강증진을 위한 예방적 교육과 보건의료 서비스를 제공합니다.",
+    "신청기간은 접수기관 별로 상이합니다.",
+    "치매관리, 영양플러스, 임산부 영양제 제공 등 사업 분야에 따라 대상자 제한이 있습니다."
   ],
   "title": "통합건강증진 서비스 제공",
   "verifiedAt": "2027-01-01"

@@ -1,10 +1,10 @@
 {
   "agency": "중소벤처기업부",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -19,22 +19,25 @@
   "benefitTypes": [
     "housing"
   ],
-  "documents": [],
-  "eligibility": [
-    "중소기업에 재직중인 근로자로서 중소기업에서 5년 이상 근무하거나 동일한 중소기업에 3년 이상 근무한 경력을 가지고 있는 무주택 세대구성원",
-    "과거 근무경력을 포함하여 중소기업 재직기간이 5년 이상(동일한 중소기업에 3년이상)이어야 하며, 4대보험 가입내역서 등으로 입증해야 함",
-    "공고한 날을 기준으로 무주택이어야 하며, 주택 보유사실 은폐·서류 위조 등의 경우 선정 및 계약 취소됨"
+  "documents": [
+    "신청서",
+    "서약서",
+    "중소기업 4대보험 가입내역서 등"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "중소기업에 재직중인 근로자",
+    "중소기업에서 5년 이상 근무하거나 동일한 중소기업에 3년 이상 근무한 경력을 가지고 있는 무주택 세대구성원"
+  ],
+  "enrichedHash": "ffba6b2c7e0d1ac1",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "중소기업장기근속자주택우선공급",
   "howToApply": [
-    "기타 온라인신청"
+    "공고별 신청기간 내에 중소기업인력지원사업 종합관리시스템(https://www.smes.go.kr/sanhakin/) 온라인 접수"
   ],
   "id": "gov24-142000000014",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
@@ -55,9 +58,9 @@
   "sourceId": "142000000014",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "중소벤처기업부에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 주거 전용면적 85㎡ 이하인 국민･민영･공공주택 및 국민임대주택 등의 분양 또는 임대 우선권 부여",
-    "신청 기간: 개별공고에 따라 신청"
+    "중소기업 장기근속자에게 주택 분양 또는 임대 우선권을 부여합니다.",
+    "중소기업에 5년 이상 또는 동일 기업에 3년 이상 근무한 무주택 세대구성원이 대상입니다.",
+    "신청은 중소기업인력지원사업 종합관리시스템에서 온라인으로 접수합니다."
   ],
   "title": "중소기업장기근속자주택우선공급",
   "verifiedAt": "2027-01-01"

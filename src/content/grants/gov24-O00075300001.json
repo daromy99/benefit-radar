@@ -1,10 +1,10 @@
 {
   "agency": "(재)달서문화재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,35 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음",
+    "회원가입신청서 (사무실 내방 시 작성)"
+  ],
   "eligibility": [
     "문화강좌를 수강하고자 하는 달서가족문화센터 회원"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "29ce00cd7c092ff0",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "신청은 2, 5, 8, 11월에 받으며, 강좌 개강은 3, 6, 9, 12월에 시작합니다.",
+      "q": "신청 기간과 강좌 개강 시기는 언제인가요?"
+    },
+    {
+      "a": "강좌 진행에 필요한 재료비, 교재비는 개별 부담이며, 강좌별 강사에게 직접 납부 합니다.",
+      "q": "재료비나 교재비는 어떻게 납부하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "달서가족문화센터문화강좌",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "달서가족문화센터 홈페이지(https://dsfcc.or.kr/) 접속 및 회원 가입",
+    "휴대전화인증으로 본인인증 절차 거쳐 회원가입 완료",
+    "만 14세 미만의 자녀(0~13세)는 '자녀 회원'으로 수강 등록 후 법정대리인 동의 진행",
+    "또는 달서가족문화센터 3층 사무실에 내방하여 회원가입신청서 작성 후 수강 신청"
   ],
   "id": "gov24-O00075300001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
@@ -50,9 +65,9 @@
   "sourceId": "O00075300001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "(재)달서문화재단에서 안내하는 지원사업입니다.",
-    "지원 내용: 영유아부터 성인까지 쿠킹·바리스타·홈소잉·컴퓨터·무용·음악·미술 등 다양한 문화강좌 제공",
-    "신청 기간: 신청: 2,5,8,11월 강좌개강:3,6,9,12월"
+    "영유아부터 성인까지 쿠킹, 바리스타, 홈소잉, 컴퓨터, 무용, 음악, 미술 등 다양한 문화강좌를 제공합니다.",
+    "정규강좌 신청은 매년 2, 5, 8, 11월에 가능하며, 강좌 개강은 3, 6, 9, 12월에 시작합니다.",
+    "달서가족문화센터 홈페이지 또는 3층 사무실 내방을 통해 수강 신청이 가능합니다."
   ],
   "title": "달서가족문화센터 문화강좌",
   "verifiedAt": "2027-01-01"

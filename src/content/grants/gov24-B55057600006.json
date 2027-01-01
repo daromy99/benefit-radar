@@ -1,10 +1,10 @@
 {
   "agency": "한국발명진흥회",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,23 +16,38 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "발명특허 고등학교 운영 지원신청서",
+    "발명교육 사업계획서"
+  ],
   "eligibility": [
-    "지원대상",
     "(학교단위) 직업계고(마이스터고, 특성화고) 및 학생",
     "(학과단위) 직업계고(마이스터고, 특성화고) 및 학생",
     "(교과단위) 일반계고 및 학생"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "9241eb9c5f3e105a",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "별도의 신청기간이 있음",
+      "q": "신청기간은 언제인가요?"
+    },
+    {
+      "a": "발명특허 고등학교 운영 지원신청서, 발명교육 사업계획서 등 전자공문을 통한 신청접수",
+      "q": "어떻게 신청하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "발명특허고등학교운영지원",
   "howToApply": [
-    "직접입력"
+    "모집공고",
+    "서류접수",
+    "선정평가",
+    "사업협약",
+    "사업운영"
   ],
   "id": "gov24-B55057600006",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
@@ -53,9 +68,9 @@
   "sourceId": "B55057600006",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국발명진흥회에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 목적 : 발명지식재산 분야 교과비교과 교육과정 운영을 통해 지식재산 소양능력을 갖춘 창의융합 인재 양성",
-    "신청 기간: 별도의 신청기간이 있음"
+    "발명지식재산 분야 교과 및 비교과 교육과정 운영을 통해 창의융합 인재를 양성하는 지원사업입니다.",
+    "학교의 교육역량에 따라 학교단위, 학과단위, 교과단위로 구분하여 발명지식재산 교육을 운영합니다.",
+    "모집공고, 서류접수, 선정평가, 사업협약, 사업운영 순으로 진행됩니다."
   ],
   "title": "발명특허 고등학교 운영 지원",
   "verifiedAt": "2027-01-01"

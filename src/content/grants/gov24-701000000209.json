@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,21 +16,24 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "공·사립 유·초·중·고·특수학교에 재학 중인 특수교육대상자",
-    "특수학교 전공과 재학생은 제외함"
+  "documents": [
+    "신청서"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "eligibility": [
+    "공·사립 유·초·중·고·특수학교에 재학 중인 특수교육대상자"
+  ],
+  "enrichedHash": "34f0abb0c93a81af",
+  "exclusions": [
+    "특수학교 전공과 재학생"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "특수교육대상자보조공학기기지원",
   "howToApply": [
-    "방문신청"
+    "재학 중인 학교로 신청서 제출 (방문 신청)"
   ],
   "id": "gov24-701000000209",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
@@ -51,9 +54,9 @@
   "sourceId": "701000000209",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 학습보조기 및 보조공학기기 지원",
-    "신청 기간: 상반기, 하반기"
+    "서울특별시교육청에서 특수교육대상자 보조공학기기 지원 사업을 시행합니다.",
+    "공·사립 유·초·중·고·특수학교에 재학 중인 특수교육대상자를 대상으로 학습보조기 및 보조공학기기를 지원합니다.",
+    "신청 기간은 상반기와 하반기이며, 재학 중인 학교로 방문하여 신청서를 제출하면 됩니다."
   ],
   "title": "특수교육대상자 보조공학기기 지원",
   "verifiedAt": "2027-01-01"

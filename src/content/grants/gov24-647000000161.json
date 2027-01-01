@@ -1,10 +1,10 @@
 {
   "agency": "경상북도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,25 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "건강보험증 사본",
+    "농어업경영체등록확인서",
+    "사업자등록증(필요시)",
+    "산모수첩 등"
+  ],
   "eligibility": [
     "도내 농어촌지역 및 준농어촌지역에 거주하며 실제영농에 종사하는 만20세 이상~70세 미만 전업여성농어업인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "05b30d3f63f8c5fe",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "여성농어업인행복바우처",
   "howToApply": [
-    "방문신청"
+    "주소지 관할 읍면동 주민센터에 방문 신청"
   ],
   "id": "gov24-647000000161",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
@@ -50,9 +55,9 @@
   "sourceId": "647000000161",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경상북도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 여성농어업인에게 건강문화복지 바우처 지원(15만원)",
-    "신청 기간: 1월 중(기관별 신청기간 별도 안내)"
+    "경상북도 여성농어업인을 위한 행복 바우처 지원 사업입니다.",
+    "건강문화복지 바우처 15만원을 지원하며 보조 12만원과 자부담 3만원으로 구성됩니다.",
+    "도내 농어촌 및 준농어촌 거주 만 20세 이상 70세 미만 전업여성농어업인을 대상으로 합니다."
   ],
   "title": "여성농어업인 행복 바우처",
   "verifiedAt": "2027-01-01"

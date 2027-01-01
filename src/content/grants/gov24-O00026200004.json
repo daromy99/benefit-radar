@@ -1,10 +1,10 @@
 {
   "agency": "인천도시공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,38 @@
   "benefitTypes": [
     "housing"
   ],
-  "documents": [],
-  "eligibility": [
-    "만 65세 이상 고령자 [인천관내 9개 구(도서지역 제외)]"
+  "documents": [
+    "신청서",
+    "거주인 확인을 위한 주민등록등본 (선택)",
+    "취약유형 및 급여대상자 확인이 가능한 서류 등 (선택)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "만 65세 이상 고령자",
+    "인천관내 9개 구(도서지역 제외) 거주자"
+  ],
+  "enrichedHash": "5d2155c52d6d6526",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "공고문 원문에 따르면 신청기간은 문의로 되어 있습니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "주택 내 행위 수행의 어려움을 해소하여 자립성을 높이는 방향으로 고령친화 집수리 항목을 도출하여 집수리 공사를 지원하며, 구체적인 금액은 원문에 (없음)으로 표기되어 있습니다.",
+      "q": "지원 금액이나 지원 내용은 어떻게 되나요?"
+    },
+    {
+      "a": "인천도시공사 광역주거복지센터(전화번호: 1811-7757)로 문의할 수 있습니다.",
+      "q": "어디로 문의해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "고령친화맞춤형집수리지원",
   "howToApply": [
-    "직접입력"
+    "거주지 행정복지센터 방문 신청"
   ],
   "id": "gov24-O00026200004",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
@@ -52,9 +70,9 @@
   "sourceId": "O00026200004",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천도시공사에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 고령친화 집수리 지원",
-    "신청 기간: 문의"
+    "인천도시공사에서 고령친화 맞춤형 집수리 지원 사업을 진행합니다.",
+    "주택 내 생활의 어려움을 해소하고 자립성을 높일 수 있도록 집수리 공사를 지원합니다.",
+    "인천 관내 9개 구(도서지역 제외)에 거주하는 만 65세 이상 고령자를 대상으로 합니다."
   ],
   "title": "고령친화 맞춤형 집수리 지원",
   "verifiedAt": "2027-01-01"

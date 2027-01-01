@@ -1,10 +1,10 @@
 {
   "agency": "서울교통공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,16 +20,26 @@
   "eligibility": [
     "초등학생 이상 청소년 및 일반인"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "3e79ea81d2d47961",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매년 내부사정에 따라 상이하며, 행사 약 3주 전 공고되고 일주일 이내로 신청 접수됩니다.",
+      "q": "신청기간은 언제인가요?"
+    },
+    {
+      "a": "전동차 모의운전연습기를 활용한 안전교육 및 체험, 서울지하철 임시열차 운행을 통한 기관사 업무 및 객실 방송 체험을 할 수 있습니다.",
+      "q": "어떤 체험을 할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "기관사체험행사",
   "howToApply": [
-    "기타 온라인신청"
+    "서울교통공사 온라인 신청 (www.seoulmetro.co.kr > 시민참여 > 기관사 체험)",
+    "신청기간 중에 메뉴 활성화 시 신청"
   ],
   "id": "gov24-O00021500001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
@@ -50,9 +60,9 @@
   "sourceId": "O00021500001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울교통공사에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 일일 지하철 기관사 체험 ",
-    "신청 기간: 매년 내부사정에 따라 상이(행사 약 3주전 공고 , 일주일 이내 신청접수)"
+    "서울교통공사에서 일일 지하철 기관사 체험 행사를 진행합니다.",
+    "초등학생 이상 청소년 및 일반인을 지원 대상으로 합니다.",
+    "신청기간은 매년 내부 사정에 따라 상이하며 행사 약 3주 전에 공고됩니다."
   ],
   "title": "기관사 체험 행사",
   "verifiedAt": "2027-01-01"

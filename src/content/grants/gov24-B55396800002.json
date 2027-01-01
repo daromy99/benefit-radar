@@ -1,10 +1,10 @@
 {
   "agency": "한국어촌어항공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,16 +20,19 @@
   "eligibility": [
     "수산공익직불금(소규모어가, 어선원, 조건불리지역, 수산자원보호, 친환경 수산물 생산지원) 지급 대상자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e1fe25dc13c97a93",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "수산공익직접지불제도교육",
   "howToApply": [
-    "직접입력"
+    "지자체가 수산정보포털 시스템에 직불금 지급 대상자 정보를 등록합니다.",
+    "포털 간 연계를 통해 대상자 정보가 수산교육포털 시스템에 등록되며 교육이 자동 신청됩니다.",
+    "PC의 경우 수산교육포털(www.susanedu.kr)에 접속 후 로그인하여 수강합니다.",
+    "모바일의 경우 안내 카카오톡 알림톡 또는 문자메시지의 개인별 수강 링크를 클릭하여 수강합니다."
   ],
   "id": "gov24-B55396800002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
@@ -50,9 +53,9 @@
   "sourceId": "B55396800002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "한국어촌어항공단에서 안내하는 지원사업입니다.",
-    "지원 내용: 수산공익직불금 지급대상자에 대한 교육 이수가 의무화됨에 따라 수산업, 어촌 공익기능 증진을 위한 어업인의 역할과 준수사항 등을 교육",
-    "신청 기간: 접수기관 별 상이"
+    "수산공익직불금 지급대상자를 위한 의무 교육입니다.",
+    "수산업과 어촌의 공익기능 증진을 위한 어업인의 역할과 준수사항을 교육합니다.",
+    "접수기관별로 신청 기간이 상이합니다."
   ],
   "title": "수산공익직접지불제도 교육",
   "verifiedAt": "2027-01-01"

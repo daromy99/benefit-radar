@@ -1,10 +1,10 @@
 {
   "agency": "구로문화재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,16 +20,25 @@
   "eligibility": [
     "구로구 관내 거주 또는 구로구 소재의 학교에 재학 중인 초등학교 6학년 ~ 고등학교 3학년 학생"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "3eb62759c119278f",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매년 1월 중순입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "무상지원입니다.",
+      "q": "지원 비용이 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "구로구립청소년오케스트라",
   "howToApply": [
-    "방문신청"
+    "이메일(hsy@guroartsvalley.or.kr)을 통해 신청"
   ],
   "id": "gov24-O00084400006",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
@@ -50,9 +59,9 @@
   "sourceId": "O00084400006",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "구로문화재단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○초등학교 6학년 ~ 고등학교 3학년 구로구 거주 또는 구로구 소재 학교를 다니는 학생을 대상으로 구로문화재단에서 운영하는 오케스트라 교육 프로그램(무상지원)",
-    "신청 기간: 매년 1월 중순"
+    "구로구립 청소년오케스트라는 구로문화재단에서 운영하는 오케스트라 교육 프로그램입니다.",
+    "초등학교 6학년부터 고등학교 3학년 사이의 구로구 거주 또는 관내 학교 재학 학생을 대상으로 무상 지원합니다.",
+    "정기교육, 집중워크숍, 공연 참여 및 간식 제공 등의 혜택이 있습니다."
   ],
   "title": "구로구립 청소년오케스트라",
   "verifiedAt": "2027-01-01"

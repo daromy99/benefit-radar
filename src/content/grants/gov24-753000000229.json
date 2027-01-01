@@ -1,10 +1,10 @@
 {
   "agency": "경기도교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -18,18 +18,23 @@
   ],
   "documents": [],
   "eligibility": [
-    "공·사립고등학생 1~3학년(학교장이 수업료와 그 밖의 납부금을 정하는 사립학교 제외)"
+    "공·사립고등학생 1~3학년 (학교장이 수업료와 그 밖의 납부금을 정하는 사립학교 제외)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "cf5307e62005e3ce",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "교육청에서 학교별 학생 인원을 산출하여 지원하므로 개인이 신청하지 않아도 됩니다.",
+      "q": "개인이 직접 신청해야 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "고교무상교육지원",
   "howToApply": [
-    "신청불필요"
+    "교육청에서 학교별 학생 인원을 산출 후 지원하며, 개인이 신청하지 않아도 됩니다."
   ],
   "id": "gov24-753000000229",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
@@ -50,9 +55,9 @@
   "sourceId": "753000000229",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 고교 무상교육 지원",
-    "신청 기간: 교육청에서 학교별 학생 인원 산출 후 지원"
+    "경기도교육청에서 고교 무상교육을 지원합니다.",
+    "입학금, 수업료, 학교운영지원비, 교과서비를 지원합니다.",
+    "교육청에서 학생 인원을 산출하여 자동 지원하므로 개인이 신청할 필요가 없습니다."
   ],
   "title": "고교 무상교육 지원",
   "verifiedAt": "2027-01-01"

@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 종로구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,21 +16,38 @@
   "benefitTypes": [
     "housing"
   ],
-  "documents": [],
-  "eligibility": [
-    "서울시 관할 장애인거주시설 이용인 중 지역자립욕구가 있는 19세 이상인 자",
-    "서울시에 거주하는 19세이상인 재가장애인(차상위계층 또는 기초생활수급자)"
+  "documents": [
+    "본인 신분증",
+    "본인 도장",
+    "입주신청서",
+    "자기소개서",
+    "생활요약서",
+    "개인정보 동의서",
+    "주민등록표등본",
+    "건강진단서",
+    "기초생활수급자 또는 차상위계층 증명서",
+    "장애인증명서 또는 복지카드 사본",
+    "위임장"
   ],
-  "enrichedHash": null,
-  "exclusions": [],
+  "eligibility": [
+    "공고일 기준 만 19세 이상인 자",
+    "서울시 관할 장애인거주시설 이용인 중 지역자립욕구가 있는 자",
+    "서울시에 거주하는 19세 이상 재가장애인(차상위계층 또는 기초생활수급자)"
+  ],
+  "enrichedHash": "0db92f753bdf193f",
+  "exclusions": [
+    "전문적인 의료서비스나 상시 밀착 관리 서비스가 필요한 경우",
+    "입주 후 자립생활 체험 거절, 공동생활에 현저한 불편·불안을 조성하여 자립생활주택 거주가 어렵다고 판단되는 경우"
+  ],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인자립생활주택지원",
   "howToApply": [
-    "방문신청"
+    "주택 공실 시, 별도 신청방법 및 기간 안내",
+    "종로구청 사회복지과 장애인정책팀 방문 접수"
   ],
   "id": "gov24-300000000103",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
@@ -51,9 +68,9 @@
   "sourceId": "300000000103",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 종로구에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 서비스 개념 및 목적 ",
-    "신청 기간: 주택 공실 시, 별도 신청기간 안내"
+    "서울특별시 종로구에서 장애인 당사자의 지역사회 자립생활 준비를 돕기 위한 주거지원 서비스를 제공합니다.",
+    "체험주택 거주 공간 제공과 함께 전담 코디네이터를 통한 일상 및 지역사회 적응 과정을 지원합니다.",
+    "자세한 사항은 공식 공고에서 최종 확인하시기 바랍니다."
   ],
   "title": "장애인 자립생활주택 지원",
   "verifiedAt": "2027-01-01"

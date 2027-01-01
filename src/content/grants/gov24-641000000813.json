@@ -1,10 +1,10 @@
 {
   "agency": "경기도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,33 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "경기도 내 공공기관, 중견·중소기업 등"
+  "documents": [
+    "사업신청서",
+    "사업자등록증(공장등록증) 등 사업별 상이"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "경기도 내 공공기관",
+    "중견·중소기업 등"
+  ],
+  "enrichedHash": "b48a7504fac0bf06",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "지원 사업별로 상이합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "CP제도 확산 및 홍보를 위한 간담회 및 설명회 지원, 제도 안내 콘텐츠 제작 지원, 경기도 공공기관 및 중소기업용 CP편람 개정 및 제작 지원, CP 도입 및 운영점검 등을 지원합니다.",
+      "q": "어떤 지원을 받을 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "공정거래자율준수제도활성화지원",
   "howToApply": [
-    "직접입력"
+    "지원 사업별 상이한 신청 기간에 맞춰 방문 및 유선, 온라인 신청 등 진행"
   ],
   "id": "gov24-641000000813",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
@@ -52,9 +65,9 @@
   "sourceId": "641000000813",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도에서 안내하는 지원사업입니다.",
-    "지원 내용: - CP제도 확산 및 홍보를 위한 간담회 및 설명회 지원",
-    "신청 기간: 지원 사업별 상이"
+    "경기도에서 공정거래 자율준수제도 활성화 지원 사업을 진행합니다.",
+    "지원 대상은 경기도 내 공공기관, 중견·중소기업 등입니다.",
+    "지원 사업별로 신청 기간과 구비 서류가 상이합니다."
   ],
   "title": "공정거래 자율준수제도 활성화 지원",
   "verifiedAt": "2027-01-01"

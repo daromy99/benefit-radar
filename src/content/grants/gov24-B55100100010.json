@@ -1,10 +1,10 @@
 {
   "agency": "독립기념관",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,23 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "초등학생 4, 5, 6학년(학급별 교육)"
+  "documents": [
+    "해당없음"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "초등학생 4, 5, 6학년 (학급별 교육)"
+  ],
+  "enrichedHash": "f7990bcfe546fc4e",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "독립기념관어린이독립군체험학교",
   "howToApply": [
-    "기타 온라인신청"
+    "독립기념관 홈페이지(www.i815.or.kr)에서 학교 단체 온라인 접수",
+    "선착순 신청"
   ],
   "id": "gov24-B55100100010",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
@@ -50,9 +53,9 @@
   "sourceId": "B55100100010",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "독립기념관에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 대표적 독립군 양성학교인 신흥무관학교 일상생활을 체험하며 독립을 향한 우리 조상들의 희생과 활동을 살펴보는 어린이 체험 교육 프로그램(연 60회)",
-    "신청 기간: 독립기념관 홈페이지, 공문 안내"
+    "독립기념관 어린이 독립군체험학교는 신흥무관학교의 일상생활을 체험하는 어린이 체험 교육 프로그램입니다.",
+    "초등학생 4, 5, 6학년 학급별 교육으로 연 60회 진행됩니다.",
+    "신청은 독립기념관 홈페이지를 통해 학교 단체로 선착순 온라인 접수합니다."
   ],
   "title": "독립기념관 어린이 독립군체험학교",
   "verifiedAt": "2027-01-01"

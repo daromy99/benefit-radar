@@ -1,10 +1,10 @@
 {
   "agency": "인천광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,34 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "주민등록번호(주민등록증, 운전면허증) - 취업취약계층인 경우만 제출",
+    "저소득 : 근로소득원천징수영수증, 건강보험료 납입고지서, 수급자증명서 등 - 취업취약계층인 경우만 제출",
+    "장애인 : 복지카드, 장애인 확인서 - 취업취약계층인 경우만 제출",
+    "우선고용대상청년 : 취업성공패키지 확인서 - 취업취약계층인 경우만 제출"
+  ],
   "eligibility": [
     "인천광역시 거주 미취업 청년(18~39세)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "a71313659664b598",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "매년 3월 경입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "18~39세의 인천광역시 거주 미취업 청년입니다.",
+      "q": "지원 대상 연령은 어떻게 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청년도약기지취업아카데미",
   "howToApply": [
-    "기타 온라인신청"
+    "온라인 신청만 가능"
   ],
   "id": "gov24-628000000750",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
@@ -52,9 +66,9 @@
   "sourceId": "628000000750",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: 직무교육(3개월)과 인턴십(3개월) 연계를 통한 취업 지원",
-    "신청 기간: 매년 3월 경"
+    "인천 청년도약기지(취업아카데미)는 인천광역시가 주관하는 취업 지원 사업입니다.",
+    "직무교육 3개월과 인턴십 3개월 연계를 통해 취업을 지원합니다.",
+    "신청 기간은 매년 3월 경이며 온라인으로만 신청할 수 있습니다."
   ],
   "title": "인천 청년도약기지(취업아카데미)",
   "verifiedAt": "2027-01-01"

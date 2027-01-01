@@ -1,10 +1,10 @@
 {
   "agency": "남양주시복지재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,38 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "제출공문",
+    "배분신청서",
+    "신청기관현황",
+    "사업계획서",
+    "조직도 및 이사회 명단",
+    "기관 증명서류(고유번호증, 시설신고증 등)",
+    "견적 및 비교견정(기능보강만 해당)"
+  ],
   "eligibility": [
     "남양주시 내 발달장애 및 저소득 아동·청소년"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "9749d82f318f9ea1",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "연 1회 공고 후 신청 가능하며, 남양주시복지재단 홈페이지를 확인해야 합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "선정 심사 후 문자 안내된 일자에 계좌입금 방식으로 지급됩니다.",
+      "q": "지원금은 어떻게 지급되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "up케스트라발달장애아동청소년악기교육지원",
   "howToApply": [
-    "직접입력"
+    "남양주시복지재단 홈페이지에서 연 1회 공고 확인",
+    "이메일을 통해 신청"
   ],
   "id": "gov24-O00049300003",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
@@ -50,9 +68,9 @@
   "sourceId": "O00049300003",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "남양주시복지재단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 발달장애 아동·청소년 오케스트라 'UP!케스트라'",
-    "신청 기간: 연 1회 공고 후 신청 가능(남양주시복지재단 홈페이지 확인)"
+    "남양주시복지재단에서 발달장애 아동청소년 악기교육 지원 사업인 UP!케스트라를 운영합니다.",
+    "남양주시 내 발달장애 및 저소득 아동청소년을 대상으로 관내 악기 교육을 지원합니다.",
+    "신청은 이메일을 통해 가능하며 연 1회 공고 후 신청할 수 있습니다."
   ],
   "title": "UP!케스트라 (발달장애 아동청소년 악기교육 지원)",
   "verifiedAt": "2027-01-01"

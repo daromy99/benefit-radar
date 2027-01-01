@@ -1,10 +1,10 @@
 {
   "agency": "재단법인전북특별자치도평생교육장학진흥원",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,22 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "전북 도민"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f7c3bed9f8fa1f40",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "평생교육정보망",
   "howToApply": [
-    "기타 온라인신청"
+    "정보망을 통해 시군 교육 신청 사이트에 접속 후 강좌 신청"
   ],
   "id": "gov24-O00101000014",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
@@ -50,9 +52,9 @@
   "sourceId": "O00101000014",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "재단법인전북특별자치도평생교육장학진흥원에서 안내하는 지원사업입니다.",
-    "지원 내용: 진흥원 누리집 내 도내 14개 시군 평생교육 기관 개요, 운영 프로그램 및 강사 정보 제공",
-    "신청 기간: 접수기관 별 상이"
+    "전북특별자치도 평생교육 정보망 사업입니다.",
+    "진흥원 누리집에서 도내 14개 시군 평생교육 기관 개요, 운영 프로그램 및 강사 정보를 제공합니다.",
+    "정보망을 통해 시군 교육 신청 사이트에 접속한 후 강좌를 신청할 수 있습니다."
   ],
   "title": "전북특별자치도 평생교육 정보망",
   "verifiedAt": "2027-01-01"

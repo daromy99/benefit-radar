@@ -1,10 +1,10 @@
 {
   "agency": "경기도",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,35 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
-  "eligibility": [
-    "경기도 거주 비정규직·특수형태근로종사자(19세 이상, 연소득4,200만원 이하) 신청자 중 추첨을 통해 2,600명 선정하여 지원"
+  "documents": [
+    "주민등록 등본 또는 초본",
+    "고용형태확인서류(비정규직임을 증명하는 서류, 특수형태근로종사자의 경우 위탁/도급/용역 계약서 등)",
+    "소득확인 서류(소득금액증명원)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "경기도 거주 비정규직·특수형태근로종사자 등 19세 이상 노동자",
+    "연소득 4,200만원 이하 노동자",
+    "신청자 중 추첨을 통해 2,600명 선정"
+  ],
+  "enrichedHash": "306377936d3d8ab1",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "별도 공지입니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "본인부담금 15만원과 도 지원금 25만원을 공동 적립하여 총 40만원의 적립금을 지원합니다.",
+      "q": "지원 금액은 어떻게 구성되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "노동자휴가비지원",
   "howToApply": [
-    "기타 온라인신청"
+    "경관광공사 홈페이지 등에서 신청"
   ],
   "id": "gov24-641000000151",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
@@ -50,9 +65,9 @@
   "sourceId": "641000000151",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 경기도 거주 비정규직·특수형태근로종사자 등 19세 이상, 연소득 4,200만원 이하 노동자 2,600명 지원",
-    "신청 기간: 별도 공지"
+    "경기도 거주 비정규직 및 특수형태근로종사자 19세 이상 노동자 2,600명을 지원합니다.",
+    "본인부담금 15만원과 도 지원금 25만원을 합쳐 총 40만원의 적립금을 지원합니다.",
+    "적립금은 전용 온라인몰에서 국내여행 및 문화상품 구매와 이용에 사용할 수 있습니다."
   ],
   "title": "경기도 노동자 휴가비 지원",
   "verifiedAt": "2027-01-01"

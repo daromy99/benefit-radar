@@ -1,10 +1,10 @@
 {
   "agency": "충주시시설관리공단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,22 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "장애인, 국가유공자, 다자녀 등"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "d58709565cfc8bdf",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "각종시설이용요금감면",
   "howToApply": [
-    "기타 온라인신청||방문신청"
+    "방문 신청 및 온라인 예약(체육문화, 휴양, 장례시설)"
   ],
   "id": "gov24-O00035300001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
@@ -52,9 +54,9 @@
   "sourceId": "O00035300001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충주시시설관리공단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 체육시설 감면",
-    "신청 기간: 접수기관 별 상이"
+    "충주시시설관리공단에서 체육시설, 휴양시설, 장례시설, 공영주차장 이용요금을 감면합니다.",
+    "지원대상은 장애인, 국가유공자, 다자녀, 기초생활수급자 등입니다.",
+    "접수기관 별 상이하며 방문 신청 및 온라인 예약으로 진행합니다."
   ],
   "title": "각종시설 이용요금 감면",
   "verifiedAt": "2027-01-01"

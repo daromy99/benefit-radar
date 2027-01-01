@@ -1,9 +1,9 @@
 {
   "agency": "전남광주통합특별시 진도군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
     "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
@@ -18,21 +18,34 @@
   "benefitTypes": [
     "cash"
   ],
-  "documents": [],
+  "documents": [
+    "산후조리 증빙 영수증"
+  ],
   "eligibility": [
     "출생일 기준, 주민등록을 두고 거주하는 산모",
-    "’25. 01. 01. 이후 출산 후, 진도군에 출생 신고한 가정"
+    "'25. 01. 01. 이후 출산 후, 진도군에 출생 신고한 가정"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "6c1d6493fca6d626",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "출생아 1인당 산후조리비 80만원(모바일 지역상품권)을 지원하며, 쌍태아 출산의 경우 지원금의 30%(24만원)을 가산하여 지급합니다.",
+      "q": "지원 금액은 얼마인가요?"
+    },
+    {
+      "a": "병원 산후조리비 및 진료비(산후 우울증 치료비 등), 한의원 한방첩약, 건강보조식품, 운동기구 구입비 등에 이용할 수 있습니다.",
+      "q": "어떤 항목에 사용할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "산후조리비지원",
   "howToApply": [
-    "정부24온라인신청||방문신청"
+    "신청 전 지역상품권 Chak 어플 가입 필수",
+    "방문신청 : 진도군 보건소 출산지원팀",
+    "온라인 : 정부24 또는 진도군 공공앱"
   ],
   "id": "gov24-500000000145",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
@@ -53,9 +66,9 @@
   "sourceId": "500000000145",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 진도군에서 안내하는 지원사업입니다.",
-    "지원 내용: - 지원내용 : 출생아 1인당* 산후조리비 80만원 (모바일 지역상품권)",
-    "신청 기간: 상시신청"
+    "진도군에 주민등록을 둔 산모를 대상으로 산후조리비를 지원합니다.",
+    "출생아 1인당 80만원을 모바일 지역상품권으로 지급합니다.",
+    "방문 또는 온라인을 통해 상시 신청할 수 있습니다."
   ],
   "title": "진도군 산후조리비 지원",
   "verifiedAt": "2027-01-01"

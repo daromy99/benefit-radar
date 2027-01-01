@@ -1,10 +1,10 @@
 {
   "agency": "대전광역시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -20,16 +20,25 @@
   "eligibility": [
     "6세~65세미만 장애인중 유형별로 추가지원이 필요한 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "e5aead5e141ae6c9",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "12월 초 집중신청기간에 신청할 수 있습니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "거주지 관할 주민센터에 방문하여 본인 신청을 하시면 됩니다.",
+      "q": "어디서 신청할 수 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인활동지원추가",
   "howToApply": [
-    "방문신청"
+    "거주지 관할 주민센터에 방문 본인 신청"
   ],
   "id": "gov24-630000000155",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
@@ -50,9 +59,9 @@
   "sourceId": "630000000155",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대전광역시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 활동지원 서비스 시간의 부족으로 어려움을 겪고있는 중증장애인 추가지원",
-    "신청 기간: 12월 초 집중신청기간에 신청"
+    "대전광역시에서 활동지원 서비스 시간이 부족한 중증장애인을 위해 추가지원을 제공합니다.",
+    "신청 자격은 6세 이상 65세 미만 장애인 중 유형별로 추가지원이 필요한 자입니다.",
+    "신청 방법은 거주지 관할 주민센터에 방문하여 본인 신청하면 됩니다."
   ],
   "title": "장애인 활동지원(추가)",
   "verifiedAt": "2027-01-01"

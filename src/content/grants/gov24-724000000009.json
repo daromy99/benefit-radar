@@ -1,10 +1,10 @@
 {
   "agency": "대구광역시교육청",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,23 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "특수학교(급) 고등학교과정 특수교육대상자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "32d75ea9854c7e00",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "특수교육학생진로직업교육프로그램",
   "howToApply": [
-    "직접입력"
+    "공문신청",
+    "신청 시기 : 3월"
   ],
   "id": "gov24-724000000009",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
@@ -50,9 +53,9 @@
   "sourceId": "724000000009",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "대구광역시교육청에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 고등학교과정 특수교육대상자의 진로직업교육 및 취업역량 강화를 위한 직무체험 지원",
-    "신청 기간: 3월"
+    "대구광역시교육청에서 특수교육학생을 위한 진로직업교육 프로그램을 지원합니다.",
+    "외식서비스, 대인서비스, 생산제조, 기초체력 증진 등 다양한 직종의 체험 프로그램을 운영합니다.",
+    "신청은 3월에 학교를 통한 공문 신청으로 진행됩니다."
   ],
   "title": "특수교육학생 진로직업교육 프로그램",
   "verifiedAt": "2027-01-01"

@@ -1,10 +1,10 @@
 {
   "agency": "(재)달서문화재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,36 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "달서아트센터의 예술 아카데미를 수강하고자 하는 자"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "9b55abedfc1396f0",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "신청은 2, 5, 8, 11월에 진행되며 강좌개강은 3, 6, 9, 12월입니다.",
+      "q": "신청 기간과 강좌 개강일은 언제인가요?"
+    },
+    {
+      "a": "강좌 접수신청 후 익일까지 수강료 미납부 시 수강신청이 취소됩니다.",
+      "q": "수강료 미납 시 어떻게 되나요?"
+    },
+    {
+      "a": "별도의 표시가 없는 한 교재비 및 재료비는 포함되지 않으며, 사무실에서 수납하지 않습니다.",
+      "q": "교재비 및 재료비가 수강료에 포함되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "달서아트센터문화강좌",
   "howToApply": [
-    "방문신청||직접입력"
+    "달서아트센터 본관 1층 아카데미 사무실(월~금 09:00~19:00, 토 09:00~17:00 / 점심시간 12:00~13:00) 방문 또는 Tel 053) 584-8721~2 문의",
+    "카드 또는 계좌이체로 수강료 납부"
   ],
   "id": "gov24-O00075300002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
@@ -50,9 +66,9 @@
   "sourceId": "O00075300002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "(재)달서문화재단에서 안내하는 지원사업입니다.",
-    "지원 내용: [예술인문특강]",
-    "신청 기간: 신청: 2,5,8,11월 강좌개강:3,6,9,12월"
+    "달서아트센터 문화강좌는 예술인문, 예술실기, 예술단기강좌로 운영됩니다.",
+    "신청은 2, 5, 8, 11월에 가능하며 강좌개강은 3, 6, 9, 12월입니다.",
+    "자세한 문의는 달서아트센터 문화기획팀 예술아카데미 담당 Tel 053) 584-8721~2로 하실 수 있습니다."
   ],
   "title": "달서아트센터 문화강좌",
   "verifiedAt": "2027-01-01"

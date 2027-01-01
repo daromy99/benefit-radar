@@ -1,10 +1,10 @@
 {
   "agency": "전북특별자치도 김제시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,18 +20,21 @@
   ],
   "documents": [],
   "eligibility": [
-    "김제시에 주소를 두고 거주하는 김제시민의 자녀로 관내학교에 재학중인 중고등학생 (수급자, 차상위, 다문화, 국가유공자 자녀- 20% 포함 선발)"
+    "김제시에 주소를 두고 거주하는 김제시민의 자녀",
+    "관내 학교에 재학 중인 중고등학생 (중1~고3)"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "9670068c586964b0",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "지평선학당방과후교육프로그램지원",
   "howToApply": [
-    "방문신청"
+    "지원요건 충족",
+    "기간 내 구비서류 제출 (연 2회, 선발 공고에 따름)",
+    "방문 신청 (김제지평선학당, 김제시 도작로 74)"
   ],
   "id": "gov24-O00102400012",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
@@ -52,9 +55,9 @@
   "sourceId": "O00102400012",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전북특별자치도 김제시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 운영과목 : 교과(국어,영어,수학), 비교과(컨설팅, 면접 등)",
-    "신청 기간: 선발 공고에 따름"
+    "김제시가 관내 중고등학생 자녀를 둔 시민을 대상으로 방과 후 교육프로그램을 지원합니다.",
+    "국어, 영어, 수학 등 교과 과목과 컨설팅, 면접 등 비교과 프로그램을 입시전문학원 강사가 직강합니다.",
+    "신청은 연 2회 선발 공고에 따라 김제지평선학당에 방문하여 접수할 수 있습니다."
   ],
   "title": "지평선학당 방과 후 교육프로그램 지원",
   "verifiedAt": "2027-01-01"

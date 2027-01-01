@@ -1,10 +1,10 @@
 {
   "agency": "경기도 광주시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,20 +16,32 @@
   "benefitTypes": [
     "loan"
   ],
-  "documents": [],
+  "documents": [
+    "전집대출 신청서"
+  ],
   "eligibility": [
     "경기도 광주시민"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "f170b03d6a00e2ff",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "어린이 전집 1질을 30일간 대출합니다.",
+      "q": "대출 기간은 어떻게 되나요?"
+    },
+    {
+      "a": "모집 공고 시 해당 도서관에 방문하여 접수합니다.",
+      "q": "신청은 어떻게 하나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "어린이전집대출서비스",
   "howToApply": [
-    "방문신청"
+    "도서대출회원 가입 (온라인 발급 또는 방문 발급)",
+    "모집 공고 시 해당 도서관 방문 접수 및 신청서 제출"
   ],
   "id": "gov24-554000000192",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
@@ -50,9 +62,9 @@
   "sourceId": "554000000192",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "경기도 광주시에서 안내하는 지원사업입니다.",
-    "지원 내용: ○대상: 경기도 광주시민",
-    "신청 기간: 1차: 2월 중 / 2차: 6월 중 / 3차: 8월 중"
+    "경기도 광주시민을 대상으로 어린이 전집 1질을 30일간 대출해 주는 서비스입니다.",
+    "신청 기간은 1차 2월 중, 2차 6월 중, 3차 8월 중으로 예정되어 있습니다.",
+    "모집 공고 시 해당 도서관을 방문하여 신청서를 제출하면 됩니다."
   ],
   "title": "어린이 전집대출 서비스",
   "verifiedAt": "2027-01-01"

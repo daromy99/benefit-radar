@@ -1,10 +1,10 @@
 {
   "agency": "서울문화재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,21 +16,33 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "홈페이지 내 공고 확인 요망"
+  ],
   "eligibility": [
-    "문화예술교육 기획·운영 역량을 가진 문화예술(교육)단체, 개인(교육예술가, 기획자 등)",
+    "문화예술교육 기획·운영 역량을 가진 문화예술(교육)단체",
+    "개인(교육예술가, 기획자 등)",
     "※ 유형 별 지원대상 상이"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "54abad8b8e3c0557",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "접수기관 별 상이합니다.",
+      "q": "신청기간은 언제인가요?"
+    },
+    {
+      "a": "원문에 금액이 기재되어 있지 않습니다.",
+      "q": "지원 금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "서울문화예술교육지원사업",
   "howToApply": [
-    "기타 온라인신청"
+    "서울문화예술지원시스템 홈페이지(scas.kr)를 통한 온라인 신청"
   ],
   "id": "gov24-O00083200002",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
@@ -51,9 +63,9 @@
   "sourceId": "O00083200002",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울문화재단에서 안내하는 지원사업입니다.",
-    "지원 내용: · 유아부터 성인까지 시민 누구나 예술을 경험하고 창작할 수 있는 예술교육 프로그램 발굴 및 지원을 통해 서울 시민 문화예술 창작 기회 및 접근성 제고",
-    "신청 기간: 접수기관 별 상이"
+    "유아부터 성인까지 시민 누구나 예술을 경험하고 창작할 수 있는 예술교육 프로그램을 발굴하고 지원합니다.",
+    "예술(가)단체의 예술교육에서의 새로운 시도 및 도전 기회를 확대하고 신규 문화예술교육 콘텐츠 발굴을 도모합니다.",
+    "지역 문화예술교육 기반 조성 지원을 통해 서울형 문화예술교육의 일상화를 추진합니다."
   ],
   "title": "서울문화예술교육지원사업",
   "verifiedAt": "2027-01-01"

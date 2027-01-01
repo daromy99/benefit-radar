@@ -1,10 +1,10 @@
 {
   "agency": "전남광주통합특별시 목포시",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,30 @@
   "benefitTypes": [
     "housing"
   ],
-  "documents": [],
-  "eligibility": [
-    "기초수급자, 차상위장애인, 독거노인, 한부모"
+  "documents": [
+    "취약계층 증빙서류"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "기초수급자",
+    "차상위장애인",
+    "독거노인",
+    "한부모"
+  ],
+  "enrichedHash": "94a20e04509bc3ef",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "단독형경보감지기, 분말형 소화기 각 1개를 지원합니다.",
+      "q": "지원받는 소방시설은 무엇인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "주택용소방시설설치지원",
   "howToApply": [
-    "방문신청"
+    "7월경 신청 기간에 맞춰 방문신청"
   ],
   "id": "gov24-480000000124",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
@@ -52,9 +62,9 @@
   "sourceId": "480000000124",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "전남광주통합특별시 목포시에서 안내하는 지원사업입니다.",
-    "지원 내용: 화재취약계층(기초생활수급자, 차상위, 독거노인, 한부모가족) 단독형경보감지기, 분말형 소화기 각1개 지원",
-    "신청 기간: 7월경 신청"
+    "목포시에서 화재취약계층을 대상으로 주택용 소방시설 설치를 지원합니다.",
+    "기초생활수급자, 차상위, 독거노인, 한부모가족에게 단독형경보감지기와 분말형 소화기를 각 1개씩 지원합니다.",
+    "신청 기간은 7월경이며 취약계층 증빙서류를 지참하여 방문 신청할 수 있습니다."
   ],
   "title": "주택용 소방시설 설치지원",
   "verifiedAt": "2027-01-01"

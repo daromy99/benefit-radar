@@ -1,10 +1,10 @@
 {
   "agency": "충청남도 부여군",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,35 @@
   "benefitTypes": [
     "housing"
   ],
-  "documents": [],
-  "eligibility": [
-    "관내 주민등록을 두고 거주하거나 전입하고자 하는 무주택자 중 기준 중위소득 150%이하인 18~39세 청년 또는 신혼부부"
+  "documents": [
+    "입주신청서, 개인정보수집 이용 및 제공 동의서, 무주택자 확인각서 각 1부",
+    "가족관계증명서(상세) 1부",
+    "주민등록 등본 1부",
+    "건강보험 자격득실 확인서 1부",
+    "건강보험료 납부 확인서 1부",
+    "혼인관계증명서(상세) 1부(신혼부부인 경우에만 제출)",
+    "지방세 세목별 과세증명서(전국 단위)",
+    "소득 입증 서류 1부"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "관내 주민등록을 두고 거주하거나 전입하고자 하는 무주택자",
+    "기준 중위소득 150% 이하인 18~39세 청년 또는 신혼부부"
+  ],
+  "enrichedHash": "91412c94ba2a7b2e",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "1인 1실, 1년 거주 가능하며 1년 연장하여 최대 2년까지 가능합니다.",
+      "q": "거주 기간은 얼마나 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청년셰어하우스운영",
   "howToApply": [
-    "방문신청"
+    "부여군청 전략사업과 인구청년팀 방문신청"
   ],
   "id": "gov24-457000000157",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
@@ -52,9 +67,9 @@
   "sourceId": "457000000157",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "충청남도 부여군에서 안내하는 지원사업입니다.",
-    "지원 내용: 지역 청년에게 저렴한 월세로 주거지원 ",
-    "신청 기간: 홈페이지 공고를 통한 모집"
+    "부여군에서 지역 청년과 신혼부부를 위해 저렴한 월세로 주거를 지원하는 사업입니다.",
+    "관내에 거주하거나 전입 예정인 18~39세 무주택 청년 또는 신혼부부가 대상입니다.",
+    "부여군청 전략사업과 인구청년팀을 방문하여 신청할 수 있습니다."
   ],
   "title": "부여군 청년셰어하우스 운영",
   "verifiedAt": "2027-01-01"

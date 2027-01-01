@@ -1,10 +1,10 @@
 {
   "agency": "(재)전남광주통합특별시청소년미래재단",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -18,20 +18,33 @@
   "benefitTypes": [
     "voucher"
   ],
-  "documents": [],
+  "documents": [
+    "해당없음"
+  ],
   "eligibility": [
     "인터넷, 스마트폰 주의 위험 사용자군 청소년, 학부모"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "33fb9fd79257bfdc",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "접수기관 별 상이합니다.",
+      "q": "신청기간이 어떻게 되나요?"
+    },
+    {
+      "a": "원문에 금액 정보는 (없음)으로 기재되어 있습니다.",
+      "q": "지원금액은 얼마인가요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "디지털미디어피해청소년회복지원",
   "howToApply": [
-    "기타 온라인신청||방문신청||직접입력"
+    "온라인 신청: 홈페이지 통한 접수",
+    "방문 신청: 학교 직접 방문 통한 접수",
+    "기타: 지역별 학교 공문발송"
   ],
   "id": "gov24-O00093800004",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
@@ -52,9 +65,9 @@
   "sourceId": "O00093800004",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "(재)전남광주통합특별시청소년미래재단에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 인터넷스마트폰 과의존 예방해소를 위한 체계적 발굴 및 효과적 치유 지원 서비스 제공",
-    "신청 기간: 접수기관 별 상이"
+    "(재)전남광주통합특별시청소년미래재단에서 디지털 미디어 피해청소년 회복지원을 제공합니다.",
+    "인터넷과 스마트폰 주의 위험 사용자군 청소년 및 학부모를 대상으로 치유 지원 서비스를 지원합니다.",
+    "신청 기간은 접수기관 별로 다릅니다."
   ],
   "title": "디지털 미디어 피해청소년 회복지원",
   "verifiedAt": "2027-01-01"

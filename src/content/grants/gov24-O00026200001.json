@@ -1,10 +1,10 @@
 {
   "agency": "인천도시공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,22 +20,31 @@
   ],
   "documents": [],
   "eligibility": [
-    "신청조건 : 무주택 미혼 청년(대학생, 취준생, 만19-39세)",
-    "순위별 자격",
-    "생계·주거·의료급여 수급자 등",
+    "무주택 미혼 청년 (대학생, 취준생, 만19-39세)",
+    "생계·주거·의료급여 수급자 등 (순위별 자격)",
     "본인·부모 월평균소득 100%",
     "본인 월평균소득 100%"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "01144471e4b23634",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "재계약 4회 가능하며 최장 10년 거주할 수 있습니다.",
+      "q": "임대기간은 얼마나 되나요?"
+    },
+    {
+      "a": "인천광역시 관내에 위치합니다.",
+      "q": "대상 주택은 어디에 있나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "청년매입임대주택지원",
   "howToApply": [
-    "방문신청"
+    "인천도시공사 홈페이지 공고문 확인",
+    "방문 신청"
   ],
   "id": "gov24-O00026200001",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
@@ -56,9 +65,9 @@
   "sourceId": "O00026200001",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천도시공사에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 입주지원",
-    "신청 기간: 인천도시공사 홈페이지 공고문 확인"
+    "인천도시공사에서 청년 매입임대주택 입주지원을 시행합니다.",
+    "무주택 미혼 청년(대학생, 취준생, 만19-39세)을 대상으로 합니다.",
+    "인천광역시 관내의 국민주택규모(50㎡) 이하 다세대 및 연립주택 등을 지원합니다."
   ],
   "title": "청년 매입임대주택 지원",
   "verifiedAt": "2027-01-01"

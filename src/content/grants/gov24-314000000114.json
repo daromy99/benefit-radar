@@ -1,10 +1,10 @@
 {
   "agency": "서울특별시 양천구",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [],
@@ -16,21 +16,27 @@
   "benefitTypes": [
     "housing"
   ],
-  "documents": [],
-  "eligibility": [
-    "중증 장애인 가정에 일상생활의 불편을 해고할 무장애 편의시설 설치",
-    "화장실 개조, 문턱제거, 경사로, 핸드레일, 에너지 효율 시공 등"
+  "documents": [
+    "주거편의지원 신청서 및 현장조사표",
+    "임대인 동의서",
+    "개인정보 수집 및 이용 동의서",
+    "주거환경 개선비 일부 자부담 동의서(중위소득 50~60% 신청자만 해당)"
   ],
-  "enrichedHash": null,
+  "eligibility": [
+    "관내 저소득 장애인가구",
+    "중증 장애인 가정"
+  ],
+  "enrichedHash": "9d7c486bf994689d",
   "exclusions": [],
   "faq": [],
   "firstSeenAt": "2026-11-28",
   "groupKey": "장애인주거환경개선지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청",
+    "방문 및 전화신청 등 (접수기관 별 상이)"
   ],
   "id": "gov24-314000000114",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
@@ -51,9 +57,9 @@
   "sourceId": "314000000114",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "서울특별시 양천구에서 안내하는 지원사업입니다.",
-    "지원 내용: - 대 상 : 관내 저소득 장애인가구",
-    "신청 기간: 접수기관 별 상이"
+    "서울특별시 양천구에서 관내 저소득 장애인가구를 대상으로 장애인 주거환경 개선을 지원합니다.",
+    "중증 장애인 가정에 일상생활의 불편을 해소할 무장애 편의시설 설치 및 주거환경 개선 등을 지원합니다.",
+    "신청은 방문 및 전화신청 등으로 가능하며, 접수기관 별로 신청기간이 상이합니다."
   ],
   "title": "장애인 주거환경 개선 지원",
   "verifiedAt": "2027-01-01"

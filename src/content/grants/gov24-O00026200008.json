@@ -1,10 +1,10 @@
 {
   "agency": "인천도시공사",
   "ai": {
-    "generated": false,
-    "generatedAt": null,
-    "grounded": false,
-    "provider": null
+    "generated": true,
+    "generatedAt": "2027-01-01",
+    "grounded": true,
+    "provider": "gemini:gemini-3.5-flash-lite"
   },
   "applyUrl": null,
   "audiences": [
@@ -20,24 +20,31 @@
   ],
   "documents": [],
   "eligibility": [
-    "신청조건",
     "신혼ㆍ신생아Ⅰ : 월평균소득 70%(맞벌이 90%)",
     "신혼ㆍ신생아Ⅱ : 월평균소득 130%(맞벌이 200%)",
-    "순위별 자격",
     "자녀有 (예비)신혼부부, 한부모가족",
     "자녀無 (예비)신혼부부, 한부모가족",
     "6세 이하 자녀有"
   ],
-  "enrichedHash": null,
+  "enrichedHash": "41e5f9d1b2ad12f7",
   "exclusions": [],
-  "faq": [],
+  "faq": [
+    {
+      "a": "문의 또는 인천도시공사 홈페이지 공고문을 확인해야 합니다.",
+      "q": "신청 기간은 언제인가요?"
+    },
+    {
+      "a": "재계약 4회 가능하여 최장 10년 거주할 수 있으며, 자녀가 있는 경우 2회 연장하여 최장 14년 거주 가능합니다.",
+      "q": "임대 기간은 얼마나 되나요?"
+    }
+  ],
   "firstSeenAt": "2026-11-28",
   "groupKey": "신혼신생아매입임대주택지원",
   "howToApply": [
-    "방문신청"
+    "방문 신청"
   ],
   "id": "gov24-O00026200008",
-  "indexable": false,
+  "indexable": true,
   "isSample": false,
   "lastSeenAt": "2027-01-01",
   "lifecycle": "active",
@@ -58,9 +65,9 @@
   "sourceId": "O00026200008",
   "sourceUrl": "https://www.gov.kr/portal/main",
   "summary3": [
-    "인천도시공사에서 안내하는 지원사업입니다.",
-    "지원 내용: ○ 입주지원",
-    "신청 기간: 문의 / 인천도시공사 홈페이지 공고문 확인"
+    "인천도시공사에서 신혼 및 신생아를 위한 매입임대주택 입주를 지원합니다.",
+    "소득 기준과 순위별 자격에 따라 신혼ㆍ신생아Ⅰ·Ⅱ로 나누어 지원합니다.",
+    "인천광역시 관내 국민주택규모 이하 다세대 및 연립주택 등을 대상으로 합니다."
   ],
   "title": "신혼ㆍ신생아 매입임대주택 지원",
   "verifiedAt": "2027-01-01"
