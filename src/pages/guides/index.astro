@@ -4,6 +4,7 @@ import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import { formatDotted } from '../../lib/date';
 import { GUIDES, GUIDES_DESCRIPTION, GUIDES_TITLE, guidePath } from '../../lib/guides';
 import { breadcrumbLd } from '../../lib/jsonld';
+import { OTHER_SERVICES, OTHER_SERVICES_TITLE } from '../../lib/other-services';
 
 const crumbs = [{ name: '홈', href: '/' }, { name: GUIDES_TITLE }];
 ---
@@ -36,5 +37,16 @@ const crumbs = [{ name: '홈', href: '/' }, { name: GUIDES_TITLE }];
         <a href="/#sms" class="btn btn-secondary w-full sm:w-auto">안내 문자로 진단하기</a>
       </div>
     </section>
+    <p class="mt-10 border-t border-line pt-5 text-sm text-muted" data-other-services-line>
+      {OTHER_SERVICES_TITLE}:{' '}
+      {
+        OTHER_SERVICES.map((s, i) => (
+          <Fragment>
+            {i > 0 && ' · '}
+            <a href={s.href} target="_blank" rel="noopener" class="font-semibold">{s.name}</a>
+          </Fragment>
+        ))
+      }
+    </p>
   </main>
 </BaseLayout>

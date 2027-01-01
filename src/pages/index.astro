@@ -3,6 +3,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import ComparePanel from '../components/ComparePanel.astro';
 import SmsPanel from '../components/SmsPanel.astro';
 import SoonDashboard from '../components/SoonDashboard.astro';
+import OtherServices from '../components/OtherServices.astro';
 import { FAQ } from '../lib/faq';
 import { GUIDES, GUIDES_TITLE, guidePath } from '../lib/guides';
 import { faqLd, webApplicationLd } from '../lib/jsonld';
@@ -314,6 +315,8 @@ const PROMISES = ['로그인 없음', '카드/은행 연결 없음', '브라우�
       </ul>
       <p class="mt-3"><a href="/guides">{GUIDES_TITLE} 모두 보기</a></p>
     </section>
+
+    <OtherServices />
 
     {/* ---------- 스크립트가 복제해 쓰는 조각 ---------- */}
     <template id="tpl-item">

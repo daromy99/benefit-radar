@@ -177,3 +177,49 @@ describe('링크', () => {
     }
   });
 });
+
+describe('도도넥스트의 다른 서비스 배너', () => {
+  const expected: Array<[string, string]> = [
+    ['https://getaicard.com', 'GetAICard'],
+    ['https://haruread.com', '하루리드'],
+    ['https://pocketkorea.com/foreign-friendly', '포켓코리아'],
+    ['https://dodonext.com/play', '도도넥스트 /play'],
+  ];
+
+  it('홈 하단(가이드 목록 아래, 푸터 위)에 4개 카드가 새 창 링크로 있다', () => {
+    const home = html('/');
+    const section = /<section[^>]*data-other-services[\s\S]*?<\/section>/.exec(home)?.[0] ?? '';
+    expect(section).toContain('도도넥스트의 다른 서비스');
+    const tags = [...section.matchAll(/<a\s[^>]*>/g)].map((m) => m[0]);
+    expect(tags).toHaveLength(4);
+    for (const [href, name] of expected) {
+      expect(section).toContain(`href="${href}"`);
+      expect(section).toContain(name);
+    }
+    for (const tag of tags) {
+      expect(tag).toMatch(/target="_blank"/);
+      expect(tag).toMatch(/rel="noopener"/);
+    }
+    expect(home.indexOf('data-other-services')).toBeGreaterThan(home.indexOf('data-guides'));
+    expect(home.indexOf('data-other-services')).toBeLessThan(home.indexOf('<footer'));
+  });
+
+  it('/guides 하단 한 줄에도 4개 링크가 새 창으로 있다', () => {
+    const hub = html('/guides');
+    const line = /<p[^>]*data-other-services-line[\s\S]*?<\/p>/.exec(hub)?.[0] ?? '';
+    const tags = [...line.matchAll(/<a\s[^>]*>/g)].map((m) => m[0]);
+    expect(tags).toHaveLength(4);
+    for (const [href] of expected) expect(line).toContain(`href="${href}"`);
+    for (const tag of tags) {
+      expect(tag).toMatch(/target="_blank"/);
+      expect(tag).toMatch(/rel="noopener"/);
+    }
+  });
+
+  it('광고·색인 설정은 그대로다', () => {
+    const home = html('/');
+    expect(home).toContain(`adsbygoogle.js?client=${ADSENSE}`);
+    expect(home).toMatch(/<meta name="robots" content="index, follow/);
+    expect(readFileSync(join(out, 'ads.txt'), 'utf8')).toContain('pub-3917540873579229');
+  });
+});
