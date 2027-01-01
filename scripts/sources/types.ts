@@ -37,6 +37,11 @@ export interface AdapterContext {
 export interface FetchResult<Raw> {
   items: Raw[];
   apiCalls: number;
+  /**
+   * 수집 상한(페이지 상한·응답 잘림)에 닿아 전체 목록을 받지 못한 실행.
+   * 이번에 안 보인 공고를 "원천에서 사라졌다"고 단정할 수 없으므로 미수신(missCount) 집계에서 뺀다.
+   */
+  truncated?: boolean;
 }
 
 export interface SourceAdapter<Raw = unknown> {

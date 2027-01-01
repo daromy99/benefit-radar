@@ -18,7 +18,7 @@ export function escapeHtml(s: string): string {
 export function statusBadgeHtml(period: GrantIndexItem['period'], today: string, extraClass = ''): string {
   const v = getStatusView(period, today);
   return (
-    `<span class="status-badge ${extraClass}" data-status data-tone="${v.status}" data-kind="${period.kind}"` +
+    `<span class="status-badge ${extraClass}" data-status data-tone="${v.status}" data-kind="${period.kind}"${period.closed ? ' data-closed="1"' : ''}` +
     ` data-start="${period.startDate ?? ''}" data-end="${period.endDate ?? ''}"${period.noApply ? ' data-noapply="1"' : ''}>${escapeHtml(v.text)}</span>`
   );
 }

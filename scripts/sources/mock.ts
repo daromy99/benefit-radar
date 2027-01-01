@@ -12,7 +12,7 @@ export const mockAdapter: SourceAdapter<MockRaw> = {
     return { items: buildSampleRaw(ctx.today), apiCalls: 0 };
   },
 
-  toDraft(raw): GrantDraft {
+  toDraft(raw, ctx): GrantDraft {
     const { regions, regionDetail } = mapRegions(raw.regionText);
     const base = `https://www.example.com/sample/${raw.id}`;
     return {
@@ -27,7 +27,7 @@ export const mockAdapter: SourceAdapter<MockRaw> = {
       regionDetail,
       benefitTypes: mapBenefitTypes(raw.supportTypeText),
       benefit: { headline: raw.support, amountText: raw.amountText },
-      period: parsePeriod(raw.periodText),
+      period: parsePeriod(raw.periodText, ctx.today),
       sections: {
         target: raw.targetText,
         support: raw.support,

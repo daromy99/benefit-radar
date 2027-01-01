@@ -1,6 +1,7 @@
 // 원천 텍스트 → 구조화 필드 정규화 (순수 함수).
-import { isValidYmd } from '../../src/lib/date';
+import { todayKST, isValidYmd } from '../../src/lib/date';
 import type { Audience, BenefitType, Period, Region } from '../../src/lib/schema';
+import { isExplicitlyClosedText, isPastYearText } from '../../src/lib/status';
 
 export function stripHtml(s: string): string {
   return s
@@ -82,24 +83,33 @@ export function isNoApplyText(text: string | null | undefined): boolean {
   return t !== '' && NO_APPLY_PATTERNS.some((re) => re.test(t));
 }
 
-/** 엣지케이스 #1: 날짜가 아닌 기간 표현(상시/예산소진/별도 공지)을 보존. */
-export function parsePeriod(text: string | null | undefined): Period {
+/**
+ * 엣지케이스 #1: 날짜가 아닌 기간 표현(상시/예산소진/별도 공지)을 보존.
+ * - "접수 마감·마감완료"처럼 이미 마감된 문구는 예산소진·선착순·상시보다 먼저 판정해 kind 'closed' 로 둔다.
+ * - 지난 연도(예: 2027년에 본 "2026년 선착순")만 적힌 문구도 마감으로 본다 (today 기준·KST 날짜).
+ */
+export function parsePeriod(text: string | null | undefined, today: string = todayKST()): Period {
   const rawText = (text ?? '').trim();
   const base = { startDate: null, endDate: null, rawText };
   if (!rawText) return { kind: 'unknown', ...base };
 
   const isNoApply = isNoApplyText(rawText);
   const noApply = isNoApply ? { noApply: true } : {};
+  const closed = { kind: 'closed' as const, ...base, ...noApply };
+  if (isExplicitlyClosedText(rawText)) return closed;
   const dates = extractDates(rawText);
   if (dates.length >= 2) {
     let [start, end] = [dates[0], dates[1]];
     if (end < start) [start, end] = [end, start];
     return { kind: 'fixed', startDate: start, endDate: end, rawText, ...noApply };
   }
-  if (/예산\s*(범위|소진)|소진\s*시|선착순|자금\s*소진/.test(rawText)) return { kind: 'budget', ...base, ...noApply };
+  const pastYearOnly = isPastYearText(rawText, today);
+  if (/예산\s*(범위|소진)|소진\s*시|선착순|자금\s*소진/.test(rawText)) {
+    return pastYearOnly ? closed : { kind: 'budget', ...base, ...noApply };
+  }
   // 신청이 필요 없는 혜택은 사실상 상시 적용 → 날짜가 없으면 '상시'로 묶고 원문은 그대로 보존
   if (/상시|연중|수시|365/.test(rawText) || (isNoApply && dates.length === 0)) {
-    return { kind: 'always', ...base, ...noApply };
+    return pastYearOnly ? closed : { kind: 'always', ...base, ...noApply };
   }
   if (dates.length === 1) {
     const startOnly = /부터|시작|오픈/.test(rawText) && !/까지|마감/.test(rawText);
@@ -107,6 +117,7 @@ export function parsePeriod(text: string | null | undefined): Period {
       ? { kind: 'fixed', startDate: dates[0], endDate: null, rawText, ...noApply }
       : { kind: 'fixed', startDate: null, endDate: dates[0], rawText, ...noApply };
   }
+  if (pastYearOnly) return closed;
   return { kind: 'unknown', ...base };
 }
 

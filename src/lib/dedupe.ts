@@ -1,5 +1,6 @@
 // 같은 groupKey(같은 사업)의 지역 변형 공고 중 색인 대표 1장을 고르는 순수 함수.
 // 공고 상세(noindex)와 astro.config.mjs(사이트맵 제외)가 같은 기준을 쓴다.
+import { getStatus, type PeriodLike } from './status';
 import { grantContentLength, isThinGrant } from './thin';
 
 export interface DedupeGrantLike {
@@ -9,6 +10,8 @@ export interface DedupeGrantLike {
   indexable: boolean;
   regions: readonly string[];
   regionDetail?: string | null;
+  /** 기간 — 마감(closed)·지난 연도 문구는 색인에서 뺀다 */
+  period: PeriodLike;
   verifiedAt?: string;
   lastSeenAt?: string;
   summary3?: string[];
@@ -16,9 +19,12 @@ export interface DedupeGrantLike {
   documents?: string[];
 }
 
-/** 색인 후보: 활성·indexable 이고 내용이 얇지 않은 공고. */
-export function isIndexEligibleGrant(g: DedupeGrantLike): boolean {
-  return g.indexable === true && g.lifecycle === 'active' && !isThinGrant(g);
+/** 색인 후보: 활성·indexable·내용이 얇지 않고, 아직 마감되지 않은 공고. */
+export function isIndexEligibleGrant(g: DedupeGrantLike, today: string): boolean {
+  if (g.indexable !== true || g.lifecycle !== 'active' || isThinGrant(g)) return false;
+  // 마감 공고는 30일 뒤 삭제(404)되므로 사이트맵·색인에서 미리 뺀다.
+  // 기간 문구가 마감·지난 연도를 뜻하는데 저장된 kind 가 옛 파싱 결과여도 getStatus 가 기간 원문으로 판정한다.
+  return getStatus(g.period, today) !== 'closed';
 }
 
 /**
@@ -54,10 +60,10 @@ export function compareRepresentative(a: DedupeGrantLike, b: DedupeGrantLike): n
 }
 
 /** groupKey별 색인 대표 1장. groupKey가 비었거나 색인 후보가 아닌 공고는 넣지 않는다. */
-export function findGroupRepresentatives<T extends DedupeGrantLike>(grants: readonly T[]): Map<string, T> {
+export function findGroupRepresentatives<T extends DedupeGrantLike>(grants: readonly T[], today: string): Map<string, T> {
   const reps = new Map<string, T>();
   for (const g of grants) {
-    if (!g.groupKey || !isIndexEligibleGrant(g)) continue;
+    if (!g.groupKey || !isIndexEligibleGrant(g, today)) continue;
     const prev = reps.get(g.groupKey);
     if (!prev || compareRepresentative(g, prev) < 0) reps.set(g.groupKey, g);
   }
@@ -65,11 +71,11 @@ export function findGroupRepresentatives<T extends DedupeGrantLike>(grants: read
 }
 
 /** 색인 가능한 공고 id 집합. 같은 groupKey에서는 대표 1장만 들어간다. */
-export function indexableGrantIds<T extends DedupeGrantLike>(grants: readonly T[]): Set<string> {
-  const reps = findGroupRepresentatives(grants);
+export function indexableGrantIds<T extends DedupeGrantLike>(grants: readonly T[], today: string): Set<string> {
+  const reps = findGroupRepresentatives(grants, today);
   const ids = new Set<string>();
   for (const g of grants) {
-    if (!isIndexEligibleGrant(g)) continue;
+    if (!isIndexEligibleGrant(g, today)) continue;
     if (!g.groupKey || reps.get(g.groupKey)?.id === g.id) ids.add(g.id);
   }
   return ids;

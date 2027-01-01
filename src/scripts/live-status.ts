@@ -5,10 +5,16 @@ import { getStatusView } from '../lib/status';
 export function refreshStatuses(root: ParentNode = document): void {
   const today = todayKST();
   root.querySelectorAll<HTMLElement>('[data-status]').forEach((el) => {
-    const kind = el.dataset.kind as 'fixed' | 'always' | 'budget' | 'unknown' | undefined;
+    const kind = el.dataset.kind as 'fixed' | 'always' | 'budget' | 'unknown' | 'closed' | undefined;
     if (!kind) return;
     const view = getStatusView(
-      { kind, startDate: el.dataset.start || null, endDate: el.dataset.end || null, noApply: el.dataset.noapply === '1' },
+      {
+        kind,
+        startDate: el.dataset.start || null,
+        endDate: el.dataset.end || null,
+        noApply: el.dataset.noapply === '1',
+        closed: el.dataset.closed === '1',
+      },
       today,
     );
     if (el.textContent !== view.text) el.textContent = view.text;

@@ -49,6 +49,8 @@ interface SourceReport {
   status: 'ok' | 'skipped' | 'failed';
   fetched: number;
   apiCalls: number;
+  /** 수집 상한에 닿아 목록이 잘렸으면 true (이 소스는 미수신 집계를 건너뛴다) */
+  truncated?: boolean;
   reason?: string;
   error?: string;
 }
@@ -174,6 +176,8 @@ export async function runSync(partial: Partial<SyncOptions> & { source: 'mock' |
   const prunedIds = new Set<string>();
   const stale = (p: { kind: string; endDate: string | null }) => isStaleClosed(p, today, opts.closedRetentionDays);
 
+  // 수집 상한에 닿은 소스: 이번에 안 보인 공고를 미수신(missCount)으로 세지 않는다.
+  const truncatedSources = new Set<string>();
   for (const adapter of adapters) {
     const gate = adapter.gate(opts.env);
     if (!gate.enabled) {
@@ -182,8 +186,12 @@ export async function runSync(partial: Partial<SyncOptions> & { source: 'mock' |
       continue;
     }
     try {
-      const { items, apiCalls } = await adapter.fetchList(ctx);
+      const { items, apiCalls, truncated } = await adapter.fetchList(ctx);
       adapter.sources.forEach((s) => okSources.add(s));
+      if (truncated) {
+        adapter.sources.forEach((s) => truncatedSources.add(s));
+        log(`[${adapter.id}] 수집 상한에 닿음(${items.length}건) → 이 소스는 미수신으로 세지 않습니다`);
+      }
       let mapped = 0;
       for (const raw of items) {
         let draft: GrantDraft | null = null;
@@ -203,7 +211,7 @@ export async function runSync(partial: Partial<SyncOptions> & { source: 'mock' |
         mapped++;
         freshs.push(finalizeDraft(draft, adapter, id, existingById.get(id)));
       }
-      report.sources[adapter.id] = { status: 'ok', fetched: items.length, apiCalls };
+      report.sources[adapter.id] = { status: 'ok', fetched: items.length, apiCalls, ...(truncated ? { truncated: true } : {}) };
       log(`[${adapter.id}] 수신 ${items.length}건 → 변환 ${mapped}건 (호출 ${apiCalls}회)`);
     } catch (e) {
       const msg = (e as Error).message;
@@ -241,6 +249,7 @@ export async function runSync(partial: Partial<SyncOptions> & { source: 'mock' |
   for (const g of existingList) {
     if (seen.has(g.id) || purgeIds.has(g.id) || prunedIds.has(g.id)) continue;
     if (!okSources.has(g.source) || g.lifecycle === 'removed') continue;
+    if (truncatedSources.has(g.source)) continue; // 상한에 닿은 실행: 안 보인 공고를 삭제 쪽으로 몰지 않는다
     const next = markMissed(g);
     missedGrants.push(next);
     report.counts.missed++;

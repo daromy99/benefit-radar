@@ -96,6 +96,20 @@ describe('validateDraft', () => {
     expect(GuideSchema.parse(fm).order).toBe(16);
   });
 
+  it('프런트매터 날짜는 큰따옴표 문자열로 직렬화한다 (따옴표가 없으면 YAML 1.1 해석에서 Date 가 돼 빌드 실패)', () => {
+    const r = validateDraft(raw(), ctx());
+    const md = serializeGuide(r.guide!, r.body!);
+    expect(md).toContain(`publishedAt: "${TODAY}"`);
+    expect(md).toContain(`updatedAt: "${TODAY}"`);
+    const fm = md.match(/^---\n([\s\S]*?)\n---/)![1];
+    // yaml-1.1 스키마(Astro 가 쓰는 해석)에서도 문자열이어야 한다
+    const parsed = parse(fm, { schema: 'yaml-1.1' });
+    expect(typeof parsed.publishedAt).toBe('string');
+    expect(typeof parsed.updatedAt).toBe('string');
+    // 따옴표가 없는 같은 값은 Date 객체가 된다 (회귀 재현)
+    expect(parse(`publishedAt: ${TODAY}`, { schema: 'yaml-1.1' }).publishedAt).toBeInstanceOf(Date);
+  });
+
   it('slug 중복·형식 오류·구조 누락·없는 링크를 잡는다', () => {
     expect(validateDraft(raw({ slug: 'rent' }), ctx()).errors.join()).toMatch(/이미 있음/);
     expect(validateDraft(raw({ slug: 'Bad Slug' }), ctx()).ok).toBe(false);
