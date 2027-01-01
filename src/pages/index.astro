@@ -4,6 +4,7 @@ import ComparePanel from '../components/ComparePanel.astro';
 import SmsPanel from '../components/SmsPanel.astro';
 import SoonDashboard from '../components/SoonDashboard.astro';
 import { FAQ } from '../lib/faq';
+import { GUIDES, GUIDES_TITLE, guidePath } from '../lib/guides';
 import { faqLd, webApplicationLd } from '../lib/jsonld';
 import { STAGES } from '../lib/money/calendar';
 import { BURDEN_LABEL, CHICKEN_PRICE, chicken, estimate, formula, won } from '../lib/money/calc';
@@ -303,6 +304,15 @@ const PROMISES = ['로그인 없음', '카드/은행 연결 없음', '브라우�
           ))
         }
       </div>
+    </section>
+
+    <section class="container-x pt-12" aria-labelledby="guides-h" data-guides>
+      <h2 id="guides-h" class="text-xl font-extrabold sm:text-2xl">{GUIDES_TITLE}</h2>
+      <p class="mt-1 text-muted">계산기에 넣을 숫자를 어디서 찾고 무엇을 빠뜨리기 쉬운지 정리했습니다.</p>
+      <ul class="mt-2 grid gap-x-8 md:grid-cols-2">
+        {GUIDES.map((g) => <li class="border-b border-line"><a href={guidePath(g.slug)} class="flex min-h-12 items-center py-2 font-semibold">{g.title}</a></li>)}
+      </ul>
+      <p class="mt-3"><a href="/guides">{GUIDES_TITLE} 모두 보기</a></p>
     </section>
 
     {/* ---------- 스크립트가 복제해 쓰는 조각 ---------- */}

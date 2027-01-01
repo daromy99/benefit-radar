@@ -30,12 +30,20 @@ Node 22 이상이 필요합니다.
 src/lib/money/   types(저장소 타입) · calc(계산) · validate(입력) · store(저장·JSON 백업) · backup(압축 코드·백업 상태)
                  compare(해지 vs 유지) · sms(문자 진단) · dashboard(30일 이내) · calendar(.ics·Google) · share · inapp · templates
 src/scripts/     money-calendar.ts — 메인 화면 동작 (compare.ts · sms.ts · dom.ts)
-src/pages/       /, /about, /privacy, /terms, /contact, 404, robots.txt
+src/lib/guides.ts 계약 진단 가이드 목록(제목·설명·최종 확인일·출처). 본문은 src/pages/guides/<slug>.astro
+src/pages/       /, /guides, /guides/<slug>, /about, /privacy, /terms, /contact, 404, robots.txt
 worker/          이전 서비스의 옛 경로 뒷정리 (수신거부, 나머지 410)
 migrations/      이전 서비스의 구독자 DB. deploy.yml 의 마이그레이션 단계가 사용
 ```
 
 `HoldItem` 과 `StoreData.holds` 는 2단계 「살까말까」용 자리입니다. 화면에는 없지만 저장·백업·복원에서 보존합니다.
+
+## 계약 진단 가이드
+
+- 글을 추가하려면 `src/lib/guides.ts` 에 항목을, `src/pages/guides/` 에 같은 이름의 본문을 만듭니다. 허브·메인 하단·사이트맵·JSON-LD 는 자동으로 따라옵니다.
+- 통신사 요율과 위약금은 지어내지 않습니다. 계산 예제는 ‘예시’로 표시하고, 숫자는 `src/lib/money` 의 계산 함수나 페이지 상단의 식으로 구합니다.
+- `last_verified` 는 출처를 다시 확인했을 때만 바꿉니다.
+- `tests/guides.test.ts` 가 프로덕션 빌드를 임시 폴더에 만들어 사이트맵·메타·링크·본문 분량을 검사합니다.
 
 ## 배포
 
@@ -47,7 +55,7 @@ migrations/      이전 서비스의 구독자 DB. deploy.yml 의 마이그레�
 
 - 본도메인에서만 색인됩니다. `workers.dev` 주소는 `public/_headers` 와 `src/lib/seo/host.ts` 가 `X-Robots-Tag: noindex, nofollow` 를 붙입니다.
 - `/robots.txt` 는 `src/lib/robots.ts` 가 `PUBLIC_SITE_URL` 기준으로 생성합니다. 검색·AI 크롤러를 막지 않습니다.
-- 삭제한 `/grants/*`, `/guides/*` 등은 404 로 둡니다. 홈으로 일괄 301 하지 마세요 (soft 404).
+- 삭제한 `/grants/*` 와 이전 서비스의 `/guides/*` 글은 404 로 둡니다. 지금의 `/guides` 와 계약 진단 가이드 6편은 새로 쓴 글이며 옛 주소와 겹치지 않습니다. 홈으로 일괄 301 하지 마세요 (soft 404).
 
 ## 이전 서비스 뒷정리
 

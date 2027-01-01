@@ -1,0 +1,77 @@
+---
+import Checklist from '../../components/guide/Checklist.astro';
+import CompareExample from '../../components/guide/CompareExample.astro';
+import GuideLayout from '../../layouts/GuideLayout.astro';
+import { won } from '../../lib/money/calc';
+import { compare } from '../../lib/money/compare';
+
+// 모두 예시 값이다.
+const late = { currentFee: 38_500, months: 4, penalty: 60_000, nextFee: 27_500 };
+const early = { currentFee: 44_000, months: 20, penalty: 130_000, nextFee: 27_500 };
+const breakEven = (x: typeof late) => (x.currentFee - x.nextFee) * x.months;
+const extra = { gift: 50_000, install: 36_300 };
+const bundleLoss = 11_000;
+const withCosts = { ...early, penalty: early.penalty + extra.gift + extra.install };
+const withBundle = { ...withCosts, nextFee: early.nextFee + bundleLoss };
+---
+
+<GuideLayout slug="internet-cancel-vs-keep">
+  <p>
+    인터넷을 지금 옮길지 말지는 위약금 크기만으로 정할 수 없습니다. 위약금이 커도 남은 기간이 길면 옮기는 쪽이 싸고, 위약금이 작아도 만료가 가까우면 기다리는 쪽이 쌉니다. 기준은 하나입니다.
+  </p>
+  <p class="rounded-lg bg-surface p-3 font-semibold">해지 비용 합계 &lt; (현재 월 요금 − 변경 후 월 요금) × 남은 개월 수 → 지금 해지가 유리</p>
+
+  <h2>‘위약금’ 한 단어에 섞인 세 가지</h2>
+  <table>
+    <thead><tr><th scope="col">항목</th><th scope="col">무엇인가</th><th scope="col">확인할 점</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">할인반환금</th><td>약정 덕분에 받은 할인을 일부 돌려주는 돈</td><td>오늘 기준 금액과 다음 달 금액을 함께 조회</td></tr>
+      <tr><th scope="row">사은품 반환금</th><td>가입 때 받은 상품권·현금의 일부</td><td>통신사 몫과 판매점 몫을 따로 확인</td></tr>
+      <tr><th scope="row">설치비·장비</th><td>면제받은 설치비, 반납하지 않은 공유기·셋톱박스 값</td><td>청구 여부와 반납 방법</td></tr>
+    </tbody>
+  </table>
+  <p>
+    할인반환금은 시간이 지난다고 계속 늘지 않습니다. 2023년 정부 발표에 따르면 통신 4사는 3년 약정의 절반인 18개월 이후부터 줄어 만료 때 0원이 되도록 구조를 바꿨습니다. 가입 시기와 상품에 따라 적용이 다를 수 있어 내 금액은 통신사 앱에서 조회해야 합니다.
+  </p>
+  <p>사은품은 1년이 지났는지가 중요합니다. KT 약관 설명서는 12개월 안에 해지하면 ‘경품 가격 ÷ 12 × 남은 개월 수’로 계산하는 예를 듭니다. 판매점이 따로 준 사은품은 그 판매점의 약속을 봐야 합니다.</p>
+
+  <h2>계산 예제 2개</h2>
+  <CompareExample title="A. 만료가 4개월 남은 집" input={late} />
+  <p>월 {won(late.currentFee - late.nextFee)}을 아껴도 4개월이면 {won(breakEven(late))}이라 해지 비용 {won(late.penalty)}을 넘지 못합니다. 이럴 때는 만료일을 등록하고 기다리는 편이 낫습니다.</p>
+  <CompareExample title="B. 약정이 20개월 남은 집" input={early} />
+  <p>위약금은 A의 두 배가 넘지만 기간이 길어 지금 옮기는 쪽이 쌉니다. 다만 빠진 비용을 넣으면 달라집니다.</p>
+  <ul>
+    <li>사은품 반환 {won(extra.gift)}과 설치비 {won(extra.install)}을 더하면 차이가 {won(compare(withCosts).diff)}으로 줄어듭니다.</li>
+    <li>여기에 가족 휴대폰 결합 할인이 월 {won(bundleLoss)} 사라지면 <strong>유지가 {won(compare(withBundle).diff)} 더 싼 결과로 뒤집힙니다.</strong></li>
+  </ul>
+
+  <h2>계산기 네 칸에 이렇게 넣으세요</h2>
+  <table>
+    <tbody>
+      <tr><th scope="row">현재 월 요금</th><td>고지서의 인터넷·TV 실제 납부액. 이번 달만 나온 VOD나 소액결제는 뺍니다.</td></tr>
+      <tr><th scope="row">남은 약정</th><td>만료일까지 남은 개월 수. 20일처럼 한 달이 안 되면 0개월과 1개월을 모두 넣어 봅니다.</td></tr>
+      <tr><th scope="row">지금 해지 위약금</th><td>할인반환금 + 사은품 반환금 + 기존·신규 설치비를 더한 값</td></tr>
+      <tr><th scope="row">변경 후 월 요금</th><td>새 회사의 월 요금 + 장비 임대료 + 매달 사라지는 결합 할인</td></tr>
+    </tbody>
+  </table>
+  <p>두 결과의 차이가 몇천 원뿐이라면 설치 일정을 맞추는 수고까지 생각해 유지하는 것도 합리적입니다. 몇 달 뒤 할인반환금이 줄어드는 구간에 들어간다면 그때 숫자로 한 번 더 계산해 보세요.</p>
+
+  <h2>해지 전 점검표</h2>
+  <Checklist
+    items={[
+      '인터넷과 TV의 만료일을 각각 조회했습니다. 중간에 TV를 추가했다면 날짜가 다를 수 있습니다.',
+      '오늘 해지할 때의 할인반환금을 앱에서 보거나 고객센터에서 들었습니다.',
+      '사은품을 받은 날짜와 금액, 준 곳(통신사·판매점)을 확인했습니다.',
+      '새 회사의 설치비와 장비 임대료를 월 요금과 따로 적었습니다.',
+      '이사나 반복되는 품질 문제 때문이라면 위약금 면제 대상인지 먼저 물어봤습니다.',
+      '공유기·셋톱박스·리모컨 반납 방법을 확인하고 반납 기록을 남기기로 했습니다.',
+    ]}
+  />
+
+  <h2>자주 하는 실수</h2>
+  <ul>
+    <li><strong>새 인터넷을 설치한 뒤 기존 해지를 잊습니다.</strong> 인터넷과 유료방송 결합 상품은 새 회사에 신청하면서 기존 해지까지 맡기는 ‘원스톱전환서비스’가 있습니다. 내 상품이 대상인지 묻고, 해지 완료 문자까지 받으세요. 위약금이 없어지는 제도는 아닙니다.</li>
+    <li><strong>신규 사은품을 월 요금 할인처럼 계산합니다.</strong> 사은품은 한 번 받고 끝입니다. 새 약정 기간 전체의 합계에서 한 번만 빼세요.</li>
+    <li><strong>몇 달 전에 들은 위약금을 그대로 씁니다.</strong> 금액은 이용 기간에 따라 바뀝니다. 신청하는 날 다시 조회하세요.</li>
+  </ul>
+</GuideLayout>
