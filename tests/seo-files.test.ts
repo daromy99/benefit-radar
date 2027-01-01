@@ -5,8 +5,8 @@ import { describe, expect, it } from 'vitest';
 // 이 파일들은 Worker 코드가 아니라 "배포 설정"이라 단위 테스트가 없으면 조용히 어긋난다.
 // (예: Worker 이름·계정 하위 도메인이 바뀌었는데 _headers 를 그대로 두면 옛 주소가 다시 색인된다)
 
-/** 계정 하위 도메인 — 근거: https://hyetaek-radar.hyetaek-radar.workers.dev 이 살아 있다. */
-const ACCOUNT = 'hyetaek-radar';
+/** 계정 하위 도메인 — 근거: https://benefit-radar.dodoinc.workers.dev 이 살아 있다. */
+const ACCOUNT = 'dodoinc';
 
 interface Block {
   pattern: string;
