@@ -27,7 +27,7 @@ export function eventsFor(item: MoneyItem): CalendarEvent[] {
   const action: Record<Stage['key'], string> = {
     d7: t.prepare,
     d1: t.decide,
-    d0: '오늘 종료됩니다. 바뀐 요금이나 결제 여부를 확인하세요.',
+    d0: t.onDay,
   };
   return STAGES.map((stage) => ({
     stage,

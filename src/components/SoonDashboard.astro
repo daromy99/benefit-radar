@@ -1,0 +1,24 @@
+---
+import { SOON_DAYS } from '../lib/money/dashboard';
+---
+
+{/* 30일 안에 끝나는 항목이 있을 때만 스크립트가 보여 준다 */}
+<section class="container-x py-5" aria-labelledby="soon-h" data-soon hidden>
+  <div class="panel !border-brand-600">
+    <h2 id="soon-h" class="text-lg font-extrabold">{SOON_DAYS}일 이내 만료 <span class="tabular-nums" data-soon-count></span></h2>
+    <p class="text-sm text-muted" data-soon-summary></p>
+    <ul class="mt-2" data-soon-list></ul>
+    <p class="mt-2 text-sm text-muted" data-soon-more hidden></p>
+  </div>
+</section>
+
+<template id="tpl-soon">
+  <li class="flex items-center gap-3 border-t border-line py-2">
+    <span class="badge w-16 shrink-0 text-center tabular-nums" data-dday></span>
+    <span class="min-w-0 flex-1">
+      <strong class="block leading-snug" data-name></strong>
+      <span class="text-sm text-muted" data-info></span>
+    </span>
+    <a class="btn btn-secondary btn-sm shrink-0" href="#my" data-open>보기</a>
+  </li>
+</template>

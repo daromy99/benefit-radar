@@ -4,27 +4,29 @@ import Breadcrumbs from '../components/Breadcrumbs.astro';
 import { CALENDAR_NOTICE, CONTACT_EMAIL, OPERATOR_NAME, OPERATOR_NAME_EN, SITE_NAME } from '../lib/site';
 ---
 
-<BaseLayout title="소개" description="할인·약정·무료체험·렌탈 계약 종료일을 챙기는 새는돈 캘린더의 목적, 계산 방식, 운영 주체를 소개합니다." path="/about">
+<BaseLayout title="소개" description="해지와 유지 비용을 비교하고 만료일을 챙기는 고정비 손실 진단 서비스, 새는돈 캘린더의 목적과 계산 방식, 운영 주체를 소개합니다." path="/about">
   <Breadcrumbs items={[{ name: '홈', href: '/' }, { name: '소개' }]} />
   <main class="container-x prose-kr py-6">
     <h1>{SITE_NAME} 소개</h1>
     <p>
-      할인이나 약정이 끝나는 날을 놓치면 요금이 조용히 오릅니다. {SITE_NAME}는 그 날짜를 적어 두고, 미리 확인할 일정을 내 캘린더에 넣도록 돕는 무료 도구입니다.
+      할인이나 약정이 끝나는 날을 놓치면 요금이 조용히 오릅니다. {SITE_NAME}는 지금 해지하는 편이 나은지, 기다리면 얼마가 더 나가는지 계산하는 무료 고정비 손실 진단 서비스입니다.
     </p>
 
     <h2>할 수 있는 일</h2>
     <ul>
+      <li>지금 해지하는 비용과 만료까지 유지하는 비용 비교</li>
+      <li>붙여넣은 안내 문자에서 날짜·금액 후보 찾기 (브라우저 안에서만 처리)</li>
       <li>알뜰폰 할인 종료, 인터넷 약정 만료, OTT 무료체험 자동결제, 렌탈 계약 만료일 등록</li>
-      <li>입력한 요금으로 12개월 예상 추가 지출 계산</li>
+      <li>입력한 요금으로 종료 후 12개월간 예상 추가 부담 계산</li>
       <li>항목마다 D-7·D-1·당일 일정 3개를 .ics 파일이나 Google 캘린더로 등록</li>
-      <li>JSON 파일로 백업하고 다른 기기에서 복원</li>
+      <li>백업 코드나 JSON 파일로 백업하고 다른 기기에서 복원</li>
     </ul>
     <p>{CALENDAR_NOTICE}</p>
 
     <h2>하지 않는 일</h2>
     <ul>
       <li>회원가입을 받거나, 입력한 항목을 서버에 저장하지 않습니다.</li>
-      <li>은행·카드·통신사 계정을 연결하거나 문자를 읽지 않습니다.</li>
+      <li>은행·카드·통신사 계정을 연결하거나 문자함에 접근하지 않습니다. 직접 붙여넣은 문자만 브라우저 안에서 읽습니다.</li>
       <li>특정 요금제나 상품을 추천하지 않고, 해지·변경을 대신하지 않습니다.</li>
       <li>‘절약한 돈’을 계산하지 않습니다. 표시하는 금액은 아무것도 바꾸지 않았을 때의 예상치입니다.</li>
     </ul>

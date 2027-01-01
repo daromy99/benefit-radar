@@ -12,6 +12,7 @@ export function money(over: Partial<MoneyItem> = {}): MoneyItem {
     currentFee: 17_600,
     afterFee: 39_600,
     memo: '',
+    status: 'pending',
     createdAt: NOW,
     updatedAt: NOW,
     ...over,

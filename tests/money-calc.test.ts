@@ -1,10 +1,10 @@
 import { describe, expect, it } from 'vitest';
-import { estimate, formula, needsCheck, summarize } from '../src/lib/money/calc';
+import { chicken, estimate, formula, needsCheck, summarize } from '../src/lib/money/calc';
 import { countThisMonth, shareText } from '../src/lib/money/share';
 import { parseFee, validateDraft } from '../src/lib/money/validate';
 import { money } from './money-helpers';
 
-describe('12개월 예상 추가 지출', () => {
+describe('종료 후 12개월간 예상 추가 부담', () => {
   it('월 차액 × 12 (대표 예시: 17,600 → 39,600 = 264,000)', () => {
     expect(estimate({ currentFee: 17_600, afterFee: 39_600 })).toEqual({ monthlyDiff: 22_000, annualExtra: 264_000 });
     expect(formula({ currentFee: 17_600, afterFee: 39_600 })).toBe('(39,600원 − 17,600원) × 12개월 = 264,000원');
@@ -24,6 +24,21 @@ describe('12개월 예상 추가 지출', () => {
   it('합계는 아는 항목만 더하고, 내려간 항목으로 상쇄하지 않는다', () => {
     const items = [money(), money({ currentFee: 30_000, afterFee: 10_000 }), money({ afterFee: null })];
     expect(summarize(items)).toEqual({ count: 3, needsCheck: 1, annualExtra: 264_000 });
+  });
+  it('이미 변경·해지한 항목의 부담은 합계에 넣지 않는다', () => {
+    const items = [money(), money({ status: 'changed' }), money({ status: 'cancelled', afterFee: null })];
+    expect(summarize(items)).toEqual({ count: 3, needsCheck: 0, annualExtra: 264_000 });
+  });
+});
+
+describe('치킨 환산', () => {
+  it('22,000원 기준으로 내림하고, 한 마리가 안 되면 생략한다', () => {
+    expect(chicken(0)).toBeNull();
+    expect(chicken(21_999)).toBeNull();
+    expect(chicken(22_000)).toBe('치킨 약 1마리');
+    expect(chicken(43_999)).toBe('치킨 약 1마리');
+    expect(chicken(264_000)).toBe('치킨 약 12마리');
+    expect(chicken(22_000_000)).toBe('치킨 약 1,000마리');
   });
 });
 
@@ -54,11 +69,27 @@ describe('최소 입력 저장', () => {
 });
 
 describe('공유 문구', () => {
-  it('이번 달 종료 항목만 센다 (같은 달이라도 해가 다르면 제외)', () => {
-    const items = [{ endDate: '2027-01-02' }, { endDate: '2027-01-31' }, { endDate: '2027-02-01' }, { endDate: '2028-01-05' }];
-    expect(countThisMonth(items, '2027-01-15')).toBe(2);
+  const url = 'https://mybenefitradar.com';
+  it('이번 달에 끝나는 확인 전 항목만 유형별로 센다 (같은 달이라도 해가 다르면 제외)', () => {
+    const items = [
+      money({ kind: 'mobile', endDate: '2027-01-02' }),
+      money({ kind: 'internet', endDate: '2027-01-31' }),
+      money({ kind: 'ott', endDate: '2027-01-20' }),
+      money({ kind: 'ott', endDate: '2027-01-21', status: 'cancelled' }),
+      money({ kind: 'rental', endDate: '2027-02-01' }),
+      money({ kind: 'rental', endDate: '2028-01-05' }),
+    ];
+    expect(countThisMonth(items, '2027-01-15')).toEqual([
+      { label: '통신', count: 2 },
+      { label: '구독', count: 1 },
+    ]);
   });
-  it('개수와 사이트 주소만 들어간다', () => {
-    expect(shareText(2, 'https://mybenefitradar.com')).toBe('이번 달 돈 새는 날짜 2개 확인 완료\n새는돈 캘린더 https://mybenefitradar.com');
+  it('유형별 개수와 사이트 주소만 들어간다', () => {
+    const items = (['mobile', 'ott', 'rental'] as const).map((kind) => money({ kind, name: '비밀이름', endDate: '2027-01-20' }));
+    const text = shareText(countThisMonth(items, '2027-01-15'), url);
+    expect(text).toBe(`이번 달 확인할 고정비 만료일이 3건 있어요. (통신 1 · 구독 1 · 렌탈 1) ${url}`);
+  });
+  it('이번 달 항목이 없으면 없다고 말한다', () => {
+    expect(shareText([], url)).toBe(`이번 달 확인할 고정비 만료일이 없어요. ${url}`);
   });
 });

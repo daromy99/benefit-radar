@@ -1,11 +1,15 @@
 // 입력 폼과 백업 파일이 함께 쓰는 검증 규칙.
 import { isValidYmd } from '../date';
-import { LEAK_KINDS, type LeakKind } from './types';
+import { ITEM_STATUSES, LEAK_KINDS, type ItemStatus, type LeakKind } from './types';
 
 export const LIMITS = { name: 60, memo: 200, fee: 100_000_000, items: 500 } as const;
 
 export function isLeakKind(v: unknown): v is LeakKind {
   return typeof v === 'string' && (LEAK_KINDS as readonly string[]).includes(v);
+}
+
+export function isItemStatus(v: unknown): v is ItemStatus {
+  return typeof v === 'string' && (ITEM_STATUSES as readonly string[]).includes(v);
 }
 
 /** 실제로 있는 날짜이면서 2000~2100년 사이인지. */

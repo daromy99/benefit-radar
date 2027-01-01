@@ -7,9 +7,9 @@ function env(name: string): string | undefined {
 }
 
 export const SITE_NAME = '새는돈 캘린더';
-export const SITE_TAGLINE = '할인·약정·무료체험이 끝나는 날을 미리 챙기는 캘린더';
+export const SITE_TAGLINE = '고정비 손실 진단 서비스';
 export const SITE_DESCRIPTION =
-  '알뜰폰 할인 종료, 인터넷 약정 만료, OTT 무료체험 자동결제, 렌탈 계약 만료일을 등록하면 12개월 예상 추가 지출을 계산하고 D-7·D-1·당일 일정을 내 캘린더에 넣어 줍니다. 회원가입 없이 내 브라우저에만 저장됩니다.';
+  '지금 해지하면 손해일까, 기다리면 돈이 샐까? 통신·구독·렌탈의 해지와 유지 비용을 비교하고, 안내 문자에서 만료일을 찾아 종료 후 12개월간 예상 추가 부담을 계산합니다. 로그인 없이 내 브라우저 안에서만 처리합니다.';
 export const SITE_URL = (env('PUBLIC_SITE_URL') ?? 'https://benefit-radar.example.com').replace(/\/$/, '');
 export const IS_PRODUCTION = env('SITE_ENV') === 'production';
 export const ADSENSE_CLIENT = env('PUBLIC_ADSENSE_CLIENT') ?? null;
@@ -27,7 +27,7 @@ export function absoluteUrl(path: string): string {
 }
 
 export const NAV_LINKS = [
-  { href: '/', label: '내 캘린더' },
+  { href: '/', label: '손실 진단' },
   { href: '/about', label: '소개' },
   { href: '/contact', label: '문의' },
 ] as const;

@@ -293,3 +293,95 @@ details.faq p {
   background: var(--color-leak-50);
   color: var(--color-leak-600);
 }
+
+/* ---------- 비교기 결과 ---------- */
+.side {
+  border: 1px solid var(--color-line);
+  border-radius: 0.75rem;
+  padding: 0.7rem 0.9rem;
+}
+.side[data-cheaper] {
+  border-color: var(--color-brand-600);
+  background: var(--color-brand-50);
+}
+
+/* ---------- 문자에서 찾은 후보 ---------- */
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+.chips[hidden] {
+  display: none;
+}
+.chip {
+  display: flex;
+  flex-direction: column;
+  max-width: 100%;
+  min-height: 2.75rem;
+  padding: 0.4rem 0.75rem;
+  border: 1px solid #9fb0ba;
+  border-radius: 0.65rem;
+  background: #fff;
+  color: var(--color-ink);
+  text-align: left;
+  line-height: 1.35;
+  cursor: pointer;
+}
+.chip span {
+  font-size: 0.8rem;
+  color: var(--color-muted);
+}
+.chip:hover {
+  border-color: var(--color-brand-600);
+}
+.chip[aria-pressed="true"] {
+  border-color: var(--color-brand-600);
+  background: var(--color-brand-50);
+  box-shadow: inset 0 0 0 1px var(--color-brand-600);
+}
+
+/* ---------- 항목 상태 ---------- */
+.status-toggle {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border: 1px solid #9fb0ba;
+  border-radius: 0.65rem;
+  overflow: hidden;
+}
+.status-toggle button {
+  min-height: 2.75rem;
+  padding: 0.3rem;
+  font-size: 0.875rem;
+  font-weight: 700;
+  background: #fff;
+  cursor: pointer;
+}
+.status-toggle button + button {
+  border-left: 1px solid #9fb0ba;
+}
+.status-toggle button:focus-visible {
+  outline-offset: -3px;
+}
+.status-toggle button[aria-pressed="true"] {
+  background: var(--color-brand-600);
+  color: #fff;
+}
+
+details.where summary {
+  display: flex;
+  align-items: center;
+  min-height: 2.75rem;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--color-brand-600);
+}
+details.where summary::before {
+  content: "▸";
+  margin-right: 0.35rem;
+}
+details.where[open] summary::before {
+  content: "▾";
+}
