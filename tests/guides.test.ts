@@ -5,6 +5,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { GUIDES, guidePath } from '../src/lib/guides';
+import { OTHER_SERVICES } from '../src/lib/other-services';
 
 const SITE = 'https://example.com';
 const ADSENSE = 'ca-pub-0000000000000000';
@@ -202,6 +203,23 @@ describe('도도넥스트의 다른 서비스 배너', () => {
     }
     expect(home.indexOf('data-other-services')).toBeGreaterThan(home.indexOf('data-guides'));
     expect(home.indexOf('data-other-services')).toBeLessThan(home.indexOf('<footer'));
+  });
+
+  it('4개 카드가 각 서비스의 실제 로고 이미지와 고유 브랜드 색을 입는다', () => {
+    const home = html('/');
+    const section = /<section[^>]*data-other-services[\s\S]*?<\/section>/.exec(home)?.[0] ?? '';
+    // 예전 공통 초록 타일(글자 마크)은 사라지고 실제 로고 <img> 4개가 남는다
+    expect(section).not.toContain('service-card__mark');
+    expect(section.match(/<img\s[^>]*class="service-card__logo"/g)).toHaveLength(4);
+    for (const s of OTHER_SERVICES) {
+      expect(section).toContain(`src="${s.logo}"`);
+      expect(section).toContain(`--svc-accent:${s.brand.accent}`);
+      expect(section).toContain(`--svc-ink:${s.brand.ink}`);
+      expect(section).toContain(`--svc-soft:${s.brand.soft}`);
+      // 로고 파일이 빌드 결과물에 실제로 함께 나온다
+      expect(existsSync(join(out, s.logo.slice(1)))).toBe(true);
+    }
+    expect(new Set(OTHER_SERVICES.map((s) => s.brand.accent)).size).toBe(4);
   });
 
   it('/guides 하단 한 줄에도 4개 링크가 새 창으로 있다', () => {
